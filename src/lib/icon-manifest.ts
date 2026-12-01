@@ -70,6 +70,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/youtube.svg",
     "label": "YouTube",
     "bytes": 474
+  },
+  {
+    "id": "youtube2026",
+    "url": "/icons/youtube2026.svg",
+    "label": "Youtube2026",
+    "bytes": 974
   }
 ];
 
