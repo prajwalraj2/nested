@@ -102,6 +102,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3439
   },
   {
+    "id": "bookmark",
+    "url": "/icons/bookmark.svg",
+    "label": "Bookmark",
+    "bytes": 944
+  },
+  {
     "id": "books",
     "url": "/icons/books.svg",
     "label": "Books",
@@ -118,6 +124,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/chatgpt.svg",
     "label": "Chatgpt",
     "bytes": 1423
+  },
+  {
+    "id": "chrome-extensions",
+    "url": "/icons/chrome-extensions.svg",
+    "label": "Chrome Extensions",
+    "bytes": 593
   },
   {
     "id": "client",
@@ -240,10 +252,28 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2463
   },
   {
+    "id": "events",
+    "url": "/icons/events.svg",
+    "label": "Events",
+    "bytes": 4408
+  },
+  {
     "id": "experts",
     "url": "/icons/experts.svg",
     "label": "Experts",
     "bytes": 4337
+  },
+  {
+    "id": "facebook",
+    "url": "/icons/facebook.svg",
+    "label": "Facebook",
+    "bytes": 1020
+  },
+  {
+    "id": "favorite",
+    "url": "/icons/favorite.svg",
+    "label": "Favorite",
+    "bytes": 587
   },
   {
     "id": "figma",
@@ -294,10 +324,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1137
   },
   {
+    "id": "grammarly",
+    "url": "/icons/grammarly.svg",
+    "label": "Grammarly",
+    "bytes": 1009
+  },
+  {
     "id": "graphicdesign-domain",
     "url": "/icons/graphicdesign-domain.svg",
     "label": "Graphicdesign Domain",
     "bytes": 2128
+  },
+  {
+    "id": "headline-analyze",
+    "url": "/icons/headline-analyze.svg",
+    "label": "Headline Analyze",
+    "bytes": 1010
   },
   {
     "id": "illustration",
@@ -378,6 +420,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2902
   },
   {
+    "id": "linkedin",
+    "url": "/icons/linkedin.svg",
+    "label": "LinkedIn",
+    "bytes": 935
+  },
+  {
     "id": "listen",
     "url": "/icons/listen.svg",
     "label": "Listen",
@@ -396,6 +444,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3043
   },
   {
+    "id": "logo-inspiration",
+    "url": "/icons/logo-inspiration.svg",
+    "label": "Logo Inspiration",
+    "bytes": 817
+  },
+  {
     "id": "logodesign-domain",
     "url": "/icons/logodesign-domain.svg",
     "label": "Logodesign Domain",
@@ -408,6 +462,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3593
   },
   {
+    "id": "medium",
+    "url": "/icons/medium.svg",
+    "label": "Medium",
+    "bytes": 501
+  },
+  {
     "id": "midjourney",
     "url": "/icons/midjourney.svg",
     "label": "Midjourney",
@@ -418,6 +478,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/mobile-apps.svg",
     "label": "Mobile Apps",
     "bytes": 3333
+  },
+  {
+    "id": "mobile-ui-design",
+    "url": "/icons/mobile-ui-design.svg",
+    "label": "Mobile Ui Design",
+    "bytes": 4475
   },
   {
     "id": "mockup",
@@ -448,6 +514,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/online-forums.svg",
     "label": "Online Forums",
     "bytes": 1344
+  },
+  {
+    "id": "online-logo",
+    "url": "/icons/online-logo.svg",
+    "label": "Online Logo",
+    "bytes": 3286
   },
   {
     "id": "paint",
@@ -508,6 +580,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/resume.svg",
     "label": "Resume",
     "bytes": 4051
+  },
+  {
+    "id": "reverse-copy",
+    "url": "/icons/reverse-copy.svg",
+    "label": "Reverse Copy",
+    "bytes": 4279
+  },
+  {
+    "id": "roadmap",
+    "url": "/icons/roadmap.svg",
+    "label": "Roadmap",
+    "bytes": 780
   },
   {
     "id": "screen-recording",
@@ -636,10 +720,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3062
   },
   {
+    "id": "whiteboard",
+    "url": "/icons/whiteboard.svg",
+    "label": "Whiteboard",
+    "bytes": 965
+  },
+  {
     "id": "wireframe",
     "url": "/icons/wireframe.svg",
     "label": "Wireframe",
     "bytes": 2655
+  },
+  {
+    "id": "wordpress",
+    "url": "/icons/wordpress.svg",
+    "label": "Wordpress",
+    "bytes": 638
   },
   {
     "id": "writing-edit",
