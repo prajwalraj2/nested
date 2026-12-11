@@ -1,0 +1,180 @@
+{
+  "slug": "intllogistics",
+  "notionId": "f78af25c-f698-82ba-8dc3-0127717b5a21",
+  "dbId": "643af25c-f698-837b-8dc9-8185021cae0f",
+  "pageId": "f70829a1-ef09-4f77-9cd6-8ae06877d7d7",
+  "pageTitle": "International Logistics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "fc5af25c-f698-838e-a956-81f7e34dfdd3",
+      "col_1": "UPS India",
+      "col_2": "https://www.ups.com/in/en/home",
+      "col_3": "International parcel and freight shipping, customs brokerage and cross-border delivery services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "973af25c-f698-83a6-8b54-816692482ab1",
+      "col_1": "SkyKing Courier",
+      "col_2": "https://www.skyking.co/",
+      "col_3": "Courier and international shipping services for documents and parcels, alongside domestic logistics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "150af25c-f698-8279-b2e7-81a59ee1267c",
+      "col_1": "FedEx India",
+      "col_2": "https://www.fedex.com/en-in/home.html",
+      "col_3": "International express and economy shipping for businesses exporting parcels and freight from India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "69faf25c-f698-82fb-b5d8-811d61d071cd",
+      "col_1": "Garudavega",
+      "col_2": "https://www.garudavega.com/",
+      "col_3": "International courier and parcel delivery services from India, particularly for shipments to the USA and other major destinations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4b8af25c-f698-83b3-b2b6-81e67434db4c",
+      "col_1": "DHL Express India",
+      "col_2": "https://www.dhl.com/discover/en-in",
+      "col_3": "International express courier services for documents, parcels and commercial shipments, with customs clearance and tracking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "470af25c-f698-823e-a1c5-015186bfe1f8",
+      "col_1": "Bombino Express",
+      "col_2": "https://www.bombinoexp.com/",
+      "col_3": "International courier and cargo services, including India-origin shipments to the USA and other overseas markets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "010af25c-f698-8353-93e3-01c825368cb8",
+      "col_1": "DHL eCommerce",
+      "col_2": "https://www.dhl.com/us-en/home/ecommerce.html",
+      "col_3": "Cross-border ecommerce parcel delivery solutions for merchants shipping orders to international customers.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3c1af25c-f698-827d-8c10-019358ce7bdb",
+      "col_1": "Aramex",
+      "col_2": "https://www.aramex.com/us/en",
+      "col_3": "International courier, cross-border ecommerce delivery, freight forwarding and logistics services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "dc1af25c-f698-836b-8929-810a84016197",
+      "col_1": "India Post International",
+      "col_2": "https://www.indiapost.gov.in/",
+      "col_3": "Government postal export services, including International Tracked Packet, Air Parcel and EMS Speed Post for eligible destinations and shipment types.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "94faf25c-f698-8275-88ba-015c9721e4aa",
+      "col_1": "USPS International",
+      "col_2": "https://www.usps.com/international/",
+      "col_3": "US Postal Service international shipping options, including Global Express Guaranteed, Priority Mail International and First-Class Package International Service.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e04af25c-f698-837e-b269-815fe90f3890",
+      "col_1": "UPS International",
+      "col_2": "https://www.ups.com/us/en/shipping/international-shipping",
+      "col_3": "International shipping solutions for businesses, with express and standard delivery, customs brokerage and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4c3af25c-f698-83bd-9ef7-01898e4dfb9f",
+      "col_1": "DTDC International",
+      "col_2": "https://www.dtdc.com/",
+      "col_3": "International courier and cargo services for individuals, exporters and businesses shipping from India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "67aaf25c-f698-8230-a889-01a371bc4793",
+      "col_1": "FedEx International",
+      "col_2": "https://www.fedex.com/en-us/shipping/international.html",
+      "col_3": "International parcel and freight shipping services, including express and economy delivery, customs clearance and shipment tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d4caf25c-f698-831f-b980-010e924f13e4",
+      "col_1": "DHL Express",
+      "col_2": "https://www.dhl.com/us-en/home/express.html",
+      "col_3": "International express courier service offering worldwide parcel delivery, customs clearance, shipment tracking and export/import solutions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1d6af25c-f698-82a1-917f-8106d1ee89ae",
+      "col_1": "Blue Dart",
+      "col_2": "https://www.bluedart.com/",
+      "col_3": "Domestic and international express delivery through its DHL network, including international shipping for business customers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "51daf25c-f698-838d-bc51-81e3ec677f97",
+      "col_1": "Aramex India",
+      "col_2": "https://www.aramex.com/in/en",
+      "col_3": "International courier, express delivery, freight forwarding and ecommerce logistics services.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

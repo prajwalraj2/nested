@@ -1,0 +1,152 @@
+{
+  "slug": "speechtotext",
+  "notionId": "fa7af25c-f698-8302-8672-018809103b52",
+  "dbId": "224af25c-f698-824c-841a-0150a59991bc",
+  "pageId": "bbcff26d-bb2d-4346-a3c8-6609853a2d82",
+  "pageTitle": "Speech-to-text and transcription",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "824af25c-f698-826f-b65f-81078b3941f6",
+      "col_1": "NVIDIA NeMo Speech",
+      "col_2": "https://github.com/NVIDIA-NeMo/Speech",
+      "col_3": "Toolkit for developing, adapting, and deploying speech models, including ASR, streaming recognition, and timestamps. NeMo-Speech+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c29af25c-f698-8292-99f3-01d64b5c7f09",
+      "col_1": "whisper.cpp",
+      "col_2": "https://github.com/ggml-org/whisper.cpp",
+      "col_3": "Native C/C++ Whisper inference implementation for local transcription across supported hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "520af25c-f698-83b2-9fc4-81259eb58478",
+      "col_1": "faster-whisper",
+      "col_2": "https://github.com/SYSTRAN/faster-whisper",
+      "col_3": "CTranslate2-based Whisper implementation designed for efficient transcription and reduced resource usage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "753af25c-f698-8333-86a5-81551301dab9",
+      "col_1": "Whisper model documentation",
+      "col_2": "https://github.com/openai/whisper/blob/main/README.md",
+      "col_3": "Installation instructions, supported tasks, model sizes, language information, and transcription examples.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fdaf25c-f698-829a-8192-81d2cda0956b",
+      "col_1": "OpenAI Whisper",
+      "col_2": "https://github.com/openai/whisper",
+      "col_3": "Open-source multilingual speech-recognition model for transcription, language identification, and speech translation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cdaf25c-f698-831d-bdde-819326e4a178",
+      "col_1": "Speechmatics",
+      "col_2": "https://www.speechmatics.com/",
+      "col_3": "Speech recognition platform for multilingual transcription and real-time speech-processing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-8343-8b69-01ab43bbbd45",
+      "col_1": "Azure AI Speech",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-to-text",
+      "col_3": "Speech recognition services for applications requiring real-time transcription, prerecorded audio processing, and integration with Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "680af25c-f698-83f7-aa41-016c43862d75",
+      "col_1": "AssemblyAI",
+      "col_2": "https://www.assemblyai.com/",
+      "col_3": "Speech-to-text APIs for recorded and streaming audio, with additional audio-intelligence capabilities. Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "250af25c-f698-829b-82ef-0179333fffeb",
+      "col_1": "Amazon Transcribe",
+      "col_2": "https://aws.amazon.com/transcribe/",
+      "col_3": "AWS transcription service supporting batch and streaming audio, timestamps, and specialized call analytics workflows. AWS Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7caf25c-f698-8250-a03c-81f8d8e2404b",
+      "col_1": "Google Cloud Speech-to-Text",
+      "col_2": "https://cloud.google.com/speech-to-text",
+      "col_3": "Managed speech recognition API with batch and streaming transcription capabilities. Google Cloud Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a7af25c-f698-827f-bc84-01537fdb419f",
+      "col_1": "Deepgram Speech-to-Text",
+      "col_2": "https://developers.deepgram.com/docs/getting-started-with-speech-to-text",
+      "col_3": "API for prerecorded audio and streaming transcription, including models designed for conversational voice agents. Deepgram's Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a6af25c-f698-833d-88cb-0192da1bd866",
+      "col_1": "OpenAI Transcription API",
+      "col_2": "https://developers.openai.com/api/docs/guides/transcription",
+      "col_3": "Transcribe recorded audio or live speech workflows, with supported options for streaming, language detection, speaker labels, and timestamps. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

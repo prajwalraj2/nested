@@ -1,0 +1,271 @@
+{
+  "slug": "ytubeplaylist",
+  "notionId": "c01af25c-f698-829f-9173-011e9af2b0b3",
+  "dbId": "0b5af25c-f698-83ba-b285-811f9d83a3dd",
+  "pageId": "86af7637-7cd6-4d21-bf46-a8eae2430347",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 44 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ea3af25c-f698-8314-ac86-0126e37dc7a4",
+      "col_1": "Get Started with iOS Development (iOS 13, Swift 5)",
+      "col_2": "https://youtube.com/playlist?list=PLSzsOkUDsvdu5Mm67aBYs2YPu2OM4mFzt&si=jI4svBytHsQs5zVg",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "London App Brewery introductory series walks beginners through Xcode setup, Swift 5 syntax, Auto Layout, and building interactive iOS 13 apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "863af25c-f698-8256-8cb3-0151680fca2d",
+      "col_1": "iOS Development course | LEARN xCode | UIKit",
+      "col_2": "https://youtu.be/puVeovQKWpc?si=QrGZean1ybfc7RxK",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Six-hour beginner tutorial covers Xcode navigation, simulators, Swift fundamentals, Storyboards, Keychain storage, and building a functional UIKit app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40caf25c-f698-82bd-9a33-8196e88ad968",
+      "col_1": "SwiftUI Course for Beginners – Create an iOS App from Scratch",
+      "col_2": "https://youtu.be/-VC3hIEL7eQ?si=YdbY4ez04NbFn7_o",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full freeCodeCamp tutorial builds a complete movie and TV browsing app from scratch using SwiftUI, Xcode, REST APIs, and SwiftData offline storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07daf25c-f698-83b2-b4a9-81e3db91c404",
+      "col_1": "iOS App Development for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PL5PR3UyfTWvcRhz4ms-nNoGja2-DkA_6T&si=cSReDT4VUZJQNROq",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "iOS Academy beginner playlist introduces Xcode projects, Swift basics, UI components, table views, and foundational iPhone app workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fcaf25c-f698-828b-8119-8150b19c2bb0",
+      "col_1": "CS193p iPhone Application Development Spring 2020",
+      "col_2": "https://youtube.com/playlist?list=PLpGHT1n4-mAtTj9oywMWoBx0dCGd51_yG&si=TI7UVcb0zGI4h9R8",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Lecture videos from the Stanford University course CS193p, Developing Applications for iOS using SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70daf25c-f698-829d-8be4-0166db4b5d98",
+      "col_1": "SwiftUI Fundamentals | FULL COURSE | Beginner Friendly",
+      "col_2": "https://youtu.be/b1oC7sLIgpI?si=61Rlr8ESsAOAMAq9",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Sean Allen's 12-hour project-based course builds four progressively complex iOS apps covering SwiftUI layouts, state data flow, UIKit bridging, and async networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "823af25c-f698-83a0-ac52-81c74a28df15",
+      "col_1": "iOS Development Course - Use Swift 5 and UIKit to Build a Netflix Clone",
+      "col_2": "https://youtu.be/KCgYDCKqato?si=vR1-A2p7WG8wuGDH",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn how to use Swift 5, UIKit, and Xcode to develop iOS apps by building a Netflix clone. You will learn how to implement the MVVM design pattern.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a61af25c-f698-83b1-bdad-010c5160ee0f",
+      "col_1": "Swift Programming Tutorial – Full Course for Beginners",
+      "col_2": "https://youtu.be/8Xg7E9shq0U?si=gaTDWmPJ2ZVWrIFr",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Seven-hour freeCodeCamp deep dive covers Swift variables, closures, structs, enums, protocols, generics, optionals, error handling, and async/await.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd7af25c-f698-82ad-b7c4-81e6deaf8729",
+      "col_1": "Get Started with iOS Development (iOS 13, Swift 5)",
+      "col_2": "https://youtube.com/playlist?list=PLSzsOkUDsvdu5Mm67aBYs2YPu2OM4mFzt&si=TyPr-59-CP_q_2qe",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn to Make iOS 13 Apps in Swift 5 | iOS tutorial",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31daf25c-f698-820c-8993-01d0137f8f20",
+      "col_1": "Learn Swift for Beginners 2026 Course",
+      "col_2": "https://youtube.com/playlist?list=PLMRqhzcHGw1bVghYq_TAiPeoKaBVlOJu5&si=LfBUim4jd_mJ5-F6",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "CodeWithChris modern Swift programming series introduces variables, control flow, functions, data structures, and object-oriented basics for newcomers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "596af25c-f698-82d4-a1c7-01a23e1380ea",
+      "col_1": "Hacking with iOS: SwiftUI Edition",
+      "col_2": "https://youtube.com/playlist?list=PLuoeXyslFTuZRi4q4VT6lZKxYbr7so1Mr&si=11q4FRvrY8ZiL8Z7",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Hacking with iOS by Paul | Swift Edition",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7faf25c-f698-82e5-a04d-817789ecf2a0",
+      "col_1": "Swift Basics (Beginner Level)",
+      "col_2": "https://youtube.com/playlist?list=PLwvDm4VfkdpiLvzZFJI6rVIBtdolrJBVB&si=RwcZQk6i1zrpbFqA",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Swiftful Thinking foundational series breaks down variables, optionals, functions, structs, classes, protocols, and core Swift concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c51af25c-f698-8223-821f-81d3abe30d25",
+      "col_1": "Swift 3 Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PL3MWPU0RhJzFehC7lvSD6Q43GrK96GSLi&si=Zi0Llv5kYKEoJr2g",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Swift 3 Video Tutorials Playlist covering core language syntax, foundational programming concepts, and introductory Xcode workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0aaaf25c-f698-830f-ac9c-812372abff7b",
+      "col_1": "How to Make an App in 8 Days (2025)",
+      "col_2": "https://youtube.com/playlist?list=PLMRqhzcHGw1ZHtM5xYcZbJ8oUZ0aVTasI&si=KIZVVgUolBZNW40t",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "CodeWithChris beginner sprint teaches Xcode essentials, Swift basics, and SwiftUI interface building across eight focused daily lessons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cddaf25c-f698-83d4-a976-012a4708270e",
+      "col_1": "CS193P 2023",
+      "col_2": "https://youtube.com/playlist?list=PLgRv11u2lkbDo8D5E5SyA408gLd9Ho3cq&si=0RghEk-TEP3L9BMt",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Stanford Lectures on iOS Development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "637af25c-f698-8279-ac1e-01e5ac3d910d",
+      "col_1": "iOS App Development Full Course (SwiftUI) | Become an iOS Developer in 100 Days",
+      "col_2": "https://youtube.com/playlist?list=PL9TY7jc64Gd6_gFvPD_OswOHWigqAzNsY&si=o6I_UmkhBkrLSuG1",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Structured 100-day video curriculum guides learners step-by-step from Swift fundamentals to building complete SwiftUI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a31af25c-f698-82cf-bf82-81b179b66e65",
+      "col_1": "Stanford - Developing iOS 11 Apps with Swift",
+      "col_2": "https://youtube.com/playlist?list=PL3d_SFOiG7_8ofjyKzX6Nl1wZehbdiZC_&si=6QfS4oG8YJ3yQshl",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Stanford CS 193P | Updated for iOS 11 and Swift. Tools and APIs required to build applications for the iPhone and iPad platforms using the iOS SDK.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b13af25c-f698-83be-8b66-0110845507f5",
+      "col_1": "Building an iOS Ghibli App with SwiftUI, MVVM, and Swift Concurrency",
+      "col_2": "https://youtu.be/xB6uf_Aqq9g?si=nOkOTSJwtraNQ3GT",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Modern SwiftUI project walkthrough covers MVVM architecture, the Observation framework, async/await networking, task groups, search, and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be9af25c-f698-8353-a97d-81895712aeb6",
+      "col_1": "CS193P Spring 2021",
+      "col_2": "https://youtube.com/playlist?list=PLpGHT1n4-mAsxuRxVPv7kj4-dQYoC3VVu&si=Z7I1AvlVH3lVZ211",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Lecture classes on iOS Development",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

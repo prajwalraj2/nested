@@ -1,0 +1,110 @@
+{
+  "slug": "prelaunch",
+  "notionId": "456af25c-f698-8204-a1a4-01a0f55bd439",
+  "dbId": "f3baf25c-f698-8254-8d9f-81c66318d049",
+  "pageId": "e99aeae5-630b-4aed-9785-369045004d83",
+  "pageTitle": "Pre-Launch Reports & Store Quality Checks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "724af25c-f698-832d-9dc9-8115631c6755",
+      "col_1": "Google Gemini in Play Console",
+      "col_2": "https://google.play/business/translationservices/?utm_source=chatgpt.com",
+      "col_3": "Helps developers localize supported store listing content and app strings through Google Play's translation features. Review machine-generated text before publishing, particularly for culturally sensitive wording or technical terminology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de7af25c-f698-8255-91ee-01f0ae0670ff",
+      "col_1": "Android Studio Translation Editor",
+      "col_2": "https://developer.android.com/studio/write/translations-editor?utm_source=chatgpt.com",
+      "col_3": "Helps Android developers manage translated string resources within Android Studio. Useful for maintaining strings.xml translations across language-specific resource directories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5baf25c-f698-82e6-92cf-01480b5db223",
+      "col_1": "Lokalise",
+      "col_2": "https://lokalise.com/?utm_source=chatgpt.com",
+      "col_3": "Localization platform for managing app strings, translation workflows, reviewer approvals, and integrations with development tools. Suitable for teams maintaining multiple languages across frequent releases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd4af25c-f698-8377-b5a7-018e30791bd6",
+      "col_1": "Phrase",
+      "col_2": "https://phrase.com/?utm_source=chatgpt.com",
+      "col_3": "Translation management platform with localization workflows, terminology management, and integrations for software development teams. Useful for coordinating app UI translations and localized content at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e47af25c-f698-8397-abaa-01deb395b592",
+      "col_1": "Google Play Console Translation Tools",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9844778?utm_source=chatgpt.com",
+      "col_3": "Manages translations for store listings and in-app products. Supports adding localized text and graphics, ordering professional translations, and using available machine-translation features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "734af25c-f698-833d-b420-01df0c985956",
+      "col_1": "Crowdin",
+      "col_2": "https://crowdin.com/?utm_source=chatgpt.com",
+      "col_3": "Localization management platform with Android project integrations, translation workflows, collaboration tools, and a Google Play integration for store listing text.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

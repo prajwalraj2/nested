@@ -1,0 +1,262 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "bd6af25c-f698-8282-a119-0108fecfb274",
+  "dbId": "2f4af25c-f698-8346-89a2-013ce2270f50",
+  "pageId": "c017e927-11e0-42a1-b80e-e124bf26de8c",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 55 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f4eaf25c-f698-83ce-9e27-81b3da32e356",
+      "col_1": "CI/CD in Production with Jenkins – Complete DevOps Course",
+      "col_2": "https://www.youtube.com/watch?v=uHNOqKdqQas",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Complete CI/CD in production with Jenkins DevOps course by freeCodeCamp",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e10af25c-f698-83ab-9956-815977bbf6a6",
+      "col_1": "Full AWS DevOps Course",
+      "col_2": "https://www.youtube.com/watch?v=UcxXSHDDUE8",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full AWS DevOps course by Boot.dev",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "763af25c-f698-8340-8f3a-813d38ed37f4",
+      "col_1": "Learn Docker – Full DevOps Course for Deploying Containerized Apps",
+      "col_2": "https://www.youtube.com/watch?v=rjjES5IsPdg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full Docker course for deploying containerized apps by freeCodeCamp",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21caf25c-f698-825a-9ef0-812e78cd736c",
+      "col_1": "AWS DevOps Full Course | AWS DevOps Tutorial For Beginners | Simplilearn",
+      "col_2": "https://www.youtube.com/watch?v=6KnhCcNjqvw",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full AWS DevOps course tutorial for beginners by Simplilearn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2efaf25c-f698-8301-a526-016459f65ae1",
+      "col_1": "DevOps Courses - freecodecamp",
+      "col_2": "https://youtube.com/playlist?list=PLWKjhJtqVAbkzvvpY12KkfiIGso9A_Ixs&si=2xnT0nEQAsIHbaKL",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "freeCodeCamp DevOps courses playlist covering the full DevOps toolchain",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "810af25c-f698-8362-9e8d-0152af409fcf",
+      "col_1": "TERRAFORM  in ONE VIDEO with AWS 2025 | DevOps For Beginners [HINDI] | MPrashant",
+      "col_2": "https://www.youtube.com/watch?v=4JYtAf4M88Y",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Terraform Basics to Advance with AWS | Complete Guide\nTerraform in One Shot in Hindi\nTerraform Zero to Hero in Hindi\nEarn Practical Knowledge\nTerraform Free Course in Hindi",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "544af25c-f698-8357-b8ba-81dccc8fdbac",
+      "col_1": "Jenkins In One Shot | DevOps Production CICD Pipelines [Hindi]",
+      "col_2": "https://www.youtube.com/watch?v=XaSdKR2fOU4",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Full Jenkin Course end to end",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "408af25c-f698-835c-89d5-014fc0796c2f",
+      "col_1": "Bash Scripting Tutorial for Beginners",
+      "col_2": "https://youtu.be/PNhq_4d-5ek?si=4p-i7drNabsEYN-A",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this complete bash scripting tutorial you'll learn everything you need to get started with shell scripting. Instead of memorizing random commands and syntax, you'll build an actual automation script by following a practical use case.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e69af25c-f698-82d9-a057-8195db53c1d0",
+      "col_1": "DevOps In One Shot",
+      "col_2": "https://youtube.com/playlist?list=PLlfy9GnSVerQjeoYfoYKEMS1yKl89NOvL&si=YfxLLgYln6DoYjr5",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This Playlist Contains DevOps Engineering Topics in One Shot",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "985af25c-f698-8303-bba3-0169df1b5b9a",
+      "col_1": "Linux For DevOps In One Shot | Complete Beginners to Advanced Linux (Hindi)",
+      "col_2": "https://youtu.be/e01GGTKmtpc?si=0emMWvmnrtSuDOqj",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "In this Linux For DevOps In One Shot video, you will get a complete tutorial for beginners to advanced learners of the Hindi language.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eb9af25c-f698-8347-a193-815cc0da212b",
+      "col_1": "Kubernetes Crash Course for Absolute Beginners [NEW]",
+      "col_2": "https://www.youtube.com/watch?v=s_o8dwzRlu4",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this complete Kubernetes Tutorial you will learn everything you need to know to get started with Kubernetes in 1 hour. You will learn all the core concepts, including the main Kubernetes components that you need to learn to work efficiently with Kubernetes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0abaf25c-f698-8315-a769-81bead8cee99",
+      "col_1": "Kubernetes In One Shot | 3 Live DevOps Projects | Beginners to Advanced",
+      "col_2": "https://www.youtube.com/watch?v=W04brGNgxN4",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Complete Kubernetes couser from end to end",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d42af25c-f698-83b9-b9f2-01c0ac71a2da",
+      "col_1": "Docker and Kubernetes - Full Course for Beginners",
+      "col_2": "https://www.youtube.com/watch?v=Wf2eSG3owoA",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn the fundamentals of Docker and Kubernetes in this complete hand-on course.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "028af25c-f698-839e-a6ce-01312b0f98c2",
+      "col_1": "Docker Tutorial for Beginners [FULL COURSE in 3 Hours]",
+      "col_2": "https://www.youtube.com/watch?v=3c-iBn73dDE",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full Docker Tutorial | Complete Docker Course | Hands-on course with a lot of demos and explaining the concepts behind, so that you really understand it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6caf25c-f698-8327-bc3a-81d9f440279b",
+      "col_1": "Docker Containers and Kubernetes Fundamentals – Full Hands-On Course",
+      "col_2": "https://www.youtube.com/watch?v=kTp5xUtcalw",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn how to use Docker and Kubernetes in this complete hand-on course for beginners, how to containerize applications with the Docker CLI and Visual Studio Code, push and pull container images on Docker Hub, a container registry, and create multi-container applications using Docker Compose. Learn about the Kubernetes architecture and how it works. Run it locally and use the Kubernetes CLI and Visual Studio Code to run, debug and troubleshoot applications and services. Learn about pods and the different workloads available.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c6af25c-f698-82fc-9261-011c137dada0",
+      "col_1": "DevOps Full Course for Beginners 2025 | Git, Docker, CI/CD, AWS, Kubernetes | Part 1",
+      "col_2": "https://www.youtube.com/watch?v=Tq0vZU7Hp_M",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "DevOps Full Course for Beginners 2025 (Part 1) is a beginner-friendly intro session covering the basics of DevOps, version control with Git, core tooling, and foundational concepts you need before diving into Docker, CI/CD, AWS, and Kubernetes in later parts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a32af25c-f698-8367-94a4-81d8a53b2e89",
+      "col_1": "DevOps from Zero to Hero: Build and Deploy a Production API",
+      "col_2": "https://youtu.be/H5FAxTBuNM8?si=RF0yxEgPmqKtm7ML",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn DevOps fast in this crash course covering Git & GitHub, CI/CD pipelines, Docker, Kubernetes, IaC, and API deployment. Everything you need to automate dev and deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0fcaf25c-f698-82ca-bf2d-015f44ebb189",
+      "col_1": "Devops Full Course  | DevOps Course FREE |",
+      "col_2": "https://www.youtube.com/watch?v=saWZQr0RMpw",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This DevOps Full Course 2025 by Intellipaat is your one-stop learning path to mastering DevOps tools, automation pipelines, and cloud-native practices used by top tech companies.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 13
+}

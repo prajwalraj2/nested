@@ -1,0 +1,190 @@
+{
+  "slug": "yutbeplaylist",
+  "notionId": "5d5af25c-f698-8235-9c57-01a119e229a8",
+  "dbId": "131af25c-f698-82d6-864c-81fd7ac00bc3",
+  "pageId": "22acf914-cf66-4233-85d0-127ab7390dcc",
+  "pageTitle": "🎞️ YouTube Playlists",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1dcaf25c-f698-8302-8619-01c0aff2b326",
+      "col_1": "Podcast Recording (Long-Distance)",
+      "col_2": "https://youtube.com/playlist?list=PL_7hD9e-mJ3W-p4dIoggjg-Sj-Z0mzYW-&si=9dDb0Q9hg54OPHM4",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This Playlist covers : Remote Podcasting | Checklist | Long Distance Podcast",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77faf25c-f698-82d4-a644-81a4261cade0",
+      "col_1": "Podcasting Tips & Best Equipment for Starting a Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLgc0GNip2uYVIPG6OcJ_PUCkt5DJmdieI&si=PJXApzBnJuF20VSB",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Podcast Monetization | Podcast Recording | Podcast SetUp",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-829f-8017-813592696d6c",
+      "col_1": "Podcast Monetization",
+      "col_2": "https://youtube.com/playlist?list=PL_7hD9e-mJ3VaFPA-JSi_QgY9A41AM3lH&si=_dgtu0C6OlsHFDQB",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Podcast Sponshorship | Networking | Listener Support | Monetization",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca8af25c-f698-8286-ac06-015558c8a0d5",
+      "col_1": "Podcast Editing",
+      "col_2": "https://youtube.com/playlist?list=PL_7hD9e-mJ3V0ri6b5VJ_j6bGin5nCbOD&si=HpDQZINLeXZ6HeoB",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist on Editing Podcast on different software | Editing Software  Review",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e12af25c-f698-82bd-a09f-814f7911434e",
+      "col_1": "Podcast Marketing Strategies",
+      "col_2": "https://youtube.com/playlist?list=PL_7hD9e-mJ3W1EdpbFGbm3VYf3EO_GW4D&si=grmXaBAz6mPiiw7j",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This playlist shows you the exact steps that big shows are using to grow their podcasts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "165af25c-f698-825f-b037-81404d8558e2",
+      "col_1": "Solo Podasting",
+      "col_2": "https://youtube.com/playlist?list=PLjG9aX69A56gUh-86XujNTy--5_WSHZRN&si=BeBoLkxnzLuJoFm-",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "These videos will help you work on your mindset, plan your content, and start delivering incredible solo podcast content!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f3af25c-f698-8242-bfe7-81925072b5b7",
+      "col_1": "Build Your Podcast Brand: Artwork, Logo and Color Tips",
+      "col_2": "https://youtube.com/playlist?list=PL_7hD9e-mJ3XwnQaO_4A32W8PdiGJsf5F&si=Rpv0iOtDQ-Ln30q4",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn how to design podcast artwork that can be shared across social media platforms, increase your podcast’s discoverability, and attract new listeners",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d37af25c-f698-82de-90c7-819ff574570a",
+      "col_1": "How to Start a Podcast - A Step-By-Step Podcasting Tutorial",
+      "col_2": "https://youtube.com/playlist?list=PLzJ1r4EGn-enCMU1kPstXd7e1SjI3jP_O&si=JJNGl8EMl2IFS023",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A video podcasting tutorial series to help you get your podcast up and run much fast.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38faf25c-f698-82dc-b162-0148eb8018ec",
+      "col_1": "Learn Podcasting",
+      "col_2": "https://youtube.com/playlist?list=PLgGbWId6zgaUZceHNLAqbq61jBnzZ6SA-&si=Qm3-PAStXNY0KdAe",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Podcast Editing | Audio Animation | Podcast Recording",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d78af25c-f698-828c-829a-8162d4a8f4eb",
+      "col_1": "Podcasting",
+      "col_2": "https://youtube.com/playlist?list=PLK-W76LRlRgHhqAPdN3BqvZt4qNSzI1Uj&si=zHQVeAzUnBcGi_C9",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn how to plan, record, edit, launch, promote, and make money with your podcast.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "imageloading",
+  "notionId": "561af25c-f698-83fe-ba36-01b2a66773f3",
+  "dbId": "093af25c-f698-83ba-bd55-0193e0dcbb99",
+  "pageId": "b674dabd-dc0c-48b3-bd35-d176244ee961",
+  "pageTitle": "Image Loading, Cropping & Transformation Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "517af25c-f698-832f-931c-81747ed07e3b",
+      "col_1": "CanHub Android-Image-Cropper",
+      "col_2": "https://github.com/CanHub/Android-Image-Cropper",
+      "col_3": "Image-cropping widget for Android with customizable crop shapes, aspect ratios, and crop-screen behavior. A practical option for apps that let users select and crop photos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "480af25c-f698-8206-b0cf-01e0aa510dca",
+      "col_1": "PhotoView",
+      "col_2": "https://github.com/Baseflow/PhotoView",
+      "col_3": "Android image-view component supporting pinch-to-zoom, panning, and image gestures. Useful for photo galleries, document previews, and full-screen image viewers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "567af25c-f698-82a2-a68d-817b742a530f",
+      "col_1": "Coil",
+      "col_2": "https://github.com/coil-kt/coil",
+      "col_3": "Kotlin-first image-loading library for Android and Compose Multiplatform, with asynchronous loading, memory and disk caching, downsampling, and image transformations. A strong default for modern Compose projects. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7daf25c-f698-83ff-b7d1-01368ec81aae",
+      "col_1": "AndroidX ExifInterface",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/exifinterface",
+      "col_3": "Reads and writes image metadata, including orientation, camera details, and timestamps. Helpful when processing user-captured photos or correcting orientation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f8af25c-f698-822c-948d-81fcd2cd9739",
+      "col_1": "Coil SVG",
+      "col_2": "https://github.com/coil-kt/coil",
+      "col_3": "Coil's SVG extension adds support for loading and rendering SVG images, useful for remote illustrations and vector assets. It is an extension of Coil, not a separate image-loading engine. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "845af25c-f698-82e1-9c46-8191b9c21eef",
+      "col_1": "uCrop",
+      "col_2": "https://github.com/Yalantis/uCrop",
+      "col_3": "Android image-cropping library with a configurable crop interface, aspect-ratio controls, and image rotation. Useful for profile-photo and image-upload workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "629af25c-f698-825e-803b-8110a36ff0df",
+      "col_1": "Glide",
+      "col_2": "https://github.com/bumptech/glide",
+      "col_3": "Image-loading and media-management library optimized for efficient scrolling, caching, resizing, and animated GIF support. Widely used with Android Views and also offers Compose integration. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98eaf25c-f698-830a-acac-018f764de882",
+      "col_1": "Picasso",
+      "col_2": "https://github.com/square/picasso",
+      "col_3": "Historically popular Android image-loading and caching library. Deprecated by its maintainers, who recommend alternatives such as Coil for new projects; avoid choosing it for new development. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee8af25c-f698-8313-b22f-81ac10f9fa8a",
+      "col_1": "ZoomImage",
+      "col_2": "https://github.com/panpf/zoomimage",
+      "col_3": "Zoomable image-viewing library for Compose and Compose Multiplatform, supporting gestures and large-image viewing scenarios. Useful when building modern image viewers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

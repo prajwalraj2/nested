@@ -1,0 +1,208 @@
+{
+  "slug": "aircargotracking",
+  "notionId": "f4aaf25c-f698-8309-83e7-01719820f397",
+  "dbId": "3daaf25c-f698-8397-b5c0-01dc03ebb210",
+  "pageId": "4f104688-ff85-4fb2-8496-1d92d3427fe0",
+  "pageTitle": "Air Cargo Tracking ( International + Domestic )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "248af25c-f698-8388-8e56-01df39f35deb",
+      "col_1": "Hawaiian Airlines Cargo",
+      "col_2": "https://www.hawaiianaircargo.com/",
+      "col_3": "Cargo services and shipment information for shipments moving through the Hawaiian Airlines network.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8e3af25c-f698-83eb-b5b8-817c38d3fae5",
+      "col_1": "Etihad Cargo",
+      "col_2": "https://www.etihadcargo.com/",
+      "col_3": "Air cargo shipment management and tracking across its international network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33caf25c-f698-8209-bcec-01a40b1f994e",
+      "col_1": "American Airlines Cargo",
+      "col_2": "https://www.aacargo.com/AACargo/tracking",
+      "col_3": "Official AWB tracking portal. Track up to 10 air waybills and access shipment history, status events and applicable US customs information. American Airlines Cargo+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "008af25c-f698-82e8-ad56-0171baa8f1c8",
+      "col_1": "Cathay Cargo",
+      "col_2": "https://www.cathaycargo.com/",
+      "col_3": "International cargo tracking and shipment management for air freight.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa2af25c-f698-82ea-9e9a-019c7e20016b",
+      "col_1": "Southwest Cargo",
+      "col_2": "https://www.swacargo.com/",
+      "col_3": "Air cargo services and shipment tracking for freight transported through Southwest's cargo network.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "99daf25c-f698-8253-b6d8-01fe1c7d0f9e",
+      "col_1": "Singapore Airlines Cargo",
+      "col_2": "https://www.siacargo.com/",
+      "col_3": "Air freight services and shipment tracking for international cargo.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64caf25c-f698-82b8-bbc1-01fb6324209c",
+      "col_1": "Delta Cargo",
+      "col_2": "https://www.deltacargo.com/Cargo/",
+      "col_3": "Official Delta Cargo shipment tracking. Supports AWB tracking and email status notifications. deltacargo.com",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0f7af25c-f698-8337-bf97-01296148846c",
+      "col_1": "Turkish Cargo",
+      "col_2": "https://www.turkishcargo.com/",
+      "col_3": "Cargo services and shipment tracking for international air freight.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb6af25c-f698-8227-b40c-818265bfc5ef",
+      "col_1": "United Cargo",
+      "col_2": "https://www.unitedcargo.com/en/us/track/",
+      "col_3": "Track United Cargo shipments using the Master Air Waybill number.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eb7af25c-f698-828e-aecf-018ff689d898",
+      "col_1": "Lufthansa Cargo",
+      "col_2": "https://www.lufthansa-cargo.com/en/eservices/tracking",
+      "col_3": "Track shipments by AWB or flight number; supports tracking notifications and shipment status updates. Lufthansa Cargo+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98caf25c-f698-834d-9396-81e5a385bcf6",
+      "col_1": "UPS Air Cargo",
+      "col_2": "https://www.aircargo.ups.com/en-us/tracking",
+      "col_3": "Official air cargo tracking portal. Accepts AWB numbers and supports tracking up to 10 shipments in one search. Tracking+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "feeaf25c-f698-822f-a0b1-813969a062af",
+      "col_1": "Qatar Airways Cargo",
+      "col_2": "https://www.qrcargo.com/track",
+      "col_3": "Official cargo tracking for international air freight shipments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbbaf25c-f698-8302-9d90-81d2345ab75a",
+      "col_1": "Alaska Air Cargo",
+      "col_2": "https://tracking.alaskacargo.com/",
+      "col_3": "Track shipments using an AWB beginning with airline prefix 027. Alaska Air Cargo",
+      "targetCountries": "US"
+    },
+    {
+      "id": "265af25c-f698-831f-8afd-019b909e3935",
+      "col_1": "Emirates SkyCargo",
+      "col_2": "https://scekprd.emirates.com/skychain/app?service=page%2Fnwp%3ATrackshipmt",
+      "col_3": "Track cargo using an AWB or Job Reference Number. Supports multiple shipment tracking. Track+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9faf25c-f698-8343-b44c-01c451237a53",
+      "col_1": "Ethiopian Cargo",
+      "col_2": "https://cargo.ethiopianairlines.com/",
+      "col_3": "International cargo operations and shipment services, including routes connecting India with global markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c17af25c-f698-836b-ac9c-81123c224181",
+      "col_1": "Blue Dart",
+      "col_2": "https://www.bluedart.com/web/guest/tracking",
+      "col_3": "Track domestic and international Blue Dart shipments using a waybill or reference number. Useful for express air shipments and courier freight. Bluedart+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6b4af25c-f698-8294-9639-01d50b7f3d92",
+      "col_1": "Air France KLM Martinair Cargo",
+      "col_2": "https://www.afklcargo.com/",
+      "col_3": "Track international cargo shipments and access air freight services across the Air France-KLM network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef6af25c-f698-8298-85ef-81f744193e7e",
+      "col_1": "IndiGo CarGo",
+      "col_2": "https://6ecargo.goindigo.in/FrmAWBTracking.aspx",
+      "col_3": "Official IndiGo air cargo AWB tracker. Supports tracking multiple AWB numbers in one search. IndiGo+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1b2af25c-f698-8295-896e-81a57a5a8d43",
+      "col_1": "Korean Air Cargo",
+      "col_2": "https://cargo.koreanair.com/",
+      "col_3": "International air freight services and shipment tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c60af25c-f698-83d1-9c1c-8193e1231014",
+      "col_1": "Air India Cargo",
+      "col_2": "https://cargo.airindia.com/content/cargo/in/en/track-shipment.html",
+      "col_3": "Official cargo tracking portal. Track shipments using the airline code and Air Waybill number. cargo.airindia.com+1",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

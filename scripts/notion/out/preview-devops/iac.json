@@ -1,0 +1,145 @@
+{
+  "slug": "iac",
+  "notionId": "a5daf25c-f698-8346-bfef-81ab9df45067",
+  "dbId": "049af25c-f698-82b7-bb86-011ec930791f",
+  "pageId": "d7ca5097-47cd-4c20-bd20-74c058ae92b3",
+  "pageTitle": "Infrastructure as Code",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fd3af25c-f698-8316-9176-818436460731",
+      "col_1": "OpenStack Heat",
+      "col_2": "https://docs.openstack.org/heat/",
+      "col_3": "OpenStack orchestration service for defining and managing cloud infrastructure through templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "662af25c-f698-833e-b6cf-814d15edf352",
+      "col_1": "Ansible",
+      "col_2": "https://www.ansible.com/",
+      "col_3": "Automation platform that can declaratively provision and configure infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c70af25c-f698-8226-8f6c-01458efb308e",
+      "col_1": "Crossplane",
+      "col_2": "https://www.crossplane.io/",
+      "col_3": "Kubernetes-based control plane for provisioning and managing infrastructure through declarative APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff9af25c-f698-82da-97d9-81c8ef69b4f0",
+      "col_1": "CDK for Terraform",
+      "col_2": "https://developer.hashicorp.com/terraform/cdktf",
+      "col_3": "Enables infrastructure definitions using programming languages while deploying through Terraform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18baf25c-f698-8384-bb92-8135ae2e7fe5",
+      "col_1": "AWS CDK",
+      "col_2": "https://aws.amazon.com/cdk/",
+      "col_3": "Defines AWS infrastructure using familiar programming languages and synthesizes CloudFormation templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33faf25c-f698-8315-9f7a-81b9ecdfca3a",
+      "col_1": "Azure Bicep",
+      "col_2": "https://learn.microsoft.com/azure/azure-resource-manager/bicep/",
+      "col_3": "Azure-native declarative language for defining and deploying infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "773af25c-f698-83f3-b830-81debc669563",
+      "col_1": "AWS CloudFormation",
+      "col_2": "https://aws.amazon.com/cloudformation/",
+      "col_3": "Native AWS infrastructure as code service using templates to provision and manage resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd2af25c-f698-82e2-b071-0100f35fe4b4",
+      "col_1": "Pulumi",
+      "col_2": "https://www.pulumi.com/",
+      "col_3": "Infrastructure as code platform using general-purpose programming languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-83fc-9f9c-017fd3b95bbe",
+      "col_1": "OpenTofu",
+      "col_2": "https://opentofu.org/",
+      "col_3": "Open-source infrastructure as code tool compatible with the Terraform ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "139af25c-f698-8348-8117-8177b2b29bba",
+      "col_1": "Terragrunt",
+      "col_2": "https://terragrunt.gruntwork.io/",
+      "col_3": "Terraform/OpenTofu wrapper that improves infrastructure code organization and reuse.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d49af25c-f698-82ff-94ba-818e25ebd160",
+      "col_1": "Terraform",
+      "col_2": "https://www.terraform.io/",
+      "col_3": "Widely used declarative infrastructure as code tool for provisioning cloud and infrastructure resources.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

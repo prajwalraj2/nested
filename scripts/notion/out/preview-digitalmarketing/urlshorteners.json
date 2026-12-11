@@ -1,0 +1,138 @@
+{
+  "slug": "urlshorteners",
+  "notionId": "d18af25c-f698-8217-9f41-01637c17cb79",
+  "dbId": "29eaf25c-f698-828f-82a5-012c13674fa1",
+  "pageId": "53afae8e-c7e5-4f51-8c7b-c2547ae6c2b0",
+  "pageTitle": "URL Shorteners & Branded Link Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "acdaf25c-f698-8398-93ca-817fb0cbde2a",
+      "col_1": "Rebrandly",
+      "col_2": "https://www.rebrandly.com/",
+      "col_3": "Create branded short links using custom domains and track engagement across campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f49af25c-f698-83c1-a6fd-81edcbe0c382",
+      "col_1": "Dub",
+      "col_2": "https://dub.co/",
+      "col_3": "Manage short links with branded domains, click analytics, attribution, and developer integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc0af25c-f698-8217-bf71-01ee1b1e70e7",
+      "col_1": "T.LY",
+      "col_2": "https://t.ly/",
+      "col_3": "Create short URLs and branded links with click tracking, QR codes, and link management features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a01af25c-f698-83ec-8e15-01568a4fdaae",
+      "col_1": "Replug",
+      "col_2": "https://replug.io/",
+      "col_3": "Create branded short links, track clicks, and add marketing calls to action to shared links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40eaf25c-f698-83e8-b95f-815580e5d533",
+      "col_1": "Short.io",
+      "col_2": "https://short.io/",
+      "col_3": "Manage branded short URLs, custom domains, click analytics, and link redirects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99baf25c-f698-8332-9c38-01d04624d3d9",
+      "col_1": "YOURLS",
+      "col_2": "https://yourls.org/",
+      "col_3": "Self-host an open-source URL-shortening service with control over your links and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "423af25c-f698-8302-8b69-017f24f4ceef",
+      "col_1": "Bitly",
+      "col_2": "https://bitly.com/",
+      "col_3": "Shorten links, create branded links and QR codes, and track click engagement across marketing campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5faf25c-f698-82bb-af63-014023c4bc6f",
+      "col_1": "TinyURL",
+      "col_2": "https://tinyurl.com/",
+      "col_3": "Quickly shorten long URLs and create customized short links for sharing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "820af25c-f698-83b0-bd74-819aee1328b4",
+      "col_1": "BL.INK",
+      "col_2": "https://www.bl.ink/",
+      "col_3": "Manage branded links at scale with analytics, link governance, and enterprise link management features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "098af25c-f698-83e9-b05f-81e714519511",
+      "col_1": "Cuttly",
+      "col_2": "https://cutt.ly/",
+      "col_3": "Shorten and customize URLs, manage branded links, and analyze click performance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "subreddits",
+  "notionId": "41faf25c-f698-80a1-9004-db55c11ac9dc",
+  "dbId": "6e7af25c-f698-82bc-882b-011e64c62ca2",
+  "pageId": "04145abd-eb83-4a3e-a515-4449c13785bd",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "200af25c-f698-826f-b635-01eaac4bc5f3",
+      "col_1": "Packaging",
+      "col_2": "https://www.reddit.com/r/Packaging/",
+      "col_3": "Community for packaging design, materials, and sourcing, which is useful for sellers working on product packaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b61af25c-f698-8347-93a5-81798ff7583c",
+      "col_1": "Alibaba",
+      "col_2": "https://www.reddit.com/r/Alibaba/",
+      "col_3": "Community for people sourcing products on Alibaba, with questions on suppliers, orders, and avoiding scams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6eaf25c-f698-83fb-8cad-81cb1d48767d",
+      "col_1": "Ecommerce Marketing",
+      "col_2": "https://www.reddit.com/r/ecommercemarketing/",
+      "col_3": "Community for ecommerce marketers to discuss ads, email, SEO, and other ways to promote online stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b69af25c-f698-83a9-b579-01808cec5411",
+      "col_1": "Print on Demand",
+      "col_2": "https://www.reddit.com/r/printondemand/",
+      "col_3": "Community for print-on-demand sellers discussing products, platforms, suppliers, and designs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85caf25c-f698-83e9-b8fe-81a00dc0b742",
+      "col_1": "Flipping",
+      "col_2": "https://www.reddit.com/r/Flipping/",
+      "col_3": "Community for people who resell items for profit, covering sourcing, pricing, and selling on marketplaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccbaf25c-f698-83c1-b53a-81a4b2b4f74b",
+      "col_1": "Entrepreneurs",
+      "col_2": "https://www.reddit.com/r/Entrepreneurs/",
+      "col_3": "Community for entrepreneurs to discuss starting and running businesses, ideas, and lessons learned.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e5af25c-f698-8236-bcba-01ad563cede5",
+      "col_1": "Small Business",
+      "col_2": "https://www.reddit.com/r/smallbusiness/",
+      "col_3": "Community for small business owners to share advice, ask questions, and discuss running and growing a business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6aaf25c-f698-8338-8df8-0199e1658562",
+      "col_1": "Ecommerce",
+      "col_2": "https://www.reddit.com/r/ecommerce/",
+      "col_3": "Large community discussing ecommerce strategies, tools, case studies, and trends across different platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "741af25c-f698-82bc-a527-010640895ebc",
+      "col_1": "IndianBeautyTalks",
+      "col_2": "https://www.reddit.com/r/IndianBeautyTalks/",
+      "col_3": "Community discussing beauty, skincare, and cosmetic products popular among Indian consumers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9e9af25c-f698-82b6-90ed-818bd349ce96",
+      "col_1": "Watches India",
+      "col_2": "https://www.reddit.com/r/watchesindia/",
+      "col_3": "Community for watch enthusiasts in India that helps sellers understand trends and demand in the watch category.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1c0af25c-f698-82d8-9cf7-0120cc92d88b",
+      "col_1": "Google Ads",
+      "col_2": "https://www.reddit.com/r/GoogleAds/",
+      "col_3": "Community for Google Ads users to ask questions on campaigns, bidding, tracking, and account problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8beaf25c-f698-8203-99cf-0106b02bd288",
+      "col_1": "PPC",
+      "col_2": "https://www.reddit.com/r/PPC/",
+      "col_3": "Community for pay-per-click advertisers covering Google Ads, Meta Ads, and other paid channels, with strategy and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "408af25c-f698-83ca-8699-8128fe2bf7bf",
+      "col_1": "r/FacebookAds",
+      "col_2": "https://www.reddit.com/r/FacebookAds/",
+      "col_3": "Community for advertisers and store owners running Facebook and Instagram ads, sharing tips on targeting, creatives, and results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe0af25c-f698-8332-842b-0111eb3cc12e",
+      "col_1": "Webflow",
+      "col_2": "https://www.reddit.com/r/Webflow/",
+      "col_3": "Website design and development discussions relevant to branded storefronts and ecommerce websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "742af25c-f698-8286-87c2-81393d326a5a",
+      "col_1": "WordPress",
+      "col_2": "https://www.reddit.com/r/Wordpress/",
+      "col_3": "WordPress website development, plugins, hosting, and website management, including online stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b0af25c-f698-82ef-bdf2-014b9599eee7",
+      "col_1": "BigCommerce",
+      "col_2": "https://www.reddit.com/r/bigcommerce/",
+      "col_3": "Community for BigCommerce merchants and developers discussing store setup, features, and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-8260-bafa-81c8334252b4",
+      "col_1": "Woocommerce",
+      "col_2": "https://www.reddit.com/r/woocommerce/",
+      "col_3": "Community for WooCommerce store owners and developers, with help on plugins, themes, and WordPress-based stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "194af25c-f698-8225-99c9-017e36177577",
+      "col_1": "Shopify",
+      "col_2": "https://www.reddit.com/r/shopify/",
+      "col_3": "Community for Shopify merchants and developers, covering store setup, themes, apps, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "655af25c-f698-82e5-bfed-811a422329f7",
+      "col_1": "Dropshipping",
+      "col_2": "https://www.reddit.com/r/dropshipping/",
+      "col_3": "General dropshipping community with questions, product ideas, supplier talk, and store reviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fbaf25c-f698-83b8-91b8-813e95ed5041",
+      "col_1": "Dropship",
+      "col_2": "https://www.reddit.com/r/dropship/",
+      "col_3": "Community for dropshippers to discuss suppliers, products, store setup, ads, and the challenges of running a dropshipping business.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

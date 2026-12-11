@@ -1,0 +1,110 @@
+{
+  "slug": "osint",
+  "notionId": "049af25c-f698-82dd-9c55-0175651f856e",
+  "dbId": "e08af25c-f698-822d-854a-81b643b763de",
+  "pageId": "fc7295f2-2aa6-4e66-92d5-48542abd5c87",
+  "pageTitle": "OSINT Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "64faf25c-f698-820a-88e9-81450c50fe1f",
+      "col_1": "Recon-ng",
+      "col_2": "https://recon-ng.org/",
+      "col_3": "Modular command-line framework for structured web reconnaissance and OSINT collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d1af25c-f698-8307-bd0f-0106eceeeb93",
+      "col_1": "Hunchly",
+      "col_2": "https://www.hunch.ly/",
+      "col_3": "Captures and organizes web research evidence to support repeatable investigations and documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa5af25c-f698-8262-92b1-01b0546775ab",
+      "col_1": "Maltego",
+      "col_2": "https://www.maltego.com/",
+      "col_3": "Connects entities and relationships in visual graphs to help investigators identify patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-82e3-8301-81e42fd7d935",
+      "col_1": "SpiderFoot",
+      "col_2": "https://www.spiderfoot.net/",
+      "col_3": "Automates OSINT collection across domains, IP addresses, email addresses, and other indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40baf25c-f698-82d7-93bc-01a2cf553a92",
+      "col_1": "theHarvester",
+      "col_2": "https://github.com/laramies/theHarvester",
+      "col_3": "Collects publicly available information such as domains, subdomains, and email addresses from supported sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce9af25c-f698-829d-b8d8-0175fe990b3f",
+      "col_1": "OSINT Framework",
+      "col_2": "https://osintframework.com/",
+      "col_3": "Organized directory for discovering OSINT tools by investigation type.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

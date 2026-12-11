@@ -1,0 +1,215 @@
+{
+  "slug": "dataapis",
+  "notionId": "072af25c-f698-8332-a61e-81a1fac5e6ec",
+  "dbId": "e0caf25c-f698-824b-9daf-81a273ce82a6",
+  "pageId": "39f708b0-1400-4eb8-aef0-b95479bfe330",
+  "pageTitle": "Data APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 21 values are URLs",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "154af25c-f698-83ef-bc93-81eee1e24658",
+      "col_1": "OECD SDMX API",
+      "col_2": "https://www.oecd.org/en/data/insights/data-explainers/2024/09/accessing-oecd-data-via-api.html",
+      "col_3": "API access to OECD statistical datasets and international economic and social indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-83cf-8260-8191ba3cd02b",
+      "col_1": "Eurostat API",
+      "col_2": "https://ec.europa.eu/eurostat/web/main/data/web-services",
+      "col_3": "Programmatic access to European Union statistics across economics, population, business, and society.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-8365-921c-019a85ddf4bc",
+      "col_1": "data.gov.in APIs",
+      "col_2": "https://www.data.gov.in/apis",
+      "col_3": "APIs for accessing datasets published through India's government open-data ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dfaf25c-f698-82a9-ada7-0104d024d984",
+      "col_1": "Data.gov API",
+      "col_2": "https://api.data.gov/",
+      "col_3": "API gateway providing programmatic access to datasets and services from participating U.S. government agencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "843af25c-f698-83e7-aae4-811bce81d0f5",
+      "col_1": "U.S. Census API",
+      "col_2": "https://www.census.gov/data/developers.html",
+      "col_3": "APIs providing access to U.S. demographic, economic, geographic, and population statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9baf25c-f698-8364-a871-0103fc8c1518",
+      "col_1": "GitHub REST API",
+      "col_2": "https://docs.github.com/en/rest",
+      "col_3": "API for repositories, issues, pull requests, users, organizations, releases, and developer activity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4eaf25c-f698-82a3-a8c0-81fa54755b23",
+      "col_1": "FRED API",
+      "col_2": "https://fred.stlouisfed.org/docs/api/fred/",
+      "col_3": "API for retrieving economic and financial time-series data from FRED and ALFRED. (FRED)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b38af25c-f698-8347-ab4c-81f2a8c361e2",
+      "col_1": "World Bank API",
+      "col_2": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589-developer-information",
+      "col_3": "Programmatic access to World Bank indicators, country information, development statistics, and economic data. (World Bank Data)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b0af25c-f698-82b3-919e-01cb11d18297",
+      "col_1": "OpenStreetMap APIs",
+      "col_2": "https://www.openstreetmap.org/developers",
+      "col_3": "APIs and services for accessing and working with OpenStreetMap geographic data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da6af25c-f698-8307-8135-01c284c9eefc",
+      "col_1": "APILayer",
+      "col_2": "https://apilayer.com/",
+      "col_3": "Collection of APIs covering data, finance, geolocation, language, validation, and other developer use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbeaf25c-f698-837b-b836-019fb1c2820a",
+      "col_1": "Semantic Scholar API",
+      "col_2": "https://www.semanticscholar.org/product/api",
+      "col_3": "Research-paper and scholarly knowledge API with papers, authors, citations, and related academic data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d9af25c-f698-8271-94ec-0163b38b98f9",
+      "col_1": "Wikipedia APIs",
+      "col_2": "https://www.mediawiki.org/wiki/API:Main_page",
+      "col_3": "Programmatic access to Wikipedia and other MediaWiki content, metadata, and search functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-83e5-a0e7-0122fac238b9",
+      "col_1": "Postman API Network",
+      "col_2": "https://www.postman.com/api-network/",
+      "col_3": "Public API discovery platform integrated with Postman's API testing and development ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "871af25c-f698-820e-9443-81dcc5b287b5",
+      "col_1": "Crossref REST API",
+      "col_2": "https://api.crossref.org/",
+      "col_3": "Scholarly metadata API for publications, journals, authors, publishers, and DOI records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0eaf25c-f698-8312-a750-81c4353728c9",
+      "col_1": "RapidAPI",
+      "col_2": "https://rapidapi.com/",
+      "col_3": "API marketplace for discovering, testing, and integrating thousands of third-party APIs. (RapidAPI)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16caf25c-f698-8380-972b-81005e128e78",
+      "col_1": "OpenAlex API",
+      "col_2": "https://docs.openalex.org/",
+      "col_3": "Open scholarly-data API covering works, authors, institutions, concepts, citations, and research metadata.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "563af25c-f698-822e-ac24-011ce1a1f5e0",
+      "col_1": "NewsAPI",
+      "col_2": "https://newsapi.org/",
+      "col_3": "API for searching and retrieving news articles from a broad collection of publishers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d9af25c-f698-8231-82b0-016d94aeab45",
+      "col_1": "CoinGecko API",
+      "col_2": "https://www.coingecko.com/en/api",
+      "col_3": "Cryptocurrency market, price, exchange, historical, and blockchain-related data API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-82b7-960c-01c5ab4bd7d5",
+      "col_1": "Alpha Vantage",
+      "col_2": "https://www.alphavantage.co/",
+      "col_3": "APIs for financial market data, economic indicators, technical indicators, and time-series analysis. (Alpha Vantage)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68eaf25c-f698-82cd-a28f-019bb593b5dc",
+      "col_1": "OpenWeather",
+      "col_2": "https://openweathermap.org/api",
+      "col_3": "Weather APIs providing current conditions, forecasts, historical weather, air quality, and related data. (OpenWeather)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "438af25c-f698-834b-92b5-0167fb3aa23a",
+      "col_1": "NASA APIs",
+      "col_2": "https://api.nasa.gov/",
+      "col_3": "APIs exposing NASA imagery, astronomy, Earth science, space, and other public datasets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

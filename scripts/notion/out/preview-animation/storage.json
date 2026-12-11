@@ -1,0 +1,103 @@
+{
+  "slug": "storage",
+  "notionId": "464af25c-f698-824d-93c6-01d3f69aef23",
+  "dbId": "d8caf25c-f698-83f3-b12a-015d71b2b438",
+  "pageId": "bc7e4a8d-565d-4d30-b9fd-5da371a115ef",
+  "pageTitle": "Storage Drives & External SSDs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2b4af25c-f698-82b4-9eed-010579006557",
+      "col_1": "Seagate External Drives",
+      "col_2": "https://www.seagate.com/in/en/products/external-hard-drives",
+      "col_3": "High-capacity storage for footage libraries and backups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1baf25c-f698-826f-95c4-818e9b83c5fd",
+      "col_1": "SanDisk Professional",
+      "col_2": "https://www.westerndigital.com/brand/sandisk-professional",
+      "col_3": "External storage products for creative media workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4eeaf25c-f698-83a5-8a03-01a0aadbe889",
+      "col_1": "Samsung Portable SSDs",
+      "col_2": "https://www.samsung.com/in/memory-storage/portable-ssd/",
+      "col_3": "Portable storage for active projects, footage transfers, and editing on the move.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4baf25c-f698-8272-862a-8115038102e9",
+      "col_1": "LaCie Storage",
+      "col_2": "https://www.lacie.com",
+      "col_3": "External drives and storage solutions aimed at creative professionals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aadaf25c-f698-82fe-9b0c-01e921c1375f",
+      "col_1": "Crucial SSDs",
+      "col_2": "https://www.crucial.com",
+      "col_3": "Internal and portable SSD options for project storage and upgrades.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

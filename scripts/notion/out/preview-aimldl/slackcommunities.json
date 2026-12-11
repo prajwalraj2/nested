@@ -1,0 +1,110 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "e21af25c-f698-838a-8f02-81e9293f9af5",
+  "dbId": "324af25c-f698-8284-b917-81256198d2a4",
+  "pageId": "6e98336f-7606-4438-9b98-1cd0839c6e9e",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "14eaf25c-f698-8251-a265-0155edda9375",
+      "col_1": "Arize AI Community",
+      "col_2": "https://arize.com/community/",
+      "col_3": "A Slack for AI engineers to learn LLMOps, AI observability and LLM evaluation, plus paper readings and events. Best for evals, tracing and agent monitoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "addaf25c-f698-821e-9d4e-811d7a907d7f",
+      "col_1": "GC AI Friends",
+      "col_2": "https://gcaifriends.slack.com/signup#/domain-signup",
+      "col_3": "Community around using AI in legal and general counsel work, likely tied to the GC AI product.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f9af25c-f698-827a-87fc-016d8763e50d",
+      "col_1": "MLOps Community",
+      "col_2": "https://home.mlops.community/",
+      "col_3": "Slack community for machine learning engineers, MLOps practitioners, and teams building and deploying production AI systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f35af25c-f698-8214-a340-01b1b1eafce9",
+      "col_1": "AI Builders",
+      "col_2": "https://www.scoutos.com/blog/introducing-ai-builder-slack-community",
+      "col_3": "Slack community from Scout OS for people building AI applications and agents, to share projects and ask questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bffaf25c-f698-832d-bd73-81e98fd167e1",
+      "col_1": "Locally Optimistic",
+      "col_2": "https://locallyoptimistic.slack.com/",
+      "col_3": "Community for data and analytics professionals, such as analytics leaders and data scientists, to share practices, ask questions, and discuss careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-83d9-9bb1-0165df483adf",
+      "col_1": "The AI Collective",
+      "col_2": "https://the-aicollective.slack.com/join/shared_invite/zt-4dsl7uruo-ZwwTJutvhJriGwrFz3uLdQ#/shared-invite/email",
+      "col_3": "Community of AI practitioners, founders, and researchers that connects members through discussion and local events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

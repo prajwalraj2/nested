@@ -1,0 +1,208 @@
+{
+  "slug": "travelva",
+  "notionId": "153af25c-f698-82c5-b4ce-81cc579f2cb9",
+  "dbId": "8d9af25c-f698-8284-8f9b-0186c4eea68a",
+  "pageId": "bad61522-93d4-4423-b2a9-47c9b41fd95d",
+  "pageTitle": "Travel planning and concierge VA tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "966af25c-f698-8297-a42c-81766772f2f6",
+      "col_1": "XE Currency",
+      "col_2": "https://www.xe.com/currencyconverter/",
+      "col_3": "Converts currencies for itinerary budgeting and comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81daf25c-f698-835a-ae10-816f044e7839",
+      "col_1": "TravelPerk",
+      "col_2": "https://www.travelperk.com/",
+      "col_3": "Business travel booking and coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc1af25c-f698-83c0-9d16-81d6066f7e42",
+      "col_1": "Navan",
+      "col_2": "https://navan.com/",
+      "col_3": "Business travel booking and travel management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1faf25c-f698-835a-8c45-81ab2e4f77fd",
+      "col_1": "Uber",
+      "col_2": "https://www.uber.com/",
+      "col_3": "Ride booking in supported cities and countries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58daf25c-f698-825b-8bbd-8108ddb86f93",
+      "col_1": "Google Maps",
+      "col_2": "https://maps.google.com/",
+      "col_3": "Helps plan routes, check locations, and organize points of interest.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c93af25c-f698-82e8-968c-01d320c40750",
+      "col_1": "Rome2Rio",
+      "col_2": "https://www.rome2rio.com/",
+      "col_3": "Compares transport routes between destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d31af25c-f698-8360-8c69-0155de623b2d",
+      "col_1": "Roadtrippers",
+      "col_2": "https://roadtrippers.com/",
+      "col_3": "Plans road trips and points of interest, especially for supported regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-82ff-a9d8-81f633d6d219",
+      "col_1": "Wanderlog",
+      "col_2": "https://wanderlog.com/",
+      "col_3": "Plans multi-stop trips with maps, reservations, and shared itineraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-827c-b417-01b31d940444",
+      "col_1": "TripIt",
+      "col_2": "https://www.tripit.com/",
+      "col_3": "Organizes travel confirmation details into itineraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fcaf25c-f698-824a-8f44-81f8c3841a6b",
+      "col_1": "Trip.com",
+      "col_2": "https://www.trip.com/",
+      "col_3": "Travel booking platform for flights, hotels, and other services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9baf25c-f698-836b-aff4-015cf2eb2230",
+      "col_1": "Expedia",
+      "col_2": "https://www.expedia.com/",
+      "col_3": "Travel search and booking for flights, stays, and packages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e0af25c-f698-83c0-8727-8146dd68e4e5",
+      "col_1": "Airbnb",
+      "col_2": "https://www.airbnb.com/",
+      "col_3": "Finds vacation rentals and eligible experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "526af25c-f698-83a3-b90a-813adc105f45",
+      "col_1": "Agoda",
+      "col_2": "https://www.agoda.com/",
+      "col_3": "Accommodation and travel booking platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8eaf25c-f698-835c-8f1a-8156ef85f1f7",
+      "col_1": "Booking.com",
+      "col_2": "https://www.booking.com/",
+      "col_3": "Searches accommodation and other travel services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45baf25c-f698-825a-a7e3-8152a0c97a85",
+      "col_1": "IRCTC",
+      "col_2": "https://www.irctc.co.in/",
+      "col_3": "Official Indian Railways online ticketing platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-8398-9268-81e91b8d9cb7",
+      "col_1": "ixigo",
+      "col_2": "https://www.ixigo.com/",
+      "col_3": "Indian travel platform for trains, flights, buses, and related information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29caf25c-f698-82f9-b405-81fee74845f2",
+      "col_1": "Cleartrip",
+      "col_2": "https://www.cleartrip.com/",
+      "col_3": "Travel search and booking platform with India relevance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "508af25c-f698-8254-8009-81c7f70f3699",
+      "col_1": "MakeMyTrip",
+      "col_2": "https://www.makemytrip.com/",
+      "col_3": "India-focused travel booking for flights, hotels, and other travel services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5aaf25c-f698-821a-a9e3-81db32520537",
+      "col_1": "Skyscanner",
+      "col_2": "https://www.skyscanner.co.in/",
+      "col_3": "Searches and compares flights, hotels, and car rentals, with India-facing access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c91af25c-f698-823c-b6e3-81ea7c352871",
+      "col_1": "Google Flights",
+      "col_2": "https://www.google.com/travel/flights",
+      "col_3": "Compares flight options, dates, and fares.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

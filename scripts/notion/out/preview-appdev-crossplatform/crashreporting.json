@@ -1,0 +1,173 @@
+{
+  "slug": "crashreporting",
+  "notionId": "702af25c-f698-83b8-a5d7-814242fb89b6",
+  "dbId": "414af25c-f698-8287-a81f-0150544b2911",
+  "pageId": "4e4dbe77-f2d2-4265-96c1-5837212fa684",
+  "pageTitle": "Crash Reporting & Error Monitoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3e9af25c-f698-821b-9c76-81741d907cec",
+      "col_1": "App Center",
+      "col_2": "https://learn.microsoft.com/en-us/appcenter/",
+      "col_3": "Historical Microsoft service for mobile app development and diagnostics; App Center was retired on March 31, 2025, so it is not recommended for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c1af25c-f698-8253-aae4-81b7ac43ba2a",
+      "col_1": "New Relic Mobile Monitoring",
+      "col_2": "https://newrelic.com/platform/mobile-monitoring",
+      "col_3": "Monitors mobile application health and helps investigate crashes, errors, and related telemetry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dffaf25c-f698-83ca-995b-01be25cd819e",
+      "col_1": "Datadog Error Tracking",
+      "col_2": "https://www.datadoghq.com/product/error-tracking/",
+      "col_3": "Groups and investigates application errors within a broader monitoring and observability platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-83d6-9d4c-018bd7a03439",
+      "col_1": "Airbrake",
+      "col_2": "https://airbrake.io/",
+      "col_3": "Error and exception monitoring with stack traces, grouping, and alerts for application failures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fdaf25c-f698-8288-8106-0106e6588271",
+      "col_1": "Rollbar",
+      "col_2": "https://rollbar.com/",
+      "col_3": "Real-time error tracking for application exceptions across supported languages and frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a6af25c-f698-8326-bd98-0160cab63bcc",
+      "col_1": "Embrace",
+      "col_2": "https://embrace.io/",
+      "col_3": "Mobile observability platform for investigating crashes, app hangs, and issues affecting user sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14faf25c-f698-8349-aea3-814bdee67859",
+      "col_1": "Apple MetricKit",
+      "col_2": "https://developer.apple.com/documentation/metrickit",
+      "col_3": "Provides diagnostic and performance reports from iOS and other Apple-platform apps, including certain crash and hang diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4caf25c-f698-826f-b635-81178fe9b285",
+      "col_1": "Instabug",
+      "col_2": "https://www.instabug.com/",
+      "col_3": "Mobile-focused bug reporting and monitoring with crash diagnostics, error reports, and user feedback attachments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "788af25c-f698-835c-a0c2-01163f19e74d",
+      "col_1": "Android Application Exit Info",
+      "col_2": "https://developer.android.com/reference/android/app/ApplicationExitInfo",
+      "col_3": "Android API for inspecting information about why a process exited, including certain crashes, ANRs, and system terminations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab8af25c-f698-823c-8cb7-81f1aa632613",
+      "col_1": "Bugsnag",
+      "col_2": "https://www.bugsnag.com/",
+      "col_3": "Error monitoring and crash reporting for mobile, web, and backend applications, with release and stability tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f72af25c-f698-8335-a4b6-010f0dd707a7",
+      "col_1": "Bugsink",
+      "col_2": "https://www.bugsink.com/",
+      "col_3": "Self-hostable error tracking designed around Sentry SDK compatibility and issue grouping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-83a3-bed6-812f31477eca",
+      "col_1": "Sentry",
+      "col_2": "https://sentry.io/",
+      "col_3": "Captures exceptions, unhandled errors, stack traces, and diagnostic context across web, mobile, and backend applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5eaf25c-f698-839a-a5f5-810223d46f12",
+      "col_1": "GlitchTip",
+      "col_2": "https://glitchtip.com/",
+      "col_3": "Open-source error tracking with Sentry-compatible integrations for teams seeking a self-hostable alternative.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "049af25c-f698-8345-8968-01e64f2e97ff",
+      "col_1": "Firebase Crashlytics",
+      "col_2": "https://firebase.google.com/docs/crashlytics",
+      "col_3": "Crash reporting for Android, iOS, Flutter, and supported cross-platform integrations, with stack traces and crash trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb3af25c-f698-8318-9eec-81c1ae78df62",
+      "col_1": "Backtrace",
+      "col_2": "https://backtrace.io/",
+      "col_3": "Error and crash diagnostics for applications that need detailed analysis of complex failures, including native crashes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

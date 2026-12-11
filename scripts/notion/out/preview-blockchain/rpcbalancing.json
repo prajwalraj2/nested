@@ -1,0 +1,103 @@
+{
+  "slug": "rpcbalancing",
+  "notionId": "fcbaf25c-f698-8241-8ef5-810f79e82758",
+  "dbId": "d41af25c-f698-8378-802c-01c0b5a8be83",
+  "pageId": "1cff1a1b-e55c-4426-887c-5dc03b8176f7",
+  "pageTitle": "RPC Load Balancing & Resilience",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "974af25c-f698-8284-bdce-81bf84085c38",
+      "col_1": "eRPC",
+      "col_2": "https://github.com/erpc/erpc",
+      "col_3": "An open-source RPC proxy designed for routing, caching, and failover across blockchain RPC providers. It is a useful additional option for teams building resilient RPC infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "300af25c-f698-839e-9354-8183377145ff",
+      "col_1": "viem Fallback Transport",
+      "col_2": "https://viem.sh/docs/clients/transports/fallback",
+      "col_3": "Lets JavaScript and TypeScript applications configure multiple RPC endpoints and automatically try another when a request fails. It can rank endpoints by latency and stability, making it a practical option for EVM applications.\n\nviem",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53caf25c-f698-83eb-bad1-8128ffe40adb",
+      "col_1": "dRPC",
+      "col_2": "https://drpc.org/",
+      "col_3": "Routes RPC requests across a distributed network of blockchain node providers. Its load-balancing system considers factors such as latency, reliability, and method support, helping reduce dependence on a single provider.\n\ndRPC\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6eaf25c-f698-8395-af71-01c97b61057f",
+      "col_1": "NodeCore",
+      "col_2": "https://ethereum.org/developers/tools/",
+      "col_3": "Self-hosted RPC load balancer listed in the Ethereum developer tools directory. Designed to route requests across multiple blockchain API providers based on latency, errors, and availability. Check the linked project details before adopting it.\n\n⁦ethereum.org⁩",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "547af25c-f698-82c1-89f7-81e01bf60318",
+      "col_1": "Dshackle",
+      "col_2": "https://github.com/drpcorg/dshackle",
+      "col_3": "Open-source load balancer for Ethereum and Bitcoin APIs. Routes requests across multiple upstream nodes, monitors node health, and supports retries and automatic failover. Useful for teams managing their own node infrastructure.\n\nGitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,126 @@
+{
+  "slug": "lifecycle",
+  "notionId": "7f8af25c-f698-82ca-87b7-017357d0339b",
+  "dbId": "d77af25c-f698-820a-866c-01021b313064",
+  "pageId": "65dc3b17-2b4b-4f25-9af3-de57d67dac89",
+  "pageTitle": "Lifecycle & ViewModel Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7a2af25c-f698-83e8-b81e-81e24bd4178c",
+      "col_1": "AndroidX Lifecycle",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/lifecycle",
+      "col_3": "Official lifecycle library family providing lifecycle-aware components, ViewModel support, lifecycle scopes, and saved-state integration. The core choice for managing Android component lifecycles. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b8af25c-f698-8361-ab51-81b3cabc696a",
+      "col_1": "SavedStateHandle",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-savedstate",
+      "col_3": "Stores small pieces of UI state that can be restored after system-initiated process death, such as a search query, selected filter, or item ID. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1eaf25c-f698-8389-8e19-81f1c9c128db",
+      "col_1": "LiveData",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/livedata",
+      "col_3": "Lifecycle-aware observable data holder that delivers updates to active observers. Useful in existing View-based Android projects, although StateFlow is often preferred for new Kotlin-first code. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77eaf25c-f698-82c0-85ca-012639e836f8",
+      "col_1": "Lifecycle ViewModel Compose",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/lifecycle",
+      "col_3": "Connects ViewModel APIs with Jetpack Compose, including retrieving ViewModels in Compose and integrating saved-state support. Useful for screen-level state in Compose applications. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2baaf25c-f698-836d-a48c-81ea1d319042",
+      "col_1": "AndroidX Saved State",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/saving-states",
+      "col_3": "Saved-state APIs for preserving lightweight UI information across recreation. Complements ViewModel, which preserves in-memory state during configuration changes but does not survive process death by itself. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1dbaf25c-f698-8382-974c-018a6564387a",
+      "col_1": "Lifecycle Runtime Compose",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/lifecycle",
+      "col_3": "Lifecycle integration for Compose, including APIs such as LifecycleStartEffect and LifecycleResumeEffect for work associated with lifecycle events. Consult the Lifecycle release documentation for available APIs. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5faf25c-f698-834e-948d-8110b22465bc",
+      "col_1": "AndroidX ViewModel",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/viewmodel",
+      "col_3": "Holds screen-related data across configuration changes, such as device rotation or window resizing. Helps separate UI controllers from screen-level logic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcfaf25c-f698-8260-85d5-01f0b9c3ed99",
+      "col_1": "Lifecycle-aware Flow Collection",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/coroutines",
+      "col_3": "Official guidance for collecting Kotlin Flow in lifecycle-aware ways, including repeatOnLifecycle. Helps stop UI-related collection when the screen is not in the appropriate lifecycle state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38daf25c-f698-8278-8b96-811ab625e5a1",
+      "col_1": "Lifecycle Runtime KTX",
+      "col_2": "https://developer.android.com/kotlin/ktx",
+      "col_3": "Kotlin extensions for lifecycle-aware coroutine scopes and lifecycle integration. Useful for tying work to an Activity, Fragment, or other lifecycle owner. Android Developers+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

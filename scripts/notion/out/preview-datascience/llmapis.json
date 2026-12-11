@@ -1,0 +1,166 @@
+{
+  "slug": "llmapis",
+  "notionId": "e67af25c-f698-8215-b88f-01bc1ff8d00f",
+  "dbId": "c43af25c-f698-8381-8044-81e885b813e9",
+  "pageId": "77b97f16-a8c4-4a0d-a46b-1af38d9cce63",
+  "pageTitle": "LLM APIs & Providers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c88af25c-f698-83c1-ab7e-01794bc2a819",
+      "col_1": "Cerebras Inference",
+      "col_2": "https://www.cerebras.ai/inference",
+      "col_3": "High-throughput inference APIs for supported language models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e69af25c-f698-83fc-907f-014d55bce713",
+      "col_1": "GroqCloud",
+      "col_2": "https://console.groq.com/",
+      "col_3": "API access to supported models using high-speed inference infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f0af25c-f698-822a-b104-01e631cab60f",
+      "col_1": "Mistral AI",
+      "col_2": "https://mistral.ai/",
+      "col_3": "Language models and APIs for text generation, reasoning, and enterprise applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51aaf25c-f698-822b-b597-812d3908d81b",
+      "col_1": "Cohere",
+      "col_2": "https://cohere.com/",
+      "col_3": "Models and APIs for enterprise language applications, retrieval, and reranking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22caf25c-f698-83bd-a32c-810deabfc5ce",
+      "col_1": "NVIDIA NIM",
+      "col_2": "https://www.nvidia.com/en-us/ai/",
+      "col_3": "Deploy and serve optimized AI models through NVIDIA's inference microservices ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "565af25c-f698-821a-bd27-01f6b413d685",
+      "col_1": "Amazon Bedrock",
+      "col_2": "https://aws.amazon.com/bedrock/",
+      "col_3": "Managed access to foundation models from multiple providers through AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3daf25c-f698-83fd-b0d4-01ab22800a9d",
+      "col_1": "Azure AI Foundry",
+      "col_2": "https://ai.azure.com/",
+      "col_3": "Discover, evaluate, customize, and deploy models through Microsoft's AI platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31baf25c-f698-820a-a63d-81524ff3e3f7",
+      "col_1": "DeepSeek",
+      "col_2": "https://www.deepseek.com/",
+      "col_3": "Models and API services for reasoning, coding, and general-purpose language tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d72af25c-f698-8279-aab6-812af383630b",
+      "col_1": "Google Vertex AI",
+      "col_2": "https://cloud.google.com/vertex-ai",
+      "col_3": "Enterprise platform for accessing, building with, and deploying generative AI models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5baf25c-f698-83a0-8c5a-81354d27f9e9",
+      "col_1": "Fireworks AI",
+      "col_2": "https://fireworks.ai/",
+      "col_3": "Model inference, fine-tuning, and deployment infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef3af25c-f698-82c2-b87c-0113cba295b2",
+      "col_1": "Google AI Studio",
+      "col_2": "https://aistudio.google.com/",
+      "col_3": "Experiment with Gemini models and obtain API access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "009af25c-f698-8288-be74-01f36074f76e",
+      "col_1": "Together AI",
+      "col_2": "https://www.together.ai/",
+      "col_3": "APIs and infrastructure for open-source and other foundation models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed1af25c-f698-82a8-8259-816d6abd98bd",
+      "col_1": "Anthropic API",
+      "col_2": "https://www.anthropic.com/api",
+      "col_3": "Access Claude models for reasoning, coding, long-context tasks, and agentic applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dacaf25c-f698-82f4-b10e-81cbc4c4bdb6",
+      "col_1": "OpenAI API",
+      "col_2": "https://platform.openai.com/",
+      "col_3": "APIs for language models, structured outputs, tool calling, image generation, and other AI capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

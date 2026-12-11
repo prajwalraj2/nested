@@ -1,0 +1,180 @@
+{
+  "slug": "events",
+  "notionId": "afaaf25c-f698-82cc-b1eb-0191448da1d5",
+  "dbId": "d63af25c-f698-82e9-ae61-81813475d75e",
+  "pageId": "4d9c79d0-f140-4b3f-89df-cf8200879c81",
+  "pageTitle": "Events | Meetups | Conferences |Summits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "99caf25c-f698-8317-878f-81eafef045b6",
+      "col_1": "GISEC Global",
+      "col_2": "https://www.gisec.ae/",
+      "col_3": "Major Middle East cybersecurity event covering cyber defense, government security, enterprise security, emerging technologies, and threat intelligence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-8341-b450-81be8debe375",
+      "col_1": "GovWare",
+      "col_2": "https://www.govware.sg/",
+      "col_3": "Major Asia-Pacific cybersecurity conference and exhibition connecting government, security professionals, researchers, and industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a45af25c-f698-83be-8d79-011e658322cf",
+      "col_1": "Infosecurity Europe",
+      "col_2": "https://www.infosecurityeurope.com/",
+      "col_3": "Major European information-security event covering cybersecurity technology, practitioners, business security, and emerging threats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c35af25c-f698-82b0-9300-01bc273c9acb",
+      "col_1": "Cybersecurity Summit",
+      "col_2": "https://cybersecuritysummit.com/",
+      "col_3": "Security leadership events connecting cybersecurity professionals around threats, enterprise security, technology, and risk.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9faf25c-f698-8328-8560-817209850135",
+      "col_1": "44CON",
+      "col_2": "https://44con.com/",
+      "col_3": "UK cybersecurity conference focused on technical research, security practitioners, hacking, and information security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "002af25c-f698-8367-a3c1-01d0e5c0eb68",
+      "col_1": "Gartner Security & Risk Management Summit",
+      "col_2": "https://www.gartner.com/en/conferences/na/security-risk-management-us",
+      "col_3": "Enterprise cybersecurity leadership event focused on security strategy, risk management, governance, resilience, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27baf25c-f698-825d-bb74-8170d53d1db4",
+      "col_1": "Black Hat MEA",
+      "col_2": "https://blackhatmea.com/",
+      "col_3": "Middle East cybersecurity conference combining technical security content, trainings, research, and enterprise security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "629af25c-f698-82ae-88a8-81ed32fa6306",
+      "col_1": "FIRST Annual Conference",
+      "col_2": "https://www.first.org/conference/",
+      "col_3": "International gathering for incident-response and security teams covering vulnerabilities, incident response, threat intelligence, and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c44af25c-f698-82fb-b22d-81e61677ec8a",
+      "col_1": "ISC2 Events",
+      "col_2": "https://www.isc2.org/events",
+      "col_3": "Cybersecurity professional events covering security leadership, workforce development, certifications, risk, and information security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b94af25c-f698-83ee-9db6-815b5995b4a0",
+      "col_1": "SANS Summits & Events",
+      "col_2": "https://www.sans.org/events/",
+      "col_3": "Professional cybersecurity events covering incident response, threat hunting, cloud security, AppSec, penetration testing, and security management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b99af25c-f698-823c-9893-01ec517d535d",
+      "col_1": "c0c0n",
+      "col_2": "https://c0c0n.org/",
+      "col_3": "Long-running Indian cybersecurity and hacking conference organized with the Kerala Police ecosystem, featuring technical tracks, training, CTFs, villages, and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ceaf25c-f698-83db-8f40-0102e0630d77",
+      "col_1": "DEF CON",
+      "col_2": "https://defcon.org/",
+      "col_3": "One of the world's largest hacker conferences, featuring villages, talks, workshops, contests, hardware hacking, reverse engineering, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21eaf25c-f698-82d5-b940-818eb516257b",
+      "col_1": "OWASP Global Events",
+      "col_2": "https://owasp.org/events/",
+      "col_3": "Global calendar of application-security conferences, chapter events, workshops, and meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a70af25c-f698-823a-a7d0-013af6e9a733",
+      "col_1": "Black Hat",
+      "col_2": "https://www.blackhat.com/",
+      "col_3": "Major technical security conference featuring research briefings, trainings, vulnerability research, offensive security, and emerging security technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bfaf25c-f698-82f2-bfe5-8148a11a5f31",
+      "col_1": "Cyber Security & Cloud Expo",
+      "col_2": "https://www.cybersecuritycloudexpo.com/",
+      "col_3": "Conference and exhibition covering cybersecurity, cloud security, DevSecOps, threat detection, and enterprise technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85aaf25c-f698-826d-9a4f-015dda50e6d0",
+      "col_1": "RSA Conference",
+      "col_2": "https://www.rsaconference.com/",
+      "col_3": "Major global cybersecurity conference covering security leadership, enterprise security, emerging threats, risk, governance, and technology.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

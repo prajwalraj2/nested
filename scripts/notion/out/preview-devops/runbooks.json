@@ -1,0 +1,103 @@
+{
+  "slug": "runbooks",
+  "notionId": "eafaf25c-f698-83cc-984c-01f527d72d04",
+  "dbId": "5a4af25c-f698-8201-91f8-01b7bec99e95",
+  "pageId": "e475513f-8050-4d56-840f-e245c005d4da",
+  "pageTitle": "Runbook Tools / Automation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "164af25c-f698-8348-af15-010f7a39cb66",
+      "col_1": "StackStorm",
+      "col_2": "https://stackstorm.com/",
+      "col_3": "Event-driven automation platform for triggering operational runbooks and remediation actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39caf25c-f698-8297-a2a8-81d761ba8655",
+      "col_1": "PagerDuty Runbook Automation",
+      "col_2": "https://www.pagerduty.com/platform/automation/runbook/",
+      "col_3": "Automates operational runbooks and remediation actions in response to incidents and events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "967af25c-f698-8394-a6a9-012350230788",
+      "col_1": "Rundeck",
+      "col_2": "https://www.rundeck.com/",
+      "col_3": "Automates repeatable operational procedures and provides controlled execution of infrastructure tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3efaf25c-f698-82c7-ab94-01079943e01b",
+      "col_1": "Komodor",
+      "col_2": "https://komodor.com/",
+      "col_3": "Kubernetes operations platform with automated troubleshooting and remediation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34caf25c-f698-8372-9f75-8125d3441aec",
+      "col_1": "Ansible Automation Platform",
+      "col_2": "https://www.redhat.com/en/technologies/management/ansible",
+      "col_3": "Automates repeatable infrastructure, configuration, and operational procedures.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

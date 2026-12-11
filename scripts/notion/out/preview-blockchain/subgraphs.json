@@ -1,0 +1,96 @@
+{
+  "slug": "subgraphs",
+  "notionId": "f1faf25c-f698-83c4-a5a9-8101ea5235f5",
+  "dbId": "13aaf25c-f698-838c-9825-01a47b366a96",
+  "pageId": "aba7c174-da1d-46f9-bce9-458f4c3e6a9a",
+  "pageTitle": "Subgraph & Indexing Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "92baf25c-f698-828b-be70-818f044eea93",
+      "col_1": "Goldsky Subgraphs",
+      "col_2": "https://docs.goldsky.com/",
+      "col_3": "Managed indexing service for building and querying GraphQL APIs from blockchain data. Supports The Graph-compatible subgraphs without requiring developers to operate their own indexing infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bbaf25c-f698-8203-a326-81f9e5ce4b15",
+      "col_1": "Ponder",
+      "col_2": "https://ponder.sh/",
+      "col_3": "Open-source TypeScript framework for indexing EVM blockchain data into PostgreSQL and building APIs for custom blockchain applications and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1faf25c-f698-830c-b8f9-816de663bf20",
+      "col_1": "The Graph - Subgraphs",
+      "col_2": "https://thegraph.com/docs/en/subgraphs/quick-start/",
+      "col_3": "Indexing framework for building custom GraphQL APIs from smart-contract events and on-chain data. Useful for querying token transfers, NFT ownership, DeFi activity, and governance events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e2af25c-f698-8202-a90f-01330d21def5",
+      "col_1": "The Graph - Substreams",
+      "col_2": "https://thegraph.com/docs/en/substreams/overview/",
+      "col_3": "High-throughput blockchain data processing framework that uses parallel execution to process historical data and stream transformed data into databases and other destinations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

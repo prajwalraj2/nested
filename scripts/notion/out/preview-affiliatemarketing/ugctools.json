@@ -1,0 +1,132 @@
+{
+  "slug": "ugctools",
+  "notionId": "0b9af25c-f698-82e4-beb2-01e7cd118843",
+  "dbId": "7edaf25c-f698-8264-bb38-01e442bcfc45",
+  "pageId": "80ddb735-7d80-40d8-808d-11351e500e8d",
+  "pageTitle": "User-Generated Content",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Main Use",
+      "notionName": "Main Use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-800f-ba1f-f35e32245345",
+      "col_1": "Aspire",
+      "col_2": "https://www.aspire.io/",
+      "col_3": "Influencer and creator marketing platform for finding creators, running campaigns, sending product seeding, and managing partnerships.",
+      "col_4": "Creator/UGC campaigns",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc1af25c-f698-820e-a353-816d220af162",
+      "col_1": "Insense",
+      "col_2": "https://insense.pro/",
+      "col_3": "Creator marketing platform that connects brands with micro-creators for UGC content, influencer campaigns, and ad usage rights.",
+      "col_4": "UGC + creators",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50aaf25c-f698-82be-a4a8-81471c4e7ec2",
+      "col_1": "Cohley",
+      "col_2": "https://www.cohley.com/",
+      "col_3": "Platform for sourcing creator-made photos, videos, and reviews, with tools for managing creators and content rights.",
+      "col_4": "Creator content",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "827af25c-f698-83cb-8a0d-01b48c9451cb",
+      "col_1": "Trend",
+      "col_2": "https://www.trend.io/",
+      "col_3": "Platform for commissioning UGC videos and photos from creators for brand marketing and ads.",
+      "col_4": "UGC creators",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30faf25c-f698-8354-ad3a-016f7beed355",
+      "col_1": "JoinBrands",
+      "col_2": "https://joinbrands.com/",
+      "col_3": "Marketplace for hiring UGC creators to produce video content and ad creatives for brands.",
+      "col_4": "UGC marketplace",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "faaaf25c-f698-83ba-8ef3-01fef841fe42",
+      "col_1": "Billo",
+      "col_2": "https://billo.app/",
+      "col_3": "Marketplace where brands order short-form UGC videos from vetted creators, mainly for social and paid ads.",
+      "col_4": "UGC creators",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

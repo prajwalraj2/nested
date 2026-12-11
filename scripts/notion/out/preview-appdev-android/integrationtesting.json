@@ -1,0 +1,119 @@
+{
+  "slug": "integrationtesting",
+  "notionId": "a39af25c-f698-8331-a489-818b10c086b5",
+  "dbId": "ffdaf25c-f698-828a-a4a1-01db9394bc55",
+  "pageId": "19fa1fdb-5d15-451b-a3ca-f98e0f0f0303",
+  "pageTitle": "API & Integration Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "baaaf25c-f698-8298-beb5-011815abedb9",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Browser-based API development and testing tool for sending requests, inspecting responses, and working with REST, GraphQL, and other supported protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1aeaf25c-f698-82db-9c96-8107dc6016af",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Interactive interface for exploring OpenAPI-described endpoints and sending test requests. Helpful when validating backend endpoints consumed by an Android app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbeaf25c-f698-833d-97de-0136ff88d724",
+      "col_1": "Schemathesis",
+      "col_2": "https://schemathesis.readthedocs.io/",
+      "col_3": "Automatically generates API test cases from OpenAPI or GraphQL schemas to discover unexpected inputs, response errors, and specification violations. Particularly useful when Android apps depend on a documented backend API. Schemathesis+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "329af25c-f698-82fb-811d-01b85954d858",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for REST, GraphQL, WebSockets, and other protocols, with request collections, test suites, and CLI-based automation. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-8369-a4b5-8139de54f9bc",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Git-friendly API client that stores collections as files in a local repository, making API requests and tests easier to version alongside project code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efaaf25c-f698-82a9-ae5c-01a7ad6f7798",
+      "col_1": "REST Assured",
+      "col_2": "https://rest-assured.io/",
+      "col_3": "Java DSL for testing REST APIs in automated test suites. Best suited to JVM-based backend or integration tests rather than directly testing Android UI behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "992af25c-f698-8358-87a4-8163e9c24e5e",
+      "col_1": "Pact",
+      "col_2": "https://docs.pact.io/",
+      "col_3": "Consumer-driven contract testing framework that verifies whether an API client and backend service agree on request and response expectations. Useful for preventing breaking backend changes. Pact Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97eaf25c-f698-83a1-9c98-81a5ab7734c3",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "API testing platform for creating request collections, checking response status and payloads, managing authentication, and automating test runs in CI pipelines. Postman Docs+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

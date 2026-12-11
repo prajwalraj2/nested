@@ -1,0 +1,110 @@
+{
+  "slug": "uikits",
+  "notionId": "421af25c-f698-80c6-a3cc-c88ea4fba0ec",
+  "dbId": "80eaf25c-f698-83e5-a1e6-81f8d064ccd0",
+  "pageId": "0eda52e3-81de-4ae4-998f-820443043d8f",
+  "pageTitle": "UI Kits, Templates & Starter Assets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c9faf25c-f698-8258-ad3b-016cb9e1fe73",
+      "col_1": "Fab",
+      "col_2": "https://www.fab.com/",
+      "col_3": "Unreal Engine project starters and UI assets",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd4af25c-f698-8265-bfe5-81d34fd26a3a",
+      "col_1": "Godot Asset Store — Templates",
+      "col_2": "https://store.godotengine.org/search/?query=template",
+      "col_3": "Godot templates and ready-made UI foundations",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-8273-a727-81137b0a7ad9",
+      "col_1": "Unity Asset Store — Templates",
+      "col_2": "https://assetstore.unity.com/templates",
+      "col_3": "Unity game starters and complete frameworks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f64af25c-f698-8331-8179-01ae81128d60",
+      "col_1": "Kenney",
+      "col_2": "https://kenney.nl/assets",
+      "col_3": "Free starter assets and prototyping kits",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2cdaf25c-f698-82fc-928a-818e7fe24355",
+      "col_1": "Godot Asset Library — Templates",
+      "col_2": "https://godotengine.org/asset-library/asset?category=8",
+      "col_3": "Community-created starter projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98baf25c-f698-836e-9051-816d43bd8444",
+      "col_1": "itch.io — Game Assets",
+      "col_2": "https://itch.io/game-assets",
+      "col_3": "Independent UI kits and starter graphics",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

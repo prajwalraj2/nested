@@ -1,0 +1,131 @@
+{
+  "slug": "prototyping2d",
+  "notionId": "5f2af25c-f698-83b6-97ae-81dbd5b830cd",
+  "dbId": "224af25c-f698-822b-9a6c-817926b1184d",
+  "pageId": "305e9ab2-9950-41bc-9186-c606b5312935",
+  "pageTitle": "2D Game Prototyping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dd5af25c-f698-830c-868c-0120e1af870d",
+      "col_1": "Defold",
+      "col_2": "https://defold.com/",
+      "col_3": "Lightweight cross-platform 2D development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "876af25c-f698-832f-b26e-0116c6f669d7",
+      "col_1": "Construct 3",
+      "col_2": "https://www.construct.net/",
+      "col_3": "Browser-based visual event prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8339-92bb-01f35a9163e7",
+      "col_1": "GDevelop",
+      "col_2": "https://gdevelop.io/",
+      "col_3": "No-code 2D mechanics and rapid iteration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8caf25c-f698-83d2-b8a2-01e204e12fd4",
+      "col_1": "GameMaker",
+      "col_2": "https://gamemaker.io/",
+      "col_3": "Fast sprite-based action and platformer prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23caf25c-f698-838f-8c3c-8136a0df742c",
+      "col_1": "Phaser",
+      "col_2": "https://phaser.io/",
+      "col_3": "JavaScript-based browser game prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50caf25c-f698-82f6-92c7-81c444abc873",
+      "col_1": "Tiled",
+      "col_2": "https://www.mapeditor.org/",
+      "col_3": "Rapid tile-based level layout.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "954af25c-f698-820c-89c4-01f7677d8a3d",
+      "col_1": "LÖVE",
+      "col_2": "https://love2d.org/",
+      "col_3": "Code-first, lightweight 2D experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "478af25c-f698-83c6-8305-0121d4042ae2",
+      "col_1": "PICO-8",
+      "col_2": "https://www.lexaloffle.com/pico-8.php",
+      "col_3": "Small, constrained pixel-art experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95faf25c-f698-822d-890d-01b62b10d2f0",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Flexible, free 2D gameplay prototyping.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

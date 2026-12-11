@@ -1,0 +1,187 @@
+{
+  "slug": "subreddits",
+  "notionId": "911af25c-f698-8338-961e-01fbccd62a75",
+  "dbId": "9ffaf25c-f698-83c3-8675-012a44c4674c",
+  "pageId": "d728929f-582b-4933-8fa1-e0771ae03850",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cdcaf25c-f698-825c-a08c-015192c0cfb4",
+      "col_1": "r/Bitcoin",
+      "col_2": "https://www.reddit.com/r/Bitcoin/",
+      "col_3": "Large Bitcoin community with discussions that include protocol technology, development, infrastructure, and ecosystem changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "189af25c-f698-836c-a296-0191211458ab",
+      "col_1": "r/BitcoinDev",
+      "col_2": "https://www.reddit.com/r/BitcoinDev/",
+      "col_3": "Community for developers working with Bitcoin, Bitcoin Core, protocols, applications, and related development technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dfaf25c-f698-83f4-a047-01a4910cd0b3",
+      "col_1": "r/cryptodevs",
+      "col_2": "https://www.reddit.com/r/cryptodevs/",
+      "col_3": "Developer-oriented community for cryptocurrency and blockchain programming, development projects, and technical discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "224af25c-f698-82b6-bff8-819a39d685e8",
+      "col_1": "r/Arbitrum",
+      "col_2": "https://www.reddit.com/r/Arbitrum/",
+      "col_3": "Arbitrum ecosystem community covering Ethereum Layer 2 development, applications, infrastructure, and ecosystem projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "209af25c-f698-83b1-b496-813ab58f0e56",
+      "col_1": "r/web3",
+      "col_2": "https://www.reddit.com/r/web3/",
+      "col_3": "Community covering Web3 technologies, decentralized applications, blockchain infrastructure, and the broader Web3 ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d2af25c-f698-8266-b182-813171b0d2c1",
+      "col_1": "r/Chainlink",
+      "col_2": "https://www.reddit.com/r/Chainlink/",
+      "col_3": "Community around Chainlink oracle infrastructure, integrations, smart contracts, and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e6af25c-f698-8203-a149-01cb157d0e76",
+      "col_1": "r/Blockchain",
+      "col_2": "https://www.reddit.com/r/Blockchain/",
+      "col_3": "Broad blockchain community covering blockchain technology, development, applications, protocols, and industry developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93eaf25c-f698-8359-a9cc-81b52bc537c7",
+      "col_1": "r/defi",
+      "col_2": "https://www.reddit.com/r/defi/",
+      "col_3": "Discussion around decentralized finance, including protocols, smart contracts, DeFi applications, and technical developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "511af25c-f698-830d-bd98-0125bb6c7cf8",
+      "col_1": "r/cosmosnetwork",
+      "col_2": "https://www.reddit.com/r/cosmosnetwork/",
+      "col_3": "Cosmos ecosystem community covering Interchain development, Cosmos SDK, IBC, chains, applications, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50daf25c-f698-8330-8878-0123d10acd75",
+      "col_1": "r/nearprotocol",
+      "col_2": "https://www.reddit.com/r/nearprotocol/",
+      "col_3": "NEAR ecosystem community covering protocol development, applications, smart contracts, and Web3 development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98baf25c-f698-830d-90bc-81338b1940d2",
+      "col_1": "r/ethdevjobs",
+      "col_2": "https://www.reddit.com/r/ethdevjobs/",
+      "col_3": "Community focused on Ethereum developer jobs, hiring, and opportunities for blockchain engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d97af25c-f698-8296-874d-8197d0854931",
+      "col_1": "r/ethereum",
+      "col_2": "https://www.reddit.com/r/ethereum/",
+      "col_3": "Large Ethereum community covering protocol developments, ecosystem news, applications, and technical discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cfaf25c-f698-837b-888d-81f1a22093b0",
+      "col_1": "r/Polkadot",
+      "col_2": "https://www.reddit.com/r/Polkadot/",
+      "col_3": "Polkadot ecosystem community covering blockchain development, parachains, Substrate, ecosystem projects, and protocol developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a1af25c-f698-83f6-97ea-81c1215cffed",
+      "col_1": "r/solidity",
+      "col_2": "https://www.reddit.com/r/solidity/",
+      "col_3": "Community focused specifically on Solidity programming, smart contracts, development questions, and best practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c3af25c-f698-8229-9c3c-81e204fea6b0",
+      "col_1": "r/cardano",
+      "col_2": "https://www.reddit.com/r/cardano/",
+      "col_3": "Cardano community covering the protocol, ecosystem, applications, development, and technical research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12aaf25c-f698-8215-9db1-811d30d81033",
+      "col_1": "r/ethdev",
+      "col_2": "https://www.reddit.com/r/ethdev/",
+      "col_3": "Developer-focused community for Ethereum development, smart contracts, Solidity, dApps, tooling, and EVM development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-83b8-bb79-8174a6073e2f",
+      "col_1": "r/solana",
+      "col_2": "https://www.reddit.com/r/solana/",
+      "col_3": "Solana ecosystem community covering the blockchain, applications, development, ecosystem projects, and technical topics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

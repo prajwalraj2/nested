@@ -1,0 +1,131 @@
+{
+  "slug": "nndevelopment",
+  "notionId": "fd6af25c-f698-82a8-836b-815f65ef0041",
+  "dbId": "a9daf25c-f698-8375-939a-01a39b0b7a06",
+  "pageId": "e845ab25-0d73-4f88-9863-727b62d158b1",
+  "pageTitle": "Neural Network Development",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "559af25c-f698-8247-ba26-01967e18b9b7",
+      "col_1": "fastai",
+      "col_2": "https://www.fast.ai/",
+      "col_3": "High-level deep learning library designed to make model development more accessible.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8205-a650-81efbf8b4633",
+      "col_1": "Sonnet",
+      "col_2": "https://github.com/google-deepmind/sonnet",
+      "col_3": "Modular neural network library built on TensorFlow, developed by DeepMind.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c68af25c-f698-8332-a2ef-810e540bad6f",
+      "col_1": "DeepXDE",
+      "col_2": "https://deepxde.readthedocs.io/",
+      "col_3": "Library for physics-informed neural networks and scientific machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-8399-8b1a-817f2476d07a",
+      "col_1": "PyTorch Lightning",
+      "col_2": "https://lightning.ai/",
+      "col_3": "Organizes PyTorch training code into reusable, structured components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0daf25c-f698-8252-a06c-01901bad2974",
+      "col_1": "Equinox",
+      "col_2": "https://docs.kidger.site/equinox/",
+      "col_3": "Neural network and numerical computing library designed around JAX and Python transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb9af25c-f698-835c-abaf-81ab3b894ed1",
+      "col_1": "Catalyst",
+      "col_2": "https://catalyst-team.com/",
+      "col_3": "Framework for simplifying deep learning training workflows; check current maintenance before adopting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "644af25c-f698-83e8-85a8-01074a923dbb",
+      "col_1": "Haiku",
+      "col_2": "https://github.com/google-deepmind/dm-haiku",
+      "col_3": "JAX-based library for building composable neural network modules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b2af25c-f698-832d-8bca-01a8bd4c1d83",
+      "col_1": "PyTorch Ignite",
+      "col_2": "https://pytorch-ignite.ai/",
+      "col_3": "Helps structure training and evaluation loops for PyTorch models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3caf25c-f698-8392-9fe5-819ba4c4013a",
+      "col_1": "Neural Tangents",
+      "col_2": "https://neural-tangents.readthedocs.io/",
+      "col_3": "JAX library for research on neural network behavior, including infinite-width network theory.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "filetransfer",
+  "notionId": "8c7af25c-f698-825b-bd30-81a7947a2f4e",
+  "dbId": "69caf25c-f698-824a-8b37-81b2915c5c71",
+  "pageId": "771fbec7-9930-4330-8578-c0b19c601eef",
+  "pageTitle": "Digital image delivery and file-transfer tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "df4af25c-f698-8296-b686-0182f15d9a62",
+      "col_1": "SFTP / OpenSSH",
+      "col_2": "https://www.openssh.com/",
+      "col_3": "Secure file-transfer option for photographers or studios with a configured server and technical support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ceaaf25c-f698-8282-9322-011d60aaa866",
+      "col_1": "Hightail",
+      "col_2": "https://www.hightail.com/",
+      "col_3": "File sharing and creative collaboration for sending deliverables and collecting feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d8af25c-f698-828f-8114-018b7623d558",
+      "col_1": "Filemail",
+      "col_2": "https://www.filemail.com/",
+      "col_3": "Transfers large files and folders, with options designed for professional file exchange.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a44af25c-f698-82d0-a795-810d689c797d",
+      "col_1": "Smash",
+      "col_2": "https://fromsmash.com/",
+      "col_3": "File-transfer service for sending large project files through shareable links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "389af25c-f698-82c1-8638-812da5c19fa0",
+      "col_1": "SwissTransfer",
+      "col_2": "https://www.swisstransfer.com/",
+      "col_3": "Transfer service for sending large files without setting up a dedicated photo gallery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f71af25c-f698-82fb-8a3d-81e234254a64",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Shares folders and files with clients and teams, with collaboration and synchronization options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f29af25c-f698-8368-8b37-81059a075711",
+      "col_1": "Microsoft OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Cloud storage and link-based delivery for photo files and folders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-83ba-8817-0171e8812943",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Shares folders, image collections, and downloadable project files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cbaf25c-f698-832e-b535-816af69a3d7f",
+      "col_1": "Dropbox Transfer",
+      "col_2": "https://www.dropbox.com/transfer",
+      "col_3": "Packages files into a downloadable transfer for clients and collaborators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-82c9-8e74-01654d258d06",
+      "col_1": "MASV",
+      "col_2": "https://massive.io/",
+      "col_3": "Large-file transfer for media professionals handling high-volume image and video deliveries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-8371-a485-81111f5c8bbf",
+      "col_1": "WeTransfer",
+      "col_2": "https://wetransfer.com/",
+      "col_3": "Sends large files or folders through transfer links, subject to current plan limits.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

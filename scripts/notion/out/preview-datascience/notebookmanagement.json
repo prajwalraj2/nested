@@ -1,0 +1,159 @@
+{
+  "slug": "notebookmanagement",
+  "notionId": "ea6af25c-f698-824d-bd7d-8179da4ccc94",
+  "dbId": "ad9af25c-f698-8300-a515-0176825fecf6",
+  "pageId": "6345eeb3-ac99-4f82-b88f-cc88e4731e38",
+  "pageTitle": "Notebook Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3ebaf25c-f698-8335-b846-81bca9649ede",
+      "col_1": "Jupyter FS",
+      "col_2": "https://github.com/jpmorganchase/jupyter-fs",
+      "col_3": "Provides filesystem abstraction and remote filesystem access within Jupyter environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00aaf25c-f698-82ad-8dfd-01ae008cc1f6",
+      "col_1": "Jupyter Server Contents API",
+      "col_2": "https://jupyter-server.readthedocs.io/",
+      "col_3": "Server-side infrastructure for accessing and managing notebook files and other contents through Jupyter services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b6af25c-f698-835c-a2ba-01fad5d6bcc1",
+      "col_1": "Jupyter Cache",
+      "col_2": "https://jupyter-cache.readthedocs.io/",
+      "col_3": "Provides caching mechanisms for executed notebook content, useful for documentation and reproducible computational publishing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1caf25c-f698-83a1-8464-01d74985642a",
+      "col_1": "Jupyter Book",
+      "col_2": "https://jupyterbook.org/",
+      "col_3": "Builds books and documentation from notebooks and Markdown files, turning notebook collections into structured publications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b0af25c-f698-8343-a072-0106c1be9f69",
+      "col_1": "Jupyter Scheduler",
+      "col_2": "https://jupyter-scheduler.readthedocs.io/",
+      "col_3": "Creates one-off or recurring notebook jobs and provides a JupyterLab interface for managing executions and outputs. (Jupyter Blog)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5baf25c-f698-8279-8343-81db9fe243e0",
+      "col_1": "Papermill",
+      "col_2": "https://papermill.readthedocs.io/",
+      "col_3": "Parameterizes and executes notebooks programmatically, making notebooks reusable as configurable data-processing or analysis jobs. (Papermill)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb2af25c-f698-838b-965d-813fcc81886d",
+      "col_1": "Jupytext",
+      "col_2": "https://jupytext.readthedocs.io/",
+      "col_3": "Converts and synchronizes .ipynb notebooks with text formats such as Python, Markdown, R Markdown, and Quarto. It is particularly useful for putting notebooks under Git-friendly text-based version control. (Jupytext)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a4af25c-f698-82bb-b842-81a1fa39fd20",
+      "col_1": "Jupyter Execute",
+      "col_2": "https://jupyter-client.readthedocs.io/",
+      "col_3": "Jupyter client infrastructure used to communicate with kernels and manage programmatic notebook execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "755af25c-f698-8369-b07c-0172bad0e67d",
+      "col_1": "nbclient",
+      "col_2": "https://nbclient.readthedocs.io/",
+      "col_3": "Programmatically executes Jupyter notebooks using their kernels, useful for automated notebook execution pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-82bf-8d9b-81a8d9a5fd42",
+      "col_1": "Jupyter Notebook Signing",
+      "col_2": "https://jupyter-server.readthedocs.io/",
+      "col_3": "Jupyter's notebook trust/signing mechanism for managing whether notebook-generated content is trusted.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9bdaf25c-f698-826b-87f9-0111d9b25c02",
+      "col_1": "nbconvert",
+      "col_2": "https://nbconvert.readthedocs.io/",
+      "col_3": "Converts notebooks between formats and can execute notebooks as part of automated workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfdaf25c-f698-8399-bde2-01974fe30f8b",
+      "col_1": "nbformat",
+      "col_2": "https://nbformat.readthedocs.io/",
+      "col_3": "Official Python library and specification tooling for reading, writing, validating, and manipulating .ipynb notebook files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "555af25c-f698-834b-98ee-816acc23c21d",
+      "col_1": "NBDime",
+      "col_2": "https://nbdime.readthedocs.io/",
+      "col_3": "Provides notebook-aware diff and merge functionality designed to make Jupyter notebooks easier to review and version-control.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "bookmarking",
+  "notionId": "aa1af25c-f698-8299-a004-81eafabdb70f",
+  "dbId": "478af25c-f698-825e-ac75-01bf5a463dcd",
+  "pageId": "c3e6a02b-acff-4665-aa22-c1c4f635b6cf",
+  "pageTitle": "Bookmark and web clipping tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e18af25c-f698-83fd-8fb4-01f0d6844f16",
+      "col_1": "Linkding",
+      "col_2": "https://github.com/sissbruecker/linkding",
+      "col_3": "Open-source bookmark manager that can be self-hosted.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d37af25c-f698-82c0-adcf-817c3f6fcd3c",
+      "col_1": "Toby",
+      "col_2": "https://www.gettoby.com/",
+      "col_3": "Organizes browser tabs and saved links into reusable collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b31af25c-f698-82df-aa64-01935b46f329",
+      "col_1": "Microsoft Edge Collections",
+      "col_2": "https://www.microsoft.com/en-us/edge",
+      "col_3": "Browser-based collections for organizing webpages and research material.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "429af25c-f698-8334-8c12-0180203923de",
+      "col_1": "Google Chrome Bookmarks",
+      "col_2": "https://www.google.com/chrome/",
+      "col_3": "Built-in bookmark folders and synchronization for saving frequently used websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "541af25c-f698-83b2-92e2-01ab74f0d631",
+      "col_1": "Instapaper",
+      "col_2": "https://www.instapaper.com/",
+      "col_3": "Saves articles and webpages for distraction-reduced reading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b4af25c-f698-833b-b03a-819589b9309b",
+      "col_1": "Wallabag",
+      "col_2": "https://wallabag.org/",
+      "col_3": "Open-source read-it-later service for saving and reading web articles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7aaf25c-f698-83d6-bfc4-01c6c51716be",
+      "col_1": "Linkwarden",
+      "col_2": "https://linkwarden.app/",
+      "col_3": "Bookmark management with collections and archiving features; also offers a self-hosted option.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9baaf25c-f698-83ae-9e58-81943c822930",
+      "col_1": "Pinboard",
+      "col_2": "https://pinboard.in/",
+      "col_3": "Minimalist bookmarking and archiving service for organizing links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "451af25c-f698-8204-b226-813bac2ec41d",
+      "col_1": "Diigo",
+      "col_2": "https://www.diigo.com/",
+      "col_3": "Bookmarking, annotation, highlighting, and organization for online research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d83af25c-f698-8280-a29f-819cac5b676f",
+      "col_1": "Obsidian Web Clipper",
+      "col_2": "https://obsidian.md/clipper",
+      "col_3": "Captures web content into an Obsidian-based knowledge workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec0af25c-f698-83bd-8252-01d7aa68286b",
+      "col_1": "Notion Web Clipper",
+      "col_2": "https://www.notion.so/web-clipper",
+      "col_3": "Saves webpages to a Notion workspace for later reference and organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c08af25c-f698-8250-908d-81bd9c1ca15a",
+      "col_1": "OneNote Web Clipper",
+      "col_2": "https://www.onenote.com/clipper",
+      "col_3": "Captures webpages and content into OneNote notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c23af25c-f698-83e2-ac57-01b956264a03",
+      "col_1": "Evernote Web Clipper",
+      "col_2": "https://evernote.com/features/web-clipper",
+      "col_3": "Saves webpages and selected content into Evernote for later reference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "037af25c-f698-8280-bf46-01957b64af3a",
+      "col_1": "Readwise Reader",
+      "col_2": "https://readwise.io/read",
+      "col_3": "Saves and organizes articles, newsletters, PDFs, and other reading material with highlighting features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "626af25c-f698-8230-a38a-81d10e7b30b4",
+      "col_1": "Pocket",
+      "col_2": "https://getpocket.com/",
+      "col_3": "Historically popular read-it-later service; check its current status before relying on it, as the original consumer service was discontinued in 2025.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2adaf25c-f698-8316-9df1-81f79fd6fff1",
+      "col_1": "Raindrop.io",
+      "col_2": "https://raindrop.io/",
+      "col_3": "Bookmark manager with collections, tags, search, and webpage organization.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

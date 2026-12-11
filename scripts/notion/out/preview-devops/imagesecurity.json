@@ -1,0 +1,131 @@
+{
+  "slug": "imagesecurity",
+  "notionId": "5b4af25c-f698-826b-9f95-812348378982",
+  "dbId": "f8eaf25c-f698-8219-9f43-81ba4875d22d",
+  "pageId": "f8687e3d-e1fb-49b2-b3a8-79317b4efa87",
+  "pageTitle": "Container Image Security",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9b7af25c-f698-8297-ac66-01124ea7d49d",
+      "col_1": "Grype",
+      "col_2": "https://github.com/anchore/grype",
+      "col_3": "Vulnerability scanner for container images and filesystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f4af25c-f698-821d-902f-01274b2c5644",
+      "col_1": "Snyk Container",
+      "col_2": "https://snyk.io/product/container-vulnerability-management/",
+      "col_3": "Scans container images for vulnerabilities and provides remediation guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b1af25c-f698-82e5-9c12-012335ae76e7",
+      "col_1": "JFrog Xray",
+      "col_2": "https://jfrog.com/xray/",
+      "col_3": "Artifact security platform that scans container images and dependencies for vulnerabilities and policy violations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc5af25c-f698-833a-b54d-0103f6b79e23",
+      "col_1": "Clair",
+      "col_2": "https://quay.github.io/clair/",
+      "col_3": "Open-source vulnerability scanner designed for container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-82bc-9ad4-819f6e4b5a1a",
+      "col_1": "Kubescape",
+      "col_2": "https://kubescape.io/",
+      "col_3": "Kubernetes security tool that also evaluates container images and workload configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65aaf25c-f698-82b3-84aa-01533e1f46e8",
+      "col_1": "Sysdig Secure",
+      "col_2": "https://sysdig.com/platform/secure/",
+      "col_3": "Container and cloud workload security platform with image scanning and runtime protection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b78af25c-f698-83f2-ae54-81a9cbad3137",
+      "col_1": "Docker Scout",
+      "col_2": "https://www.docker.com/products/docker-scout/",
+      "col_3": "Analyzes container images for vulnerabilities, software supply-chain risks, and recommendations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7abaf25c-f698-83a1-bd2e-81416cbf76ee",
+      "col_1": "Trivy",
+      "col_2": "https://trivy.dev/",
+      "col_3": "Open-source scanner for vulnerabilities, misconfigurations, secrets, and licenses in container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dcaf25c-f698-8309-97ef-01af8e1ad519",
+      "col_1": "Anchore Enterprise",
+      "col_2": "https://www.anchore.com/",
+      "col_3": "Enterprise platform for container image security, vulnerability analysis, and policy enforcement.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

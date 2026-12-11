@@ -1,0 +1,236 @@
+{
+  "slug": "backendframeworks",
+  "notionId": "decaf25c-f698-82eb-a7ee-818af9a391ba",
+  "dbId": "761af25c-f698-83ff-95a5-01300fc68fbd",
+  "pageId": "cf48f564-0f2c-4434-b674-03a136a72904",
+  "pageTitle": "Backend Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 24 values are URLs",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2b8af25c-f698-82d0-a42e-01f56d514ab4",
+      "col_1": "Echo",
+      "col_2": "https://echo.labstack.com/",
+      "col_3": "Go framework for building APIs and web services with routing, middleware, request binding, and error handling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a8af25c-f698-8374-8f79-01e842d2c829",
+      "col_1": "Fiber",
+      "col_2": "https://gofiber.io/",
+      "col_3": "Go web framework inspired by Express.js, designed for concise routing and HTTP application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19aaf25c-f698-82e0-80b7-813dbf8ab000",
+      "col_1": "Laravel",
+      "col_2": "https://laravel.com/",
+      "col_3": "PHP framework with expressive routing, database integration, queues, authentication facilities, and tools for building full-featured web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87eaf25c-f698-8305-9eea-81c75fda80fd",
+      "col_1": "Gin",
+      "col_2": "https://gin-gonic.com/",
+      "col_3": "Popular Go web framework offering routing, middleware, request binding, and validation for API and web service development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47eaf25c-f698-82a6-8980-014e66c865ae",
+      "col_1": "Litestar",
+      "col_2": "https://litestar.dev/",
+      "col_3": "Python framework for building APIs and web applications, with dependency injection, validation, and asynchronous request handling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "007af25c-f698-824f-914d-01ac11d386f1",
+      "col_1": "Sinatra",
+      "col_2": "https://sinatrarb.com/",
+      "col_3": "Minimal Ruby web framework for building small applications and APIs without the conventions of a larger framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "434af25c-f698-82e3-8c19-01e008704baa",
+      "col_1": "Flask",
+      "col_2": "https://flask.palletsprojects.com/",
+      "col_3": "Lightweight Python web framework that provides routing and request handling while letting developers choose additional components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c2af25c-f698-83a5-a8ec-01e2c84be76d",
+      "col_1": "Ruby on Rails",
+      "col_2": "https://rubyonrails.org/",
+      "col_3": "Full-featured Ruby framework emphasizing convention over configuration, with integrated patterns for database-backed applications and rapid product development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c63af25c-f698-83b6-ac3c-81f60f154b2a",
+      "col_1": "FastAPI",
+      "col_2": "https://fastapi.tiangolo.com/",
+      "col_3": "Modern Python framework for building APIs with type hints, request validation, asynchronous support, and automatic OpenAPI documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06daf25c-f698-828e-911f-81a84def84c6",
+      "col_1": "Django",
+      "col_2": "https://www.djangoproject.com/",
+      "col_3": "Batteries-included Python framework with an ORM, authentication, admin interface, routing, and templating for data-driven web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a34af25c-f698-824d-8629-01326b8d3479",
+      "col_1": "ASP.NET Core",
+      "col_2": "https://learn.microsoft.com/en-us/aspnet/core/",
+      "col_3": "Cross-platform .NET framework for building APIs, web applications, real-time services, and enterprise backends using C#.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "217af25c-f698-82d3-b437-813cea8bf7b5",
+      "col_1": "Hono",
+      "col_2": "https://hono.dev/",
+      "col_3": "Lightweight web framework for JavaScript and TypeScript that runs across Node.js, Deno, Bun, and edge runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d91af25c-f698-8244-80ee-015e84a94868",
+      "col_1": "Koa",
+      "col_2": "https://koajs.com/",
+      "col_3": "Lightweight Node.js framework from the Express team, built around asynchronous middleware and a small core.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ebaf25c-f698-8380-9a23-819713267a6a",
+      "col_1": "Ktor",
+      "col_2": "https://ktor.io/",
+      "col_3": "Kotlin framework for building asynchronous servers and clients, with flexible routing and coroutine-based development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71caf25c-f698-8346-8b51-81821aae72bb",
+      "col_1": "Quarkus",
+      "col_2": "https://quarkus.io/",
+      "col_3": "Java framework optimized for cloud-native applications and containers, with fast startup and support for JVM and native executable deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d7af25c-f698-8300-8255-015752229c72",
+      "col_1": "Fastify",
+      "col_2": "https://fastify.dev/",
+      "col_3": "Performance-oriented Node.js framework featuring schema-based validation, serialization, plugins, and extensible request handling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "478af25c-f698-8210-99d3-01671ab464c5",
+      "col_1": "Phoenix",
+      "col_2": "https://phoenixframework.org/",
+      "col_3": "Elixir web framework for productive applications and real-time experiences, backed by the BEAM runtime's concurrency and fault-tolerance features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5beaf25c-f698-82f1-84b3-01ac3d863db3",
+      "col_1": "Spring Boot",
+      "col_2": "https://spring.io/projects/spring-boot",
+      "col_3": "Java-based framework for creating production-ready services with auto-configuration, embedded servers, and integration with the Spring ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a32af25c-f698-821e-be7d-81c181359182",
+      "col_1": "Slim",
+      "col_2": "https://www.slimframework.com/",
+      "col_3": "Minimal PHP framework for creating APIs and small web applications using routing and middleware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad9af25c-f698-8355-a1af-01a89182d3e2",
+      "col_1": "NestJS",
+      "col_2": "https://nestjs.com/",
+      "col_3": "Structured TypeScript framework for scalable server-side applications, with dependency injection, modular architecture, and support for REST and GraphQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d1af25c-f698-8290-944f-018efb0c3c44",
+      "col_1": "Actix Web",
+      "col_2": "https://actix.rs/",
+      "col_3": "Rust web framework for building asynchronous HTTP services and APIs with a mature middleware ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d60af25c-f698-833c-bd73-8110d0fd11a3",
+      "col_1": "Symfony",
+      "col_2": "https://symfony.com/",
+      "col_3": "Modular PHP framework and component ecosystem suited to structured web applications, APIs, and enterprise systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "445af25c-f698-8394-9ca3-819d8a5cf8c8",
+      "col_1": "Express.js",
+      "col_2": "https://expressjs.com/",
+      "col_3": "Minimal Node.js web framework for building APIs and web servers with flexible routing and middleware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ceaf25c-f698-82ec-a062-810cc1ef7b0d",
+      "col_1": "Axum",
+      "col_2": "https://github.com/tokio-rs/axum",
+      "col_3": "Rust web framework built around Tokio and Tower, using typed extractors and composable components to build HTTP services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

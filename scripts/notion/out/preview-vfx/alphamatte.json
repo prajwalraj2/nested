@@ -1,0 +1,117 @@
+{
+  "slug": "alphamatte",
+  "notionId": "da3af25c-f698-8337-820a-0160ca516905",
+  "dbId": "1bbaf25c-f698-826c-8883-0134a4953045",
+  "pageId": "96579e15-ca58-416e-8d02-a2557aa950e7",
+  "pageTitle": "Alpha Matte Extraction & Refinement",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "df0af25c-f698-8376-8db3-81a71dccfec0",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Magic Mask, keyers, and matte controls for subject isolation and edge refinement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a98af25c-f698-8326-b457-811d74699230",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Dedicated matte generation and refinement workflows for difficult edges and partially transparent subjects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f9af25c-f698-8360-a20f-01ed0a14adaa",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Matte extraction, edge treatment, channel operations, and compositing tools for production work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18caf25c-f698-8258-bad3-81f96ed6cc5e",
+      "col_1": "BackgroundMattingV2",
+      "col_2": "https://github.com/PeterL1n/BackgroundMattingV2",
+      "col_3": "Research implementation that estimates foreground alpha and color from video with a background reference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "522af25c-f698-83c3-9187-01488e386f3d",
+      "col_1": "Robust Video Matting",
+      "col_2": "https://github.com/PeterL1n/RobustVideoMatting",
+      "col_3": "Open-source video matting model for extracting foreground subjects and alpha mattes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7adaf25c-f698-8365-8a96-010bca1d2593",
+      "col_1": "Adobe After Effects",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Roto Brush, Refine Edge, masks, and alpha-channel workflows for extracting subjects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3baf25c-f698-8384-ae1e-01a48db1fd7a",
+      "col_1": "Mocha Pro",
+      "col_2": "https://borisfx.com/products/mocha-pro/",
+      "col_3": "AI-assisted matte tools and tracked shapes for creating and refining animated masks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "incidentresponse",
+  "notionId": "75baf25c-f698-8293-8ae6-01e3f5d86615",
+  "dbId": "e63af25c-f698-83aa-8c4b-01c0230bc655",
+  "pageId": "49e2642f-8c7c-4ad6-b947-69db162c26c6",
+  "pageTitle": "Incident Response & Live Response",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ab0af25c-f698-8322-b7dd-01badf9ad2a6",
+      "col_1": "Velociraptor",
+      "col_2": "https://docs.velociraptor.app/",
+      "col_3": "Open-source endpoint visibility and digital forensics platform for collecting artifacts, running targeted queries, investigating suspicious activity, and conducting hunts across multiple endpoints.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "940af25c-f698-8225-91a3-817a47d0e0d2",
+      "col_1": "CyLR",
+      "col_2": "https://github.com/orlikoski/CyLR",
+      "col_3": "Forensic collection tool that gathers selected Windows artifacts for later analysis, supporting rapid incident triage and evidence collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ebaf25c-f698-8248-a6c2-8198660cf364",
+      "col_1": "UAC (Unix-like Artifacts Collector)",
+      "col_2": "https://github.com/tclahr/uac",
+      "col_3": "Open-source collection tool for gathering forensic artifacts from Unix-like systems, including Linux and macOS, to support incident response and offline analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eaaf25c-f698-8246-a6c8-019250ce26cf",
+      "col_1": "GRR Rapid Response",
+      "col_2": "https://github.com/google/grr",
+      "col_3": "Open-source remote live-forensics framework designed to investigate and collect evidence from endpoints across an organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb4af25c-f698-8323-b3e7-813a24ade358",
+      "col_1": "Hayabusa",
+      "col_2": "https://github.com/Yamato-Security/hayabusa",
+      "col_3": "Windows event-log analysis tool that applies detection rules to identify suspicious activity and help investigators triage potential incidents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c58af25c-f698-8320-a077-81c63e036d21",
+      "col_1": "TheHive",
+      "col_2": "https://github.com/TheHive-Project/TheHive",
+      "col_3": "Open-source security incident response platform for managing investigation cases, observables, tasks, and collaboration among analysts. Its primary entry should remain under 6.11 as an intelligence and investigation workflow tool.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

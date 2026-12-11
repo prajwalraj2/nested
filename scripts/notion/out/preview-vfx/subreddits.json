@@ -1,0 +1,215 @@
+{
+  "slug": "subreddits",
+  "notionId": "1a5af25c-f698-8259-aa2e-811d02975301",
+  "dbId": "53daf25c-f698-83ac-b8ec-819a919640d4",
+  "pageId": "dd5fd5d3-011a-42a5-9049-8453779796ec",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1e7af25c-f698-82a9-9a2c-012393444141",
+      "col_1": "r/3Dprinting",
+      "col_2": "https://www.reddit.com/r/3Dprinting/",
+      "col_3": "Community around 3D printing that can be useful to VFX artists exploring physical assets, props, prototyping, and production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e8af25c-f698-822f-813b-81ecd5244f99",
+      "col_1": "r/animation",
+      "col_2": "https://www.reddit.com/r/animation/",
+      "col_3": "Broad animation community covering 2D, 3D, experimental animation, techniques, workflows, and animated projects relevant to VFX artists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "230af25c-f698-835d-bb68-813a0596de8f",
+      "col_1": "r/3Dmodeling",
+      "col_2": "https://www.reddit.com/r/3Dmodeling/",
+      "col_3": "Community for 3D artists sharing models, techniques, workflows, critiques, and resources relevant to VFX and computer graphics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f3af25c-f698-8342-ae5d-0170accfcc95",
+      "col_1": "r/Screenwriting",
+      "col_2": "https://www.reddit.com/r/Screenwriting/",
+      "col_3": "Screenwriting community useful for VFX artists interested in understanding scripts, visual storytelling, and how effects support narrative production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-826c-8126-810198d573ef",
+      "col_1": "r/Maya",
+      "col_2": "https://www.reddit.com/r/Maya/",
+      "col_3": "Autodesk Maya community covering 3D modeling, animation, rigging, rendering, effects, and production workflows used in VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "332af25c-f698-83ac-b4a4-81509bdbdf04",
+      "col_1": "r/Filmmaking",
+      "col_2": "https://www.reddit.com/r/Filmmaking/",
+      "col_3": "Broad filmmaking community where VFX artists can find discussions about production, post-production, visual storytelling, and filmmaking workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-83f9-b96e-815e355ced5b",
+      "col_1": "r/UnrealEngine",
+      "col_2": "https://www.reddit.com/r/unrealengine/",
+      "col_3": "Community for Unreal Engine artists and developers working with real-time rendering, virtual production, environments, simulations, and cinematic VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "753af25c-f698-82cc-806b-01be8e88259b",
+      "col_1": "r/Unity3D",
+      "col_2": "https://www.reddit.com/r/Unity3D/",
+      "col_3": "Unity community covering real-time graphics, shaders, particles, lighting, environments, and interactive visual effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-8399-becc-016986165a13",
+      "col_1": "r/Blender",
+      "col_2": "https://www.reddit.com/r/blender/",
+      "col_3": "Large Blender community covering 3D modeling, animation, rendering, simulations, compositing, and visual effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "462af25c-f698-83e6-a13d-01066c1bbae3",
+      "col_1": "r/ComputerGraphics",
+      "col_2": "https://www.reddit.com/r/ComputerGraphics/",
+      "col_3": "Technical and artistic community discussing computer graphics, rendering, simulation, procedural techniques, and graphics research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03daf25c-f698-8357-8c79-81ff5f8c7796",
+      "col_1": "r/NukeVFX",
+      "col_2": "https://www.reddit.com/r/NukeVFX/",
+      "col_3": "Community for Foundry Nuke users covering compositing, keying, rotoscoping, tracking, node-based workflows, and VFX production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71baf25c-f698-83f6-9ca1-819cbde13ea9",
+      "col_1": "r/ConceptArt",
+      "col_2": "https://www.reddit.com/r/ConceptArt/",
+      "col_3": "Community for concept artists sharing visual development work, environments, characters, and designs that can support VFX and film production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aabaf25c-f698-8281-8ad0-013d533abb2b",
+      "col_1": "r/AfterEffects",
+      "col_2": "https://www.reddit.com/r/AfterEffects/",
+      "col_3": "Community focused on Adobe After Effects, including motion graphics, compositing, visual effects, animation, plugins, and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8daf25c-f698-822e-8456-81b78416535a",
+      "col_1": "r/BlenderTutorials",
+      "col_2": "https://www.reddit.com/r/BlenderTutorials/",
+      "col_3": "Community for Blender learning resources, tutorials, workflows, and techniques applicable to 3D VFX and animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80eaf25c-f698-83c9-889e-815cef7821bd",
+      "col_1": "r/Houdini",
+      "col_2": "https://www.reddit.com/r/Houdini/",
+      "col_3": "Community for SideFX Houdini artists sharing procedural workflows, simulations, environments, effects, technical questions, and artwork.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "065af25c-f698-8226-90ca-81b0557c3007",
+      "col_1": "r/MotionDesign",
+      "col_2": "https://www.reddit.com/r/MotionDesign/",
+      "col_3": "Community for motion designers working with animation, visual effects, compositing, typography, and digital motion graphics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b7af25c-f698-8366-a064-01c38a0f6c8c",
+      "col_1": "r/VisualEffects",
+      "col_2": "https://www.reddit.com/r/VisualEffects/",
+      "col_3": "Community for discussing visual effects, VFX production, techniques, software, breakdowns, and industry-related topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c6af25c-f698-8321-a184-815a8a5626f8",
+      "col_1": "r/Cinematography",
+      "col_2": "https://www.reddit.com/r/cinematography/",
+      "col_3": "Community focused on cinematography, camera work, lighting, lenses, and visual storytelling, providing useful context for VFX integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2baf25c-f698-8359-bca3-8134501dfc11",
+      "col_1": "r/vfx",
+      "col_2": "https://www.reddit.com/r/vfx/",
+      "col_3": "A major community for VFX artists, supervisors, students, and enthusiasts covering visual effects, production workflows, techniques, and industry discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b5af25c-f698-8321-9ff3-01caea04d70f",
+      "col_1": "r/Filmmakers",
+      "col_2": "https://www.reddit.com/r/Filmmakers/",
+      "col_3": "Filmmaking community covering production, cinematography, editing, visual effects, workflows, equipment, and independent film creation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-820d-a0a8-0117f4bcdd97",
+      "col_1": "r/3DAnimation",
+      "col_2": "https://www.reddit.com/r/3DAnimation/",
+      "col_3": "Community dedicated to 3D animation, character animation, motion, rendering, and production techniques used across VFX and animation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

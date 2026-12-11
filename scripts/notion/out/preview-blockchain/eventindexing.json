@@ -1,0 +1,96 @@
+{
+  "slug": "eventindexing",
+  "notionId": "a8caf25c-f698-8323-a1fc-81396306e31c",
+  "dbId": "4a2af25c-f698-821a-9727-01ed353acd06",
+  "pageId": "01ab5eca-9096-4387-a525-23c256f83b4e",
+  "pageTitle": "Event Indexing & Data Pipelines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "72baf25c-f698-83b6-8cfe-813bed378b0d",
+      "col_1": "StreamingFast Firehose",
+      "col_2": "https://firehose.streamingfast.io/",
+      "col_3": "Blockchain data streaming infrastructure for extracting historical and live block data at scale. Suited to teams building high-throughput indexers and custom data pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "870af25c-f698-8327-9947-81fa3a1a32f9",
+      "col_1": "Envio HyperIndex",
+      "col_2": "https://docs.envio.dev/docs/HyperIndex/overview",
+      "col_3": "Multichain indexing framework that processes historical and real-time blockchain events into structured data and exposes queryable GraphQL APIs. Well suited to TypeScript developers building custom blockchain backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abeaf25c-f698-83c7-b983-81b67f57f3bc",
+      "col_1": "SQD (Subsquid) SDK",
+      "col_2": "https://docs.sqd.dev/",
+      "col_3": "Toolkit for building custom blockchain indexers and ETL pipelines. Supports multiple blockchain ecosystems and provides control over data extraction, transformation, and storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a08af25c-f698-8210-bc83-017a79e8fdff",
+      "col_1": "Goldsky Turbo Pipelines",
+      "col_2": "https://docs.goldsky.com/",
+      "col_3": "Managed data pipeline service for streaming blockchain data into external systems and data stores. Useful for syncing on-chain activity into application databases and analytics infrastructure.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

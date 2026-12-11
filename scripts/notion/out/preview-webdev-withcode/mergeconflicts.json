@@ -1,0 +1,152 @@
+{
+  "slug": "mergeconflicts",
+  "notionId": "f16af25c-f698-8221-9a13-81c1f53973c4",
+  "dbId": "51faf25c-f698-829c-bbda-013600434679",
+  "pageId": "b41967b9-e8e4-47ce-8026-cac59719cbc2",
+  "pageTitle": "Merge Conflict Resolution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0b3af25c-f698-8343-b91c-81d38c0e8d10",
+      "col_1": "Git mergetool",
+      "col_2": "https://git-scm.com/docs/git-mergetool",
+      "col_3": "Git command that launches a configured merge tool to help resolve conflicts during merges, cherry-picks, or related operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41daf25c-f698-834a-9a22-81c6cc5ed305",
+      "col_1": "GNU diffutils",
+      "col_2": "https://www.gnu.org/software/diffutils/",
+      "col_3": "Command-line utilities for comparing files and generating differences, useful for understanding changes and scripting comparison workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "657af25c-f698-8361-8b36-01f40c7c4871",
+      "col_1": "DiffMerge",
+      "col_2": "https://sourcegear.com/diffmerge/",
+      "col_3": "Visual file comparison and merge tool historically used for source-code conflict resolution. Check current compatibility and maintenance before selecting it for a new workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3daf25c-f698-83cd-bbba-819108a9772f",
+      "col_1": "WinMerge",
+      "col_2": "https://winmerge.org/",
+      "col_3": "Free, open-source Windows tool for comparing and merging files and folders, useful for inspecting changes before committing them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65baf25c-f698-83ab-91d8-01ce3fef5ed3",
+      "col_1": "Araxis Merge",
+      "col_2": "https://www.araxis.com/merge/",
+      "col_3": "Commercial file comparison and three-way merging software designed for source code, folders, and other text-based documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf0af25c-f698-82db-a6fd-814e8f7e8364",
+      "col_1": "P4Merge",
+      "col_2": "https://www.perforce.com/products/helix-core-apps/merge-diff-tool-p4merge",
+      "col_3": "Visual diff and merge utility for comparing files and resolving conflicts through a graphical interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-834e-9f9c-81a427e400cb",
+      "col_1": "KDiff3",
+      "col_2": "https://kdiff3.sourceforge.net/",
+      "col_3": "Open-source diff and merge tool that compares two or three files or directories and supports conflict resolution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cfaf25c-f698-8334-95d3-81f27c639ad1",
+      "col_1": "Meld",
+      "col_2": "https://meldmerge.org/",
+      "col_3": "Free, open-source visual comparison and merge tool with side-by-side diffs and three-way conflict resolution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31daf25c-f698-8215-981a-01800c45c87c",
+      "col_1": "Beyond Compare",
+      "col_2": "https://www.scootersoftware.com/",
+      "col_3": "File and folder comparison tool with a three-way merge interface, useful for resolving source-code conflicts and comparing directory trees.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "607af25c-f698-8356-b79a-01587e7026a5",
+      "col_1": "IntelliJ IDEA Merge Tool",
+      "col_2": "https://www.jetbrains.com/idea/",
+      "col_3": "Integrated three-way merge interface that helps developers compare changes and resolve conflicts within JetBrains IDE workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06eaf25c-f698-828a-a577-8113a5255cb1",
+      "col_1": "Visual Studio Code Merge Editor",
+      "col_2": "https://code.visualstudio.com/docs/sourcecontrol/merge-conflicts",
+      "col_3": "Built-in visual merge editor with incoming and current change views, conflict navigation, and a combined result view.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa8af25c-f698-83bc-b7ea-81b9fbdc799c",
+      "col_1": "Git rerere",
+      "col_2": "https://git-scm.com/docs/git-rerere",
+      "col_3": "Git feature that records and can reuse previously resolved conflict patterns, useful when repeatedly merging similar changes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

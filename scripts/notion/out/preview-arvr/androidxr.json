@@ -1,0 +1,124 @@
+{
+  "slug": "androidxr",
+  "notionId": "420af25c-f698-809e-b91d-d503a71ed427",
+  "dbId": "756af25c-f698-8351-89c1-81f5829af07f",
+  "pageId": "1de21804-9322-49e7-9287-f8ce15267ecb",
+  "pageTitle": "Android XR Development Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": " Name",
+      "notionName": " Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "61baf25c-f698-8233-8936-019508f58e43",
+      "col_1": "Android XR OpenXR",
+      "col_2": "https://developer.android.com/develop/xr/openxr",
+      "col_3": "Supports immersive development using OpenXR 1.1 and selected extensions, enabling native or engine-based XR applications with spatial interaction and device-specific capabilities. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "796af25c-f698-8373-a1cf-01a64c00c890",
+      "col_1": "Android XR Emulator",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/run/create-avds/xr-headsets-glasses",
+      "col_3": "Creates virtual XR headset and glasses devices for testing and debugging supported Android XR applications through Android Studio. The emulator does not support Unity or OpenXR apps. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e42af25c-f698-8283-a789-01eb410f133d",
+      "col_1": "Jetpack Compose Glimmer",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/glimmer",
+      "col_3": "UI toolkit optimized for display glasses, with lightweight, glanceable interfaces designed for wearable interactions such as taps, swipes, and voice input. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5baf25c-f698-83a1-a9f4-8129cac52622",
+      "col_1": "Jetpack Compose for XR",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/jetpack-compose",
+      "col_3": "Creates spatial Android interfaces using Compose, including spatial panels, orbiters, and layouts that integrate familiar app UI into immersive environments. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a9af25c-f698-834c-9593-01098532ecfc",
+      "col_1": "Jetpack XR SDK",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk",
+      "col_3": "Google's native toolkit for building immersive and augmented Android XR applications using Kotlin, Jetpack libraries, and spatial APIs across supported XR headsets and glasses. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a77af25c-f698-8225-9a40-0125fe0c8572",
+      "col_1": "ARCore for Jetpack XR",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/arcore",
+      "col_3": "Adds real-world perception capabilities, including plane detection, hit testing, spatial anchors, and geographic positioning for supported Android XR experiences. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4abaf25c-f698-8210-b21b-0181df8d3fb2",
+      "col_1": "Android Studio for XR",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/get-studio",
+      "col_3": "Provides the Android development environment for configuring Jetpack XR, managing SDK dependencies, building applications, and running supported virtual XR devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "597af25c-f698-831b-9a5d-017613604637",
+      "col_1": "Jetpack SceneCore",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/scene",
+      "col_3": "Provides scene-graph and spatial entity APIs for arranging 3D models, panels, animations, spatial audio, and anchored content in Android XR applications. Android Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

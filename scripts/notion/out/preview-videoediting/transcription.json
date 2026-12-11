@@ -1,0 +1,173 @@
+{
+  "slug": "transcription",
+  "notionId": "a4baf25c-f698-8321-90ef-010520ea7c4c",
+  "dbId": "1b5af25c-f698-8383-bff9-81deaa98c60d",
+  "pageId": "cfd1ef88-6af7-40a9-8d58-0d7ad2b4ce16",
+  "pageTitle": "Automatic Transcription Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d3faf25c-f698-82c0-8eb1-01675fcb3b14",
+      "col_1": "AssemblyAI",
+      "col_2": "https://www.assemblyai.com/",
+      "col_3": "Speech-to-text API with features for developers building transcription workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a5af25c-f698-8214-b6e2-8122da11b769",
+      "col_1": "Azure AI Speech",
+      "col_2": "https://azure.microsoft.com/en-us/products/ai-services/ai-speech",
+      "col_3": "Speech-to-text services for applications and automated production pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a50af25c-f698-8318-bfd5-817c2a7f85ba",
+      "col_1": "Google Cloud Speech-to-Text",
+      "col_2": "https://cloud.google.com/speech-to-text",
+      "col_3": "Developer API for integrating speech recognition into custom media workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba9af25c-f698-8315-984c-0190d72fc4d6",
+      "col_1": "Otter.ai",
+      "col_2": "https://otter.ai/",
+      "col_3": "Primarily meeting-focused transcription, also useful for recorded conversations and interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7daf25c-f698-8318-98af-011b1aa51f58",
+      "col_1": "MacWhisper",
+      "col_2": "https://goodsnooze.gumroad.com/l/macwhisper",
+      "col_3": "Mac application for transcribing audio and video using Whisper-based models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aaaf25c-f698-8245-a524-012f83a6c7a3",
+      "col_1": "Transkriptor",
+      "col_2": "https://transkriptor.com/",
+      "col_3": "Speech-to-text service for recordings, interviews, and other media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b3af25c-f698-8287-b91b-81877831c115",
+      "col_1": "Notta",
+      "col_2": "https://www.notta.ai/",
+      "col_3": "Audio and video transcription with editing and export options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f59af25c-f698-83da-b30b-015053db1d8d",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/transcription",
+      "col_3": "Transcription tools suited to recorded interviews, podcasts, and video conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e0af25c-f698-8243-a5ec-8149e4020dd0",
+      "col_1": "Trint",
+      "col_2": "https://trint.com/",
+      "col_3": "Transcription and text-based media workflows for editorial and production teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1dbaf25c-f698-83e3-b3eb-0174d681788a",
+      "col_1": "Rev",
+      "col_2": "https://www.rev.com/",
+      "col_3": "AI and human transcription options for projects where transcript accuracy matters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09daf25c-f698-833b-b50a-81bc88d16c3c",
+      "col_1": "Happy Scribe",
+      "col_2": "https://www.happyscribe.com/",
+      "col_3": "AI transcription and human-made transcription services for media files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee0af25c-f698-82f5-8599-01bf55cdfb76",
+      "col_1": "Sonix",
+      "col_2": "https://sonix.ai/",
+      "col_3": "Automated transcription, searchable transcripts, speaker labels, and subtitle exports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "249af25c-f698-82da-a611-81fa6af1d450",
+      "col_1": "TurboScribe",
+      "col_2": "https://turboscribe.ai/",
+      "col_3": "Browser-based audio and video transcription with downloadable transcripts and subtitle files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d7af25c-f698-831f-9cac-017e5a7fe704",
+      "col_1": "OpenAI Whisper",
+      "col_2": "https://github.com/openai/whisper",
+      "col_3": "Open-source speech-recognition model that can run locally or be integrated into transcription workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de1af25c-f698-82b5-8c7f-81728aade748",
+      "col_1": "Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Transcribes media and lets editors work with audio and video through a text-based editing workflow.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

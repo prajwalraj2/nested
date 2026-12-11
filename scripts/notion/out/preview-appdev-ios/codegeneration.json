@@ -1,0 +1,117 @@
+{
+  "slug": "codegeneration",
+  "notionId": "639af25c-f698-836b-8eaf-01353c4c88e2",
+  "dbId": "2cfaf25c-f698-8257-86bd-01f849519362",
+  "pageId": "f894828f-313e-41e6-890c-006549de81ff",
+  "pageTitle": "Project & Code Generation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4f1af25c-f698-83d8-996a-8185d0f09f43",
+      "col_1": "Sourcery",
+      "col_2": "https://github.com/krzysztofzablocki/Sourcery",
+      "col_3": "Generates Swift code through templates and source-code analysis, reducing repetitive boilerplate such as mock implementations and repetitive model code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47faf25c-f698-8330-9e2d-81d276dfbd78",
+      "col_1": "Swift Macro System",
+      "col_2": "https://docs.swift.org/swift-book/documentation/the-swift-programming-language/macros/",
+      "col_3": "Enables compile-time code generation through Swift macros, reducing boilerplate in models, declarations, and custom APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd5af25c-f698-83e3-9cf7-0135e5f5eb30",
+      "col_1": "Xcode",
+      "col_2": "https://developer.apple.com/xcode/",
+      "col_3": "Provides project templates and built-in code-generation workflows for creating Apple-platform apps, targets, files, and related project components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8feaf25c-f698-83b0-9c72-016d6d620a8b",
+      "col_1": "Tuist",
+      "col_2": "https://tuist.dev/",
+      "col_3": "Generates and manages Xcode projects and workspaces using Swift-based configuration, with support for modular architectures and large codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf1af25c-f698-83b4-8ce6-018d059b7e0a",
+      "col_1": "Swift OpenAPI Generator",
+      "col_2": "https://github.com/apple/swift-openapi-generator",
+      "col_3": "Generates Swift client and server code from OpenAPI specifications for typed API integration in Swift projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da1af25c-f698-83c9-8a0f-01412499a143",
+      "col_1": "SwiftGen",
+      "col_2": "https://github.com/SwiftGen/SwiftGen",
+      "col_3": "Generates type-safe Swift accessors for assets, colors, fonts, localization strings, storyboards, and other project resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8aaf25c-f698-8308-b0af-81b4256a851f",
+      "col_1": "XcodeGen",
+      "col_2": "https://github.com/yonaskolb/XcodeGen",
+      "col_3": "Generates Xcode projects from YAML or JSON specifications, helping teams standardize project configuration and reduce project-file merge conflicts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

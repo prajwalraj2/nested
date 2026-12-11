@@ -1,0 +1,89 @@
+{
+  "slug": "txrelaying",
+  "notionId": "420af25c-f698-80be-9d9c-c121fdaeb79a",
+  "dbId": "e73af25c-f698-83f0-a829-01c7b5bb97eb",
+  "pageId": "df7fe8cb-caa2-46af-aae3-d4e992a4c150",
+  "pageTitle": "Transaction Relaying & Gas Sponsorship",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a23af25c-f698-8369-b9a8-81d36421d717",
+      "col_1": "OpenZeppelin Relayer",
+      "col_2": "https://github.com/OpenZeppelin/openzeppelin-relayer",
+      "col_3": "Open-source, self-hostable service for submitting transactions to supported EVM, Solana, and Stellar networks. Supports configurable signing integrations, fee estimation, nonce management, transaction tracking, and network policies. Gas sponsorship capabilities vary by network. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b20af25c-f698-8277-b440-010ecefd6698",
+      "col_1": "thirdweb Engine Relayers",
+      "col_2": "https://portal.thirdweb.com/engine/v2/features/relayers",
+      "col_3": "Backend relayer infrastructure for submitting signed meta-transactions on behalf of users. Useful for gasless NFT claims, transfers, and other supported contract interactions. Requires compatible contract and forwarder configuration. thirdweb Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "670af25c-f698-8316-b847-01cb9cf86fa7",
+      "col_1": "thirdweb Gas Sponsorship",
+      "col_2": "https://portal.thirdweb.com/wallets/sponsor-gas",
+      "col_3": "Sponsors gas fees for supported smart-wallet and transaction flows. Includes sponsorship policies to limit spending and restrict eligible chains, contracts, and users. thirdweb docs+2",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

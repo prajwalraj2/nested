@@ -1,0 +1,173 @@
+{
+  "slug": "chromeextensions",
+  "notionId": "95eaf25c-f698-8323-9f83-81f041efcf3e",
+  "dbId": "8d8af25c-f698-82a8-8d17-01df7cb2473d",
+  "pageId": "b4166229-6df6-4dad-b523-782c762ffa50",
+  "pageTitle": "Chrome Extensions",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Extension Name",
+      "notionName": "Extension Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "428af25c-f698-8048-b876-d418cab97732",
+      "col_1": "ValueScreener: filings in a side panel",
+      "col_2": "https://chromewebstore.google.com/detail/valuescreener-filings-in/kiabocefdihlglbnkodgbifmcdibpccc",
+      "col_3": "A stock research extension that displays SEC company filings, financial changes, key valuation ratios, and upcoming filing estimates in a browser side panel.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cacaf25c-f698-8227-8661-0173496970ba",
+      "col_1": "Moneycontrol Quick View",
+      "col_2": "https://chromewebstore.google.com/detail/akjnfajmplcgciafnogljbehhnfhmiph?utm_source=item-share-cb",
+      "col_3": "Floating widget for instant NSE/BSE quotes, news headlines, and portfolio snippets from Moneycontrol — useful for news-driven traders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "165af25c-f698-830c-80c2-81204653dcea",
+      "col_1": "Passive Investment Analyst",
+      "col_2": "https://chromewebstore.google.com/detail/passive-investment-analys/kdmaaeohmdjbfpfgmbhefpphmkbbjoch?utm_source=chatgpt.com",
+      "col_3": "Turns the browser's new tab into a personalized stock dashboard displaying upcoming earnings, insider buying activity, and daily price movements for tracked stocks.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "46faf25c-f698-823b-9f66-01d353ee7e36",
+      "col_1": "Earnings Call & SEC Radar",
+      "col_2": "https://chromewebstore.google.com/detail/earnings-call-sec-radar/mbkipmdhlfpfcpmiopefamdoaabjefap",
+      "col_3": "Helps users scan earnings call transcripts and SEC filings by highlighting selected investment keywords and providing quick access to relevant text snippets.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fefaf25c-f698-83fb-a369-8154573bde97",
+      "col_1": "Market Ticker",
+      "col_2": "https://chromewebstore.google.com/detail/market-ticker-%E2%80%94-live-stoc/bpbmlhbeamcacmafkifohcjmlpeiging?utm_source=chatgpt.com",
+      "col_3": "Displays a floating live-price ticker for stocks, cryptocurrencies, forex, indices, and commodities, allowing users to monitor market movements through a customizable watchlist.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "77faf25c-f698-8318-a7ed-81b2dfd4d603",
+      "col_1": "drillr +1",
+      "col_2": "https://chromewebstore.google.com/detail/drillr-%2B1/ajcbpimkfjdkahgbnjdekebldkbljpii",
+      "col_3": "A stock research assistant that provides insights into major investors' holdings, earnings, insider trades, corporate events, and SEC filings to support investment research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fcaaf25c-f698-82c7-9a96-816758af0f02",
+      "col_1": "ChartingView - US Stock Tracker - Live Prices, Watchlist, Badge Alerts",
+      "col_2": "https://chromewebstore.google.com/detail/chartingview-us-stock-tra/hhlhogmjmiebkkinjffngckmiaeocbnb?utm_source=chatgpt.com",
+      "col_3": "A stock tracking extension that provides US stock prices, watchlists, interactive charts, price alerts, extended-hours quotes, and market updates directly in the browser.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "da8af25c-f698-8376-a188-8171f26dcf62",
+      "col_1": "PortfolioWatch - Real-time Stock Portfolio Tracker",
+      "col_2": "https://chromewebstore.google.com/detail/portfoliowatch-%E2%80%94-real-tim/legndfhkabpooodahkhgkpdfihifhbib",
+      "col_3": "A portfolio tracking extension that monitors stocks, ETFs, and cryptocurrencies, displaying profit and loss, asset allocation, watchlists, and price alerts in one place.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "355af25c-f698-835c-be59-011e71666993",
+      "col_1": "TradingView Extension",
+      "col_2": "https://chromewebstore.google.com/detail/pfbdfjaonemppanfnlmliafffahlohfg?utm_source=item-share-cb",
+      "col_3": "Quick-access toolbar for TradingView charts, ideas, and alerts; supports NSE/BSE symbols and syncs with your TradingView account for seamless analysis.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8e9af25c-f698-82f2-a139-014594969fba",
+      "col_1": "Real-time US & Indian Stock Prices Toolbar",
+      "col_2": "https://chromewebstore.google.com/detail/nfmkgpmdijfajfapkdgmlnnfamhdogjc?utm_source=item-share-cb",
+      "col_3": "Customizable toolbar overlay showing live NSE/BSE & US stock prices, portfolio tracking, and market updates without leaving your current tab.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c81af25c-f698-83a8-8ff8-81fe2b82bcb3",
+      "col_1": "Chartink to TradingView",
+      "col_2": "https://chromewebstore.google.com/detail/gnokdahlhlefhgfpogfhhgbdlofhnfad?utm_source=item-share-cb",
+      "col_3": "One-click redirect from Chartink scan results to TradingView charts with symbol pre-loaded — saves time moving from screening to technical analysis.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "357af25c-f698-830b-9689-81153f6dd522",
+      "col_1": "Screener.in Better Results Highlighter",
+      "col_2": "https://chromewebstore.google.com/detail/screenerin-better-results/edjinhanokkijkjcnlamjmjonmkjaoka?hl=en",
+      "col_3": "Automatically highlights quarterly results on Screener.in that show YoY growth — helps fundamental investors quickly spot improving businesses while screening stocks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7bfaf25c-f698-826c-b4dc-01929821bacc",
+      "col_1": "NSE Trader's Toolkit",
+      "col_2": "https://chromewebstore.google.com/detail/cbjgheafghmlcnbbpeijekbdmccgefnk?utm_source=item-share-cb",
+      "col_3": "Advanced option chain analyzer for NSE websites; highlights top OI/volume, calculates PCR, Max Pain, support/resistance levels, and color-codes LTP/OI changes — ideal for F&O traders doing quick sentiment analysis.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "153af25c-f698-83e9-817c-817ce77d20b7",
+      "col_1": "Zerodha Kite Enhancements",
+      "col_2": "https://chromewebstore.google.com/detail/zerodha-kite-enhancements/enpiggkcfokpjboaognglohdbflinhbd?hl=en",
+      "col_3": "Boosts Kite productivity with auto-fill order quantity (e.g., \"50K worth\"), hide squared-off positions, Ctrl+Shift+Click to copy symbols, GTT shortcut, quick watchlist zoom levels, and full-width layout for large screens.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "416af25c-f698-8329-b2a8-81923d976b7d",
+      "col_1": "Watchlist Pro for Zerodha Kite",
+      "col_2": "https://chromewebstore.google.com/detail/watchlist-pro-for-zerodha/ohjphldpkknbnekcopajlhdbcndgldji",
+      "col_3": "Free extension that adds unlimited custom watchlists, keyboard navigation, TradingView/ChartIQ integration, backup/restore, and bulk import (1000+ stocks) — works seamlessly alongside Zerodha Kite without accessing account data.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

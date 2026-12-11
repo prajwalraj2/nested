@@ -1,0 +1,131 @@
+{
+  "slug": "recurringtasks",
+  "notionId": "45eaf25c-f698-8370-ac35-01977d5f0c42",
+  "dbId": "d4baf25c-f698-836f-9590-81828f4a5b9e",
+  "pageId": "c430b145-709d-4d24-9db4-eaf1e3709eaa",
+  "pageTitle": "Recurring task management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2a5af25c-f698-82ba-aa8b-0122f9ae5546",
+      "col_1": "Microsoft To Do",
+      "col_2": "https://to-do.office.com/",
+      "col_3": "Handles basic recurring personal tasks such as daily, weekly, and monthly reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ceaf25c-f698-8288-a351-019e4be7222c",
+      "col_1": "monday.com",
+      "col_2": "https://monday.com/",
+      "col_3": "Supports recurring workflow patterns and automations for repeated work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24baf25c-f698-8263-9354-81dd67549f2d",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/features/recurring-tasks",
+      "col_3": "Creates tasks on recurring schedules, with options for how the next task is generated.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc2af25c-f698-83ee-8f79-8106282aae4f",
+      "col_1": "TickTick",
+      "col_2": "https://ticktick.com/",
+      "col_3": "Offers daily, weekly, monthly, yearly, and custom task repetition. TickTick Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c99af25c-f698-82b5-a75f-01700055228c",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Can support recurring-work systems through task databases, templates, and configured automations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3daf25c-f698-8219-afa9-012fbc69a4dd",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Supports repeated task workflows using automation and board-based processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a3af25c-f698-8259-9551-0193363283ad",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Repeats tasks on defined schedules for ongoing project and operational work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c00af25c-f698-83f9-948d-815b9878a340",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Schedules recurring work blocks, reminders, and routine administrative activities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aeaaf25c-f698-83ee-b1ed-81ac80e09785",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Supports recurring due dates for routine tasks and reminders.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

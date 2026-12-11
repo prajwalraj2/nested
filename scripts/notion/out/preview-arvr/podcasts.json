@@ -1,0 +1,180 @@
+{
+  "slug": "podcasts",
+  "notionId": "e72af25c-f698-8305-b9b2-0187087d598c",
+  "dbId": "35faf25c-f698-8395-8566-013a356b93bc",
+  "pageId": "4fa3fec6-21be-485c-ada7-34e3311a48b9",
+  "pageTitle": "Podcasts / Interviews",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 32 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Podcast Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "769af25c-f698-8225-9a42-01db38bbd3cc",
+      "col_1": "Vhite Rabbit WebXR Podcast",
+      "col_2": "https://creators.spotify.com/pod/profile/vhiterabbit/",
+      "col_3": "English",
+      "col_4": "Podcast covering WebXR, browser-based virtual and augmented reality, and immersive web experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d8af25c-f698-8358-bea4-01f4db6708f5",
+      "col_1": "Everything VR & AR Podcast",
+      "col_2": "https://www.thevrara.com/podcast",
+      "col_3": "English",
+      "col_4": "Podcast from the VR/AR Association featuring interviews and discussions with spatial computing leaders, technologists, and creators across AR and VR.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-83d3-97fb-8162b7ead989",
+      "col_1": "The Virtual Reality Podcast",
+      "col_2": "https://www.thevirtualrealitypodcast.com/",
+      "col_3": "English",
+      "col_4": "VR-focused discussions covering hardware, software, immersive experiences, developers, and the broader virtual-reality ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "736af25c-f698-834a-b215-81f03a3641c2",
+      "col_1": "XR for Business",
+      "col_2": "https://open.spotify.com/show/1ait31FXiauqBGXeIFWZcO",
+      "col_3": "English",
+      "col_4": "Meet the leaders who are changing the face of virtual and augmented reality",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67daf25c-f698-832f-b8ff-815f5d2a7fd0",
+      "col_1": "The AR Show",
+      "col_2": "https://www.thearshow.com/",
+      "col_3": "English",
+      "col_4": "Explores the intersection of AR and human experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c2af25c-f698-83c6-9c80-815add76e4f3",
+      "col_1": "Voices of VR",
+      "col_2": "https://voicesofvr.com/",
+      "col_3": "English",
+      "col_4": "Hosted by Kent Bye, this podcast explores VR's latest developments and technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8315-b548-81e8439526bb",
+      "col_1": "ArborXR Podcast",
+      "col_2": "https://arborxr.com/podcast/",
+      "col_3": "English",
+      "col_4": "Grow XR in your organization by learning from the world’s leading industry experts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "189af25c-f698-82f1-97f5-017802478e93",
+      "col_1": "HOW to Become an AR/VR Developer in 2023",
+      "col_2": "https://youtu.be/JQK4EcqYl44?si=BoGOJ8R2M8fQSXbQ",
+      "col_3": "English",
+      "col_4": "Podcast with Pranav Saxena with, who worked with the team of Apple and developed the newly launched mixed reality headset: The Apple Vision Pro.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cbfaf25c-f698-8382-b808-0117c41d9571",
+      "col_1": "18 Year old boy making 2 Lakhs+ per month as AR VR developer",
+      "col_2": "https://youtu.be/OMoHwiquilk?si=6Q2OTak3aVjlowNO",
+      "col_3": "Hindi",
+      "col_4": "In conversation with Uyan Gandhi, a 19 year old AR VR developer from India who makes 2 lakhs a month by creating stunning and immersive applications for various clients",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dd7af25c-f698-82e1-b243-81cc3f71f9b0",
+      "col_1": "Stuck E. in Augmented Reality",
+      "col_2": "https://creators.spotify.com/pod/profile/stuck-e-podcast/",
+      "col_3": "English",
+      "col_4": "Podcast hosted by Steven Christian exploring augmented reality creation, industry opportunities, and AR applications across art, sports, and healthcare.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0caf25c-f698-835c-b147-014edd789d88",
+      "col_1": "All about AR/VR | RoadMap, Jobs, Salaries, Applications & Future | Interview With CEO of Deeploop",
+      "col_2": "https://youtu.be/dZYQOqoup2E?si=m_LKvJh10vykA1dx",
+      "col_3": "English",
+      "col_4": "In conversation with Surya Prakash, co-founder & CEO of the AR/VR startup, on everything about AR/VR.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "952af25c-f698-82ef-8fa2-81d8496a4328",
+      "col_1": "In the VR Voice Hot Seat",
+      "col_2": "https://podcasts.apple.com/us/podcast/in-the-vr-voice-hot-seat/id1412077543",
+      "col_3": "English",
+      "col_4": "Podcast hosted by Robert Fine featuring interviews and discussions on VR and AR development, industry trends, and societal impact.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

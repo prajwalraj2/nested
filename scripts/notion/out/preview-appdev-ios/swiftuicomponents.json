@@ -1,0 +1,138 @@
+{
+  "slug": "swiftuicomponents",
+  "notionId": "1b6af25c-f698-82c1-99c9-010e85e2854f",
+  "dbId": "b4caf25c-f698-83fc-abba-81b38c257cf7",
+  "pageId": "d864ec56-45bd-4045-8672-301cda035785",
+  "pageTitle": "UI Component Libraries & SwiftUI Components",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "40caf25c-f698-82bb-bf31-01bd61331984",
+      "col_1": "UIKit",
+      "col_2": "https://developer.apple.com/documentation/uikit",
+      "col_3": "Apple's foundational UI framework for building native interfaces with view controllers, controls, navigation, and layout components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf2af25c-f698-8239-8bdd-81b57f0b9685",
+      "col_1": "SwiftUI-Introspect",
+      "col_2": "https://github.com/siteline/swiftui-introspect",
+      "col_3": "Lets developers access underlying UIKit or AppKit components used by SwiftUI views to customize behavior not directly exposed by SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c31af25c-f698-826d-beba-81d8c4f8a5f2",
+      "col_1": "SDWebImageSwiftUI",
+      "col_2": "https://github.com/SDWebImage/SDWebImageSwiftUI",
+      "col_3": "SwiftUI image-loading components with support for asynchronous loading, caching, animated images, and multiple image formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0baf25c-f698-8379-878a-01411a891704",
+      "col_1": "FloatingPanel",
+      "col_2": "https://github.com/scenee/FloatingPanel",
+      "col_3": "Flexible panel presentation library for UIKit apps, useful for bottom sheets and floating panels with customizable interaction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaaaf25c-f698-8339-8c63-01bab11cb4f8",
+      "col_1": "PopupView",
+      "col_2": "https://github.com/exyte/PopupView",
+      "col_3": "SwiftUI library for implementing popups, toast messages, banners, and custom modal presentations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a4af25c-f698-828f-ae12-81f79d4d10ca",
+      "col_1": "ViewInspector",
+      "col_2": "https://github.com/nalexn/ViewInspector",
+      "col_3": "Enables runtime inspection of SwiftUI view hierarchies, useful for accessing view properties and supporting UI-related unit tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "456af25c-f698-8342-bad0-811a7b186fce",
+      "col_1": "Eureka",
+      "col_2": "https://github.com/xmartlabs/Eureka",
+      "col_3": "Form-building library for UIKit that simplifies creating dynamic forms with text fields, selectors, switches, and validation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b9af25c-f698-83c1-82de-01e94130661a",
+      "col_1": "SkeletonUI",
+      "col_2": "https://github.com/CSolanaM/SkeletonUI",
+      "col_3": "SwiftUI library for displaying skeleton loading placeholders while content is being fetched or prepared.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "704af25c-f698-83ce-9261-01e356a8d0d8",
+      "col_1": "SwiftUIX",
+      "col_2": "https://github.com/SwiftUIX/SwiftUIX",
+      "col_3": "Open-source library that extends SwiftUI with additional views, controls, and compatibility utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a8af25c-f698-83d6-a08b-014630044d76",
+      "col_1": "SwiftUI",
+      "col_2": "https://developer.apple.com/xcode/swiftui/",
+      "col_3": "Apple's native declarative UI framework for building iOS interfaces with reusable views, layouts, controls, and modifiers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

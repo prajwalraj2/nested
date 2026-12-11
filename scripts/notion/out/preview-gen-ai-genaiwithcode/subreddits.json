@@ -1,0 +1,299 @@
+{
+  "slug": "subreddits",
+  "notionId": "0e2af25c-f698-8327-a412-01c0cac7f0f3",
+  "dbId": "943af25c-f698-82ae-8ba7-811d67004cb9",
+  "pageId": "84f5d5fd-133e-451c-987b-5e5cf6ca75eb",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "916af25c-f698-83f7-823e-818e948c7b68",
+      "col_1": "r/ComfyUI",
+      "col_2": "https://www.reddit.com/r/comfyui/",
+      "col_3": "ComfyUI workflows, generative AI pipelines, nodes, models, image and video generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1aaf25c-f698-8343-8277-01931e6dc9d8",
+      "col_1": "r/LocalLLaMA",
+      "col_2": "https://www.reddit.com/r/LocalLLaMA/",
+      "col_3": "Discussions about running open-source LLMs locally, including quantization, fine-tuning, hardware, and self-hosted AI setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62aaf25c-f698-829a-bfcd-01382d72b6d8",
+      "col_1": "r/ClaudeAI",
+      "col_2": "https://www.reddit.com/r/ClaudeAI/",
+      "col_3": "Claude models, AI applications, prompting, coding, and AI-assisted development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5caf25c-f698-82d5-9c12-81ea3e70fef9",
+      "col_1": "r/StableDiffusion",
+      "col_2": "https://www.reddit.com/r/StableDiffusion/",
+      "col_3": "Generative image AI, diffusion models, image generation, fine-tuning, and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69caf25c-f698-8226-8ed9-015e36e99fd7",
+      "col_1": "r/LLMDevs",
+      "col_2": "https://www.reddit.com/r/LLMDevs/",
+      "col_3": "LLM application development, AI engineering, model APIs, agents, and production LLM systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed1af25c-f698-8399-bf73-018761fc64af",
+      "col_1": "r/ChatGPT",
+      "col_2": "https://www.reddit.com/r/ChatGPT/",
+      "col_3": "ChatGPT applications, prompting, AI workflows, capabilities, and practical use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2edaf25c-f698-8313-959f-81a83583fdd0",
+      "col_1": "r/singularity",
+      "col_2": "https://www.reddit.com/r/singularity/",
+      "col_3": "AI progress, advanced AI systems, AGI, automation, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e50af25c-f698-8237-b16a-01c72c065c53",
+      "col_1": "r/LLMDevs",
+      "col_2": "https://www.reddit.com/r/LLMDevs/",
+      "col_3": "A community focused on building, deploying, and optimizing LLM-powered applications, agents, and AI systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c00af25c-f698-828d-a8e4-81ab42296cc7",
+      "col_1": "r/ArtificialInteligence",
+      "col_2": "https://www.reddit.com/r/ArtificialInteligence/",
+      "col_3": "Broad discussions about artificial intelligence, including AI news, research, developments, debates, and industry trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7baf25c-f698-82c4-8d1c-819d676c7cde",
+      "col_1": "r/Rag",
+      "col_2": "https://www.reddit.com/r/Rag/",
+      "col_3": "Retrieval-Augmented Generation, RAG architectures, retrieval, reranking, vector search, and implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8efaf25c-f698-82fd-baee-01afae1274d4",
+      "col_1": "r/LLM",
+      "col_2": "https://www.reddit.com/r/LLM/",
+      "col_3": "Large language models, LLM research, applications, models, and engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18faf25c-f698-8284-b878-81ea292eebb9",
+      "col_1": "r/Python",
+      "col_2": "https://www.reddit.com/r/Python/",
+      "col_3": "The official Python community for Reddit, covering Python news, packages, programming discussions, and related information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "884af25c-f698-8374-8f96-01ebf3d958bd",
+      "col_1": "r/AItools",
+      "col_2": "https://www.reddit.com/r/AItools/",
+      "col_3": "AI tools, applications, workflows, automation, and emerging generative AI products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "606af25c-f698-824f-8d76-011c18310f9a",
+      "col_1": "r/learnmachinelearning",
+      "col_2": "https://www.reddit.com/r/learnmachinelearning/",
+      "col_3": "Learning machine learning, practical projects, concepts, tutorials, and implementation questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d9af25c-f698-83c3-ae1e-811d7c50019b",
+      "col_1": "r/PromptEngineering",
+      "col_2": "https://www.reddit.com/r/PromptEngineering/",
+      "col_3": "Discussions about prompt engineering techniques, best practices, experiments, research, and prompt optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84aaf25c-f698-82a4-9fe1-01f2e9565757",
+      "col_1": "r/AIResearch",
+      "col_2": "https://www.reddit.com/r/AIResearch/",
+      "col_3": "Artificial intelligence research, papers, experiments, models, and emerging techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aeaf25c-f698-83ee-ab6d-8197a4a009b8",
+      "col_1": "r/LanguageTechnology",
+      "col_2": "https://www.reddit.com/r/LanguageTechnology/",
+      "col_3": "Language technology, NLP, computational linguistics, language models, and related AI systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17daf25c-f698-82ef-b1d8-81471fb6feab",
+      "col_1": "r/PromptDesign",
+      "col_2": "https://www.reddit.com/r/PromptDesign/",
+      "col_3": "Prompt design, optimization, structured prompting, and generative AI interaction techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f09af25c-f698-83f9-b1e1-01ac8cc857f0",
+      "col_1": "r/AI_Programming",
+      "col_2": "https://www.reddit.com/r/AI_Programming/",
+      "col_3": "AI-assisted programming, LLM coding, developer tools, and AI-powered software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-821d-b0ff-81a0722fdfb6",
+      "col_1": "r/LangChain",
+      "col_2": "https://www.reddit.com/r/LangChain/",
+      "col_3": "Development discussions, troubleshooting, projects, and technical topics related to LangChain and LangGraph.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-827e-94e1-0119446b62aa",
+      "col_1": "r/OpenAI",
+      "col_2": "https://www.reddit.com/r/OpenAI/",
+      "col_3": "OpenAI models, APIs, AI applications, model capabilities, and development discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "575af25c-f698-82bf-b1c6-81e927d0a4c7",
+      "col_1": "r/AI_Agents",
+      "col_2": "https://www.reddit.com/r/AI_Agents/",
+      "col_3": "AI agent development, autonomous agents, agent architectures, tools, and agentic workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3feaf25c-f698-8396-b9c7-81bb549053ee",
+      "col_1": "r/AgentsOfAI/",
+      "col_2": "https://www.reddit.com/r/AgentsOfAI/",
+      "col_3": "r/AgentsOfAI is a Reddit community focused on AI agents, autonomous systems, agentic workflows, and discussions around tools, frameworks, and advancements in AI automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "618af25c-f698-82a5-98ca-017411fe4541",
+      "col_1": "r/GenerativeAI",
+      "col_2": "https://www.reddit.com/r/GenerativeAI/",
+      "col_3": "Generative AI models, applications, techniques, tools, and developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5caf25c-f698-8319-be51-019219d4fba6",
+      "col_1": "r/mcp",
+      "col_2": "https://www.reddit.com/r/mcp/",
+      "col_3": "Discussions around Model Context Protocol (MCP), tool integration, AI agents, and structured communication between models and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "923af25c-f698-8376-947f-0104ee5ee82b",
+      "col_1": "r/AGI",
+      "col_2": "https://www.reddit.com/r/AGI/",
+      "col_3": "Artificial General Intelligence concepts, research, systems, and developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "660af25c-f698-83a8-aedf-811e50933a5e",
+      "col_1": "r/AIDiscussion",
+      "col_2": "https://www.reddit.com/r/AIDiscussion/",
+      "col_3": "r/AIDiscussion is a Reddit community for discussing AI technologies, sharing industry updates, exploring new AI tools, and exchanging ideas, insights, and opinions on artificial intelligence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a10af25c-f698-8391-bf94-01fe2338a37f",
+      "col_1": "r/GeminiAI",
+      "col_2": "https://www.reddit.com/r/GeminiAI/",
+      "col_3": "Google Gemini models, APIs, applications, and generative AI use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b0af25c-f698-83b4-ae10-01d2df0ea8ce",
+      "col_1": "r/MachineLearning",
+      "col_2": "https://www.reddit.com/r/MachineLearning/",
+      "col_3": "Machine learning research, models, algorithms, engineering, and AI development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "447af25c-f698-829b-805c-01b53859be73",
+      "col_1": "r/AgenticAI",
+      "col_2": "https://www.reddit.com/r/AgenticAI/",
+      "col_3": "Agentic AI systems, autonomous workflows, multi-agent systems, and AI agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "417af25c-f698-82ea-b1fe-818ea272f0f6",
+      "col_1": "r/artificial",
+      "col_2": "https://www.reddit.com/r/artificial/",
+      "col_3": "r/artificial is a Reddit community where members discuss artificial intelligence, share the latest AI news, explore emerging technologies, and exchange insights, tools, and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc5af25c-f698-8217-babe-016b8ba6dde6",
+      "col_1": "r/DeepLearning",
+      "col_2": "https://www.reddit.com/r/DeepLearning/",
+      "col_3": "Deep learning research, neural networks, architectures, training, and AI engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "203af25c-f698-834f-b535-01471b8d323c",
+      "col_1": "r/LocalLLM",
+      "col_2": "https://www.reddit.com/r/LocalLLM/",
+      "col_3": "Local LLM deployment, inference, model optimization, hardware, and self-hosted AI.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

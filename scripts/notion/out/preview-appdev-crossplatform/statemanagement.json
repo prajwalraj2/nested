@@ -1,0 +1,222 @@
+{
+  "slug": "statemanagement",
+  "notionId": "85baf25c-f698-8225-ae91-016e3fd25c64",
+  "dbId": "685af25c-f698-8238-afb8-019e677ff963",
+  "pageId": "7246d2a6-938c-4872-b6bf-c4a704faea77",
+  "pageTitle": "State Management Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 22 values are URLs",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dedaf25c-f698-822e-99b6-81d1de54f708",
+      "col_1": "NgRx",
+      "col_2": "https://ngrx.io/",
+      "col_3": "Reactive state management ecosystem for Angular applications, including stores, effects, and entity management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22caf25c-f698-8298-9207-01746b7b9e4d",
+      "col_1": "The Composable Architecture (TCA)",
+      "col_2": "https://github.com/pointfreeco/swift-composable-architecture",
+      "col_3": "Swift architecture and state management library for building testable applications with explicit state, actions, and effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abfaf25c-f698-83b6-a9e7-81ccd7077d6c",
+      "col_1": "Reatom",
+      "col_2": "https://www.reatom.dev/",
+      "col_3": "Reactive state management framework for TypeScript applications with composable atoms and derived state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16faf25c-f698-8350-827a-01bd5a4ccecd",
+      "col_1": "ReSwift",
+      "col_2": "https://github.com/ReSwift/ReSwift",
+      "col_3": "Redux-inspired state management library for Swift applications; check maintenance and compatibility before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d8af25c-f698-83a4-9d49-012aa606f70d",
+      "col_1": "React Context",
+      "col_2": "https://react.dev/learn/passing-data-deeply-with-context",
+      "col_3": "Built-in React mechanism for sharing values such as themes, settings, and authenticated-user data across component trees.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c1af25c-f698-839e-86f3-01a6eddfb983",
+      "col_1": "Redux",
+      "col_2": "https://redux.js.org/",
+      "col_3": "Predictable state container with a unidirectional data flow, usable in JavaScript applications beyond React.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d8af25c-f698-83db-bdb7-813b5223b8d5",
+      "col_1": "TanStack Store",
+      "col_2": "https://tanstack.com/store/latest",
+      "col_3": "Framework-agnostic reactive store for managing state in JavaScript and TypeScript applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5abaf25c-f698-829a-afb7-016138e23d19",
+      "col_1": "MobX.dart",
+      "col_2": "https://mobx.netlify.app/",
+      "col_3": "Reactive state management for Dart and Flutter using observables, actions, and reactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "768af25c-f698-8322-a327-810346b095b3",
+      "col_1": "XState",
+      "col_2": "https://stately.ai/docs/xstate",
+      "col_3": "State machine and statechart library for modeling complex UI flows, workflows, and application behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44eaf25c-f698-832a-a3a8-01ebe7392156",
+      "col_1": "GetX",
+      "col_2": "https://pub.dev/packages/get",
+      "col_3": "Flutter ecosystem library offering reactive state management, dependency injection, and navigation utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-8396-bc0f-0149717c741d",
+      "col_1": "Jotai",
+      "col_2": "https://jotai.org/",
+      "col_3": "Atomic state management library for React with composable state units and derived values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f9af25c-f698-83a3-bfa1-019f7971aa46",
+      "col_1": "Provider",
+      "col_2": "https://pub.dev/packages/provider",
+      "col_3": "Flutter dependency injection and state propagation solution built around widgets and change notifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "521af25c-f698-8287-b43e-81867a7e76b6",
+      "col_1": "Recoil",
+      "col_2": "https://recoiljs.org/",
+      "col_3": "Atom-and-selector state management library designed for React; check its current maintenance status before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5caf25c-f698-8211-bd22-01c8aeba62dc",
+      "col_1": "BLoC",
+      "col_2": "https://bloclibrary.dev/",
+      "col_3": "Flutter state management library that separates business logic from UI through events and state streams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b3af25c-f698-8210-b352-81af57d63f3f",
+      "col_1": "MobX",
+      "col_2": "https://mobx.js.org/",
+      "col_3": "Reactive state management library that automatically tracks observable data and updates dependent UI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c86af25c-f698-82f4-b645-81ebde3cdc1d",
+      "col_1": "Riverpod",
+      "col_2": "https://riverpod.dev/",
+      "col_3": "Reactive state management and dependency injection solution for Flutter and Dart applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c9af25c-f698-82fb-b6b6-81b795a09fc9",
+      "col_1": "Mavericks",
+      "col_2": "https://github.com/airbnb/mavericks",
+      "col_3": "Android state management and architecture framework originally developed by Airbnb; verify current maintenance before choosing it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8baf25c-f698-8307-b447-01ee6db6429a",
+      "col_1": "Zustand",
+      "col_2": "https://zustand.docs.pmnd.rs/",
+      "col_3": "Lightweight state management library for React applications with a simple store-based API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e0af25c-f698-82b7-8d88-819f4cfe8d63",
+      "col_1": "Vuex",
+      "col_2": "https://vuex.vuejs.org/",
+      "col_3": "Centralized state management library for Vue; primarily relevant to existing Vue applications, as Pinia is generally preferred for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81daf25c-f698-82b1-bd91-0140d8a0e971",
+      "col_1": "Kotlin StateFlow",
+      "col_2": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/",
+      "col_3": "Kotlin coroutine primitive for representing observable state in Android and Kotlin Multiplatform applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f3af25c-f698-8322-853a-01f3fc35d4fb",
+      "col_1": "Redux Toolkit",
+      "col_2": "https://redux-toolkit.js.org/",
+      "col_3": "Standardized Redux approach for managing predictable global state in React and React Native applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d46af25c-f698-8393-8630-0103660d58e6",
+      "col_1": "Pinia",
+      "col_2": "https://pinia.vuejs.org/",
+      "col_3": "Official state management library for Vue applications, with TypeScript support and modular stores.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

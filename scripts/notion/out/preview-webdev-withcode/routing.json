@@ -1,0 +1,133 @@
+{
+  "slug": "routing",
+  "notionId": "01daf25c-f698-8340-92b6-017686ba8a41",
+  "dbId": "fadaf25c-f698-833d-962d-814bee83be04",
+  "pageId": "51d6a587-a91f-4f58-90bd-adec63769f80",
+  "pageTitle": "Routing & Navigation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "27eaf25c-f698-8252-9a99-01548c423cdc",
+      "col_1": "TanStack Router",
+      "col_2": "https://tanstack.com/router/",
+      "col_3": "Type-safe router with validated search parameters, nested routes, route loaders, preloading, and strong TypeScript integration.\n\nTanStack Router Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "175af25c-f698-8233-93af-017e3c50ad66",
+      "col_1": "Universal Router",
+      "col_2": "https://github.com/kriasoft/universal-router",
+      "col_3": "Framework-agnostic router that maps URL paths to asynchronous route handlers and can be used in both client and server environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "291af25c-f698-8241-aca3-81401b49b450",
+      "col_1": "Vue Router",
+      "col_2": "https://router.vuejs.org/",
+      "col_3": "Official router for Vue, supporting nested and dynamic routes, navigation guards, route parameters, and browser history.\n\nVue Router\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f91af25c-f698-8357-8ac4-8149eac4bee0",
+      "col_1": "React Router",
+      "col_2": "https://reactrouter.com/",
+      "col_3": "Popular routing solution for React applications, supporting nested routes, dynamic parameters, layouts, navigation, and data loading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf6af25c-f698-8221-a0b3-8155f2de5cd0",
+      "col_1": "Wouter",
+      "col_2": "https://github.com/molefrog/wouter",
+      "col_3": "Minimal React routing library offering hooks and components for route matching and navigation with a small footprint.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47daf25c-f698-8330-8b12-01b3b58440ed",
+      "col_1": "Routify",
+      "col_2": "https://routify.dev/",
+      "col_3": "File-based routing solution for Svelte projects, designed to simplify route definitions and nested page structures. Check its current compatibility with your Svelte version before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a12af25c-f698-832c-9e23-810624dd5746",
+      "col_1": "Navi",
+      "col_2": "https://github.com/frontarm/navi",
+      "col_3": "React routing library designed around declarative routes and asynchronous page loading; most relevant when maintaining existing Navi-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1eaf25c-f698-8241-ab43-01843eda59a6",
+      "col_1": "Ember Router",
+      "col_2": "https://guides.emberjs.com/",
+      "col_3": "Built-in routing system in Ember.js, supporting nested routes, URL-driven application state, and route-based data loading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58caf25c-f698-8342-93cb-81d4aa50f1ef",
+      "col_1": "Navigo",
+      "col_2": "https://github.com/krasimir/navigo",
+      "col_3": "Lightweight JavaScript router for handling browser navigation and URL patterns without requiring a large application framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dfaf25c-f698-82a0-bd63-017cdfcab5d2",
+      "col_1": "Angular Router",
+      "col_2": "https://angular.dev/guide/routing",
+      "col_3": "Official Angular routing system with route guards, lazy loading, nested routes, redirects, and programmatic navigation.\n\nAngular",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

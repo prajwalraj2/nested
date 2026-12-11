@@ -1,0 +1,180 @@
+{
+  "slug": "structuredoutputs",
+  "notionId": "5b6af25c-f698-8275-a297-012ecc153897",
+  "dbId": "f15af25c-f698-8278-bfd3-817f419e1fd7",
+  "pageId": "75daa868-612b-4f80-ad35-022effbd6d54",
+  "pageTitle": "Structured outputs and schema generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eceaf25c-f698-82f5-9125-8118daed3315",
+      "col_1": "JSON Schema Generator",
+      "col_2": "https://transform.tools/json-to-json-schema",
+      "col_3": "Browser-based utility for deriving a JSON Schema from sample JSON data, useful for quickly prototyping output contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d26af25c-f698-8301-bb65-8194d8e4f103",
+      "col_1": "Ajv",
+      "col_2": "https://ajv.js.org/",
+      "col_3": "High-performance JSON Schema validator for JavaScript and TypeScript applications; useful for checking model outputs before processing them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be6af25c-f698-8367-9d74-01d65b82fcc6",
+      "col_1": "TypeBox",
+      "col_2": "https://github.com/sinclairzx81/typebox",
+      "col_3": "TypeScript library for creating JSON Schema objects that can also produce static TypeScript types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "427af25c-f698-83b8-b079-0140d6ba41f0",
+      "col_1": "Guardrails AI",
+      "col_2": "https://www.guardrailsai.com/",
+      "col_3": "Define output specifications and validators to check model responses and handle invalid or undesirable outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa1af25c-f698-8224-a02b-81e545462dd1",
+      "col_1": "JSON Schema",
+      "col_2": "https://json-schema.org/",
+      "col_3": "Standard for describing the structure, types, required fields, and constraints of JSON documents. Useful as a provider-independent schema foundation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "212af25c-f698-82a6-a7d7-0154e335a345",
+      "col_1": "Guidance",
+      "col_2": "https://github.com/guidance-ai/guidance",
+      "col_3": "Library for controlling LLM generation with structured templates, constraints, and programmatic generation flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a9af25c-f698-8352-b01f-819528c261b6",
+      "col_1": "Outlines",
+      "col_2": "https://dottxt-ai.github.io/outlines/",
+      "col_3": "Structured-generation library for constraining model outputs to formats such as JSON and other supported structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e7af25c-f698-82c2-a299-01020700e1d4",
+      "col_1": "LM Format Enforcer",
+      "col_2": "https://github.com/noamgat/lm-format-enforcer",
+      "col_3": "Constrains supported local model generation to formats such as JSON Schema and regular-expression patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1caf25c-f698-83a1-b66a-015b6075f742",
+      "col_1": "BAML",
+      "col_2": "https://docs.boundaryml.com/",
+      "col_3": "Framework for defining typed LLM functions, schemas, and prompt templates, with generated client interfaces and validation support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28daf25c-f698-821a-b6c6-8180fb0a8236",
+      "col_1": "Instructor",
+      "col_2": "https://python.useinstructor.com/",
+      "col_3": "Python library for extracting structured data from LLMs using Pydantic models, with validation and retry workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18eaf25c-f698-83af-8a6e-81f2006dfd25",
+      "col_1": "Zod",
+      "col_2": "https://zod.dev/",
+      "col_3": "TypeScript-first schema validation for defining data structures, validating parsed outputs, and inferring static types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b7af25c-f698-83d8-bf52-81c0441af7d6",
+      "col_1": "Jsonformer",
+      "col_2": "https://github.com/1rgs/jsonformer",
+      "col_3": "Lightweight approach to generating structured JSON with supported Hugging Face models by controlling parts of the JSON-generation process.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4acaf25c-f698-8268-8279-017d03b575b4",
+      "col_1": "Pydantic",
+      "col_2": "https://docs.pydantic.dev/latest/",
+      "col_3": "Define and validate typed Python data models, parse model-generated data, and generate JSON Schema from Python types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c06af25c-f698-822a-87eb-810d7a45e416",
+      "col_1": "Gemini Structured Outputs",
+      "col_2": "https://ai.google.dev/gemini-api/docs/structured-output",
+      "col_3": "Generate structured responses using JSON Schema and typed schemas, including Pydantic-based workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b8af25c-f698-83f5-9c4f-01f0043f2251",
+      "col_1": "Anthropic Claude Structured Outputs",
+      "col_2": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs",
+      "col_3": "Generate schema-conforming JSON responses and use strict tool-input schemas for supported Claude models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caeaf25c-f698-8380-a16e-01afeff01db3",
+      "col_1": "OpenAI Structured Outputs",
+      "col_2": "https://developers.openai.com/api/docs/guides/structured-outputs",
+      "col_3": "Constrain supported model responses to a specified JSON Schema, with SDK support for Pydantic and Zod.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "multitrack",
+  "notionId": "2b0af25c-f698-83b6-96cc-8130c4e676fa",
+  "dbId": "1f6af25c-f698-832e-8a05-81dfdcb0b349",
+  "pageId": "5370b92c-9662-4aa8-b32d-ef58f6b2dd91",
+  "pageTitle": "Multitrack recording tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cdaaf25c-f698-82bf-b807-81fdb19c8f35",
+      "col_1": "Cleanfeed",
+      "col_2": "https://cleanfeed.net/",
+      "col_3": "Browser-based remote audio recording and broadcast-quality conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "916af25c-f698-8322-8ebc-012d41c3299e",
+      "col_1": "Zencastr",
+      "col_2": "https://zencastr.com/",
+      "col_3": "Remote podcast recording with individual tracks for supported recording plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6acaf25c-f698-8304-8908-81ab935d8662",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/",
+      "col_3": "Remote recording with separate participant tracks for post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b32af25c-f698-8258-9d56-011b338e1084",
+      "col_1": "Hindenburg",
+      "col_2": "https://hindenburg.com/",
+      "col_3": "Spoken-word production for interviews, narrative podcasts and dialogue-heavy shows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba8af25c-f698-8205-b3e5-81462e216e9a",
+      "col_1": "Logic Pro",
+      "col_2": "https://www.apple.com/logic-pro/",
+      "col_3": "Advanced multitrack recording and mixing on macOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-82b7-9cf5-81ccacaa35f4",
+      "col_1": "GarageBand",
+      "col_2": "https://www.apple.com/mac/garageband/",
+      "col_3": "Record and layer voice, music, jingles and other audio on Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "221af25c-f698-8336-8ee0-81378ee1d488",
+      "col_1": "Pro Tools",
+      "col_2": "https://www.avid.com/pro-tools",
+      "col_3": "Professional multitrack recording and production for complex sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "504af25c-f698-831c-b6de-01d622a23ecf",
+      "col_1": "Ardour",
+      "col_2": "https://ardour.org/",
+      "col_3": "Multitrack audio recording, routing, editing and mixing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-836e-a393-010da21ef625",
+      "col_1": "Waveform Free",
+      "col_2": "https://www.tracktion.com/products/waveform-free",
+      "col_3": "Free DAW with multitrack recording and dialogue-editing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82baf25c-f698-8279-8dc6-010d73db7ca6",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/in/products/audition.html",
+      "col_3": "Multitrack recording with track-level monitoring and detailed mixing controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c76af25c-f698-8207-a642-818f391ec359",
+      "col_1": "Audacity",
+      "col_2": "https://www.audacityteam.org/",
+      "col_3": "Record and edit multiple tracks for straightforward podcast production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aeaf25c-f698-8314-b9cd-01222684cb7b",
+      "col_1": "REAPER",
+      "col_2": "https://www.reaper.fm/",
+      "col_3": "Record each host, guest, music bed and effect on separate tracks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

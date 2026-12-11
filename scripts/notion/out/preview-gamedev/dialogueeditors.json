@@ -1,0 +1,124 @@
+{
+  "slug": "dialogueeditors",
+  "notionId": "25baf25c-f698-8225-9879-8108a597a76e",
+  "dbId": "ea0af25c-f698-83fd-88ea-011137c8e552",
+  "pageId": "17988508-8408-49c9-a824-88881b185a40",
+  "pageTitle": "Dialogue & Branching Narrative Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "32eaf25c-f698-82c3-baf8-0148eeb8011d",
+      "col_1": "Yarn Spinner",
+      "col_2": "https://www.yarnspinner.dev/",
+      "col_3": "In-game dialogue integrated with popular game engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1caf25c-f698-820e-a725-01849a8b0201",
+      "col_1": "Dialogic",
+      "col_2": "https://dialogic.pro/",
+      "col_3": "Dialogue workflows for Godot developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d2af25c-f698-82de-b4d8-017e14e677f7",
+      "col_1": "articy:draft X",
+      "col_2": "https://www.articy.com/en/",
+      "col_3": "Large-scale narrative projects and interconnected dialogue systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "809af25c-f698-82bb-bbc7-01775383daed",
+      "col_1": "Ren'Py",
+      "col_2": "https://www.renpy.org/",
+      "col_3": "Visual novels and character-driven branching stories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccbaf25c-f698-821d-8026-819024e72193",
+      "col_1": "Dialogue System for Unity",
+      "col_2": "https://www.pixelcrushers.com/dialogue-system/",
+      "col_3": "Feature-rich dialogue implementation in Unity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "031af25c-f698-83a4-94ad-01cb50e2375b",
+      "col_1": "ink / Inky",
+      "col_2": "https://www.inklestudios.com/ink/",
+      "col_3": "Complex branching narratives and reusable dialogue structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5aaf25c-f698-83e7-a56d-01d0720aaff8",
+      "col_1": "Arcweave",
+      "col_2": "https://arcweave.com/",
+      "col_3": "Visual authoring, collaboration, and rapid narrative playtesting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b08af25c-f698-832f-9562-814b58defbb6",
+      "col_1": "Twine",
+      "col_2": "https://twinery.org/",
+      "col_3": "Beginner-friendly, visual branching stories.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "freightforwarders",
+  "notionId": "9d0af25c-f698-826c-afea-01f3cd000a6d",
+  "dbId": "b9caf25c-f698-8363-9c5e-01b90acbe03a",
+  "pageId": "53bd0356-2065-4679-b49c-228c9ad7fbfe",
+  "pageTitle": "International Freight Forwarder Discovery",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "656af25c-f698-83cf-91fd-815291d89837",
+      "col_1": "Flexport",
+      "col_2": "https://www.flexport.com/",
+      "col_3": "Digital freight forwarder offering international ocean and air shipping, customs support, and shipment visibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "33aaf25c-f698-82b6-8446-01324676e9a4",
+      "col_1": "Rhenus Logistics",
+      "col_2": "https://www.rhenus.group/",
+      "col_3": "Global logistics provider with air and ocean freight, customs services, and multimodal transport options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "28eaf25c-f698-824b-b5b8-01e515c7623b",
+      "col_1": "DB Schenker",
+      "col_2": "https://www.dbschenker.com/",
+      "col_3": "International freight and logistics services covering air, ocean, land transportation, and supply chains.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3abaf25c-f698-8330-802c-81dbf42c0be9",
+      "col_1": "Kuehne+Nagel",
+      "col_2": "https://home.kuehne-nagel.com/",
+      "col_3": "Global logistics provider for ocean, air, road, and contract logistics; its myKN platform supports quotes, bookings, and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bcdaf25c-f698-8363-af51-81f2003af641",
+      "col_1": "ACAAI - Air Cargo Agents Association of India",
+      "col_2": "https://www.acaai.in/",
+      "col_3": "Industry association for India's air cargo agents; useful when searching for air freight forwarding contacts and industry connections.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "955af25c-f698-82d1-b621-81ae4194b612",
+      "col_1": "Freightos",
+      "col_2": "https://www.freightos.com/",
+      "col_3": "Compare freight options and access digital booking and freight management tools.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "258af25c-f698-8213-9803-0183f3974127",
+      "col_1": "FFFAI - Federation of Freight Forwarders' Associations in India",
+      "col_2": "https://www.fffai.org/",
+      "col_3": "Indian industry federation representing freight-forwarding associations. Useful for locating regional associations and connecting with the freight-forwarding ecosystem.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ec1af25c-f698-8315-99be-81f84ee9ebbd",
+      "col_1": "Expeditors",
+      "col_2": "https://www.expeditors.com/",
+      "col_3": "Global logistics company offering air and ocean freight, customs brokerage, and supply-chain services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2d7af25c-f698-831f-b588-816f8a4a4803",
+      "col_1": "LOGNET Global - Network",
+      "col_2": "https://www.lognetglobal.com/",
+      "col_3": "International freight forwarding network connecting independent logistics companies and overseas agents. Its news section also identifies new member companies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "89aaf25c-f698-830e-b412-8192ff82355d",
+      "col_1": "C.H. Robinson",
+      "col_2": "https://www.chrobinson.com/",
+      "col_3": "Freight and logistics provider with international forwarding, transportation management, and shipment coordination.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "46daf25c-f698-821f-99a9-81747650022c",
+      "col_1": "JCtrans - Global Freight Forwarder Directory",
+      "col_2": "https://www.jctrans.com/en/directory/",
+      "col_3": "International directory and logistics network for discovering freight forwarders, checking company profiles and sending business enquiries.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "42daf25c-f698-836c-8b47-811cff1e7603",
+      "col_1": "IATA CargoLink",
+      "col_2": "https://www.iata.org/en/publications/directories/cargolink/directory/",
+      "col_3": "Global directory of cargo professionals, including freight forwarders, airlines, airports and cargo service providers. Particularly useful for air freight partners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "676af25c-f698-8261-95d1-01d104cb4f14",
+      "col_1": "FIATA - Freight Forwarder Directory",
+      "col_2": "https://fiata.org/directory/",
+      "col_3": "Search FIATA member associations and individual freight forwarding companies by country. The India directory includes Indian forwarders and industry associations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8cbaf25c-f698-83d0-9a69-01b698022b75",
+      "col_1": "DSV",
+      "col_2": "https://www.dsv.com/",
+      "col_3": "International transport and logistics provider with air, sea, road, and project cargo services.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

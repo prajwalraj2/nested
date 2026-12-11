@@ -1,0 +1,117 @@
+{
+  "slug": "occlusion",
+  "notionId": "420af25c-f698-805a-a111-dd4a07ccd37f",
+  "dbId": "a67af25c-f698-834b-aaa1-81fafff181ff",
+  "pageId": "e131837c-b9b5-4611-b247-5b34a4694ccf",
+  "pageTitle": "Segmentation & Occlusion Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4d5af25c-f698-83a6-84ec-0140e6d49a89",
+      "col_1": "ARKit Person Segmentation",
+      "col_2": "https://developer.apple.com/documentation/arkit/arconfiguration/framesemantics-swift.struct/personsegmentation",
+      "col_3": "Provides person segmentation on supported Apple devices, helping virtual content interact visually with people in the camera view.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-8365-98f8-818b048416df",
+      "col_1": "ARCore Depth API",
+      "col_2": "https://developers.google.com/ar/develop/depth",
+      "col_3": "Estimates scene depth from supported Android devices, helping virtual objects be occluded by real-world objects and improving depth-aware placement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30eaf25c-f698-833a-9437-81a7d843b99f",
+      "col_1": "MediaPipe Image Segmenter",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/vision/image_segmenter",
+      "col_3": "Separates images into semantic regions or classes using machine-learning models. Useful for custom person, background, and object segmentation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01eaf25c-f698-8288-a7b1-819c0e95c274",
+      "col_1": "Segment Anything (SAM 2)",
+      "col_2": "https://github.com/facebookresearch/sam2",
+      "col_3": "Segments selected objects in images and videos. Useful for building custom scene-understanding and content-authoring workflows; it is not a complete real-time AR occlusion SDK.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "538af25c-f698-8397-8a57-0193bd1f2cd4",
+      "col_1": "Unity Sentis",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.sentis@latest",
+      "col_3": "Runs supported neural-network models inside Unity, allowing developers to integrate custom segmentation models into application workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4caf25c-f698-82a8-b4ba-01d01632d90c",
+      "col_1": "Robust Video Matting (RVM)",
+      "col_2": "https://github.com/PeterL1n/RobustVideoMatting",
+      "col_3": "Open-source neural network for extracting foreground subjects from video. Useful for virtual backgrounds and custom person-compositing pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23baf25c-f698-83bf-85ba-01269d27eecd",
+      "col_1": "Unity AR Foundation Occlusion",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/manual/features/occlusion.html",
+      "col_3": "Provides a unified Unity workflow for supported platform occlusion features, including environment-depth and human-segmentation data where available.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

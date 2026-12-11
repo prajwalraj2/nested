@@ -1,0 +1,152 @@
+{
+  "slug": "kotlinmultiplatform",
+  "notionId": "f38af25c-f698-82e3-8b8b-01e4cfdebc95",
+  "dbId": "368af25c-f698-825f-b645-01d21e5fae6d",
+  "pageId": "0493d916-1dd9-448a-884a-4d10780b8052",
+  "pageTitle": "Kotlin Multiplatform Development Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "89daf25c-f698-833c-8db6-0154de7efa74",
+      "col_1": "Kotlin Multiplatform Samples",
+      "col_2": "https://github.com/Kotlin/kmp-samples",
+      "col_3": "Collection of sample projects demonstrating Kotlin Multiplatform architecture and implementation patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbaaf25c-f698-83a9-9c27-812f407e87a4",
+      "col_1": "klibs.io",
+      "col_2": "https://klibs.io/",
+      "col_3": "Search platform for discovering Kotlin Multiplatform-compatible libraries and dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5beaf25c-f698-8258-9e67-016068fd06ba",
+      "col_1": "KDoctor",
+      "col_2": "https://github.com/Kotlin/kdoctor",
+      "col_3": "Diagnostic tool that checks development environment configuration for Kotlin Multiplatform and native targets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "397af25c-f698-83d4-81a4-0146348db63a",
+      "col_1": "SKIE",
+      "col_2": "https://skie.touchlab.co/",
+      "col_3": "Tool that improves Kotlin Multiplatform interoperability with Swift, including mapping Kotlin flows to Swift asynchronous sequences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d4af25c-f698-8222-9cad-0192b3c09c32",
+      "col_1": "KMP-NativeCoroutines",
+      "col_2": "https://github.com/rickclephas/KMP-NativeCoroutines",
+      "col_3": "Library that helps expose Kotlin coroutines and flows to Swift concurrency, Combine, and RxSwift.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "999af25c-f698-838b-bc76-0173861f09b8",
+      "col_1": "KMP Wizard",
+      "col_2": "https://kmp.jetbrains.com/",
+      "col_3": "Project generator for creating Kotlin Multiplatform starter projects with selected platforms and configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f83af25c-f698-83b8-b7d0-8151674a58ef",
+      "col_1": "Kotlin/Native",
+      "col_2": "https://kotlinlang.org/docs/native-overview.html",
+      "col_3": "Kotlin compiler technology for producing native binaries, including those used in iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-8282-b8db-81a750d097f8",
+      "col_1": "Gradle",
+      "col_2": "https://gradle.org/",
+      "col_3": "Build automation system used to configure, compile, and manage Kotlin Multiplatform projects and dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb5af25c-f698-826c-9c48-8182513d8117",
+      "col_1": "Kotlin Toolchain",
+      "col_2": "https://kotlinlang.org/docs/multiplatform/kotlin-toolchain.html",
+      "col_3": "Tooling for creating and configuring Kotlin Multiplatform projects through a streamlined workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20eaf25c-f698-82fe-9e6a-01f8b6773134",
+      "col_1": "Kotlin Multiplatform IDE Plugin",
+      "col_2": "https://plugins.jetbrains.com/plugin/14936-kotlin-multiplatform",
+      "col_3": "IDE plugin providing project creation, configuration checks, and development support for Kotlin Multiplatform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f0af25c-f698-82c4-9674-01d95e1c31ea",
+      "col_1": "Compose Multiplatform",
+      "col_2": "https://www.jetbrains.com/compose-multiplatform/",
+      "col_3": "Declarative UI framework for sharing Kotlin-based interfaces across Android, iOS, desktop, and web.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-836c-96ff-81e6f94abea9",
+      "col_1": "Kotlin Multiplatform",
+      "col_2": "https://kotlinlang.org/multiplatform/",
+      "col_3": "Core technology for sharing Kotlin code across Android, iOS, desktop, web, and server platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

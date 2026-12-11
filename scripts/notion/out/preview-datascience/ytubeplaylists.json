@@ -1,0 +1,226 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "bb3af25c-f698-821e-be91-814b2b9ff6b6",
+  "dbId": "46aaf25c-f698-8328-b80c-812d7877b08c",
+  "pageId": "3f180d46-e3a8-448a-b540-90ac5352d8f6",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 44 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "224af25c-f698-8284-97e4-812dc4db9cbd",
+      "col_1": "Data Analysis with Python - Full Course for Beginners (Numpy, Pandas, Matplotlib, Seaborn)",
+      "col_2": "https://youtu.be/r-uOLxNrNk8?si=x4JCCw-tiNWCrYD6",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn Data Analysis with Python in this comprehensive tutorial for beginners, with exercises included",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-8328-a49c-813f523ed100",
+      "col_1": "Statistics - A Full University Course on Data Science Basics",
+      "col_2": "https://youtu.be/xxpc-HPKN28?si=_Q5RvRGUuy4x7kqv",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn the essentials of statistics in this complete course. This course introduces the various methods used to collect, organize, summarize, interpret and reach conclusions about data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62daf25c-f698-8358-a5bd-8138af4bf84b",
+      "col_1": "Python for Data Science - Course for Beginners (Learn Python, Pandas, NumPy, Matplotlib)",
+      "col_2": "https://youtu.be/LHBE6Q9XlzI?si=cHTK3Akq1Lju6oi_",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This Python data science course will take you from knowing nothing about Python to coding and analyzing data with Python using tools like Pandas, NumPy, and Matplotlib.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a12af25c-f698-8233-9d8f-0139400fecb3",
+      "col_1": "Learn Data Science Tutorial - Full Course for Beginners",
+      "col_2": "https://youtu.be/ua-CiDNNj30?si=FmCVhix1rSsQcCmT",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn Data Science is this full tutorial course for absolute beginners. | You'll learn the important elements of data science. You'll be introduced to the principles, practices, and tools that make data science the powerful medium for critical insight in business and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81caf25c-f698-82bb-a815-81dbded69291",
+      "col_1": "Data Analysis Projects",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3utcb9nKtanhcn8jd2E0Hp9b&si=ECyTBC9_HUbetY_R",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "List of projects with datasets that mimic a real-life situation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b0af25c-f698-82a0-8dbd-01cde4f2b194",
+      "col_1": "Mathematics, statistics for data science and machine learning",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3uuKaU2nBDwr6zrSOTzNCs0l&si=V_vKf_lJ3bzfC_DV",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Mathematics and statistics for data science and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2acaf25c-f698-837a-a5a0-01de3c08d288",
+      "col_1": "End To End Data Science Playlist",
+      "col_2": "https://youtube.com/playlist?list=PLZoTAELRMXVPS-dOaVbAux22vzqdgoGhG&si=3kZAy0q9yGdH-7Uz",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "An end-to-end data science project refers to the entire lifecycle of a data science initiative, starting from problem formulation to delivering actionable insights or deploying a model into production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f89af25c-f698-8396-93df-017986afcf7f",
+      "col_1": "Data Analyst Portfolio Projects",
+      "col_2": "https://youtube.com/playlist?list=PLUaB-1hjhk8H48Pj32z4GZgGWyylqv85f&si=yWBTc_mQFIqkkPDU",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Various End to End Project for aspiring Data Analyst to put in their resume",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "628af25c-f698-8225-b3b2-81ab3f1c5cca",
+      "col_1": "Data Analyst Bootcamp",
+      "col_2": "https://youtube.com/playlist?list=PLUaB-1hjhk8FE_XZ87vPPSfHqb6OcM0cF&si=IKj8PE3Aw6vXtQOw",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "SQL | Python | Power BI | Tableau | Machine Learning | Deep Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0aeaf25c-f698-82ec-857a-810283bbdcba",
+      "col_1": "Data Science Full Course For Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3us_ELKYSj_Fth2tIEkdKXvV&si=LpvkA8mc2LBVEpCM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "PLAY ALL Data Science Full Course For Beginners | Python Data Science Tutorial | Data Science With Pythoncodebasics122 videos 2,282,400 views Last updated on Aug 1, 2023Play all Shuffle. This is a full data science course that any beginner (not having computer science background) can follow to learn data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e01af25c-f698-8386-8898-812ca4cec4c0",
+      "col_1": "Data Science 101",
+      "col_2": "https://youtube.com/playlist?list=PLtqF5YXg7GLn0WWB_wQx7wHrIvbs0EH2e&si=FX7j4770mrCuEra9",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A collection of explainer videos on various concepts on data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "394af25c-f698-8333-a515-813daffeb10e",
+      "col_1": "Pandas Tutorial (Data Analysis In Python)",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3uuASpe-1LjfG5f14Bnozjwy&si=bA9jLhf85BEclCph",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This tutorial series covers Pandas python library. It is used widely in the field of data science and data analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c1af25c-f698-83a2-8489-81c49edc3449",
+      "col_1": "Data Science Full Course For Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3us_ELKYSj_Fth2tIEkdKXvV&si=eVl7GsyYx3hOeDc2",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This is a full data science course that any beginner (not having computer science background) can follow to learn data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "212af25c-f698-8225-95a3-01e62fed3b84",
+      "col_1": "Data Science Full Course",
+      "col_2": "https://youtu.be/aGu0fbkHhek?si=koKXFMZYaglRI-E1",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This Data Science video will start with basics of Statistics and Probability and then moves to Machine Learning and Finally ends the journey with Deep Learning and AI.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 14
+}

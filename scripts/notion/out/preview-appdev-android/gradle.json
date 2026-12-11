@@ -1,0 +1,119 @@
+{
+  "slug": "gradle",
+  "notionId": "fd0af25c-f698-8238-b6cd-014dfa3501c8",
+  "dbId": "7ffaf25c-f698-8246-8af0-81e3ace90a41",
+  "pageId": "47f1144a-c9ed-4750-b57c-6e07a20badce",
+  "pageTitle": "Gradle Build Tools & Build Configuration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "63aaf25c-f698-83f0-9f6c-01435f23c34c",
+      "col_1": "Gradle Version Catalogs",
+      "col_2": "https://docs.gradle.org/current/userguide/version_catalogs.html",
+      "col_3": "Gradle feature for centralizing dependency and plugin declarations, typically in libs.versions.toml, to simplify dependency management and maintain consistent versions across modules. Gradle Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "062af25c-f698-826e-8b34-81dc9085c0c9",
+      "col_1": "Gradle Kotlin DSL",
+      "col_2": "https://docs.gradle.org/current/userguide/kotlin_dsl.html",
+      "col_3": "Kotlin-based syntax for writing Gradle build scripts in .gradle.kts files, offering type-aware editing, code completion, and refactoring support. Gradle Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "185af25c-f698-83bb-af5c-01c560f998a8",
+      "col_1": "Gradle Versions Plugin",
+      "col_2": "https://github.com/ben-manes/gradle-versions-plugin",
+      "col_3": "Gradle plugin that reports available dependency and plugin updates, helping developers identify outdated libraries and plan dependency upgrades.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "106af25c-f698-83c8-b82a-013ca13d5ba1",
+      "col_1": "Kotlin Gradle Plugin",
+      "col_2": "https://kotlinlang.org/docs/gradle-configure-project.html",
+      "col_3": "Integrates Kotlin compilation into Gradle builds. Essential for configuring Kotlin source compilation and aligning Kotlin tooling with compatible Gradle and Android Gradle Plugin versions. Kotlin Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e6af25c-f698-82a9-9e57-813c9d5deade",
+      "col_1": "Android Gradle Plugin (AGP)",
+      "col_2": "https://developer.android.com/build",
+      "col_3": "Official Gradle plugin for building Android applications. Handles Android-specific build tasks, build variants, resource processing, APK/AAB packaging, and integration with Android SDK tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d4af25c-f698-830a-be2d-81f02ba86c09",
+      "col_1": "Gradle Doctor",
+      "col_2": "https://github.com/runningcode/gradle-doctor",
+      "col_3": "Open-source Gradle plugin that detects common build-performance problems and configuration issues, helping Android developers improve build efficiency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d2af25c-f698-8291-b174-817b5be3ad54",
+      "col_1": "Gradle",
+      "col_2": "https://gradle.org/",
+      "col_3": "Open-source build automation system used by Android projects to compile code, resolve dependencies, run tests, and package applications. Supports incremental builds, caching, parallel execution, and custom build logic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eeaf25c-f698-8225-8881-01687241bd7a",
+      "col_1": "Gradle Build Scans",
+      "col_2": "https://scans.gradle.com/",
+      "col_3": "Build diagnostics and visualization service for examining build performance, task execution, dependency resolution, and failures. Useful for troubleshooting slow or unreliable Android builds. Gradle Documentation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

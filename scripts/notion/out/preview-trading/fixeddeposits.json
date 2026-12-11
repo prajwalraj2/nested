@@ -1,0 +1,334 @@
+{
+  "slug": "fixeddeposits",
+  "notionId": "656af25c-f698-83f0-aa8d-0172f6cece32",
+  "dbId": "13daf25c-f698-82ae-9be9-0132e2832016",
+  "pageId": "973e73c7-3472-46b0-a6cc-9ef15d73b163",
+  "pageTitle": "FD Opening Platforms ( Aggregators | Banks | NBFC )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "3d6af25c-f698-83ea-8ed1-819ac4c9b717",
+      "col_1": "Bankrate",
+      "col_2": "https://www.bankrate.com/banking/cds/cd-rates/",
+      "col_3": "Compares CD rates across US banks and credit unions, with filters for terms, APY and minimum deposits.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b86af25c-f698-836b-8db6-012de79e9112",
+      "col_1": "Synchrony Bank",
+      "col_2": "https://www.synchrony.com/banking/products/cd",
+      "col_3": "Direct CD opening with different maturity options and no-minimum-deposit offerings on eligible CDs.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "11caf25c-f698-83b2-97bf-818846117df2",
+      "col_1": "American Express National Bank",
+      "col_2": "https://www.americanexpress.com/en-us/banking/online-savings/cd-account/",
+      "col_3": "Open fixed-rate CDs with different maturity periods through American Express online banking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "060af25c-f698-83ed-917b-01e2fe4281f5",
+      "col_1": "CD Valet",
+      "col_2": "https://www.cdvalet.com/",
+      "col_3": "CD marketplace for comparing institution-verified rates, deposit requirements, terms and insured bank offers.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1fdaf25c-f698-83cd-8293-0176b0cb6527",
+      "col_1": "Sallie Mae Bank",
+      "col_2": "https://www.salliemae.com/savings/certificates-of-deposit/",
+      "col_3": "Offers fixed-rate CDs with multiple terms and FDIC-insured deposits.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a61af25c-f698-822c-9f62-811cb98a07e8",
+      "col_1": "CIT Bank",
+      "col_2": "https://www.cit.com/cit-bank/bank/cds",
+      "col_3": "Open online certificates of deposit and explore different CD terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1f0af25c-f698-83f1-899d-01089d703b22",
+      "col_1": "Bread Savings",
+      "col_2": "https://www.breadsavings.com/cds",
+      "col_3": "Online savings provider offering fixed-rate CDs with different maturity periods.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2c5af25c-f698-823a-9ec0-01a31dd0af0c",
+      "col_1": "Barclays US",
+      "col_2": "https://www.banking.barclaysus.com/cds.html",
+      "col_3": "Open online CDs with fixed interest rates and different deposit terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c74af25c-f698-828b-a48e-819f522c2a85",
+      "col_1": "NerdWallet",
+      "col_2": "https://www.nerdwallet.com/banking/best/cd-rates",
+      "col_3": "Compares CD accounts, promotional offers, interest rates, minimum deposits and early withdrawal penalties.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "96aaf25c-f698-8311-b12b-013806c316dc",
+      "col_1": "Discover Bank",
+      "col_2": "https://www.discover.com/online-banking/cd/",
+      "col_3": "CD account information and online deposit products under the Discover banking brand.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eb0af25c-f698-83c5-aba1-81a060a4cce7",
+      "col_1": "EverBank",
+      "col_2": "https://www.everbank.com/banking/cd",
+      "col_3": "Offers fixed-term CDs and other savings products through online banking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7c6af25c-f698-82a8-a081-81a47ecd92b6",
+      "col_1": "DepositAccounts",
+      "col_2": "https://www.depositaccounts.com/cd/",
+      "col_3": "Researches and compares certificates of deposit from banks and credit unions across the US.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "33daf25c-f698-828e-a87a-01ff20a20709",
+      "col_1": "Raisin",
+      "col_2": "https://www.raisin.com/en-us/cd-accounts/",
+      "col_3": "CD marketplace providing access to certificates of deposit from multiple FDIC-insured banks and NCUA-insured credit unions through one account.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "46caf25c-f698-8311-ad2d-013c7e5c452c",
+      "col_1": "Ally Bank",
+      "col_2": "https://www.ally.com/bank/high-yield-cd/",
+      "col_3": "Open high-yield CDs, no-penalty CDs and rate-bump CDs through Ally's online banking platform.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5f1af25c-f698-83f2-a0ef-810522fcf404",
+      "col_1": "Popular Direct",
+      "col_2": "https://www.populardirect.com/products/certificates-of-deposit",
+      "col_3": "Online CD accounts with fixed interest rates and different maturity options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "564af25c-f698-824c-ba6f-012ed262797f",
+      "col_1": "Forbes Advisor",
+      "col_2": "https://www.forbes.com/advisor/banking/cds/",
+      "col_3": "CD rate comparisons, bank reviews, account features and guidance on choosing deposit terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "083af25c-f698-830c-8440-011e2e9ca939",
+      "col_1": "Giraffy",
+      "col_2": "https://giraffy.com/us/en/banking/fixed-deposits",
+      "col_3": "Compares US fixed-term deposit products, including CD rates, maturity terms and deposit requirements.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "464af25c-f698-82a0-8347-81a00aeaee23",
+      "col_1": "Marcus by Goldman Sachs",
+      "col_2": "https://www.marcus.com/us/en/savings/high-yield-cds",
+      "col_3": "Open high-yield CDs with multiple terms, online account management and a rate guarantee.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9d9af25c-f698-835b-8192-81f66117637d",
+      "col_1": "Investopedia",
+      "col_2": "https://www.investopedia.com/best-cd-rates-4770214",
+      "col_3": "CD comparisons, financial institution reviews and educational resources for fixed-term deposits.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "676af25c-f698-8361-abde-81361769f659",
+      "col_1": "Ujjivan Small Finance Bank",
+      "col_2": "https://www.ujjivansfb.in/personal/deposits/fixed-deposit",
+      "col_3": "Online fixed deposit products and digital deposit management.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f7caf25c-f698-83db-8dde-01062f1207f7",
+      "col_1": "WalletHub",
+      "col_2": "https://wallethub.com/cd-accounts",
+      "col_3": "Compares CD accounts based on interest rates, terms, minimum deposits and account features.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8abaf25c-f698-82a7-98ce-012c65c5b2d0",
+      "col_1": "Axis Bank",
+      "col_2": "https://www.axisbank.com/retail/deposits/fixed-deposit",
+      "col_3": "Open fixed deposits through Axis Mobile and Internet Banking, including eligible deposits funded from other banks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bb0af25c-f698-8301-9109-0195e2a0241b",
+      "col_1": "Capital One 360",
+      "col_2": "https://www.capitalone.com/bank/cds/online-cds/",
+      "col_3": "Open fixed-rate CDs online with different maturity terms and no minimum opening deposit.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "905af25c-f698-8398-80b9-81b63cf4b210",
+      "col_1": "ICICI Bank – iMobile Pay",
+      "col_2": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit",
+      "col_3": "Book FDs digitally, select tenure and payout options, and manage existing deposits.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fd4af25c-f698-82f9-b2c0-817cca3f5928",
+      "col_1": "Kotak Mahindra Bank",
+      "col_2": "https://www.kotak.com/en/personal-banking/deposits/fixed-deposit.html",
+      "col_3": "Open and manage FDs through Kotak Mobile Banking and Net Banking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c1aaf25c-f698-82aa-9900-816b9a0e82f3",
+      "col_1": "HDFC Bank",
+      "col_2": "https://www.hdfcbank.com/personal/save/deposits/fixed-deposit",
+      "col_3": "Open, renew and manage fixed deposits through HDFC MobileBanking and NetBanking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "289af25c-f698-82d9-9ea7-014fed5c8c89",
+      "col_1": "IDFC FIRST Bank",
+      "col_2": "https://www.idfcfirstbank.com/personal-banking/deposits/fixed-deposit",
+      "col_3": "Digital FD booking, interest-rate comparison and deposit management through banking channels.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "479af25c-f698-82a0-a756-815b82b04797",
+      "col_1": "IndusInd Bank",
+      "col_2": "https://www.indusind.com/in/en/personal/deposits/fixed-deposit.html",
+      "col_3": "Open and manage fixed deposits through IndusMobile and Internet Banking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f94af25c-f698-839e-b80e-81cc1914889e",
+      "col_1": "super.money",
+      "col_2": "https://super.money/",
+      "col_3": "Consumer finance app offering digital fixed deposit investment options through partner institutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5a9af25c-f698-82ef-bfea-0118d6173ca7",
+      "col_1": "Federal Bank",
+      "col_2": "https://www.federalbank.co.in/fixed-deposit",
+      "col_3": "Book fixed deposits through FedMobile and Federal Bank digital banking services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "33baf25c-f698-83fc-8f5e-01a041ab11a4",
+      "col_1": "Airtel Finance",
+      "col_2": "https://www.airtel.in/finance/fixed-deposit/",
+      "col_3": "Offers an FD marketplace through Airtel Finance, allowing customers to discover and book partner-institution deposits.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "401af25c-f698-83dc-abb4-01affff32e24",
+      "col_1": "Yes Bank",
+      "col_2": "https://www.yesbank.in/personal-banking/yes-individual/deposits/fixed-deposits",
+      "col_3": "Digital fixed deposit booking and management through YES ONLINE and mobile banking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8c1af25c-f698-82ef-8b8e-01b943e33158",
+      "col_1": "JioFinance",
+      "col_2": "https://www.jiofinance.in/invest/fixed-deposit/",
+      "col_3": "FD marketplace offering deposits from partner banks and NBFCs, with comparison and digital booking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6ebaf25c-f698-82a7-848e-015afa97a9ce",
+      "col_1": "RBL Bank",
+      "col_2": "https://www.rblbank.com/personal-banking/investments/fixed-deposits",
+      "col_3": "Fixed deposit products with online booking and management facilities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "29faf25c-f698-8352-8b24-818c6d126834",
+      "col_1": "Bajaj Markets",
+      "col_2": "https://www.bajajfinservmarkets.in/fixed-deposit",
+      "col_3": "Compare fixed deposits from partner banks and NBFCs and access online booking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "78baf25c-f698-8310-b5c9-810ec21e50fa",
+      "col_1": "AU Small Finance Bank",
+      "col_2": "https://www.aubank.in/personal-banking/au-savings-account/fixed-deposit",
+      "col_3": "Digital FD booking through AU 0101 mobile banking and online banking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9ddaf25c-f698-8201-bec9-8150df3cbfce",
+      "col_1": "Stable Money",
+      "col_2": "https://stablemoney.in/",
+      "col_3": "Dedicated FD marketplace to compare and book deposits across multiple banks and NBFCs, with digital booking and maturity tracking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0baaf25c-f698-837f-8e5b-81d24170790e",
+      "col_1": "Equitas Small Finance Bank",
+      "col_2": "https://www.equitasbank.com/fixed-deposit",
+      "col_3": "Fixed deposit booking and management through digital banking channels.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

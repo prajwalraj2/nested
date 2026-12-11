@@ -1,0 +1,173 @@
+{
+  "slug": "interviewscheduling",
+  "notionId": "b40af25c-f698-8269-acdb-01f342b41f00",
+  "dbId": "a4eaf25c-f698-828d-9219-8193e221acf8",
+  "pageId": "03e5b30a-3d25-4982-9645-34999c17efa2",
+  "pageTitle": "Interview Scheduling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "458af25c-f698-8381-a2e9-819e81ba5093",
+      "col_1": "Zoom",
+      "col_2": "https://zoom.us/",
+      "col_3": "Schedule guest calls and pre-interviews; full episode recording can be handled separately if needed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a01af25c-f698-83a1-9a23-817b537bd3b0",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com/",
+      "col_3": "Create video meeting links for guest pre-interviews or recording workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "411af25c-f698-83d9-ba01-8132516c4078",
+      "col_1": "World Time Buddy",
+      "col_2": "https://www.worldtimebuddy.com/",
+      "col_3": "Compare time zones when arranging international interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f12af25c-f698-8233-b361-01f3411ff41e",
+      "col_1": "Rallly",
+      "col_2": "https://rallly.co/",
+      "col_3": "Coordinate dates and times with multiple participants using scheduling polls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "386af25c-f698-82b9-b560-817489ca9e41",
+      "col_1": "When2meet",
+      "col_2": "https://www.when2meet.com/",
+      "col_3": "Find overlapping availability for panels and group interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "495af25c-f698-8343-ae07-8104bff4df07",
+      "col_1": "Doodle",
+      "col_2": "https://doodle.com/",
+      "col_3": "Poll several possible interview times when a guest or panel cannot use a single booking link.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bafaf25c-f698-83fa-972d-013f30e4cccd",
+      "col_1": "Zoho Bookings",
+      "col_2": "https://www.zoho.com/bookings/",
+      "col_3": "Manage appointments, availability, booking pages, and calendar synchronization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c3af25c-f698-8276-9412-01fce2acb954",
+      "col_1": "TidyCal",
+      "col_2": "https://tidycal.com/",
+      "col_3": "Lightweight appointment booking for podcasters who need simple scheduling links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "370af25c-f698-8200-8237-8198b78f7e75",
+      "col_1": "YouCanBookMe",
+      "col_2": "https://youcanbook.me/",
+      "col_3": "Create booking pages connected to calendars, with automated confirmations and reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d01af25c-f698-823e-aa79-01ac66b63cf8",
+      "col_1": "Microsoft Bookings",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/business/scheduling-and-booking-app",
+      "col_3": "Schedule interviews and manage appointments through Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc2af25c-f698-829b-bd2b-81bfc5b75a92",
+      "col_1": "Google Calendar Appointment Schedules",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Let guests book available appointment slots directly through Google Calendar, subject to account features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e3af25c-f698-82f9-897e-0160b5d5605a",
+      "col_1": "Acuity Scheduling",
+      "col_2": "https://acuityscheduling.com/",
+      "col_3": "Manage appointment availability, booking forms, confirmations, and reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edaaf25c-f698-82d0-ab79-01716ecffd3f",
+      "col_1": "Cal.com",
+      "col_2": "https://cal.com/",
+      "col_3": "Flexible scheduling platform with booking pages, calendar connections, and workflow options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4caf25c-f698-832c-ab11-0101913ab234",
+      "col_1": "SavvyCal",
+      "col_2": "https://savvycal.com/",
+      "col_3": "Offer scheduling links and make it easier to coordinate mutually convenient times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f98af25c-f698-82c5-8913-010210deb22b",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Share booking links, define availability, and schedule pre-interviews or recording sessions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

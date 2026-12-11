@@ -1,0 +1,117 @@
+{
+  "slug": "lightmeters",
+  "notionId": "a04af25c-f698-82b2-b299-01fc0116bee9",
+  "dbId": "c03af25c-f698-8249-a01c-81769b50c1ae",
+  "pageId": "ab2230e2-42d5-4c7a-94f9-044e2dd48b6b",
+  "pageTitle": "Light meter and exposure planning tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f20af25c-f698-8346-aa3c-814c0d2e415a",
+      "col_1": "Lumu",
+      "col_2": "https://lumu.com",
+      "col_3": "Explore compact light-metering tools and compatible mobile workflows for measuring light in photography. Verify current hardware and app compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19daf25c-f698-839c-b1cf-81fca4298540",
+      "col_1": "Pocket Light Meter",
+      "col_2": "https://apps.apple.com",
+      "col_3": "Find iPhone light-meter apps that estimate exposure using a mobile device. Accuracy varies by device and app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82caf25c-f698-830b-ba26-012c394e6e86",
+      "col_1": "Sekonic LD App",
+      "col_2": "https://sekonicindustrial.com",
+      "col_3": "Control supported Sekonic meters remotely and review measurement information on compatible devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f0af25c-f698-824b-ae95-0173195f0ded",
+      "col_1": "PhotoPills",
+      "col_2": "https://www.photopills.com",
+      "col_3": "Plan photographic exposure and natural-light conditions using its suite of calculators and planning tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e4af25c-f698-825f-81bd-815c58860921",
+      "col_1": "Sekonic",
+      "col_2": "https://sekonic.com",
+      "col_3": "Professional incident, reflected, spot, and flash metering equipment for studio, portrait, commercial, and location photography.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb9af25c-f698-833b-88d1-81bf04d413c6",
+      "col_1": "Indicative Light Meter",
+      "col_2": "https://apps.michielheijmans.com",
+      "col_3": "Estimate light intensity and color temperature through a browser-based camera interface; useful for rough reference rather than calibrated metering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0baf25c-f698-8348-a868-81db473c86cd",
+      "col_1": "Cambridge in Colour",
+      "col_2": "https://www.cambridgeincolour.com",
+      "col_3": "Consult technical explanations of exposure, flash, metering, and photographic lighting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

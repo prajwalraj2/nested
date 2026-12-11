@@ -1,0 +1,173 @@
+{
+  "slug": "statstrackers",
+  "notionId": "69aaf25c-f698-82b2-aa9b-01a682815c00",
+  "dbId": "29faf25c-f698-82d7-824c-8166d2ed00d5",
+  "pageId": "a287f3e9-2efd-4152-8d3c-f25608b00c10",
+  "pageTitle": "Player Statistics & Match-History Trackers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e21af25c-f698-8345-b7e6-0185b403f1ff",
+      "col_1": "CSRun",
+      "col_2": "https://csrun.win/",
+      "col_3": "CS2 player lookup and comparison using available Steam, FACEIT, and Leetify data, including rank history and match performance. CSRun",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b6af25c-f698-8313-9b1b-011015141165",
+      "col_1": "CSDB.gg",
+      "col_2": "https://csdb.gg/stats/",
+      "col_3": "CS2 player lookup combining available Premier rating, FACEIT level, match history, and additional performance indicators. CSDB.gg",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-838e-84b6-81c226dc51fb",
+      "col_1": "Free Fire Hub — Player Tracker",
+      "col_2": "https://freefirehub.com/player-tracker",
+      "col_3": "Third-party Free Fire player lookup by nickname or UID, with reported statistics such as wins, kills, K/D, and rank. Verify data freshness and regional support. Look Up Any Player by UID",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "130af25c-f698-83f3-bff3-8189fc2352fe",
+      "col_1": "PUBG MOBILE — In-game Rankings",
+      "col_2": "https://pubgmobile.helpshift.com/hc/en/3-pubg-mobile/faq/170-i-want-to-know-the-ranking-data/",
+      "col_3": "Official help documentation explaining how to access in-game rankings and historical records. Availability differs from BGMI and by region. PUBG Mobile Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a1af25c-f698-821a-8818-01419efebdf1",
+      "col_1": "STRATZ",
+      "col_2": "https://stratz.com/",
+      "col_3": "Dota 2 player, hero, match, and team statistics, with additional competitive analysis features. Dota 2 Stats",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "635af25c-f698-827b-870c-8142a3c79a2b",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 match and player statistics, hero performance, rankings, and detailed match data. It also offers an API for more advanced analysis. docs.opendota.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91baf25c-f698-82f0-a987-01591e645bea",
+      "col_1": "Dotabuff",
+      "col_2": "https://www.dotabuff.com/",
+      "col_3": "Dota 2 player profiles, match histories, hero performance, win rates, and game statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2caaf25c-f698-8230-848b-011dcda11bd4",
+      "col_1": "LeagueOfGraphs",
+      "col_2": "https://www.leagueofgraphs.com/",
+      "col_3": "League of Legends player profiles, ranked performance, champion statistics, and regional leaderboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "503af25c-f698-8379-af97-017d4b94dece",
+      "col_1": "OP.GG",
+      "col_2": "https://op.gg/",
+      "col_3": "Player lookup and match-history tools, rankings, and game statistics across supported titles, especially League of Legends. OPGG",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12baf25c-f698-8330-9928-01d24d622321",
+      "col_1": "Rainbow Six Siege Tracker",
+      "col_2": "https://r6.tracker.network/",
+      "col_3": "Rainbow Six Siege profile statistics, operator and map performance, match histories, and ranked leaderboards. Rainbow Six Siege Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-8328-8ec5-01b0dfad0745",
+      "col_1": "Rocket League Tracker",
+      "col_2": "https://rocketleague.tracker.network/",
+      "col_3": "Rocket League player profiles, seasonal and lifetime statistics, match history, and rating progression. Rocket League Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5aaf25c-f698-8227-a694-8111c23122b6",
+      "col_1": "Apex Legends Tracker",
+      "col_2": "https://apex.tracker.gg/",
+      "col_3": "Apex Legends statistics, player profiles, season metrics, and tracked-player leaderboards. Apex Legends Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "624af25c-f698-836f-a80f-011ad32bf47d",
+      "col_1": "CS2 Tracker",
+      "col_2": "https://tracker.gg/cs2",
+      "col_3": "Counter-Strike 2 player profiles, recent match history, ratings, map statistics, and performance breakdowns. CS2 Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f35af25c-f698-82c5-a42e-01ea259f7b66",
+      "col_1": "VALORANT Tracker",
+      "col_2": "https://tracker.gg/valorant",
+      "col_3": "Tracks VALORANT player profiles, match history, agent performance, map statistics, accuracy, and ranked progress. Valorant Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56daf25c-f698-82e5-a781-015827845d85",
+      "col_1": "Tracker Network",
+      "col_2": "https://tracker.gg/",
+      "col_3": "Multi-game player statistics network with profiles, match histories, leaderboards, and performance breakdowns for supported games.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "mocap",
+  "notionId": "c63af25c-f698-8272-bac7-811ea2f44696",
+  "dbId": "dd0af25c-f698-8333-9a78-81320c0bacb8",
+  "pageId": "bedc3d1a-4c48-4b4a-8742-f674b1fcc6fb",
+  "pageTitle": "Motion Capture & Retargeting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b23af25c-f698-8367-8a1e-01418001815f",
+      "col_1": "Autodesk MotionBuilder",
+      "col_2": "https://www.autodesk.com/products/motionbuilder/overview",
+      "col_3": "Professional mocap editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83baf25c-f698-830a-a060-8197f7cf5aaf",
+      "col_1": "Rokoko Create",
+      "col_2": "https://create.rokoko.com/",
+      "col_3": "AI-generated motion from video or text",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a6af25c-f698-83e5-8749-01ff80abc003",
+      "col_1": "Unreal Engine IK Retargeter",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-rig-in-unreal-engine",
+      "col_3": "Retargeting animations between Unreal character rigs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e92af25c-f698-835c-a48c-0148b903d5fe",
+      "col_1": "Mixamo",
+      "col_2": "https://www.mixamo.com/",
+      "col_3": "Ready-made humanoid animations and rapid prototyping",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "446af25c-f698-8318-9c66-012dacd0f295",
+      "col_1": "DeepMotion Animate 3D",
+      "col_2": "https://www.deepmotion.com/",
+      "col_3": "AI-assisted character animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b75af25c-f698-824e-af2c-01f718af7865",
+      "col_1": "Move AI",
+      "col_2": "https://www.move.ai/",
+      "col_3": "Video-based motion capture",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffeaf25c-f698-8320-9c85-81519f61f52d",
+      "col_1": "Rokoko Studio",
+      "col_2": "https://www.rokoko.com/products/studio",
+      "col_3": "Mocap capture, cleanup, and retargeting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "601af25c-f698-8345-bcdb-814daa2294dc",
+      "col_1": "Plask",
+      "col_2": "https://plask.ai/",
+      "col_3": "Browser-based motion capture workflow",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

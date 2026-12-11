@@ -1,0 +1,110 @@
+{
+  "slug": "relationaldb",
+  "notionId": "dfaaf25c-f698-83d8-b169-01f447ad68c6",
+  "dbId": "25eaf25c-f698-8203-868e-017d14707706",
+  "pageId": "cc36471c-9d68-4744-8b78-300d666a4769",
+  "pageTitle": "Relational Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3c2af25c-f698-83a7-a1ed-81d54672eb44",
+      "col_1": "MariaDB",
+      "col_2": "https://mariadb.org/",
+      "col_3": "Open-source relational database with broad MySQL compatibility and a range of storage engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daeaf25c-f698-825e-814a-81b3d84bc959",
+      "col_1": "MySQL",
+      "col_2": "https://www.mysql.com/",
+      "col_3": "Widely used relational database for applications, structured datasets, and operational data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15daf25c-f698-82b8-90b8-81dc959c5baa",
+      "col_1": "Oracle Database",
+      "col_2": "https://www.oracle.com/database/",
+      "col_3": "Enterprise relational database supporting large-scale transactional systems, analytics, and complex workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57baf25c-f698-82fa-b4c1-017e57031e9f",
+      "col_1": "SQLite",
+      "col_2": "https://www.sqlite.org/",
+      "col_3": "Lightweight, serverless relational database suited to local analysis, prototypes, and embedded applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db5af25c-f698-8296-ae0a-818aae59b960",
+      "col_1": "PostgreSQL",
+      "col_2": "https://www.postgresql.org/",
+      "col_3": "Open-source relational database with advanced SQL, indexing, extensibility, and analytical query capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0daf25c-f698-8347-bcc8-81561aaecb7e",
+      "col_1": "Microsoft SQL Server",
+      "col_2": "https://www.microsoft.com/en-us/sql-server",
+      "col_3": "Relational database platform with SQL analytics, business intelligence integrations, and enterprise data management.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

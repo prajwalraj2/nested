@@ -1,0 +1,131 @@
+{
+  "slug": "interactivecomputing",
+  "notionId": "216af25c-f698-8373-8a02-81c3d4dbadb1",
+  "dbId": "9afaf25c-f698-8340-8018-010e5029e779",
+  "pageId": "b2d77211-53c8-49e1-b9b5-789cf35abdf0",
+  "pageTitle": "Interactive Computing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "10aaf25c-f698-822c-bf42-011a86037c64",
+      "col_1": "Shiny for Python",
+      "col_2": "https://shiny.posit.co/py/",
+      "col_3": "Reactive framework for building interactive data applications in Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cbaf25c-f698-8243-8033-010be7312aa7",
+      "col_1": "ipywidgets",
+      "col_2": "https://ipywidgets.readthedocs.io/",
+      "col_3": "Provides interactive controls such as sliders, dropdowns, and buttons inside Jupyter notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "575af25c-f698-8339-b9f8-810c518a5e1f",
+      "col_1": "marimo",
+      "col_2": "https://marimo.io/",
+      "col_3": "Reactive Python notebook environment that reruns dependent cells automatically when code or inputs change.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79aaf25c-f698-8232-a551-81d0bf8ad10c",
+      "col_1": "Jupyter Console",
+      "col_2": "https://jupyter-console.readthedocs.io/",
+      "col_3": "Terminal-based interactive console for working with Jupyter kernels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f87af25c-f698-83ab-9042-01c8c78b874e",
+      "col_1": "Gradio",
+      "col_2": "https://www.gradio.app/",
+      "col_3": "Framework for quickly building interactive interfaces for Python functions, machine learning models, and AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "821af25c-f698-8248-8f46-01750469a366",
+      "col_1": "IPython",
+      "col_2": "https://ipython.org/",
+      "col_3": "Enhanced interactive Python shell with introspection, magic commands, rich output, and an interactive computing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df3af25c-f698-82a0-8240-0173761c0370",
+      "col_1": "Streamlit",
+      "col_2": "https://streamlit.io/",
+      "col_3": "Python framework for turning data scripts into interactive web apps with widgets, charts, and live user inputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-828c-890c-015dec83178d",
+      "col_1": "Panel",
+      "col_2": "https://panel.holoviz.org/",
+      "col_3": "Framework for creating interactive dashboards and data applications using Python visualization and widget libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39daf25c-f698-83a1-805d-814a29531522",
+      "col_1": "Observable",
+      "col_2": "https://observablehq.com/",
+      "col_3": "Interactive JavaScript computing environment suited to exploratory analysis and dynamic data visualization.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

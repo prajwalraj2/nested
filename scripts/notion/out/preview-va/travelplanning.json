@@ -1,0 +1,138 @@
+{
+  "slug": "travelplanning",
+  "notionId": "afdaf25c-f698-83d0-bd76-01e06cbde81d",
+  "dbId": "e02af25c-f698-8299-a435-81dabc6a36f6",
+  "pageId": "c441642d-f440-4bb8-97c1-ac3b5235a224",
+  "pageTitle": "Travel planning and itinerary management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "43caf25c-f698-821c-a6bb-8178531f13b8",
+      "col_1": "Expensify",
+      "col_2": "https://www.expensify.com/",
+      "col_3": "Combines expense management with business travel features and trip-related expense records. Expensify",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49baf25c-f698-8313-b972-012d0b1933b7",
+      "col_1": "Roadtrippers",
+      "col_2": "https://roadtrippers.com/",
+      "col_3": "Plans road trips, routes, stops, and destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "479af25c-f698-8352-b8a0-01242f5448de",
+      "col_1": "TripCase",
+      "col_2": "https://www.tripcase.com/",
+      "col_3": "Travel itinerary management for organizing trip details and travel confirmations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80eaf25c-f698-83c7-ab3b-011eb41fff0f",
+      "col_1": "SAP Concur",
+      "col_2": "https://www.concur.com/",
+      "col_3": "Integrates business travel, expense reporting, and related administrative processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e4af25c-f698-8349-8e47-01c4bcdea253",
+      "col_1": "Google Maps",
+      "col_2": "https://maps.google.com/",
+      "col_3": "Helps plan routes, estimate travel times, save places, and organize destination information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ecaf25c-f698-8219-88a0-81cb61ad8573",
+      "col_1": "Rome2Rio",
+      "col_2": "https://www.rome2rio.com/",
+      "col_3": "Compares transport options between locations, including flights, trains, buses, and ferries where available.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2aaf25c-f698-83e1-824e-818ba62c535a",
+      "col_1": "Navan",
+      "col_2": "https://navan.com/",
+      "col_3": "Business travel and expense management for companies and their travelers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27aaf25c-f698-82d8-acd5-8169b74e1399",
+      "col_1": "Wanderlog",
+      "col_2": "https://wanderlog.com/",
+      "col_3": "Organizes trip schedules, reservations, destinations, maps, and travel budgets. Wanderlog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c64af25c-f698-829f-b03d-810978be8ab5",
+      "col_1": "TripIt",
+      "col_2": "https://www.tripit.com/",
+      "col_3": "Consolidates travel confirmations into an itinerary and can synchronize trip details with a calendar. tripit.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-8243-8d31-81a7d06ba332",
+      "col_1": "TravelPerk",
+      "col_2": "https://www.travelperk.com/",
+      "col_3": "Business travel booking and management for flights, accommodation, and travel policies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "rag",
+  "notionId": "067af25c-f698-830d-9e2c-816c94459edf",
+  "dbId": "fd8af25c-f698-8241-ad66-011799024b7e",
+  "pageId": "9fc068dd-8c76-462e-be10-7cf85c1cafde",
+  "pageTitle": "Retrieval-Augmented Generation (RAG)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "39eaf25c-f698-8334-9e69-011d39f317c3",
+      "col_1": "GraphRAG",
+      "col_2": "https://github.com/microsoft/graphrag",
+      "col_3": "Explore graph-based indexing and retrieval for questions involving connected information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28aaf25c-f698-8316-949b-01100eb8b3ec",
+      "col_1": "Pathway",
+      "col_2": "https://pathway.com/",
+      "col_3": "Develop data pipelines and retrieval systems that can update as source data changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aafaf25c-f698-82fe-8d07-81958d9c5642",
+      "col_1": "txtai",
+      "col_2": "https://neuml.github.io/txtai/",
+      "col_3": "Build semantic search, vector search, and RAG-oriented workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca5af25c-f698-83a6-b402-8191d0652bf3",
+      "col_1": "Verba",
+      "col_2": "https://github.com/weaviate/Verba",
+      "col_3": "Open-source RAG application for exploring and querying personal or organizational data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "363af25c-f698-82aa-afc3-012b6976008c",
+      "col_1": "Dify",
+      "col_2": "https://dify.ai/",
+      "col_3": "Build LLM applications and knowledge-based workflows through visual and code-oriented tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b57af25c-f698-82da-b06b-817fd8bb9d19",
+      "col_1": "Kotaemon",
+      "col_2": "https://github.com/Cinnamon/kotaemon",
+      "col_3": "Open-source interface and toolkit for document-based question answering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "646af25c-f698-8261-bc7f-8142ab3cc598",
+      "col_1": "RAGFlow",
+      "col_2": "https://ragflow.io/",
+      "col_3": "RAG engine with document parsing, retrieval, and grounded answer generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88caf25c-f698-820e-b8da-010a60118980",
+      "col_1": "LangChain",
+      "col_2": "https://www.langchain.com/",
+      "col_3": "Connect document loaders, retrievers, vector stores, and LLMs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "045af25c-f698-823e-a70b-01e5741203a0",
+      "col_1": "Haystack",
+      "col_2": "https://haystack.deepset.ai/",
+      "col_3": "Compose customizable RAG pipelines with retrievers, rankers, and generators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f9af25c-f698-8341-97cc-0116f29035ac",
+      "col_1": "Kotaemon",
+      "col_2": "https://github.com/Cinnamon/kotaemon",
+      "col_3": "Experiment with source-grounded document chat and RAG workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d1af25c-f698-83a9-a497-0126d6a1f4e5",
+      "col_1": "LlamaIndex",
+      "col_2": "https://www.llamaindex.ai/",
+      "col_3": "Build document ingestion, indexing, retrieval, and grounded-generation workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

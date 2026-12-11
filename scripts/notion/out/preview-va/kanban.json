@@ -1,0 +1,138 @@
+{
+  "slug": "kanban",
+  "notionId": "616af25c-f698-83eb-85d8-817fcfca083a",
+  "dbId": "dcfaf25c-f698-824c-9c6d-813bae809234",
+  "pageId": "4b2be76e-b58d-42b6-ba77-0f7a417d3f26",
+  "pageTitle": "Kanban boards",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "819af25c-f698-8237-9304-01e7ac4f868a",
+      "col_1": "Businessmap",
+      "col_2": "https://businessmap.io/",
+      "col_3": "Advanced Kanban and workflow management for more complex operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "205af25c-f698-8314-afb9-8122b7f28202",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Accessible drag-and-drop Kanban boards for tracking work by stage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "451af25c-f698-82c3-b240-81045c3925ab",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Board view for tracking work across project stages and coordinating assignments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "146af25c-f698-8355-bf8d-81c0170e34aa",
+      "col_1": "Jira",
+      "col_2": "https://www.atlassian.com/software/jira",
+      "col_3": "Customizable boards and workflows for structured or technical projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a6af25c-f698-8270-9eff-01185f0effef",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Database boards that can display tasks by status, priority, client, or project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dbaf25c-f698-83f6-bbf2-8195df8f19d5",
+      "col_1": "KanbanFlow",
+      "col_2": "https://kanbanflow.com/",
+      "col_3": "Kanban boards with task tracking and a built-in Pomodoro timer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c48af25c-f698-82c4-87dd-017553944568",
+      "col_1": "MeisterTask",
+      "col_2": "https://www.meistertask.com/",
+      "col_3": "Visual Kanban task management with checklists, assignments, and automations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c90af25c-f698-822b-9b82-81d98ae2d580",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Board views that can be customized for task status, assignment, and due dates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d00af25c-f698-8228-bb83-8112c8adcd8b",
+      "col_1": "monday.com",
+      "col_2": "https://monday.com/",
+      "col_3": "Visual boards with status columns, owners, deadlines, and workflow rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d46af25c-f698-82f0-835c-01d8b95be1a3",
+      "col_1": "Kanban Tool",
+      "col_2": "https://kanbantool.com/",
+      "col_3": "Online Kanban boards with work tracking and workflow visualization.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

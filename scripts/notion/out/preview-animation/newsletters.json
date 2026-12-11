@@ -1,0 +1,96 @@
+{
+  "slug": "newsletters",
+  "notionId": "2dfaf25c-f698-82a3-9dcd-812ba00a7588",
+  "dbId": "8b8af25c-f698-8222-a3c9-010ef0ce74eb",
+  "pageId": "3397d2a1-058b-4f16-9633-40ee7f257ad1",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Url",
+      "notionName": "Url",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-805d-8429-e0c57aeda8b5",
+      "col_1": "Creative Bloq Newsletter",
+      "col_2": "https://www.creativebloq.com/newsletter",
+      "col_3": "Creative-industry newsletter covering 3D, animation, digital art, design, software, tutorials, tools, and creative inspiration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ccaf25c-f698-83b4-9492-010d27ab1d6b",
+      "col_1": "Animation Jobs Newsletter",
+      "col_2": "https://animation711.substack.com/",
+      "col_3": "Weekly curated job board newsletter featuring open roles in 2D/3D animation, storyboarding, and illustration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d4af25c-f698-83af-96ba-813730d610c8",
+      "col_1": "Animation Magazine Daily Newsletter",
+      "col_2": "https://www.animationmagazine.net/free-newsletter/",
+      "col_3": "Daily industry newsletter delivering breaking news on animation, VFX, studios, releases, festivals, and production updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-8246-abd4-81dd32c1d18a",
+      "col_1": "Animation Obsessive",
+      "col_2": "https://animationobsessive.substack.com/",
+      "col_3": "Publication focused on animation history, animated films, visual storytelling, artists, directors, and detailed explorations of animation techniques and works.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

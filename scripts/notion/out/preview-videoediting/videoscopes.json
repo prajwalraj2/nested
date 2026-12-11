@@ -1,0 +1,110 @@
+{
+  "slug": "videoscopes",
+  "notionId": "dfbaf25c-f698-82ea-97e9-01fd78b11220",
+  "dbId": "ba2af25c-f698-82aa-8e0a-01daae8a75f6",
+  "pageId": "72e424ce-1d87-4c59-847a-51a1b900c17c",
+  "pageTitle": "Video Scopes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c51af25c-f698-8377-8769-0123af166c54",
+      "col_1": "Nobe OmniScope",
+      "col_2": "https://timeinpixels.com/nobe-omniscope/",
+      "col_3": "Dedicated software scopes for monitoring video signals from editing applications and supported video sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a7af25c-f698-82fb-b4d2-010153e20cde",
+      "col_1": "DaVinci Resolve Scopes",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Built-in waveform, vectorscope, parade, and histogram tools for monitoring image levels and color.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-8330-96cc-019dd93f8f26",
+      "col_1": "ScopeBox",
+      "col_2": "https://hedge.co/products/scopebox",
+      "col_3": "Video monitoring and analysis software with scopes for color grading and video production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da7af25c-f698-824d-823b-01390f8d5276",
+      "col_1": "ColourSpace",
+      "col_2": "https://www.lightillusion.com/colourspace.html",
+      "col_3": "Professional calibration and color-analysis software for advanced display and video workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16baf25c-f698-82c2-bc25-81e1b66e27fe",
+      "col_1": "Adobe Premiere Pro — Lumetri Scopes",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Built-in waveform, vectorscope, RGB parade, and other displays for checking exposure and color balance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "677af25c-f698-8248-8004-814fa612df78",
+      "col_1": "Final Cut Pro Video Scopes",
+      "col_2": "https://www.apple.com/final-cut-pro/",
+      "col_3": "Integrated video scopes for evaluating exposure, saturation, and color distribution while editing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,280 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "595af25c-f698-83f8-9603-810ae72c2a5d",
+  "dbId": "f78af25c-f698-83bb-a25f-016a6f3d7933",
+  "pageId": "bcc553b7-3fb9-4d3c-9c20-a637435a0ad8",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 56 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "520af25c-f698-8289-9a44-01bd51978064",
+      "col_1": "Complete FREE Beginner Godot Game Developer Course 2026",
+      "col_2": "https://youtu.be/8QKoUBCwNbo?si=tr6uIjUvrPgdcx9o",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Free beginner course on making games with the Godot engine, covering the editor, scripting, and a first game project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8acaf25c-f698-834f-bffd-81830f4fbfc7",
+      "col_1": "14 Hours of Python Game Development - from Beginner to Advanced",
+      "col_2": "https://www.youtube.com/watch?v=RuTmd4g5K8Q",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Long-form course on making games with Python, building several projects from beginner to advanced level.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "700af25c-f698-835a-a904-010ba69fe767",
+      "col_1": "FREE Complete Unity Game Development Courses (Unity Tutorial Beginner Intermediate Advanced)",
+      "col_2": "https://youtube.com/playlist?list=PLzDRvYVwl53uAyV0SjL_3d_IoRDiybAdN&si=a0bXZKD6RwAq2Yig",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Free Unity course playlist taking learners from beginner to advanced, covering the editor, C# scripting, and building games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8feaf25c-f698-8379-963d-81547e5a8e79",
+      "col_1": "GMTK Game Jam",
+      "col_2": "https://youtube.com/playlist?list=PLc38fcMFcV_vnAZjugCRdKr8_8d_y_rRl&si=HGrrIB_T6wYCOeGA",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Videos about our annual GMTK Game Jam",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "013af25c-f698-821d-a172-8140e6d31fac",
+      "col_1": "Unity Game Development Full Course in Hindi/Urdu",
+      "col_2": "https://youtu.be/YBRlwCjLNMQ?si=RALdLhSORebRSWnP",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Unity game development course taught in Hindi/Urdu, from basics to building games.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "08baf25c-f698-82a8-927f-814f1abe0b6d",
+      "col_1": "Build a 2D Platformer Game in",
+      "col_2": "https://youtube.com/playlist?list=PLrnPJCHvNZuCVTz6lvhR81nnaf1a-b67U&si=0BwTpgG0aR7Sw1lU",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "In this beginner tutorial, you will learn how to build a 2D game in Unity from scratch. You don't need any programming experience to follow along.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "704af25c-f698-8295-8070-01e98da35516",
+      "col_1": "Unity 3D Mobile Game Development Course - Build 3D iOS & Android Games - Unity Android Game Tutorial | Unity iOS Game Development - 3D Car Racing Game",
+      "col_2": "https://youtube.com/playlist?list=PLA-xaldQ72ryy6vHEj5tfLUnufcNXV9sM&si=YGM5uqoff_70fi9g",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Course on building 3D mobile games for iOS and Android in Unity, with a 3D car racing game as the main project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bcaf25c-f698-8200-bc3c-8198b568a587",
+      "col_1": "Android Game Development Tutorial with Unity",
+      "col_2": "https://youtube.com/playlist?list=PLk7v1Z2rk4hjD-53VX9uqX_e6lZF9wSOX&si=8CAPEaart9Mu0_aT",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist on making Android games with Unity, covering mobile game setup, controls, and building for devices.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "43baf25c-f698-82df-94a8-018380c1a902",
+      "col_1": "Unity 2D Crash Course - Making A Complete Asteroids Game",
+      "col_2": "https://youtu.be/QGeru-kYxHY?si=NrqRELfYd485LKjK",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Crash course on Unity 2D, building a complete Asteroids-style game from start to finish.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e95af25c-f698-83f7-8a5a-81acb481ac45",
+      "col_1": "Unity Tutorial For Beginners In Hindi",
+      "col_2": "https://youtube.com/playlist?list=PLSYBX91r-B-QoFxBATZJyle3aXvPtCmLe&si=Sbe1zEcGa8LfHE-D",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Unity Tutorial Course in Hindi by Nikhil Malankar",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "caeaf25c-f698-8362-bb38-817b11e6fd19",
+      "col_1": "Unreal Engine 5 Complete Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLGEDpELN0zHDiStehu4bleZ7KVhOaGAUK&si=g0WZ77Qcjtgl-SWP",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Complete collection of tutorials that will teach you the most important tools and foundation in game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e86af25c-f698-8261-a699-013c0ba50d30",
+      "col_1": "Game Development with LÖVE 2D and Lua – Full Course",
+      "col_2": "https://youtu.be/I549C6SmUnk?si=dqqLOqBhlB1MICYl",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course on making 2D games with the LÖVE framework and the Lua language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9afaf25c-f698-82ee-ab06-01284fe2e93f",
+      "col_1": "Learn Unity Beginner/Intermediate 2026 (FREE COMPLETE Course - Unity Tutorial)",
+      "col_2": "https://youtu.be/AmGSEH7QcDg?si=4zXOmR1eK5JHhfmK",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Free complete Unity course for beginner to intermediate learners, updated for 2026.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4caf25c-f698-8350-af83-011768f5246a",
+      "col_1": "Unity for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PL0eyrZgxdwhwQZ9zPUC7TnJ-S0KxqGlrN&si=BSPK6oXn0mIddohx",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A Unity tutorial series for people who are complete beginners and want to start learning how to make video games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08daf25c-f698-820b-92dd-0190b338b4ef",
+      "col_1": "HOW TO MAKE A GAME IN UNITY 6 - FULL COURSE TUTORIAL",
+      "col_2": "https://youtu.be/L-81sc7Alx4?si=cZFPkMp1_d9UG37D",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course tutorial on making a game in Unity 6, covering the editor, scripting, and project setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "388af25c-f698-82cc-846b-819de1dee3f8",
+      "col_1": "How to Build a Complete 2D Farming Game an 8-Hour Tutorial Series - Godot 4.3 - All 25 Episodes",
+      "col_2": "https://youtu.be/it0lsREGdmc?si=RxpKvaUmhkpQPiyP",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Eight-hour, 25-episode tutorial series on building a complete 2D farming game in Godot 4.3.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36baf25c-f698-82e4-a0f8-01bc89cfb6fd",
+      "col_1": "Unity 3D IGI 3 Game Clone Game Development Course 2022",
+      "col_2": "https://youtube.com/playlist?list=PLA-xaldQ72ry4boMCIL_d0HnliT3FRsSk&si=l4Nes-nYGqybeUHM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Unity 3D IGI 3 Game Clone Development |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a8af25c-f698-826a-a719-01ece99e4cd4",
+      "col_1": "Learn Unity by Making a 2D Game – Full Beginner Course (6 Hours)",
+      "col_2": "https://youtu.be/ZEtKg9AyEJc?si=2n6OfvNdysKinCmt",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Six-hour beginner course on Unity, learning the engine by building a complete 2D game.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75baf25c-f698-83bb-bd4a-01280c1e2f06",
+      "col_1": "Game Development Course",
+      "col_2": "https://youtube.com/playlist?list=PLBh8phtAyHPUY9fqgs1w6aHJALJ3_fMSc&si=K-TCM7hNZUjxMrwB",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Unity Game Development series from basic to advance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "aa5af25c-f698-83f2-b295-012a827c567b",
+      "col_1": "Never Coded? Make Your First Game in Unity — Full Course",
+      "col_2": "https://youtu.be/mvdhOEsCkAg?si=eiSYyaNl48oHe7b4",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course for people with no coding experience, taking them through making a first game in Unity.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

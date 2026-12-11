@@ -1,0 +1,119 @@
+{
+  "slug": "networklabs",
+  "notionId": "421af25c-f698-802d-80cc-f77e5f728aaa",
+  "dbId": "6bdaf25c-f698-82e2-875b-812ccbfe3a16",
+  "pageId": "e7084c10-5a3b-4a4d-b9e8-4f280dc2d8d8",
+  "pageTitle": "Network Simulation Labs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e99af25c-f698-821e-bc0c-01cfeca2bd35",
+      "col_1": "Cisco Packet Tracer",
+      "col_2": "https://www.netacad.com/cisco-packet-tracer",
+      "col_3": "Beginner-friendly network simulator for practicing routing, switching, VLANs, access controls, and network troubleshooting without physical equipment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b00af25c-f698-832a-9e53-81489ea97410",
+      "col_1": "Mininet",
+      "col_2": "https://mininet.org/",
+      "col_3": "Creates virtual software-defined networks with hosts, switches, and controllers on a single machine. Useful for SDN experimentation and network behavior testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3aaf25c-f698-8360-91ba-01d3a6e90f4b",
+      "col_1": "Kathará",
+      "col_2": "https://www.kathara.org/",
+      "col_3": "Container-based network emulation environment for building multi-node topologies and practicing routing, network services, and distributed network scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf6af25c-f698-833e-8283-010639de04ec",
+      "col_1": "Cisco Modeling Labs (CML)",
+      "col_2": "https://developer.cisco.com/modeling-labs/",
+      "col_3": "Cisco's network simulation and emulation platform for building and testing virtual Cisco network topologies. Check current licensing and available images before choosing an edition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1deaf25c-f698-83af-ade9-0195f088171c",
+      "col_1": "EVE-NG",
+      "col_2": "https://www.eve-ng.net/",
+      "col_3": "Browser-accessible network emulation platform for building multi-device labs with supported virtual network appliances. Useful for complex routing, firewall, and segmentation scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cbaf25c-f698-82c3-b978-01a807f0a514",
+      "col_1": "GNS3",
+      "col_2": "https://www.gns3.com/",
+      "col_3": "Open-source network emulator for building topologies with supported virtual network devices, Linux systems, and Docker containers. Useful for more realistic network security experiments.\n\nGNS3 Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9afaf25c-f698-831e-a0f6-8101e8731aec",
+      "col_1": "CORE Network Emulator",
+      "col_2": "https://github.com/coreemu/core",
+      "col_3": "Open-source tool for creating and running virtual network topologies, including Linux-based nodes and configurable network links. Useful for networking research and experimentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc9af25c-f698-83be-bd84-81d1c89c8490",
+      "col_1": "Containerlab",
+      "col_2": "https://containerlab.dev/",
+      "col_3": "Creates network topologies from declarative configuration files using containerized network operating systems. Particularly useful for repeatable labs and network automation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "admintasks",
+  "notionId": "7deaf25c-f698-8239-b0ee-8103e76f8a10",
+  "dbId": "bf3af25c-f698-8312-aa85-01dc36e508b3",
+  "pageId": "27027d6f-c0ee-4e4e-a701-ddbade75ff8d",
+  "pageTitle": "Administrative task management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "067af25c-f698-8308-bded-0105ce701bbb",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Tracks administrative assignments, task owners, deadlines, and follow-up work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3aaf25c-f698-8251-a166-81a2e2fa719d",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Manages daily to-dos, priorities, reminders, and recurring administrative tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55faf25c-f698-820c-84c2-813d90f579d1",
+      "col_1": "Process Street",
+      "col_2": "https://www.process.st/",
+      "col_3": "Turns repeatable administrative procedures into checklists and trackable workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c74af25c-f698-82e4-a68b-0115880cf81c",
+      "col_1": "monday.com",
+      "col_2": "https://monday.com/",
+      "col_3": "Coordinates office workflows, approvals, assignments, and administrative status updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3baf25c-f698-8260-968a-81f4e775c0f4",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Combines administrative task lists, checklists, records, and process documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc4af25c-f698-82f6-871f-81e0acb4e8ca",
+      "col_1": "Microsoft To Do",
+      "col_2": "https://to-do.office.com/",
+      "col_3": "Organizes personal task lists and follow-ups within the Microsoft ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6adaf25c-f698-8270-8d4c-81cd804a73ce",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Creates structured trackers for requests, vendors, documents, and administrative records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47daf25c-f698-83cb-abdf-813b47cd4227",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Organizes administrative tasks, recurring checklists, deadlines, and client-specific workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e97af25c-f698-82b3-8a0c-0176cff96af6",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Uses visual boards to organize requests, paperwork, follow-ups, and office tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "683af25c-f698-8200-aa56-01ffb44b9a80",
+      "col_1": "Google Tasks",
+      "col_2": "https://tasks.google.com/",
+      "col_3": "Tracks smaller tasks and reminders alongside Google Calendar and Gmail workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

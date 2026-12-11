@@ -1,0 +1,340 @@
+{
+  "slug": "sectorapprovals",
+  "notionId": "7d7af25c-f698-8339-b41c-01c2c9e09acd",
+  "dbId": "0c9af25c-f698-83d3-ba85-01fa29d1e7ce",
+  "pageId": "d8a2fed7-fc25-4fd4-b004-5717a9b1e2b9",
+  "pageTitle": "Sector-Specific Approvals",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Issuing Authority",
+      "notionName": "Issuing Authority",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "7c9af25c-f698-8257-bbc7-01dfca03bc79",
+      "col_1": "Plants, seeds and plant products imports",
+      "col_2": "https://ppqs.gov.in/",
+      "col_3": "Directorate of Plant Protection, Quarantine & Storage (DPPQS)",
+      "col_4": "Plant Quarantine Import Permit",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cc0af25c-f698-8331-bc1b-01471822894b",
+      "col_1": "Organic food products sold domestically",
+      "col_2": "https://pgsindia-ncof.gov.in/",
+      "col_3": "Ministry of Agriculture & Farmers Welfare",
+      "col_4": "Participatory Guarantee System (PGS-India)",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "78eaf25c-f698-8249-8271-01afc382397b",
+      "col_1": "Livestock and livestock products imports",
+      "col_2": "https://dahd.gov.in/",
+      "col_3": "Department of Animal Husbandry & Dairying (DAHD)",
+      "col_4": "Sanitary Import Permit",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fc8af25c-f698-832d-abe1-81324bc4f2a4",
+      "col_1": "Agricultural and processed food exports",
+      "col_2": "https://apeda.gov.in/",
+      "col_3": "APEDA",
+      "col_4": "APEDA Registration-cum-Membership Certificate (RCMC)",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8beaf25c-f698-8379-8739-814a97e861e8",
+      "col_1": "Organic food and agricultural products",
+      "col_2": "https://www.ams.usda.gov/about-ams/programs-offices/national-organic-program",
+      "col_3": "USDA AMS – National Organic Program",
+      "col_4": "USDA Organic Certification",
+      "targetCountries": "US"
+    },
+    {
+      "id": "99caf25c-f698-83fa-9576-814a2544ff6b",
+      "col_1": "Seafood and juice",
+      "col_2": "https://www.fda.gov/food/guidance-regulation-food-and-dietary-supplements/hazard-analysis-critical-control-point-haccp",
+      "col_3": "FDA",
+      "col_4": "HACCP compliance",
+      "targetCountries": "US"
+    },
+    {
+      "id": "942af25c-f698-83e7-923b-012a895137e2",
+      "col_1": "Agricultural commodities",
+      "col_2": "https://www.ams.usda.gov/",
+      "col_3": "USDA AMS",
+      "col_4": "USDA grading, inspection and commodity-specific programmes",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bf4af25c-f698-837b-b36f-81a8bc60ec52",
+      "col_1": "Food imports",
+      "col_2": "https://foscos.fssai.gov.in/",
+      "col_3": "FSSAI",
+      "col_4": "Food Importer Central Licence",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "611af25c-f698-83be-b293-019b0f90e0fc",
+      "col_1": "Meat and meat products exports",
+      "col_2": "https://apeda.gov.in/",
+      "col_3": "APEDA / Export Inspection Council (EIC)",
+      "col_4": "Registration and export inspection requirements",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9bdaf25c-f698-8257-8c7d-011d634824bd",
+      "col_1": "Organic food products",
+      "col_2": "https://npop.apeda.gov.in/",
+      "col_3": "APEDA / accredited certification bodies",
+      "col_4": "India Organic Certification under NPOP",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0c4af25c-f698-831b-af76-01b205286098",
+      "col_1": "Export of scheduled agricultural commodities",
+      "col_2": "https://apeda.gov.in/",
+      "col_3": "APEDA",
+      "col_4": "Commodity-specific registration and export requirements",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "939af25c-f698-8306-a4d7-81227402c552",
+      "col_1": "Seafood processing and exports",
+      "col_2": "https://eicindia.gov.in/",
+      "col_3": "Export Inspection Council (EIC)",
+      "col_4": "Export inspection and health certification",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8e3af25c-f698-839b-8414-01ce94c66909",
+      "col_1": "Veterinary vaccines and biological products",
+      "col_2": "https://www.aphis.usda.gov/veterinary-biologics/import",
+      "col_3": "USDA APHIS",
+      "col_4": "Veterinary Biological Product Import Permit",
+      "targetCountries": "US"
+    },
+    {
+      "id": "047af25c-f698-8276-8f13-01f78188fb4e",
+      "col_1": "Food products and agricultural exports",
+      "col_2": "https://eicindia.gov.in/",
+      "col_3": "Export Inspection Council (EIC)",
+      "col_4": "Export inspection and certification",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "df1af25c-f698-83ab-b605-8116e1a4ef3e",
+      "col_1": "Plants and plant products exported from the USA",
+      "col_2": "https://www.aphis.usda.gov/plant-exports/certification",
+      "col_3": "USDA APHIS",
+      "col_4": "Phytosanitary Export Certificate",
+      "targetCountries": "US"
+    },
+    {
+      "id": "10caf25c-f698-825d-9b39-816f6ee0ada6",
+      "col_1": "Meat, poultry and egg exports",
+      "col_2": "https://www.fsis.usda.gov/inspection/import-export/exporting-products",
+      "col_3": "USDA FSIS",
+      "col_4": "Export certification and eligible destination requirements",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1acaf25c-f698-83c6-9f98-0152a6d87b0b",
+      "col_1": "Food imports",
+      "col_2": "https://www.fda.gov/food/importing-food-products-united-states/prior-notice-imported-food",
+      "col_3": "FDA",
+      "col_4": "Prior Notice of Imported Food",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cb9af25c-f698-82bc-bbfe-812b8c09c946",
+      "col_1": "Plants, seeds and plant products",
+      "col_2": "https://www.aphis.usda.gov/plant-imports",
+      "col_3": "USDA APHIS",
+      "col_4": "Plant Import Permits and Phytosanitary Requirements",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6bdaf25c-f698-82b3-8e4b-011b4fad3a53",
+      "col_1": "Meat, poultry and egg products",
+      "col_2": "https://www.fsis.usda.gov/inspection/import-export/importing-products",
+      "col_3": "USDA FSIS",
+      "col_4": "Foreign establishment eligibility and import inspection requirements",
+      "targetCountries": "US"
+    },
+    {
+      "id": "aebaf25c-f698-822b-aa3e-812729e49812",
+      "col_1": "Marine products exports",
+      "col_2": "https://mpeda.gov.in/",
+      "col_3": "MPEDA",
+      "col_4": "Exporter Registration and approval of processing establishments",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3efaf25c-f698-83c5-bb88-01555e367c61",
+      "col_1": "Food products",
+      "col_2": "https://www.fda.gov/food/registration-food-facilities",
+      "col_3": "FDA",
+      "col_4": "FDA Food Facility Registration",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2e4af25c-f698-8203-8b52-01bff353ac42",
+      "col_1": "Animal products exports",
+      "col_2": "https://dahd.gov.in/",
+      "col_3": "DAHD / EIC",
+      "col_4": "Veterinary health certification and applicable export permissions",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "412af25c-f698-8370-9a4d-8100d33d8c2c",
+      "col_1": "Food imports",
+      "col_2": "https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-foreign-supplier-verification-programs-fsvp-importers-food-humans-and-animals",
+      "col_3": "FDA",
+      "col_4": "Foreign Supplier Verification Program (FSVP)",
+      "targetCountries": "US"
+    },
+    {
+      "id": "421af25c-f698-8240-842c-012982c36000",
+      "col_1": "Imported food products",
+      "col_2": "https://fics.fssai.gov.in/",
+      "col_3": "FSSAI",
+      "col_4": "FSSAI Food Import Clearance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "05baf25c-f698-8368-a22e-81d499eaa45e",
+      "col_1": "Agricultural commodities",
+      "col_2": "https://agmarkonline.dmi.gov.in/",
+      "col_3": "Directorate of Marketing & Inspection (DMI)",
+      "col_4": "Quality grading and AGMARK certification",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "323af25c-f698-8330-a591-018e7f03e118",
+      "col_1": "Live animals",
+      "col_2": "https://www.aphis.usda.gov/animal-import",
+      "col_3": "USDA APHIS",
+      "col_4": "Animal import permits and health requirements",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c27af25c-f698-83a5-ad63-81c7e3d2e516",
+      "col_1": "Seafood",
+      "col_2": "https://www.fisheries.noaa.gov/international-affairs/seafood-import-monitoring-program",
+      "col_3": "NOAA Fisheries",
+      "col_4": "Seafood Import Monitoring Program (SIMP)",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c96af25c-f698-8268-b296-0147f210e6df",
+      "col_1": "Animal-derived products",
+      "col_2": "https://www.aphis.usda.gov/animal-product-import",
+      "col_3": "USDA APHIS",
+      "col_4": "Veterinary Services Import Permits",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9d6af25c-f698-8260-9215-010e2d45231a",
+      "col_1": "Food businesses, manufacturers, importers and distributors",
+      "col_2": "https://foscos.fssai.gov.in/",
+      "col_3": "Food Safety and Standards Authority of India (FSSAI)",
+      "col_4": "FSSAI Licence / Registration",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f87af25c-f698-8269-b52c-016267c36c7f",
+      "col_1": "Seafood exports",
+      "col_2": "https://www.fisheries.noaa.gov/national/international-affairs/importing-and-exporting-seafood-commodities",
+      "col_3": "NOAA Fisheries",
+      "col_4": "International Trade Permits for selected seafood species",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3a3af25c-f698-8302-9d08-01ee86a10724",
+      "col_1": "Plants and plant products exports",
+      "col_2": "https://ppqs.gov.in/",
+      "col_3": "DPPQS",
+      "col_4": "Phytosanitary Certificate",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "916af25c-f698-822d-be00-816c350a29d0",
+      "col_1": "Seeds imports",
+      "col_2": "https://seednet.gov.in/",
+      "col_3": "Department of Agriculture & Farmers Welfare",
+      "col_4": "Import permit and applicable seed import conditions",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

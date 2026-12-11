@@ -1,0 +1,257 @@
+{
+  "slug": "earningscalendar",
+  "notionId": "efcaf25c-f698-82a0-929c-811d469c4e94",
+  "dbId": "d23af25c-f698-8375-b2ee-010c88bd6199",
+  "pageId": "d1b6392d-ad6a-43f2-951a-488cf011b085",
+  "pageTitle": "Corporate Earnings Calendar",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f60af25c-f698-824f-9fc4-01a51962b36c",
+      "col_1": "Google Finance Earnings Calendar",
+      "col_2": "https://www.google.com/finance/earnings",
+      "col_3": "Calendar of upcoming company earnings with EPS and revenue estimates, fiscal periods and reporting dates.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a62af25c-f698-83d8-a3f2-81db9a2e009c",
+      "col_1": "Yahoo Finance Earnings Calendar",
+      "col_2": "https://finance.yahoo.com/calendar/earnings/",
+      "col_3": "Tracks upcoming earnings announcements, company tickers, reporting dates and analyst estimates.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "dd2af25c-f698-82fd-93ad-81bdf111d148",
+      "col_1": "EarningsCast",
+      "col_2": "https://earningscast.com/",
+      "col_3": "Earnings-focused research and tracking resources for public-company earnings announcements and results.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bc9af25c-f698-8359-b20d-811c6d1db14d",
+      "col_1": "Unfluke Results Calendar",
+      "col_2": "https://unfluke.in/in/reference/result-calendar",
+      "col_3": "Calendar-style view of Indian companies announcing financial results, organized by date and month.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "82eaf25c-f698-8246-bf72-810573e67193",
+      "col_1": "Zacks Earnings Calendar",
+      "col_2": "https://www.zacks.com/earnings/earnings-calendar",
+      "col_3": "Earnings calendar with reporting schedules, EPS estimates, earnings surprises and analyst-related information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3e6af25c-f698-8238-83d9-01a6d49ce9fd",
+      "col_1": "Moneycontrol Earnings Calendar",
+      "col_2": "https://www.moneycontrol.com/earnings-calendar/",
+      "col_3": "Tracks upcoming and past company earnings announcements across NSE and BSE, with date filters, company search and result information.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "065af25c-f698-831a-8504-01a03a68acfc",
+      "col_1": "MarketBeat Earnings Calendar",
+      "col_2": "https://www.marketbeat.com/earnings/usa/",
+      "col_3": "US earnings calendar with reporting dates, release times, consensus EPS and revenue estimates, actual results and earnings surprises.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "87aaf25c-f698-8382-b4c0-01b1aa05c68e",
+      "col_1": "Stock Analysis Earnings Calendar",
+      "col_2": "https://stockanalysis.com/stocks/earnings/",
+      "col_3": "Upcoming earnings dates, EPS and revenue estimates, reported results and historical earnings information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "092af25c-f698-83fc-a13b-8107d4da85c6",
+      "col_1": "TradingView Earnings Calendar",
+      "col_2": "https://in.tradingview.com/markets/stocks-india/earnings/",
+      "col_3": "Calendar of Indian listed companies' earnings announcements with reported and expected financial figures where available.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e9eaf25c-f698-8382-b48d-81c669ae75da",
+      "col_1": "Barchart Earnings Calendar",
+      "col_2": "https://www.barchart.com/stocks/earnings-estimates",
+      "col_3": "Earnings information, estimates, reporting schedules and historical earnings data for publicly traded companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bc6af25c-f698-830d-a89d-81fba9808ce8",
+      "col_1": "Nasdaq Earnings Calendar",
+      "col_2": "https://www.nasdaq.com/market-activity/earnings",
+      "col_3": "Earnings calendar covering publicly listed companies, upcoming reporting dates and earnings information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "058af25c-f698-82a1-9f15-813adca8048a",
+      "col_1": "Investing.com Earnings Calendar",
+      "col_2": "https://www.investing.com/earnings-calendar/",
+      "col_3": "Global earnings calendar with US company results, analyst expectations, reported EPS and revenue figures.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "de3af25c-f698-82a2-a67b-8113043d0c62",
+      "col_1": "Stockport Results Calendar",
+      "col_2": "https://stockport.app/results-calendar/",
+      "col_3": "Tracks upcoming NSE company results using exchange-filed board meeting dates, with daily and weekly views.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a69af25c-f698-83ab-a82d-019ff1e945f2",
+      "col_1": "Koyfin",
+      "col_2": "https://www.koyfin.com/",
+      "col_3": "Financial research platform with company financials, earnings information, estimates and market-analysis tools.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "465af25c-f698-8315-88c9-01e875253b31",
+      "col_1": "Earnings Whispers",
+      "col_2": "https://www.earningswhispers.com/calendar",
+      "col_3": "Earnings-focused calendar featuring expected reporting dates, whisper numbers, analyst estimates and earnings-related market information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b8daf25c-f698-82f0-a75e-81de6ef9610b",
+      "col_1": "StockKYC Results Calendar",
+      "col_2": "https://stockkyc.com/explore/results-calendar",
+      "col_3": "NSE and BSE results calendar covering upcoming and recent quarterly results, announced dates and reported financial figures.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f68af25c-f698-8284-ae35-814ffa2ce35d",
+      "col_1": "TipRanks India Earnings Calendar",
+      "col_2": "https://www.tipranks.com/calendars/earnings/india",
+      "col_3": "Tracks Indian company earnings dates and provides EPS, revenue estimates and reported earnings information where available.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e68af25c-f698-8245-8f85-8199f7d8db20",
+      "col_1": "TradingView Earnings Calendar",
+      "col_2": "https://www.tradingview.com/markets/stocks-usa/earnings/",
+      "col_3": "Earnings calendar integrated with stock charts, financial data and company analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "929af25c-f698-82bc-9d17-8184d3739568",
+      "col_1": "Investing.com India Earnings Calendar",
+      "col_2": "https://in.investing.com/earnings-calendar",
+      "col_3": "Earnings calendar with company reporting dates, EPS and revenue estimates, actual results and earnings surprises.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d50af25c-f698-835d-b2f0-81fdffeccd89",
+      "col_1": "FreeScreener India Calendar",
+      "col_2": "https://freescreener.in/calendar/market/india",
+      "col_3": "India-focused market calendar covering NSE and BSE earnings, economic releases and dividend dates.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e62af25c-f698-8289-b1a0-819471b9253f",
+      "col_1": "Trendlyne Results Calendar",
+      "col_2": "https://trendlyne.com/equity/results-calendar/",
+      "col_3": "Tracks upcoming corporate results, company announcements and quarterly reporting schedules with stock research features.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "736af25c-f698-8350-a165-018271b230d9",
+      "col_1": "Livemint Quarterly Results Calendar",
+      "col_2": "https://www.livemint.com/market/quarterly-results-calendar",
+      "col_3": "Tracks Indian companies' quarterly and annual result announcements, including scheduled dates and company information.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cf5af25c-f698-835a-a4e7-01734d8de651",
+      "col_1": "Moneycontrol Results Calendar",
+      "col_2": "https://www.moneycontrol.com/markets/earnings/results-calendar/",
+      "col_3": "Detailed results calendar with company-wise reporting dates, quarterly results, index filters and earnings updates.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fb7af25c-f698-834a-98c2-013b3f8a75d3",
+      "col_1": "Finviz",
+      "col_2": "https://finviz.com/",
+      "col_3": "Stock-market research platform with earnings dates, company financial data, screening and market monitoring.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "741af25c-f698-8314-9c4f-81ec1aca9b64",
+      "col_1": "MarketPing Results Calendar",
+      "col_2": "https://marketping.in/calendar",
+      "col_3": "Tracks announced NSE and BSE results dates, upcoming reporting schedules and expected reporting windows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8a3af25c-f698-8371-980f-81f4606f41e9",
+      "col_1": "Market Chameleon Earnings Calendar",
+      "col_2": "https://marketchameleon.com/Calendar/Earnings",
+      "col_3": "Earnings calendar with expected reporting dates, historical earnings performance, implied volatility and options-related analytics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b85af25c-f698-83f6-ae1e-016d2dc874e3",
+      "col_1": "TipRanks Earnings Calendar",
+      "col_2": "https://www.tipranks.com/calendars/earnings",
+      "col_3": "Tracks upcoming earnings announcements, analyst estimates, reported results and company-level financial information.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

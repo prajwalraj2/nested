@@ -1,0 +1,152 @@
+{
+  "slug": "influenceraudit",
+  "notionId": "8a1af25c-f698-82c5-b010-81ec23e50b3a",
+  "dbId": "96baf25c-f698-8317-b5b9-816ab98001b0",
+  "pageId": "f7915d41-136d-40bd-a807-4f14f6f705de",
+  "pageTitle": "Influencer Audience & Authenticity Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "895af25c-f698-8263-bdb4-01be7e10d8d6",
+      "col_1": "SparkToro",
+      "col_2": "https://sparktoro.com/",
+      "col_3": "Research audience interests, social account affinities, and the creators or websites audiences follow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-83f0-a581-01a3bc2ff3ff",
+      "col_1": "FakeCheck",
+      "col_2": "https://fakecheck.co/",
+      "col_3": "Assess Instagram influencer audience authenticity and suspicious follower patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce7af25c-f698-83c4-ae3b-81f765d8a643",
+      "col_1": "HypeAuditor Instagram Audit",
+      "col_2": "https://hypeauditor.com/free-tools/instagram-audit/",
+      "col_3": "Check selected Instagram account metrics and audience quality using an audit tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e7af25c-f698-8358-b84f-81aa968c906e",
+      "col_1": "Social Blade",
+      "col_2": "https://socialblade.com/",
+      "col_3": "Review public follower and subscriber growth trends to identify unusual account patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e83af25c-f698-83ab-acaa-81ae951a8dee",
+      "col_1": "Favikon",
+      "col_2": "https://www.favikon.com/",
+      "col_3": "Analyze and rank creators using platform activity, niche relevance, and influence indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "350af25c-f698-832e-8f27-016587e4b725",
+      "col_1": "Kolsquare",
+      "col_2": "https://www.kolsquare.com/",
+      "col_3": "Assess creator audiences, engagement, and influence-related metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7aaaf25c-f698-8324-9ebe-811a50de4214",
+      "col_1": "GRIN",
+      "col_2": "https://grin.co/",
+      "col_3": "Track creator performance and campaign results for brand and ecommerce partnerships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec1af25c-f698-82ed-bdb4-01245a5afe53",
+      "col_1": "CreatorIQ",
+      "col_2": "https://www.creatoriq.com/",
+      "col_3": "Measure creator performance and audience insights for influencer programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd3af25c-f698-83a7-a917-8137261a4bec",
+      "col_1": "Influencity",
+      "col_2": "https://influencity.com/",
+      "col_3": "Evaluate influencer profiles, audience demographics, engagement, and estimated reach.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-828f-9218-8163988895cc",
+      "col_1": "Upfluence",
+      "col_2": "https://www.upfluence.com/",
+      "col_3": "Analyze influencer audiences and performance to assess creator suitability for campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-83cd-a86f-01db9f4f915a",
+      "col_1": "Modash",
+      "col_2": "https://www.modash.io/",
+      "col_3": "Evaluate creator audiences, engagement, demographics, and follower authenticity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d5af25c-f698-8296-ab35-811d455b9ee1",
+      "col_1": "HypeAuditor",
+      "col_2": "https://hypeauditor.com/",
+      "col_3": "Analyze audience quality, engagement, demographics, and potential influencer fraud.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

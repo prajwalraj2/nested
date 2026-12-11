@@ -1,0 +1,196 @@
+{
+  "slug": "researchtools",
+  "notionId": "015af25c-f698-8210-9e49-0108af686922",
+  "dbId": "b9daf25c-f698-837e-a3f3-01db0404f53b",
+  "pageId": "bddc49d7-f440-41da-9165-a3d4df7ba6f2",
+  "pageTitle": "Search & Trend research Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool Name",
+      "notionName": "Tool Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "771af25c-f698-8218-9d0d-010b67ae371d",
+      "col_1": "QuestionDB",
+      "col_2": "https://questiondb.io/",
+      "col_3": "Free Plan Available",
+      "col_4": "Finds questions people ask online around a keyword or topic, helping generate article ideas and uncover specific search intents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf3af25c-f698-839f-a5ee-0177561fd766",
+      "col_1": "Google Trends",
+      "col_2": "https://trends.google.com/trends/",
+      "col_3": "Available for Free",
+      "col_4": "Helps you explore the latest trends in search queries, providing insights into what topics are currently popular.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d5af25c-f698-825f-b07b-817bbfbba4c9",
+      "col_1": "Google Autosuggest",
+      "col_2": "https://www.google.com/",
+      "col_3": "Available for Free",
+      "col_4": "Google's search suggestions reveal related phrases and queries people commonly search for, providing quick ideas for content topics and keywords.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "338af25c-f698-8305-8fd6-01fbef132785",
+      "col_1": "Glimpse",
+      "col_2": "https://meetglimpse.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Provides deeper trend insights by expanding on Google Trends data and helping identify emerging search trends, topics, and consumer interests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75caf25c-f698-8342-9a66-819ffd63a27d",
+      "col_1": "Feedly",
+      "col_2": "https://feedly.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Aggregates content from various sources based on your interests, keeping you updated on the latest industry news and trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "080af25c-f698-830f-ac11-01f3e98a3c47",
+      "col_1": "Exploding Topics",
+      "col_2": "https://explodingtopics.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Helps identify emerging topics and trends before they become widely popular, giving writers ideas for timely content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a4af25c-f698-8369-898c-015542a176c8",
+      "col_1": "Ubersuggest",
+      "col_2": "https://neilpatel.com/ubersuggest/",
+      "col_3": "Free Plan Available",
+      "col_4": "Offers keyword ideas, content suggestions, and competitor analysis to improve your SEO strategy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79faf25c-f698-82b9-a509-81d9f4c1e4a1",
+      "col_1": "BuzzSumo",
+      "col_2": "https://buzzsumo.com",
+      "col_3": "Free Trial Availble",
+      "col_4": "Identifies popular content by analyzing social media shares. Helps you understand what works well in your industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d3af25c-f698-82cb-a27b-813c6c287304",
+      "col_1": "SEMrush",
+      "col_2": "https://www.semrush.com",
+      "col_3": "Free Trial Availble",
+      "col_4": "A comprehensive SEO tool that provides keyword research, competitor analysis, and backlink tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e30af25c-f698-82d7-897d-015bc52835d4",
+      "col_1": "AnswerThePublic",
+      "col_2": "https://answerthepublic.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Generates content ideas by visualizing questions people have around a particular keyword.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-8355-91b1-81c4104f39c4",
+      "col_1": "Semantic Scholar",
+      "col_2": "https://www.semanticscholar.org/",
+      "col_3": "Free Plan Available",
+      "col_4": "AI-powered research platform for discovering academic papers, scientific literature, and research relevant to your content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab7af25c-f698-8228-8c3e-81109af7a829",
+      "col_1": "Also Asked",
+      "col_2": "https://alsoasked.com/",
+      "col_3": "Free Trial Availble",
+      "col_4": "Helps discover related questions people search for around a topic, making it useful for finding content ideas and understanding search intent.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35daf25c-f698-8241-9a9a-0191e3995109",
+      "col_1": "Quora",
+      "col_2": "https://www.quora.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "A platform where people ask and answer questions. It can be a valuable source for understanding what users are curious about in your niche.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a1af25c-f698-82c9-a4d6-81d1f987bca4",
+      "col_1": "Ahrefs",
+      "col_2": "https://ahrefs.com/",
+      "col_3": "Only Paid Plans",
+      "col_4": "Similar to SEMrush, Ahrefs is a powerful tool for SEO analysis, backlink research, and keyword tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 12
+}

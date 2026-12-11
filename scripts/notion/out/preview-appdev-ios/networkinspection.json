@@ -1,0 +1,110 @@
+{
+  "slug": "networkinspection",
+  "notionId": "988af25c-f698-8224-aa67-81f6a7f1e30b",
+  "dbId": "e13af25c-f698-82c2-865f-0194dfed4a88",
+  "pageId": "25e4ea7a-317d-44c5-9697-0fe451bdcf88",
+  "pageTitle": "Network Traffic Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "958af25c-f698-82e8-8f69-01bb6eed4f90",
+      "col_1": "Proxyman",
+      "col_2": "https://proxyman.io/",
+      "col_3": "Native macOS proxy for inspecting HTTPS requests and responses from iOS simulators and physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39baf25c-f698-83bf-81e1-81dfd149cf45",
+      "col_1": "Charles Proxy",
+      "col_2": "https://www.charlesproxy.com/",
+      "col_3": "HTTP debugging proxy with SSL inspection, request rewriting, breakpoints, and response mapping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e56af25c-f698-83a9-81dd-014a9f8cf412",
+      "col_1": "Wireshark",
+      "col_2": "https://www.wireshark.org/",
+      "col_3": "Network protocol analyzer for examining packet captures and diagnosing lower-level connectivity issues. HTTPS content decryption requires appropriate keys and configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce5af25c-f698-82ba-a394-81a14ad2470c",
+      "col_1": "HTTP Toolkit",
+      "col_2": "https://httptoolkit.com/",
+      "col_3": "Intercepts and inspects HTTP traffic, useful for debugging API communication where the iOS app and device setup are supported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "492af25c-f698-826d-92c5-81ca0263aa41",
+      "col_1": "Reqable",
+      "col_2": "https://reqable.com/",
+      "col_3": "HTTP debugging and API traffic capture tool with proxy-based inspection capabilities across supported desktop and mobile workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cdaf25c-f698-82dd-a1e1-016009636d83",
+      "col_1": "mitmproxy",
+      "col_2": "https://mitmproxy.org/",
+      "col_3": "Open-source intercepting proxy with scripting and automation for analyzing HTTP and HTTPS traffic.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

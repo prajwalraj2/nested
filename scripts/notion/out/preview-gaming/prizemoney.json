@@ -1,0 +1,138 @@
+{
+  "slug": "prizemoney",
+  "notionId": "d73af25c-f698-820c-b8a4-01304978ef1f",
+  "dbId": "411af25c-f698-82fd-8c03-81a4d010379f",
+  "pageId": "b69ed1fc-26db-42fb-86e7-c4cd34eb7924",
+  "pageTitle": "Prize-Money and Player Achievement Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c9af25c-f698-8331-906c-816adfb5c605",
+      "col_1": "Leaguepedia",
+      "col_2": "https://lol.fandom.com/wiki/League_of_Legends_Esports_Wiki",
+      "col_3": "League of Legends player histories, team changes, tournament placements, and regional or international achievements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "190af25c-f698-8237-8ccb-01f3dcf24997",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 player and match statistics, including professional-match records and team histories where available.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33eaf25c-f698-83b7-9cf4-81b31714b297",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Tournament and player pages document placements, championship titles, roster history, and competitive milestones.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a5af25c-f698-8215-abd2-0105b0e79056",
+      "col_1": "Esports Earnings",
+      "col_2": "https://www.esportsearnings.com/",
+      "col_3": "Searchable records of prize money, tournament placements, player earnings, teams, and games. Provides historical and country-level views as well as an API for programmatic research. Esports Earnings+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a35af25c-f698-82bc-8701-011306bca3cd",
+      "col_1": "Esports Charts — Organizations",
+      "col_2": "https://escharts.com/organizations",
+      "col_3": "Organization profiles and viewership-related data that can complement achievement and prize-money research. Esports Charts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c66af25c-f698-8245-b04a-01d06d2eb733",
+      "col_1": "EGamersWorld — Players",
+      "col_2": "https://egamersworld.com/players",
+      "col_3": "Player profiles across multiple esports titles, including teams, countries, roles, tournament histories, and recorded earnings. EGamersWorld",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60daf25c-f698-82ae-a1eb-81396cf14970",
+      "col_1": "VLR.gg",
+      "col_2": "https://www.vlr.gg/",
+      "col_3": "VALORANT player and team profiles, tournament placements, match results, and competition histories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f60af25c-f698-82fa-8472-81018e2e58b9",
+      "col_1": "Esports Charts — Earnings",
+      "col_2": "https://escharts.com/earnings",
+      "col_3": "Explore prize pools, high-earning players and teams, and the largest tournaments by game or event. Useful for comparing prize-money distribution across esports titles. Esports Charts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "592af25c-f698-830a-9a07-01334f77abf3",
+      "col_1": "KRAFTON India Esports",
+      "col_2": "https://kraftonindiaesports.com/",
+      "col_3": "Official source for BGMI tournament announcements and event results in India; useful for verifying placements and official award information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c9af25c-f698-831b-bdd3-013b161159fa",
+      "col_1": "HLTV",
+      "col_2": "https://www.hltv.org/",
+      "col_3": "Counter-Strike player profiles, event results, awards, team histories, and performance records.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

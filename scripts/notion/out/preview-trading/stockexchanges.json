@@ -1,0 +1,208 @@
+{
+  "slug": "stockexchanges",
+  "notionId": "712af25c-f698-824b-b853-013856d24302",
+  "dbId": "0d7af25c-f698-8260-97aa-01b51e4081c8",
+  "pageId": "30a27210-b8af-4ca7-8c96-bd997978140b",
+  "pageTitle": "Stock Exchanges",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "2aeaf25c-f698-8318-b4ce-813a1f4736f9",
+      "col_1": "NYSE Arca",
+      "col_2": "https://www.nyse.com/markets/nyse-arca",
+      "col_3": "Electronic exchange widely used for ETFs and other listed securities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "487af25c-f698-83f0-ad9f-01d2d9c34fe2",
+      "col_1": "24X National Exchange",
+      "col_2": "https://24x.com/",
+      "col_3": "SEC-registered exchange designed around extended-hours US equity trading.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5bcaf25c-f698-8305-b773-8150d8917ff5",
+      "col_1": "NYSE National",
+      "col_2": "https://www.nyse.com/markets/nyse-national",
+      "col_3": "Electronic equities exchange within the NYSE exchange group.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4afaf25c-f698-82ca-85ee-0116da851e52",
+      "col_1": "MIAX Pearl Equities",
+      "col_2": "https://www.miaxglobal.com/",
+      "col_3": "Electronic US equities exchange operated by Miami International Holdings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0d4af25c-f698-8231-98eb-01974bbcc6e2",
+      "col_1": "Cboe BZX Exchange",
+      "col_2": "https://www.cboe.com/us/equities/",
+      "col_3": "Major electronic US equities trading venue operated by Cboe.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "81aaf25c-f698-8243-8e37-01520f1f44c5",
+      "col_1": "Calcutta Stock Exchange",
+      "col_2": "https://www.cse-india.com/",
+      "col_3": "Historic regional stock exchange based in Kolkata. It remains listed in SEBI's recognized-exchange records, but is not a mainstream active trading venue for retail investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "275af25c-f698-82d9-90e1-01808b6554e4",
+      "col_1": "MEMX (Members Exchange)",
+      "col_2": "https://memx.com/",
+      "col_3": "Member-owned US equities and options exchange operator.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "822af25c-f698-83c0-9f3f-015fb34c85dd",
+      "col_1": "NCDEX (National Commodity & Derivatives Exchange )",
+      "col_2": "https://ncdex.com/",
+      "col_3": "Commodity derivatives exchange historically focused on agricultural commodities, including guar, soybean, chana and other agricultural products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e09af25c-f698-8245-9cb0-0192288df7b2",
+      "col_1": "Cboe BYX Exchange",
+      "col_2": "https://www.cboe.com/us/equities/",
+      "col_3": "US equities exchange within Cboe's exchange network.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eadaf25c-f698-837f-b3a5-81ece2c7ff8a",
+      "col_1": "MSEI ( Metropolitan Stock Exchange of India )",
+      "col_2": "https://www.msei.in/",
+      "col_3": "Exchange offering equity, equity derivatives, currency derivatives and debt market segments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "965af25c-f698-83fe-8c57-01e419a69865",
+      "col_1": "Cboe EDGA Exchange",
+      "col_2": "https://www.cboe.com/us/equities/",
+      "col_3": "Electronic US equities trading venue operated by Cboe.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "831af25c-f698-83fc-a596-017924becfb3",
+      "col_1": "Nasdaq",
+      "col_2": "https://www.nasdaq.com/",
+      "col_3": "Major electronic stock exchange known for technology, growth and other publicly listed companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6d5af25c-f698-8204-893a-018026a4ee15",
+      "col_1": "MCX (Multi Commodity Exchange)",
+      "col_2": "https://www.mcxindia.com/",
+      "col_3": "India's leading commodity derivatives exchange; enables trading in bullion (gold/silver), energy (crude oil, natural gas), base metals, and agri-commodities. Regulated by SEBI & FMC; offers price discovery, hedging tools for businesses, and speculative opportunities for traders with real-time global price linkage.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "839af25c-f698-835d-8001-01886b51de1f",
+      "col_1": "Cboe EDGX Exchange",
+      "col_2": "https://www.cboe.com/us/equities/",
+      "col_3": "Electronic equities exchange offering displayed and non-displayed trading functionality.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7dcaf25c-f698-8313-893e-81fa4f7970a4",
+      "col_1": "Investors Exchange (IEX)",
+      "col_2": "https://www.iex.io/",
+      "col_3": "US equities exchange known for its speed-bump design intended to reduce certain speed advantages in trading.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "259af25c-f698-8244-b851-01cf6e726144",
+      "col_1": "NSE (National Stock Exchange)",
+      "col_2": "https://www.nseindia.com/",
+      "col_3": "India's largest exchange by daily turnover; pioneered screen-based trading in India (1994). Home to the Nifty 50 index. Offers equities, F&O, currency derivatives, interest rate futures, mutual funds & ETFs. Known for high liquidity, advanced technology (NEAT), and robust risk management.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e4caf25c-f698-82a5-a881-817e176aacb3",
+      "col_1": "NYSE Texas",
+      "col_2": "https://www.nyse.com/",
+      "col_3": "Texas-based exchange in the NYSE group; formerly NYSE Chicago.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4ffaf25c-f698-8261-b49d-81d1c8cb1259",
+      "col_1": "NYSE American",
+      "col_2": "https://www.nyse.com/markets/nyse-american",
+      "col_3": "Exchange focused on small- and mid-cap companies, ETFs and other listed securities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0a8af25c-f698-8228-a0de-816662cfab6a",
+      "col_1": "BSE (Bombay Stock Exchange)",
+      "col_2": "https://www.bseindia.com/",
+      "col_3": "Asia's oldest stock exchange (est. 1875); home to the iconic Sensex (30 large-cap stocks). Offers trading in equities, derivatives, SME platforms, mutual funds, bonds & currency. Known for strong corporate governance standards and investor protection frameworks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d66af25c-f698-8278-b37e-81f1bdaeba67",
+      "col_1": "New York Stock Exchange (NYSE)",
+      "col_2": "https://www.nyse.com/",
+      "col_3": "One of the world's largest stock exchanges, listing major US and international companies.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

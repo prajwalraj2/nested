@@ -1,0 +1,187 @@
+{
+  "slug": "opensourceengines",
+  "notionId": "c62af25c-f698-833e-9c3d-81096abe252d",
+  "dbId": "901af25c-f698-8202-895c-0103e89748d6",
+  "pageId": "56c4459a-1101-4ad3-894a-77c3855931cc",
+  "pageTitle": "Open-Source Game Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 17 values are URLs",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cedaf25c-f698-83d2-8800-811766b19b82",
+      "col_1": "The Machinery / related open-source engine projects",
+      "col_2": "https://github.com/",
+      "col_3": "For developers exploring engine architecture, GitHub hosts numerous open-source engine projects and experimental codebases. Check each project's license and maintenance status before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dfaf25c-f698-83a3-b440-01289e7641fa",
+      "col_1": "OpenRA",
+      "col_2": "https://www.openra.net/",
+      "col_3": "Open-source real-time strategy game engine and project built around classic RTS gameplay, useful for understanding and creating strategy-game experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "640af25c-f698-833b-b777-01e37c4ddc59",
+      "col_1": "Ren'Py",
+      "col_2": "https://www.renpy.org/",
+      "col_3": "Open-source visual-novel engine with scripting for dialogue, branching narratives, character sprites, menus, and story-driven games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ddaf25c-f698-83eb-87ac-016ff04329de",
+      "col_1": "Cocos2d-x",
+      "col_2": "https://www.cocos.com/en/cocos2d-x",
+      "col_3": "Open-source C++ game framework for 2D games, with cross-platform support and tools for mobile and other target platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d84af25c-f698-821b-8336-013febc363e6",
+      "col_1": "Solar2D",
+      "col_2": "https://solar2d.com/",
+      "col_3": "Open-source Lua-based 2D game engine with rapid prototyping and cross-platform development capabilities, particularly for mobile games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "addaf25c-f698-8271-9e32-01560371cf5f",
+      "col_1": "Phaser",
+      "col_2": "https://phaser.io/",
+      "col_3": "Open-source JavaScript/TypeScript framework for 2D browser games, with Canvas and WebGL rendering, input handling, physics integrations, and scene management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "088af25c-f698-8202-9863-81923b365316",
+      "col_1": "LÖVE (Love2D)",
+      "col_2": "https://love2d.org/",
+      "col_3": "Lightweight, open-source Lua framework for 2D games. A good fit for small projects, prototypes, arcade games, and code-first development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11faf25c-f698-836e-b3f7-013bb4266065",
+      "col_1": "MonoGame",
+      "col_2": "https://monogame.net/",
+      "col_3": "Open-source C# framework for building cross-platform 2D and 3D games. Gives developers greater control over rendering and game architecture than a full visual editor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "957af25c-f698-83ce-a7c5-011067df690e",
+      "col_1": "libGDX",
+      "col_2": "https://libgdx.com/",
+      "col_3": "Open-source Java game-development framework for 2D and 3D games, with support for desktop, Android, and browser-related workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "618af25c-f698-83be-b67b-812d69b45a19",
+      "col_1": "Panda3D",
+      "col_2": "https://www.panda3d.org/",
+      "col_3": "Open-source 3D engine with Python and C++ support, useful for game development, simulations, and interactive 3D applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "111af25c-f698-835d-86cf-01739ba034cc",
+      "col_1": "UPBGE",
+      "col_2": "https://upbge.org/",
+      "col_3": "Open-source Blender-based game engine for creating interactive 3D environments, games, and real-time simulations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-82c7-8dec-81ac8fca7a67",
+      "col_1": "Armory3D",
+      "col_2": "https://armory3d.org/",
+      "col_3": "Open-source 3D game engine integrated with Blender, allowing creators to build interactive experiences using Blender-based workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80caf25c-f698-8245-9972-81e62dd063b4",
+      "col_1": "GDevelop",
+      "col_2": "https://gdevelop.io/",
+      "col_3": "Open-source game engine supporting no-code event-based development, optional JavaScript, reusable behaviors, and 2D and 3D projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6aaf25c-f698-832c-a00e-0146452928e1",
+      "col_1": "Stride",
+      "col_2": "https://www.stride3d.net/",
+      "col_3": "Open-source C# game engine built on .NET, featuring a visual editor, 3D rendering, materials, physics, and asset management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "255af25c-f698-8399-afb3-0121ab086b77",
+      "col_1": "Bevy",
+      "col_2": "https://bevy.org/",
+      "col_3": "Open-source engine written in Rust, using an entity-component-system architecture for building 2D and 3D games with a code-first workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97caf25c-f698-826d-80d5-812cf7df0a0b",
+      "col_1": "Open 3D Engine (O3DE)",
+      "col_2": "https://o3de.org/",
+      "col_3": "Apache 2.0-licensed, open-source 3D engine for advanced real-time games and simulations, with modular architecture and customizable engine systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48baf25c-f698-8254-af91-01e78dc61a66",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Free, open-source, MIT-licensed engine for 2D and 3D games. Includes a visual editor, scripting, physics, animation, and cross-platform export.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

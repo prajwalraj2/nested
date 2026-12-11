@@ -1,0 +1,138 @@
+{
+  "slug": "shotcoverage",
+  "notionId": "233af25c-f698-8379-aff2-019a399673e7",
+  "dbId": "afeaf25c-f698-8308-a266-81542d31ec1a",
+  "pageId": "6d83ef56-78b4-46f1-a570-81242d0bd9fa",
+  "pageTitle": "Shot Coverage & Continuity Planning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "67aaf25c-f698-83fb-b089-812943536f91",
+      "col_1": "StudioBinder",
+      "col_2": "https://www.studiobinder.com/",
+      "col_3": "Organizes scripts, scene breakdowns, storyboards, and shot lists to help identify planned coverage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a2af25c-f698-830e-bd45-017aac452d51",
+      "col_1": "Continuity Pro",
+      "col_2": "https://continuitypro.com/",
+      "col_3": "Continuity and script-supervision workflow resource; check current availability and features before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51eaf25c-f698-83da-b1c1-016f5afe3adc",
+      "col_1": "Airtable",
+      "col_2": "https://airtable.com/",
+      "col_3": "Custom continuity tracker for wardrobe, props, scene status, shot coverage, and script notes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb4af25c-f698-82c9-aafa-81fabb6e12a3",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Flexible database for recording continuity details, scene-specific requirements, and coverage checklists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fdaf25c-f698-83ce-949a-811662a40506",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Centralizes production information and script-related planning across a team.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "095af25c-f698-83b2-8e52-81ffb708678d",
+      "col_1": "Scriptation",
+      "col_2": "https://scriptation.com/",
+      "col_3": "Annotates scripts and production documents, with tools for tracking revisions and sharing marked-up pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "781af25c-f698-8270-8912-01ac207b2aa5",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Simple way to maintain a continuity log, scene/shot coverage matrix, and prop or wardrobe checklist.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56eaf25c-f698-82a8-999b-01a0cc5a0054",
+      "col_1": "Movie Magic Scheduling",
+      "col_2": "https://www.ep.com/movie-magic-scheduling/",
+      "col_3": "Breaks down scripts into scenes and organizes them into production schedules; useful for tracking scene and setup requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd7af25c-f698-83df-94db-017383d6b2af",
+      "col_1": "Final Draft",
+      "col_2": "https://www.finaldraft.com/",
+      "col_3": "Screenwriting software with script revision and production-oriented script tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "831af25c-f698-83d1-be62-014831fe00ef",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/",
+      "col_3": "Script-based pre-production tools that help break down scenes and plan production requirements.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

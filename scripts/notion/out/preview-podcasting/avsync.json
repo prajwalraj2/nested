@@ -1,0 +1,138 @@
+{
+  "slug": "avsync",
+  "notionId": "879af25c-f698-8281-a314-01d8577fd3ef",
+  "dbId": "6eeaf25c-f698-82cb-bdf7-81226011554f",
+  "pageId": "8e561692-c7e6-4f00-b1ac-d9dc52768a62",
+  "pageTitle": "Audio-video synchronization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "75aaf25c-f698-83c0-9b5f-018560c39eee",
+      "col_1": "PluralEyes",
+      "col_2": "https://www.maxon.net/en/pluraleyes",
+      "col_3": "Historically popular automatic synchronization software; now in limited maintenance rather than active feature development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f5af25c-f698-829e-bd6d-01ccd9a691b7",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/",
+      "col_3": "Records remote interviews and helps simplify audio/video handling for post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "363af25c-f698-8232-9823-81e3e22c2eac",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Synchronizes clips using audio waveforms, timecode, or manual sync points; supports multicamera timelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-82d9-80d1-018765489c01",
+      "col_1": "Syncaila",
+      "col_2": "https://syncaila.com/",
+      "col_3": "Automatic synchronization of multiple video and audio files for multicamera editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-82ff-a701-01ab03182da6",
+      "col_1": "Final Cut Pro",
+      "col_2": "https://www.apple.com/final-cut-pro/",
+      "col_3": "Synchronizes external audio with video and supports multicamera clip workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "057af25c-f698-82e4-a6af-01ea2ded1767",
+      "col_1": "Tentacle Sync Studio",
+      "col_2": "https://tentaclesync.com/sync-studio",
+      "col_3": "Synchronizes media recorded with compatible timecode workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a93af25c-f698-8285-a707-81d365285708",
+      "col_1": "Avid Media Composer",
+      "col_2": "https://www.avid.com/media-composer",
+      "col_3": "Professional synchronization tools for camera and production audio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9caf25c-f698-8223-8d82-81e0013f948e",
+      "col_1": "Adobe Premiere Pro",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Synchronizes separate audio and video recordings using waveforms and timecode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd9af25c-f698-8279-82d7-81bed528fa34",
+      "col_1": "Red Giant",
+      "col_2": "https://www.maxon.net/en/red-giant",
+      "col_3": "Post-production tools and workflows for supported video editing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "850af25c-f698-822a-85f0-0175a0be1d10",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Offers audio sync offset controls for correcting delayed audio in supported production setups.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

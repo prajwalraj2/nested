@@ -1,0 +1,276 @@
+{
+  "slug": "ytube",
+  "notionId": "b34af25c-f698-82f7-b06c-012c402e5322",
+  "dbId": "666af25c-f698-834f-ab40-81ccc16598b9",
+  "pageId": "f635dd3a-cb2a-4bc6-9df7-c700711114e9",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "9faaf25c-f698-8352-926f-81d6af43b2bb",
+      "col_1": "DeepLearningAI",
+      "col_2": "https://www.youtube.com/@Deeplearningai",
+      "col_3": "English",
+      "col_4": "Various Tutorials on Deep Learning | Prompt Engineering | AI Podcast | Research Paper",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f7af25c-f698-82bb-8739-01d7d28d3bc1",
+      "col_1": "StatQuest with Josh Starmer",
+      "col_2": "https://www.youtube.com/@statquest/featured",
+      "col_3": "English",
+      "col_4": "StatQuest with Josh Starmer is a fun, crystal-clear statistics and machine-learning YouTube channel where Josh Starmer breaks down complex concepts into simple, visual, and memorable explanations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c72af25c-f698-832f-95ad-0188bab9f653",
+      "col_1": "DataSchool",
+      "col_2": "https://www.youtube.com/@dataschool",
+      "col_3": "English",
+      "col_4": "Machine Learning | Scikit-learn | Web Scraping | Data Science",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec3af25c-f698-8290-981f-8102734dbd33",
+      "col_1": "Stanford Online",
+      "col_2": "https://www.youtube.com/@stanfordonline",
+      "col_3": "English",
+      "col_4": "University lectures and course material on machine learning, AI, statistics, and computer science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "415af25c-f698-82be-b34c-81c603ea9f13",
+      "col_1": "Siraj Raval",
+      "col_2": "https://www.youtube.com/@SirajRaval",
+      "col_3": "English",
+      "col_4": "ML Projects | Data Science Tutorials | Statistics | AI | Deep Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-834d-91da-81b3251172aa",
+      "col_1": "Daniel Bourke",
+      "col_2": "https://www.youtube.com/@mrdbourke",
+      "col_3": "English",
+      "col_4": "Machine Learning | PyTorch | Tensorflow & Deep Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "955af25c-f698-8239-bbda-01f504c92e4a",
+      "col_1": "Sentdex",
+      "col_2": "https://www.youtube.com/@sentdex",
+      "col_3": "English",
+      "col_4": "Python programming tutorials with a focus on data science and ML. | Neural Networks |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "739af25c-f698-833a-9c76-81f165141412",
+      "col_1": "CodeEmporium",
+      "col_2": "https://www.youtube.com/@CodeEmporium",
+      "col_3": "English",
+      "col_4": "Mathematical and programming explanations of ML algorithms, deep learning, and related computer science concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3caf25c-f698-8216-ba4a-01bdb846c041",
+      "col_1": "Machine Learning Street Talk",
+      "col_2": "https://www.youtube.com/@MachineLearningStreetTalk",
+      "col_3": "English",
+      "col_4": "Long-form conversations on machine learning research, intelligence, mathematical foundations, and AI theory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e91af25c-f698-82d7-9265-81de10f4a494",
+      "col_1": "Codebasics Hindi",
+      "col_2": "https://www.youtube.com/@codebasicsHindi",
+      "col_3": "Hindi",
+      "col_4": "Learning how to code made it extremely intuitive so that \"Anyone Can Code\"! No matter what your background and past skill set is, by following these simple tutorials you will be able to code in only few days time frame.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "821af25c-f698-82d3-9a66-8128b1e8d61a",
+      "col_1": "Luis Serrano Academy",
+      "col_2": "https://www.youtube.com/@SerranoAcademy",
+      "col_3": "English",
+      "col_4": "Deep Learning | Machine Learning | Neural Nets | Deep tech",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-822d-8f24-8109fcf2c506",
+      "col_1": "Yannic Kilcher",
+      "col_2": "https://www.youtube.com/@YannicKilcher",
+      "col_3": "English",
+      "col_4": "Technical breakdowns of research papers in machine learning, deep learning, neural networks, and NLP.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a3af25c-f698-834c-8dc0-0144aaef77ba",
+      "col_1": "Codebasics",
+      "col_2": "https://www.youtube.com/@codebasics",
+      "col_3": "English",
+      "col_4": "Videos on AI Career Building | Generative AI | Machine Learning & Deep Learning Tutorials",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e58af25c-f698-8339-8f44-0172a7706792",
+      "col_1": "Krish Naik",
+      "col_2": "https://www.youtube.com/@krishnaik06",
+      "col_3": "English",
+      "col_4": "Data Science | Gen AI | Machine Learning | Neural Networks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-8312-84bd-8122c7ff0461",
+      "col_1": "Umar Jamil",
+      "col_2": "https://www.youtube.com/@UmarJamilAI",
+      "col_3": "English",
+      "col_4": "Technical walkthroughs of neural networks, transformer architectures, and AI model implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "265af25c-f698-8353-bded-8123f82bfc8e",
+      "col_1": "Boris Meinardus",
+      "col_2": "https://www.youtube.com/@borismeinardus",
+      "col_3": "English",
+      "col_4": "Neural Networks | Machine Learning | Deep Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "887af25c-f698-8217-864b-811c6365fa6a",
+      "col_1": "Kaggle",
+      "col_2": "https://www.youtube.com/@kaggle",
+      "col_3": "English",
+      "col_4": "Machine Learning Projects | Data Science | Python",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fdaf25c-f698-8275-ae73-810911834c1f",
+      "col_1": "Two Minute Papers",
+      "col_2": "https://www.youtube.com/@TwoMinutePapers",
+      "col_3": "English",
+      "col_4": "Accessible summaries of AI research, computer vision, graphics, and machine learning breakthroughs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b3af25c-f698-8230-9594-012ff20e09ba",
+      "col_1": "Andrej Karpathy",
+      "col_2": "https://www.youtube.com/@AndrejKarpathy",
+      "col_3": "English",
+      "col_4": "Videos on LLMs, Neural Networks | Deep Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8daf25c-f698-8215-b08f-81597c9c8d93",
+      "col_1": "Jeremy Howard",
+      "col_2": "https://www.youtube.com/@howardjeremyp",
+      "col_3": "English",
+      "col_4": "Deeplearning concepts | fast ai | FastHTML | Stable Diffusion",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39aaf25c-f698-8222-916a-81cc169e7647",
+      "col_1": "The Coding Train",
+      "col_2": "https://www.youtube.com/@TheCodingTrain",
+      "col_3": "English",
+      "col_4": "Creative coding and machine learning projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7eaf25c-f698-8369-a2f1-012ab1b0c4de",
+      "col_1": "Deeplizard",
+      "col_2": "https://www.youtube.com/@deeplizard/videos",
+      "col_3": "English",
+      "col_4": "Deep learning fundamentals | Generative Adversarial Networks (GANs) | Reinforcement learning | Natural language processing (NLP).",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fdaf25c-f698-8273-9bbd-016a20188703",
+      "col_1": "3Blue1Brown",
+      "col_2": "https://www.youtube.com/@3blue1brown",
+      "col_3": "English",
+      "col_4": "Playlist on Deep Learning | Neural Network | Transfomers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "210af25c-f698-8269-b292-81c83d8649f1",
+      "col_1": "Tensorflow",
+      "col_2": "https://www.youtube.com/@TensorFlow",
+      "col_3": "English",
+      "col_4": "Tensorflow official youtube channel. | Stay up to date with the latest TensorFlow news, tutorials, best practices, and more",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 21
+}

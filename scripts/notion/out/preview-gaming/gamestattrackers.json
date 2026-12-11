@@ -1,0 +1,124 @@
+{
+  "slug": "gamestattrackers",
+  "notionId": "f20af25c-f698-825c-8957-01124478bce5",
+  "dbId": "d3baf25c-f698-8325-9801-81d3e26f2ff1",
+  "pageId": "d312c2b6-56ef-420a-bae4-fb3abc07d1f6",
+  "pageTitle": "Game-Specific Stat Trackers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "afcaf25c-f698-83cc-bcf8-015a717d0c1b",
+      "col_1": "Apex Legends Tracker",
+      "col_2": "https://apex.tracker.gg/",
+      "col_3": "Apex Legends seasonal statistics, player profiles, and leaderboard data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a9af25c-f698-832f-892c-01c55f485b73",
+      "col_1": "VALORANT Tracker",
+      "col_2": "https://tracker.gg/valorant",
+      "col_3": "Agent, map, weapon, match-history, ranked, and performance statistics for VALORANT.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea2af25c-f698-821d-bea3-01be8cdeba74",
+      "col_1": "CSDB.gg",
+      "col_2": "https://csdb.gg/stats/",
+      "col_3": "CS2 Premier and FACEIT ratings with available player performance breakdowns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35daf25c-f698-8346-a270-01584a57a668",
+      "col_1": "PUBG: BATTLEGROUNDS",
+      "col_2": "https://pubg.com/",
+      "col_3": "Official PUBG: BATTLEGROUNDS website; use its supported in-game records and rankings to monitor competitive progress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f79af25c-f698-83fc-a9e6-81873ad4d41d",
+      "col_1": "CS2 Tracker",
+      "col_2": "https://tracker.gg/cs2",
+      "col_3": "CS2 ranked and match statistics, map performance, and player history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0eaf25c-f698-83bd-acfa-81648ce900bb",
+      "col_1": "R6 Tracker",
+      "col_2": "https://r6.tracker.network/",
+      "col_3": "Rainbow Six Siege player statistics, ranked leaderboards, map and operator performance, and match history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce8af25c-f698-828a-9600-817f8921ec85",
+      "col_1": "VLR.gg",
+      "col_2": "https://www.vlr.gg/",
+      "col_3": "Professional VALORANT match results, team and player profiles, event statistics, and competitive records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a6af25c-f698-83f5-ae61-01ecb2d4e89f",
+      "col_1": "HLTV",
+      "col_2": "https://www.hltv.org/",
+      "col_3": "Professional Counter-Strike statistics, team rankings, player ratings, maps, and event records.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

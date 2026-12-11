@@ -1,0 +1,124 @@
+{
+  "slug": "mocking",
+  "notionId": "dc1af25c-f698-83f9-b7fc-81f34ba582d1",
+  "dbId": "3e0af25c-f698-8280-b902-81202c1611dd",
+  "pageId": "2079faed-fcfe-4740-9066-b6d94a0f4372",
+  "pageTitle": "Mocking, Fakes & Test Data Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fbaaf25c-f698-835f-b1cf-0171726c6791",
+      "col_1": "kotlinx-coroutines-test",
+      "col_2": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-test/",
+      "col_3": "Testing utilities for controlling coroutine dispatchers and virtual time, making asynchronous Kotlin code easier to test deterministically.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c71af25c-f698-8376-9e6c-8136e4f3d223",
+      "col_1": "Mockito",
+      "col_2": "https://site.mockito.org/",
+      "col_3": "Established Java mocking framework for simulating dependencies and verifying interactions. Useful for Java and mixed Java/Kotlin codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23aaf25c-f698-83df-bf60-818969151475",
+      "col_1": "MockWebServer",
+      "col_2": "https://github.com/square/okhttp/tree/master/mockwebserver",
+      "col_3": "Scriptable local HTTP server for testing networking code with controlled responses, request verification, delays, and server errors. Particularly useful for testing Retrofit and OkHttp clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "934af25c-f698-823d-b036-014cea351e9e",
+      "col_1": "Kotest Property Testing",
+      "col_2": "https://kotest.io/docs/next/proptest/property-test-functions.html",
+      "col_3": "Generates many test inputs to verify properties across edge cases, such as unusual strings, empty collections, and boundary values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b6af25c-f698-8217-ae75-01fc63ec5877",
+      "col_1": "Java Faker",
+      "col_2": "https://github.com/DiUS/java-faker",
+      "col_3": "Generates realistic-looking names, addresses, company names, and other sample values for test fixtures and demo data. Use synthetic data rather than real personal information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fcaf25c-f698-83ed-8acf-019d90844edf",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "HTTP API stubbing and simulation tool for returning predefined responses and testing application behavior against different backend scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "831af25c-f698-825a-8ad6-0193ccd5ae0f",
+      "col_1": "MockK",
+      "col_2": "https://mockk.io/",
+      "col_3": "Kotlin-first mocking library for creating mocks, stubbing behavior, verifying calls, and testing coroutine-based code. Well suited to Kotlin Android projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e98af25c-f698-83f5-b558-811062ccf3bc",
+      "col_1": "Mockito-Kotlin",
+      "col_2": "https://github.com/mockito/mockito-kotlin",
+      "col_3": "Kotlin-friendly wrappers for Mockito that simplify mock creation and stubbing in Kotlin tests.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

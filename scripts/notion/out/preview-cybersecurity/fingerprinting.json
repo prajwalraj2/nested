@@ -1,0 +1,110 @@
+{
+  "slug": "fingerprinting",
+  "notionId": "f84af25c-f698-8377-91af-01ae4b38a20b",
+  "dbId": "833af25c-f698-8303-aa20-01e352ca9a23",
+  "pageId": "bd68701c-b704-42a5-84be-992742d214b4",
+  "pageTitle": "Website & Technology Fingerprinting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ef3af25c-f698-83ef-bc48-8107b3108b87",
+      "col_1": "Retire.js",
+      "col_2": "https://retirejs.github.io/retire.js/",
+      "col_3": "Detects potentially vulnerable JavaScript libraries and components in websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a6af25c-f698-82e4-8462-01c1d8787ef0",
+      "col_1": "WhatWeb",
+      "col_2": "https://www.whatweb.net/",
+      "col_3": "Scans websites to identify CMS platforms, web servers, JavaScript libraries, and other technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a31af25c-f698-83c6-9b00-810b6512fa49",
+      "col_1": "BuiltWith",
+      "col_2": "https://builtwith.com/",
+      "col_3": "Profiles websites to reveal their technology stack and supporting infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31baf25c-f698-8357-a614-01e6ccbe08a9",
+      "col_1": "WhatRuns",
+      "col_2": "https://www.whatruns.com/",
+      "col_3": "Browser extension that detects website frameworks, plugins, themes, fonts, and other technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec4af25c-f698-8215-b913-81a5af397169",
+      "col_1": "httpx",
+      "col_2": "https://github.com/projectdiscovery/httpx",
+      "col_3": "Probes HTTP services and collects web-server, status-code, title, and technology-detection information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eeeaf25c-f698-82db-98fc-81b4cf09b3e6",
+      "col_1": "Wappalyzer",
+      "col_2": "https://www.wappalyzer.com/",
+      "col_3": "Identifies website technologies, including CMS platforms, frameworks, analytics, and hosting services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

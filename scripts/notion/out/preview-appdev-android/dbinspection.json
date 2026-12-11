@@ -1,0 +1,110 @@
+{
+  "slug": "dbinspection",
+  "notionId": "c70af25c-f698-82a2-ae28-01f3db69e37f",
+  "dbId": "ef2af25c-f698-8373-8cab-01d31b1e26f2",
+  "pageId": "3f427c9e-98df-4024-bd52-0da033e51a43",
+  "pageTitle": "Database & Local Storage Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "215af25c-f698-8238-86fa-81e5a3010a7b",
+      "col_1": "Android Debug Bridge (ADB)",
+      "col_2": "https://developer.android.com/tools/adb",
+      "col_3": "Supports device shell access and file transfer. Developers can use it to retrieve database files from debuggable apps or inspect app storage when device and permission restrictions allow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84faf25c-f698-8242-9550-8139c238d64f",
+      "col_1": "DB Browser for SQLite",
+      "col_2": "https://sqlitebrowser.org/",
+      "col_3": "Desktop graphical tool for opening SQLite database files, browsing tables, running SQL queries, and examining schema and records without writing a custom viewer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85daf25c-f698-8234-abd0-01367c15659a",
+      "col_1": "SQLite",
+      "col_2": "https://sqlite.org/",
+      "col_3": "Provides the underlying relational database engine used by many Android applications. Its command-line tools are useful for querying exported database files and troubleshooting SQL behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "baeaf25c-f698-83ca-8507-81a28c88267b",
+      "col_1": "Android Studio Database Inspector",
+      "col_2": "https://developer.android.com/studio/inspect/database",
+      "col_3": "Inspects and queries SQLite databases in running Android apps. Supports live database inspection for compatible configurations and helps verify Room queries, stored records, and database changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72caf25c-f698-8338-a174-01ddc6387ae1",
+      "col_1": "Preferences DataStore Inspection",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/datastore",
+      "col_3": "Helps developers understand and troubleshoot DataStore-backed settings. Unlike SQLite viewers, DataStore does not expose a general-purpose relational database; inspecting its files may require decoding the stored format or adding development-only diagnostic access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4daf25c-f698-829d-85d9-8154e9749e15",
+      "col_1": "SQLiteStudio",
+      "col_2": "https://sqlitestudio.pl/",
+      "col_3": "Cross-platform SQLite database manager with table browsing, SQL execution, schema inspection, and database editing. Useful for investigating exported development databases.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

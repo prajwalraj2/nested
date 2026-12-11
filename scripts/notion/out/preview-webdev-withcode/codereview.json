@@ -1,0 +1,173 @@
+{
+  "slug": "codereview",
+  "notionId": "46caf25c-f698-8255-96a9-01708aca9d85",
+  "dbId": "367af25c-f698-82d1-81c5-81249835fdf1",
+  "pageId": "b14f50b9-70a4-42e7-a701-cb57d0ea9c44",
+  "pageTitle": "Code Review & Pull Request Workflows",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "101af25c-f698-827b-ab9b-81a25cfd01d3",
+      "col_1": "Patchwork",
+      "col_2": "https://patchwork.ozlabs.org/",
+      "col_3": "Patch tracking and review system used in mailing-list-driven open-source development workflows, particularly in some systems and infrastructure projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "472af25c-f698-83a7-a14e-81b6d08c0f57",
+      "col_1": "PullApprove",
+      "col_2": "https://pullapprove.com/",
+      "col_3": "GitHub pull request approval automation with configurable reviewer rules and policy enforcement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d0af25c-f698-83f0-83db-01deb13e7428",
+      "col_1": "Graphite",
+      "col_2": "https://graphite.dev/",
+      "col_3": "Developer workflow platform for stacked pull requests, review management, and organizing dependent changes into smaller units.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba0af25c-f698-83f4-8524-8176e41ca1c2",
+      "col_1": "Reviewdog",
+      "col_2": "https://github.com/reviewdog/reviewdog",
+      "col_3": "Developer tool that integrates linter and static-analysis results into code review comments across supported code-hosting platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69baf25c-f698-83be-971e-811780db64b3",
+      "col_1": "Reviewable",
+      "col_2": "https://reviewable.io/",
+      "col_3": "Pull request review platform built around detailed discussions, review progress, and structured reviewer workflows for GitHub-hosted code. Verify current availability and plans before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71baf25c-f698-8286-9291-01f98f6e0faf",
+      "col_1": "Review Board",
+      "col_2": "https://www.reviewboard.org/",
+      "col_3": "Code review platform supporting review requests, inline comments, and multiple version control systems, suitable for teams needing a dedicated review interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-83cf-a094-010b9e5365ad",
+      "col_1": "Phabricator / Differential",
+      "col_2": "https://github.com/phorgeit",
+      "col_3": "Phabricator's original Differential review workflow is historically significant; Phorge is a community-maintained continuation of the broader collaboration platform. Consider current project activity before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a10af25c-f698-83c6-b4d4-81c8ad7ca8ef",
+      "col_1": "Kodiak",
+      "col_2": "https://kodiakhq.com/",
+      "col_3": "Pull request automation tool designed to manage automatic merges and keep branches synchronized according to configured rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5eaf25c-f698-836b-9fee-81b16822ed1b",
+      "col_1": "Gerrit Code Review",
+      "col_2": "https://www.gerritcodereview.com/",
+      "col_3": "Self-hostable code review system built around Git, featuring change-based reviews, explicit approval labels, and fine-grained access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67baf25c-f698-8209-bf28-8187290ad0c6",
+      "col_1": "Mergify",
+      "col_2": "https://mergify.com/",
+      "col_3": "Pull request automation platform for merge queues, automatic merging, and repository workflow rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4adaf25c-f698-82f3-b130-816804ae8f67",
+      "col_1": "Azure DevOps Pull Requests",
+      "col_2": "https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-requests",
+      "col_3": "Pull request system with branch policies, reviewer requirements, inline comments, build validation, and integration with Azure Boards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e79af25c-f698-837b-a6d3-01640a18f307",
+      "col_1": "Bitbucket Pull Requests",
+      "col_2": "https://support.atlassian.com/bitbucket-cloud/docs/pull-requests/",
+      "col_3": "Code review workflow integrated with Bitbucket repositories, supporting reviewer assignments, comments, approvals, and merge checks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f61af25c-f698-8366-bda1-0196427e9eca",
+      "col_1": "Danger",
+      "col_2": "https://danger.systems/",
+      "col_3": "Automation tool that runs scripted checks on pull requests and posts feedback about issues such as missing changelog entries or oversized changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "588af25c-f698-8216-a358-8152d3e0610b",
+      "col_1": "GitLab Merge Requests",
+      "col_2": "https://docs.gitlab.com/user/project/merge_requests/",
+      "col_3": "GitLab's code review workflow with inline discussions, approval rules, pipeline checks, and merge controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34aaf25c-f698-83fb-875c-0117529d52d6",
+      "col_1": "GitHub Pull Requests",
+      "col_2": "https://docs.github.com/en/pull-requests",
+      "col_3": "Built-in GitHub workflow for proposing changes, reviewing diffs, discussing code, requesting approvals, and enforcing merge requirements.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

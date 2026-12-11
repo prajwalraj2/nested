@@ -1,0 +1,103 @@
+{
+  "slug": "archivenodes",
+  "notionId": "6a0af25c-f698-8339-99aa-0103cf38e3b6",
+  "dbId": "127af25c-f698-8379-add8-016607d59279",
+  "pageId": "37ff1f65-5c71-40f8-b96d-4bc9f16ffd9a",
+  "pageTitle": "Archive Nodes & Historical State Access",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bcbaf25c-f698-83b7-bcf8-81fa5d36a5d3",
+      "col_1": "Geth Archive Mode",
+      "col_2": "https://geth.ethereum.org/docs/fundamentals/archive",
+      "col_3": "Runs an Ethereum node configured to retain historical state, enabling queries such as account balances and contract storage at older blocks. Archive configuration affects storage requirements and supported historical queries.\n\ngo-ethereum",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-82c0-bb64-01c1229fc1af",
+      "col_1": "Chainstack Archive Nodes",
+      "col_2": "https://chainstack.com/",
+      "col_3": "Managed node infrastructure with archive-node options on supported networks. Useful when you need historical state access but don't want to provision and maintain the underlying hardware yourself.\n\nChainstack Blog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8eaf25c-f698-828d-8e9a-813d277df241",
+      "col_1": "Alchemy Archive Data",
+      "col_2": "https://www.alchemy.com/docs/what-is-archive-data-on-ethereum",
+      "col_3": "Hosted access to historical Ethereum state through RPC APIs. Useful for querying older balances, contract storage, and contract calls without maintaining an archive node yourself.\n\nAlchemy Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "205af25c-f698-829c-8040-81029eb362b4",
+      "col_1": "Erigon Archive Node",
+      "col_2": "https://docs.erigon.tech/fundamentals/pruning-modes",
+      "col_3": "Ethereum client with an archive mode for retaining historical blockchain state. Useful for developers and researchers who need deep historical state access while operating their own infrastructure.\n\nErigon Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aeaf25c-f698-83eb-8b99-81b20ef44d7c",
+      "col_1": "QuickNode Archive Data",
+      "col_2": "https://www.quicknode.com/chains/ethereum",
+      "col_3": "Hosted Ethereum RPC infrastructure with archive access and supported debug and trace APIs for historical transaction analysis. Check the plan and method availability for your workload.\n\nQuicknode",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

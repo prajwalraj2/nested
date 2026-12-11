@@ -1,0 +1,124 @@
+{
+  "slug": "vectordatabases",
+  "notionId": "65aaf25c-f698-8202-a1a6-8132dd1a0b17",
+  "dbId": "f1baf25c-f698-8355-969a-8130b51a04dc",
+  "pageId": "63003b2e-279b-4bd5-b326-f3cc5121184d",
+  "pageTitle": "Vector Databases & Vector Stores",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d35af25c-f698-8209-bdc0-8181098f4259",
+      "col_1": "Qdrant",
+      "col_2": "https://qdrant.tech/",
+      "col_3": "Open-source vector search engine with metadata filtering, dense and sparse vectors, and self-hosted or managed deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee4af25c-f698-8348-b479-01f516dc27c0",
+      "col_1": "LanceDB",
+      "col_2": "https://lancedb.com/",
+      "col_3": "Vector database built around the Lance columnar data format, supporting multimodal data and retrieval workflows across local and cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "729af25c-f698-8325-80b9-81a9896634c5",
+      "col_1": "Pinecone",
+      "col_2": "https://www.pinecone.io/",
+      "col_3": "Managed vector database for production AI applications, semantic search, and RAG without operating the underlying database infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0aaf25c-f698-8238-9922-81f508bdc152",
+      "col_1": "Chroma",
+      "col_2": "https://www.trychroma.com/",
+      "col_3": "Developer-friendly vector database for prototyping, local applications, and production retrieval workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "394af25c-f698-8388-b823-81c90596bb97",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Search and serving engine combining vector retrieval, text search, structured filtering, and advanced ranking for large-scale applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c8af25c-f698-83d6-974e-81272592d286",
+      "col_1": "Zilliz Cloud",
+      "col_2": "https://zilliz.com/",
+      "col_3": "Managed vector database service built around Milvus, reducing the operational work involved in running vector search infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "758af25c-f698-83a0-bb01-0123d9eb4c27",
+      "col_1": "Weaviate",
+      "col_2": "https://weaviate.io/",
+      "col_3": "Open-source vector database supporting vector similarity, keyword search, hybrid retrieval, and structured metadata.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5feaf25c-f698-8391-818b-81587c3fe4bb",
+      "col_1": "Milvus",
+      "col_2": "https://milvus.io/",
+      "col_3": "Open-source vector database designed for scalable similarity search across large embedding collections and AI workloads.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

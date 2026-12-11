@@ -1,0 +1,152 @@
+{
+  "slug": "inventorysync",
+  "notionId": "41faf25c-f698-8094-9583-e1d7360fb9e5",
+  "dbId": "868af25c-f698-82e8-a024-01ea28cd94e9",
+  "pageId": "1570a6cb-4811-4d7a-87fb-12a46cb2b2f6",
+  "pageTitle": "Multi-channel inventory synchronization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ef6af25c-f698-8373-b7cc-01f6475818ca",
+      "col_1": "Vinculum",
+      "col_2": "https://www.vinculumgroup.com/",
+      "col_3": "Omnichannel platform for centralizing inventory and orders across marketplaces, warehouses, and other sales channels. Vinculum Group",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "331af25c-f698-8212-89dd-819e613a174c",
+      "col_1": "Browntape",
+      "col_2": "https://browntape.com/software/",
+      "col_3": "Provides ecommerce channel-management capabilities, including inventory management. Confirm the marketplaces and sync frequency currently supported. Browntape+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c31af25c-f698-8385-ae04-81e33807a2c3",
+      "col_1": "Unicommerce Integrations",
+      "col_2": "https://unicommerce.com/integrations/",
+      "col_3": "Connects marketplace and business systems to coordinate inventory, orders, shipping, and related operations. unicommerce.com",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "979af25c-f698-8272-9adb-816d4bd67b74",
+      "col_1": "EasyEcom Integrations",
+      "col_2": "https://www.easyecom.io/integrations",
+      "col_3": "Lists marketplace integrations including Amazon, Flipkart, Meesho, Myntra, AJIO, JioMart, and Snapdeal. Verify the specific inventory-sync functions available for each connection. EasyEcom · 455+ pre-built connectors",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d99af25c-f698-828c-9ed4-01b97cc7ad66",
+      "col_1": "Zoho Inventory",
+      "col_2": "https://www.zoho.com/us/inventory/",
+      "col_3": "Inventory management software for tracking stock and orders across supported sales channels. Confirm marketplace-specific synchronization support before implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27daf25c-f698-8273-be4b-81dfd7bd3e34",
+      "col_1": "Veeqo",
+      "col_2": "https://www.veeqo.com/",
+      "col_3": "Inventory and shipping management platform with marketplace integrations, useful for sellers coordinating stock and orders across supported channels. Check current channel coverage and feature eligibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ae6af25c-f698-8226-9c58-8154a5c30ce4",
+      "col_1": "CedCommerce",
+      "col_2": "https://cedcommerce.com/",
+      "col_3": "Provides marketplace connectors and integrations that can support inventory and order synchronization across compatible marketplace accounts. Choose the integration designed for your exact channels.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5e3af25c-f698-827a-9a64-815974ac6f40",
+      "col_1": "ChannelEngine",
+      "col_2": "https://www.channelengine.com/",
+      "col_3": "Marketplace integration platform that connects retailers and brands with supported marketplaces and helps coordinate product data and operational workflows. Confirm inventory synchronization capabilities for each intended channel.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7a9af25c-f698-821b-aac3-01bdaa777cc0",
+      "col_1": "Rithum",
+      "col_2": "https://www.rithum.com/",
+      "col_3": "Enterprise commerce platform for coordinating catalog and operational data across supported marketplace connections and sales channels.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2baaf25c-f698-82fd-befa-011f98884354",
+      "col_1": "Sellbrite",
+      "col_2": "https://www.sellbrite.com/",
+      "col_3": "Multichannel listing and inventory software for synchronizing quantities and managing orders across supported marketplaces. Verify current channel integrations and availability.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0bdaf25c-f698-8300-9cf8-0115dba376a7",
+      "col_1": "Linnworks",
+      "col_2": "https://www.linnworks.com/",
+      "col_3": "Inventory and order management platform designed to coordinate stock levels across connected marketplaces, helping sellers maintain consistent availability.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fbfaf25c-f698-830a-806e-812dd547976c",
+      "col_1": "Sellercloud",
+      "col_2": "https://www.sellercloud.com/",
+      "col_3": "Multichannel commerce platform that centralizes inventory and synchronizes stock across supported marketplaces and sales channels as orders are processed.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,228 @@
+{
+  "slug": "books",
+  "notionId": "60faf25c-f698-8370-8d17-011420227226",
+  "dbId": "41baf25c-f698-835a-9c07-01981655122c",
+  "pageId": "75548039-fe5a-433c-830c-83e99a2246b5",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 29 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e92af25c-f698-82fc-8ff3-019516e3cb32",
+      "col_1": "Effective DevOps",
+      "col_2": "https://amzn.in/d/0hWlY3i4",
+      "col_3": "Jennifer Davis, Ryn Daniels",
+      "col_4": "Building a Culture of Collaboration, Affinity, and Tooling at Scale. Lays out the four pillars of effective DevOps culture with case studies, anti-patterns, and troubleshooting guidance for teams and leaders",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7faf25c-f698-83d2-8eb2-011d51410262",
+      "col_1": "Seeking SRE",
+      "col_2": "https://amzn.in/d/03Yq8nOy",
+      "col_3": "David N. Blank-Edelman",
+      "col_4": "Conversations about running production systems at scale. Two dozen SRE practitioners share how SRE principles work outside Google, from regulated industries to small teams, covering SLOs, culture, and the human side of reliability",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "506af25c-f698-8228-bdcb-816699fdb32b",
+      "col_1": "Infrastructure as Code",
+      "col_2": "https://amzn.in/d/0dvujWbW",
+      "col_3": "Kief Morris",
+      "col_4": "A technical guide on how to treat infrastructure like software, using version control, automated testing, and patterns for provisioning stacks and servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d7af25c-f698-8326-af82-012211221fb1",
+      "col_1": "Unix and Linux Administrators Handbook",
+      "col_2": "https://amzn.in/d/0eTpetUz",
+      "col_3": "Evi Nemeth, Garth Snyder, Trent Hein, Ben Whaley, Dan Mackin",
+      "col_4": "Often called the \"Bible of System Administration,\" this comprehensive manual covers the technical nuts and bolts of managing modern *nix systems and networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd4af25c-f698-8291-ad58-01e1dde33fb9",
+      "col_1": "Architecting the Cloud",
+      "col_2": "https://amzn.in/d/0hxNj6iF",
+      "col_3": "Michael J. Kavis",
+      "col_4": "Design Decisions for Cloud Computing Service Models (SaaS, PaaS, and IaaS). A vendor-neutral guide to choosing the right cloud service model, covering security, data, SLAs, and architecture trade-offs for business and technology leaders",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ddaf25c-f698-820f-ab44-81807c62d6dd",
+      "col_1": "Observability Engineering",
+      "col_2": "https://amzn.in/d/04FAPzXn",
+      "col_3": "Charity Majors, Liz Fong-Jones, George Miranda",
+      "col_4": "Achieving Production Excellence. Makes the case for event-based observability over traditional monitoring, with practical guidance on instrumentation, SLOs, and debugging production systems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc2af25c-f698-82f5-9dac-01b1dd67f265",
+      "col_1": "The Practice Of Cloud System Administration",
+      "col_2": "https://the-cloud-book.com/",
+      "col_3": "Thomas A. Limoncelli, Strata R. Chalup, Christina J. Hogan",
+      "col_4": "Focuses on the \"new\" school of operations, covering distributed systems, service-level objectives, and managing large-scale infrastructure in the cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e5af25c-f698-8222-9d1d-01ec6a4f68fb",
+      "col_1": "Prometheus: Up & Running",
+      "col_2": "https://amzn.in/d/0g9Dg5No",
+      "col_3": "Brian Brazil",
+      "col_4": "Infrastructure and Application Performance Monitoring. A hands-on introduction to Prometheus: instrumentation, PromQL, alerting, exporters, and monitoring Kubernetes infrastructure",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "990af25c-f698-8253-b678-01efae3534f9",
+      "col_1": "Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation",
+      "col_2": "https://a.co/d/0g0rfRDm",
+      "col_3": "Jez Humble, David Farley",
+      "col_4": "The foundational text on creating a deployment pipeline to automate the build, test, and release process, ensuring software is always in a releasable state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87caf25c-f698-8316-bb95-01dae4ff6f85",
+      "col_1": "Cloud Native DevOps with Kubernetes",
+      "col_2": "https://amzn.in/d/04kAGunr",
+      "col_3": "John Arundel, Justin Domingus",
+      "col_4": "Building, Deploying, and Scaling Modern Applications in the Cloud. Walks through a model containerized application on Kubernetes from development to CI/CD, with practical solutions for everyday cluster problems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6afaf25c-f698-8285-a391-810497e8a583",
+      "col_1": "Google SRE Books",
+      "col_2": "https://sre.google/books/",
+      "col_3": "Google SRE book",
+      "col_4": "The \"Bible\" for SRE, which is closely related to DevOps. Read this after you have some fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a3af25c-f698-8377-9a7f-813bb4245cdf",
+      "col_1": "Kubernetes Patterns",
+      "col_2": "https://amzn.in/d/00N5zHn3",
+      "col_3": "Bilgin Ibryam, Roland Huß",
+      "col_4": "Reusable Elements for Designing Cloud Native Applications. A catalog of proven Kubernetes design patterns, from foundational and structural patterns to configuration, security, and advanced operator patterns, with code examples",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "754af25c-f698-82a4-a9da-018e363a0020",
+      "col_1": "Accelerate: The Science of Lean Software and DevOps",
+      "col_2": "https://amzn.in/d/04TfKd6u",
+      "col_3": "Nicole Forsgren",
+      "col_4": "A research-based analysis that uses rigorous statistical methods to prove how DevOps capabilities drive business value and software delivery performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "829af25c-f698-83bb-93b1-01473585448e",
+      "col_1": "Production Kubernetes",
+      "col_2": "https://amzn.in/d/03Qw07lJ",
+      "col_3": "Josh Rosso, Rich Lander, Alex Brand, John Harris",
+      "col_4": "Building Successful Application Platforms. Four VMware engineers share decision frameworks and trade-offs for running Kubernetes in production, focused on the what and why rather than step-by-step how-to",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "269af25c-f698-8331-ae34-81687911580f",
+      "col_1": "The Phoenix Project",
+      "col_2": "https://amzn.in/d/02PrQXmT",
+      "col_3": "Gene Kim",
+      "col_4": "A classic business novel that illustrates the chaos of IT silos and how DevOps principles can transform a struggling company into a high-performer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f20af25c-f698-83f6-ad5f-01d6e4b97a02",
+      "col_1": "Kubernetes: Up & Running",
+      "col_2": "https://amzn.in/d/03kGBxt5",
+      "col_3": "Kelsey Hightower, Brendan Burns, Joe Beda",
+      "col_4": "Dive Into the Future of Infrastructure. Introduces containers and Kubernetes from first principles, walking through clusters, deployments, and real-world application patterns",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "274af25c-f698-8324-890d-015a7e7e6ccf",
+      "col_1": "Terraform: Up & Running",
+      "col_2": "https://amzn.in/d/0c7pjpLj",
+      "col_3": "Yevgeniy Brikman",
+      "col_4": "Writing Infrastructure as Code. A hands-on guide to Terraform, from syntax and state management to reusable modules, testing, and running Terraform as a team across AWS, GCP, and Azure",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d1af25c-f698-8236-9896-0191e3a85f51",
+      "col_1": "The DevOps Handbook",
+      "col_2": "https://a.co/d/00A5isOv",
+      "col_3": "Gene Kim, Jez Humble, Patrick Debois",
+      "col_4": "A practical guide that breaks down the \"Three Ways\" of DevOps (Flow, Feedback, and Continual Learning) with actionable technical and cultural practices.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

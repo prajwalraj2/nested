@@ -1,0 +1,166 @@
+{
+  "slug": "openfx",
+  "notionId": "45aaf25c-f698-82d1-84c1-016022e5cf21",
+  "dbId": "cc1af25c-f698-8336-80f3-01bc0fa18ab2",
+  "pageId": "22c4088e-b0a8-4899-8402-f938a837ff48",
+  "pageTitle": "OpenFX (OFX) Plugins",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0c0af25c-f698-8263-9a37-81ace0e1bf33",
+      "col_1": "frei0r",
+      "col_2": "https://frei0r.dyne.org/",
+      "col_3": "Open-source video effects plugin framework used by compatible applications and processing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dbaf25c-f698-83ee-a8c9-81733c8ed0fd",
+      "col_1": "OpenFX",
+      "col_2": "https://openfx.github.io/",
+      "col_3": "Official project resources and documentation for the OpenFX plugin standard.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c88af25c-f698-835a-9e03-018b93ca3517",
+      "col_1": "Natron",
+      "col_2": "https://natrongithub.github.io/",
+      "col_3": "Open-source node-based compositing application with support for compatible OpenFX plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99aaf25c-f698-8345-9129-0183364d27d0",
+      "col_1": "Sapphire Builder",
+      "col_2": "https://borisfx.com/products/sapphire/",
+      "col_3": "Customizes and builds effects using Sapphire's supported tools and workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ecaf25c-f698-8375-93c2-01a86e2e78dc",
+      "col_1": "NewBlue",
+      "col_2": "https://www.newbluefx.com/",
+      "col_3": "Effects, transitions, and titling products; verify OFX availability for each product.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c86af25c-f698-83bd-8b3d-8164e9ca7a9e",
+      "col_1": "Digital Anarchy",
+      "col_2": "https://digitalanarchy.com/",
+      "col_3": "Specialized effects and image-processing plugins for selected hosts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "508af25c-f698-83e0-bf67-81d25e23c430",
+      "col_1": "ReelSmart Motion Blur",
+      "col_2": "https://revisionfx.com/products/rsmb/",
+      "col_3": "Motion-blur plugin for compatible editing and compositing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93eaf25c-f698-827e-8ca4-01fb8e33a88b",
+      "col_1": "Twixtor",
+      "col_2": "https://revisionfx.com/products/twixtor/",
+      "col_3": "Motion-estimation-based retiming and slow-motion effects, with host-specific editions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "203af25c-f698-829e-b7c9-012113882ef1",
+      "col_1": "RE:Vision Effects",
+      "col_2": "https://revisionfx.com/",
+      "col_3": "Plugin collection for motion blur, retiming, optical effects, and related post-production tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b5af25c-f698-82fd-bad4-81912d01fb17",
+      "col_1": "Dehancer",
+      "col_2": "https://www.dehancer.com/",
+      "col_3": "Film-look and analog-emulation tools; check the specific edition for OFX and host support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d81af25c-f698-8283-b1f0-01b9444b0f82",
+      "col_1": "FilmConvert Nitrate",
+      "col_2": "https://www.filmconvert.com/",
+      "col_3": "Film-emulation and color tools with plugin support for selected video applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7faf25c-f698-82be-801f-0127beea5b15",
+      "col_1": "Neat Video OFX",
+      "col_2": "https://www.neatvideo.com/",
+      "col_3": "Noise-reduction plugin with support for DaVinci Resolve and other listed compatible applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d45af25c-f698-8346-b93b-01c02514c19e",
+      "col_1": "Boris FX Continuum OFX",
+      "col_2": "https://borisfx.com/products/continuum/",
+      "col_3": "OFX-compatible effects, keying, tracking, cleanup, and compositing tools for supported hosts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b66af25c-f698-8378-845f-013cdb27249e",
+      "col_1": "Boris FX Sapphire OFX",
+      "col_2": "https://borisfx.com/products/sapphire/",
+      "col_3": "Professional effects and transitions for supported OFX hosts, including DaVinci Resolve and Nuke.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

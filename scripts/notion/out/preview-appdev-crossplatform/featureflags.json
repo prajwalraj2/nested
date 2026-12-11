@@ -1,0 +1,173 @@
+{
+  "slug": "featureflags",
+  "notionId": "0a2af25c-f698-834d-91bf-81b950ad924c",
+  "dbId": "56faf25c-f698-825e-b907-81763b433df5",
+  "pageId": "1be6f5ed-b208-423b-99e8-0530fdea54f5",
+  "pageTitle": "Feature Flags & Remote Configuration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bb2af25c-f698-837c-91e1-81474e75eb0a",
+      "col_1": "Kubernetes ConfigMaps",
+      "col_2": "https://kubernetes.io/docs/concepts/configuration/configmap/",
+      "col_3": "Stores non-sensitive configuration for containerized services and workloads; primarily useful for the app's backend infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "319af25c-f698-83df-97d9-01bfe5a12873",
+      "col_1": "Spring Cloud Config",
+      "col_2": "https://spring.io/projects/spring-cloud-config",
+      "col_3": "Provides centralized external configuration for distributed applications, particularly Spring-based backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "636af25c-f698-8223-bc18-0165cf0a09f1",
+      "col_1": "Azure App Configuration",
+      "col_2": "https://azure.microsoft.com/products/app-configuration",
+      "col_3": "Centralizes application settings and feature flags, with support for controlled feature availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e6af25c-f698-8221-846e-01c6cfeedb94",
+      "col_1": "AWS AppConfig",
+      "col_2": "https://aws.amazon.com/systems-manager/appconfig/",
+      "col_3": "Deploys and validates dynamic configuration changes for applications and services running on AWS or integrated environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8eaf25c-f698-82e2-949d-815d8550ced8",
+      "col_1": "Split",
+      "col_2": "https://www.split.io/",
+      "col_3": "Feature management and experimentation platform for controlling releases and evaluating feature impact.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eacaf25c-f698-8293-a91a-01ec9b0e2bf1",
+      "col_1": "CloudBees Feature Management",
+      "col_2": "https://www.cloudbees.com/products/feature-management",
+      "col_3": "Helps teams control feature releases, manage flags, and reduce deployment risk.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1eaf25c-f698-830a-a2eb-01788a4d0e33",
+      "col_1": "Optimizely Feature Experimentation",
+      "col_2": "https://www.optimizely.com/products/feature-experimentation/",
+      "col_3": "Supports feature flags, controlled rollouts, and experimentation for product teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "864af25c-f698-8344-8d78-8119a9b0e8b7",
+      "col_1": "PostHog Feature Flags",
+      "col_2": "https://posthog.com/feature-flags",
+      "col_3": "Manages feature rollouts and user targeting alongside product analytics and experimentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be9af25c-f698-82fb-8ea9-812742d53f10",
+      "col_1": "GrowthBook",
+      "col_2": "https://www.growthbook.io/",
+      "col_3": "Open-source feature flagging and experimentation platform with targeting, rollout controls, and experiment integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f36af25c-f698-83d6-959a-017537695c4e",
+      "col_1": "Flagsmith",
+      "col_2": "https://www.flagsmith.com/",
+      "col_3": "Feature flag and remote configuration platform with environment-specific settings and user-based targeting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "099af25c-f698-828b-a2d4-01f0917b1d7e",
+      "col_1": "Unleash",
+      "col_2": "https://www.getunleash.io/",
+      "col_3": "Open-source feature management platform for feature flags, activation strategies, and controlled rollouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55baf25c-f698-839c-b596-81e92c709fc9",
+      "col_1": "ConfigCat",
+      "col_2": "https://configcat.com/",
+      "col_3": "Feature flag and remote configuration service with targeting rules, percentage rollouts, and SDKs for multiple platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-838b-9bdd-01959d85a369",
+      "col_1": "Statsig",
+      "col_2": "https://www.statsig.com/",
+      "col_3": "Combines feature flags, dynamic configuration, experimentation, and product analytics for managing app features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d7af25c-f698-838c-a164-8181f704b7ad",
+      "col_1": "LaunchDarkly",
+      "col_2": "https://launchdarkly.com/",
+      "col_3": "Feature management platform for feature flags, gradual rollouts, targeting, and controlled releases across application platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaaaf25c-f698-828d-b065-015ca78ddc03",
+      "col_1": "Firebase Remote Config",
+      "col_2": "https://firebase.google.com/docs/remote-config",
+      "col_3": "Changes app behavior and appearance remotely using parameters, conditions, and targeted configurations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

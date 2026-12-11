@@ -1,0 +1,145 @@
+{
+  "slug": "voicecloning",
+  "notionId": "fd3af25c-f698-8294-a10e-81967bd769e1",
+  "dbId": "eb9af25c-f698-8345-8f01-81d1b9b0d357",
+  "pageId": "68130fff-1d2a-4349-b91d-2c6b1f77167b",
+  "pageTitle": "Voice cloning and speech customization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "805af25c-f698-822b-950d-010795729df9",
+      "col_1": "Hugging Face Text-to-Speech Models",
+      "col_2": "https://huggingface.co/models?pipeline_tag=text-to-speech",
+      "col_3": "Discover speech-generation models and compare supported languages, architectures, licenses, and inference requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-8280-82fd-81c2f49dc95f",
+      "col_1": "Coqui TTS",
+      "col_2": "https://github.com/coqui-ai/TTS",
+      "col_3": "Python toolkit for experimenting with speech synthesis models, speaker conditioning, and training workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db8af25c-f698-8201-8215-814ae31d772f",
+      "col_1": "Coqui XTTS",
+      "col_2": "https://github.com/coqui-ai/TTS/blob/dev/docs/source/models/xtts.md",
+      "col_3": "Multilingual text-to-speech with reference-audio voice cloning and cross-language generation; review model licensing before deployment. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "929af25c-f698-83e4-bcc5-8102bba13f8a",
+      "col_1": "Microsoft Azure Custom Neural Voice",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/custom-neural-voice/",
+      "col_3": "Enterprise custom-voice training and deployment; access is subject to Microsoft's eligibility and responsible-use requirements. Microsoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "432af25c-f698-82bf-a52c-815c7040f952",
+      "col_1": "PlayHT Developer Platform",
+      "col_2": "https://playht.co/docs",
+      "col_3": "Developer APIs for text-to-speech, voice cloning, dubbing, and voice conversion. PlayHT Developer Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03aaf25c-f698-836a-8f00-8111cf1e4806",
+      "col_1": "Resemble AI Developer Docs",
+      "col_2": "https://docs.app.resemble.ai/guide/",
+      "col_3": "API guides for building custom voices from recordings or datasets and creating voices from prompts. Resemble AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f4af25c-f698-8257-b260-01c8cb02bddc",
+      "col_1": "Resemble AI",
+      "col_2": "https://www.resemble.ai/",
+      "col_3": "Platform for custom voice creation, speech generation, and synthetic-voice workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-83ac-a0b0-819f5c2de89d",
+      "col_1": "OpenAI Custom Voices",
+      "col_2": "https://developers.openai.com/api/docs/guides/custom-voices",
+      "col_3": "Create voices from descriptions or approved recordings for supported OpenAI audio experiences; check which API surfaces support each voice type. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88faf25c-f698-83d6-be3d-0139292597f7",
+      "col_1": "ElevenLabs Professional Voice Cloning",
+      "col_2": "https://elevenlabs.io/docs/eleven-api/guides/how-to/voices/professional-voice-cloning",
+      "col_3": "A more involved workflow for higher-consistency voice replication using additional voice data and fine-tuning. ElevenLabs Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48faf25c-f698-83a8-9b00-01ad9601c68b",
+      "col_1": "ElevenLabs Instant Voice Cloning API",
+      "col_2": "https://elevenlabs.io/docs/eleven-api/guides/how-to/voices/instant-voice-cloning",
+      "col_3": "Create a reusable voice clone through the API using reference audio. ElevenLabs Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c84af25c-f698-82ae-b2e0-81f6d1d887c7",
+      "col_1": "ElevenLabs Voice Cloning",
+      "col_2": "https://elevenlabs.io/docs/eleven-api/concepts/voice-cloning",
+      "col_3": "Offers instant and professional voice-cloning workflows, with different requirements and quality trade-offs. ElevenLabs Documentation+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

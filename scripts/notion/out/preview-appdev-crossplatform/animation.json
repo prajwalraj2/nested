@@ -1,0 +1,208 @@
+{
+  "slug": "animation",
+  "notionId": "94caf25c-f698-8233-b6de-01b038e7ec1d",
+  "dbId": "2e6af25c-f698-83de-a302-01f1c430ad75",
+  "pageId": "e2cd784e-bdbf-4320-941e-19e1a7f2270f",
+  "pageTitle": "Animation & Microinteraction Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "02baf25c-f698-82ec-ad4d-01e50c14bb8f",
+      "col_1": "Principle",
+      "col_2": "https://principleformac.com/",
+      "col_3": "macOS prototyping tool for designing animated interactions and transitions between interface screens.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4daf25c-f698-830e-bcb8-01df294482d0",
+      "col_1": "Origami Studio",
+      "col_2": "https://origami.design/",
+      "col_3": "Prototyping tool for exploring detailed interactions, transitions, and gesture-driven animations before implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eaaf25c-f698-831f-97ad-8169b5ba41d5",
+      "col_1": "Haiku Animator",
+      "col_2": "https://www.haikuanimator.com/",
+      "col_3": "Historically offered a visual workflow for creating interface animations; verify current availability and maintenance before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b17af25c-f698-8256-8542-818b162170d7",
+      "col_1": "DragonBones",
+      "col_2": "https://dragonbones.github.io/",
+      "col_3": "2D skeletal animation system for creating animated characters and assets for supported runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb9af25c-f698-8285-8450-810de3548c6b",
+      "col_1": "Spine",
+      "col_2": "https://esotericsoftware.com/",
+      "col_3": "2D skeletal animation software for interactive characters and game-like animations in supported runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "984af25c-f698-835d-82ce-017ac3133124",
+      "col_1": "dotLottie",
+      "col_2": "https://dotlottie.io/",
+      "col_3": "Animation format and tooling designed to package and distribute Lottie animations efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-8360-a2c0-814d4510afe6",
+      "col_1": "Lottie for iOS",
+      "col_2": "https://github.com/airbnb/lottie-ios",
+      "col_3": "iOS runtime for displaying and controlling Lottie animations in native Apple applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "517af25c-f698-83ea-948a-814d8f39d1f5",
+      "col_1": "Lottie for Android",
+      "col_2": "https://github.com/airbnb/lottie-android",
+      "col_3": "Android runtime for displaying Lottie animations in native Android applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "103af25c-f698-82e6-a8c0-018a42dd0b22",
+      "col_1": "Motion One",
+      "col_2": "https://motion.dev/",
+      "col_3": "Web animation APIs and utilities for declarative animations, transitions, and gesture interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-82ac-9146-81dbd30ac5b3",
+      "col_1": "Anime.js",
+      "col_2": "https://animejs.com/",
+      "col_3": "JavaScript animation library for animating CSS properties, SVG elements, DOM attributes, and other visual elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e8af25c-f698-826c-b913-81ebd03be2fb",
+      "col_1": "GSAP",
+      "col_2": "https://gsap.com/",
+      "col_3": "JavaScript animation platform for timelines, SVG animation, complex transitions, and interactive web experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eeeaf25c-f698-820e-8852-8142b228695d",
+      "col_1": "Framer Motion",
+      "col_2": "https://motion.dev/",
+      "col_3": "Animation library for React interfaces, supporting gestures, layout transitions, and declarative animation effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d3af25c-f698-82ea-8dda-814f28ee227a",
+      "col_1": "React Native Skia",
+      "col_2": "https://shopify.github.io/react-native-skia/",
+      "col_3": "Graphics library for React Native that supports custom drawing, effects, shaders, and advanced animated visuals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1baf25c-f698-82d9-a669-811f97b05e18",
+      "col_1": "Moti",
+      "col_2": "https://moti.fyi/",
+      "col_3": "Declarative animation library for React Native built on Reanimated, with APIs for common transitions and state-based animations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-83f9-8ee1-816c0ca70ec6",
+      "col_1": "React Native Reanimated",
+      "col_2": "https://docs.swmansion.com/react-native-reanimated/",
+      "col_3": "React Native animation library designed for smooth, gesture-driven animations and UI transitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-8377-be61-818d028c0af2",
+      "col_1": "Rive for Flutter",
+      "col_2": "https://rive.app/docs/runtimes/flutter/flutter",
+      "col_3": "Runtime integration for embedding interactive Rive animations in Flutter applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9faf25c-f698-8372-bb3b-017ba051dfbd",
+      "col_1": "Flutter Animate",
+      "col_2": "https://pub.dev/packages/flutter_animate",
+      "col_3": "Flutter package for composing animations with effects, delays, sequences, and reusable animation configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce0af25c-f698-82ba-8dbe-01497f580a91",
+      "col_1": "Rive",
+      "col_2": "https://rive.app/",
+      "col_3": "Interactive animation platform for creating state-driven animations and responsive UI elements across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe9af25c-f698-8225-9ffb-81b41f684b03",
+      "col_1": "LottieFiles",
+      "col_2": "https://lottiefiles.com/",
+      "col_3": "Platform for discovering, creating, editing, and integrating Lottie animations into application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecbaf25c-f698-8261-98cc-81d56bfb0be1",
+      "col_1": "Lottie",
+      "col_2": "https://airbnb.io/lottie/",
+      "col_3": "Animation library for rendering exported vector animations in mobile and web applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

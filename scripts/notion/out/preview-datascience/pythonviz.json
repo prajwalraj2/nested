@@ -1,0 +1,138 @@
+{
+  "slug": "pythonviz",
+  "notionId": "777af25c-f698-83cb-81ab-8153a887d4b8",
+  "dbId": "00aaf25c-f698-83b1-b1b7-0117d44a183a",
+  "pageId": "a7f23179-ccb2-4914-8ab6-ccb5dccac061",
+  "pageTitle": "Python Visualization Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2e4af25c-f698-83e1-967f-815064e56048",
+      "col_1": "Matplotlib",
+      "col_2": "https://matplotlib.org/",
+      "col_3": "Foundational Python plotting library for static charts and highly customized visualizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa6af25c-f698-8307-a254-010d012b0561",
+      "col_1": "HoloViews",
+      "col_2": "https://holoviews.org/",
+      "col_3": "High-level interface for building data visualizations with less plotting code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c3af25c-f698-8217-8406-017de8f7d58e",
+      "col_1": "PyVista",
+      "col_2": "https://pyvista.org/",
+      "col_3": "3D visualization and scientific mesh plotting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-83b6-8b3e-811baec26487",
+      "col_1": "hvPlot",
+      "col_2": "https://hvplot.holoviz.org/",
+      "col_3": "Convenient interactive plotting for pandas, Polars, and other data structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "022af25c-f698-83b1-a293-011e6d8a5d0d",
+      "col_1": "Altair",
+      "col_2": "https://altair-viz.github.io/",
+      "col_3": "Declarative statistical visualization using Vega-Lite.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c5af25c-f698-826d-9b26-01558bfbda14",
+      "col_1": "Plotly Python",
+      "col_2": "https://plotly.com/python/",
+      "col_3": "Interactive charts, scientific plots, and dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "871af25c-f698-82a2-8f24-01c16b19b24c",
+      "col_1": "Plotnine",
+      "col_2": "https://plotnine.org/",
+      "col_3": "Grammar-of-graphics plotting for Python, inspired by R's ggplot2.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9faf25c-f698-83c9-8669-81468f561134",
+      "col_1": "Bokeh",
+      "col_2": "https://bokeh.org/",
+      "col_3": "Interactive browser-based visualizations from Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a08af25c-f698-820f-995a-81f40c227882",
+      "col_1": "Pygal",
+      "col_2": "https://www.pygal.org/",
+      "col_3": "Python library for creating SVG charts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd3af25c-f698-8247-a831-0176f9141a84",
+      "col_1": "Seaborn",
+      "col_2": "https://seaborn.pydata.org/",
+      "col_3": "Statistical visualization library built on Matplotlib.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

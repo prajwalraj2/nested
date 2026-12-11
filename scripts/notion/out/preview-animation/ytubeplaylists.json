@@ -1,0 +1,244 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "6b0af25c-f698-83bd-a3fb-81cf91bc3e6b",
+  "dbId": "eafaf25c-f698-8206-8073-814a983e7913",
+  "pageId": "ddaa500c-14f3-44bb-a54a-6f0e14844ec0",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 42 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ab3af25c-f698-8211-a166-81e848f86710",
+      "col_1": "Adobe Animate CC 2022",
+      "col_2": "https://youtube.com/playlist?list=PLIQnquqD0hry2OIs76kzVNNsrM30YUF_o&si=hBfqK3mmtjjzY43R",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Video Tutorials Adobe Animate Cc in Hindi",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4a8af25c-f698-829c-9f30-81782d32fcb2",
+      "col_1": "12 Principles of Animation",
+      "col_2": "https://youtube.com/playlist?list=PL-bOh8btec4CXd2ya1NmSKpi92U_l6ZJd&si=SIfYOa0ipaHBzD-F",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "12 Principles of Animation as described by Frank Thomas and Ollie Johnston",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c41af25c-f698-825a-a456-017e23a5565a",
+      "col_1": "Unity's Animation System",
+      "col_2": "https://youtube.com/playlist?list=PLwyUzJb_FNeTQwyGujWRLqnfKpV-cj-eO&si=PEjnCz5Uvzmjcmmu",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Video Tutorials on Unity's animation system",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cddaf25c-f698-83d5-86cb-012f24945420",
+      "col_1": "Adobe Character Animator",
+      "col_2": "https://youtube.com/playlist?list=PLW-zSkCnZ-gC1HTBtxb3DW9bdVa6PfO8_&si=aRwe3Foia2MaF5Y2",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Playlist on Adobe Character Animation from basic to advance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e14af25c-f698-8207-af7f-813ba7bcbdc5",
+      "col_1": "How to Create Stylized 3D Characters (Full Masterclass)",
+      "col_2": "https://www.youtube.com/watch?v=qy-wwP-b9HY",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Masterclass on designing and building stylized 3D characters, from concept and modeling to texturing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cbaf25c-f698-824b-ba99-01bbd3283edc",
+      "col_1": "Character Animation Tutorials - After Effects Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLi3yBLghBLFe0P483G2l_Lqzc8Unckm7e&si=JTQqCGoHIwRy9tij",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Character Animation Tutorial on After effect",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8caf25c-f698-82a9-84d0-01207beea4a8",
+      "col_1": "The COMPLETE BLENDER 3D Animation COURSE (5+ HOURS)",
+      "col_2": "https://www.youtube.com/watch?v=IgpUXXg2Vbs",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Long-form course on 3D animation in Blender, covering modeling, rigging, animation, and rendering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "528af25c-f698-8324-84ad-81ca29500cec",
+      "col_1": "Free 2D Animation Course | Learn the Fundamentals of Animation",
+      "col_2": "https://youtube.com/playlist?list=PL5xtQ0kWJKFTkj4onkLmsY5WGinTLcPH8&si=iTLJHvZ3NRB_LdpS",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Character Animation | Sketching Character",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99eaf25c-f698-82f9-81e5-01505a4e7661",
+      "col_1": "2026 Blender 5.0 Beginner Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=K7__BjW4UWE",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner tutorial for Blender 5.0, covering the updated interface and the basics of modeling, shading, and rendering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d35af25c-f698-834a-84d7-01d8f28e0785",
+      "col_1": "Blender 3.0 Beginner Donut Tutorial (OLD)",
+      "col_2": "https://youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD&si=IylSBiA17ba_rGjX",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn the fundamentals of Blender while making your very own donut. You'll learn the UI, modelling, sculpting, texturing, shading, geometry nodes, lighting, rendering, compositing and compiling into a final animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e41af25c-f698-828c-bdcb-815454d15ae2",
+      "col_1": "The COMPLETE BLENDER MASTERCOURSE (Part-1)",
+      "col_2": "https://www.youtube.com/watch?v=mHnoznNqlis",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "First part of a long Blender course covering the fundamentals of modeling, materials, lighting, and rendering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "654af25c-f698-83ad-867b-014543fc13ce",
+      "col_1": "Blender 3D Urdu/Hindi Full Course",
+      "col_2": "https://www.youtube.com/playlist?list=PLULbDkdbO4tr_lzcyuZVHFlqcAc2-1_uG",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Course on Blender 3D Animation | Course in Hindi Language",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "231af25c-f698-829b-8e3c-81284fabeb2d",
+      "col_1": "Introduction to Blender Series - For Absolute Beginners- Crossmind Studio",
+      "col_2": "https://www.youtube.com/playlist?list=PLgO2ChD7acqH5S3fCO1GbAJC55NeVaCCp",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Beginner playlist introducing Blender from scratch, covering the interface, basic modeling, and first steps in 3D.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "deaaf25c-f698-83d3-b455-81fbc3422871",
+      "col_1": "3D Animation Crash Course For Beginners 2023",
+      "col_2": "https://youtu.be/UjmpXVritPk?si=cXB5QTxO92dBpZ_q",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Complete Crash Course on Blender from basic to advance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bd4af25c-f698-8355-9d79-818c45042f05",
+      "col_1": "Unreal Engine 5 Beginner Tutorial - UE5 Starter Course",
+      "col_2": "https://youtu.be/k-zMkzmduqI?si=bgo8ckiI5zRej_qe",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Unreal Engine 5 tutorial for beginners! In this free tutorial we will go over everything you need to know to get started in Unreal Engine 5. Specifically we will focus on Unreal's new features: nanite and lumen.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d28af25c-f698-83e9-9cc5-019b99810d85",
+      "col_1": "Blender 3.0 Basics Course",
+      "col_2": "https://youtube.com/playlist?list=PL3GeP3YLZn5ixsnIOIx9tB4v6s-rsw48X&si=drN7xJJV3pZx5gCm",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This is a playlist on Blender Basic, it will guide you through your first steps in Blender 3x!",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

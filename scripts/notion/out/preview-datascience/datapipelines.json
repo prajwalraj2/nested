@@ -1,0 +1,138 @@
+{
+  "slug": "datapipelines",
+  "notionId": "383af25c-f698-8340-bcd7-01319e34e800",
+  "dbId": "c9caf25c-f698-8312-8061-81fca87cbeb6",
+  "pageId": "da025ac5-08b2-4e78-a076-d0e32b8c14a4",
+  "pageTitle": "Data Pipelines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ec1af25c-f698-828c-a046-01968529a488",
+      "col_1": "Hamilton",
+      "col_2": "https://hamilton.apache.org/",
+      "col_3": "Python framework for defining data transformations as modular, dependency-aware functions that form maintainable pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "545af25c-f698-8237-8d2d-81e8bc34904a",
+      "col_1": "Dagster",
+      "col_2": "https://dagster.io/",
+      "col_3": "Data orchestration platform built around assets and dependencies, with pipeline development, testing, observability, and materialization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c59af25c-f698-83c5-b384-813f3306eed4",
+      "col_1": "dlt",
+      "col_2": "https://dlthub.com/",
+      "col_3": "Python library for loading data from varied sources into structured destinations, with schema inference and normalization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf4af25c-f698-8237-b6d9-0119fe09e200",
+      "col_1": "Flyte",
+      "col_2": "https://flyte.org/",
+      "col_3": "Workflow platform for scalable, reproducible data and machine learning pipelines with typed tasks and execution tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b5af25c-f698-8236-8453-810b1850c2e7",
+      "col_1": "Prefect",
+      "col_2": "https://www.prefect.io/",
+      "col_3": "Python-native workflow framework for defining, executing, and monitoring data pipelines with dynamic task dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-8224-8dc9-015b67f73f51",
+      "col_1": "Meltano",
+      "col_2": "https://meltano.com/",
+      "col_3": "Open-source data integration platform for building maintainable ELT pipelines using reusable connectors and transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec3af25c-f698-834e-9d21-01b9f44ad9cc",
+      "col_1": "Metaflow",
+      "col_2": "https://metaflow.org/",
+      "col_3": "Python framework for developing, versioning, and running data science and machine learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "586af25c-f698-8344-90ff-810783fc2f17",
+      "col_1": "Kedro",
+      "col_2": "https://kedro.org/",
+      "col_3": "Python framework for structuring reproducible, modular data engineering and data science pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "998af25c-f698-83c8-8519-810155f20a25",
+      "col_1": "Kestra",
+      "col_2": "https://kestra.io/",
+      "col_3": "Declarative orchestration platform for building and running data pipelines and automated workflows across diverse systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aebaf25c-f698-82f4-8cc6-816a36cb6d88",
+      "col_1": "Apache Beam",
+      "col_2": "https://beam.apache.org/",
+      "col_3": "Unified programming model for building batch and streaming data pipelines that run on supported processing engines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

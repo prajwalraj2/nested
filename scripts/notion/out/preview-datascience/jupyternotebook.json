@@ -1,0 +1,152 @@
+{
+  "slug": "jupyternotebook",
+  "notionId": "105af25c-f698-83f2-82ab-8151cf4156d1",
+  "dbId": "257af25c-f698-828f-a089-01b43e007d98",
+  "pageId": "1582b96a-d097-4aff-be37-7e294547ac2e",
+  "pageTitle": "Cloud Notebooks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c9af25c-f698-8242-8ea4-815aed3e8416",
+      "col_1": "IBM watsonx.ai Notebooks",
+      "col_2": "https://www.ibm.com/products/watsonx-ai",
+      "col_3": "Enterprise AI development environment providing notebook-based experimentation alongside IBM's data and AI tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "404af25c-f698-8263-91f0-817a94e137dd",
+      "col_1": "Databricks Workspace",
+      "col_2": "https://docs.databricks.com/aws/en/workspace/workspace-objects",
+      "col_3": "Cloud workspace for organizing notebooks, files, queries, dashboards, experiments, and other data/ML assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34caf25c-f698-8224-94eb-81bf7284f6bd",
+      "col_1": "Databricks Notebooks",
+      "col_2": "https://www.databricks.com/product/notebooks",
+      "col_3": "Collaborative cloud notebooks integrated with Databricks data engineering, SQL, analytics, and ML workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0eaf25c-f698-82cb-9833-81b040b0fb18",
+      "col_1": "Azure Machine Learning Compute Instances",
+      "col_2": "https://learn.microsoft.com/en-us/azure/machine-learning/concept-compute-instance",
+      "col_3": "Cloud workstations providing Jupyter Notebook, JupyterLab, compute, package management, and ML development capabilities. (Microsoft Learn)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91eaf25c-f698-82f6-ad10-81f8efbf6b32",
+      "col_1": "Azure Machine Learning Notebooks",
+      "col_2": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-run-jupyter-notebooks",
+      "col_3": "Managed Jupyter notebooks inside Azure Machine Learning Studio, connected to cloud compute and ML workspaces. (Microsoft Learn)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1aaf25c-f698-83c8-9da6-014b25c8d24b",
+      "col_1": "Google Colab Enterprise",
+      "col_2": "https://cloud.google.com/colab/docs/introduction",
+      "col_3": "Enterprise cloud notebook environment combining the Colab experience with Google Cloud infrastructure, security, and organizational controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-82eb-8f69-81c449db01cf",
+      "col_1": "Google Cloud Vertex AI Workbench",
+      "col_2": "https://cloud.google.com/vertex-ai/docs/workbench/introduction",
+      "col_3": "Managed JupyterLab-based environment integrated with Google Cloud data and AI services. Vertex AI Workbench supports CPU/GPU configurations and notebook-oriented ML workflows. (Google Cloud Documentation)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "103af25c-f698-831f-845a-81eaac85ddec",
+      "col_1": "Amazon SageMaker Studio Lab",
+      "col_2": "https://studiolab.sagemaker.aws/",
+      "col_3": "Free cloud-based JupyterLab environment designed for learning, experimentation, and data science without an AWS account.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "492af25c-f698-8355-962a-81b8f25b0175",
+      "col_1": "SageMaker JupyterLab",
+      "col_2": "https://docs.aws.amazon.com/sagemaker/latest/dg/studio-updated-jl.html",
+      "col_3": "Managed JupyterLab environment with configurable compute, storage, ML libraries, and private or shared spaces. (AWS Documentation)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-8363-ad98-01776cf4b2b7",
+      "col_1": "Amazon SageMaker Studio",
+      "col_2": "https://aws.amazon.com/sagemaker-ai/studio/",
+      "col_3": "AWS's managed development environment for notebooks, data science, ML experimentation, and scalable cloud compute.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efeaf25c-f698-82ec-a141-81e40fbf8335",
+      "col_1": "Azure ML Sample Notebooks",
+      "col_2": "https://learn.microsoft.com/en-us/azure/machine-learning/quickstart-create-resources",
+      "col_3": "Official collection of notebooks demonstrating Azure ML workflows, training, data exploration, and model development. (Microsoft Learn)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de1af25c-f698-83e1-a521-01df9b4e46b4",
+      "col_1": "SageMaker Notebook Jobs",
+      "col_2": "https://docs.aws.amazon.com/sagemaker/latest/dg/create-notebook-auto-run.html",
+      "col_3": "Converts notebook workflows into scheduled or on-demand cloud jobs, useful for repeatable notebook execution. (AWS Documentation)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

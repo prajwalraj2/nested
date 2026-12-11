@@ -1,0 +1,152 @@
+{
+  "slug": "codeeditors",
+  "notionId": "aa9af25c-f698-82ff-b8b9-010dc108e732",
+  "dbId": "607af25c-f698-83cd-91ca-814b34fec131",
+  "pageId": "d5b7833b-b295-437c-b007-2d52a5943b44",
+  "pageTitle": "Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b2daf25c-f698-82a6-ab80-81ca5a454ff8",
+      "col_1": "Geany",
+      "col_2": "https://www.geany.org/",
+      "col_3": "Lightweight, open-source editor with syntax highlighting, code navigation, and basic build features for developers who prefer a simpler environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6aaf25c-f698-83a7-80d8-01e4c6f4a678",
+      "col_1": "Helix",
+      "col_2": "https://helix-editor.com/",
+      "col_3": "Terminal-based modal editor with built-in language-server support, syntax highlighting, and tree-sitter integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff9af25c-f698-8274-a6a8-017cf441c96a",
+      "col_1": "GNU Emacs",
+      "col_2": "https://www.gnu.org/software/emacs/",
+      "col_3": "Highly customizable editor with extensive programming modes, keyboard-driven workflows, and support for a wide range of development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dacaf25c-f698-839a-b617-017d36594298",
+      "col_1": "Vim",
+      "col_2": "https://www.vim.org/",
+      "col_3": "Established modal text editor well suited to terminal-based editing, remote server work, and efficient keyboard-driven development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc7af25c-f698-83fb-b54e-810e86c70e97",
+      "col_1": "Neovim",
+      "col_2": "https://neovim.io/",
+      "col_3": "Extensible, keyboard-driven editor popular with developers who want a customizable workflow for JavaScript, TypeScript, and other languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e84af25c-f698-8275-8df6-818cdf4a732e",
+      "col_1": "VSCodium",
+      "col_2": "https://vscodium.com/",
+      "col_3": "Community-built distribution of VS Code that provides a free, open-source alternative without Microsoft's branded distribution and telemetry defaults.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0faf25c-f698-8226-abfe-819aa4460e18",
+      "col_1": "Notepad++",
+      "col_2": "https://notepad-plus-plus.org/",
+      "col_3": "Free, lightweight Windows editor suitable for HTML, CSS, JavaScript, configuration files, and quick code edits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "164af25c-f698-8373-9cf0-8167c15ca871",
+      "col_1": "Zed",
+      "col_2": "https://zed.dev/",
+      "col_3": "High-performance, modern code editor with built-in collaboration, language tooling, and AI-assisted development features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "636af25c-f698-82cd-93fc-81c4724b456e",
+      "col_1": "Sublime Text",
+      "col_2": "https://www.sublimetext.com/",
+      "col_3": "Fast, lightweight editor with powerful search, multiple selections, syntax highlighting, and a customizable interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccaaf25c-f698-82b0-a250-8179f4a5ecde",
+      "col_1": "Pulsar",
+      "col_2": "https://pulsar-edit.dev/",
+      "col_3": "Community-maintained, extensible editor descended from Atom, offering a familiar package-based customization model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "780af25c-f698-82ef-8a93-817582d4ea96",
+      "col_1": "Visual Studio Code (VS Code)",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Free, cross-platform code editor with a large extension ecosystem, IntelliSense, integrated terminal, Git support, and strong support for modern web development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e4af25c-f698-83c6-9284-01d081d2b7ff",
+      "col_1": "BBEdit",
+      "col_2": "https://www.barebones.com/products/bbedit/",
+      "col_3": "Mac-focused text and code editor with strong search, text manipulation, syntax coloring, and web development support.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 17
+}

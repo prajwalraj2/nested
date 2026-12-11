@@ -1,0 +1,103 @@
+{
+  "slug": "releasetracking",
+  "notionId": "8d4af25c-f698-82ac-9515-015e6c59f70d",
+  "dbId": "65daf25c-f698-82ae-92d7-8176dffcd571",
+  "pageId": "1dfcb218-cbdb-4973-8988-041f16d0c686",
+  "pageTitle": "App Release Tracking & Version Availability",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 31 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e14af25c-f698-8200-9bed-01a0169fca9a",
+      "col_1": "Latest Releases & App Bundles",
+      "col_2": "https://google.play/business/app-bundle-explorer/",
+      "col_3": "Lets developers inspect uploaded app versions, version-specific assets, device-dependent download sizes, and APKs generated from app bundles. Google Play Console+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-828b-b5d6-81201bfd261e",
+      "col_1": "Google Play Console — Releases Overview",
+      "col_2": "https://google.play/business/releasesoverview/",
+      "col_3": "Provides a centralized view of active releases across production and testing tracks, including release status and country availability. Google Play Console",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-838f-9394-819ed2dd8a72",
+      "col_1": "Google Play Publishing Overview",
+      "col_2": "https://google.play/business/publishingoverview/",
+      "col_3": "Shows pending changes and publishing status, helping developers determine whether updates are awaiting review or publication. Google Play Console",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "473af25c-f698-823b-bab3-811e5ada537e",
+      "col_1": "Google Play Country Availability",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/7550024",
+      "col_3": "Helps developers check and configure the countries and regions in which production and testing releases are available. Availability is based on a user's Google Play country, not simply their current physical location. Play Console Help",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cdaf25c-f698-82c3-9fb7-817d02b5883c",
+      "col_1": "Google Play Developer API",
+      "col_2": "https://developers.google.com/android-publisher",
+      "col_3": "Enables custom integrations to query and manage supported publishing operations. Useful for teams that want to automate release tracking alongside their deployment pipelines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

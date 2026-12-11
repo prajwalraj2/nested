@@ -1,0 +1,133 @@
+{
+  "slug": "kotlinlibraries",
+  "notionId": "ce9af25c-f698-8383-9079-012f455ba562",
+  "dbId": "43aaf25c-f698-8206-92e3-0126982398be",
+  "pageId": "b31fb074-de1f-4a77-ac1c-0ba2bb4e5d39",
+  "pageTitle": "Kotlin Libraries & Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c7baf25c-f698-8268-a620-01b3b54f09a2",
+      "col_1": "Arrow",
+      "col_2": "https://arrow-kt.io/",
+      "col_3": "Functional programming libraries for Kotlin, including typed error handling and functional abstractions for applications that benefit from this programming style.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eaaaf25c-f698-82d7-a121-015c2eb732f4",
+      "col_1": "Koin",
+      "col_2": "https://insert-koin.io/",
+      "col_3": "Lightweight dependency-injection framework with Kotlin-friendly APIs. Helps provide dependencies such as repositories and services to app components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e72af25c-f698-82ab-a8a7-019359e8f04b",
+      "col_1": "Ktor",
+      "col_2": "https://ktor.io/",
+      "col_3": "Kotlin-based framework for asynchronous HTTP clients and servers. Its client can connect Android apps to REST APIs and other network services. Kotlin Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c8af25c-f698-8272-8d3b-01b75ff65239",
+      "col_1": "Kotlin Flow",
+      "col_2": "https://kotlinlang.org/docs/flow.html",
+      "col_3": "An asynchronous stream API within the Coroutines ecosystem for emitting, transforming, and collecting sequences of values over time. Useful for reactive data updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "314af25c-f698-83ac-bb18-01487fc2bac8",
+      "col_1": "Kotlinx Serialization",
+      "col_2": "https://kotlinlang.org/docs/serialization.html",
+      "col_3": "Converts Kotlin objects to and from formats such as JSON, with compile-time serializer generation and multiplatform support. Kotlin Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "930af25c-f698-82e9-8f5d-01115fd8e9b7",
+      "col_1": "Kotlinx I/O",
+      "col_2": "https://github.com/Kotlin/kotlinx-io",
+      "col_3": "Multiplatform I/O abstractions for working with byte sources, sinks, buffers, and streams. Useful for projects needing portable low-level I/O operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9caf25c-f698-82d8-ae6f-81a9fe28cc2f",
+      "col_1": "Kotlinx DateTime",
+      "col_2": "https://github.com/Kotlin/kotlinx-datetime",
+      "col_3": "Multiplatform date and time library for working with dates, times, time zones, and calendar calculations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "420af25c-f698-8261-916a-81c82aa8d91f",
+      "col_1": "Kotlin Coroutines",
+      "col_2": "https://kotlinlang.org/docs/coroutines-overview.html",
+      "col_3": "Supports asynchronous programming, structured concurrency, cancellation, and concurrent tasks without blocking threads unnecessarily. Particularly useful for Android background operations. Kotlin Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bcaf25c-f698-83ad-89c6-018da0708be1",
+      "col_1": "Kotlin Standard Library",
+      "col_2": "https://kotlinlang.org/api/core/kotlin-stdlib/",
+      "col_3": "Foundational Kotlin APIs for collections, strings, ranges, sequences, null-safety utilities, and common language operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "343af25c-f698-82a9-aed7-81b76f8b5a5d",
+      "col_1": "Kotlinx Immutable Collections",
+      "col_2": "https://github.com/Kotlin/kotlinx.collections.immutable",
+      "col_3": "Provides immutable and persistent collection implementations, useful when you want collection updates without directly mutating existing data structures.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

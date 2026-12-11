@@ -1,0 +1,103 @@
+{
+  "slug": "configassessment",
+  "notionId": "cc7af25c-f698-8269-a739-813643b16a18",
+  "dbId": "aa3af25c-f698-8301-aaec-816065b2bf99",
+  "pageId": "687a57b8-9438-4cc8-b80e-991db36e76f4",
+  "pageTitle": "Security Configuration Assessment",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e74af25c-f698-82a1-a307-817cccf94151",
+      "col_1": "Lynis",
+      "col_2": "https://cisofy.com/lynis/",
+      "col_3": "Audits Linux, macOS, and Unix-like systems for security weaknesses, hardening opportunities, and configuration issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4edaf25c-f698-82b2-bcba-81229344ff33",
+      "col_1": "Chef InSpec",
+      "col_2": "https://docs.chef.io/inspec/",
+      "col_3": "Tests system configurations against human-readable, automated rules for security, compliance, and policy validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df1af25c-f698-839c-8a09-01d695512c7d",
+      "col_1": "Microsoft Security Compliance Toolkit",
+      "col_2": "https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/security-compliance-toolkit-10",
+      "col_3": "Helps administrators compare, analyze, and manage Windows security configuration baselines and Group Policy settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-8348-9b6b-816687aebd2f",
+      "col_1": "CIS-CAT Lite Assessor",
+      "col_2": "https://www.cisecurity.org/cybersecurity-tools/cis-cat-pro",
+      "col_3": "Assesses supported systems against CIS Benchmarks and generates reports highlighting configuration weaknesses. The Lite edition offers a limited selection of benchmarks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "305af25c-f698-82c9-8383-81d3fcebff93",
+      "col_1": "OpenSCAP",
+      "col_2": "https://www.open-scap.org/",
+      "col_3": "Open-source framework for automated security compliance checks and configuration assessment using SCAP standards.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

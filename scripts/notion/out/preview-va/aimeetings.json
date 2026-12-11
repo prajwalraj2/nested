@@ -1,0 +1,152 @@
+{
+  "slug": "aimeetings",
+  "notionId": "000af25c-f698-829c-9f98-01dc4cbb4f3d",
+  "dbId": "1c9af25c-f698-8231-aa63-01ebf33ee1e1",
+  "pageId": "8ad2da91-da3d-4c4d-a7f7-b7c9a2d68f2f",
+  "pageTitle": "AI meeting assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fbeaf25c-f698-8360-b777-012908223e72",
+      "col_1": "Tactiq",
+      "col_2": "https://tactiq.io/",
+      "col_3": "Meeting transcription and AI-generated summaries for supported conferencing platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8274-9862-01d8a85c93b9",
+      "col_1": "Krisp",
+      "col_2": "https://krisp.ai/",
+      "col_3": "Noise cancellation and AI meeting assistance, with features depending on the plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "068af25c-f698-830b-89a2-014abe710376",
+      "col_1": "Notta",
+      "col_2": "https://www.notta.ai/",
+      "col_3": "Transcription and summarization for supported audio, video, and meeting workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d95af25c-f698-82f5-b52a-81d2a70eca6b",
+      "col_1": "Granola",
+      "col_2": "https://www.granola.ai/",
+      "col_3": "AI-assisted meeting notes that combine personal notes with meeting context.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aeaf25c-f698-82a6-8e76-01b55114ade0",
+      "col_1": "Fellow",
+      "col_2": "https://fellow.app/",
+      "col_3": "Meeting agendas, AI notes, action items, and team meeting management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-8382-a321-0163766e6ec1",
+      "col_1": "Avoma",
+      "col_2": "https://www.avoma.com/",
+      "col_3": "Meeting intelligence and conversation analysis, particularly for sales and customer-facing teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "155af25c-f698-8210-80a3-016cf1e4e8e8",
+      "col_1": "MeetGeek",
+      "col_2": "https://meetgeek.ai/",
+      "col_3": "Automated meeting notes, summaries, and follow-up workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "380af25c-f698-8372-b526-016a4c35e54d",
+      "col_1": "Read AI",
+      "col_2": "https://www.read.ai/",
+      "col_3": "Meeting summaries, transcription, and meeting analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-8342-8c2a-817a6e1fc5e7",
+      "col_1": "tl;dv",
+      "col_2": "https://tldv.io/",
+      "col_3": "Records meetings and provides transcripts, highlights, and summaries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f4af25c-f698-8221-8d92-01179643a96b",
+      "col_1": "Fathom",
+      "col_2": "https://fathom.video/",
+      "col_3": "Meeting recording and AI summaries for supported video conferencing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a22af25c-f698-83e5-a6b5-0122d4a8f7b1",
+      "col_1": "Otter.ai",
+      "col_2": "https://otter.ai/",
+      "col_3": "Meeting transcription, summaries, searchable notes, and action-item assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "386af25c-f698-8369-9628-01b919fbaf5c",
+      "col_1": "Fireflies.ai",
+      "col_2": "https://fireflies.ai/",
+      "col_3": "Records or processes supported meetings, creates transcripts, and summarizes discussions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "modeldownloads",
+  "notionId": "40caf25c-f698-839b-8465-8105426654a7",
+  "dbId": "a66af25c-f698-8344-84ce-01e60cfd2876",
+  "pageId": "b458af27-5e5f-42af-8cf6-4c60437a7c91",
+  "pageTitle": "Local model management and downloads",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Title",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f7baf25c-f698-83c8-837c-019a7d062646",
+      "col_1": "ModelScope Hub CLI",
+      "col_2": "https://github.com/modelscope/modelscope_hub",
+      "col_3": "Command-line client for downloading model repositories, selecting files, managing local caches, and working with ModelScope Hub.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f0af25c-f698-82f9-bf51-019f35fbe7fb",
+      "col_1": "Ollama Model Library",
+      "col_2": "https://ollama.com/library",
+      "col_3": "Browse models packaged for Ollama and pull them directly into an Ollama-managed local model store.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f6af25c-f698-821e-a102-813024834cd2",
+      "col_1": "Kaggle Models",
+      "col_2": "https://www.kaggle.com/models",
+      "col_3": "Discover and download models for experimentation, notebooks, and machine-learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d23af25c-f698-82bb-b799-815a76ac78b3",
+      "col_1": "LM Studio Model Search",
+      "col_2": "https://lmstudio.ai/",
+      "col_3": "Search for compatible local models, inspect quantization options, and download them through the desktop application or lms CLI. Hugging Face+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f8af25c-f698-838c-a316-01f105547542",
+      "col_1": "ModelScope",
+      "col_2": "https://www.modelscope.cn/",
+      "col_3": "Model and dataset hub with downloadable model repositories, particularly useful for discovering models from Chinese AI ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b28af25c-f698-82a4-b9b1-8197c997352f",
+      "col_1": "Hugging Face Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Major model repository for discovering and downloading LLMs and other AI models, with model cards, files, licenses, and hardware-related details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "773af25c-f698-83ba-8516-01d61e23252d",
+      "col_1": "Hugging Face Hub CLI",
+      "col_2": "https://huggingface.co/docs/huggingface_hub/guides/cli",
+      "col_3": "Command-line tools for downloading model repositories, managing local caches, authenticating, and transferring selected files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d95af25c-f698-83cf-bd73-81829c47cc47",
+      "col_1": "Hugging Face snapshot_download",
+      "col_2": "https://huggingface.co/docs/huggingface_hub/guides/download",
+      "col_3": "Python API for downloading complete model repository snapshots or selected files into local directories or caches.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

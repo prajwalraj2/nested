@@ -1,0 +1,117 @@
+{
+  "slug": "indiatradedata",
+  "notionId": "35caf25c-f698-8276-8e14-8140a71f14a8",
+  "dbId": "ce5af25c-f698-8379-a5f3-81bc3144b01c",
+  "pageId": "6dc7caf5-dede-4943-8a5e-dac423d1cd1a",
+  "pageTitle": "India Import–Export Trade Data & Statistics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 50 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f97af25c-f698-82c6-86cc-0112a7a3fd70",
+      "col_1": "Department of Commerce - Trade Intelligence & Analytics (TIA) Portal",
+      "col_2": "https://trade-analytics.commerce.gov.in/public",
+      "col_3": "Interactive government trade dashboard covering India's exports, imports, trading partners, commodities, ports, states and districts. Includes downloadable trade analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "575af25c-f698-82d2-9059-01c256d45a1f",
+      "col_1": "NIRYAT - Trade Intelligence & Analytics Portal",
+      "col_2": "https://niryat.gov.in/public",
+      "col_3": "Government trade intelligence dashboard with country-wise, commodity-wise, sector-wise, port-wise and state/district-wise export insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4aaf25c-f698-83cc-921e-01e66b0b1828",
+      "col_1": "DGCIS - Foreign Trade Data Dissemination Portal",
+      "col_2": "https://ftddp.dgciskol.gov.in/dgcis/",
+      "col_3": "Official portal to access and purchase more detailed Indian trade datasets, including commodity, country and port combinations. Principal commodity-level data is also available free of cost.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c62af25c-f698-83a8-bafe-01840b6bd3de",
+      "col_1": "TradeStat - Monthly Export Import Data Bank",
+      "col_2": "https://tradestat.commerce.gov.in/ftspcc/",
+      "col_3": "Monthly Indian merchandise trade statistics, with country-wise and region-wise import/export reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9afaf25c-f698-820a-a1a0-01b38299e843",
+      "col_1": "DGCI&S - Directorate General of Commercial Intelligence and Statistics",
+      "col_2": "https://www.dgciskol.gov.in/",
+      "col_3": "India's nodal government organisation for collecting, compiling and disseminating official foreign trade statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ffaf25c-f698-83dc-b249-013c4ba0d404",
+      "col_1": "Indian Trade Portal",
+      "col_2": "https://indiantradeportal.in/",
+      "col_3": "The Indian Trade Portal is a comprehensive platform providing Indian import-export data, global trade insights, and trade statistics. It helps businesses analyse international markets, track trade trends, explore export opportunities, and make informed trade decisions. Indian Trade Portal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04baf25c-f698-83b1-800e-0143031daa33",
+      "col_1": "Department of Commerce - Export Import Data Bank (TradeStat)",
+      "col_2": "https://tradestat.commerce.gov.in/eidb/commodity_wise_export",
+      "col_3": "India's official export-import statistics database. Search annual trade data by commodity, HS code, country, region and trade type.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

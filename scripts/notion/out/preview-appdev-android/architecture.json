@@ -1,0 +1,126 @@
+{
+  "slug": "architecture",
+  "notionId": "476af25c-f698-8374-b4ec-012f53770e92",
+  "dbId": "837af25c-f698-83db-8c19-81cd7ce564f1",
+  "pageId": "6f9b58ab-e9f1-46be-aff9-bd63a2134958",
+  "pageTitle": "App Architecture & Design Pattern Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b6daf25c-f698-83b5-8d38-81577b9293c5",
+      "col_1": "Decompose",
+      "col_2": "https://github.com/arkivanov/Decompose",
+      "col_3": "Lifecycle-aware component and navigation framework supporting state preservation and component-based application architecture. Particularly relevant to Kotlin Multiplatform projects as well as Android apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d2af25c-f698-839e-98c1-0192d915facf",
+      "col_1": "Voyager",
+      "col_2": "https://github.com/adrielcafe/voyager",
+      "col_3": "Navigation and screen-model framework for Compose applications, including screen lifecycle and state-holder integration. Useful for teams that want a cohesive Compose-oriented architecture toolkit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "861af25c-f698-82e4-85cd-01c87ce1871d",
+      "col_1": "Mavericks",
+      "col_2": "https://github.com/airbnb/mavericks",
+      "col_3": "Airbnb's architecture framework for state-driven Android applications, historically focused on ViewModel-based state management and predictable UI updates. Check current maintenance and compatibility before adopting it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "890af25c-f698-8325-be6c-81f5f956d874",
+      "col_1": "Android Architecture Guide",
+      "col_2": "https://developer.android.com/topic/architecture",
+      "col_3": "Official guidance for structuring Android apps with UI and data layers, repositories, state holders, and optional domain layers. The best starting point before choosing additional architecture libraries. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e0af25c-f698-83c9-8b4b-014d9e3f3780",
+      "col_1": "ReduxKotlin",
+      "col_2": "https://github.com/reduxkotlin/redux-kotlin",
+      "col_3": "Kotlin implementation of the Redux pattern, using centralized state, actions, and reducers. Can be useful for applications that need a predictable shared-state model, although it may be unnecessary for simpler apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "741af25c-f698-82b5-bc75-016c9bab1d1b",
+      "col_1": "Circuit",
+      "col_2": "https://github.com/slackhq/circuit",
+      "col_3": "Compose-oriented architecture framework from Slack built around presenters, UI state, and UI components. Useful for applications that want a structured, testable presentation layer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-83b9-a650-01c0f552286e",
+      "col_1": "Orbit MVI",
+      "col_2": "https://github.com/orbit-mvi/orbit-mvi",
+      "col_3": "MVI framework built around state containers, intents, state updates, and side effects. Suitable for applications that benefit from explicit state transitions and predictable UI behavior. Orbit+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e5af25c-f698-832a-8eee-8110d368f415",
+      "col_1": "Android Architecture Samples",
+      "col_2": "https://github.com/android/architecture-samples",
+      "col_3": "Google's sample project demonstrating different approaches to Android app architecture, including implementations of common architectural patterns. Useful for comparing code organization and testing approaches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f5af25c-f698-8276-bcce-014876ea684a",
+      "col_1": "Toothpick",
+      "col_2": "https://github.com/stephanenicolas/toothpick",
+      "col_3": "Dependency-injection framework for Java and Kotlin applications. Included here only as an architectural companion for projects that use it; dependency injection itself is covered in 5.2 Dependency Injection & Service Locators.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "aieditors",
+  "notionId": "8ebaf25c-f698-831b-b7d9-01fe7210481d",
+  "dbId": "175af25c-f698-82f4-8fe5-813fa79354c2",
+  "pageId": "f997dec2-8069-4122-9734-a0a434821f06",
+  "pageTitle": "AI-Enabled Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "016af25c-f698-8376-b6a6-01298397f9e0",
+      "col_1": "Void",
+      "col_2": "https://voideditor.com/",
+      "col_3": "Open-source, VS Code-based AI editor designed to connect to different AI models. Development is paused, so treat it as an experimental or historical option rather than a primary recommendation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "730af25c-f698-83f5-8faa-0160da44b15c",
+      "col_1": "Zed",
+      "col_2": "https://zed.dev/",
+      "col_3": "High-performance code editor with integrated AI features, inline editing, assistant workflows, and collaborative development capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab1af25c-f698-824b-b22c-8112ffc8b65d",
+      "col_1": "Cursor",
+      "col_2": "https://cursor.com/",
+      "col_3": "AI-focused code editor with codebase-aware chat, intelligent autocomplete, multi-file editing, and agentic coding workflows. Built on a VS Code foundation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57caf25c-f698-83c9-a81e-01bc3edf349a",
+      "col_1": "TRAE",
+      "col_2": "https://www.trae.ai/ide",
+      "col_3": "AI-focused coding environment designed to help developers understand projects, generate code, and execute multi-step software development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ddaf25c-f698-83de-89e9-013d284cd3ef",
+      "col_1": "Kiro IDE",
+      "col_2": "https://kiro.dev/ide",
+      "col_3": "AI-powered IDE that turns prompts into structured requirements, architecture designs, and implementation tasks, with agent workflows and automated verification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c33af25c-f698-8203-9fc4-014d0245f044",
+      "col_1": "Windsurf / Devin Desktop",
+      "col_2": "https://devin.ai/desktop",
+      "col_3": "AI-oriented development environment formerly known as Windsurf. Combines a full code editor with coding agents, codebase context, and tools for reviewing and testing changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fbaf25c-f698-83c6-92a1-81ea1eb88ea2",
+      "col_1": "Google Antigravity IDE",
+      "col_2": "https://antigravity.google/product/antigravity-ide",
+      "col_3": "Agent-first development environment that lets AI agents work across the editor, terminal, and browser to build features, fix bugs, and verify results.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

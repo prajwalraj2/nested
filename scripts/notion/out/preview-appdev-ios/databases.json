@@ -1,0 +1,138 @@
+{
+  "slug": "databases",
+  "notionId": "8dbaf25c-f698-834d-ad6c-01a04605bfb8",
+  "dbId": "520af25c-f698-8205-9e82-812a3ada4a78",
+  "pageId": "d7727394-4060-4cee-8f48-79d40937aa0a",
+  "pageTitle": "Database & Cloud Data Storage",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f9daf25c-f698-830c-b402-810c94e12207",
+      "col_1": "Amazon RDS",
+      "col_2": "https://aws.amazon.com/rds/",
+      "col_3": "Managed relational database service supporting engines such as PostgreSQL and MySQL for app backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1beaf25c-f698-8200-b404-810224ab448a",
+      "col_1": "Cloud Firestore",
+      "col_2": "https://firebase.google.com/docs/firestore",
+      "col_3": "Managed NoSQL document database with real-time updates, offline support, and synchronization capabilities for mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afdaf25c-f698-831c-aac8-01c5b439d4d0",
+      "col_1": "MongoDB Atlas",
+      "col_2": "https://www.mongodb.com/atlas",
+      "col_3": "Managed document database platform for storing flexible JSON-like application data and connecting it to backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1afaf25c-f698-83a1-88e2-0133a324ca38",
+      "col_1": "Realm",
+      "col_2": "https://github.com/realm/realm-swift",
+      "col_3": "Embedded database for Swift applications, providing object-oriented local data persistence and query capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d8af25c-f698-83b3-b9a6-813c503e00be",
+      "col_1": "PostgreSQL",
+      "col_2": "https://www.postgresql.org/",
+      "col_3": "Open-source relational database for structured data, complex queries, transactions, and reliable backend persistence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f9af25c-f698-8332-b060-01830e411bc1",
+      "col_1": "Supabase Database",
+      "col_2": "https://supabase.com/database",
+      "col_3": "Managed PostgreSQL database with SQL access, generated APIs, extensions, and integration with Supabase authentication and storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07caf25c-f698-83a2-9497-81fc8f178748",
+      "col_1": "SQLite",
+      "col_2": "https://www.sqlite.org/",
+      "col_3": "Lightweight embedded relational database suitable for local data storage directly on an iOS device.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c40af25c-f698-8202-8f66-01422b675cab",
+      "col_1": "Amazon DynamoDB",
+      "col_2": "https://aws.amazon.com/dynamodb/",
+      "col_3": "Fully managed NoSQL database designed for scalable, low-latency application workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-8351-be9a-015c87ead6b2",
+      "col_1": "CloudKit",
+      "col_2": "https://developer.apple.com/icloud/cloudkit/",
+      "col_3": "Apple's cloud data service for storing and synchronizing app data through iCloud across supported Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "603af25c-f698-82a4-9d02-01c2d6d1de1d",
+      "col_1": "MySQL",
+      "col_2": "https://www.mysql.com/",
+      "col_3": "Widely used relational database for storing application records and powering web and mobile app backends.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "roundrobin",
+  "notionId": "4a4af25c-f698-8257-963d-01b1a43f125a",
+  "dbId": "736af25c-f698-826b-aa96-01bc888418d7",
+  "pageId": "9e2c284e-41c0-40de-9aae-e53c888bc6ce",
+  "pageTitle": "Round-Robin & League Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "490af25c-f698-8374-8967-81ba8eb74186",
+      "col_1": "Challonge",
+      "col_2": "https://challonge.com/",
+      "col_3": "Supports round-robin, Swiss, and multi-stage tournament formats, with standings and match records. challonge.com+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d7af25c-f698-83f2-92af-8158c9f1d81a",
+      "col_1": "Bracket HQ",
+      "col_2": "https://brackethq.com/",
+      "col_3": "Create round-robin schedules and standings, with settings for repeat meetings and group stages. Bracket HQ+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29baf25c-f698-8297-9c65-017215c15c7b",
+      "col_1": "start.gg",
+      "col_2": "https://www.start.gg/",
+      "col_3": "Organize events and pools for tournament formats used in fighting games and other supported competitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd2af25c-f698-8267-9037-01a6e7e6f8d0",
+      "col_1": "Battlefy",
+      "col_2": "https://battlefy.com/",
+      "col_3": "Organizer tools include round-robin, Swiss, and other bracket formats, with options depending on the competition setup. Battlefy Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "681af25c-f698-8241-8b80-816138cc1688",
+      "col_1": "Toornament",
+      "col_2": "https://www.toornament.com/",
+      "col_3": "Manage tournament structures and participant results through its competition-management system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dbaf25c-f698-8292-ae36-812b550172d9",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Build a custom league table with wins, losses, map differential, points, and tie-breakers when a dedicated platform is unnecessary.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-8354-9101-81d8360d8b2b",
+      "col_1": "Challengermode",
+      "col_2": "https://www.challengermode.com/",
+      "col_3": "Supports group stages, Swiss formats, seeding, and round management for structured online competitions. Challengermode Knowledge Base+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

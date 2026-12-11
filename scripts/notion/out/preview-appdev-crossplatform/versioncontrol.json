@@ -1,0 +1,166 @@
+{
+  "slug": "versioncontrol",
+  "notionId": "a58af25c-f698-8378-b81d-81bb5dee78da",
+  "dbId": "131af25c-f698-8388-9c05-81d97bfc63a3",
+  "pageId": "71a3c0bc-a7a6-4c98-8aa9-48d0bb40f811",
+  "pageTitle": "Version Control & Source Code Hosting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "402af25c-f698-83e0-8163-0165ddf52786",
+      "col_1": "Jujutsu (jj)",
+      "col_2": "https://jj-vcs.github.io/jj/latest/",
+      "col_3": "Modern version control system designed around a simpler change-management model and compatibility with Git repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f68af25c-f698-8394-b3cb-01e66f6c8c7b",
+      "col_1": "Fossil",
+      "col_2": "https://fossil-scm.org/",
+      "col_3": "Distributed version control system with integrated issue tracking, wiki, and project documentation features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba9af25c-f698-8256-89df-81b756ba22d0",
+      "col_1": "Gerrit Code Review",
+      "col_2": "https://www.gerritcodereview.com/",
+      "col_3": "Git-based collaboration system centered on change review and controlled integration into shared repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5caf25c-f698-82d4-8f91-813697f1bf98",
+      "col_1": "Perforce Helix Core",
+      "col_2": "https://www.perforce.com/products/helix-core",
+      "col_3": "Version control system designed for large codebases, binary assets, and teams working with complex game or multimedia projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "772af25c-f698-8332-9d15-01b1227ba688",
+      "col_1": "RhodeCode",
+      "col_2": "https://rhodecode.com/",
+      "col_3": "Source code management platform for hosting and managing repositories with centralized access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-834b-a6e7-81528693ffca",
+      "col_1": "AWS CodeCommit",
+      "col_2": "https://aws.amazon.com/codecommit/",
+      "col_3": "Managed private Git repository service within AWS; check current account and service availability before adopting it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "668af25c-f698-828f-ae3a-019184f835b7",
+      "col_1": "SourceHut",
+      "col_2": "https://sourcehut.org/",
+      "col_3": "Developer platform offering Git hosting, mailing-list-based collaboration, and lightweight project tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0cbaf25c-f698-8397-abe8-819d91c53a0f",
+      "col_1": "Forgejo",
+      "col_2": "https://forgejo.org/",
+      "col_3": "Community-driven, self-hostable software forge for Git repositories and collaborative software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "338af25c-f698-834c-a22b-81e46cc76cd4",
+      "col_1": "Gitea",
+      "col_2": "https://about.gitea.com/",
+      "col_3": "Lightweight, open-source Git hosting platform that can be self-hosted by development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "856af25c-f698-832c-8aec-013afc94da13",
+      "col_1": "Azure Repos",
+      "col_2": "https://azure.microsoft.com/products/devops/repos",
+      "col_3": "Hosts Git repositories and provides version control tools for collaborative development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a3af25c-f698-82b5-9547-01bd813cf3fb",
+      "col_1": "Bitbucket",
+      "col_2": "https://bitbucket.org/",
+      "col_3": "Git repository hosting platform with access controls and integrations for software development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "629af25c-f698-82a6-ad2b-01cebe59af51",
+      "col_1": "GitLab",
+      "col_2": "https://about.gitlab.com/",
+      "col_3": "DevSecOps platform offering Git repositories, source code management, and integrated development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "159af25c-f698-832d-a5f8-813e25d4a39b",
+      "col_1": "GitHub",
+      "col_2": "https://github.com/",
+      "col_3": "Source code hosting platform with Git repositories, branches, tags, releases, and collaboration features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "667af25c-f698-832f-996b-81f98c91b85c",
+      "col_1": "Git",
+      "col_2": "https://git-scm.com/",
+      "col_3": "Distributed version control system for tracking changes, branching, merging, and managing application source code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

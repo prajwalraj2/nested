@@ -1,0 +1,276 @@
+{
+  "slug": "podcasts",
+  "notionId": "9eaaf25c-f698-82f6-ae44-819745b29cbc",
+  "dbId": "977af25c-f698-83d5-a649-01e9e2823494",
+  "pageId": "3f01ecf3-7131-4a40-8ef0-0f61e4a81ca8",
+  "pageTitle": "Podcasts/Interviews",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "00faf25c-f698-8296-b65b-81008bb077d2",
+      "col_1": "The Plain Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLD18sR-9Y-XGEwoHKA_ePvp1rBsozfmWX&si=Ysrngg6MaCiEpt9Q",
+      "col_3": "English",
+      "col_4": "Straightforward conversations unpack personal finance, behavioral investing, and market myths without sensational hype.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d8daf25c-f698-83bb-8e07-81907e16e5b1",
+      "col_1": "Everything Money Podcasts",
+      "col_2": "https://youtube.com/playlist?list=PLoR9krGgHlYggEn6f0T6ZUq5DoNjaEtbP&si=pV3tAMif8wTvbTjR",
+      "col_3": "English",
+      "col_4": "Value-investing hosts debate stock valuations, cash-flow fundamentals, and investor psychology across public companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fa4af25c-f698-8312-a250-01dc8767bae2",
+      "col_1": "Top Traders Unplugged",
+      "col_2": "https://toptradersunplugged.com/",
+      "col_3": "English",
+      "col_4": "Focuses on systematic investing, managed futures, macro strategies, and portfolio construction.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "672af25c-f698-82e2-a757-012d8472582d",
+      "col_1": "Better System Trader",
+      "col_2": "https://bettersystemtrader.com/",
+      "col_3": "English",
+      "col_4": "Explores systematic trading, strategy research, testing, and trading process improvement.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a24af25c-f698-8255-b85a-81011547acf0",
+      "col_1": "The Compound & Friends",
+      "col_2": "https://www.youtube.com/@TheCompoundNews/podcasts",
+      "col_3": "English",
+      "col_4": "Weekly roundtables with Josh Brown, Michael Batnick, and Wall Street guests dissect equity markets, macro trends, and investor sentiment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4dcaf25c-f698-828d-bdc5-013a1a5d3dc9",
+      "col_1": "The Long View",
+      "col_2": "https://www.morningstar.com/podcasts/the-long-view",
+      "col_3": "English",
+      "col_4": "Morningstar interviews bring together portfolio managers, behavioral researchers, and financial planners on long-term wealth strategy.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8a0af25c-f698-8229-81f2-0104c00b593e",
+      "col_1": "Desire To Trade",
+      "col_2": "https://www.desiretotrade.com/podcast/",
+      "col_3": "English",
+      "col_4": "Trading interviews and educational discussions on forex, discretionary trading, and trader development.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "322af25c-f698-8225-9175-01c31a75b064",
+      "col_1": "The Investor’s Podcast Network",
+      "col_2": "https://www.theinvestorspodcast.com/",
+      "col_3": "English",
+      "col_4": "Flagship value-investing shows study billionaire capital allocators, intrinsic valuation, and macroeconomic cycles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "97faf25c-f698-823b-ac15-817d995f3ee6",
+      "col_1": "The Acquirers Podcast",
+      "col_2": "https://acquirersmultiple.com/podcast/",
+      "col_3": "English",
+      "col_4": "Tobias Carlisle speaks with contrarian value investors and fund managers about deep-value screening and capital allocation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ad6af25c-f698-83a2-9b65-017232833fe7",
+      "col_1": "Trading Nut",
+      "col_2": "https://tradingnut.com/",
+      "col_3": "English",
+      "col_4": "Interviews and trading discussions covering strategies, market experience, and trader psychology.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "09daf25c-f698-822b-966c-8123bc1e7866",
+      "col_1": "The Money Guy Show",
+      "col_2": "https://moneyguy.com/show/",
+      "col_3": "English",
+      "col_4": "Financial planners walk through the Financial Order of Operations, index investing, tax optimization, and wealth-building milestones.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "26aaf25c-f698-8237-86d9-01fbbaf092e0",
+      "col_1": "Money for the Rest of Us",
+      "col_2": "https://moneyfortherestofus.com/episodes/",
+      "col_3": "English",
+      "col_4": "Former institutional chief investment strategist J. David Stein explains asset classes, economic mechanics, and portfolio risk in plain terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2bdaf25c-f698-830a-9cf7-01aebc9bca66",
+      "col_1": "The Bid",
+      "col_2": "https://www.blackrock.com/us/individual/podcasts/the-bid",
+      "col_3": "English",
+      "col_4": "The Bid is BlackRock’s investment podcast where investment professionals break down what’s happening in the world of investing and explores the forces changing the economy and finance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "572af25c-f698-83a9-bfff-014bde0d7ada",
+      "col_1": "Mohnish Pabrai Interview",
+      "col_2": "https://youtube.com/playlist?list=PLoR9krGgHlYhXi_455y1sMVJWCcFs-DJv&si=ellaTnyxmg73nrHE",
+      "col_3": "English",
+      "col_4": "Mohnish Pabrai sat down with Everything Money in December 2021 to discuss value investing. We traveled to Austin, Texas, and interviewed Mohnish Pabrai at his new office. Yes, We got to take a picture with the Charlie Munger bust!",
+      "targetCountries": "US"
+    },
+    {
+      "id": "aefaf25c-f698-832e-955a-013f36aca25a",
+      "col_1": "The Young Investors Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLLtX9MQAlFKzENw53aAZwj7aI1MahVqD5&si=wGHP6dJTPhom2tNj",
+      "col_3": "English",
+      "col_4": "Australian co-hosts break down beginner stock investing, ETFs, compounding habits, and company fundamentals in approachable episodes.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "62caf25c-f698-83a0-aa0b-010bfcfb71f7",
+      "col_1": "Chat With Traders",
+      "col_2": "https://chatwithtraders.com/",
+      "col_3": "English",
+      "col_4": "Aaron Fifield interviews profitable retail, prop, and institutional traders on edge discovery, execution discipline, and risk management.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d12af25c-f698-8359-b3d6-81d63a0fbbe2",
+      "col_1": "The Investor’s Podcast",
+      "col_2": "https://www.theinvestorspodcast.com/",
+      "col_3": "English",
+      "col_4": "Discusses value investing, stock market trends, and financial education.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0e2af25c-f698-839f-b789-81b7e758b3f0",
+      "col_1": "Hazaroo se croro tak ka saffar with Subasish Pani: POWEROFSTOCKSBySubasish | The Deep Talks - 4",
+      "col_2": "https://youtu.be/bi1YHlLa3S8?si=ej5u9RYfn7h3mRBp",
+      "col_3": "Hindi",
+      "col_4": "In this episode, Subasish shares his invaluable insights on trading, revealing golden strategies and personal anecdotes from his journey. Whether you're a seasoned trader or a newbie, you'll gain practical tips and fascinating stories to elevate your trading game.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "87daf25c-f698-834c-8d29-01dcf598725b",
+      "col_1": "10,000 To 1 Crore Through Stocks ft. Malkansview",
+      "col_2": "https://www.youtube.com/watch?v=dp_C2f03sr4",
+      "col_3": "English",
+      "col_4": "Vishal Malkan is the founder of Malkansview Training Institute Private Limited. His wife, Meghana Malkan comes from a corporate background and is a lawyer but decided to migrate into the stock market world along with her husband.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0b9af25c-f698-8383-a25c-81cfe218903e",
+      "col_1": "India's TOP Finance Expert @pranjalkamra Shares His Investment Tips & Secrets",
+      "col_2": "https://www.youtube.com/watch?v=p4ht500K-dU",
+      "col_3": "Hindi",
+      "col_4": "This podcast is with Pranjal Kamra. He is one of the top Financial experts in India, popularly known as the investment guru. He is the Co-Founder of Finology Ventures Pvt. Ltd and is also a YouTube sensation with millions of views on his videos related to stock market and investing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "706af25c-f698-82b8-80b1-81807be66c50",
+      "col_1": "Stock Market Trends, Mutual Funds & Wealth Creation",
+      "col_2": "https://www.youtube.com/watch?v=DFmogKUAE_M",
+      "col_3": "English",
+      "col_4": "In this podcast, Anant talks about how he started investing in the stock market, mistakes people make in the stock market, life lessons he learned by investing and books he loves to read. He also shared his biggest financial mistake, what mistakes people do with their investments, everything about mutual funds and how to create wealth.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bbbaf25c-f698-8387-b610-812bdacee62d",
+      "col_1": "CA Rachana Ranade Shares Her Stock Market & Investments SECRETS",
+      "col_2": "https://www.youtube.com/watch?v=GzAebhzIZ5w",
+      "col_3": "English",
+      "col_4": "CA Rachana Ranade Shares Her Stock Market & Investments SECRETS",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a1baf25c-f698-829e-b7dd-01b7f97c68ff",
+      "col_1": "Stock Market Hustle - Group Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLpEFOwqVcfYv7GNtyK-tQY7r7ozCC-za4&si=YTQO1y0TXAL5QjaV",
+      "col_3": "Hindi",
+      "col_4": "Stock Market Hustle is a group podcast series where we get a viewpoint of multiple traders and/or investors at the same time on one single topic.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "73baf25c-f698-82e4-8ee1-8141b0f27f98",
+      "col_1": "Face2Face Trading",
+      "col_2": "https://youtube.com/playlist?list=PL7MtveKejYAh_QRSLOEhboy021GRML0UX&si=AcVkAHYh8Q5eyOeX",
+      "col_3": "Hindi",
+      "col_4": "The Face2Face trading playlist on elearnmarkets features videos from expert traders sharing diverse strategies for financial success.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

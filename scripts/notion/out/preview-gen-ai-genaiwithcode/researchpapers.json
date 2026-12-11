@@ -1,0 +1,260 @@
+{
+  "slug": "researchpapers",
+  "notionId": "7faaf25c-f698-835e-a7c3-81b0ee851080",
+  "dbId": "3cdaf25c-f698-8374-9309-814811655f9b",
+  "pageId": "139e35df-1f7b-4636-902b-1d2524f7f2ee",
+  "pageTitle": "Research Papers Websites",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "699af25c-f698-82c6-9c9d-01f81af16e35",
+      "col_1": "CVPR",
+      "col_2": "https://cvpr.thecvf.com",
+      "col_3": "Conferences & Labs",
+      "col_4": "Top computer vision research papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b57af25c-f698-83f6-879c-017bf0b031a3",
+      "col_1": "AAAI",
+      "col_2": "https://www.aaai.org",
+      "col_3": "Conferences & Labs",
+      "col_4": "Broad AI research conference covering multiple AI domains.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6efaf25c-f698-8307-988c-81c1ba59273d",
+      "col_1": "OpenAI Research",
+      "col_2": "https://openai.com/research",
+      "col_3": "Conferences & Labs",
+      "col_4": "Research publications and technical reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-828c-a623-01c2e4552e3b",
+      "col_1": "DeepMind",
+      "col_2": "https://deepmind.com/research",
+      "col_3": "Conferences & Labs",
+      "col_4": "AI research papers and breakthroughs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "802af25c-f698-83b1-82dd-8133226f2df7",
+      "col_1": "Meta AI",
+      "col_2": "https://ai.meta.com/research",
+      "col_3": "Conferences & Labs",
+      "col_4": "AI research publications and open projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-8387-9df0-0168ca9983ab",
+      "col_1": "Google AI",
+      "col_2": "https://ai.google/research",
+      "col_3": "Conferences & Labs",
+      "col_4": "Google’s AI research papers and projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08baf25c-f698-8257-8190-81307105520e",
+      "col_1": "Microsoft Research",
+      "col_2": "https://www.microsoft.com/research",
+      "col_3": "Conferences & Labs",
+      "col_4": "Academic and industrial AI research publications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35faf25c-f698-8330-b457-8178b007cb41",
+      "col_1": "Allen Institute for AI",
+      "col_2": "https://allenai.org",
+      "col_3": "Conferences & Labs",
+      "col_4": "AI research institute with papers, datasets, and projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-829d-a28a-81af870f036a",
+      "col_1": "ICML",
+      "col_2": "https://icml.cc",
+      "col_3": "Conferences & Labs",
+      "col_4": "Leading venue for machine learning research papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17faf25c-f698-8310-b454-811319e504ac",
+      "col_1": "ICLR",
+      "col_2": "https://iclr.cc",
+      "col_3": "Conferences & Labs",
+      "col_4": "High-impact deep learning and representation research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "110af25c-f698-821c-8a3d-81a4a0a47ede",
+      "col_1": "NeurIPS",
+      "col_2": "https://nips.cc",
+      "col_3": "Conferences & Labs",
+      "col_4": "Major machine learning research conference proceedings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae1af25c-f698-820a-a029-0125d45fbbd6",
+      "col_1": "ACL",
+      "col_2": "https://www.aclweb.org/anthology/",
+      "col_3": "Conferences & Labs",
+      "col_4": "NLP and computational linguistics conference archive.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f99af25c-f698-83d7-80c7-015bfc1de1ba",
+      "col_1": "Papers with Code",
+      "col_2": "https://paperswithcode.com",
+      "col_3": "Research Discovery",
+      "col_4": "Research papers linked with code implementations and benchmarks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e96af25c-f698-82db-b85d-012ecdbc7a5b",
+      "col_1": "Litmaps",
+      "col_2": "https://www.litmaps.com",
+      "col_3": "Research Discovery",
+      "col_4": "Citation mapping and research tracking tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c24af25c-f698-82a1-adb7-81c3319e779c",
+      "col_1": "arXiv Sanity Preserver",
+      "col_2": "https://www.arxiv-sanity.com",
+      "col_3": "Research Discovery",
+      "col_4": "Curated and searchable interface for trending arXiv papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e95af25c-f698-8308-80a8-81d64b405d21",
+      "col_1": "Research Rabbit",
+      "col_2": "https://www.researchrabbit.ai",
+      "col_3": "Research Discovery",
+      "col_4": "Interactive citation network for tracking research topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42baf25c-f698-8246-943c-01737add75ef",
+      "col_1": "Connected Papers",
+      "col_2": "https://www.connectedpapers.com",
+      "col_3": "Research Discovery",
+      "col_4": "Visual graph tool to explore related research papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c09af25c-f698-835e-9f42-0185f056988c",
+      "col_1": "Semantic Scholar",
+      "col_2": "https://www.semanticscholar.org",
+      "col_3": "Research Discovery",
+      "col_4": "AI-powered search with citation graphs and paper summaries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfbaf25c-f698-83d7-9c76-81810ae96dc3",
+      "col_1": "Google Scholar",
+      "col_2": "https://scholar.google.com",
+      "col_3": "Research Discovery",
+      "col_4": "Broad academic search engine across journals and conferences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15baf25c-f698-82ed-aa51-01528ff83a9c",
+      "col_1": "OpenAlex",
+      "col_2": "https://openalex.org",
+      "col_3": "Research Repositories",
+      "col_4": "Open scholarly database with papers, authors, and citation APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e6af25c-f698-8347-be79-81fe5e35dfe8",
+      "col_1": "CORE",
+      "col_2": "https://core.ac.uk",
+      "col_3": "Research Repositories",
+      "col_4": "Aggregates millions of open-access research papers worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "097af25c-f698-83a1-8a65-8137bff4f250",
+      "col_1": "arXiv",
+      "col_2": "https://arxiv.org",
+      "col_3": "Research Repositories",
+      "col_4": "Open-access preprint archive for AI, ML, NLP, robotics, and more.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

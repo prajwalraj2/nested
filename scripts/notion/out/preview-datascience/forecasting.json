@@ -1,0 +1,138 @@
+{
+  "slug": "forecasting",
+  "notionId": "fe9af25c-f698-83cf-a2da-01977fcc4282",
+  "dbId": "caeaf25c-f698-82f2-afe5-813188f02ca9",
+  "pageId": "9f6c5c75-21ee-44d8-98b0-ab537f956899",
+  "pageTitle": "Forecasting Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "16caf25c-f698-822a-b4da-01b1ff5eacb1",
+      "col_1": "AutoGluon-TimeSeries",
+      "col_2": "https://auto.gluon.ai/stable/tutorials/timeseries/index.html",
+      "col_3": "Automated model selection and forecasting for multiple related time series.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "054af25c-f698-8272-b753-8159f0d45f09",
+      "col_1": "PyCaret Time Series",
+      "col_2": "https://pycaret.gitbook.io/docs/learn-pycaret/official-blog/time-series-module",
+      "col_3": "Low-code workflow for comparing and tuning forecasting models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22daf25c-f698-8243-80c8-0150ca359d86",
+      "col_1": "Darts",
+      "col_2": "https://github.com/unit8co/darts",
+      "col_3": "Compares statistical, machine-learning, and neural forecasting models through a common interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dcaf25c-f698-83a5-ad00-81490315aae6",
+      "col_1": "Prophet",
+      "col_2": "https://github.com/facebook/prophet",
+      "col_3": "Forecasting with interpretable trend, seasonality, and holiday effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d8af25c-f698-82df-ba3a-014cfbdf98fa",
+      "col_1": "Greykite",
+      "col_2": "https://github.com/linkedin/greykite",
+      "col_3": "Forecasting framework with interpretable models, automated tuning, and diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acaaf25c-f698-82e7-98fe-018f7c8d8281",
+      "col_1": "Nixtla StatsForecast",
+      "col_2": "https://github.com/Nixtla/statsforecast",
+      "col_3": "High-performance statistical forecasting for large collections of time series.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6beaf25c-f698-838e-837a-8114f78eabdd",
+      "col_1": "Nixtla NeuralForecast",
+      "col_2": "https://github.com/Nixtla/neuralforecast",
+      "col_3": "Deep-learning forecasting models with training and evaluation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61aaf25c-f698-83f0-ac1f-8116c8308db6",
+      "col_1": "GluonTS",
+      "col_2": "https://ts.gluon.ai/",
+      "col_3": "Probabilistic time-series modeling and deep-learning forecasting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbfaf25c-f698-830b-a771-81c72f97a70c",
+      "col_1": "sktime",
+      "col_2": "https://www.sktime.net/",
+      "col_3": "Consistent interfaces for forecasting estimators, pipelines, and model selection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a77af25c-f698-828d-a17e-01c2d4df9784",
+      "col_1": "Nixtla MLForecast",
+      "col_2": "https://github.com/Nixtla/mlforecast",
+      "col_3": "Scalable forecasting with machine-learning models and engineered time features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

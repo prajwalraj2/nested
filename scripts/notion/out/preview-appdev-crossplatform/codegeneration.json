@@ -1,0 +1,194 @@
+{
+  "slug": "codegeneration",
+  "notionId": "62faf25c-f698-839f-bf84-8110a5c417cc",
+  "dbId": "55caf25c-f698-8223-bbe5-818cb3b37469",
+  "pageId": "10283975-b0a5-4581-a2a9-19fe18cf8e2f",
+  "pageTitle": "Code Generation & Build-Time Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f3baf25c-f698-82f5-a252-01659b1ac243",
+      "col_1": "Mock Service Worker (MSW)",
+      "col_2": "https://mswjs.io/",
+      "col_3": "Generates no application code, but intercepts network requests for API mocking during development and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61daf25c-f698-82e9-8762-819ad3ffcdfb",
+      "col_1": "Mocktail",
+      "col_2": "https://pub.dev/packages/mocktail",
+      "col_3": "Provides runtime mocking for Dart tests, helping avoid some manual test-double boilerplate.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "225af25c-f698-83db-9aa2-017d67dd983d",
+      "col_1": "Yeoman Generators",
+      "col_2": "https://yeoman.io/authoring/",
+      "col_3": "Provides a framework for creating reusable generators that scaffold source files and project structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ccaf25c-f698-83f8-a7c6-816dcc15598d",
+      "col_1": "Nx Generators",
+      "col_2": "https://nx.dev/features/generate-code",
+      "col_3": "Generates applications, libraries, components, and configuration files within supported monorepo workspaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32aaf25c-f698-820a-9db6-81c0f81ac51c",
+      "col_1": "BuildRunner for Dart",
+      "col_2": "https://dart.dev/tools/build_runner",
+      "col_3": "Documentation for Dart's build system, including generated source files and build-time transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "410af25c-f698-829c-8590-81e59e3c27ec",
+      "col_1": "Gradle Kotlin DSL",
+      "col_2": "https://docs.gradle.org/current/userguide/kotlin_dsl.html",
+      "col_3": "Lets developers configure Gradle builds using Kotlin scripts with IDE assistance and type-aware editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e57af25c-f698-83bb-b138-8134051511b4",
+      "col_1": "KAPT",
+      "col_2": "https://kotlinlang.org/docs/kapt.html",
+      "col_3": "Runs Java annotation processors on Kotlin code to generate supporting code for JVM and Android projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "810af25c-f698-82ab-a0b6-010311329a21",
+      "col_1": "Kotlin Symbol Processing (KSP)",
+      "col_2": "https://kotlinlang.org/docs/ksp-overview.html",
+      "col_3": "Enables Kotlin compiler plugins and libraries to generate code by processing Kotlin symbols at build time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31faf25c-f698-8200-bb64-01029b35fa48",
+      "col_1": "Pigeon",
+      "col_2": "https://pub.dev/packages/pigeon",
+      "col_3": "Generates type-safe Dart and native platform messaging code for Flutter platform integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45caf25c-f698-82f2-ae48-01b9587684e2",
+      "col_1": "gRPC",
+      "col_2": "https://grpc.io/",
+      "col_3": "Generates client and server interfaces from service definitions for cross-language remote procedure calls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09caf25c-f698-823c-932f-01975842bc84",
+      "col_1": "Protobuf",
+      "col_2": "https://protobuf.dev/",
+      "col_3": "Generates language-specific classes and serialization code from Protocol Buffers schema definitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8caf25c-f698-8302-98c9-01ba805966f0",
+      "col_1": "OpenAPI Generator",
+      "col_2": "https://openapi-generator.tech/",
+      "col_3": "Generates API clients, server stubs, and documentation from OpenAPI definitions across numerous languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d27af25c-f698-8304-91b9-011097770998",
+      "col_1": "Orval",
+      "col_2": "https://orval.dev/",
+      "col_3": "Generates TypeScript API clients and related types from OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1eaf25c-f698-8346-88aa-01e3d3ce47c5",
+      "col_1": "GraphQL Code Generator",
+      "col_2": "https://the-guild.dev/graphql/codegen",
+      "col_3": "Generates typed queries, operations, and client integration code from GraphQL schemas and documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c6af25c-f698-8295-8451-01041d6a7af8",
+      "col_1": "React Native Codegen",
+      "col_2": "https://reactnative.dev/docs/the-new-architecture/what-is-codegen",
+      "col_3": "Generates native interface code from typed specifications for Turbo Native Modules and Fabric components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb4af25c-f698-83df-80f7-0195d27bc21b",
+      "col_1": "json_serializable",
+      "col_2": "https://pub.dev/packages/json_serializable",
+      "col_3": "Generates Dart serialization and deserialization code for JSON-based APIs and data models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01baf25c-f698-83aa-8158-81f8924d2300",
+      "col_1": "Freezed",
+      "col_2": "https://pub.dev/packages/freezed",
+      "col_3": "Generates immutable Dart data classes, unions, and supporting methods commonly used in Flutter applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c11af25c-f698-8316-9d6b-013c5b00de97",
+      "col_1": "Flutter Build Runner",
+      "col_2": "https://pub.dev/packages/build_runner",
+      "col_3": "Runs Dart code generators to create files such as serialization code, dependency injection registrations, and generated adapters.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

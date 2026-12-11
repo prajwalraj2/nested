@@ -1,0 +1,138 @@
+{
+  "slug": "ensemble",
+  "notionId": "978af25c-f698-83b3-9425-0142f4980677",
+  "dbId": "e8eaf25c-f698-828f-ad65-01d1d0259ff8",
+  "pageId": "fd61a1b0-d679-4cbb-8f79-c6fce58ea5f9",
+  "pageTitle": "Ensemble Learning & Gradient Boosting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "714af25c-f698-8360-91b6-811932238044",
+      "col_1": "CatBoost",
+      "col_2": "https://catboost.ai/",
+      "col_3": "Gradient-boosting library with strong support for categorical features and practical tabular prediction tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dffaf25c-f698-821e-8b1c-01b37c7203da",
+      "col_1": "caret",
+      "col_2": "https://topepo.github.io/caret/",
+      "col_3": "R framework for training and comparing models, including many tree-based ensemble algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37eaf25c-f698-83e6-b2cd-0139afcf7158",
+      "col_1": "Weka",
+      "col_2": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "col_3": "Java toolkit providing ensemble methods such as bagging, boosting, random forests, and voting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae2af25c-f698-8256-951f-019d58a4ec7a",
+      "col_1": "Spark MLlib",
+      "col_2": "https://spark.apache.org/mllib/",
+      "col_3": "Distributed machine-learning library with tree ensembles, including random forests and gradient-boosted trees.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "086af25c-f698-8267-b754-81f0a7082a39",
+      "col_1": "tidymodels",
+      "col_2": "https://www.tidymodels.org/",
+      "col_3": "R modeling ecosystem for fitting, tuning, resampling, and comparing ensemble models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c37af25c-f698-821e-b3b8-814ff6011342",
+      "col_1": "scikit-learn Ensemble Methods",
+      "col_2": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "col_3": "Core Python collection for random forests, Extra Trees, bagging, AdaBoost, gradient boosting, voting, and stacking. scikit-learn 1.9.1 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e38af25c-f698-82d2-a216-012b9cd68cd8",
+      "col_1": "mlr3",
+      "col_2": "https://mlr3.mlr-org.com/",
+      "col_3": "R machine-learning framework that supports ensemble workflows and benchmarking through its extensible ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ecaf25c-f698-82ff-aa9b-81ecaba799f2",
+      "col_1": "H2O-3",
+      "col_2": "https://github.com/h2oai/h2o-3",
+      "col_3": "Distributed ML platform featuring gradient boosting, random forests, and stacked ensembles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1baf25c-f698-826a-8fac-81301b191507",
+      "col_1": "XGBoost",
+      "col_2": "https://xgboost.org/",
+      "col_3": "Popular optimized gradient-boosted tree library for classification, regression, ranking, and scalable training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-82d7-a44f-81a5738202ce",
+      "col_1": "LightGBM",
+      "col_2": "https://lightgbm.readthedocs.io/",
+      "col_3": "Efficient gradient-boosting framework designed for speed and memory efficiency on large datasets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

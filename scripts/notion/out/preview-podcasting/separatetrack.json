@@ -1,0 +1,145 @@
+{
+  "slug": "separatetrack",
+  "notionId": "179af25c-f698-82ca-b283-81455cf84be8",
+  "dbId": "f08af25c-f698-8266-acfa-81d510b2b0ad",
+  "pageId": "36adfa23-3a6a-431a-8e75-5094aefe5959",
+  "pageTitle": "Separate-track recording for guests",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ff2af25c-f698-8331-9925-01d409dc397c",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Can record multiple audio sources to separate tracks when the recording configuration is set up appropriately.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "503af25c-f698-8287-92b5-814e0b29ed7b",
+      "col_1": "Zoom",
+      "col_2": "https://www.zoom.com/en/products/webinars/use-cases/podcasting/",
+      "col_3": "Supports multitrack audio recording and selected separate-video workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aacaf25c-f698-822f-b327-012c35501b3f",
+      "col_1": "ProdHQ",
+      "col_2": "https://www.myprodhq.com/podcast-recording",
+      "col_3": "Remote guest recording with individual tracks designed for production handoff.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f02af25c-f698-8202-933a-81c488558ee7",
+      "col_1": "Async",
+      "col_2": "https://async.com/",
+      "col_3": "Individual audio and video tracks for remote interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dfaf25c-f698-8207-aa9c-01f10152b2ae",
+      "col_1": "Rechalo",
+      "col_2": "https://rechalo.com/",
+      "col_3": "Separate participant tracks with downloadable recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e60af25c-f698-8298-b88d-017d16dc1790",
+      "col_1": "Waveroom",
+      "col_2": "https://www.waveroom.com/",
+      "col_3": "Records individual audio and video tracks for each participant.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e1af25c-f698-8261-80d1-81bb7b1ad118",
+      "col_1": "Boomcaster",
+      "col_2": "https://boomcaster.com/",
+      "col_3": "Separate-track capture for remote podcast and video production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59daf25c-f698-825f-8f66-81696333862a",
+      "col_1": "Cleanfeed Pro",
+      "col_2": "https://cleanfeed.net/",
+      "col_3": "Multitrack recording for audio-focused remote production on supported plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f39af25c-f698-823a-b181-81b062dcaa08",
+      "col_1": "SquadCast by Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Remote recording with separate tracks for editing in Descript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "288af25c-f698-82a3-b585-819bc8d30e8d",
+      "col_1": "Zencastr",
+      "col_2": "https://zencastr.com/",
+      "col_3": "Provides separate participant recordings for supported workflows and plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76faf25c-f698-82d8-9326-012b1babed89",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/",
+      "col_3": "Captures individual participant tracks for flexible audio and video editing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

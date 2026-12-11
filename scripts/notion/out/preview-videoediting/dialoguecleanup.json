@@ -1,0 +1,138 @@
+{
+  "slug": "dialoguecleanup",
+  "notionId": "004af25c-f698-83da-bbc4-0145d17237cc",
+  "dbId": "0d7af25c-f698-8319-95ef-81731f8d6c4a",
+  "pageId": "63f865bc-880f-4253-ad73-3046b9023dd7",
+  "pageTitle": "Dialogue Cleanup Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "256af25c-f698-8351-8459-81c73ff464a7",
+      "col_1": "iZotope RX Dialogue Isolate",
+      "col_2": "https://www.izotope.com/en/products/rx/features",
+      "col_3": "Separates dialogue from unwanted background sound using dedicated processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c60af25c-f698-8291-bd82-01b066af3230",
+      "col_1": "Descript Studio Sound",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Speech enhancement integrated into a transcript-oriented editing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03caf25c-f698-823c-a5c8-014fc452580d",
+      "col_1": "Auphonic",
+      "col_2": "https://auphonic.com/",
+      "col_3": "Automated processing for spoken-word recordings, including leveling and noise reduction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "170af25c-f698-8267-8179-018af0830b9d",
+      "col_1": "Accentize dxRevive",
+      "col_2": "https://www.accentize.com/",
+      "col_3": "Speech-restoration plugins designed to improve difficult dialogue recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e9af25c-f698-83a1-bb4c-81eb1c1735ab",
+      "col_1": "Adobe Premiere Pro — Essential Sound",
+      "col_2": "https://helpx.adobe.com/premiere/desktop/add-audio-effects/adjust-volume-and-levels/repair-dialogue.html",
+      "col_3": "Built-in controls for reducing noise, hum, rumble, sibilance, and reverb.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "385af25c-f698-82fb-85f4-013d0e5acf81",
+      "col_1": "Acon Digital Extract:Dialogue",
+      "col_2": "https://acondigital.com/",
+      "col_3": "Dialogue-isolation tool for reducing background noise and, in newer versions, reverb.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d5af25c-f698-8293-8a4d-01719c8efa9d",
+      "col_1": "Waves Clarity Vx",
+      "col_2": "https://www.waves.com/plugins/clarity-vx",
+      "col_3": "AI-assisted background-noise removal focused on voice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "179af25c-f698-82b3-a09d-81d5d4d539d4",
+      "col_1": "DaVinci Resolve Fairlight",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve/fairlight",
+      "col_3": "Dialogue editing, mixing, and cleanup within the video post-production project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84faf25c-f698-830e-ba34-01a95e688d56",
+      "col_1": "Supertone Clear",
+      "col_2": "https://www.supertone.ai/clear",
+      "col_3": "Dialogue processing with controls for voice, ambience, and reverb.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82aaf25c-f698-8229-9bb2-014a0710d355",
+      "col_1": "Adobe Podcast Enhance Speech",
+      "col_2": "https://podcast.adobe.com/en/enhancespeech",
+      "col_3": "Web-based enhancement for noisy or less-than-ideal speech recordings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

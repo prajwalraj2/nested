@@ -1,0 +1,103 @@
+{
+  "slug": "historicaldata",
+  "notionId": "1ceaf25c-f698-82d4-9637-81790c3d71d8",
+  "dbId": "370af25c-f698-8284-81a0-8199fdf3bc43",
+  "pageId": "e02eac83-91d8-4e79-bec0-3e6b12d1061d",
+  "pageTitle": "Historical Blockchain Data Providers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7f3af25c-f698-83e9-a9b9-0114503285ef",
+      "col_1": "Google Cloud Blockchain Analytics",
+      "col_2": "https://docs.cloud.google.com/blockchain-analytics/docs",
+      "col_3": "Provides indexed historical blocks, transactions, logs, and call traces for supported EVM-compatible networks through BigQuery SQL. Useful for large-scale historical research and joining blockchain data with other datasets. The service is marked Preview, so check current network coverage and production terms. Google Cloud Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58caf25c-f698-8398-845f-01ee9dfc65b0",
+      "col_1": "Bitquery",
+      "col_2": "https://docs.bitquery.io/docs/blockchain/introduction/",
+      "col_3": "Offers indexed historical and real-time blockchain data through GraphQL and other interfaces. Useful for querying transactions, token transfers, DEX trades, and cross-chain activity. Bitquery Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23eaf25c-f698-835c-a24e-0138142e0320",
+      "col_1": "Alchemy Historical Data & Archive APIs",
+      "col_2": "https://www.alchemy.com/docs/data",
+      "col_3": "Provides indexed blockchain data, including historical address transactions, token transfers, wallet balances, and NFT information. Useful for wallet history, analytics, and applications that need historical on-chain activity. Historical state access depends on the API method and network. Alchemy Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "636af25c-f698-831a-bde6-814001f63544",
+      "col_1": "GoldRush (Covalent)",
+      "col_2": "https://goldrush.dev/",
+      "col_3": "Provides structured multichain data APIs for wallet balances, historical transactions, token transfers, NFTs, and token pricing. Useful for building portfolio trackers and blockchain applications without independently indexing every chain. GoldRush API Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c01af25c-f698-82ef-9d54-016168407445",
+      "col_1": "QuickNode Archive Data",
+      "col_2": "https://www.quicknode.com/docs",
+      "col_3": "Provides blockchain RPC infrastructure, including archive access on supported networks, for querying historical data without operating your own archive node. Verify archive availability and historical coverage for the specific chain and method.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

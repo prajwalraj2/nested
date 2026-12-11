@@ -1,0 +1,164 @@
+{
+  "slug": "events",
+  "notionId": "9acaf25c-f698-8240-bdd8-8194829c4123",
+  "dbId": "9bfaf25c-f698-829d-be91-81386036dfab",
+  "pageId": "3bf6fd52-7416-4bdf-b217-0194981418c9",
+  "pageTitle": "Events | Meetups | Conferences | Summit",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Focus area",
+      "notionName": "Focus area",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 27 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "facaf25c-f698-8204-bd16-8140009d946b",
+      "col_1": "AI WEEK Milan 2026",
+      "col_2": "https://www.aiweek.it/",
+      "col_3": "Business AI, ethics",
+      "col_4": "Milan’s flagship event exploring AI in business, ethics, automation, and regulation. (deeptechnews.eu)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe8af25c-f698-83da-b229-8173f6e4c0bf",
+      "col_1": "World Summit AI",
+      "col_2": "https://worldsummit.ai/",
+      "col_3": "Global AI trends and ethics",
+      "col_4": "A major global event with a focus on AI's societal impact.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16baf25c-f698-829d-8690-01aeeb8ac24e",
+      "col_1": "AI Next Conference",
+      "col_2": "https://ainextconference.com/",
+      "col_3": "GenAI, governance",
+      "col_4": "Major global platform focused on generative AI, ethics, governance, and international AI deployment. (ainextconference.com)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d8af25c-f698-83ce-b265-01c9541bdf40",
+      "col_1": "ODSC (Open Data Science Conference)",
+      "col_2": "https://odsc.com/",
+      "col_3": "Data science, ML, AI tools",
+      "col_4": "A broad conference with many hands-on training sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e37af25c-f698-82bf-a707-8164635ff765",
+      "col_1": "AI Engineer Summit",
+      "col_2": "https://www.ai.engineer/code",
+      "col_3": "AI Engineering, tools, best practices",
+      "col_4": "The key event for the AI engineering community. Highly practical.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "061af25c-f698-83c1-953c-810d94a314c4",
+      "col_1": "MLcon 2026",
+      "col_2": "https://mlconference.ai/",
+      "col_3": "ML engineering, infrastructure",
+      "col_4": "Europe’s engineering‑driven AI/ML conference covering MLOps, data infrastructure and practical ML. (deeptechnews.eu)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "096af25c-f698-8368-8770-817b0aebf25c",
+      "col_1": "Data + AI Summit (Databricks)",
+      "col_2": "https://www.databricks.com/dataaisummit",
+      "col_3": "Data engineering, ML, MLOps",
+      "col_4": "The key event for the Spark and data lakehouse ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee8af25c-f698-8222-96d9-0110f15646a9",
+      "col_1": "NeurIPS",
+      "col_2": "https://neurips.cc/",
+      "col_3": "Academic research, ML, neuroscience",
+      "col_4": "The premier academic conference for ML/AI research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11daf25c-f698-8374-8312-0189c68367a4",
+      "col_1": "ICML",
+      "col_2": "https://icml.cc/",
+      "col_3": "Machine Learning research",
+      "col_4": "Another top-tier academic conference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dbaf25c-f698-82df-9abb-81169a88bd2b",
+      "col_1": "ICLR",
+      "col_2": "https://iclr.cc/",
+      "col_3": "Deep Learning research",
+      "col_4": "Focuses on representation learning and deep learning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

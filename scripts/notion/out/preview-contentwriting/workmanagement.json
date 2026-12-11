@@ -1,0 +1,156 @@
+{
+  "slug": "workmanagement",
+  "notionId": "420af25c-f698-806d-899c-e04db188545d",
+  "dbId": "c5daf25c-f698-8319-99e9-01e103cc4dec",
+  "pageId": "c880508a-c905-4f2f-9ba2-f41fe12fdc04",
+  "pageTitle": "All-in-One Work Management Tool ( Second Brain )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing Models",
+      "notionName": "Pricing Models",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "122af25c-f698-8251-a3c2-8155c812fdc1",
+      "col_1": "AFFiNE",
+      "col_2": "https://affine.pro/",
+      "col_3": "Free Plan Available",
+      "col_4": "Open-source workspace combining documents, whiteboards, and knowledge management for organizing ideas, notes, and projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-82b6-aef2-81f352c22257",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Flexible all-in-one workspace for notes, documents, databases, project management, wikis, and personal knowledge management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8daf25c-f698-830d-a3b8-0132dfb1b973",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "All-in-one work management platform combining tasks, projects, docs, goals, whiteboards, and team collaboration in one workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f8af25c-f698-8223-83b9-81d13d9f21b7",
+      "col_1": "Obsidian",
+      "col_2": "https://obsidian.md/",
+      "col_3": "Free Plan Available",
+      "col_4": "Local-first knowledge-management and note-taking app for building a connected personal knowledge base using linked notes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17aaf25c-f698-820b-ab60-01780b5996be",
+      "col_1": "Superhuman",
+      "col_2": "https://superhuman.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Productivity workspace focused on fast email, calendar, and communication workflows for managing work more efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e9af25c-f698-8370-b492-81b34c75ae87",
+      "col_1": "Upbase",
+      "col_2": "https://upbase.io/",
+      "col_3": "Free Plan Available",
+      "col_4": "All-in-one work management platform combining tasks, projects, notes, chat, calendar, and team collaboration in a single workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30aaf25c-f698-83b4-b2cc-8106f0dca139",
+      "col_1": "Slite",
+      "col_2": "https://slite.com/",
+      "col_3": "Only Paid Plans ",
+      "col_4": "Collaborative knowledge base and documentation workspace for creating, organizing, and sharing company knowledge and team information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f9af25c-f698-8295-a734-01ff0ca7858e",
+      "col_1": "Microsoft Loop",
+      "col_2": "https://loop.cloud.microsoft/learn",
+      "col_3": "Free Plan Available",
+      "col_4": "Collaborative workspace for creating flexible pages, components, and workspaces that help teams organize information and projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03aaf25c-f698-82a8-bcf9-01a076fc8bfc",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Visual work management tool using boards, lists, and cards to organize projects, tasks, workflows, and team collaboration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

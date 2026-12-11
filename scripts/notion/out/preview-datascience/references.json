@@ -1,0 +1,110 @@
+{
+  "slug": "references",
+  "notionId": "a96af25c-f698-837b-89bf-8151c1b98ff1",
+  "dbId": "feeaf25c-f698-8292-8b96-0164d0d5c8e9",
+  "pageId": "388f6e6d-2ef3-4d5f-8401-f8e5b3b302b3",
+  "pageTitle": "Learning References | Docs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3d0af25c-f698-8223-8c87-81fdd10845aa",
+      "col_1": "Pandas Tutorial",
+      "col_2": "https://www.w3schools.com/python/pandas/default.asp",
+      "col_3": "A guide to Pandas, a powerful data manipulation library for Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e9af25c-f698-830a-a07e-011b02ba6d23",
+      "col_1": "NumPy Tutorial",
+      "col_2": "https://www.w3schools.com/python/numpy/default.asp",
+      "col_3": "A tutorial focusing on NumPy, a library for numerical computing in Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "730af25c-f698-8272-95ef-0158189afad5",
+      "col_1": "Data Science Tutorial",
+      "col_2": "https://www.w3schools.com/datascience/default.asp",
+      "col_3": "A beginner-friendly tutorial for understanding the fundamentals of Data Science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "296af25c-f698-823f-8518-81eb9e54ee78",
+      "col_1": "SciPy Tutorial",
+      "col_2": "https://www.w3schools.com/python/scipy/index.php",
+      "col_3": "A tutorial introducing SciPy, a library used for scientific and technical computing in Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-83e7-8325-01a6949d8fa3",
+      "col_1": "Matplotlib Tutorial",
+      "col_2": "https://www.w3schools.com/python/matplotlib_intro.asp",
+      "col_3": "A beginner's guide to Matplotlib, a plotting library in Python for creating static, interactive, and animated visualizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc3af25c-f698-8380-9c71-0173fa8e89f5",
+      "col_1": "Machine Learning",
+      "col_2": "https://www.w3schools.com/python/python_ml_getting_started.asp",
+      "col_3": "A tutorial to help beginners get started with Machine Learning using Python.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

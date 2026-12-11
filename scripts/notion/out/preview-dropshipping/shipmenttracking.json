@@ -1,0 +1,159 @@
+{
+  "slug": "shipmenttracking",
+  "notionId": "f12af25c-f698-8345-b15c-016e03cdaa4b",
+  "dbId": "ebbaf25c-f698-82fd-99be-81eddb22bbf9",
+  "pageId": "f4e103d3-925a-42c2-94b5-75dcd5c3019b",
+  "pageTitle": "Shipment Tracking & Delivery Notifications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "43eaf25c-f698-827e-a3df-01508147bf8d",
+      "col_1": "ClickPost",
+      "col_2": "https://www.clickpost.ai/",
+      "col_3": "Shipment visibility and logistics communication tools for brands coordinating multiple carriers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "335af25c-f698-829c-a820-01f5a089f523",
+      "col_1": "Shipway",
+      "col_2": "https://www.shipway.com/",
+      "col_3": "Ecommerce post-purchase and shipping platform to evaluate for tracking pages and shipment notifications.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "29eaf25c-f698-8291-b25b-81458744fe4f",
+      "col_1": "Shiprocket Tracking",
+      "col_2": "https://www.shiprocket.in/",
+      "col_3": "Shipment tracking and branded tracking-page features within its shipping platform.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3f4af25c-f698-82da-aab3-01c1e197c72f",
+      "col_1": "Shopify Order Tracking & Shop App",
+      "col_2": "https://help.shopify.com/en/manual/fulfillment/setup/order-status-page/order-tracking",
+      "col_3": "Built-in tracking for Shopify stores through order-status pages, shipping emails, and the Shop app. A useful starting point before purchasing a separate tracking app. Order tracking at Shopify+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2e3af25c-f698-82cd-a2d6-01c43d988505",
+      "col_1": "ShipStation",
+      "col_2": "https://www.shipstation.com/",
+      "col_3": "Shipping and fulfillment platform that helps sellers manage shipments and communicate tracking information across connected sales channels.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7f9af25c-f698-8264-bf96-81c73dffb472",
+      "col_1": "Shippo",
+      "col_2": "https://goshippo.com/",
+      "col_3": "Shipping platform that supports shipment tracking and customer updates alongside label purchasing and shipping workflows.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "480af25c-f698-8321-9df6-0195350e8b6f",
+      "col_1": "Track by Loop (formerly Wonderment)",
+      "col_2": "https://www.loopreturns.com/",
+      "col_3": "Post-purchase tracking and delivery experience tools for ecommerce brands, including tracking-page customization and shipment reporting. help.wonderment.com",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d97af25c-f698-828f-9da5-8126f84286c5",
+      "col_1": "Tracktor",
+      "col_2": "https://apps.shopify.com/tracktor-2",
+      "col_3": "Shopify order-tracking app offering branded tracking pages, custom order statuses, tracking analytics, and email/SMS shipment notifications. Shopify App Store",
+      "targetCountries": "US"
+    },
+    {
+      "id": "69baf25c-f698-839c-84b2-01ebcad2440a",
+      "col_1": "India Post Track & Trace",
+      "col_2": "https://www.indiapost.gov.in/",
+      "col_3": "Official tracking service for eligible India Post consignments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "86faf25c-f698-8323-8cf0-81f650c64240",
+      "col_1": "ParcelPanel",
+      "col_2": "https://www.parcelpanel.com/",
+      "col_3": "Ecommerce order-tracking platform with branded tracking pages, automated shipment notifications, analytics, and features designed for dropshipping stores. ParcelPanel",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e87af25c-f698-8257-880f-015f3da8666f",
+      "col_1": "ParcelPanel",
+      "col_2": "https://www.parcelpanel.com/",
+      "col_3": "Ecommerce shipment tracking and branded tracking pages, particularly relevant to Shopify merchants. Check the current app and carrier compatibility.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "51eaf25c-f698-8309-8bc7-0170cf1170f9",
+      "col_1": "AfterShip Tracking",
+      "col_2": "https://www.aftership.com/tracking",
+      "col_3": "Tracks shipments across a large network of carriers and supports branded tracking pages, automated email/SMS updates, delivery estimates, and shipment analytics. AfterShip",
+      "targetCountries": "US"
+    },
+    {
+      "id": "553af25c-f698-8309-8050-01f23e6d925e",
+      "col_1": "AfterShip Tracking",
+      "col_2": "https://www.aftership.com/track",
+      "col_3": "Shipment tracking platform with tracking-page and notification capabilities; verify carrier coverage and plan limits.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "ordermanagement",
+  "notionId": "e38af25c-f698-8385-8db2-8167621a6e31",
+  "dbId": "f06af25c-f698-8215-b045-810253e857e4",
+  "pageId": "19a228e2-55f8-4e2b-aa97-0b893f3c560c",
+  "pageTitle": "Order Management & Order Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "503af25c-f698-82b9-a2be-8100b31d664b",
+      "col_1": "BigCommerce Order Management",
+      "col_2": "https://www.bigcommerce.com/",
+      "col_3": "Ecommerce platform with order management and integrations for merchants coordinating orders across supported storefronts and sales channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a53af25c-f698-82a8-b0ce-8194cf5875fd",
+      "col_1": "Ordoro",
+      "col_2": "https://www.ordoro.com/",
+      "col_3": "Ecommerce order management with dropshipping-specific workflows, supplier routing, order splitting, inventory synchronization, and supplier tracking updates. Particularly relevant for stores using multiple suppliers. Ordoro+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3baf25c-f698-8248-924f-012edf36e0ed",
+      "col_1": "Brightpearl",
+      "col_2": "https://www.brightpearl.com/",
+      "col_3": "Retail operations platform combining order management with inventory, purchasing, warehouse operations, and accounting workflows. More appropriate for established retailers. info.brightpearl.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78faf25c-f698-8356-bbd0-8181b0afecb3",
+      "col_1": "Cin7",
+      "col_2": "https://www.cin7.com/",
+      "col_3": "Order and inventory management for growing ecommerce businesses selling across multiple channels, with purchasing and fulfillment workflows. Cin7+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6daf25c-f698-826a-be87-8173054f107d",
+      "col_1": "WooCommerce Order Management",
+      "col_2": "https://woocommerce.com/document/managing-orders/",
+      "col_3": "Native order-management capabilities for WooCommerce stores, with extensions available for additional fulfillment and automation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb4af25c-f698-8341-94c8-81dc51347f26",
+      "col_1": "Linnworks",
+      "col_2": "https://www.linnworks.com/",
+      "col_3": "Multichannel order management that centralizes sales orders and automates routing across supported ecommerce platforms, marketplaces, warehouses, and fulfillment partners. Linnworks+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b03af25c-f698-82a2-abe1-018bd678947d",
+      "col_1": "ShipStation",
+      "col_2": "https://www.shipstation.com/",
+      "col_3": "Centralizes orders from connected stores and marketplaces, supports fulfillment workflows and shipping integrations, and helps automate order processing. Best suited to merchants who also manage their own shipments. ShipStation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20baf25c-f698-83cc-840b-01b69526f1af",
+      "col_1": "Extensiv Order Manager",
+      "col_2": "https://www.extensiv.com/extensiv-order-manager",
+      "col_3": "Order management for ecommerce brands and fulfillment operations that need centralized visibility across multiple sales channels and fulfillment partners. Extensiv",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2aaf25c-f698-82a1-9160-011a311965d3",
+      "col_1": "Shopify Order Management",
+      "col_2": "https://help.shopify.com/en/manual/fulfillment/managing-orders",
+      "col_3": "Built-in order dashboard for reviewing, filtering, editing, canceling, and fulfilling customer orders. A practical starting point for Shopify dropshippers. Managing orders+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "environments",
+  "notionId": "420af25c-f698-802a-b812-f7a3f348add9",
+  "dbId": "2c3af25c-f698-82ce-868b-81c9d81df5c8",
+  "pageId": "bfcc5989-f5c6-4484-8a9a-060dd4a7b1ba",
+  "pageTitle": "Environment & Level Creation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "850af25c-f698-8274-acfd-01d067987253",
+      "col_1": "Unreal Engine Landscape",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-outdoor-terrain-in-unreal-engine",
+      "col_3": "Built-in terrain creation and editing system for sculpting landscapes, painting terrain materials, and building outdoor environments for real-time XR.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e0af25c-f698-83f0-8dea-811f34ffe7ec",
+      "col_1": "World Creator",
+      "col_2": "https://www.world-creator.com/",
+      "col_3": "Real-time terrain-generation software for creating landscapes, erosion effects, and detailed terrain assets for games and immersive environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "402af25c-f698-837e-9a12-814b262cf8a0",
+      "col_1": "Gaea",
+      "col_2": "https://quadspinner.com/",
+      "col_3": "Node-based terrain design tool for generating realistic mountains, valleys, erosion patterns, and other natural landscapes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bcaf25c-f698-83fc-aad9-01dd519f2a28",
+      "col_1": "Houdini",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Supports procedural environment creation, terrain generation, scattering, and reusable environment-building pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e88af25c-f698-8228-ae6f-01dfe78e2d1c",
+      "col_1": "Lumion",
+      "col_2": "https://lumion.com/",
+      "col_3": "Architectural visualization software for assembling detailed surroundings, vegetation, lighting, and context around building models. More suited to visualization than interactive XR runtime authoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14caf25c-f698-820a-846a-01340ed5c4cf",
+      "col_1": "World Partition (Unreal Engine)",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/world-partition-in-unreal-engine",
+      "col_3": "Unreal Engine system for organizing and streaming large worlds in manageable sections, helping developers build expansive environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf5af25c-f698-8204-9b32-013c49cfbe31",
+      "col_1": "World Machine",
+      "col_2": "https://www.world-machine.com/",
+      "col_3": "Terrain-generation software for building large natural landscapes and exporting terrain data for real-time engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f1af25c-f698-835f-98dd-815ff0c97c6b",
+      "col_1": "Unity Terrain Tools",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.terrain-tools@latest",
+      "col_3": "Provides terrain sculpting, surface modification, and terrain-authoring workflows for Unity environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f5af25c-f698-82db-a1c3-019e14d74bbf",
+      "col_1": "Twinmotion",
+      "col_2": "https://www.twinmotion.com/",
+      "col_3": "Real-time architectural visualization tool for quickly assembling buildings, landscapes, vegetation, lighting, and presentation-ready scenes. Useful for architectural walkthroughs and design reviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "345af25c-f698-83b9-bde3-81deb44eb78a",
+      "col_1": "SpeedTree",
+      "col_2": "https://www.speedtree.com/",
+      "col_3": "Specialized tool for creating realistic trees and vegetation, with asset workflows for real-time environments and supported game engines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

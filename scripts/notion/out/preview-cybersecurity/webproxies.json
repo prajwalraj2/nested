@@ -1,0 +1,103 @@
+{
+  "slug": "webproxies",
+  "notionId": "ddcaf25c-f698-82d7-924c-8106f2e2bf18",
+  "dbId": "e7baf25c-f698-834d-be54-8141043df846",
+  "pageId": "516ac433-ed3a-4d1c-93e1-caf9e2604f95",
+  "pageTitle": "Web Proxies & Request Interception",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "80baf25c-f698-836b-8192-8138dcbacb95",
+      "col_1": "mitmproxy",
+      "col_2": "https://mitmproxy.org/",
+      "col_3": "Open-source interactive proxy for inspecting, modifying, recording, and replaying HTTP/S and WebSocket traffic, with scripting support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c11af25c-f698-8302-8cc2-01b2067d1b8b",
+      "col_1": "Burp Suite Community Edition",
+      "col_2": "https://portswigger.net/burp/communitydownload",
+      "col_3": "Popular web security proxy for intercepting and modifying HTTP/S requests, reviewing responses, and manually testing application behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c8af25c-f698-8361-9dc6-818047ce50c7",
+      "col_1": "HTTP Toolkit",
+      "col_2": "https://httptoolkit.com/",
+      "col_3": "Developer-friendly tool for capturing and editing HTTP/S traffic from browsers, applications, scripts, and backend processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a5af25c-f698-8309-8840-01ce459c240c",
+      "col_1": "OWASP ZAP",
+      "col_2": "https://www.zaproxy.org/",
+      "col_3": "Free, open-source proxy with request interception, breakpoints, history, and tools for manual web application testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-83c9-a6f7-010595b73932",
+      "col_1": "Fiddler Everywhere",
+      "col_2": "https://www.telerik.com/fiddler/fiddler-everywhere",
+      "col_3": "Cross-platform web debugging proxy for inspecting requests and responses, troubleshooting APIs, and analyzing application traffic.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

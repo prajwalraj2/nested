@@ -1,0 +1,117 @@
+{
+  "slug": "blockchainsdks",
+  "notionId": "c37af25c-f698-82b9-bb9d-013c41430ae0",
+  "dbId": "670af25c-f698-820e-8614-0132f2d6887e",
+  "pageId": "b9cafeb7-0d8d-4564-a552-72e0aa9d3d21",
+  "pageTitle": "Blockchain SDKs & Client Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "858af25c-f698-827e-bbf6-01da2b781bbc",
+      "col_1": "Solana Kit",
+      "col_2": "https://solana.com/docs/clients/official/javascript",
+      "col_3": "Official TypeScript client toolkit for Solana, supporting RPC requests, transaction construction, signing, and program interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24aaf25c-f698-8225-b420-0189a4ac1fb6",
+      "col_1": "Ethers.js",
+      "col_2": "https://docs.ethers.org/",
+      "col_3": "JavaScript and TypeScript library for connecting to Ethereum, managing wallets, encoding contract calls, and interacting with smart contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e41af25c-f698-8342-8542-01afaf579fc9",
+      "col_1": "web3.py",
+      "col_2": "https://web3py.readthedocs.io/",
+      "col_3": "Python library for interacting with Ethereum nodes and smart contracts, useful for backend services, scripts, and blockchain automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-823c-859c-012b382075df",
+      "col_1": "Aptos TypeScript SDK",
+      "col_2": "https://aptos.dev/build/sdks",
+      "col_3": "Official SDK for building Aptos applications, including account management, transaction submission, and interaction with Move-based smart contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a51af25c-f698-83be-84ff-012c255fa6fb",
+      "col_1": "go-ethereum (Geth) Go APIs",
+      "col_2": "https://geth.ethereum.org/docs/interacting-with-geth/rpc",
+      "col_3": "Go-based Ethereum client libraries and RPC interfaces for accessing blockchain data, submitting transactions, and building Ethereum applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70daf25c-f698-831c-b9c4-811c05b15854",
+      "col_1": "viem",
+      "col_2": "https://viem.sh/",
+      "col_3": "TypeScript library for interacting with Ethereum and EVM-compatible chains, including reading data, calling contracts, signing messages, and sending transactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "453af25c-f698-8247-8405-0162b49084e8",
+      "col_1": "Sui TypeScript SDK",
+      "col_2": "https://sdk.mystenlabs.com/sui",
+      "col_3": "TypeScript SDK for Sui applications, enabling developers to query on-chain objects, construct transactions, and interact with the Sui network.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

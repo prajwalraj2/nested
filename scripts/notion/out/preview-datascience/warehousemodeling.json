@@ -1,0 +1,145 @@
+{
+  "slug": "warehousemodeling",
+  "notionId": "1cbaf25c-f698-82db-90f5-81869a7d9f89",
+  "dbId": "772af25c-f698-836b-9dd4-01b18c49cd08",
+  "pageId": "145a4ad6-c82f-4960-acfb-b92c7934c5ee",
+  "pageTitle": "Warehouse Modeling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e3baf25c-f698-82fe-b383-017a897fd427",
+      "col_1": "Hackolade",
+      "col_2": "https://hackolade.com/",
+      "col_3": "Data modeling tool supporting diverse data platforms and analytical architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb8af25c-f698-83fb-b73d-812c3db11630",
+      "col_1": "erwin Data Modeler",
+      "col_2": "https://www.erwin.com/products/erwin-data-modeler/",
+      "col_3": "Data modeling software for logical, physical, and enterprise database designs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ffaf25c-f698-828e-85f4-019555754be3",
+      "col_1": "SqlDBM",
+      "col_2": "https://sqldbm.com/",
+      "col_3": "Visual database and warehouse modeling for schemas, relationships, and design documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-822e-9af7-01098cc25bec",
+      "col_1": "Astera",
+      "col_2": "https://www.astera.com/",
+      "col_3": "Data integration and warehouse automation tooling with visual development capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efbaf25c-f698-8242-9145-813ffcb7e0c0",
+      "col_1": "WhereScape",
+      "col_2": "https://www.wherescape.com/",
+      "col_3": "Data warehouse automation tools for generating, managing, and maintaining warehouse structures and pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10aaf25c-f698-83a5-b574-817d05aecc5b",
+      "col_1": "Matillion",
+      "col_2": "https://www.matillion.com/",
+      "col_3": "Data transformation and integration platform for cloud analytics environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eabaf25c-f698-8392-87e4-0159ace0e19a",
+      "col_1": "Coalesce",
+      "col_2": "https://coalesce.io/",
+      "col_3": "Visual data transformation and modeling platform for building warehouse pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "071af25c-f698-8359-9215-0134252ccb81",
+      "col_1": "Dataform",
+      "col_2": "https://cloud.google.com/dataform",
+      "col_3": "SQL workflow development and transformation management integrated with BigQuery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "444af25c-f698-82dc-b73d-01157a4217ed",
+      "col_1": "SQLMesh",
+      "col_2": "https://sqlmesh.readthedocs.io/",
+      "col_3": "Data transformation framework with incremental models, virtual environments, and planned changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21faf25c-f698-8375-be5d-8141605b2ea7",
+      "col_1": "dbt",
+      "col_2": "https://www.getdbt.com/",
+      "col_3": "SQL-based transformation and modeling framework with testing, documentation, lineage, and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "234af25c-f698-83a3-bb00-0156ce6f478c",
+      "col_1": "Apache Hop",
+      "col_2": "https://hop.apache.org/",
+      "col_3": "Visual data orchestration and transformation platform for data workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

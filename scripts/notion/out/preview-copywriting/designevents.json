@@ -1,0 +1,103 @@
+{
+  "slug": "designevents",
+  "notionId": "76faf25c-f698-8361-ae08-0121aa540839",
+  "dbId": "0e6af25c-f698-8306-a69d-01e2f2211a6b",
+  "pageId": "1b858715-74a0-4e33-b41e-23dd6bfcc064",
+  "pageTitle": "Events | Meetups | Conferences",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "45faf25c-f698-82bf-b9d4-819a945eddf2",
+      "col_1": "Content Marketing World",
+      "col_2": "https://www.contentmarketingworld.com/",
+      "col_3": "Major content marketing conference covering content strategy, content creation, storytelling, audience building, content operations, AI, and marketing effectiveness. The 2026 event is scheduled for October 5–7 in Denver. (Content Marketing World)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "829af25c-f698-8246-b41f-8148a2c0d953",
+      "col_1": "Indian Copy Editor",
+      "col_2": "https://www.copyeditors.in/",
+      "col_3": "The Indian Copyeditors Forum (ICF) is India’s foremost professional collective, dedicated to elevating the craft, sharing knowledge, and fostering a strong network among editorial professionals. Since 2015, we have been the central meeting point where freelancers and in-house experts connect to learn, grow, and set the standard for quality editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f8af25c-f698-82d2-8751-016a12dead19",
+      "col_1": "STC India Annual Summit",
+      "col_2": "https://stcindia.org/all-events",
+      "col_3": "Professional technical communication conference in India covering technical writing, content organizations, documentation, communication, and emerging technologies. The 2026 summit is scheduled for December 4–5 in Bengaluru. (STC India)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-836a-81a3-816b763a8020",
+      "col_1": "Bangalore Literature Festival",
+      "col_2": "https://bangaloreliteraturefestival.org/",
+      "col_3": "Annual literary festival bringing together writers, authors, readers, publishers, and speakers for conversations, panels, and discussions around literature and storytelling. The 2026 edition is scheduled for December 11–13. (Bangalore Literature Festival (BLF))",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfcaf25c-f698-83bc-92bc-819182ec7e45",
+      "col_1": "Write the Docs",
+      "col_2": "https://www.writethedocs.org/conf/",
+      "col_3": "Global conference series focused on technical writing, documentation, information delivery, content systems, and communication. It also has regional conferences and meetups. (Write the Docs)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "datawarehouses",
+  "notionId": "c75af25c-f698-83cb-b0c7-817d00460cce",
+  "dbId": "5deaf25c-f698-8356-a7da-813b65bb8296",
+  "pageId": "6a012028-0405-4f9a-97aa-ef1db58be36b",
+  "pageTitle": "Cloud Data Warehouses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "150af25c-f698-8239-b5ae-01cf1a69b81c",
+      "col_1": "IBM watsonx.data",
+      "col_2": "https://www.ibm.com/products/watsonx-data",
+      "col_3": "Open lakehouse-oriented data platform for analytics and AI across distributed data environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "688af25c-f698-82c3-9b8a-81a2b523b849",
+      "col_1": "Oracle Autonomous Data Warehouse",
+      "col_2": "https://www.oracle.com/autonomous-database/autonomous-data-warehouse/",
+      "col_3": "Managed Oracle warehouse with automated provisioning, tuning, scaling, and administration features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc0af25c-f698-83bd-b316-01197f9e7280",
+      "col_1": "Teradata VantageCloud",
+      "col_2": "https://www.teradata.com/platform/vantagecloud",
+      "col_3": "Enterprise analytics platform for complex SQL workloads and large-scale data warehousing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b40af25c-f698-82c7-9887-8198ea02515b",
+      "col_1": "Firebolt",
+      "col_2": "https://www.firebolt.io/",
+      "col_3": "Cloud data warehouse designed for high-performance, interactive analytical applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eafaf25c-f698-834e-84a6-8123ed6f401b",
+      "col_1": "ClickHouse Cloud",
+      "col_2": "https://clickhouse.com/cloud",
+      "col_3": "Managed analytical database service optimized for fast queries over large datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "706af25c-f698-82f4-ba58-01a971004ceb",
+      "col_1": "Databricks SQL",
+      "col_2": "https://www.databricks.com/product/databricks-sql",
+      "col_3": "SQL analytics and warehouse capabilities built on the Databricks lakehouse platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bacaf25c-f698-8251-9810-81cc72d66fc9",
+      "col_1": "Azure Synapse Analytics",
+      "col_2": "https://azure.microsoft.com/en-us/products/synapse-analytics",
+      "col_3": "Microsoft analytics service integrating data warehousing, SQL analytics, and data integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "573af25c-f698-83e7-9657-0150b01caf56",
+      "col_1": "Amazon Redshift",
+      "col_2": "https://aws.amazon.com/redshift/",
+      "col_3": "AWS data warehouse for SQL analytics across large datasets and data lake sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae1af25c-f698-82dd-b067-01e647b98cfc",
+      "col_1": "Google BigQuery",
+      "col_2": "https://cloud.google.com/bigquery",
+      "col_3": "Serverless analytical data warehouse integrated with Google Cloud's data and AI ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39eaf25c-f698-83ff-ac40-01c15fcbe3c7",
+      "col_1": "Snowflake",
+      "col_2": "https://www.snowflake.com/",
+      "col_3": "Cloud data platform with separated storage and compute for analytics, data sharing, and AI workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "235af25c-f698-82cd-8974-01e734d09f01",
+      "col_1": "Yellowbrick Data",
+      "col_2": "https://www.yellowbrick.com/",
+      "col_3": "Analytical data warehouse platform for high-performance enterprise SQL workloads.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

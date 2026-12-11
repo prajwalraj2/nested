@@ -1,0 +1,187 @@
+{
+  "slug": "deeplinks",
+  "notionId": "f6daf25c-f698-8355-abb9-81fed4327635",
+  "dbId": "67caf25c-f698-83a4-ac03-81ae598df441",
+  "pageId": "c93aaf53-d4f9-4dae-bd7e-e8d7da8fdef0",
+  "pageTitle": "Deep Linking & App Links",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 17 values are URLs",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4dfaf25c-f698-827c-82d8-014b45a65e50",
+      "col_1": "AppsFlyer Deep Linking Documentation",
+      "col_2": "https://dev.appsflyer.com/hc/docs/dl_overview",
+      "col_3": "Developer documentation for integrating AppsFlyer deep linking and handling destinations through its SDKs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1caaf25c-f698-831f-a86d-015054b85c0e",
+      "col_1": "Expo Router",
+      "col_2": "https://docs.expo.dev/router/introduction/",
+      "col_3": "File-based routing for Expo apps with URL-based navigation and deep-link support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c9af25c-f698-83d0-9075-015851d04249",
+      "col_1": "Kotlin Multiplatform — Navigation",
+      "col_2": "https://www.jetbrains.com/help/kotlin-multiplatform-dev/compose-navigation.html",
+      "col_3": "Documentation for navigation in Compose Multiplatform; platform-specific link handling may require additional configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d88af25c-f698-831a-8786-810c75545727",
+      "col_1": "Ionic Deep Linking",
+      "col_2": "https://ionicframework.com/docs",
+      "col_3": "Official Ionic documentation for building cross-platform apps; combine its navigation approach with platform-supported app-link configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5faf25c-f698-8265-9fbb-81d6122c6782",
+      "col_1": "Capacitor App Plugin",
+      "col_2": "https://capacitorjs.com/docs/apis/app",
+      "col_3": "Handles app URL openings and incoming links in Capacitor-based hybrid applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f0af25c-f698-83bf-93e1-81bc3d339358",
+      "col_1": "uni_links",
+      "col_2": "https://pub.dev/packages/uni_links",
+      "col_3": "Flutter plugin historically used to receive deep links; evaluate maintenance status and compatibility before adopting it in a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "875af25c-f698-8246-8df4-013c23c17d2b",
+      "col_1": "go_router",
+      "col_2": "https://pub.dev/packages/go_router",
+      "col_3": "Flutter routing package with URL-based navigation and deep-link integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02aaf25c-f698-8359-9d5f-01c77c9f4f26",
+      "col_1": "Flutter — App Links & Deep Links",
+      "col_2": "https://docs.flutter.dev/ui/navigation/deep-linking",
+      "col_3": "Official Flutter guidance for configuring and handling incoming deep links across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "082af25c-f698-83a3-bca8-01acbd111826",
+      "col_1": "React Native Linking",
+      "col_2": "https://reactnative.dev/docs/linking",
+      "col_3": "Built-in React Native API for opening URLs and handling links that launch or reach the app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b88af25c-f698-8309-83e1-818b5456a543",
+      "col_1": "Expo Linking",
+      "col_2": "https://docs.expo.dev/linking/overview/",
+      "col_3": "Handles incoming and outgoing links in Expo and React Native apps, including custom URL schemes and app links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30caf25c-f698-831b-9780-0140fb7c7b02",
+      "col_1": "Firebase Dynamic Links alternatives guide",
+      "col_2": "https://firebase.google.com/support/dynamic-links-faq",
+      "col_3": "Explains the discontinuation of Firebase Dynamic Links and migration considerations for existing implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1daf25c-f698-8347-b986-012bcb806bb5",
+      "col_1": "Airbridge",
+      "col_2": "https://www.airbridge.io/",
+      "col_3": "Mobile measurement and linking platform supporting deep links, deferred deep links, and campaign destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "824af25c-f698-838d-bc7d-8187773f8b08",
+      "col_1": "Adjust TrueLink",
+      "col_2": "https://www.adjust.com/",
+      "col_3": "Supports deep links and cross-platform link routing for mobile app campaigns and user acquisition journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da5af25c-f698-8225-95f5-014dbfcfe71c",
+      "col_1": "AppsFlyer OneLink",
+      "col_2": "https://www.appsflyer.com/products/engagement/",
+      "col_3": "Creates cross-platform links for deep linking, deferred deep linking, and campaign-based user journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09aaf25c-f698-8333-ac5e-812dd8a01181",
+      "col_1": "Branch",
+      "col_2": "https://www.branch.io/",
+      "col_3": "Deep-linking platform for routing users to app content, supporting deferred deep links, and handling links across devices and platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-8240-8aff-8136946dd035",
+      "col_1": "Android App Links",
+      "col_2": "https://developer.android.com/training/app-links",
+      "col_3": "Verifies website ownership so supported HTTPS links can open the associated Android app directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d21af25c-f698-8215-ad74-818cdf9a174c",
+      "col_1": "Apple Universal Links",
+      "col_2": "https://developer.apple.com/ios/universal-links/",
+      "col_3": "Official iOS mechanism for opening corresponding app content through standard HTTPS URLs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

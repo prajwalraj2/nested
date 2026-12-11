@@ -1,0 +1,187 @@
+{
+  "slug": "designhandoff",
+  "notionId": "ad3af25c-f698-8271-8edb-818a2e125bf2",
+  "dbId": "008af25c-f698-828d-8471-01f82d695036",
+  "pageId": "c8906118-4d7a-4c20-8b63-0b8eda06be68",
+  "pageTitle": "Design Handoff & Developer Collaboration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 17 values are URLs",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d99af25c-f698-823c-b125-0135be2741ae",
+      "col_1": "Backlight",
+      "col_2": "https://backlight.dev/",
+      "col_3": "Supports collaborative design system development, including component libraries, documentation, and shared frontend assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7eaf25c-f698-838c-b1a7-81814ea3c1a4",
+      "col_1": "Percy",
+      "col_2": "https://percy.io/",
+      "col_3": "Automates visual regression testing and provides screenshot-based review workflows to help teams catch unintended UI changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f72af25c-f698-8243-989f-81dcae576698",
+      "col_1": "Figma for VS Code",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=figma.figma-vscode-extension",
+      "col_3": "Brings Figma design context into Visual Studio Code so developers can reference designs while working in their editor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5baf25c-f698-8380-9b5e-016706cf6010",
+      "col_1": "Storybook Connect",
+      "col_2": "https://storybook.js.org/addons/@storybook/addon-designs",
+      "col_3": "Connects design references to Storybook stories so teams can compare implemented components with their original designs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53faf25c-f698-83ba-a1b7-01f0856dba53",
+      "col_1": "Builder.io Visual Copilot",
+      "col_2": "https://www.builder.io/c/docs/visual-copilot",
+      "col_3": "Helps translate designs into code for supported frontend frameworks and development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-8245-b984-815b81db5769",
+      "col_1": "Locofy.ai",
+      "col_2": "https://www.locofy.ai/",
+      "col_3": "Converts supported design files into frontend code and helps developers accelerate implementation from design layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d28af25c-f698-826e-96d5-0113c6a01629",
+      "col_1": "Anima",
+      "col_2": "https://www.animaapp.com/",
+      "col_3": "Converts supported design files into developer-oriented code and interactive prototypes to help bridge design and implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7faf25c-f698-83e6-ad87-817d2252a206",
+      "col_1": "Tokens Studio",
+      "col_2": "https://tokens.studio/",
+      "col_3": "Manages design tokens in Figma and supports workflows for sharing token definitions with code repositories and development systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3eaf25c-f698-8362-a7f4-81e3c7ee753c",
+      "col_1": "Specify",
+      "col_2": "https://specifyapp.com/",
+      "col_3": "Synchronizes design tokens and design-system assets across design tools and code repositories to reduce manual handoff work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe7af25c-f698-8212-b338-016b6cb36162",
+      "col_1": "Supernova",
+      "col_2": "https://www.supernova.io/",
+      "col_3": "Helps teams manage design systems, design tokens, component documentation, and the delivery of design specifications to developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "122af25c-f698-82b6-b7e5-0132eb941f17",
+      "col_1": "Zeroheight",
+      "col_2": "https://zeroheight.com/",
+      "col_3": "Creates living design system documentation that connects design guidelines, component specifications, and implementation references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "088af25c-f698-8237-8059-815cd65421f0",
+      "col_1": "Chromatic",
+      "col_2": "https://www.chromatic.com/",
+      "col_3": "Provides visual review workflows for UI components and interface changes, with screenshot comparisons and review approvals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecfaf25c-f698-82e3-a0e2-81242c6dbcaa",
+      "col_1": "Storybook",
+      "col_2": "https://storybook.js.org/",
+      "col_3": "Develops and documents UI components independently, helping designers and developers review reusable components and their states.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "936af25c-f698-830b-96ed-810e4a1f41ad",
+      "col_1": "Sketch",
+      "col_2": "https://www.sketch.com/",
+      "col_3": "Design platform with browser-based developer handoff for inspecting designs, viewing measurements, and exporting assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "865af25c-f698-8217-afd1-81e48404a7d2",
+      "col_1": "Penpot",
+      "col_2": "https://penpot.app/",
+      "col_3": "Open-source design and prototyping platform with inspect features for examining design properties and sharing specifications with developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c2af25c-f698-82e1-9585-01c96f9fd46d",
+      "col_1": "Zeplin",
+      "col_2": "https://zeplin.io/",
+      "col_3": "Converts design files into developer handoff workspaces with measurements, assets, design specifications, and implementation notes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-8240-8914-01a176b9df1d",
+      "col_1": "Figma Dev Mode",
+      "col_2": "https://www.figma.com/dev-mode/",
+      "col_3": "Helps developers inspect designs, view dimensions and styles, access assets, and understand implementation specifications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

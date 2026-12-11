@@ -1,0 +1,124 @@
+{
+  "slug": "nnvisualization",
+  "notionId": "420af25c-f698-80d3-ad89-dd1eaa67b0be",
+  "dbId": "db4af25c-f698-823a-9563-0156d55851c4",
+  "pageId": "0e2a3979-e516-433d-91ab-3db7de089d62",
+  "pageTitle": "Neural Network Visualization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "848af25c-f698-8275-8ba2-01a9fcfee208",
+      "col_1": "TensorFlow Model Visualization",
+      "col_2": "https://www.tensorflow.org/api_docs/python/tf/keras/utils/plot_model",
+      "col_3": "Keras utility for drawing model structure and layer connections in TensorFlow workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88daf25c-f698-8303-ac7b-8198fbde36ad",
+      "col_1": "hiddenlayer",
+      "col_2": "https://github.com/waleedka/hiddenlayer",
+      "col_3": "Historical graph-visualization library for neural networks; verify compatibility with current framework versions before use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "004af25c-f698-8278-9c12-81371dd4f490",
+      "col_1": "TensorBoard Graphs",
+      "col_2": "https://www.tensorflow.org/tensorboard/graphs",
+      "col_3": "Visualizes TensorFlow computational graphs and helps inspect model structure and execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cdaf25c-f698-8304-b2a0-0141533ef58e",
+      "col_1": "torchview",
+      "col_2": "https://github.com/mert-kurttutan/torchview",
+      "col_3": "Generates PyTorch model graphs showing modules, operations, and input/output tensor shapes. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b89af25c-f698-8369-b9d8-810816143296",
+      "col_1": "torchviz",
+      "col_2": "https://github.com/szagoruyko/pytorchviz",
+      "col_3": "Renders PyTorch autograd computation graphs to help inspect operations involved in gradient computation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bfaf25c-f698-829b-ac50-01c5959cd706",
+      "col_1": "TorchExplorer",
+      "col_2": "https://github.com/spfrommer/torchexplorer",
+      "col_3": "Interactive PyTorch model inspector for exploring module inputs, outputs, parameters, and gradients. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd4af25c-f698-838d-ba30-0196814a7c77",
+      "col_1": "Netron",
+      "col_2": "https://netron.app/",
+      "col_3": "Interactive viewer for inspecting model graphs, layers, tensor shapes, and supported model file formats. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1aaf25c-f698-8225-9104-010b8ecb0bdd",
+      "col_1": "Keras plot_model",
+      "col_2": "https://keras.io/api/utils/model_plotting_utils/",
+      "col_3": "Generates diagrams of Keras model architecture, including layer connectivity and optional tensor shapes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

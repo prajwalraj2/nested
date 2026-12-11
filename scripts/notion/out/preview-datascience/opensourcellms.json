@@ -1,0 +1,152 @@
+{
+  "slug": "opensourcellms",
+  "notionId": "9a9af25c-f698-836b-a663-014e820b3abb",
+  "dbId": "007af25c-f698-8228-8739-810e45b3f86a",
+  "pageId": "bbb9776e-4bca-4087-b0b1-7b66dd7e4bc8",
+  "pageTitle": "Open-Source LLMs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f92af25c-f698-828e-9b78-01d7f50cb15c",
+      "col_1": "OLMo",
+      "col_2": "https://allenai.org/olmo",
+      "col_3": "Open language models and research artifacts from AI2, emphasizing research transparency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f0af25c-f698-8271-86db-01aab9863048",
+      "col_1": "BLOOM",
+      "col_2": "https://huggingface.co/bigscience/bloom",
+      "col_3": "Multilingual large language model developed through the BigScience research collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37eaf25c-f698-83e2-8308-8124ab0139c1",
+      "col_1": "Falcon",
+      "col_2": "https://falconllm.tii.ae/",
+      "col_3": "Open-weight model family developed by the Technology Innovation Institute.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ceaf25c-f698-8351-9e64-01b4f5960bdc",
+      "col_1": "IBM Granite",
+      "col_2": "https://www.ibm.com/granite",
+      "col_3": "Language and specialized models designed for enterprise and developer workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b7af25c-f698-8244-8694-01df218cd442",
+      "col_1": "Phi",
+      "col_2": "https://azure.microsoft.com/en-us/products/phi",
+      "col_3": "Microsoft's small language model family for efficient deployment and specialized tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fdaf25c-f698-837b-af7e-0129b0aea0e2",
+      "col_1": "Gemma",
+      "col_2": "https://ai.google.dev/gemma",
+      "col_3": "Google's collection of lightweight models designed for development and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3eaf25c-f698-83fc-9489-812b40270a49",
+      "col_1": "Mistral Models",
+      "col_2": "https://mistral.ai/models",
+      "col_3": "Model family spanning open-weight and commercial offerings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "112af25c-f698-834f-abf4-819a4d5b0180",
+      "col_1": "DeepSeek",
+      "col_2": "https://github.com/deepseek-ai",
+      "col_3": "Open-weight model releases for reasoning, coding, and general-purpose tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07aaf25c-f698-826e-96a0-01f09a3dcea8",
+      "col_1": "OpenELM",
+      "col_2": "https://github.com/apple/corenet",
+      "col_3": "Apple's efficient language-model research and implementation resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8aaf25c-f698-830e-896d-01483ab84c8f",
+      "col_1": "Qwen",
+      "col_2": "https://qwenlm.github.io/",
+      "col_3": "Model family covering language, coding, reasoning, and multimodal capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9daf25c-f698-8280-acd7-0192ee573a9c",
+      "col_1": "Llama",
+      "col_2": "https://www.llama.com/",
+      "col_3": "Meta's family of language and multimodal models, subject to its applicable license terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44eaf25c-f698-8312-be5a-01a43e33b5f9",
+      "col_1": "SmolLM",
+      "col_2": "https://huggingface.co/HuggingFaceTB",
+      "col_3": "Small, resource-efficient models for experimentation and local applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

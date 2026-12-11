@@ -1,0 +1,110 @@
+{
+  "slug": "videoeditors",
+  "notionId": "b5aaf25c-f698-83d3-9faa-012b632b02c6",
+  "dbId": "0ffaf25c-f698-83a3-8695-81c88bfcd354",
+  "pageId": "448672c7-08e0-4c7b-ae34-a43c49ea9496",
+  "pageTitle": "Browser-Based Video Editors ( Online Editors )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c07af25c-f698-83d2-819b-8184511dd6ea",
+      "col_1": "Adobe Express",
+      "col_2": "https://www.adobe.com/express/feature/video",
+      "col_3": "Browser-based video creation using templates and simple editing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "134af25c-f698-824e-8fc9-81cacdc32b18",
+      "col_1": "InVideo",
+      "col_2": "https://invideo.io/",
+      "col_3": "Online video creation platform with templates and AI-assisted production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d2af25c-f698-83f2-9f43-819315fd0467",
+      "col_1": "Kapwing",
+      "col_2": "https://www.kapwing.com/",
+      "col_3": "Collaborative online editor for clips, subtitles, and repurposed content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae7af25c-f698-8280-b1d3-814c63539368",
+      "col_1": "VEED",
+      "col_2": "https://www.veed.io/",
+      "col_3": "Online editor for captions, subtitles, resizing, and social videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "530af25c-f698-832f-9456-019db75b8771",
+      "col_1": "Microsoft Clipchamp",
+      "col_2": "https://clipchamp.com/",
+      "col_3": "Browser-based editor for straightforward video creation and social content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "485af25c-f698-8284-a9e9-81e13fe3fae9",
+      "col_1": "Canva Video Editor",
+      "col_2": "https://www.canva.com/video-editor/",
+      "col_3": "Template-driven video editing for marketing, presentations, and social media.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

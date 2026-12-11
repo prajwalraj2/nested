@@ -1,0 +1,196 @@
+{
+  "slug": "podcasts",
+  "notionId": "e76af25c-f698-83d5-9333-0185e3fd9cd5",
+  "dbId": "ef4af25c-f698-83a5-bd58-81d902320ba9",
+  "pageId": "00fad79b-fa7e-4677-8ba7-ca7db9e9dd24",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-8009-8ce8-f1fa2de9fd46",
+      "col_1": "objc.io (Swift Talk)",
+      "col_2": "https://www.objc.io/",
+      "col_3": "English",
+      "col_4": "Deep-dive technical publication and Swift programming video series covering SwiftUI, architecture, concurrency, and Apple platform internals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0fdaf25c-f698-82b7-bbd8-0112ed1b1074",
+      "col_1": "AppForce1",
+      "col_2": "https://www.appforce1.com/",
+      "col_3": "English",
+      "col_4": "News, discussions, and insights focused on iOS app development and the Apple developer ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77aaf25c-f698-8215-bd85-0180abf674cf",
+      "col_1": "Waiting for Review",
+      "col_2": "https://www.waitingforreview.com/",
+      "col_3": "English",
+      "col_4": "Interviews and conversations with developers from the iOS indie development community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caaaf25c-f698-83f9-8ea3-01513a60a7f6",
+      "col_1": "Under the Radar",
+      "col_2": "https://www.relay.fm/radar",
+      "col_3": "English",
+      "col_4": "Focuses on independent app development, covering development, design, marketing, and support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02caf25c-f698-838e-9dca-81af8f29b8e1",
+      "col_1": "Swift over Coffee",
+      "col_2": "https://podcasts.apple.com/us/podcast/swift-over-coffee/id1435076502",
+      "col_3": "English",
+      "col_4": "Discussions about Swift news, language updates, and developments in the Swift community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "289af25c-f698-8377-8d63-0188c12a8a6c",
+      "col_1": "iOS Dev Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLWqniOnIerMZsqcKdRm1ChhJTNDMlqrSp&si=Y8PQBvRVvhWWmtU0",
+      "col_3": "English",
+      "col_4": "Conversations with fellow devs on their unique journeys, personal stories, and the amazing projects they are building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c4af25c-f698-822a-afe7-013949d80210",
+      "col_1": "Swift Unwrapped",
+      "col_2": "https://podcasts.apple.com/in/podcast/swift-unwrapped/id1209817203",
+      "col_3": "English",
+      "col_4": "Discussions on the Swift programming language and other projects at Swift.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "094af25c-f698-824e-9354-01cd84972b95",
+      "col_1": "Fireside Swift",
+      "col_2": "https://podcasts.apple.com/in/podcast/fireside-swift/id1269435221",
+      "col_3": "English",
+      "col_4": "Fireside Swift is a popular iOS Development podcast where four buddies discuss a new Swift programming topic each week.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a8af25c-f698-834e-9a21-813b191adb8e",
+      "col_1": "Stacktrace",
+      "col_2": "https://podcasts.apple.com/in/podcast/stacktrace/id1359435443",
+      "col_3": "English",
+      "col_4": "A podcast about life and technology from two developers’ perspectives. With John Sundell and Gui Rambo",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4aaf25c-f698-83f3-a9f1-81f7ab8620ec",
+      "col_1": "Swift by Sundell Podcast Archive",
+      "col_2": "https://www.swiftbysundell.com/podcast/",
+      "col_3": "English",
+      "col_4": "Official web archive of John Sundell's Swift development podcast featuring episodes on Swift language evolution, concurrency, and architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-8342-8977-01f6bb775173",
+      "col_1": "Coffee & Coding Podcast",
+      "col_2": "https://coffeeandcodingpod.com/",
+      "col_3": "English",
+      "col_4": "Interviews and practical insights with experienced app developers across iOS, Android, Flutter, freelancing, and mobile security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdcaf25c-f698-83f8-8d3a-8185cec12352",
+      "col_1": "Swift by Sundell",
+      "col_2": "https://podcasts.apple.com/in/podcast/swift-by-sundell/id1267161825",
+      "col_3": "English",
+      "col_4": "In-depth conversations about Swift and software development in general, hosted by John Sundell.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "507af25c-f698-83c5-9047-018ad36845e2",
+      "col_1": "A Swiftly Tilting Planet",
+      "col_2": "https://podcasters.spotify.com/pod/show/a-swiftly-tilting-planet",
+      "col_3": "English",
+      "col_4": "Swift-focused discussions exploring language features, development, and the Swift ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "642af25c-f698-83bd-a41d-81fd986b184d",
+      "col_1": "Empower Apps",
+      "col_2": "https://www.empowerapps.show/",
+      "col_3": "English",
+      "col_4": "Conversations about building apps, SwiftUI, product development, and the Apple-platform ecosystem.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

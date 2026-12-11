@@ -1,0 +1,110 @@
+{
+  "slug": "warping",
+  "notionId": "65baf25c-f698-831f-898a-8101cf62e21f",
+  "dbId": "83faf25c-f698-839d-af5d-815d44c159ce",
+  "pageId": "4ebeb078-3483-48de-a3ae-a7e3728ce2a6",
+  "pageTitle": "Image Warping, Morphing & Distortion",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "05daf25c-f698-8337-8254-01dfe469287d",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Computer-vision library for custom image transformations, geometric warping, and remapping workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "748af25c-f698-83e7-9dd9-8108b9c6eb0b",
+      "col_1": "Mocha Pro",
+      "col_2": "https://borisfx.com/products/mocha-pro/",
+      "col_3": "Planar tracking and power mesh workflows for surface deformation, screen inserts, and image warping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a08af25c-f698-8318-9225-014036e4d28b",
+      "col_1": "Adobe After Effects",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Includes mesh warping, corner pinning, distortion effects, and motion-tracked image placement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfcaf25c-f698-83d4-a6b6-811657a60247",
+      "col_1": "Blackmagic Fusion",
+      "col_2": "https://www.blackmagicdesign.com/products/fusion",
+      "col_3": "Provides grid warping, corner pinning, and image deformation tools for compositing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "316af25c-f698-8382-98ed-81c00401de74",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Offers tracking and shape-based workflows for paint, distortion, and image manipulation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "734af25c-f698-8364-a554-0192c6a8ebfd",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Image warping, grid deformation, corner pinning, and STMap workflows for precise shot integration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

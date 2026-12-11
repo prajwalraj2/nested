@@ -1,0 +1,138 @@
+{
+  "slug": "callsheets",
+  "notionId": "a8eaf25c-f698-8385-8f13-012380f11076",
+  "dbId": "b3caf25c-f698-834d-a89a-81a42fe10406",
+  "pageId": "7e04858f-bef5-4ea0-8ae0-dbb8476da6d1",
+  "pageTitle": "Shooting Schedule & Call Sheet Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2e2af25c-f698-83e9-98a3-8129dd4bb8c6",
+      "col_1": "Gorilla Scheduling",
+      "col_2": "https://www.junglesoftware.com/",
+      "col_3": "Organize scenes into shooting days and manage cast, locations, and schedule requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c8af25c-f698-82e1-93e0-816941edfbd4",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Create and distribute call sheets connected to production schedules, crew, locations, and other project data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "809af25c-f698-8286-a2b9-8183859fcaec",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Create custom shooting schedules, daily call sheets, and crew availability trackers using shared spreadsheets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40faf25c-f698-8210-a7b7-810852b0ac4d",
+      "col_1": "Studiovity",
+      "col_2": "https://studiovity.com/",
+      "col_3": "Film production planning platform with script breakdown, shooting schedules, call sheets, and related workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e6af25c-f698-8220-a2e5-018adbad08ed",
+      "col_1": "Filmustage",
+      "col_2": "https://filmustage.com/",
+      "col_3": "Use AI-assisted script breakdown and scheduling workflows to prepare production plans and related documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "239af25c-f698-83b2-8cdf-01d18e03ca50",
+      "col_1": "StudioBinder Call Sheets",
+      "col_2": "https://www.studiobinder.com/call-sheet-software/",
+      "col_3": "Create, customize, distribute, and track film and video production call sheets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c77af25c-f698-8336-b715-01b5c8b15e64",
+      "col_1": "CineSched",
+      "col_2": "https://www.cinesched.com/",
+      "col_3": "Film scheduling resource to investigate for organizing shooting schedules and production days.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a32af25c-f698-8374-ab10-01b6a66c2785",
+      "col_1": "Movie Magic Scheduling",
+      "col_2": "https://www.ep.com/movie-magic-scheduling/",
+      "col_3": "Build shooting schedules and stripboards for film and television productions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6caf25c-f698-83fb-b1d8-012f0ee9a7e3",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/product/production/",
+      "col_3": "Generate call sheets from connected scripts, schedules, and production information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7aaaf25c-f698-8350-aa4b-814bcd33a638",
+      "col_1": "SetHero",
+      "col_2": "https://sethero.com/call-sheets/",
+      "col_3": "Create professional call sheets and send them by text, email, or PDF, with view and confirmation tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

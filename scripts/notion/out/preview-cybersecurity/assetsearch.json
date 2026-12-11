@@ -1,0 +1,103 @@
+{
+  "slug": "assetsearch",
+  "notionId": "443af25c-f698-8381-9a79-8170250143a5",
+  "dbId": "6e0af25c-f698-8291-8f04-01ae64a58662",
+  "pageId": "0a103f67-b723-40ce-8f97-af43cdec3b88",
+  "pageTitle": "Internet-Exposed Asset Search",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e7aaf25c-f698-8375-9cda-8192020a15d6",
+      "col_1": "ZoomEye",
+      "col_2": "https://www.zoomeye.ai/",
+      "col_3": "Maps internet-facing assets and helps identify exposed services and technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b24af25c-f698-82cf-b69e-810dbf36dd7f",
+      "col_1": "Shodan",
+      "col_2": "https://www.shodan.io/",
+      "col_3": "Searches internet-connected devices and services using publicly visible service information and banners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f7af25c-f698-8390-b48d-81a027a5e321",
+      "col_1": "Netlas",
+      "col_2": "https://netlas.io/",
+      "col_3": "Searches internet infrastructure and indexed services using IP, domain, certificate, and technology data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-8207-b0cf-018705340762",
+      "col_1": "Censys",
+      "col_2": "https://search.censys.io/",
+      "col_3": "Searches internet-facing hosts, web properties, services, and TLS certificates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "296af25c-f698-8264-a85a-018fd52a66a9",
+      "col_1": "FOFA",
+      "col_2": "https://fofa.info/",
+      "col_3": "Searches a global cyberspace asset database using service, software, and device fingerprints.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

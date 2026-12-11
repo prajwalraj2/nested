@@ -1,0 +1,173 @@
+{
+  "slug": "doccollab",
+  "notionId": "8e4af25c-f698-8348-802f-0130789b7fa5",
+  "dbId": "033af25c-f698-83fe-aa3c-8157c15944a3",
+  "pageId": "4a0af3f8-58b4-4d6c-93c2-decb469cb55d",
+  "pageTitle": "Document collaboration and version history tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "415af25c-f698-82cb-bd9f-0134ff2abaf0",
+      "col_1": "CryptPad",
+      "col_2": "https://cryptpad.org/",
+      "col_3": "Privacy-focused collaborative document and spreadsheet editing with end-to-end encryption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a7af25c-f698-82e1-b4bb-81c178b085a1",
+      "col_1": "Nextcloud",
+      "col_2": "https://nextcloud.com/",
+      "col_3": "Self-hostable collaboration platform with file sharing, document workflows, and versioning capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11faf25c-f698-8309-95fa-01388c59820b",
+      "col_1": "Zoho WorkDrive",
+      "col_2": "https://www.zoho.com/workdrive/",
+      "col_3": "Team file storage and collaboration with document management features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-822b-877f-0164a17ed802",
+      "col_1": "ONLYOFFICE",
+      "col_2": "https://www.onlyoffice.com/",
+      "col_3": "Collaborative document editing with commenting and review features in supported deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32eaf25c-f698-8283-801e-0159eccffcd1",
+      "col_1": "Dropbox Paper",
+      "col_2": "https://www.dropbox.com/paper",
+      "col_3": "Collaborative workspace for documents, notes, and team discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8beaf25c-f698-8394-a17b-815c19946e67",
+      "col_1": "Box",
+      "col_2": "https://www.box.com/",
+      "col_3": "Business content management with shared files, collaboration, access controls, and version history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d6af25c-f698-83a4-bf1a-0102d321133d",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "File sharing, shared folders, collaboration, and version recovery subject to plan limits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fbaf25c-f698-82c4-8428-81b7b0e14da6",
+      "col_1": "SharePoint",
+      "col_2": "https://www.microsoft.com/microsoft-365/sharepoint/collaboration",
+      "col_3": "Business document libraries with permissions, versioning, and team-based document management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36caf25c-f698-8326-8bdc-011e5558dc73",
+      "col_1": "OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Stores and shares Office files and supports version history for eligible files and accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "437af25c-f698-82fe-b74e-8162ee93ae58",
+      "col_1": "Microsoft PowerPoint",
+      "col_2": "https://www.microsoft.com/microsoft-365/powerpoint",
+      "col_3": "Enables co-authoring, comments, and review of shared presentations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "023af25c-f698-83ac-8393-813ee6305da6",
+      "col_1": "Microsoft Excel",
+      "col_2": "https://www.microsoft.com/microsoft-365/excel",
+      "col_3": "Supports spreadsheet collaboration, comments, and recovery of previous versions through supported Microsoft storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2caf25c-f698-8269-831f-01c98c112751",
+      "col_1": "Microsoft Word",
+      "col_2": "https://www.microsoft.com/microsoft-365/word",
+      "col_3": "Provides comments, tracked changes, co-authoring, and version history when used with supported storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98aaf25c-f698-82ef-88fa-0116cea01aa8",
+      "col_1": "Google Slides",
+      "col_2": "https://slides.google.com/",
+      "col_3": "Supports collaborative slide creation, comments, and shared presentation editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d1af25c-f698-8307-9b47-815ebbb2b482",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Enables teams to edit shared spreadsheets and review earlier versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30daf25c-f698-82ac-bc2e-81260eb02ea1",
+      "col_1": "Google Docs",
+      "col_2": "https://docs.google.com/",
+      "col_3": "Supports shared editing, comments, suggestions, and version history for collaborative documents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

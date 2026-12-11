@@ -1,0 +1,110 @@
+{
+  "slug": "localdb",
+  "notionId": "b9baf25c-f698-8230-995a-816cb79919be",
+  "dbId": "6f2af25c-f698-83d3-b0c6-0110f44170cd",
+  "pageId": "2231d8c6-f717-4ffe-8080-032ecb31ee08",
+  "pageTitle": "Local Relational Databases - Room, SQLite & Alternatives",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eccaf25c-f698-838b-9543-81fb917493dc",
+      "col_1": "SQLite",
+      "col_2": "https://sqlite.org/",
+      "col_3": "Lightweight relational database engine built into Android. Provides SQL-based local persistence without requiring a separate database server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-82fd-aea7-01ba1be56b43",
+      "col_1": "ObjectBox Kotlin",
+      "col_2": "https://objectbox.io/",
+      "col_3": "Local object database with Kotlin support and reactive data access. Consider it when object-oriented persistence is preferable to writing SQL directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd1af25c-f698-82b5-87ba-018e108cceed",
+      "col_1": "Realm Kotlin",
+      "col_2": "https://github.com/realm/realm-kotlin",
+      "col_3": "Object-oriented local database with reactive data access. Check the project's current maintenance status and compatibility before selecting it for a new application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "264af25c-f698-8386-8767-819ca45c8a49",
+      "col_1": "SQLCipher for Android",
+      "col_2": "https://github.com/sqlcipher/sqlcipher",
+      "col_3": "SQLite-compatible database encryption for applications that need encrypted local relational storage. Also relevant to Section 6.5, Secure Local Storage & Encrypted Databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63aaf25c-f698-8288-8b7b-814130de27c3",
+      "col_1": "Room Persistence Library",
+      "col_2": "https://developer.android.com/training/data-storage/room",
+      "col_3": "Google's recommended abstraction over SQLite. Provides entities, DAOs, compile-time SQL verification, and integration with Kotlin coroutines and Flow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "226af25c-f698-8207-9f30-81a14e6b33f3",
+      "col_1": "SQLDelight",
+      "col_2": "https://github.com/sqldelight/sqldelight",
+      "col_3": "Generates type-safe Kotlin APIs from SQL statements. Supports compile-time query verification and works across Android and Kotlin Multiplatform projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

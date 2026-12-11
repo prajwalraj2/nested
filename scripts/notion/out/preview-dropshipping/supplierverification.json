@@ -1,0 +1,173 @@
+{
+  "slug": "supplierverification",
+  "notionId": "41faf25c-f698-8058-b5a2-c7a09cbbeb8d",
+  "dbId": "95daf25c-f698-8323-9878-818738726e4e",
+  "pageId": "a60ddbf2-6049-45b0-96d4-6fd9bb29bdcf",
+  "pageTitle": "Supplier Verification and Business Due Diligence",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 29 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "e79af25c-f698-837e-83c7-018cef9c697e",
+      "col_1": "Better Business Bureau (BBB)",
+      "col_2": "https://www.bbb.org/",
+      "col_3": "Search business profiles, complaint histories, and customer reviews to identify potential warning signs when evaluating US suppliers. A BBB profile or rating is not a guarantee of legitimacy.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "20baf25c-f698-82fa-a1c7-01ea287c504e",
+      "col_1": "OpenCorporates",
+      "col_2": "https://opencorporates.com/",
+      "col_3": "Search company records across jurisdictions to help investigate legal business names, registrations, and corporate relationships. Confirm important details against the relevant official government registry.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7f3af25c-f698-82cf-af14-014cf6e061f3",
+      "col_1": "SAM.gov Entity Information",
+      "col_2": "https://sam.gov/entity-information",
+      "col_3": "Official US government database for searching entity registration, exclusions, and responsibility-related records. Useful as a supplementary check, although it is primarily designed for federal contracting rather than ordinary wholesale supplier verification. SAM.gov+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a4aaf25c-f698-82b6-ba78-8130010a0056",
+      "col_1": "State Business Entity Search",
+      "col_2": "https://www.nass.org/can-I-vote/business-services",
+      "col_3": "Use the relevant state's Secretary of State or business-registration agency to check a US supplier's legal name, registration status, and public filing details. Start with the official state registry; this link helps locate state government resources.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "96caf25c-f698-8380-bbe0-01e19c37459a",
+      "col_1": "Google Maps",
+      "col_2": "https://maps.google.com/",
+      "col_3": "Check a supplier's stated business address, warehouse or factory location, and available business photos or reviews. Online map listings are supporting evidence, not proof of ownership or inventory.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "425af25c-f698-821a-9cf6-01279c6e034e",
+      "col_1": "U.S. Customs and Border Protection (CBP) — Forced Labor Guidance",
+      "col_2": "https://www.cbp.gov/trade/forced-labor",
+      "col_3": "Review US import guidance and relevant enforcement information when evaluating international suppliers and supply-chain risks. Important for importers who need to establish where and how goods are produced. U.S. Customs and Border Protection+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "646af25c-f698-82f4-9e24-818132fc7eef",
+      "col_1": "U.S. Department of Labor — Comply Chain",
+      "col_2": "https://www.dol.gov/agencies/ilab/comply-chain",
+      "col_3": "Guidance and resources for assessing labor practices and developing supply-chain due diligence processes, particularly when sourcing from higher-risk industries or regions. U.S. Department of Labor+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "40caf25c-f698-836b-b5ca-81ac4867ec78",
+      "col_1": "Dun & Bradstreet (D&B)",
+      "col_2": "https://www.dnb.com/",
+      "col_3": "Business intelligence and company-information services for researching business identity, company profiles, credit risk, and commercial relationships. Some reports and features require payment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9b9af25c-f698-8265-bbaa-0104a6f3ecc6",
+      "col_1": "TradeIndia",
+      "col_2": "https://www.tradeindia.com/",
+      "col_3": "Find supplier profiles and business contact details. Conduct independent legal, financial and operational checks before making large purchases.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3aeaf25c-f698-83cb-a5ab-81500f3392eb",
+      "col_1": "IndiaMART",
+      "col_2": "https://www.indiamart.com/",
+      "col_3": "Discover suppliers and review the verification information available on their profiles. Treat platform badges as one signal and independently verify important claims, factory capabilities and references.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "215af25c-f698-82d3-98c9-81886cdf76f9",
+      "col_1": "FSSAI - Food Safety and Standards Authority of India",
+      "col_2": "https://www.fssai.gov.in/",
+      "col_3": "Check food-business licensing and food-safety requirements when sourcing food or other regulated products. Confirm applicable licensing and documentation for the product and business model.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "64caf25c-f698-834c-aeaf-011806ebb5bc",
+      "col_1": "BIS - Bureau of Indian Standards",
+      "col_2": "https://www.bis.gov.in/",
+      "col_3": "Check applicable Indian product standards, certification requirements and official BIS information. Certain product categories require compliance or certification before sale.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1aaaf25c-f698-83bc-bf89-8116f556413a",
+      "col_1": "Udyam Registration",
+      "col_2": "https://udyamregistration.gov.in/",
+      "col_3": "Official portal for India's MSME registration system. Use it to understand and verify relevant Udyam registration details where applicable; do not treat MSME status as proof of product quality.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f3faf25c-f698-828f-9270-8188508dc76b",
+      "col_1": "GST Portal -  Search Taxpayer",
+      "col_2": "https://www.gst.gov.in/",
+      "col_3": "Verify a supplier's GST registration and available taxpayer details using the official GST portal. Check that the legal name and GSTIN on the quotation and invoice are consistent.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9bfaf25c-f698-8339-bf2d-01e00149bffb",
+      "col_1": "Ministry of Corporate Affairs - Company/LLP Master Data",
+      "col_2": "https://www.mca.gov.in/",
+      "col_3": "Check available company and LLP registration details, legal status and corporate records for registered Indian entities. Registration alone does not guarantee supplier reliability.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

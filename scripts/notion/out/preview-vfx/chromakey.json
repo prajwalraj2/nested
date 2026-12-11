@@ -1,0 +1,117 @@
+{
+  "slug": "chromakey",
+  "notionId": "da1af25c-f698-8215-adb1-81d5c6d267bc",
+  "dbId": "114af25c-f698-82f7-8143-01246c0c9ae3",
+  "pageId": "fef7a415-920d-4449-a86a-c704d756ed6e",
+  "pageTitle": "Chroma Keying & Green-Screen Removal",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "51aaf25c-f698-8294-a17f-81135258d714",
+      "col_1": "Primatte Keyer",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Professional chroma-keying technology available through Boris FX products, including Silhouette.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c52af25c-f698-83ac-a4e5-017a56f8adeb",
+      "col_1": "Natron",
+      "col_2": "https://natrongithub.github.io/",
+      "col_3": "Free node-based compositor with keying tools for chroma extraction and matte refinement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "125af25c-f698-833e-9244-01f66a9b1d20",
+      "col_1": "Blackmagic Fusion",
+      "col_2": "https://www.blackmagicdesign.com/products/fusion",
+      "col_3": "Node-based keying tools for chroma extraction, matte refinement, and foreground integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bffaf25c-f698-8355-9566-0150181d0cbd",
+      "col_1": "Keylight",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Widely used chroma keyer included with After Effects for green-screen and blue-screen extraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "796af25c-f698-823f-912c-010f57e94f26",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Includes keying and matte-generation tools alongside rotoscoping and paint workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed9af25c-f698-8392-8630-01cde49a11f0",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Professional keying nodes for chroma extraction, despill, edge refinement, and compositing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5eaf25c-f698-82a9-acd2-0103f6fc27c1",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Includes 3D Keyer and other matte tools for green-screen removal and compositing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

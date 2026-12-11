@@ -1,0 +1,124 @@
+{
+  "slug": "realdevicetesting",
+  "notionId": "822af25c-f698-83b1-a2c7-8181f29ff76d",
+  "dbId": "3dbaf25c-f698-83fc-a375-814cdb918925",
+  "pageId": "e7e5158e-e410-4616-b65a-21d310f40aad",
+  "pageTitle": "Real Device Testing Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "65eaf25c-f698-8275-b72c-8166cb2a34a6",
+      "col_1": "Firebase App Distribution",
+      "col_2": "https://firebase.google.com/docs/app-distribution",
+      "col_3": "Distributes pre-release app builds to testers for installation on their own devices and collection of feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b4af25c-f698-8270-8b65-819cf4d6c343",
+      "col_1": "Kobiton",
+      "col_2": "https://kobiton.com/",
+      "col_3": "Provides real-device access for manual testing, automated execution, and mobile app quality workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6eaf25c-f698-8338-b39c-01033525a2cb",
+      "col_1": "Apple TestFlight",
+      "col_2": "https://developer.apple.com/testflight/",
+      "col_3": "Distributes prerelease iOS apps to internal and external testers on their own Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84baf25c-f698-832d-b26f-015cca0768e4",
+      "col_1": "Appetize.io",
+      "col_2": "https://appetize.io/",
+      "col_3": "Streams app experiences through a browser using virtualized mobile environments; useful for demos and quick checks, but not a substitute for physical-device testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab2af25c-f698-8283-8a35-81618da2a8df",
+      "col_1": "BrowserStack App Live",
+      "col_2": "https://www.browserstack.com/app-live",
+      "col_3": "Provides interactive access to physical iOS devices in the cloud for manual testing without owning every device.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a6af25c-f698-836d-9ccc-813d09e3c828",
+      "col_1": "Sauce Labs Real Device Cloud",
+      "col_2": "https://saucelabs.com/platform/real-device-cloud",
+      "col_3": "Enables manual and automated testing on supported physical mobile devices hosted in the cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-824d-ba4b-818a222e1db0",
+      "col_1": "Apple Xcode Devices and Simulators",
+      "col_2": "https://developer.apple.com/documentation/xcode/devices-and-simulator",
+      "col_3": "Connect physical iPhones and iPads to Xcode for app installation, debugging, device management, and development testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a16af25c-f698-83e7-9198-010368a07fd6",
+      "col_1": "AWS Device Farm",
+      "col_2": "https://aws.amazon.com/device-farm/",
+      "col_3": "Offers access to a cloud device fleet for supported mobile testing workflows and automated test runs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

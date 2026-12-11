@@ -1,0 +1,166 @@
+{
+  "slug": "paymentmethods",
+  "notionId": "0ddaf25c-f698-82da-be9e-016835bbc27e",
+  "dbId": "4f3af25c-f698-83ce-8be3-01acf8929ccb",
+  "pageId": "7f1ed151-a18b-46ad-af35-272e43fff24b",
+  "pageTitle": "Payment Method Comparison Matrix",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 32 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Risk to Buyers",
+      "notionName": "Risk to Buyers",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Risk to Exporter",
+      "notionName": "Risk to Exporter",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Cost",
+      "notionName": "Cost",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Best For",
+      "notionName": "Best For",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_6",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "12aaf25c-f698-82ea-97fe-81091791b614",
+      "col_1": "Escrow (Platform-based payment)",
+      "col_2": "Low",
+      "col_3": "Low",
+      "col_4": "Medium (2–4%)",
+      "col_5": "E-commerce, cross-border SMEs",
+      "col_6": "A trusted third-party platform holds the buyer’s payment and releases it to the exporter once agreed conditions (such as delivery confirmation) are met. This provides balanced protection for both parties.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "871af25c-f698-8374-9ba7-8162fb6d4bab",
+      "col_1": "Open Account",
+      "col_2": "Low",
+      "col_3": "High",
+      "col_4": "Low",
+      "col_5": "Trusted partners, repeat orders",
+      "col_6": "The exporter ships the goods first and allows the buyer to pay later (for example in 30–90 days). This is convenient for buyers but exposes exporters to the highest risk of delayed or non-payment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b4af25c-f698-828c-9672-8183a6bb8e3c",
+      "col_1": "DA/DP (Documents Against Acceptance / Documents Against Payment)",
+      "col_2": "Low",
+      "col_3": "Medium",
+      "col_4": "Medium",
+      "col_5": "Established relationships",
+      "col_6": "The exporter ships goods and the bank releases shipping documents to the buyer either after payment (DP) or after accepting a future payment obligation (DA). Risk exists if the buyer refuses to pay or accept the documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72caf25c-f698-826f-a4a6-0153ac36d396",
+      "col_1": "Letter of Credit (LC)",
+      "col_2": "Low",
+      "col_3": "Low",
+      "col_4": "High (1–3% of transaction value)",
+      "col_5": "Large orders, new markets",
+      "col_6": "A bank guarantees payment to the exporter once all required shipping documents meet the terms of the Letter of Credit. This reduces risk for both parties but involves higher bank fees and documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50caf25c-f698-83fb-a4e1-011569349fb8",
+      "col_1": "Advance TT (Telegraphic Transfer)",
+      "col_2": "High",
+      "col_3": "Low",
+      "col_4": "Low (bank fees)",
+      "col_5": "New relationships, small orders",
+      "col_6": "The buyer sends payment to the exporter before the goods are shipped through an international bank transfer. This protects the exporter but exposes the buyer to risk since payment is made before receiving the goods.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

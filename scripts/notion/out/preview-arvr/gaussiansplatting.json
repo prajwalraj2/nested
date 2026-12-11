@@ -1,0 +1,124 @@
+{
+  "slug": "gaussiansplatting",
+  "notionId": "420af25c-f698-8092-85b7-dcf64db4c00b",
+  "dbId": "708af25c-f698-8345-8617-01e176687174",
+  "pageId": "ef4f77df-82ad-4634-8bf0-cafc2123676c",
+  "pageTitle": "Gaussian Splatting & NeRF Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1eeaf25c-f698-8206-8ec2-818d6fbba547",
+      "col_1": "Nerfstudio",
+      "col_2": "https://nerf.studio/",
+      "col_3": "Open-source framework for training and visualizing NeRF and Gaussian Splatting scenes. Includes a web viewer and export workflows for reconstructed scene data.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdbaf25c-f698-83f2-9039-010ab4aecf51",
+      "col_1": "SIBR Gaussian Splatting Viewer",
+      "col_2": "https://github.com/graphdeco-inria/gaussian-splatting",
+      "col_3": "Reference implementation of 3D Gaussian Splatting with tools for training and viewing reconstructed scenes. More technical than browser-based editors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b0af25c-f698-826e-b100-01f117832a6a",
+      "col_1": "gsplat",
+      "col_2": "https://github.com/nerfstudio-project/gsplat",
+      "col_3": "Open-source Python library for GPU-accelerated Gaussian Splatting rasterization. Best suited to developers building or customizing reconstruction and rendering pipelines.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b93af25c-f698-82d9-a547-81864e197a14",
+      "col_1": "COLMAP",
+      "col_2": "https://colmap.github.io/",
+      "col_3": "Estimates camera positions and reconstructs scene geometry from images. Commonly used to prepare camera data for NeRF and Gaussian Splatting pipelines.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-8292-bd3d-811d721ca9ab",
+      "col_1": "Postshot",
+      "col_2": "https://www.jawset.com/",
+      "col_3": "Desktop application for creating and working with Gaussian Splatting and neural scene reconstructions from captured imagery. Useful for artists who prefer a graphical workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "020af25c-f698-830b-a6fc-01687a841e02",
+      "col_1": "SuperSplat",
+      "col_2": "https://superspl.at/",
+      "col_3": "Browser-based editor for viewing and editing Gaussian Splatting scenes, including trimming and preparing splats for sharing or downstream use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "407af25c-f698-8342-bef1-01fdc8e2e098",
+      "col_1": "Luma AI",
+      "col_2": "https://lumalabs.ai/",
+      "col_3": "AI-powered capture and scene-generation platform associated with realistic 3D scene capture. Check current export options and compatibility with your intended XR workflow before choosing it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "194af25c-f698-8225-86d7-014880605fd4",
+      "col_1": "NVIDIA Instant-NGP",
+      "col_2": "https://github.com/NVlabs/instant-ngp",
+      "col_3": "Research framework for fast neural graphics primitives, including NeRF-style reconstruction and rendering. Useful for experimentation and rapid scene reconstruction.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

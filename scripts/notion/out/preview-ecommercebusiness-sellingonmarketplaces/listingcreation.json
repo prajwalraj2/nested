@@ -1,0 +1,124 @@
+{
+  "slug": "listingcreation",
+  "notionId": "41faf25c-f698-80a9-967f-f1b093a6b924",
+  "dbId": "c4faf25c-f698-83f5-8807-0180c2c3624d",
+  "pageId": "ee22ad89-0258-41b3-8e81-588b955cc674",
+  "pageTitle": "Marketplace listing creation and optimization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Coutries",
+  "rows": [
+    {
+      "id": "ec4af25c-f698-83fe-ba8c-01a07fd6abde",
+      "col_1": "Messho",
+      "col_2": "https://supplier.meesho.com/",
+      "col_3": "Strong in Tier 2/3 markets and reseller-based selling",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "19aaf25c-f698-82f2-95ba-01a716b0fe7c",
+      "col_1": "Tata CLiQ",
+      "col_2": "https://sellerzone.tatacliq.com/faces/commons/userLogin.jsp",
+      "col_3": "Marketplace owned by Tata Group.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "222af25c-f698-83b6-8ef2-01a0fa6a9c6f",
+      "col_1": "Snapdeal Seller",
+      "col_2": "https://sellers.snapdeal.com/",
+      "col_3": "Focuses on budget and unbranded products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f2faf25c-f698-8331-bc40-8120bf0a6a0d",
+      "col_1": "Myntra",
+      "col_2": "https://partners.myntrainfo.com/",
+      "col_3": "Premium fashion marketplace under Flipkart Group.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "02faf25c-f698-8310-b26f-01db4c89c771",
+      "col_1": "Pepperfry",
+      "col_2": "https://www.pepperfry.com/form/partners-partnerwithus.html",
+      "col_3": "Specialized marketplace for furniture brands and manufacturers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ccbaf25c-f698-824e-b816-81432b4f93c1",
+      "col_1": "Shopclues",
+      "col_2": "https://storemanager.shopclues.com/",
+      "col_3": "Popular for budget and wholesale-style products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c74af25c-f698-8220-b9ea-01acac521904",
+      "col_1": "Flipkart Seller Hub",
+      "col_2": "https://seller.flipkart.com/",
+      "col_3": "One of the largest Indian marketplaces owned by Walmart",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "45eaf25c-f698-826c-ae59-81b725ce8e2d",
+      "col_1": "Nykaa",
+      "col_2": "https://seller.nykaa.com/login",
+      "col_3": "One of the largest beauty-focused ecommerce platforms in India.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

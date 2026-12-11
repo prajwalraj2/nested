@@ -1,0 +1,220 @@
+{
+  "slug": "seotools",
+  "notionId": "6b2af25c-f698-82a2-8708-81050f7d174e",
+  "dbId": "256af25c-f698-8319-88ac-019d1c842ade",
+  "pageId": "6d0737c9-5000-4487-addc-a98c6c13a00a",
+  "pageTitle": "SEO Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool Name",
+      "notionName": "Tool Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b6faf25c-f698-82b6-aa58-0118a5f1b43b",
+      "col_1": "Moz",
+      "col_2": "https://moz.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Moz's \"Page Authority\" and \"Domain Authority\" metrics are widely used. It offers tools for keyword research, link building, and on-page optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edcaf25c-f698-8394-b143-01b20c496e07",
+      "col_1": "SEMrush",
+      "col_2": "https://www.semrush.com",
+      "col_3": "Free Plan Available",
+      "col_4": "Offers keyword research, competitor analysis, and backlink tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c6af25c-f698-82ec-b19d-8163041cb39a",
+      "col_1": "Yoast SEO",
+      "col_2": "https://yoast.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "A WordPress plugin that helps optimize content for search engines. | Provides on-page SEO analysis and suggestions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c05af25c-f698-83a3-a0a6-01d5351792e5",
+      "col_1": "Surfer SEO",
+      "col_2": "https://surferseo.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "On-page SEO tool that analyzes top-ranking pages and guides content optimization with a content score",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a4af25c-f698-8248-b656-814564ca4da7",
+      "col_1": "Mangools",
+      "col_2": "https://mangools.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "A suite of SEO tools for free with limited capabilities",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "588af25c-f698-83fc-ae83-81bc39baab97",
+      "col_1": "All in One SEO",
+      "col_2": "https://aioseo.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "WordPress SEO plugin for optimizing titles, meta descriptions, sitemaps, and on-page SEO",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6baf25c-f698-82fe-b8d1-01d902baaacc",
+      "col_1": "RankMath",
+      "col_2": "https://rankmath.com/",
+      "col_3": "Only Paid Plans",
+      "col_4": "Rank Math is the most powerful way to get BEST WordPress SEO tools added to your website.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dbaf25c-f698-82a2-b737-011057cf7bc4",
+      "col_1": "Sitebulb",
+      "col_2": "https://sitebulb.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Desktop website crawler with visual reports and prioritized hints for technical SEO audits",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a6af25c-f698-83e2-87a1-81934aa669e8",
+      "col_1": "Bing Webmaster Tool",
+      "col_2": "https://www.bing.com/webmasters/about",
+      "col_3": "Available for Free",
+      "col_4": "Get your site's performance data, take advantage of free SEO tools and analyse insights to improve your page rankings on Bing search results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b6af25c-f698-83e5-87a2-019f1c2cd728",
+      "col_1": "Screaming Frog SEO Spider",
+      "col_2": "https://www.screamingfrog.co.uk/seo-spider/",
+      "col_3": "Free Plan Available",
+      "col_4": "Desktop website crawler that audits sites for broken links, redirects, duplicate content, and on-page SEO issues",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "196af25c-f698-8254-aaac-010c3c9d2143",
+      "col_1": "Ahref",
+      "col_2": "https://ahrefs.com/",
+      "col_3": "Only Paid Plans",
+      "col_4": "All-in-one SEO toolset",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c5af25c-f698-8360-9a39-813e61a2bc12",
+      "col_1": "Serpstat",
+      "col_2": "https://serpstat.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "SEO platform for keyword research, rank tracking, site audits, and competitor analysis",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39eaf25c-f698-82d6-8b42-01bc1db2faf7",
+      "col_1": "LSI Graph",
+      "col_2": "https://lsigraph.com/",
+      "col_3": "Only Paid Plans",
+      "col_4": "Write SEO Content with Confidence And 10X Your Site's Traffic",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-8389-be00-813744177c8f",
+      "col_1": "SE Ranking",
+      "col_2": "https://seranking.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "All-in-one SEO platform for rank tracking, site audits, backlink checks, and competitor analysis",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d35af25c-f698-83ab-9261-81e30f2bad17",
+      "col_1": "SmallSEO Tools",
+      "col_2": "https://smallseotools.com/",
+      "col_3": "Available for Free",
+      "col_4": "A complete set of text tools is now at your fingertips. Check plagiarism, rewrite an article, run a spell checker, count words or change text case.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "828af25c-f698-830a-8e06-01ff4f4a2db7",
+      "col_1": "Google Search Console",
+      "col_2": "https://search.google.com/search-console",
+      "col_3": "Available for Free",
+      "col_4": "Free Google tool to monitor your site's search performance, indexing status, and fix SEO issues",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e11af25c-f698-82a6-a2b2-01f91cb6528b",
+      "col_1": "Ubersuggest",
+      "col_2": "https://neilpatel.com/ubersuggest/",
+      "col_3": "Free Trial Available",
+      "col_4": "Ubersuggest is a free powerful SEO tool that shows you keywords monthly search volume, CPC & competition data",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

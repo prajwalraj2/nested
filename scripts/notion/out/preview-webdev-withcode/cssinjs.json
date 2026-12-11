@@ -1,0 +1,152 @@
+{
+  "slug": "cssinjs",
+  "notionId": "51aaf25c-f698-820f-bb93-01b778f969ae",
+  "dbId": "a3baf25c-f698-8388-8c98-018e94416b72",
+  "pageId": "4e689ce8-185f-4a48-a636-bc882a26bb85",
+  "pageTitle": "CSS-in-JS & Styling Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "243af25c-f698-831d-b92c-01154e6fdb8b",
+      "col_1": "Goober",
+      "col_2": "https://goober.rocks/",
+      "col_3": "Small CSS-in-JS library with a styled-components-like API, useful when bundle size is a priority.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a97af25c-f698-83fb-9cc7-01b5f975c8d3",
+      "col_1": "Fela",
+      "col_2": "https://fela.js.org/",
+      "col_3": "Atomic CSS-in-JS engine that generates styles from JavaScript objects and supports dynamic rules, theming, and framework integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "968af25c-f698-82e0-bf1e-81a7567f47b4",
+      "col_1": "JSS",
+      "col_2": "https://cssinjs.org/",
+      "col_3": "JavaScript-based styling system with plugins and dynamic style generation, historically used in React ecosystems and existing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "134af25c-f698-8278-bec3-01942f0a55e5",
+      "col_1": "Stitches",
+      "col_2": "https://stitches.dev/",
+      "col_3": "CSS-in-JS library with variants, theming, and component styling APIs. Treat it as a legacy or maintenance-oriented option rather than a first choice for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "484af25c-f698-8326-a96f-81f343211fc2",
+      "col_1": "Linaria",
+      "col_2": "https://linaria.dev/",
+      "col_3": "Zero-runtime CSS-in-JS library that extracts styles into static CSS during compilation while allowing component-oriented styling syntax.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e2af25c-f698-8337-a79c-81eb19917ff5",
+      "col_1": "StyleX",
+      "col_2": "https://stylexjs.com/",
+      "col_3": "Styling system developed at Meta that compiles styles into optimized CSS, with predictable composition and support for large component-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "651af25c-f698-824b-8623-816e2375ba5a",
+      "col_1": "Panda CSS",
+      "col_2": "https://panda-css.com/",
+      "col_3": "Build-time CSS-in-JS framework that generates type-safe styling utilities and recipes from a configurable design system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "286af25c-f698-82c5-9397-81f31d2cd7fd",
+      "col_1": "Styletron",
+      "col_2": "https://styletron.org/",
+      "col_3": "Styling engine with atomic CSS generation and component integrations for building applications with reusable, dynamic styles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "716af25c-f698-82de-9b23-817b7adf8618",
+      "col_1": "Vanilla Extract",
+      "col_2": "https://vanilla-extract.style/",
+      "col_3": "TypeScript-based styling system that generates static CSS at build time, providing type-safe design tokens and component styles without runtime CSS generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a87af25c-f698-822e-bcd4-015c8e5eada0",
+      "col_1": "Astroturf",
+      "col_2": "https://github.com/astroturfcss/astroturf",
+      "col_3": "Build-time CSS extraction tool that lets developers author component-oriented styles in JavaScript while emitting regular CSS. Check current maintenance before adopting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "263af25c-f698-82d0-a781-017ee6bfffcf",
+      "col_1": "styled-components",
+      "col_2": "https://styled-components.com/",
+      "col_3": "Popular React styling library that lets developers write CSS inside JavaScript template literals and create reusable, theme-aware styled components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-8365-a096-81200f72d5c1",
+      "col_1": "Emotion",
+      "col_2": "https://emotion.sh/",
+      "col_3": "CSS-in-JS library supporting inline style objects, tagged-template CSS, theming, and component-scoped styling, with integrations for React.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

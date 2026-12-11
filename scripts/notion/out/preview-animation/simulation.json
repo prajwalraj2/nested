@@ -1,0 +1,138 @@
+{
+  "slug": "simulation",
+  "notionId": "50caf25c-f698-823f-a193-81d7fbbc14ff",
+  "dbId": "825af25c-f698-8280-a29c-01d6bfe3051f",
+  "pageId": "b542f782-6a60-4bed-9a11-fd0382a0a40c",
+  "pageTitle": "Procedural Animation, Physics & Simulation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eadaf25c-f698-82cc-b429-01cc095da0af",
+      "col_1": "Houdini Core",
+      "col_2": "https://www.sidefx.com/products/houdini/core-features/",
+      "col_3": "Procedural 3D creation and animation workflows, including reusable node-based systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ebaf25c-f698-8252-a0b2-013b901ed497",
+      "col_1": "Unity Visual Effect Graph",
+      "col_2": "https://docs.unity3d.com/Manual/VFXGraph.html",
+      "col_3": "GPU-based node system for creating complex real-time particle effects and simulations in Unity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07baf25c-f698-8346-b70a-01a827ff10cb",
+      "col_1": "Houdini FX",
+      "col_2": "https://www.sidefx.com/products/houdini/fx-features/",
+      "col_3": "Industry-standard procedural VFX and simulation software for fluids, destruction, fire, smoke, particles, grains, and cloth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03daf25c-f698-8305-aac9-81749a0044e4",
+      "col_1": "Unreal Engine Chaos Physics",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/physics-in-unreal-engine",
+      "col_3": "Real-time physics for destruction, rigid bodies, cloth, ragdolls, hair, vehicles, and physical animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b1af25c-f698-831a-b53a-8174ebc9b32d",
+      "col_1": "Autodesk Maya Bifrost",
+      "col_2": "https://help.autodesk.com/view/BIFROST/ENU/",
+      "col_3": "Node-based procedural effects and simulations in Maya, including fluids, explosions, scattering, and custom effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cdaf25c-f698-82df-adfc-81376b3a2e29",
+      "col_1": "Unreal Engine Niagara",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/niagara-overview",
+      "col_3": "Node-based real-time particle and visual-effects system for games, cinematics, and interactive animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9deaf25c-f698-83ae-a6c9-8145bbf9cbb7",
+      "col_1": "Blender Simulation Zones",
+      "col_2": "https://docs.blender.org/manual/en/dev/physics/simulation_nodes.html",
+      "col_3": "Create simulations in Geometry Nodes where earlier frames influence later frames.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c72af25c-f698-83be-8f3a-01f9f5f2c88a",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Free, open-source 3D software with rigid bodies, cloth, particles, fluids, soft bodies, hair, and Geometry Nodes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "851af25c-f698-835f-b502-01791de1e030",
+      "col_1": "Cinema 4D Simulation System",
+      "col_2": "https://help.maxon.net/c4d/en-us/Content/html/Simulation.html",
+      "col_3": "Rigid-body, soft-body, cloth, rope, particles, and Pyro simulations for animation and motion graphics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a80af25c-f698-8344-ae48-8135e76f0794",
+      "col_1": "Blender Geometry Nodes",
+      "col_2": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/",
+      "col_3": "Build procedural animation systems, motion effects, geometry-based setups, and custom node workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

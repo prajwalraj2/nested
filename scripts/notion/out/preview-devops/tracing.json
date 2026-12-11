@@ -1,0 +1,145 @@
+{
+  "slug": "tracing",
+  "notionId": "031af25c-f698-82ef-b4aa-013ac17e6a7b",
+  "dbId": "f39af25c-f698-825c-8d8f-81265999caaf",
+  "pageId": "6b58bb84-b19d-420a-97f1-4d8c2f1c29d7",
+  "pageTitle": "Tracing Distributed Tracing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "79caf25c-f698-8215-b22a-013e3eecfcca",
+      "col_1": "Honeycomb",
+      "col_2": "https://www.honeycomb.io/",
+      "col_3": "Observability platform built around high-cardinality events and distributed tracing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-82db-b18e-8196ec13b8ca",
+      "col_1": "Dynatrace Distributed Tracing",
+      "col_2": "https://www.dynatrace.com/platform/distributed-tracing/",
+      "col_3": "Automated distributed tracing and service dependency analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a6af25c-f698-8203-b4c4-8157b4262390",
+      "col_1": "New Relic Distributed Tracing",
+      "col_2": "https://newrelic.com/platform/distributed-tracing",
+      "col_3": "Distributed tracing for analyzing requests across interconnected services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45baf25c-f698-8211-81e3-81b693047e3a",
+      "col_1": "Datadog APM",
+      "col_2": "https://www.datadoghq.com/product/apm/",
+      "col_3": "Distributed tracing and service dependency analysis within Datadog APM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-8247-9fad-015489e6473b",
+      "col_1": "Elastic APM",
+      "col_2": "https://www.elastic.co/observability/application-performance-monitoring",
+      "col_3": "APM platform providing distributed tracing across applications and services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a7af25c-f698-82af-89c9-817d15377da8",
+      "col_1": "SigNoz",
+      "col_2": "https://signoz.io/",
+      "col_3": "Open-source observability platform with OpenTelemetry-native distributed tracing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "470af25c-f698-8246-a2c0-81881a0ece33",
+      "col_1": "Zipkin",
+      "col_2": "https://zipkin.io/",
+      "col_3": "Distributed tracing system for tracking latency and service dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "648af25c-f698-82e6-b6fc-01cbb1c589ce",
+      "col_1": "Grafana Tempo",
+      "col_2": "https://grafana.com/oss/tempo/",
+      "col_3": "Scalable distributed tracing backend designed for cloud-native environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "820af25c-f698-83e6-9fc0-01896398ac03",
+      "col_1": "Jaeger",
+      "col_2": "https://www.jaegertracing.io/",
+      "col_3": "Open-source distributed tracing platform for monitoring requests across services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "651af25c-f698-822c-81f6-01f1c6a84a21",
+      "col_1": "Grafana Beyla",
+      "col_2": "https://grafana.com/oss/beyla/",
+      "col_3": "eBPF-based application auto-instrumentation for generating traces and network telemetry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd6af25c-f698-82eb-99b4-011b456cfac2",
+      "col_1": "OpenTelemetry",
+      "col_2": "https://opentelemetry.io/",
+      "col_3": "Open standard and framework for collecting distributed traces and other telemetry.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

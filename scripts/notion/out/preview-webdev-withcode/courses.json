@@ -1,0 +1,228 @@
+{
+  "slug": "courses",
+  "notionId": "13caf25c-f698-83ec-9520-0139bd26fc28",
+  "dbId": "170af25c-f698-8225-bfbf-81ecb58c0a7f",
+  "pageId": "97ee4d2c-acc8-47eb-8c4d-ac29f19c1b49",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "150af25c-f698-8345-bf54-01fdbb1ff352",
+      "col_1": "Node.js, Express, MongoDB & More: The Complete Bootcamp 2024",
+      "col_2": "https://www.udemy.com/course/nodejs-express-mongodb-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "Master Node by building a real-world RESTful API and web app (with authentication, Node.js security, payments & more)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-839a-9fc7-0104fbf54a7c",
+      "col_1": "App Academy",
+      "col_2": "https://www.appacademy.io/course/software-engineering/",
+      "col_3": "Paid Course",
+      "col_4": "Intensive software engineering training covering full-stack web development, programming, databases, algorithms, and professional engineering skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad1af25c-f698-8384-92fd-818f9f824858",
+      "col_1": "The Complete Web Developer Course 3.0",
+      "col_2": "https://www.udemy.com/course/the-complete-web-developer-course-2/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Web Development in 2023! Build apps, website, projects using HTML, CSS, Javascript, PHP, Python, MySQL & more!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b7af25c-f698-8316-919e-813acf65cff4",
+      "col_1": "Full Stack Academy",
+      "col_2": "https://www.fullstackacademy.com/",
+      "col_3": "Paid Course",
+      "col_4": "Career-focused software engineering training with full-stack web development and immersive programming programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "918af25c-f698-83b2-a644-8197c5fbcff4",
+      "col_1": "Build Responsive Real-World Websites with HTML and CSS",
+      "col_2": "https://www.udemy.com/course/design-and-develop-a-killer-website-with-html5-and-css3/",
+      "col_3": "Paid Course",
+      "col_4": "Learn modern HTML5, CSS3 and web design by building a stunning website for your portfolio! Includes flexbox and CSS Grid",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-83af-ac79-014e4eccfbc7",
+      "col_1": "IBM Full Stack Software Developer",
+      "col_2": "https://www.coursera.org/professional-certificates/ibm-full-stack-cloud-developer",
+      "col_3": "Free to Audit",
+      "col_4": "Full-stack program covering frontend development, backend development, databases, APIs, containers, cloud technologies, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d44af25c-f698-8220-8d05-8103b3038fce",
+      "col_1": "Diploma in E-Commerce Web Development",
+      "col_2": "https://alison.com/course/diploma-in-e-commerce-web-development",
+      "col_3": "Free Course",
+      "col_4": "Learn how to build an e-commerce website from scratch using PHP and SQL with this free online web development course.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86daf25c-f698-83e1-b3f7-812fc222f87c",
+      "col_1": "Codecademy Web Development",
+      "col_2": "https://www.codecademy.com/catalog/subject/web-development",
+      "col_3": "Paid Course",
+      "col_4": "Interactive web development curriculum covering HTML, CSS, JavaScript, React, Node.js, SQL, and full-stack development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff4af25c-f698-829b-81a4-81559c1db0b3",
+      "col_1": "Full Stack Web Developer Learning Path",
+      "col_2": "https://codedamn.com/learning-path/fullstack",
+      "col_3": "Paid Course",
+      "col_4": "This Learning path includes tens of courses, projects, coding exercises, interview kits and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86eaf25c-f698-826c-b790-012d02c3b5aa",
+      "col_1": "Scrimba",
+      "col_2": "https://scrimba.com/courses",
+      "col_3": "Paid Course",
+      "col_4": "Interactive coding courses covering frontend development, JavaScript, React, TypeScript, CSS, and full-stack web development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36caf25c-f698-823f-8c61-819a7e6c2387",
+      "col_1": "The Web Developer Bootcamp 2023",
+      "col_2": "https://www.udemy.com/course/the-web-developer-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "10 Hours of React just added. Become a Developer With ONE course - HTML, CSS, JavaScript, React, Node, MongoDB and More!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f83af25c-f698-826d-8aac-81fefbcb149e",
+      "col_1": "Master.dev",
+      "col_2": "https://master.dev/courses/",
+      "col_3": "Paid Course",
+      "col_4": "In-depth professional courses covering JavaScript, TypeScript, CSS, React, Node.js, web performance, architecture, and frontend engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "053af25c-f698-8259-a386-0112e63b563b",
+      "col_1": "Frontend Masters",
+      "col_2": "https://frontendmasters.com/",
+      "col_3": "Paid Course",
+      "col_4": "In-Depth Frontend & Full stack Courses | Paid Frontend courses from different industry experts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "412af25c-f698-8356-969f-019b841adb27",
+      "col_1": "Full Stack Open",
+      "col_2": "https://fullstackopen.com/en/",
+      "col_3": "Free Course",
+      "col_4": "Free advanced full-stack course covering React, Node.js, REST APIs, GraphQL, TypeScript, testing, CI/CD, containers, and databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c0af25c-f698-829b-84d5-011e85b47593",
+      "col_1": "Meta Front-End Developer Professional Certificate",
+      "col_2": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+      "col_3": "Free to Audit",
+      "col_4": "Programming in JavaScript | Version Control | ReactJS | Principle of UI/UX",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8baf25c-f698-8332-8f4e-013189e77e7d",
+      "col_1": "freeCodeCamp",
+      "col_2": "https://www.freecodecamp.org/learn/",
+      "col_3": "Free Course",
+      "col_4": "Free interactive curriculum covering responsive web design, JavaScript, frontend libraries, backend development, APIs, databases, and full-stack development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "125af25c-f698-82d9-b1d6-01c307266a7a",
+      "col_1": "The Complete 2023 Web Development Bootcamp",
+      "col_2": "https://www.udemy.com/course/the-complete-web-development-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "Become a Full-Stack Web Developer with just ONE course. HTML, CSS, Javascript, Node, React, PostgreSQL, Web3 and DApps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd4af25c-f698-8347-b35e-81a447f5cd9e",
+      "col_1": "The Odin Project",
+      "col_2": "https://www.theodinproject.com/",
+      "col_3": "Free Course",
+      "col_4": "Free, project-based full-stack web development curriculum covering HTML, CSS, JavaScript, Git, Node.js, databases, and full-stack projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

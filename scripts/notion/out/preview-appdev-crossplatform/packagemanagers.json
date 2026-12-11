@@ -1,0 +1,173 @@
+{
+  "slug": "packagemanagers",
+  "notionId": "d07af25c-f698-822c-8d93-81bbd06a4892",
+  "dbId": "3f1af25c-f698-8294-98ad-014b546bcd60",
+  "pageId": "88b79550-7a9f-484b-9955-026bb9df4af9",
+  "pageTitle": "Package Managers & Dependency Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "11eaf25c-f698-82e6-9e4a-813f7bca9c90",
+      "col_1": "Dependabot",
+      "col_2": "https://docs.github.com/en/code-security/dependabot",
+      "col_3": "Detects outdated or vulnerable dependencies and opens automated update pull requests on GitHub.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70caf25c-f698-8320-a4f1-012b776a1e6b",
+      "col_1": "Renovate",
+      "col_2": "https://docs.renovatebot.com/",
+      "col_3": "Automates dependency update pull requests and helps maintain package versions across application repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c41af25c-f698-82c6-a85d-811f6683153f",
+      "col_1": "Verdaccio",
+      "col_2": "https://www.verdaccio.org/",
+      "col_3": "Self-hosted private npm-compatible registry for managing and distributing JavaScript packages within teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-831c-8609-816a96cd3d39",
+      "col_1": "GitHub Packages",
+      "col_2": "https://github.com/features/packages",
+      "col_3": "Hosts private and public packages, including npm and container packages, for application teams and shared libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e41af25c-f698-82ba-98fa-01871ba66695",
+      "col_1": "JitPack",
+      "col_2": "https://jitpack.io/",
+      "col_3": "Builds and distributes JVM libraries directly from Git repositories for use as Gradle or Maven dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89daf25c-f698-8313-9420-01fb6a81324d",
+      "col_1": "NuGet",
+      "col_2": "https://www.nuget.org/",
+      "col_3": "Package manager for .NET libraries used in .NET MAUI and other C# application projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac8af25c-f698-8211-b2d5-81b8f71b48d7",
+      "col_1": "Maven",
+      "col_2": "https://maven.apache.org/",
+      "col_3": "Java project and dependency management tool used to resolve libraries and standardize JVM build configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "526af25c-f698-83bb-9a99-81cd272ae01e",
+      "col_1": "Gradle",
+      "col_2": "https://gradle.org/",
+      "col_3": "Build and dependency management system used by Android applications and Kotlin Multiplatform projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7daf25c-f698-821a-adb8-010541ca87f3",
+      "col_1": "Swift Package Manager",
+      "col_2": "https://swift.org/documentation/package-manager/",
+      "col_3": "Apple's ecosystem's package manager for managing Swift libraries and dependencies in native iOS projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b0af25c-f698-824a-a18c-81229589b1a5",
+      "col_1": "CocoaPods",
+      "col_2": "https://cocoapods.org/",
+      "col_3": "Dependency manager for Swift and Objective-C libraries, commonly used by iOS projects and Flutter or React Native integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce9af25c-f698-8322-9a81-8111c1cd5dba",
+      "col_1": "pub",
+      "col_2": "https://dart.dev/tools/pub",
+      "col_3": "Dart's package manager for adding dependencies, resolving versions, and publishing reusable packages for Dart and Flutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22faf25c-f698-8251-98d5-8112ef1a1b43",
+      "col_1": "Bun",
+      "col_2": "https://bun.sh/",
+      "col_3": "JavaScript runtime and toolkit that includes a fast package manager for JavaScript and TypeScript projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc8af25c-f698-82f0-959c-814494e3cd2a",
+      "col_1": "Yarn",
+      "col_2": "https://yarnpkg.com/",
+      "col_3": "JavaScript package manager for installing dependencies and managing reproducible project environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "414af25c-f698-8240-8a52-8188f9ef626a",
+      "col_1": "pnpm",
+      "col_2": "https://pnpm.io/",
+      "col_3": "Efficient JavaScript package manager with a content-addressable store and strong support for monorepos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edbaf25c-f698-8358-9969-01a89f851fa7",
+      "col_1": "npm",
+      "col_2": "https://www.npmjs.com/",
+      "col_3": "Default package manager for Node.js projects, widely used for React Native, Expo, Ionic, and related JavaScript tooling.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

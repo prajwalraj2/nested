@@ -1,0 +1,110 @@
+{
+  "slug": "facebookgroups",
+  "notionId": "59caf25c-f698-823e-aede-0146619cb6c7",
+  "dbId": "c70af25c-f698-831e-b03a-81b7c8cbef10",
+  "pageId": "6493c84c-f76c-4ac6-b475-cecd2e2585f0",
+  "pageTitle": "Facebook Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 50 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "426af25c-f698-8061-aaf6-c24b5299b0db",
+      "col_1": "Data Science, Machine Learning, Deep Learning and Artificial Intelligence",
+      "col_2": "https://www.facebook.com/groups/251502155764625/",
+      "col_3": "Community for data science, machine learning, deep learning, and AI topics, news, and learning resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "369af25c-f698-83de-a06a-01a6bae0ab27",
+      "col_1": "Big Data, Data Science, Data Mining & Statistics",
+      "col_2": "https://www.facebook.com/groups/bigdatastatistics/",
+      "col_3": "Community for discussing big data, data science, data mining, and statistics, including tools, methods, and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b64af25c-f698-83f1-82ce-0112abef6a0b",
+      "col_1": "Beginning Data Science, Analytics, Machine Learning, Data Mining, R, Python",
+      "col_2": "https://www.facebook.com/groups/995474220466742/",
+      "col_3": "Beginner-friendly group for learning data science, analytics, and machine learning with R and Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "598af25c-f698-82d2-bb9a-812ef201cd20",
+      "col_1": "Data Science",
+      "col_2": "https://www.facebook.com/groups/DataScienceGroup/",
+      "col_3": "General data science community for sharing articles, questions, tools, and news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a24af25c-f698-826f-8d9e-8184dabc1c12",
+      "col_1": "Data Science / Analytics Career Discussion & Jobs",
+      "col_2": "https://www.facebook.com/groups/182252138940319/",
+      "col_3": "Group for data science and analytics careers, covering job postings, interview advice, and career discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "524af25c-f698-82e4-ac53-0129fc4e225f",
+      "col_1": "Data Science with Python and Machine Learning",
+      "col_2": "https://www.facebook.com/groups/1276179282431647/",
+      "col_3": "Community for data science and machine learning using Python, with questions, tutorials, and project sharing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

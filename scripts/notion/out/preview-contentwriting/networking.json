@@ -1,0 +1,96 @@
+{
+  "slug": "networking",
+  "notionId": "8d0af25c-f698-838a-b52c-81d9bdcd9af0",
+  "dbId": "820af25c-f698-8208-bfea-813ff46cc400",
+  "pageId": "ec250d1b-b567-47f3-9cb0-3b31c4ac6e74",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "920af25c-f698-830d-b40c-012ff9bbda33",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/topics/writing/",
+      "col_3": "Find local design groups, meetups, workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e76af25c-f698-8277-87b1-01986a879a03",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/d/ca--san-francisco/writing/",
+      "col_3": "Discover design events, workshops, conferences, and creative meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "822af25c-f698-8213-b6d1-0158c0b7a486",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Discover design talks, creative workshops, meetups, and conferences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a19af25c-f698-8354-a9a1-818da366f104",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Discover and register for design workshops, conferences, and creative events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

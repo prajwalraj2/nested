@@ -1,0 +1,159 @@
+{
+  "slug": "globaltradedata",
+  "notionId": "05aaf25c-f698-8280-b360-01079d29953b",
+  "dbId": "be1af25c-f698-834b-8ef2-01568c1dee0a",
+  "pageId": "6d4ba69c-ce1a-41b2-b3ea-741f07547fec",
+  "pageTitle": "Global Import–Export Trade Data & Statistics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dbdaf25c-f698-8289-9f89-813a27f8c047",
+      "col_1": "WTO Tariff & Trade Data",
+      "col_2": "https://ttd.wto.org/",
+      "col_3": "Analyse bilateral trade relationships, imports, exports, product categories, tariffs and trade patterns across more than 150 economies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6daf25c-f698-82ce-832f-016cbf65e3c0",
+      "col_1": "WTO Trade Data & Statistics",
+      "col_2": "https://www.wto.org/english/res_e/statis_e/statis_e.htm",
+      "col_3": "WTO's collection of interactive trade dashboards, global trade trends, statistics, trade profiles and analytical publications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b45af25c-f698-82f3-8940-815c9b89d825",
+      "col_1": "The Observatory of Economic Complexity (OEC)",
+      "col_2": "https://oec.world/",
+      "col_3": "Interactive platform for exploring global trade flows, product exports/imports, trading partners, economic complexity and country comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec8af25c-f698-839a-8dd5-010e75f7f8c4",
+      "col_1": "USITC DataWeb",
+      "col_2": "https://dataweb.usitc.gov/",
+      "col_3": "Official US international trade database for analysing US imports and exports by product, country, trade partner and period.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "615af25c-f698-832d-8ffe-814e20515b0d",
+      "col_1": "Eurostat International Trade Database",
+      "col_2": "https://ec.europa.eu/eurostat/web/international-trade-in-goods/database",
+      "col_3": "Detailed European Union import/export statistics by product and partner country, including monthly and annual data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c8af25c-f698-82e1-9d5a-01dea837b2bd",
+      "col_1": "UNCTAD Data Hub",
+      "col_2": "https://unctadstat.unctad.org/",
+      "col_3": "Global trade and development statistics covering merchandise trade, services, investment, commodities and economic indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "466af25c-f698-821b-b794-0138a6e703a8",
+      "col_1": "World Bank WITS",
+      "col_2": "https://wits.worldbank.org/",
+      "col_3": "World Integrated Trade Solution combines access to major trade and tariff databases, including UN Comtrade, WTO and UNCTAD data. Offers trade analysis tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "984af25c-f698-828f-8fa5-81b648ac4ff0",
+      "col_1": "World Integrated Trade Data",
+      "col_2": "https://www.worldbank.org/en/topic/trade",
+      "col_3": "World Bank trade research, statistics, market access information and international trade analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "879af25c-f698-82f0-8b1f-8107bc854b86",
+      "col_1": "WTO Stats Portal",
+      "col_2": "https://stats.wto.org/",
+      "col_3": "Official WTO database for global merchandise trade, commercial services trade, trade values, volumes and country-level statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "794af25c-f698-838b-80e0-014dc1c8f6d0",
+      "col_1": "Trade Data Monitor (TDM)",
+      "col_2": "https://tradedatamonitor.com/",
+      "col_3": "International merchandise trade statistics, country-level import/export trends and product-level market analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e94af25c-f698-831b-a010-817e3918022c",
+      "col_1": "ITC Trade Map",
+      "col_2": "https://www.trademap.org/",
+      "col_3": "International Trade Centre platform for analysing export performance, international demand, alternative markets, competing suppliers and product-level trade flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffaaf25c-f698-8238-a225-8174803d534a",
+      "col_1": "OECD Data Explorer",
+      "col_2": "https://data-explorer.oecd.org/",
+      "col_3": "International trade, global value chains, trade in services, economic indicators and cross-country statistical datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "624af25c-f698-8289-a346-01ac770d78e4",
+      "col_1": "UN Comtrade",
+      "col_2": "https://comtradeplus.un.org/",
+      "col_3": "One of the most important global trade databases. Provides annual and monthly import/export statistics by product and trading partner for around 200 countries. Supports downloads and API access.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

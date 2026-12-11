@@ -1,0 +1,180 @@
+{
+  "slug": "editorextensions",
+  "notionId": "03caf25c-f698-839c-80f8-013a9d6c8901",
+  "dbId": "5a5af25c-f698-822a-8d51-8181de0c8050",
+  "pageId": "e85c532f-08da-4223-b0d7-2182a5fe8301",
+  "pageTitle": "Editor Extensions & Essential Plugins",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "133af25c-f698-82a4-87e7-81ddc9ba0cb1",
+      "col_1": "Thunder Client",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client",
+      "col_3": "Lightweight REST API client integrated into VS Code for sending requests, managing collections, using environment variables, and testing responses. (Thunder Client)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e38af25c-f698-82de-bb26-0151c4a74277",
+      "col_1": "Dev Containers",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers",
+      "col_3": "Opens projects inside Docker-based development containers for consistent, reproducible development environments. (VS Code Marketplace)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26daf25c-f698-83a9-8007-812a55bc505b",
+      "col_1": "Remote - SSH",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh",
+      "col_3": "Connects VS Code to remote machines over SSH so code, tools, and terminal commands can run on the remote host. (VS Code Marketplace)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a17af25c-f698-826e-873e-0179702be0ec",
+      "col_1": "GitHub Pull Requests",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github",
+      "col_3": "Lets developers review pull requests, inspect changes, manage comments, and work with GitHub issues directly in VS Code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f43af25c-f698-82a4-a3a0-8100f9573637",
+      "col_1": "Error Lens",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=usernamehw.errorlens",
+      "col_3": "Displays diagnostic errors and warnings inline in the editor, making issues easier to spot while coding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c4af25c-f698-8201-b7f8-8177b60d3566",
+      "col_1": "Path Intellisense",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=christian-kohler.path-intellisense",
+      "col_3": "Autocompletes file and directory paths in import statements and other strings, reducing path errors in large projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7abaf25c-f698-83d0-beba-0175e038dcd8",
+      "col_1": "Live Server",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer",
+      "col_3": "Starts a local development server for static web projects and refreshes the browser when files change.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2afaf25c-f698-8362-8131-018f76f844c8",
+      "col_1": "Import Cost",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost",
+      "col_3": "Estimates the size of imported JavaScript and TypeScript packages inline, helping developers spot potentially heavy dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb0af25c-f698-824f-8e0a-81b726c21414",
+      "col_1": "Tailwind CSS IntelliSense",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss",
+      "col_3": "Provides Tailwind CSS autocomplete, syntax highlighting, linting, and hover previews for utility classes. (Tailwind CSS)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ecaf25c-f698-8347-954a-0119400a4f52",
+      "col_1": "EditorConfig",
+      "col_2": "https://editorconfig.org/",
+      "col_3": "Helps maintain consistent indentation, line endings, and basic formatting conventions across editors and development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0daf25c-f698-82eb-8884-0112d3bfefb5",
+      "col_1": "GitLens",
+      "col_2": "https://gitlens.amod.io/",
+      "col_3": "Enhances Git workflows inside supported editors with inline blame annotations, commit history, file history, and code authorship insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-831f-9aaa-81cd5ef62a80",
+      "col_1": "Docker",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker",
+      "col_3": "Adds container-oriented workflows for viewing images and containers, managing Docker resources, and working with containerized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "264af25c-f698-823f-8ee1-811b701171f4",
+      "col_1": "ESLint",
+      "col_2": "https://eslint.org/",
+      "col_3": "JavaScript and TypeScript linting tool with editor integrations that identify potential bugs, enforce coding rules, and improve code quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29daf25c-f698-82c6-b61d-811b12a42095",
+      "col_1": "Playwright Test for VS Code",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright",
+      "col_3": "Supports running and debugging Playwright browser tests from the editor, including test discovery and browser-based inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8eaf25c-f698-82f6-88ab-015691631cbb",
+      "col_1": "Prettier",
+      "col_2": "https://prettier.io/",
+      "col_3": "Opinionated code formatter for JavaScript, TypeScript, HTML, CSS, JSON, and other formats. Helps maintain consistent formatting across a project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbfaf25c-f698-83ae-9453-8137a270d6c0",
+      "col_1": "REST Client",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=humao.rest-client",
+      "col_3": "Sends HTTP requests directly from .http or .rest files, making API testing convenient alongside application code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

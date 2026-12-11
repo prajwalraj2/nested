@@ -1,0 +1,236 @@
+{
+  "slug": "courses",
+  "notionId": "b86af25c-f698-82d8-8162-811240b1742a",
+  "dbId": "f0caf25c-f698-82c2-8ef0-01a539a3ddcf",
+  "pageId": "b934d6de-f4bb-4bbe-a8fe-a4fb496165aa",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 143 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "4e0af25c-f698-82bc-b6b8-81e05cd9a487",
+      "col_1": "A Cloud Guru",
+      "col_2": "https://www.pluralsight.com/cloud-guru",
+      "col_3": "Paid Course",
+      "col_4": "Cloud and DevOps training with hands-on labs covering AWS, Azure, Google Cloud, Kubernetes, infrastructure, and cloud engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daeaf25c-f698-8277-83be-0155d076eecb",
+      "col_1": "HashiCorp Developer / Learn",
+      "col_2": "https://developer.hashicorp.com/tutorials",
+      "col_3": "Free Course",
+      "col_4": "Official tutorials and learning resources for Terraform, Vault, Consul, Nomad, Packer, and infrastructure automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "781af25c-f698-8339-bf40-0163117db92b",
+      "col_1": "Red Hat Training",
+      "col_2": "https://www.redhat.com/en/services/training-and-certification",
+      "col_3": "Paid Course",
+      "col_4": "Professional training covering Linux, Ansible, containers, Kubernetes/OpenShift, automation, system administration, and hybrid cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12eaf25c-f698-8346-886c-8171bfe7934c",
+      "col_1": "Professional Cloud DevOps Engineer Certification",
+      "col_2": "https://www.cloudskillsboost.google/",
+      "col_3": "Free to Audit",
+      "col_4": "Hands-on Google Cloud training covering Kubernetes, cloud infrastructure, DevOps, SRE, automation, networking, and security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5eaf25c-f698-8390-bccc-01bfd3d773ed",
+      "col_1": "Microsoft Learn — DevOps Engineer",
+      "col_2": "https://learn.microsoft.com/en-us/training/career-paths/devops-engineer",
+      "col_3": "Free Course",
+      "col_4": "Official Microsoft DevOps learning path covering source control, CI/CD, infrastructure as code, security, monitoring, Azure DevOps, and GitHub. (Microsoft Learn)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a08af25c-f698-82d2-ae86-0148457db5b1",
+      "col_1": "Introduction to DevOps and Site Reliability Engineering",
+      "col_2": "https://training.linuxfoundation.org/training/introduction-to-devops-and-site-reliability-engineering-lfs162/",
+      "col_3": "Free Course",
+      "col_4": "Learn how to start transforming your organization using the principles and practices of DevOps in this free course.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-8364-91ab-01a747989d05",
+      "col_1": "AWS Skill Builder",
+      "col_2": "https://skillbuilder.aws/",
+      "col_3": "Free to Audit",
+      "col_4": "AWS's official learning platform with courses and learning plans covering cloud infrastructure, DevOps, containers, automation, CI/CD, and AWS services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07eaf25c-f698-825f-8c37-81f12c7eb4a7",
+      "col_1": "DevOps Mastery Specialization",
+      "col_2": "https://www.coursera.org/specializations/devops-mastery",
+      "col_3": "Free to Audit",
+      "col_4": "Gain hands-on experience with key DevOps tools like Git, Jenkins, Docker, Kubernetes, Ansible, Terraform, and Python, enabling you to automate and streamline IT processes effectively.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbfaf25c-f698-823f-8e7d-813eeae5d045",
+      "col_1": "CNCF Training",
+      "col_2": "https://www.cncf.io/training/",
+      "col_3": "Free Course",
+      "col_4": "Official cloud-native training covering Kubernetes, containers, observability, cloud-native architecture, and related CNCF technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fccaf25c-f698-82af-878a-813c24d3d4a9",
+      "col_1": "Introduction to Containers w/ Docker, Kubernetes & OpenShift",
+      "col_2": "https://www.coursera.org/learn/ibm-containers-docker-kubernetes-openshift",
+      "col_3": "Free to Audit",
+      "col_4": "Using containers, learn how to move applications quickly across any environment. |  Build cloud native applications using Docker, Kubernetes, OpenShift, and Istio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d2af25c-f698-83dc-bb0b-0132c73e3bfa",
+      "col_1": "Docker Training Course for the Absolute Beginner",
+      "col_2": "https://learn.kodekloud.com/courses/docker-training-course-for-the-absolute-beginner",
+      "col_3": "Free Course",
+      "col_4": "Docker Training Course for the Absolute Beginner is a beginner-friendly, hands-on course (popular on KodeKloud) that teaches Docker from scratch using simple explanations and interactive labs. It covers core concepts like images, containers, commands, Dockerfiles, networking, volumes, and real-world workflows — perfect for someone with zero prior DevOps or container experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efeaf25c-f698-83e0-897d-81eedde0f9ba",
+      "col_1": "Linux Foundation Training",
+      "col_2": "https://training.linuxfoundation.org/",
+      "col_3": "Free to Audit",
+      "col_4": "Professional training for Linux, Kubernetes, cloud-native technologies, DevOps, security, networking, and open-source infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "561af25c-f698-83ff-8f2e-81f7d15b765a",
+      "col_1": "KodeKloud Courses",
+      "col_2": "https://kodekloud.com/courses",
+      "col_3": "Paid Course",
+      "col_4": "KodeKloud offers hands-on, beginner-friendly courses focused on DevOps, cloud computing, Kubernetes, Docker, Linux, and other infrastructure skills — built around interactive labs so you learn by doing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b38af25c-f698-834e-87a6-0123fc4219a8",
+      "col_1": "TechWorld with Nana",
+      "col_2": "https://www.techworld-with-nana.com/devops-bootcamp",
+      "col_3": "Paid Course",
+      "col_4": "Structured DevOps training covering Docker, Kubernetes, Terraform, AWS, CI/CD, monitoring, and practical projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1faf25c-f698-8227-9e7f-817e6d5ee67a",
+      "col_1": "Docker Mastery: with Kubernetes +Swarm from a Docker Captain",
+      "col_2": "https://www.udemy.com/course/docker-mastery/",
+      "col_3": "Paid Course",
+      "col_4": "Build, test, deploy containers with the best mega-course on Docker, Kubernetes, Compose, GitHub Actions CI using DevOps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdfaf25c-f698-82ae-9aa1-81beef88b590",
+      "col_1": "Train With Shubham Courses",
+      "col_2": "https://www.trainwithshubham.com/s/store",
+      "col_3": "Paid Course",
+      "col_4": "Popular Indian DevOps educator's paid cohort-based courses.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "839af25c-f698-835d-8401-811612e5ad3e",
+      "col_1": "AWS Certified DevOps Engineer Professional 2026 - DOP-C02",
+      "col_2": "https://www.udemy.com/course/aws-certified-devops-engineer-professional-hands-on/",
+      "col_3": "Paid Course",
+      "col_4": "Pass the AWS Certified DevOps Engineer Professional Certification (DOP-C02) with 20 hours of advanced videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a36af25c-f698-836b-b2cf-01353cd9e33b",
+      "col_1": "The Ultimate DevOps Bootcamp",
+      "col_2": "https://www.udemy.com/course/the-complete-devops-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "The ultimate DevOps Bootcamp course for all your DevOps learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfbaf25c-f698-83fa-a48a-81a074af3c83",
+      "col_1": "Decoding DevOps – From Basics to Advanced Projects with AI",
+      "col_2": "https://www.udemy.com/course/decodingdevops/",
+      "col_3": "Paid Course",
+      "col_4": "Master DevOps with AI, AWS, GCP, Linux, Jenkins, Gitlab, GithubActions, Docker, Kubernetes, Terraform, Ansible & GitOps",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

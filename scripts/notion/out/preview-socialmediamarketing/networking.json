@@ -1,0 +1,96 @@
+{
+  "slug": "networking",
+  "notionId": "90faf25c-f698-8372-a2fb-81fbc39aa327",
+  "dbId": "c69af25c-f698-822b-898c-8183a5de97b8",
+  "pageId": "419b746f-ccc7-4ff5-a6cc-8261d8c44f25",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "82baf25c-f698-82ed-bc38-818f17d82c85",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/d/ca--san-francisco/marketing/",
+      "col_3": "Discover marketing conferences, workshops, networking events, seminars, and industry meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-82fa-8ca5-8134ce5609ef",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Discover and register for marketing workshops, conferences, seminars, networking events, and business meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54baf25c-f698-8294-b61e-81a1a1e51589",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Discover marketing events, growth meetups, workshops, talks, conferences, and professional networking opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba5af25c-f698-82c8-ad6e-01c1b512b8f9",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/topics/social-media-marketing/",
+      "col_3": "Find local marketing groups, networking meetups, workshops, talks, and professional events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "contractlibraries",
+  "notionId": "da3af25c-f698-824d-adfa-018fdae99835",
+  "dbId": "fc7af25c-f698-83f5-a63a-816fff64783b",
+  "pageId": "3a5113ab-53f2-447b-b546-5c2be769d705",
+  "pageTitle": "Smart Contract Libraries & Templates",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4f7af25c-f698-837a-b72c-81f5ad0b9a21",
+      "col_1": "Solana Program Library (SPL)",
+      "col_2": "https://github.com/solana-labs/solana-program-library",
+      "col_3": "Collection of Solana program implementations and reusable components, including token-related programs and other ecosystem functionality. Check the maintenance status of individual packages before adopting them.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a7af25c-f698-828d-a1f3-0144a5eba8cf",
+      "col_1": "Solana Program Examples",
+      "col_2": "https://github.com/solana-foundation/program-examples",
+      "col_3": "Official collection of example Solana programs covering account management, tokens, token extensions, and other on-chain functionality, with examples using Anchor and native Rust.\n\nSolana\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d00af25c-f698-8322-8807-01356b8aaa5d",
+      "col_1": "Solady",
+      "col_2": "https://github.com/Vectorized/solady",
+      "col_3": "Gas-optimized Solidity libraries and reusable contract components for developers building performance-sensitive EVM applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e6af25c-f698-821e-a3d0-8179069694df",
+      "col_1": "Solmate",
+      "col_2": "https://github.com/transmissions11/solmate",
+      "col_3": "Gas-efficient Solidity building blocks for tokens, authentication, and other smart-contract functionality. More suitable for developers comfortable reviewing lower-level implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5eaf25c-f698-82dd-92bf-81f888a3b956",
+      "col_1": "OpenZeppelin Contracts",
+      "col_2": "https://docs.openzeppelin.com/contracts/",
+      "col_3": "Widely used, reusable Solidity contracts for token standards, access control, governance, and common security patterns. A strong default for EVM developers.\n\nOpenZeppelin Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68eaf25c-f698-82f5-a8ec-017a480db01e",
+      "col_1": "Scaffold-ETH 2",
+      "col_2": "https://docs.scaffoldeth.io/",
+      "col_3": "Ready-to-use Ethereum dApp starter with contract examples and an integrated frontend development setup. Useful for learning by building complete applications; its broader framework features are covered elsewhere.\n\nScaffold-ETH 2 Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-8253-9952-81a54aaad0fc",
+      "col_1": "OpenZeppelin Contracts Wizard",
+      "col_2": "https://wizard.openzeppelin.com/",
+      "col_3": "Generates customizable Solidity contract templates for common use cases, helping beginners get started with standard contract structures. Also listed in the previous category as an IDE companion; its primary role here is template generation.\n\nOpenZeppelin Docs\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

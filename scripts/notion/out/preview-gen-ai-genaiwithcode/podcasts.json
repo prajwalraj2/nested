@@ -1,0 +1,204 @@
+{
+  "slug": "podcasts",
+  "notionId": "18aaf25c-f698-8255-bf70-818078e0474f",
+  "dbId": "043af25c-f698-823f-beb7-812a1e2fa79a",
+  "pageId": "efa69fdc-16c0-414d-8caf-428c2e921058",
+  "pageTitle": "Podcast",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "85caf25c-f698-82e2-bf34-817102874e96",
+      "col_1": "Leading with Data",
+      "col_2": "https://www.analyticsvidhya.com/events/leading-with-data/",
+      "col_3": "English",
+      "col_4": "Analytics Vidhya interview series with data science and AI leaders about their careers, work, and advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c08af25c-f698-83a8-9e40-81b551477885",
+      "col_1": "Me, Myself & AI",
+      "col_2": "https://sloanreview.mit.edu/audio-series/me-myself-and-ai/",
+      "col_3": "English",
+      "col_4": "MIT Sloan Management Review and BCG podcast on how organizations use AI and machine learning, through interviews with business leaders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bdaf25c-f698-8262-b579-01522266fc91",
+      "col_1": "The Daily AI Brief",
+      "col_2": "https://podcasts.apple.com/us/podcast/the-ai-daily-brief-artificial-intelligence-news/id1680633614",
+      "col_3": "English",
+      "col_4": "Daily podcast summarizing the latest AI news, product launches, and industry developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1daaf25c-f698-8315-a7e5-0159ec3dd7b0",
+      "col_1": "NVIDIA AI Podcast",
+      "col_2": "https://ai-podcast.nvidia.com/",
+      "col_3": "English",
+      "col_4": "The NVIDIA AI Podcast shines a light on the stories and solutions behind the most innovative changes, helping to inspire and educate listeners",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "873af25c-f698-837f-a594-81edb6cf1def",
+      "col_1": "Eyes on AI",
+      "col_2": "https://www.eye-on.ai/podcast-archive",
+      "col_3": "English",
+      "col_4": "Eye on A.I. tracks new developments in artificial intelligence research, hosted by longtime New York Times journalist Craig S. Smith. In each episode, Craig will discuss aspects of AI with some of the people making a difference in the space, putting incremental advances into a broader context.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "719af25c-f698-829c-8e95-01f0c889d23c",
+      "col_1": "Talking Machine",
+      "col_2": "https://www.thetalkingmachines.com/",
+      "col_3": "English",
+      "col_4": "Podcast on machine learning, with interviews with researchers about their work and the field.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84eaf25c-f698-8327-8767-01fabe6ee6b4",
+      "col_1": "Last Week In AI",
+      "col_2": "https://lastweekin.ai/s/podcast",
+      "col_3": "English",
+      "col_4": "Weekly summaries of the AI news that matters!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f9af25c-f698-8221-b918-8118e93955e8",
+      "col_1": "AI Ignition",
+      "col_2": "https://podcasts.apple.com/us/podcast/ai-ignition-exploring-the-future-of-ai-in-the-enterprise/id1529622615",
+      "col_3": "English",
+      "col_4": "Podcast exploring how enterprises adopt and apply AI, with interviews with industry practitioners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "230af25c-f698-82b1-bd35-81fae996e448",
+      "col_1": "The TWIML AI Podcast",
+      "col_2": "https://twimlai.com/podcast/twimlai",
+      "col_3": "English",
+      "col_4": "TWIML AI is one of the stalwarts in the AI podcast arena, and for good reason. Hosted by Sam Charrington, a respected analyst and community builder, this podcast brings top minds from the world of ML and AI to share insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07eaf25c-f698-822c-b3b7-81d43bc66504",
+      "col_1": "Latent Space: The AI Engineer Podcast",
+      "col_2": "https://www.latent.space/podcast",
+      "col_3": "English",
+      "col_4": "For AI engineers, foundations & frontier stuff",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df8af25c-f698-83d3-9628-014075130946",
+      "col_1": "All-in",
+      "col_2": "https://open.spotify.com/show/2IqXAVFR4e0Bmyjsdc8QzF",
+      "col_3": "English",
+      "col_4": "Weekly conversation among tech investors and entrepreneurs on technology, business, markets, and politics, often covering AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5daf25c-f698-8365-8f48-010cb0af55fb",
+      "col_1": "Practical AI",
+      "col_2": "https://practicalai.fm/",
+      "col_3": "English",
+      "col_4": "The focus is on productive implementations and real-world scenarios that are accessible to everyone. If you want to keep up with the latest advances in AI, while keeping one foot in the real world, then this is the show for you!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e8af25c-f698-83de-bcfb-01f3d9f47d7f",
+      "col_1": "DataSkeptic",
+      "col_2": "https://dataskeptic.com/podcast",
+      "col_3": "English",
+      "col_4": "Podcast on data science, machine learning, and AI, with interviews and explainers on how the techniques work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4daf25c-f698-82f9-8658-81c3764bd727",
+      "col_1": "Dwarkesh Podcast",
+      "col_2": "https://www.dwarkesh.com/",
+      "col_3": "English",
+      "col_4": "Dwarkesh Patel’s podcast has quickly gained a reputation for engaging, in-depth conversations with some of the most influential figures in AI. He’s interviewed pioneers like Jeff Dean (Google Brain co-founder) and Mark Zuckerberg alongside rising stars in the field, often managing to extract fresh perspectives even from well-trodden topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b7af25c-f698-83ff-8314-815ea407f0fe",
+      "col_1": "AI Today Podcast",
+      "col_2": "https://open.spotify.com/show/4z2M4S9e0K6yk3KB9XrO7h",
+      "col_3": "English",
+      "col_4": "Podcast explaining AI and machine learning concepts and trends, aimed at business and practitioner audiences.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

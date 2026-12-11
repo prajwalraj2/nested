@@ -1,0 +1,103 @@
+{
+  "slug": "web3auth",
+  "notionId": "951af25c-f698-82d9-84ec-01b77fb774db",
+  "dbId": "8aaaf25c-f698-823c-963f-818aab3bf4ad",
+  "pageId": "0547d864-5378-4610-807a-4a9e41eac580",
+  "pageTitle": "Web3 Authentication & Sign-In",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "30faf25c-f698-836f-aa68-818f076158b2",
+      "col_1": "SIWE TypeScript Library",
+      "col_2": "https://github.com/spruceid/siwe",
+      "col_3": "TypeScript library for creating, parsing, and verifying Sign-In with Ethereum messages. Useful for implementing wallet-based login in Node.js backends and JavaScript applications.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0baf25c-f698-83b4-9ecd-811b0c1ff2f0",
+      "col_1": "Privy Authentication",
+      "col_2": "https://docs.privy.io/authentication",
+      "col_3": "Supports wallet-based login alongside email, SMS, social sign-in, and passkeys. Useful for applications that want users to authenticate with a wallet or a familiar Web2 method.\n\nPrivy Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "564af25c-f698-820f-91a9-819b8caba449",
+      "col_1": "Sign-In with Ethereum (SIWE)",
+      "col_2": "https://login.xyz/",
+      "col_3": "Standard wallet-based authentication flow that lets users prove ownership of an Ethereum address by signing a structured message. Supports secure login flows when paired with server-side signature verification and session management.\n\nethereum.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c17af25c-f698-83de-9681-0103f5098128",
+      "col_1": "thirdweb Auth",
+      "col_2": "https://portal.thirdweb.com/typescript/v5/auth",
+      "col_3": "Provides authentication helpers based on SIWE, including generating login payloads, verifying wallet signatures, and issuing JWTs for backend sessions. Useful for React dApps that need a wallet-based sign-in flow.\n\nportal.thirdweb.com\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "755af25c-f698-8363-81a3-011703ed4ac1",
+      "col_1": "Reown AppKit Authentication",
+      "col_2": "https://docs.reown.com/appkit/authentication",
+      "col_3": "Adds authentication capabilities to wallet connection flows, including SIWE-based sign-in for supported configurations. Useful when your application already uses AppKit for wallet connectivity.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

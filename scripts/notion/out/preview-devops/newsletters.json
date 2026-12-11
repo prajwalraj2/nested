@@ -1,0 +1,187 @@
+{
+  "slug": "newsletters",
+  "notionId": "570af25c-f698-83bd-8f05-816fda559679",
+  "dbId": "49eaf25c-f698-8290-ab6d-815159510c4c",
+  "pageId": "d806687a-082b-4ee7-9c7d-22e5b21d9604",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Newsletter Name",
+      "notionName": "Newsletter Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Url",
+      "notionName": "Url",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7eaaf25c-f698-837a-afdf-01f410cbe882",
+      "col_1": "Pointer",
+      "col_2": "https://www.pointer.io/",
+      "col_3": "Engineering newsletter featuring curated technical articles, engineering practices, infrastructure, architecture, developer tooling, and engineering leadership.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "912af25c-f698-82ed-b33b-013b193b5823",
+      "col_1": "TLDR DevOps",
+      "col_2": "https://tldr.tech/devops",
+      "col_3": "Concise newsletter delivering curated DevOps, cloud, infrastructure, Kubernetes, CI/CD, and platform engineering news and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7daf25c-f698-82ee-9d6e-01afedfe0431",
+      "col_1": "The New Stack Newsletter",
+      "col_2": "https://thenewstack.io/newsletter/",
+      "col_3": "Technology newsletter covering cloud-native computing, Kubernetes, DevOps, platform engineering, infrastructure, and modern software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "423af25c-f698-8291-b3ed-812133e2a3b0",
+      "col_1": "CNCF Newsletter",
+      "col_2": "https://www.cncf.io/newsletter/",
+      "col_3": "Official CNCF newsletter featuring cloud-native ecosystem news, Kubernetes, projects, events, community updates, and industry developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7faf25c-f698-8398-9273-81c2be75ba08",
+      "col_1": "DevOpsCube",
+      "col_2": "https://devopscube.com/",
+      "col_3": "DevOpsCube stands out for its practical tutorials and in-depth how-to guides aimed at both DevOps beginners and experts. It have comprehensive learning paths on popular DevOps tools like Jenkins, Kubernetes, Docker, and cloud platforms (plus related tech such as Ansible and Terraform), breaking down complex topics into step-by-step tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97daf25c-f698-839f-b7f0-011f63159bb7",
+      "col_1": "DevOps’ish",
+      "col_2": "https://devopsish.com/",
+      "col_3": "Popular weekly DevOps newsletter curating news, tools, and articles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "896af25c-f698-827c-aade-81bdf884bfa0",
+      "col_1": "Weekly TF",
+      "col_2": "https://www.weekly.tf/",
+      "col_3": "A weekly newsletter about Terraform ecosystem (posts, tools, tips&tricks, open-source) with humble opinions by Anton Babenko.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a7af25c-f698-83e6-9d4d-81907285b0d4",
+      "col_1": "Techworld with Nana",
+      "col_2": "https://www.techworld-with-nana.com/newsletter-devops-career",
+      "col_3": "Career advice and industry Insights. Educational content around DevOps and Cloud. Personal stories, self-development and exclusive videos",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bcaf25c-f698-8227-97a2-810330cc3ee0",
+      "col_1": "DevOps Bulletin",
+      "col_2": "https://www.devopsbulletin.com/",
+      "col_3": "Weekly newsletter with the most original stories, podcasts, and open-source devtools in the DevOps, FinOps, and Security space!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e23af25c-f698-82bf-a397-8196046e55db",
+      "col_1": "Kube Today",
+      "col_2": "https://kube.today/issues",
+      "col_3": "Kube Today’s issues section is a collection of regularly-published “Learn Kubernetes Weekly” newsletter editions. Each issue curates the latest Kubernetes news, tutorials, articles, tools, events, jobs, and insights for cloud-native engineers and operators, delivered on a weekly cadence and trusted by tens of thousands of subscribers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-837d-b47a-81df416fda6e",
+      "col_1": "DevOps.com",
+      "col_2": "https://devops.com/sign-up-for-our-newsletter/",
+      "col_3": "DevOps.com’s newsletter has a bit of everything DevOps – from articles and editorial picks, webinars, and videos – all the way to what’s currently trending and other resources about related topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "423af25c-f698-836c-b81e-01c4d304ed39",
+      "col_1": "DevOpsLinks",
+      "col_2": "https://faun.dev/newsletter/devopslinks",
+      "col_3": "DevOps Weekly Newsletter, DevOpsLinks. Curated DevOps news, tutorials, tools and more!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c99af25c-f698-8224-8d89-01dd3edede41",
+      "col_1": "SRE Weekly",
+      "col_2": "https://sreweekly.com/",
+      "col_3": "Dedicated to the art and science of site reliability engineering, SRE Weekly is a niche newsletter with a broad appeal. It focuses on everything related to maintaining site or service availability, a critical aspect of modern digital operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "610af25c-f698-82fa-b4ff-817d81d94a68",
+      "col_1": "Devops Weekly",
+      "col_2": "https://www.devopsweekly.com/",
+      "col_3": "The newsletter covers a broad range of topics, from the latest uptime monitoring tools and best practices to insightful articles that provoke thought and discussion. For a comprehensive view of the DevOps landscape, DevOps Weekly is an indispensable resource.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "818af25c-f698-8360-aa65-01c2ff8a4cae",
+      "col_1": "Last Week in AWS",
+      "col_2": "https://www.lastweekinaws.com/newsletter/",
+      "col_3": "While not devoted entirely to DevOps, Last Week in AWS but Corey Quinn is an excellent resource if you’re working with Amazon Web Services, which dominates a significant portion of the cloud ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed7af25c-f698-838f-a8cd-81239d0e7ce5",
+      "col_1": "KubeWeekly",
+      "col_2": "https://www.cncf.io/kubeweekly/",
+      "col_3": "As the official Kubernetes newsletter, KubeWeekly is a treasure trove for anyone working with this ubiquitous container-orchestration system. It’s a specialized resource that dives deep into Kubernetes-related news, tutorials, and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d26af25c-f698-8313-a6b2-01b7e9ea844f",
+      "col_1": "Official Docker Newsletter",
+      "col_2": "https://www.docker.com/newsletter-subscription/",
+      "col_3": "Docker’s newsletter subscription page offers a way to sign up for Docker News & Updates, a periodic email that delivers the latest Docker product news, feature releases, tutorials, community stories, and tips directly to your inbox.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

@@ -1,0 +1,212 @@
+{
+  "slug": "opensource",
+  "notionId": "224af25c-f698-827d-8091-814ac56590d6",
+  "dbId": "6f0af25c-f698-83a9-9274-81eee8080190",
+  "pageId": "5570fbe1-85b8-4dc2-857f-e2295f3f9554",
+  "pageTitle": "Open Source Contribution ( Programs | Helper Websites )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "50caf25c-f698-834f-a646-8140b2a14a00",
+      "col_1": "GitHub Trending",
+      "col_2": "https://github.com/trending",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Highlights popular and emerging GitHub repositories, helping DevOps engineers discover projects related to Kubernetes, Terraform, CI/CD, cloud infrastructure, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a3af25c-f698-839e-8dde-015004b63f6f",
+      "col_1": "OSS Gallery",
+      "col_2": "https://oss.gallery/",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Discovery resource for exploring open-source software and projects, helping DevOps learners find tools and repositories related to infrastructure, monitoring, deployment, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c11af25c-f698-82b3-8c38-01c7d3922b82",
+      "col_1": "First Timers Only",
+      "col_2": "https://www.firsttimersonly.com/",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Helps newcomers find beginner-friendly open-source issues, making it easier to start contributing to DevOps tools, documentation, configuration files, and automation projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f0af25c-f698-83f3-9f51-81f8a138210d",
+      "col_1": "OS Ninja",
+      "col_2": "https://os.ninja/",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Helps developers explore open-source contribution opportunities and discover projects where they can build experience with DevOps tools, cloud infrastructure, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1aaf25c-f698-828f-af7b-81ab3822707c",
+      "col_1": "Season of KDE",
+      "col_2": "https://mentorship.kde.org/sok/",
+      "col_3": "Open Source Programs",
+      "col_4": "Mentorship program for contributing to KDE open source projects, offering experience with software development, build systems, testing, automation, and related engineering workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "487af25c-f698-8376-9509-01f63c29b5f3",
+      "col_1": "Social Winter of Code",
+      "col_2": "https://www.swoc.in/",
+      "col_3": "Open Source Programs",
+      "col_4": "Open-source contribution program that helps developers gain practical experience through collaborative projects, including opportunities to explore automation, cloud tools, and DevOps workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c56af25c-f698-8332-b556-81c0cfd8e34c",
+      "col_1": "24 Pull Requests",
+      "col_2": "https://24pullrequests.com/",
+      "col_3": "Open Source Programs",
+      "col_4": "Encourages developers to contribute to open source through pull requests, including improvements to DevOps scripts, CI/CD pipelines, documentation, and infrastructure tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e93af25c-f698-835c-b0b5-01cf8d3c4c01",
+      "col_1": "Major League Hacking (MLH) Fellowship",
+      "col_2": "https://fellowship.mlh.com/",
+      "col_3": "Open Source Programs",
+      "col_4": "Provides structured fellowship experiences focused on software engineering and open source, helping participants develop practical skills relevant to DevOps and infrastructure engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "234af25c-f698-83da-a6bf-819481c9a017",
+      "col_1": "LFX Mentorship (Linux Foundation)",
+      "col_2": "https://mentorship.lfx.linuxfoundation.org/",
+      "col_3": "Open Source Programs",
+      "col_4": "Connects aspiring contributors with mentored open-source projects involving Linux, Kubernetes, cloud-native infrastructure, networking, and DevOps technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b7af25c-f698-826b-8dbe-813875bbb14d",
+      "col_1": "Outreachy",
+      "col_2": "https://www.outreachy.org/",
+      "col_3": "Open Source Programs",
+      "col_4": "Offers paid internships in open source and open science, with opportunities to contribute to infrastructure, cloud platforms, automation, and other DevOps-related projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38caf25c-f698-8230-a082-01c180cc574d",
+      "col_1": "Summer of Bitcoin",
+      "col_2": "https://summerofbitcoin.org/",
+      "col_3": "Open Source Programs",
+      "col_4": "Open-source internship program focused on Bitcoin development, providing experience with software infrastructure, testing, automation, and related engineering practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a1af25c-f698-83db-b9f2-8190b0488e05",
+      "col_1": "Google Summer of Code (GSoC)",
+      "col_2": "https://summerofcode.withgoogle.com/",
+      "col_3": "Open Source Programs",
+      "col_4": "Provides a structured mentorship opportunity to contribute to open-source projects, potentially involving cloud infrastructure, deployment automation, monitoring, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55daf25c-f698-82d3-bd90-0112fa4bf42a",
+      "col_1": "Hacktoberfest",
+      "col_2": "https://hacktoberfest.com/",
+      "col_3": "Open Source Programs",
+      "col_4": "Annual open-source initiative encouraging contributions to public repositories, including DevOps tools, CI/CD workflows, containerization, and infrastructure projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "967af25c-f698-8290-97cb-01e0a3447f6a",
+      "col_1": "Up For Grabs",
+      "col_2": "https://up-for-grabs.net/#/",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Helps contributors find beginner-friendly open-source tasks across projects, including infrastructure tools, automation scripts, and DevOps platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-83f6-a918-816e8559b7a0",
+      "col_1": "Google Summer of Code (GSoC)",
+      "col_2": "https://summerofcode.withgoogle.com/",
+      "col_3": "Open Source Programs",
+      "col_4": "Global open-source program where contributors work on mentored projects, including cloud computing, infrastructure automation, developer tools, and DevOps technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77daf25c-f698-8235-9a6e-81edad067f0a",
+      "col_1": "Good First Issue",
+      "col_2": "https://goodfirstissue.dev/",
+      "col_3": "OS Project Discovery Platforms",
+      "col_4": "Helps developers discover beginner-friendly open-source issues, including DevOps projects involving automation, CI/CD, cloud infrastructure, and tooling.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "autodiff",
+  "notionId": "7c0af25c-f698-8301-9104-81d27d51fce0",
+  "dbId": "891af25c-f698-834c-a541-0100c5966e60",
+  "pageId": "85c4bd9b-4d8b-40c7-b557-4c4a365bb5d5",
+  "pageTitle": "Automatic Differentiation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4edaf25c-f698-8232-abce-01236726d40b",
+      "col_1": "Tapenade",
+      "col_2": "https://tapenade.gitlabpages.inria.fr/",
+      "col_3": "Source-transformation AD tool that generates derivative code from supported Fortran and C programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "283af25c-f698-82ea-9f28-01fe6e8e9a2b",
+      "col_1": "Diffractor.jl",
+      "col_2": "https://github.com/JuliaDiff/Diffractor.jl",
+      "col_3": "Julia project exploring source-to-source automatic differentiation and compiler-integrated differentiation techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "285af25c-f698-83e6-afa2-81603834fd08",
+      "col_1": "ReverseDiff.jl",
+      "col_2": "https://github.com/JuliaDiff/ReverseDiff.jl",
+      "col_3": "Julia reverse-mode AD library using computational tapes for differentiating supported numerical functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50baf25c-f698-8219-8524-813cf4392072",
+      "col_1": "ChainRules.jl",
+      "col_2": "https://juliadiff.org/ChainRulesCore.jl/stable/",
+      "col_3": "Defines standard derivative rules and interfaces that Julia AD systems can share and extend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c1af25c-f698-8383-ac5c-81baf77aa96f",
+      "col_1": "Enzyme",
+      "col_2": "https://enzyme.mit.edu/",
+      "col_3": "Compiler-based AD system that differentiates statically analyzable LLVM code, supporting forward and reverse differentiation. Enzyme.jl+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b89af25c-f698-8219-a778-018410b67b77",
+      "col_1": "Zygote.jl",
+      "col_2": "https://github.com/FluxML/Zygote.jl",
+      "col_3": "Source-to-source reverse-mode AD for Julia, commonly used to differentiate Julia programs and ML models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "415af25c-f698-83f3-8d8f-016b971a3a5d",
+      "col_1": "ForwardDiff.jl",
+      "col_2": "https://juliadiff.org/ForwardDiff.jl/stable/",
+      "col_3": "Julia library for forward-mode automatic differentiation, including derivatives, gradients, Jacobians, and Hessians. ForwardDiff",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "376af25c-f698-821e-8680-810175c328fc",
+      "col_1": "HIPS Autograd Examples",
+      "col_2": "https://github.com/HIPS/autograd/tree/master/examples",
+      "col_3": "Examples demonstrating gradient computation and differentiable numerical algorithms using the HIPS Autograd library.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ddaf25c-f698-836a-b310-01dab329b966",
+      "col_1": "Autograd",
+      "col_2": "https://github.com/HIPS/autograd",
+      "col_3": "Python library for automatically differentiating native Python and NumPy-oriented numerical functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "236af25c-f698-8296-aa34-810d6ac40317",
+      "col_1": "TensorFlow GradientTape",
+      "col_2": "https://www.tensorflow.org/api_docs/python/tf/GradientTape",
+      "col_3": "Records operations during execution and computes gradients of TensorFlow computations with respect to watched tensors and variables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f8af25c-f698-8293-ad5d-010c0094a4d0",
+      "col_1": "PyTorch Autograd",
+      "col_2": "https://docs.pytorch.org/docs/stable/autograd.html",
+      "col_3": "Automatic differentiation engine that records tensor operations and computes gradients for optimization and neural network training. torch.autograd — PyTorch 2.14 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf0af25c-f698-837d-98b5-8132e333d37e",
+      "col_1": "JAX",
+      "col_2": "https://docs.jax.dev/",
+      "col_3": "Python library supporting forward- and reverse-mode AD, gradients, Jacobians, Hessians, and higher-order derivatives. JAX documentation+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

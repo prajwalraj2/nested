@@ -1,0 +1,300 @@
+{
+  "slug": "ytube",
+  "notionId": "60caf25c-f698-82fd-8877-01385c99b750",
+  "dbId": "0ffaf25c-f698-83c1-b4e2-01d5ec68afe4",
+  "pageId": "22af2c23-4bd8-4609-a0f2-fc191a2ee0dd",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "3acaf25c-f698-82d0-b42c-0165a9939874",
+      "col_1": "Professor Messer",
+      "col_2": "https://www.youtube.com/@professormesser",
+      "col_3": "English",
+      "col_4": "Professor Messer is the Internet's most comprehensive choice for CompTIA A+, Network+, Security+, and other IT certifications. All of Professor Messer's certification videos are posted online, and you can watch every minute of every video right here on this channel.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "875af25c-f698-8347-a669-0115a6e24b4b",
+      "col_1": "PortSwigger",
+      "col_2": "https://www.youtube.com/@PortSwiggerTV",
+      "col_3": "English",
+      "col_4": "Web application security, Burp Suite, vulnerability research, AppSec, and security testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2eaaf25c-f698-836d-9b7f-81a795af50c4",
+      "col_1": "OWASP Foundation",
+      "col_2": "https://www.youtube.com/@OWASPGLOBAL",
+      "col_3": "English",
+      "col_4": "Application-security talks, secure development, web security, OWASP projects, conferences, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "837af25c-f698-8340-818a-816c8818c2e7",
+      "col_1": "ZSecurity",
+      "col_2": "https://www.youtube.com/@zSecurity/",
+      "col_3": "English",
+      "col_4": "Everything related to cyber security and ethical hacking | zSecurity is a leading provider of ethical hacking and cyber security training on youtube.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac7af25c-f698-82ef-8368-81e2f90f8960",
+      "col_1": "NetworkChuck",
+      "col_2": "https://www.youtube.com/@NetworkChuck",
+      "col_3": "English",
+      "col_4": "Linux | CCNA Complete Course | Ethical Hacking | Network Security |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a92af25c-f698-826c-b1c4-01ae385cb496",
+      "col_1": "With Sandra",
+      "col_2": "https://www.youtube.com/@WithSandra",
+      "col_3": "English",
+      "col_4": "Cybersecurity Tools, resources, courses, making money in cybersecurity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d8af25c-f698-83d2-a66a-81f5601e5155",
+      "col_1": "NahamSec",
+      "col_2": "https://www.youtube.com/@NahamSec",
+      "col_3": "English",
+      "col_4": "Bug bounty hunting, web security, reconnaissance, vulnerability research, and ethical hacking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90eaf25c-f698-8322-a7d7-014371e6b166",
+      "col_1": "UnixGuy",
+      "col_2": "https://www.youtube.com/@UnixGuy",
+      "col_3": "English",
+      "col_4": "This channel Helps aspiring hackers get their first cyber security job FAST. | Cybersecurity Career Advice | Certifications",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a1af25c-f698-82d4-92a2-01cd536c0180",
+      "col_1": "LiveOverflow",
+      "col_2": "https://www.youtube.com/@LiveOverflow",
+      "col_3": "English",
+      "col_4": "Android Hacking | DevOps System Hacking | Security Education | Bug Bounty | Mobile Security",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "951af25c-f698-82a3-8c32-017d5558863a",
+      "col_1": "TryHackMe",
+      "col_2": "https://www.youtube.com/@RealTryHackMe",
+      "col_3": "English",
+      "col_4": "Cybersecurity learning content covering ethical hacking, defensive security, CTFs, SOC skills, and security careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c29af25c-f698-8330-984d-016be0f51f10",
+      "col_1": "John Hammond",
+      "col_2": "https://www.youtube.com/@_JohnHammond",
+      "col_3": "English",
+      "col_4": "Free Cybersecurity Education and Ethical Hacking. | Dark Web | Malware | Cybercrime Integration",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d42af25c-f698-83db-9c1a-01a9ec5f947a",
+      "col_1": "The Cyber Mentor",
+      "col_2": "https://www.youtube.com/@TCMSecurityAcademy",
+      "col_3": "English",
+      "col_4": "Full-Length Hacking Courses | Password Cracking | Bug-Bounty | Web App Vulnerability",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9abaf25c-f698-83a0-ac5f-013da8b7f244",
+      "col_1": "IppSec",
+      "col_2": "https://www.youtube.com/@ippsec",
+      "col_3": "English",
+      "col_4": "Detailed Hack The Box walkthroughs covering penetration testing, privilege escalation, web security, Active Directory, and offensive techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-8352-91aa-81fcc3814113",
+      "col_1": "STÖK",
+      "col_2": "https://www.youtube.com/@STOKfredrik",
+      "col_3": "English",
+      "col_4": "Videos about Bug Bounty | Livestream | Ethical Hacking |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ccaf25c-f698-8297-a194-01bb1c0dc8b0",
+      "col_1": "InsiderPhD",
+      "col_2": "https://www.youtube.com/@InsiderPhD",
+      "col_3": "English",
+      "col_4": "Bug bounty education, web security, vulnerability hunting, reconnaissance, and practical research techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b88af25c-f698-8335-986c-010fd601a0c3",
+      "col_1": "Simply Cyber",
+      "col_2": "https://www.youtube.com/@SimplyCyber",
+      "col_3": "English",
+      "col_4": "Cybersecurity | Hacking Jobs | Making career in Cybersecurity |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21eaf25c-f698-8201-aa5f-01cbd0e659d8",
+      "col_1": "Himanshu yadav-hackind",
+      "col_2": "https://www.youtube.com/@himanshuyadavhackindtech",
+      "col_3": "Hindi",
+      "col_4": "Tips and tutorials , Android Pentesting , Custom Rom's and Tech Review with frequent uploads .",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9c1af25c-f698-82d5-ae53-81876fca4521",
+      "col_1": "Hak5",
+      "col_2": "https://www.youtube.com/@hak5",
+      "col_3": "English",
+      "col_4": "Hak5 covers modern hacking techniques, cybersecurity news, and gadgets. They offer practical, hands-on demonstrations, making complex topics more accessible for viewers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "802af25c-f698-83ab-bef6-8133781db188",
+      "col_1": "Hacktify Cyber Security",
+      "col_2": "https://www.youtube.com/@HacktifyCyberSecurity",
+      "col_3": "English",
+      "col_4": "Premier Leader of professional Training in Cyber Security and Ethical Hacking",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "983af25c-f698-8298-8300-814c7666328e",
+      "col_1": "HackerSploit",
+      "col_2": "https://www.youtube.com/@HackerSploit",
+      "col_3": "English",
+      "col_4": "HackerSploit is the leading provider of free Infosec and cybersecurity training on YouTube. | training on how to attack and defend systems with virtual labs and real-world scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "012af25c-f698-8265-a25d-81bc1e07a184",
+      "col_1": "HackerOne",
+      "col_2": "https://www.youtube.com/@HackerOneTV",
+      "col_3": "English",
+      "col_4": "Bug bounty, ethical hacking, vulnerability disclosure, security research, and hacker community content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d4af25c-f698-8278-b25f-81574042187b",
+      "col_1": "Hack The Box",
+      "col_2": "https://www.youtube.com/@HackTheBox",
+      "col_3": "English",
+      "col_4": "Offensive-security challenges, penetration testing, CTFs, cybersecurity education, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "304af25c-f698-8227-9801-0133f218f230",
+      "col_1": "Hack Sayan",
+      "col_2": "https://www.youtube.com/@HackSayan",
+      "col_3": "English",
+      "col_4": "Complete Cybersecurity Roadmap | OSCP Security Exams & Certification",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b96af25c-f698-827a-a8c4-81874159b3a5",
+      "col_1": "David Bombal",
+      "col_2": "https://www.youtube.com/@davidbombal",
+      "col_3": "English",
+      "col_4": "Videos on topic like Linux, Python, Ethical Hacking, Networking, CCNA, Virtualization and other IT related topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c72af25c-f698-8268-8f15-8196efd434c7",
+      "col_1": "Black Hills Information Security",
+      "col_2": "https://www.youtube.com/@BlackHillsInformationSecurity",
+      "col_3": "English",
+      "col_4": "Professional cybersecurity training covering penetration testing, red teaming, blue teaming, OSINT, Active Directory, and security operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36caf25c-f698-83eb-b721-81b9e617aaf5",
+      "col_1": "Black Hat",
+      "col_2": "https://www.youtube.com/@BlackHatOfficialYT",
+      "col_3": "English",
+      "col_4": "Black Hat is the most technical and relevant information security event series in the world. For more than 25 years, Black Hat Briefings have provided attendees with the very latest in information security research, development, and trends in a strictly vendor-neutral environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6daf25c-f698-82f8-adc9-810fd9be082b",
+      "col_1": "Bitten Tech",
+      "col_2": "https://www.youtube.com/@BittenTech",
+      "col_3": "Hindi",
+      "col_4": "Building Career in Cybersecurity in India | Cybersecurity full roadmap |  Bug Bounty",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 18
+}

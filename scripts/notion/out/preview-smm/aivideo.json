@@ -1,0 +1,173 @@
+{
+  "slug": "aivideo",
+  "notionId": "42eaf25c-f698-8200-8990-8174f7cdda95",
+  "dbId": "fcfaf25c-f698-823b-8d92-01f37de780a1",
+  "pageId": "1e9da063-3bdb-4be9-aa15-6636b54a35bc",
+  "pageTitle": "AI Video Gen Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "46daf25c-f698-83b1-9152-812cc16e1b16",
+      "col_1": "LTX (Lightricks)",
+      "col_2": "https://ltx.io",
+      "col_3": "Open-source audio-video model (LTX-2.3, March 2026) under an Apache 2.0 license, with weights on Hugging Face and native portrait video.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f3af25c-f698-8306-860a-010e8080eb38",
+      "col_1": "Synthesia",
+      "col_2": "https://www.synthesia.io",
+      "col_3": "Avatar video platform used mainly for training, onboarding and compliance content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-82f3-8342-8125f8928673",
+      "col_1": "HeyGen",
+      "col_2": "https://www.heygen.com",
+      "col_3": "Avatar presenter videos and multilingual video translation, with custom avatar cloning. Credits are billed per minute depending on the avatar tier, so costs vary.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-8337-9d9c-012e4d3238e2",
+      "col_1": "InVideo AI",
+      "col_2": "https://invideo.io",
+      "col_3": "Prompt-to-video suite for social media videos, starting around $10 per seat per month billed annually.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f42af25c-f698-827f-8d6c-01a127e61b41",
+      "col_1": "Higgsfield",
+      "col_2": "https://higgsfield.ai",
+      "col_3": "Multi-model platform that bundles models from several providers (Seedance, Kling, Wan, Veo, MiniMax) with its own Soul image models. Cinema Studio adds per-shot camera control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e14af25c-f698-83ce-8e4d-81aec1360744",
+      "col_1": "Adobe Firefly (Video)",
+      "col_2": "https://www.adobe.com/products/firefly/features/ai-video-generator.html",
+      "col_3": "Adobe's own video model, designed for commercial use, plus partner models (Veo 3.1, Luma Ray3, Kling 3.0, Runway Gen-4.5) in one workspace. Partner models can have different usage terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05eaf25c-f698-825e-b968-812d4b0d4484",
+      "col_1": "Pika",
+      "col_2": "https://pika.art",
+      "col_3": "Pika 2.5 makes 5–10 second clips with text-to-video, image-to-video and frame uploads. It is better for stylized, effect-driven content than for production work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fbaf25c-f698-8345-bcc7-018174f1e260",
+      "col_1": "PixVerse",
+      "col_2": "https://pixverse.ai",
+      "col_3": "V6 (Mar 2026) makes 1–15 second clips with 20+ camera controls. C1 (Apr 2026) is a film-production model with storyboard-to-video input.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-82af-a47c-8149db8f79f6",
+      "col_1": "HappyHorse 1.1 (Alibaba)",
+      "col_2": "https://fal.ai/models/alibaba/happy-horse/v1.1/text-to-video",
+      "col_3": "Generates video and synchronized audio in one pass, with 3–15 second clips at up to 1080p and lip-sync in seven languages. Also available through Alibaba Cloud's Bailian platform and Qwen Cloud. The link goes to its fal.ai API page.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75baf25c-f698-8221-865c-81447b8766ac",
+      "col_1": "Hailuo AI (MiniMax)",
+      "col_2": "https://hailuoai.video",
+      "col_3": "MiniMax's H3 video models (Aug–Sep 2026) produce 15-second clips, with 2K output and first/last-frame control. H3 sat at the top of the Artificial Analysis text-to-video leaderboard.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afbaf25c-f698-830b-8bc3-810fe9f6e47f",
+      "col_1": "Luma Dream Machine",
+      "col_2": "https://lumalabs.ai/dream-machine",
+      "col_3": "Video generation built on Luma's Ray model family, alongside Luma Agents (launched March 2026), which run creative projects across text, image, video and audio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e90af25c-f698-8267-a1fb-01cd8fd3a914",
+      "col_1": "Seedance 2.5 (Dreamina)",
+      "col_2": "https://dreamina.capcut.com/seedance/seedance-2-5",
+      "col_3": "ByteDance's model launched globally on Dreamina on July 31, 2026, generating up to 30 seconds of continuous video. It accepts up to 50 multimodal reference inputs. There was no confirmed US availability date when last reported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e44af25c-f698-8314-9908-0199427faa88",
+      "col_1": "Runway",
+      "col_2": "https://runwayml.com",
+      "col_3": "Gen-4.5 video model plus GWM-1, Runway's first world model. Known for editing and control tools aimed at production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb1af25c-f698-8250-b39f-817dd72b9e17",
+      "col_1": "Kling AI",
+      "col_2": "https://klingai.com",
+      "col_3": "Kuaishou's Kling 3.0 series (launched Feb 2026) takes text, images, audio and video as input and generates clips up to 15 seconds. It also generates native audio in multiple languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4baf25c-f698-83a9-9e0b-815ff351b22f",
+      "col_1": "Google Flow (Veo 3.1)",
+      "col_2": "https://flow.google",
+      "col_3": "Google's AI video and image workspace combining Veo 3.1 with Nano Banana 2 for generation, editing and animation. Free accounts get 50 credits a day.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "staticanalysis",
+  "notionId": "d79af25c-f698-82d8-b9aa-01e469daff04",
+  "dbId": "d89af25c-f698-83ee-a8ad-0132b565ac04",
+  "pageId": "7b187f64-3f58-44ce-8b9f-d98f8b685a27",
+  "pageTitle": "Static Analysis & Vulnerability Detection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "375af25c-f698-82d9-b9da-0155ef9dbb57",
+      "col_1": "Semgrep",
+      "col_2": "https://semgrep.dev/",
+      "col_3": "Code-analysis platform that detects security issues and risky coding patterns using customizable rules. Can be used for repository security checks, but verify current Solidity-specific rule coverage before relying on it for smart-contract vulnerability detection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d65af25c-f698-8303-b976-814fe1d2ba0d",
+      "col_1": "Vyper Compiler",
+      "col_2": "https://docs.vyperlang.org/",
+      "col_3": "Compiler and language documentation for Vyper, a Python-like language for EVM smart contracts designed around simplicity and auditability. Compilation catches syntax, type, and compilation errors, but it is not a standalone vulnerability scanner. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "922af25c-f698-83b4-adfb-818de930ea15",
+      "col_1": "Securify",
+      "col_2": "https://github.com/eth-sri/securify2",
+      "col_3": "Research-based static analyzer for Ethereum smart contracts that detects selected security violations using context-sensitive analysis. The repository is an older Securify 2.0 implementation, so check compatibility and maintenance status before adopting it for new projects. eth-sri/securify2: Securify v2.0 · GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f81af25c-f698-82a0-baf0-81dd2a3bf5b4",
+      "col_1": "Solhint",
+      "col_2": "https://github.com/protofire/solhint",
+      "col_3": "Solidity linter that checks code quality, style, best practices, and selected security-related patterns. Supports configurable rules and CI integration; use it alongside dedicated security analyzers. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

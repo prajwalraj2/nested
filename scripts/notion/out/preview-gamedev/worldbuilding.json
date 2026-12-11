@@ -1,0 +1,117 @@
+{
+  "slug": "worldbuilding",
+  "notionId": "811af25c-f698-8386-8b4a-0106b214cd7e",
+  "dbId": "941af25c-f698-8288-849c-813eb91c9ef4",
+  "pageId": "6891d3a6-3e6f-4709-b1e8-423ef56b0618",
+  "pageTitle": "World Building & Scene Layout",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c92af25c-f698-837d-8bf4-81d1f269a3ff",
+      "col_1": "Unity 3D World Building Tools",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.0/manual/packages-list/feature-sets/world-building-feature",
+      "col_3": "Environment construction inside Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3caaf25c-f698-8366-88d0-019d98af5b16",
+      "col_1": "Houdini",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Procedural environment assembly",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eaaf25c-f698-83a4-beb9-810741cc8b8b",
+      "col_1": "Godot 3D Scene Editor",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html",
+      "col_3": "Scene composition in Godot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c7af25c-f698-8213-b184-810898ee1363",
+      "col_1": "Unity ProBuilder",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.probuilder@latest",
+      "col_3": "Greyboxing and modular geometry",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b7af25c-f698-83f2-822e-815014ee6f99",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Modular asset assembly and scene planning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "452af25c-f698-8371-9534-01b00427f449",
+      "col_1": "Unreal Engine Level Editor",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/level-editor-in-unreal-engine",
+      "col_3": "Full environment assembly and scene organization",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc5af25c-f698-83ab-a751-812305592b32",
+      "col_1": "SketchUp",
+      "col_2": "https://www.sketchup.com/",
+      "col_3": "Architectural and interior layout planning",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

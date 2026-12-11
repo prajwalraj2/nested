@@ -1,0 +1,103 @@
+{
+  "slug": "walletui",
+  "notionId": "e76af25c-f698-83dc-9b36-81e26a82fc90",
+  "dbId": "3c5af25c-f698-823d-833e-015f9cdf504b",
+  "pageId": "8630df09-cf16-46b6-b955-1e78e9322903",
+  "pageTitle": "Wallet Connection UI Components",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "023af25c-f698-8398-94b1-01fb292283cf",
+      "col_1": "ConnectKit",
+      "col_2": "https://docs.family.co/connectkit",
+      "col_3": "React-based wallet connection UI for Ethereum applications, with customizable dialogs and wallet connection flows. Worth considering for React dApps that need a polished, focused EVM wallet interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "674af25c-f698-8273-ba1b-0110b46a1961",
+      "col_1": "Reown AppKit",
+      "col_2": "https://docs.reown.com/appkit/overview",
+      "col_3": "Provides a ready-made wallet connection modal, wallet selection, account display, and network switching. Supports multiple blockchain ecosystems and frontend frameworks, making it a strong general-purpose choice for dApps.\n\nReown Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee5af25c-f698-82f1-87bc-81ba36c50a27",
+      "col_1": "Dynamic",
+      "col_2": "https://www.dynamic.xyz/docs",
+      "col_3": "Offers configurable wallet connection and onboarding components, including support for embedded wallets and external wallets. Useful for applications that want a more tailored onboarding experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef0af25c-f698-8214-8f3f-8195fa6cdc1f",
+      "col_1": "RainbowKit",
+      "col_2": "https://rainbowkit.com/en-US/docs/introduction",
+      "col_3": "Customizable React components for connecting and managing EVM wallets. Includes a connect button, wallet selection, account information, and chain-switching UI. Works with wagmi and viem.\n\nRainbowKit\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "439af25c-f698-8266-a878-8187b7d3202e",
+      "col_1": "Solana Wallet Adapter UI",
+      "col_2": "https://anza-xyz.github.io/wallet-adapter/",
+      "col_3": "Open-source Solana wallet adapter packages, including React UI components for wallet selection, connection, and disconnection. Useful for Solana dApps that need a familiar wallet button and modal.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

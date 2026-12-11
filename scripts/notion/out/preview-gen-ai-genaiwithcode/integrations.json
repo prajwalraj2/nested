@@ -1,0 +1,173 @@
+{
+  "slug": "integrations",
+  "notionId": "0daaf25c-f698-8398-b37c-013078e66ae7",
+  "dbId": "cb9af25c-f698-83dd-9174-8157d2100ffd",
+  "pageId": "87b5f2d0-ef03-4cba-a1b5-9c8fd6070ec5",
+  "pageTitle": "Third-party application integrations",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "28baf25c-f698-839b-8d56-01d1b5670ecf",
+      "col_1": "Microsoft Graph",
+      "col_2": "https://learn.microsoft.com/en-us/graph/overview",
+      "col_3": "Unified API for Microsoft 365 and related services, including Outlook, Teams, OneDrive, SharePoint, and calendar data. Important for agents operating in Microsoft-based organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-8220-bdc3-81c318643211",
+      "col_1": "Google Workspace APIs",
+      "col_2": "https://developers.google.com/workspace",
+      "col_3": "Official APIs for integrating with Gmail, Drive, Calendar, Docs, Sheets, and other Google Workspace services. Ideal when you need precise control over individual Google services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd8af25c-f698-82f7-92b6-0167573beb3b",
+      "col_1": "StackOne",
+      "col_2": "https://www.stackone.com/",
+      "col_3": "Integration infrastructure focused on business software and enterprise data. Worth evaluating for AI applications that need standardized access to workplace and HR systems. stonly.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8aeaf25c-f698-82e7-9ab1-01dc09333492",
+      "col_1": "Apideck",
+      "col_2": "https://www.apideck.com/",
+      "col_3": "Unified API platform that normalizes integrations across selected business software categories. Useful when an application needs a consistent API across multiple vendors. Nango Blog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62aaf25c-f698-8308-b822-81aba654e319",
+      "col_1": "Albato",
+      "col_2": "https://albato.com/",
+      "col_3": "Application integration and automation platform for connecting SaaS services and building reusable workflows. Worth evaluating for lightweight business automation and embedded integration use cases. stonly.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcaaf25c-f698-8300-adda-81a3787722a2",
+      "col_1": "Make",
+      "col_2": "https://www.make.com/",
+      "col_3": "Visual automation platform for connecting applications and designing multi-step workflows. Useful for prototyping integrations and orchestrating business processes with AI steps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "922af25c-f698-832d-81ba-011b0f79bc09",
+      "col_1": "n8n Integrations",
+      "col_2": "https://n8n.io/integrations/",
+      "col_3": "Browse integrations across business applications, APIs, and AI services. Useful when an agent needs to trigger a reusable workflow rather than implement every API interaction itself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d8af25c-f698-8353-b915-013d04a0305d",
+      "col_1": "Workato",
+      "col_2": "https://www.workato.com/",
+      "col_3": "Enterprise integration and automation platform for connecting business systems and orchestrating processes. Best suited to enterprise environments with complex workflows and governance needs. Nango Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "798af25c-f698-834a-b928-01a8efd45a0f",
+      "col_1": "Arcade",
+      "col_2": "https://www.arcade.dev/",
+      "col_3": "MCP-oriented tool execution and integration platform focused on connecting agents to external services with authentication and configurable execution policies. Nango Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3faf25c-f698-824d-929c-81dd7cf8547d",
+      "col_1": "Paragon",
+      "col_2": "https://www.useparagon.com/",
+      "col_3": "Embedded integration platform for SaaS products, including application connectors and agent-oriented actions. Useful when customers need to connect their own business applications to your AI product. Nango Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "812af25c-f698-828a-8aff-01491315712c",
+      "col_1": "Merge",
+      "col_2": "https://www.merge.dev/",
+      "col_3": "Unified APIs and agent-focused tooling for connecting products to external business software. Particularly relevant for standardized integrations across categories such as HR, CRM, accounting, and ticketing. Merge+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43daf25c-f698-8395-b979-81030546ae34",
+      "col_1": "Zapier Platform & MCP",
+      "col_2": "https://zapier.com/mcp",
+      "col_3": "Connect AI agents to a broad ecosystem of business applications and actions. Useful for internal assistants and automations involving email, calendars, CRM systems, and project management tools. Zapier+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b5af25c-f698-834a-ac97-0153608d9c20",
+      "col_1": "Pipedream Connect",
+      "col_2": "https://pipedream.com/connect",
+      "col_3": "Connect agents and applications to third-party APIs through managed authentication and reusable integrations. Useful for building product features that act on behalf of connected users. Nango Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d9af25c-f698-838a-a1a3-811ffb20f5dd",
+      "col_1": "Nango",
+      "col_2": "https://nango.dev/",
+      "col_3": "Developer-focused integration infrastructure for API connections, OAuth, custom tool execution, webhooks, and data synchronization. Particularly relevant for customer-facing AI products where each customer connects their own accounts. Nango Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41caf25c-f698-82d2-bd9f-8151aec304ed",
+      "col_1": "Composio",
+      "col_2": "https://composio.dev/",
+      "col_3": "Agent-focused integration platform offering tools and authentication for applications such as Gmail, Slack, GitHub, Notion, and Linear. Supports MCP and integrations with multiple agent frameworks. Composio+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

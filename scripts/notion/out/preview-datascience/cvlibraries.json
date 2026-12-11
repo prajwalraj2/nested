@@ -1,0 +1,145 @@
+{
+  "slug": "cvlibraries",
+  "notionId": "4f1af25c-f698-8372-bf13-81b40f7ef04b",
+  "dbId": "ba7af25c-f698-8259-8c4f-019239676cdf",
+  "pageId": "0ca66351-6db9-478a-b5b3-d50d9150a54b",
+  "pageTitle": "Computer Vision Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "62aaf25c-f698-82ce-95fa-01e85217415a",
+      "col_1": "Hugging Face Transformers",
+      "col_2": "https://huggingface.co/docs/transformers",
+      "col_3": "Access to pretrained vision and vision-language models through a consistent API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60eaf25c-f698-8261-a933-811a50ef27b6",
+      "col_1": "Detectron2",
+      "col_2": "https://github.com/facebookresearch/detectron2",
+      "col_3": "Meta's research platform for detection and segmentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dfaf25c-f698-8326-b2e1-01b70c0be6b7",
+      "col_1": "MMSegmentation",
+      "col_2": "https://mmsegmentation.readthedocs.io/",
+      "col_3": "OpenMMLab framework for semantic segmentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8caaf25c-f698-8364-ba5a-812d70c543cc",
+      "col_1": "MMDetection",
+      "col_2": "https://mmdetection.readthedocs.io/",
+      "col_3": "OpenMMLab toolbox for object detection and related tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-823d-8389-014e86129732",
+      "col_1": "JAX",
+      "col_2": "https://jax.dev/",
+      "col_3": "High-performance numerical computing and machine learning research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "534af25c-f698-825f-ae40-8128fe958955",
+      "col_1": "Keras",
+      "col_2": "https://keras.io/",
+      "col_3": "High-level API for building and training neural networks, including vision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56daf25c-f698-82dd-9673-0115f7343e18",
+      "col_1": "TensorFlow",
+      "col_2": "https://www.tensorflow.org/",
+      "col_3": "Framework for training and deploying deep learning and computer vision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf5af25c-f698-8371-b5bd-01ae9c5e4ac5",
+      "col_1": "Torchvision",
+      "col_2": "https://pytorch.org/vision/stable/",
+      "col_3": "Vision datasets, pretrained models, transformations, and utilities for PyTorch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e16af25c-f698-82c8-962b-81ceff852666",
+      "col_1": "Ultralytics",
+      "col_2": "https://www.ultralytics.com/",
+      "col_3": "Tools and pretrained models for object detection, segmentation, tracking, and related tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dfaf25c-f698-833b-896b-01c254297ed8",
+      "col_1": "PyTorch",
+      "col_2": "https://pytorch.org/",
+      "col_3": "Deep learning framework widely used to develop and train vision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc5af25c-f698-8276-ac23-013d93cbe65f",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "General-purpose computer vision, image processing, and video analysis.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

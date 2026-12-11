@@ -1,0 +1,124 @@
+{
+  "slug": "bodytracking",
+  "notionId": "420af25c-f698-8073-a54a-d2dd871c51d3",
+  "dbId": "2daaf25c-f698-8318-bb37-017c7c115056",
+  "pageId": "b52f1a16-33d4-4616-bddf-31b6f7e20707",
+  "pageTitle": "Full-Body & Pose Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "23eaf25c-f698-838f-a637-81f6189ad262",
+      "col_1": "Xsens MVN",
+      "col_2": "https://www.xsens.com/entertainment/vr-ar-xr-solution",
+      "col_3": "Inertial motion-capture system for recording or streaming full-body movement. Useful for mobile motion capture, avatar animation, and immersive simulations.\n\nMovella.com\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47baf25c-f698-8383-9edb-012c457ad65a",
+      "col_1": "Meta Movement SDK",
+      "col_2": "https://developers.meta.com/vr/documentation/native/android/move-body-tracking/",
+      "col_3": "Estimates body poses using supported Quest headset and hand/controller tracking. Developers can map the resulting skeleton to avatars and use body movements in immersive interactions.\n\nMeta Horizon OS Developers\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31aaf25c-f698-830c-b36a-013e7d7d57d5",
+      "col_1": "Move AI",
+      "col_2": "https://www.move.ai/",
+      "col_3": "Video-based motion-capture technology that reconstructs human movement for digital characters. Useful for creating movement data without a traditional marker-based motion-capture stage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d2af25c-f698-83f7-b1b5-813a5fb4a4d1",
+      "col_1": "Vicon Evoke",
+      "col_2": "https://www.vicon.com/software/evoke/",
+      "col_3": "Supports real-time tracking of full-body characters and tracked objects using compatible optical motion-capture systems. Designed for immersive VR experiences and high-precision tracking setups.\n\nVicon",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e88af25c-f698-83cd-8f75-019fa81ab814",
+      "col_1": "OpenPose",
+      "col_2": "https://github.com/CMU-Perceptual-Computing-Lab/openpose",
+      "col_3": "Open-source computer-vision project for estimating body, hand, and facial keypoints from images and video. Useful for research and custom pose-analysis pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "631af25c-f698-8325-b9d1-015bab1f9a52",
+      "col_1": "MediaPipe Pose Landmarker",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/vision/pose_landmarker",
+      "col_3": "Detects body landmarks from images and video. Useful for camera-based pose estimation, fitness prototypes, and custom movement-recognition systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-820d-b1ac-0103b90b0956",
+      "col_1": "MANUS",
+      "col_2": "https://www.manus-meta.com/",
+      "col_3": "Offers motion-capture gloves and tracking systems for finger, hand, and body-related workflows. Useful for precise avatar embodiment, simulation, and professional immersive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a30af25c-f698-82c5-b485-01239eedad3d",
+      "col_1": "Rokoko Studio",
+      "col_2": "https://www.rokoko.com/products/studio",
+      "col_3": "Captures, cleans, retargets, and streams full-body motion data from compatible Rokoko hardware into tools such as Unity, Unreal Engine, Blender, and Maya.\n\nRokoko\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

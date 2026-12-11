@@ -1,0 +1,166 @@
+{
+  "slug": "autonomousagents",
+  "notionId": "1f2af25c-f698-8384-a046-813c4a40ac23",
+  "dbId": "818af25c-f698-8235-96ad-012ef599d199",
+  "pageId": "7c24e776-e2e6-43a3-9f32-74a4f25cef24",
+  "pageTitle": "Autonomous and goal-oriented agents",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e35af25c-f698-8393-a045-01ba184a2680",
+      "col_1": "CAMEL-AI",
+      "col_2": "https://www.camel-ai.org/",
+      "col_3": "Open-source agent framework and research ecosystem focused on autonomous agents, tool use, and multi-agent systems. Relevant for experimentation with goal-driven behavior and more complex agent architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c35af25c-f698-8330-902a-01843a6b916b",
+      "col_1": "Open Interpreter",
+      "col_2": "https://github.com/OpenInterpreter/open-interpreter",
+      "col_3": "Open-source project for natural-language interaction with a computer and execution of code. Useful for exploring computer-use agents, but execution permissions and isolation need careful attention.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7daf25c-f698-82a2-96d1-818402314ef8",
+      "col_1": "Browser Use",
+      "col_2": "https://browser-use.com/",
+      "col_3": "Framework and tooling for browser-controlling agents that interact with websites to perform tasks. Useful for browser automation, research, and web-based workflows; website actions should be appropriately restricted.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb0af25c-f698-8277-870d-817ac9d18792",
+      "col_1": "LlamaIndex",
+      "col_2": "https://developers.llamaindex.ai/python/framework/",
+      "col_3": "Build agents that can query data sources and use retrieval-oriented tools to answer questions or complete knowledge-intensive tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96aaf25c-f698-82af-9710-81bf573912a5",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Build agents that follow controlled execution paths, maintain state, and respond to intermediate results. Particularly useful when autonomy must be balanced with explicit checkpoints and recovery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b31af25c-f698-8256-bc4c-01cbb3a78a53",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/",
+      "col_3": "Develop agents with instructions, tools, and configurable execution patterns. Useful for goal-oriented applications that may later expand into coordinated agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe8af25c-f698-83ae-bff6-0177c42f6273",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework for agents with typed inputs and outputs, tool execution, and dependency injection. A good option when autonomous behavior needs strong validation and predictable application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "252af25c-f698-831b-b4ab-816266c90488",
+      "col_1": "Agno",
+      "col_2": "https://www.agno.com/",
+      "col_3": "Build agents equipped with tools, knowledge, and memory. Suitable for applications where an agent must perform multiple steps and work with domain-specific information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b86af25c-f698-8201-9178-0166478e2cea",
+      "col_1": "AutoGPT",
+      "col_2": "https://github.com/Significant-Gravitas/AutoGPT",
+      "col_3": "Open-source project associated with autonomous AI agents and agent-building infrastructure. Explore its current components and deployment model before choosing a particular part for a new application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0adaf25c-f698-82f9-b2a0-81f1d291a6c7",
+      "col_1": "smolagents",
+      "col_2": "https://huggingface.co/docs/smolagents/index",
+      "col_3": "Lightweight Python framework for building agents that use tools or execute code. Useful for learning autonomous agent loops and prototyping goal-driven tasks without a large framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8faf25c-f698-8301-aadf-0106585a2142",
+      "col_1": "Claude Agent SDK",
+      "col_2": "https://platform.claude.com/docs/en/agent-sdk/overview",
+      "col_3": "Build agents using Claude's coding-agent capabilities. Useful for tasks involving codebases, file operations, tool execution, and multi-step workspace interaction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c94af25c-f698-822d-a56e-81ddf310870f",
+      "col_1": "OpenHands Software Agent SDK",
+      "col_2": "https://github.com/OpenHands/software-agent-sdk",
+      "col_3": "Build agents that work with code, files, terminals, and isolated workspaces. Suitable for software engineering tasks ranging from repository maintenance to larger code changes. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-832f-82ff-81ef6cde26d6",
+      "col_1": "OpenAI Agents SDK — TypeScript",
+      "col_2": "https://openai.github.io/openai-agents-js/",
+      "col_3": "TypeScript framework for building goal-driven agents in Node.js and web application stacks, with tool use, handoffs, and support for longer-running work patterns. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b1af25c-f698-8222-b3ff-812cb6004068",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Build agents that execute multi-step tasks using instructions, tools, guardrails, and an agent loop. Supports tracing, handoffs, and controlled execution. A strong general-purpose starting point. openai.github.io",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

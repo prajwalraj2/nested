@@ -1,0 +1,154 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "420af25c-f698-807f-b5d3-cea56c3cff91",
+  "dbId": "209af25c-f698-83f2-a2f2-011f954bf742",
+  "pageId": "e8ee549c-5ed0-4eb9-832d-ad69ce2dffcc",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 44 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video",
+      "notionName": "Playlist / Video",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "d7caf25c-f698-83bd-92c0-818a0e0d56f0",
+      "col_1": "How to Make a YouTube Video on Your Phone (Film, Edit, Upload)",
+      "col_2": "https://youtube.com/playlist?list=PLgc0GNip2uYXmV1YeRf3HcGazNGBP4puL&si=-5uu9J4NQKIZKQhc",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn how to create videos for YouTube on Phone, edit , upload it. (START to FINISH!)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "512af25c-f698-82b2-b2a1-8154c308b54e",
+      "col_1": "How to Create a YouTube Channel (And Make Your FIRST Video!)",
+      "col_2": "https://youtube.com/playlist?list=PLgc0GNip2uYUFHkzPRwjtmb4MRMu5-R8C&si=ZnyLS15DtCOCQVcM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn how to create your YouTube Channel and make your first YouTube Video (START to FINISH!)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40faf25c-f698-83aa-9c3c-811368316e3f",
+      "col_1": "Full Youtube Course 2023",
+      "col_2": "https://www.youtube.com/watch?v=E4KOsgkMP7E",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "How to grow your Channel & Earn Rs. 1 Lakh per month",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0deaf25c-f698-83d3-a144-019ffe885d62",
+      "col_1": "YouTube Video Lighting for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLgc0GNip2uYWgjNAY7jnMn9kswncd4fsJ&si=mm4Ef1kuYwtiInh5",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Lighting tutorials by think media for beginner youtubers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acaaf25c-f698-8272-bee1-81a1e2f67c19",
+      "col_1": "How To Grow A Faceless Youtube Channel In 2026 | FULL COURSE",
+      "col_2": "https://www.youtube.com/watch?v=Bbjv9-00tv0",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Whether you're brand new or have been stuck trying to figure out how to make money on YouTube, this course covers it all. No fluff, no filler, just the exact step by step process I use to build and scale faceless YouTube channels from scratch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-8367-a7ae-0199f2b523d1",
+      "col_1": "YouTube Full Course",
+      "col_2": "https://youtu.be/UIpor63v-w8?si=-kE56rSuCzmTu4KI",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "YouTube Full Course on YouTube SEO and Channel Growth Strategy | This step-by-step tutorial will teach you the latest YouTube SEO tips for 2024, helping you grow your YouTube channel fast and earn money",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 5
+}

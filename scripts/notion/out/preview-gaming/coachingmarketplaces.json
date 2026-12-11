@@ -1,0 +1,124 @@
+{
+  "slug": "coachingmarketplaces",
+  "notionId": "495af25c-f698-83fd-b071-0114909b8f13",
+  "dbId": "d4eaf25c-f698-83c4-b071-81d60e440e3d",
+  "pageId": "76a0a8ea-ee7d-4e67-80ee-3da0f2bb4bca",
+  "pageTitle": "Game-Specific Coaching Marketplaces",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "69aaf25c-f698-8340-820f-8176b95301d2",
+      "col_1": "Fiverr — VALORANT coaching",
+      "col_2": "https://www.fiverr.com/search/gigs?query=VALORANT%20coaching",
+      "col_3": "Browse coaches offering rank-specific instruction, mechanics training, team strategy, and VOD review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eaeaf25c-f698-83da-b6fc-81810cc9c8e1",
+      "col_1": "Fiverr — Dota 2 coaching",
+      "col_2": "https://www.fiverr.com/search/gigs?query=Dota%202%20coaching",
+      "col_3": "Browse coaching for individual roles, lane fundamentals, farming patterns, drafting, and decision-making.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eeaaf25c-f698-82cf-a5d3-015af8dd307d",
+      "col_1": "Metafy — VALORANT",
+      "col_2": "https://metafy.gg/valorant",
+      "col_3": "Search for VALORANT coaches, ranked improvement sessions, and VOD reviews. Check the coach's current rank, competitive experience, and coaching approach.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c93af25c-f698-822b-aa64-0155de5ca0a3",
+      "col_1": "Fiverr — BGMI/PUBG Mobile coaching",
+      "col_2": "https://www.fiverr.com/search/gigs?query=BGMI%20coaching",
+      "col_3": "Search for BGMI and PUBG Mobile coaching services, including control layouts, gyro, gameplay review, and tactical advice. Confirm that the seller coaches the correct game version and region.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b6af25c-f698-832a-bb55-0170a51393dd",
+      "col_1": "Metafy — Rocket League",
+      "col_2": "https://metafy.gg/rocket-league",
+      "col_3": "Find coaching for mechanics, positioning, rotations, and ranked or competitive improvement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-82c5-8e12-8180911323f3",
+      "col_1": "Metafy — Super Smash Bros.",
+      "col_2": "https://metafy.gg/super-smash-bros-ultimate",
+      "col_3": "Game-specific coaching for fighting-game fundamentals, matchup knowledge, and tournament preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e5af25c-f698-82dd-989c-01443b785170",
+      "col_1": "Metafy — League of Legends",
+      "col_2": "https://metafy.gg/league-of-legends",
+      "col_3": "Coaching options for roles, lane matchups, decision-making, macro play, and replay analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c9af25c-f698-83d6-b05d-81cf7380b0c8",
+      "col_1": "Fiverr — CS2 coaching",
+      "col_2": "https://www.fiverr.com/search/gigs?query=CS2%20coaching",
+      "col_3": "Find services for aim and movement fundamentals, map knowledge, utility usage, positioning, and demo analysis.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

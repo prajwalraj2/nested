@@ -1,0 +1,131 @@
+{
+  "slug": "reranking",
+  "notionId": "e7eaf25c-f698-83e3-9e81-8186bddd4b76",
+  "dbId": "25caf25c-f698-829e-9d86-01cdb59e764e",
+  "pageId": "521391a3-cc40-44e1-8804-c4e030d8bc43",
+  "pageTitle": "Reranking Models & Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1aaaf25c-f698-8348-b473-81108081a5b8",
+      "col_1": "Jina Reranker Models",
+      "col_2": "https://huggingface.co/jinaai",
+      "col_3": "Downloadable reranker models for local inference, including multilingual and other retrieval-focused variants. Check each model's current license before commercial use. Hugging Face+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-8369-8dc5-81ffa151e01b",
+      "col_1": "Qwen3 Reranker",
+      "col_2": "https://huggingface.co/models?search=Qwen3-Reranker",
+      "col_3": "Explore Qwen3 reranker variants for relevance scoring and self-hosted retrieval experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-836d-8d87-81d3e7c8f32f",
+      "col_1": "BAAI BGE Reranker",
+      "col_2": "https://huggingface.co/BAAI",
+      "col_3": "Collection of reranking models, including BGE variants for scoring query-document relevance. Useful for self-hosted RAG pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53baf25c-f698-83c1-9bf7-01c72cbaf76a",
+      "col_1": "Mixedbread Rerank Models",
+      "col_2": "https://huggingface.co/mixedbread-ai",
+      "col_3": "Open-weight reranking models with different sizes and performance characteristics for local deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-83d2-bc3f-81f3bbb6cd59",
+      "col_1": "Cohere Rerank",
+      "col_2": "https://docs.cohere.com/docs/reranking-quickstart",
+      "col_3": "Managed reranking API that scores documents against a query. A strong option for adding reranking to an existing RAG application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "599af25c-f698-834c-ae96-81b142d6f9bb",
+      "col_1": "AWS Bedrock",
+      "col_2": "https://aws.amazon.com/bedrock/",
+      "col_3": "Managed foundation-model platform to evaluate for retrieval-related model workflows and integration with AWS-based AI applications. Check current model and API availability for the specific reranking capability you need.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af2af25c-f698-82dc-a460-81cb021bda0a",
+      "col_1": "Mixedbread Rerank",
+      "col_2": "https://www.mixedbread.com/",
+      "col_3": "Embedding and reranking services for improving search relevance in AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c14af25c-f698-83e4-bfa5-8184a2c067d2",
+      "col_1": "Pinecone Rerank",
+      "col_2": "https://docs.pinecone.io/guides/search/rerank-results",
+      "col_3": "Reranking service for improving the ordering of retrieved search results in retrieval workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab4af25c-f698-8202-ae91-01287f0bf2a6",
+      "col_1": "Jina AI Reranker",
+      "col_2": "https://jina.ai/reranker/",
+      "col_3": "Hosted reranking models for text retrieval, including multilingual and specialized options. Its current model lineup includes the Jina Reranker v3.5 family. Jina AI+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

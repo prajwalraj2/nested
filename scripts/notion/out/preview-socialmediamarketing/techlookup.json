@@ -1,0 +1,138 @@
+{
+  "slug": "techlookup",
+  "notionId": "1fcaf25c-f698-83ab-8cd0-81640d47086f",
+  "dbId": "13caf25c-f698-82da-b658-018646853409",
+  "pageId": "884b35c0-6adf-46ea-964f-879cc3fffeaa",
+  "pageTitle": "Website Technology Lookup Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "02faf25c-f698-8226-9e08-81835731c21b",
+      "col_1": "NerdyData",
+      "col_2": "https://www.nerdydata.com/",
+      "col_3": "Search website source code and identify businesses using specific technologies or code snippets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26faf25c-f698-83c2-9fd4-8183b368985e",
+      "col_1": "BuiltWith",
+      "col_2": "https://builtwith.com/",
+      "col_3": "Discover website technology stacks and research technology adoption across competitors and industries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-8268-95d8-81ae52dd7cf8",
+      "col_1": "PublicWWW",
+      "col_2": "https://publicwww.com/",
+      "col_3": "Search website source code for advertising pixels, analytics identifiers, scripts, and other marketing technology signatures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1caf25c-f698-8371-a8ec-012186095588",
+      "col_1": "StackShare",
+      "col_2": "https://stackshare.io/",
+      "col_3": "Explore technology stack profiles shared by companies and development teams to understand their tools and platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12caf25c-f698-8338-952f-01f94a9334a1",
+      "col_1": "Wappalyzer",
+      "col_2": "https://www.wappalyzer.com/",
+      "col_3": "Identify website technologies, including CMS platforms, analytics tools, advertising pixels, ecommerce systems, and frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a4af25c-f698-828a-9775-013907698650",
+      "col_1": "WhatCMS",
+      "col_2": "https://whatcms.org/",
+      "col_3": "Identify the content management system powering a website.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d46af25c-f698-82fe-8123-0163175379c1",
+      "col_1": "Similarweb",
+      "col_2": "https://www.similarweb.com/",
+      "col_3": "Research competitor websites, traffic sources, audience behavior, and digital market performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d1af25c-f698-8378-abaa-81e9514acbf4",
+      "col_1": "PoweredBy",
+      "col_2": "https://poweredby.keywordseverywhere.com/",
+      "col_3": "Look up website technology stacks and explore technology usage trends across the web.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04aaf25c-f698-83a7-b369-0131a011fe3c",
+      "col_1": "WhatRuns",
+      "col_2": "https://www.whatruns.com/",
+      "col_3": "Use a browser extension to identify website technologies, analytics scripts, plugins, fonts, and other tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12faf25c-f698-8251-83e2-81fb82980552",
+      "col_1": "WhatBuilt",
+      "col_2": "https://whatbuilt.com/",
+      "col_3": "Check a website's technology stack, including its platform, frameworks, hosting, and analytics technologies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

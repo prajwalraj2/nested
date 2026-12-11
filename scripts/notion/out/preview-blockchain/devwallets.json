@@ -1,0 +1,103 @@
+{
+  "slug": "devwallets",
+  "notionId": "e05af25c-f698-8253-9c24-81a1582078d7",
+  "dbId": "bdeaf25c-f698-8357-a230-8136c7770462",
+  "pageId": "aad20b3a-f821-4b6a-bc49-2037ae167626",
+  "pageTitle": "Developer & Testing Wallets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ad9af25c-f698-835e-8053-011b236af6cb",
+      "col_1": "Backpack",
+      "col_2": "https://backpack.app/",
+      "col_3": "Wallet supporting Solana and the Eclipse ecosystem. Useful for developers building and testing applications within supported networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "023af25c-f698-8335-8492-815acba4b8ed",
+      "col_1": "Phantom",
+      "col_2": "https://phantom.com/",
+      "col_3": "Wallet for Solana and supported additional networks. Useful for testing Solana dApps, signing transactions, and checking token and NFT interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "007af25c-f698-83f4-959b-010bdb5ae64e",
+      "col_1": "MetaMask",
+      "col_2": "https://metamask.io/",
+      "col_3": "Popular Ethereum-compatible wallet for connecting to dApps, switching networks, signing transactions, and testing wallet interactions during development. Supports custom networks and testnets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32eaf25c-f698-82d0-9b94-81827093489b",
+      "col_1": "Rabby Wallet",
+      "col_2": "https://rabby.io/",
+      "col_3": "EVM-focused wallet with transaction previews and security warnings. Useful for developers testing dApps and inspecting how transactions appear to end users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcdaf25c-f698-82b8-8053-813d78024ff4",
+      "col_1": "Aptos Petra Wallet",
+      "col_2": "https://petra.app/",
+      "col_3": "Wallet for the Aptos ecosystem, useful for connecting to Move-based dApps and testing account and transaction flows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "marketplaces",
+  "notionId": "41caf25c-f698-8054-a5e0-c16672dade67",
+  "dbId": "90caf25c-f698-83e0-8421-011e01771d63",
+  "pageId": "808f0819-9f53-44f9-8833-12c89aa0fe11",
+  "pageTitle": "Marketplace Listing & Product Distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b65af25c-f698-8391-9d6a-813a8fc95709",
+      "col_1": "Chrome Web Store",
+      "col_2": "https://chromewebstore.google.com/",
+      "col_3": "Publish browser extensions and themes for Chrome users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44daf25c-f698-8213-8fb9-818aa6a98d54",
+      "col_1": "WordPress Plugin Directory",
+      "col_2": "https://wordpress.org/plugins/",
+      "col_3": "Distribute WordPress plugins to website owners and developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b3af25c-f698-829c-8bc0-81af126f2572",
+      "col_1": "HubSpot Marketplace",
+      "col_2": "https://ecosystem.hubspot.com/marketplace",
+      "col_3": "Reach businesses looking for CRM, marketing, sales, and customer-service integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12caf25c-f698-832e-a810-0188923b306a",
+      "col_1": "GitHub Marketplace",
+      "col_2": "https://github.com/marketplace",
+      "col_3": "List developer tools, GitHub Apps, and workflow integrations for software teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff4af25c-f698-83af-a88b-8150369eccb9",
+      "col_1": "Zoom App Marketplace",
+      "col_2": "https://marketplace.zoom.us/",
+      "col_3": "Distribute apps and integrations that enhance Zoom meetings, communications, and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c1af25c-f698-82fb-ad43-815025259ae5",
+      "col_1": "Slack Marketplace",
+      "col_2": "https://slack.com/marketplace",
+      "col_3": "Publish apps and integrations that extend Slack workflows for teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33daf25c-f698-83f4-ab00-0136eed11eeb",
+      "col_1": "Google Cloud Marketplace",
+      "col_2": "https://cloud.google.com/marketplace",
+      "col_3": "Distribute software and cloud solutions to organizations using Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "397af25c-f698-82c9-a04e-01ce612f8781",
+      "col_1": "AWS Marketplace",
+      "col_2": "https://aws.amazon.com/marketplace",
+      "col_3": "Distribute cloud software, infrastructure tools, data products, and professional services to AWS customers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12daf25c-f698-8237-a340-81dbf192ee36",
+      "col_1": "Microsoft Marketplace",
+      "col_2": "https://marketplace.microsoft.com/",
+      "col_3": "Offer cloud solutions, SaaS products, AI applications, and business software to Microsoft customers. Microsoft Marketplace",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "386af25c-f698-8335-8e3e-818bc103c022",
+      "col_1": "Atlassian Marketplace",
+      "col_2": "https://marketplace.atlassian.com/",
+      "col_3": "Publish apps and extensions for Jira, Confluence, and other Atlassian products. Atlassian Marketplace",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "791af25c-f698-82d2-a7a8-8179a3505e16",
+      "col_1": "Salesforce AppExchange",
+      "col_2": "https://appexchange.salesforce.com/",
+      "col_3": "List applications, integrations, and business solutions for Salesforce customers. Salesforce AppExchange",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-83c1-9f15-01a17bb6f68a",
+      "col_1": "Shopify App Store",
+      "col_2": "https://apps.shopify.com/",
+      "col_3": "Distribute apps and integrations to Shopify merchants, including tools for ecommerce operations, marketing, and customer service.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "productanalytics",
+  "notionId": "502af25c-f698-83c7-8139-816251554680",
+  "dbId": "485af25c-f698-8323-857c-81e7e14484e3",
+  "pageId": "f4b7622d-56a8-4069-a514-98a273775d7f",
+  "pageTitle": "Product Analytics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1e8af25c-f698-821c-8f0c-019db3d7307b",
+      "col_1": "Mixpanel",
+      "col_2": "https://mixpanel.com/",
+      "col_3": "Event-based analytics for understanding product usage and conversion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ecaf25c-f698-82c1-9714-813522ca7415",
+      "col_1": "Amplitude",
+      "col_2": "https://amplitude.com/",
+      "col_3": "Product analytics for funnels, retention, user journeys, and behavioral cohorts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd3af25c-f698-82cf-987c-01b2b538c7e4",
+      "col_1": "Heap",
+      "col_2": "https://www.heap.io/",
+      "col_3": "Digital product analytics with automated event capture capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5faf25c-f698-82b1-a9ef-81ac504fe920",
+      "col_1": "Firebase Analytics",
+      "col_2": "https://firebase.google.com/products/analytics",
+      "col_3": "App analytics for user behavior, engagement, and conversion events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "545af25c-f698-8239-86a8-01b1a72400d1",
+      "col_1": "PostHog",
+      "col_2": "https://posthog.com/",
+      "col_3": "Product analytics combined with feature flags, experiments, and session replay.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

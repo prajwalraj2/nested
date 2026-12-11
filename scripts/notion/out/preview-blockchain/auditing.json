@@ -1,0 +1,96 @@
+{
+  "slug": "auditing",
+  "notionId": "d10af25c-f698-821a-908f-01ab423ed193",
+  "dbId": "5cdaf25c-f698-8285-86d6-81228a3b2f10",
+  "pageId": "817cbe42-699d-43c3-9a05-307b635105bb",
+  "pageTitle": "Smart Contract Auditing Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "889af25c-f698-831d-84df-01b4a07ea15c",
+      "col_1": "Code4rena",
+      "col_2": "https://code4rena.com/",
+      "col_3": "Known for competitive smart contract audits involving independent security researchers. The platform has announced that it is winding down, so treat it as a historical reference rather than a primary choice for new audits. Code4rena",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-83c1-a3bd-819b82a39e4f",
+      "col_1": "Sherlock",
+      "col_2": "https://www.sherlock.xyz/",
+      "col_3": "Combines expert-led security reviews with competitive audits, where independent researchers search for vulnerabilities in project code. Smart Contract Audit Service",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13baf25c-f698-83e7-a125-817e527b312e",
+      "col_1": "Immunefi Audit Competitions",
+      "col_2": "https://immunefi.com/audit-competitions/",
+      "col_3": "Hosts competitive security reviews and attackathons that incentivize researchers to discover and report smart contract vulnerabilities. Immunefi",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "752af25c-f698-82c7-801f-016636303b8d",
+      "col_1": "OpenZeppelin Security Audits",
+      "col_2": "https://www.openzeppelin.com/security-audits",
+      "col_3": "Professional smart contract auditing for DeFi protocols, blockchain infrastructure, governance systems, and other on-chain applications. Smart Contract Security Audits",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

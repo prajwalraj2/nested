@@ -1,0 +1,117 @@
+{
+  "slug": "simulators",
+  "notionId": "531af25c-f698-8273-b20d-017ba7d27c80",
+  "dbId": "278af25c-f698-82fe-8c95-010563357400",
+  "pageId": "f040865d-ac1e-49a7-8aa5-95fc17fb2838",
+  "pageTitle": "iOS Simulators & Virtual Devices",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6c5af25c-f698-8265-8a0f-012c881139e4",
+      "col_1": "BrowserStack App Live",
+      "col_2": "https://www.browserstack.com/app-live",
+      "col_3": "Cloud platform for interactive testing of mobile apps on real iOS devices, useful for validating device-specific behavior remotely.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-8296-b788-81e32b837c6a",
+      "col_1": "Xcode",
+      "col_2": "https://developer.apple.com/xcode/",
+      "col_3": "Apple's integrated development environment for building, debugging, and launching iOS apps in simulators or on connected devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f27af25c-f698-83f3-b334-011f078fcac4",
+      "col_1": "AWS Device Farm",
+      "col_2": "https://aws.amazon.com/device-farm/",
+      "col_3": "Cloud service for testing mobile apps on hosted physical devices. Included here as a complementary option when a simulator cannot reproduce real-device behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d26af25c-f698-838b-b653-01ee8a334ef9",
+      "col_1": "Xcode Simulator",
+      "col_2": "https://developer.apple.com/documentation/xcode/simulator",
+      "col_3": "Apple's official simulator for running iOS apps on virtual iPhone and iPad devices, with controls for device settings, location, appearance, and other test conditions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c7af25c-f698-83eb-81c0-012f886bf7ee",
+      "col_1": "Appetize",
+      "col_2": "https://appetize.io/",
+      "col_3": "Browser-based platform for running and demonstrating supported iOS app builds in a hosted simulated environment. Useful for sharing previews without asking every reviewer to install the app locally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "279af25c-f698-82a8-9872-81e733de7b95",
+      "col_1": "Corellium",
+      "col_2": "https://www.corellium.com/",
+      "col_3": "Virtual mobile device platform used for mobile security research, application testing, and device-level analysis. Access and supported iOS versions depend on the offering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "261af25c-f698-825a-b61e-81e0e8a19e76",
+      "col_1": "Simulator User Guide",
+      "col_2": "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device",
+      "col_3": "Apple's documentation for running apps in Simulator and understanding the differences between simulated and physical-device testing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

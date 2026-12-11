@@ -1,0 +1,276 @@
+{
+  "slug": "podcasts",
+  "notionId": "8e2af25c-f698-8233-9cfb-814c6fa37709",
+  "dbId": "ac3af25c-f698-83a2-96de-01f043ff0c53",
+  "pageId": "f69bac09-156e-4e1b-ab8c-d58d8170e28f",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "029af25c-f698-82da-b669-81495b275423",
+      "col_1": "The React Podcast",
+      "col_2": "https://reactpodcast.simplecast.com/",
+      "col_3": "English",
+      "col_4": "Show devoted to React and its ecosystem, with episodes on libraries, patterns, and conversations with developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f58af25c-f698-8244-8872-81b1a7a37756",
+      "col_1": "Frontend Happy Hour",
+      "col_2": "https://www.frontendhappyhour.com/",
+      "col_3": "English",
+      "col_4": "Relaxed panel podcast where front-end engineers discuss web technologies, frameworks, and the realities of their work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "971af25c-f698-8293-b44e-8182b7544230",
+      "col_1": "ShopTalk Show",
+      "col_2": "https://shoptalkshow.com/",
+      "col_3": "English",
+      "col_4": "Long-running podcast on front-end web design and development, with talk about CSS, JavaScript, tools, and industry news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d41af25c-f698-8240-b628-01e1a9669ef0",
+      "col_1": "HTML All The Things",
+      "col_2": "https://www.htmlallthethings.com/podcast",
+      "col_3": "English",
+      "col_4": "Web development podcast covering HTML, CSS, JavaScript, frontend development, programming careers, and learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-830d-8c96-81338baf2c05",
+      "col_1": "JS Party",
+      "col_2": "https://changelog.com/jsparty",
+      "col_3": "English",
+      "col_4": "Weekly conversational show from The Changelog about JavaScript, web development, and the wider developer community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "765af25c-f698-8339-902a-813376bd61f6",
+      "col_1": "Developer Tea",
+      "col_2": "https://developertea.com/",
+      "col_3": "English",
+      "col_4": "Short-form podcast focused on software developers, engineering practices, career development, productivity, and professional growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d93af25c-f698-821d-8b60-01f9cedeb9ce",
+      "col_1": "Software Engineering Daily",
+      "col_2": "https://softwareengineeringdaily.com/",
+      "col_3": "English",
+      "col_4": "Daily interview podcast covering software engineering topics, from architecture and infrastructure to emerging technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9faf25c-f698-8286-8c31-01f3f1eb1d46",
+      "col_1": "Syntax.fm",
+      "col_2": "https://syntax.fm/",
+      "col_3": "English",
+      "col_4": "A Tasty Treats Podcast for Web Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d0af25c-f698-83e3-9865-01685544c7d7",
+      "col_1": "BaseCS",
+      "col_2": "https://www.codenewbie.org/basecs",
+      "col_3": "English",
+      "col_4": "CodeNewbie series that explains core computer science concepts in simple, beginner-friendly language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2faf25c-f698-831c-ae09-8120046bfdb7",
+      "col_1": "How to make 3 lakh Rs per month as a freelance web developer",
+      "col_2": "https://www.youtube.com/watch?v=WFphGj3_uiE&ab_channel=AyushPanchmiya",
+      "col_3": "Hindi",
+      "col_4": "Omar talks about his complete journey of being a freelancer at the age of 22 and he also shared some frameworks to earn 3 lakh Rs as a freelance web developer.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2c5af25c-f698-822a-b572-0102058936e2",
+      "col_1": "Ladybug Podcast",
+      "col_2": "https://www.ladybug.dev/",
+      "col_3": "English",
+      "col_4": "Podcast about web development, covering front-end topics, career growth, and developer life.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43baf25c-f698-830a-b7e8-01210981aeb3",
+      "col_1": "How To Get Started As A Freelance Web Developer",
+      "col_2": "https://www.youtube.com/watch?v=8BlD4yI52ag&ab_channel=WebDevSimplified",
+      "col_3": "English",
+      "col_4": "Getting started in freelance is hard. Luckily, Eddie has done all the hard work for you and is ready to share his best tips with you.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e3af25c-f698-8371-890f-0138c53a3ea8",
+      "col_1": "The Real Python Podcast",
+      "col_2": "https://realpython.com/podcasts/rpp/",
+      "col_3": "English",
+      "col_4": "Weekly podcast about Python programming, covering tools, libraries, and developer topics, including web development with Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b2af25c-f698-826d-a6cd-818fe6c753ff",
+      "col_1": "Code Story",
+      "col_2": "https://codestory.co/",
+      "col_3": "English",
+      "col_4": "Conversations with developers and technology builders about software engineering, products, architecture, and technical careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb4af25c-f698-835e-abe6-810470059130",
+      "col_1": "Hitesh Code Lab Podcasts",
+      "col_2": "https://www.youtube.com/@HiteshCodeLab/podcasts",
+      "col_3": "English",
+      "col_4": "Podcast section of the Hitesh Code Lab YouTube channel, with conversations about coding, careers, and the tech industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "365af25c-f698-8378-9a32-01310b1ce71c",
+      "col_1": "SECRET to Making 1 CRORE/YEAR as Freelance Developer",
+      "col_2": "https://youtu.be/_U3t_H-JoEo?si=cBK5DAc59pDp26v2",
+      "col_3": "Hindi",
+      "col_4": "In this video, Tanay Pratap reveals SECRET to Making 1 CRORE/YEAR as Freelance Developer.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ddaaf25c-f698-83b3-aeb5-01373e752dd0",
+      "col_1": "Learn to Code With Me",
+      "col_2": "https://learntocodewith.me/podcast/",
+      "col_3": "English",
+      "col_4": "Podcast focused on learning programming, web development, career transitions, developer skills, and technology careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe4af25c-f698-8213-8354-01c617a8fbef",
+      "col_1": "CoRecursive",
+      "col_2": "https://corecursive.com/",
+      "col_3": "English",
+      "col_4": "Story-driven interviews with developers about the real-world projects, bugs, and decisions behind well-known software.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b62af25c-f698-82e5-8e39-814e968f5726",
+      "col_1": "Aditya made 3.4 Lakh Rs in just 39 Days",
+      "col_2": "https://www.youtube.com/watch?v=MAPY7qsPddg",
+      "col_3": "English",
+      "col_4": "In this Podcast, Saheli interviews Aditya The Talented Website Designer, also known as 1LAC PER MONTH CHALLENGE GUY. The discussion revolves around Aditya's incredible journey, exploring his path to success, inspiring experiences, and valuable insights into the world of freelance web design.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5a2af25c-f698-83e7-ba65-0179d6f54a55",
+      "col_1": "The Stack Overflow Podcast",
+      "col_2": "https://stackoverflow.blog/podcast/",
+      "col_3": "English",
+      "col_4": "Discussions with developers and technology leaders covering programming, developer culture, software engineering, and the technology ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "777af25c-f698-8339-9d4b-0155739d288b",
+      "col_1": "This 14 Year Old Makes $100/Week as a Freelance Web Developer",
+      "col_2": "https://www.youtube.com/watch?v=AK0LAH1TWQI&ab_channel=IshanSharma",
+      "col_3": "English",
+      "col_4": "In this Podcast, Ishan interviews Priyanshu who is a 14-year-old Freelance Web Developer he makes over $100/week as a freelancer. He talks about how he learned to code using HTML CSS javascript, how he got his first client without using freelancing platforms like Fiverr, Upwork, or Freelancer, how he built a team of freelancers and what are his future goals.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1edaf25c-f698-833d-aa83-01da622d658b",
+      "col_1": "CodeNewbie Podcast",
+      "col_2": "https://www.codenewbie.org/podcast",
+      "col_3": "English",
+      "col_4": "Interview podcast about people learning to code and changing careers into tech, with stories from beginners and developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b2af25c-f698-8382-8d20-01eaac6c19c9",
+      "col_1": "CodePen Radio",
+      "col_2": "https://blog.codepen.io/radio/",
+      "col_3": "English",
+      "col_4": "Podcast from CodePen covering frontend development, web design, CSS, JavaScript, the web platform, and building developer products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9bbaf25c-f698-82b7-a6df-01e4baacb34e",
+      "col_1": "Soft Skills Engineering",
+      "col_2": "https://softskills.audio/",
+      "col_3": "English",
+      "col_4": "Advice show for software engineers on career, communication, interviews, and workplace questions rather than code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

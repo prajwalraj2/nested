@@ -1,0 +1,138 @@
+{
+  "slug": "concierge",
+  "notionId": "86eaf25c-f698-822a-9498-81a5abce0c03",
+  "dbId": "4f1af25c-f698-8206-acf5-81faa2c7326e",
+  "pageId": "93861439-8bda-47a2-96bb-00ae53969f90",
+  "pageTitle": "Personal errands and concierge management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2ebaf25c-f698-83dd-9dc6-812a1cfd7f6b",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Can maintain a personal assistant dashboard for errands, household tasks, preferences, and service providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "763af25c-f698-8377-86ca-011b0da24df8",
+      "col_1": "TickTick",
+      "col_2": "https://ticktick.com/",
+      "col_3": "Manages errands and personal routines using lists, reminders, and recurring tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b56af25c-f698-8322-81bb-010ee2e098c0",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Organizes errands, shopping lists, reminders, and recurring personal tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c8af25c-f698-8327-b0f1-0106285847bd",
+      "col_1": "Taskrabbit",
+      "col_2": "https://www.taskrabbit.com/",
+      "col_3": "Connects customers with taskers for supported local errands and household services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb9af25c-f698-8300-9b23-81846afd20c2",
+      "col_1": "Google Keep",
+      "col_2": "https://keep.google.com/",
+      "col_3": "Quick notes, shopping lists, checklists, and shared reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea7af25c-f698-821c-b781-81f91d7fcbbd",
+      "col_1": "Urban Company",
+      "col_2": "https://www.urbancompany.com/",
+      "col_3": "Home and personal services marketplace in supported Indian cities and service categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a3af25c-f698-83e3-acb4-01be6d5820fc",
+      "col_1": "BookMyShow",
+      "col_2": "https://in.bookmyshow.com/",
+      "col_3": "Helps find and book entertainment and event tickets in India.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "735af25c-f698-8260-a56b-8137583dbf82",
+      "col_1": "Any.do",
+      "col_2": "https://www.any.do/",
+      "col_3": "Combines to-do lists, reminders, shared tasks, and everyday planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "977af25c-f698-8239-9044-81c214bbd662",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Tracks household vendors, appointments, purchases, maintenance requests, and recurring responsibilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53daf25c-f698-83ea-ae39-01b6b39b0468",
+      "col_1": "OpenTable",
+      "col_2": "https://www.opentable.com/",
+      "col_3": "Restaurant discovery and reservations in supported markets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

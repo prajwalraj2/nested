@@ -1,0 +1,173 @@
+{
+  "slug": "rssfeed",
+  "notionId": "00aaf25c-f698-8254-880a-810ee3f6e9e6",
+  "dbId": "4b7af25c-f698-82b9-bc5b-81532aeb53c1",
+  "pageId": "cbb98ec8-2ca5-4317-8406-293afda22a5d",
+  "pageTitle": "RSS feed creation and management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9adaf25c-f698-8292-8443-816d840a39ba",
+      "col_1": "RSS Advisory Board",
+      "col_2": "https://www.rssboard.org/",
+      "col_3": "Reference material on RSS specifications and feed structure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbdaf25c-f698-82d0-9485-81ca1cfe3dab",
+      "col_1": "Podcasting 2.0",
+      "col_2": "https://podcasting2.org/",
+      "col_3": "Community and technical resources covering evolving podcast RSS features and standards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbdaf25c-f698-82ea-9ad3-01d187b9658c",
+      "col_1": "Podnews",
+      "col_2": "https://podnews.net/",
+      "col_3": "Podcast industry resource with technical explainers and tools related to feeds and publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-8314-aeac-8159b6c5b723",
+      "col_1": "Spreaker",
+      "col_2": "https://www.spreaker.com/",
+      "col_3": "Podcast hosting and RSS feed management for published shows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ecaf25c-f698-823b-8efc-81a01b440a27",
+      "col_1": "RedCircle",
+      "col_2": "https://redcircle.com/",
+      "col_3": "Feed generation and management alongside publishing and advertising features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c9af25c-f698-838b-bea2-013b436c7fa4",
+      "col_1": "Acast",
+      "col_2": "https://www.acast.com/",
+      "col_3": "Generates feeds for hosted shows and supports distribution and monetization workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26aaf25c-f698-8387-bfb7-0154559d3e4b",
+      "col_1": "Simplecast",
+      "col_2": "https://simplecast.com/",
+      "col_3": "RSS-based hosting and publishing infrastructure with feed access and episode management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "255af25c-f698-83e6-bd53-81ac4664a4a3",
+      "col_1": "Castos",
+      "col_2": "https://castos.com/",
+      "col_3": "Hosted podcast feeds and publishing tools, including WordPress integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "721af25c-f698-8204-81a8-01ab5431f62d",
+      "col_1": "Blubrry",
+      "col_2": "https://blubrry.com/",
+      "col_3": "Hosting and feed tools, including options that integrate with WordPress workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe8af25c-f698-82fe-b13c-01e57d776682",
+      "col_1": "Libsyn",
+      "col_2": "https://libsyn.com/",
+      "col_3": "Generates and maintains RSS feeds for hosted podcasts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b7af25c-f698-8318-a59c-016b17a26131",
+      "col_1": "Podbean",
+      "col_2": "https://www.podbean.com/",
+      "col_3": "Provides an RSS feed for each hosted podcast and tools for episode publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-8330-ad28-0128ff7a0e40",
+      "col_1": "RSS.com",
+      "col_2": "https://rss.com/",
+      "col_3": "Generates podcast RSS feeds and maintains feed metadata as episodes are published.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1adaf25c-f698-82a2-8ac9-81973018bc46",
+      "col_1": "Captivate",
+      "col_2": "https://www.captivate.fm/",
+      "col_3": "Generates and manages feeds for podcasts hosted on its platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0daf25c-f698-821a-b9f4-019a44a86c5e",
+      "col_1": "Transistor",
+      "col_2": "https://transistor.fm/",
+      "col_3": "Creates RSS feeds for hosted shows and supports feed management and redirection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-82f4-b2ac-0100b8ce8bf1",
+      "col_1": "Podcast RSS feeds on Buzzsprout",
+      "col_2": "https://www.buzzsprout.com/",
+      "col_3": "Hosting dashboard for generating and managing a podcast's RSS feed and episode information.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "6fdaf25c-f698-8349-8a08-815e2e9b119f",
+  "dbId": "7f9af25c-f698-83da-b661-01fad54cc49f",
+  "pageId": "6646f080-4fcd-40d6-add7-28d45ff0dd90",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eabaf25c-f698-835d-bc97-81c08dce6ed5",
+      "col_1": "The MUD Coders Guild",
+      "col_2": "https://mudcoders.slack.com/",
+      "col_3": "Community for developers interested in creating text-based multiplayer games and MUDs. (Slofile)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-8240-b082-01f3ba9ceed7",
+      "col_1": "Unity Devs",
+      "col_2": "https://unitydevs.slack.com/",
+      "col_3": "Slack group for Unity developers to discuss Unity development, programming, projects, and technical challenges. (Startups)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "875af25c-f698-83dc-86ba-81a3178495d8",
+      "col_1": "Emulation Development",
+      "col_2": "https://emudev.slack.com/",
+      "col_3": "Developer community focused on emulation development and related programming challenges. (Hive Index)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46faf25c-f698-83e4-8a68-81b1ff0755b8",
+      "col_1": "Love For Games",
+      "col_2": "https://www.loveforgames.com/slack.php",
+      "col_3": "Game-industry community for discussing game development, market trends, and the business side of making games. (Love for Games)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "433af25c-f698-830d-8848-014c1673975f",
+      "col_1": "Game Development",
+      "col_2": "https://gamedev.slack.com/",
+      "col_3": "General game-development Slack community with channels covering different areas of game development, including programming, design, and development discussions. (OpenCommunity)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a7af25c-f698-82b7-8e4c-813a291ba971",
+      "col_1": "PICO-8 Community",
+      "col_2": "https://pico-8.slack.com/",
+      "col_3": "Community around PICO-8, a fantasy console for creating, sharing, and playing small games. (Startups)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-834c-b750-81aec4837a5a",
+      "col_1": "AI Game Dev Community",
+      "col_2": "https://www.gamedevcommunity.ai/",
+      "col_3": "Invite-only community exploring AI applications in game production, art, and design, with Slack channel access for members. (Game Dev Community)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48faf25c-f698-8311-b2a1-0199550a1704",
+      "col_1": "TShock for Terraria",
+      "col_2": "https://tshock.slack.com/",
+      "col_3": "Community for developers and server administrators working with TShock and Terraria. (Startups)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

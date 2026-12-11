@@ -1,0 +1,138 @@
+{
+  "slug": "realtimedata",
+  "notionId": "34eaf25c-f698-83c8-a8fa-81f83e485a70",
+  "dbId": "ce9af25c-f698-8361-849e-01974e25b4fb",
+  "pageId": "d3cb4044-873c-4afb-9a75-fdd531c3e6ad",
+  "pageTitle": "Real-Time Data & Synchronization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "45aaf25c-f698-8338-90fd-01da1736cad2",
+      "col_1": "Socket.IO",
+      "col_2": "https://socket.io/",
+      "col_3": "Real-time event communication framework for client-server applications, with reconnection and fallback mechanisms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46daf25c-f698-822d-a6b5-812debf9f2b0",
+      "col_1": "Firebase Realtime Database",
+      "col_2": "https://firebase.google.com/docs/database",
+      "col_3": "Cloud-hosted NoSQL database that synchronizes data to connected clients in real time and supports offline behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cfaf25c-f698-83da-9fef-8137a8ad6eb7",
+      "col_1": "Apple's CloudKit",
+      "col_2": "https://developer.apple.com/icloud/cloudkit/",
+      "col_3": "Syncs app data through iCloud and supports sharing and synchronization across users' Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f0af25c-f698-8320-b5b9-01ac3644a821",
+      "col_1": "Cloud Firestore",
+      "col_2": "https://firebase.google.com/docs/firestore",
+      "col_3": "Document database with real-time listeners, offline caching, and synchronization for app data across supported clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c4af25c-f698-8208-bb84-81b454434dd6",
+      "col_1": "Supabase Realtime",
+      "col_2": "https://supabase.com/docs/guides/realtime",
+      "col_3": "Streams PostgreSQL database changes and supports broadcast and presence features for live application experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b60af25c-f698-8259-b739-01438c514986",
+      "col_1": "Pusher Channels",
+      "col_2": "https://pusher.com/channels",
+      "col_3": "Hosted WebSocket-based messaging service for delivering live events, notifications, and updates to connected iOS clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "935af25c-f698-837b-88ad-8149837f2ddb",
+      "col_1": "gRPC Swift",
+      "col_2": "https://github.com/grpc/grpc-swift",
+      "col_3": "Supports streaming RPCs for bidirectional or server-streamed communication between Swift clients and compatible backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77faf25c-f698-8367-a6a0-01c53f0e641e",
+      "col_1": "WebSocket API (URLSessionWebSocketTask)",
+      "col_2": "https://developer.apple.com/documentation/foundation/urlsessionwebsockettask",
+      "col_3": "Apple's native WebSocket API for maintaining a bidirectional connection with a server for live updates and messaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-82ee-8556-017b85b9c8f2",
+      "col_1": "Realm Swift",
+      "col_2": "https://github.com/realm/realm-swift",
+      "col_3": "Local database option for Swift apps; evaluate current sync capabilities separately, as legacy Realm Device Sync is no longer available.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87caf25c-f698-829c-a6c4-018115afdd16",
+      "col_1": "Ably",
+      "col_2": "https://ably.com/",
+      "col_3": "Real-time messaging infrastructure for pub/sub events, presence, and reliable message delivery across mobile clients.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

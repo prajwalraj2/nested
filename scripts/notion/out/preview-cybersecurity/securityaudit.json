@@ -1,0 +1,103 @@
+{
+  "slug": "securityaudit",
+  "notionId": "f7caf25c-f698-8394-b15f-01e7d11a1fde",
+  "dbId": "9ddaf25c-f698-8339-b1cf-018a2fd81068",
+  "pageId": "65bc815e-b3ba-406b-ad26-7bf790dcf1e3",
+  "pageTitle": "Security Audit & Assessment Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b11af25c-f698-8299-9c4f-011a21de5e40",
+      "col_1": "Lynis",
+      "col_2": "https://cisofy.com/lynis/",
+      "col_3": "Performs security audits on Linux, macOS, and Unix-like systems, identifying hardening opportunities and configuration weaknesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "429af25c-f698-8280-9e7f-0134cbc369e4",
+      "col_1": "Scout Suite",
+      "col_2": "https://github.com/nccgroup/ScoutSuite",
+      "col_3": "Open-source, multi-cloud auditing tool that gathers configuration data and highlights potential security risks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "267af25c-f698-8228-8116-81b59a2c7ede",
+      "col_1": "Prowler",
+      "col_2": "https://prowler.com/prowler-oss",
+      "col_3": "Audits cloud environments against security best practices and compliance frameworks, with findings and remediation guidance across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de6af25c-f698-83e1-9e46-01a2cad66091",
+      "col_1": "OpenSCAP",
+      "col_2": "https://www.open-scap.org/",
+      "col_3": "Evaluates system configurations against security policies and standardized compliance requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0baf25c-f698-824c-9312-81388ce852c8",
+      "col_1": "SecurityHeaders.com",
+      "col_2": "https://securityheaders.com/",
+      "col_3": "Checks a website's HTTP security headers and explains common protections that are missing or incorrectly configured.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

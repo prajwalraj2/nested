@@ -1,0 +1,292 @@
+{
+  "slug": "subreddits",
+  "notionId": "41caf25c-f698-8024-ac4b-ca9fdcc5ecad",
+  "dbId": "6bfaf25c-f698-826c-9e88-8134b2ca1bd8",
+  "pageId": "46bb856c-18d4-4c65-9eed-35f6c08d9c36",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 32,
+      "total": 32,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothig",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "427af25c-f698-801e-8797-e8f764b9e4c4",
+      "col_1": "YCombinator",
+      "col_2": "https://www.reddit.com/r/ycombinator/",
+      "col_3": "Discuss Y Combinator applications, accelerator experiences, startup fundraising, and building early-stage companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "253af25c-f698-8303-86ca-0199e8ace655",
+      "col_1": "StartupAccelerators",
+      "col_2": "https://www.reddit.com/r/StartupAccelerators/",
+      "col_3": "Explore startup accelerators, incubators, application processes, mentorship, and funding opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07caf25c-f698-82d0-94c7-018d3587d334",
+      "col_1": "Startup_Ideas",
+      "col_2": "https://www.reddit.com/r/Startup_Ideas/",
+      "col_3": "This subreddit is for sharing innovative startup ideas. Links and discussion about startups and descriptions of startups are welcome! Share ideas. Improve ideas. Expand upon other ideas. Combine ideas. Implement ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "574af25c-f698-837e-ad37-010a1ddb097e",
+      "col_1": "Startup Ideas",
+      "col_2": "https://www.reddit.com/r/startupideas/",
+      "col_3": "Brainstorm startup concepts, explore business opportunities, and exchange feedback on potential ventures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c08af25c-f698-83f1-bd70-818b55685fe8",
+      "col_1": "SmallBusiness",
+      "col_2": "https://www.reddit.com/r/smallbusiness/",
+      "col_3": "Get practical insights on running a small business, covering finance, marketing, operations, and management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "564af25c-f698-8229-a3dd-818bb684bf55",
+      "col_1": "SideProject",
+      "col_2": "https://www.reddit.com/r/SideProject/",
+      "col_3": "Showcase personal projects, launch products, receive feedback, and connect with other builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ccaf25c-f698-827e-ad42-8184bf0f11d3",
+      "col_1": "Side Hustle",
+      "col_2": "https://www.reddit.com/r/sidehustle/",
+      "col_3": "Find side hustle ideas, explore additional income opportunities, and learn how to build small businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2efaf25c-f698-8285-8493-010025b73d4d",
+      "col_1": "SaaSMarketing",
+      "col_2": "https://www.reddit.com/r/SaaSMarketing/",
+      "col_3": "Learn and share strategies for SaaS marketing, demand generation, lead acquisition, and customer growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b16af25c-f698-8310-9300-01eb264d3b18",
+      "col_1": "SaaS",
+      "col_2": "http://reddit.com/r/SaaS",
+      "col_3": "Exchange insights on SaaS products, software businesses, marketing, customer acquisition, and scaling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f8af25c-f698-832d-a1cf-010714cee1e7",
+      "col_1": "r/hwstartups",
+      "col_2": "https://www.reddit.com/r/hwstartups/",
+      "col_3": "Discuss hardware product development, manufacturing, fundraising, and challenges faced by hardware startups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8daf25c-f698-8322-a9cc-81a7ee7391a7",
+      "col_1": "Passive_income",
+      "col_2": "https://www.reddit.com/r/passive_income/",
+      "col_3": "Explore passive income models, online ventures, side projects, and ways to build additional income streams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a29af25c-f698-8327-bbbc-0129bb59b468",
+      "col_1": "Micro SaaS",
+      "col_2": "https://www.reddit.com/r/microsaas/",
+      "col_3": "Discover small SaaS business ideas and discuss bootstrapping, product development, customer acquisition, and growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-8231-a6b0-81c6be4adda4",
+      "col_1": "LadyBusiness",
+      "col_2": "https://www.reddit.com/r/ladybusiness/",
+      "col_3": "Share business advice, experiences, and opportunities with women entrepreneurs and business owners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0aaf25c-f698-8272-b08f-816f18cad066",
+      "col_1": "Entrepreneur",
+      "col_2": "https://www.reddit.com/r/Entrepreneur/",
+      "col_3": "This community brings together individuals driven by a shared commitment to problem-solving, professional networking, and collaborative innovation, all with the goal of making a positive impact.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eaaf25c-f698-83b0-8f42-016af94bf25d",
+      "col_1": "Co-Founder Hunt",
+      "col_2": "https://www.reddit.com/r/cofounderhunt/",
+      "col_3": "Meet potential co-founders, find business partners, and build teams for new ventures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d22af25c-f698-83f1-a7c9-01268ae7b0ba",
+      "col_1": "Business_Ideas",
+      "col_2": "https://www.reddit.com/r/Business_Ideas/",
+      "col_3": "Share, evaluate, and develop business ideas while exploring potential market opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6daf25c-f698-823e-90ac-015a5dbeb56b",
+      "col_1": "Business",
+      "col_2": "https://www.reddit.com/r/business/",
+      "col_3": "Discuss business news, industry trends, management practices, economics, and strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5faf25c-f698-831f-854e-8138a1c52275",
+      "col_1": "Women In Tech",
+      "col_2": "https://www.reddit.com/r/womenintech",
+      "col_3": "Share career advice, professional opportunities, and industry experiences with women working in technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "160af25c-f698-83d0-88e2-01ad8e6e0307",
+      "col_1": "Bangalorestartups",
+      "col_2": "https://www.reddit.com/r/Bangalorestartups/",
+      "col_3": "Connect with Bengaluru-based founders, entrepreneurs, startup professionals, and people interested in the local startup ecosystem.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2fcaf25c-f698-8245-81c1-81da1bd6cee1",
+      "col_1": "Alpha and Beta Users",
+      "col_2": "https://www.reddit.com/r/alphaandbetausers/",
+      "col_3": "Find early adopters, share new products, recruit beta testers, and collect feedback before launch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f8af25c-f698-82fe-8633-81cb59e8af29",
+      "col_1": "Indie Hackers",
+      "col_2": "https://www.reddit.com/r/indiehackers/",
+      "col_3": "Learn from independent founders building online businesses, SaaS products, and bootstrapped startups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "261af25c-f698-839f-ac79-01e4b9b8db8c",
+      "col_1": "Indianstartups",
+      "col_2": "https://www.reddit.com/r/indianstartups/",
+      "col_3": "Follow India's startup ecosystem through founder discussions, startup news, funding updates, and business insights.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dc6af25c-f698-8272-9136-816ea058558a",
+      "col_1": "Affiliatemarketing",
+      "col_2": "https://www.reddit.com/r/Affiliatemarketing/",
+      "col_3": "Explore affiliate marketing strategies, networks, traffic generation, monetization methods, and industry trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "095af25c-f698-82e4-b20d-815b1c4aa191",
+      "col_1": "IndianEntrepreneur",
+      "col_2": "https://www.reddit.com/r/IndianEntrepreneur/",
+      "col_3": "Discuss business ideas, startup journeys, funding, and entrepreneurial opportunities across India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0caaf25c-f698-8362-bf15-81bbf9e14b80",
+      "col_1": "Grow My Business",
+      "col_2": "https://www.reddit.com/r/growmybusiness/",
+      "col_3": "Get advice on expanding a business, improving sales, attracting customers, and managing operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bcaf25c-f698-830a-a029-8140d1705d61",
+      "col_1": "Startups",
+      "col_2": "https://www.reddit.com/r/startups/",
+      "col_3": "Discuss the process of launching, building, funding, and scaling startups with founders and enthusiasts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07caf25c-f698-83b6-ac08-819a5b3c13ae",
+      "col_1": "FemaleFounders",
+      "col_2": "https://www.reddit.com/r/Femalefounders",
+      "col_3": "Connect with women founders to exchange experiences, discuss challenges, and support business growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bdaf25c-f698-8388-9775-01cd12a53d55",
+      "col_1": "Venturecapital",
+      "col_2": "https://www.reddit.com/r/venturecapital/",
+      "col_3": "Explore venture capital investments, startup fundraising, investor perspectives, and developments in the VC industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc4af25c-f698-83c4-9db0-0156d2da2949",
+      "col_1": "Entrepreneurship",
+      "col_2": "https://www.reddit.com/r/Entrepreneurship/",
+      "col_3": "Explore startup creation, business models, innovation, and the practical aspects of entrepreneurship.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cfaf25c-f698-839d-8b7c-81a30aa2f7c3",
+      "col_1": "Entrepreneurs",
+      "col_2": "https://www.reddit.com/r/Entrepreneurs/",
+      "col_3": "Exchange advice and experiences on business development, startup challenges, and growing companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-8338-a431-01c2c85224ae",
+      "col_1": "StartUpIndia",
+      "col_2": "https://www.reddit.com/r/StartUpIndia/",
+      "col_3": "Connect with Indian founders and aspiring entrepreneurs to discuss business opportunities, funding, and startup development.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "91caf25c-f698-83d5-8cfe-01e8b4c3e13b",
+      "col_1": "EntrepreneurRideAlong",
+      "col_2": "https://www.reddit.com/r/EntrepreneurRideAlong",
+      "col_3": "Follow real entrepreneurial journeys through progress updates, business experiments, challenges, and lessons learned.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

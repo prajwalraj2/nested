@@ -1,0 +1,131 @@
+{
+  "slug": "codereview",
+  "notionId": "740af25c-f698-83a7-96e3-819dfdc767b0",
+  "dbId": "866af25c-f698-834b-b375-0127ec5788d0",
+  "pageId": "5d30dc59-8b76-412a-bb8b-49e280131f43",
+  "pageTitle": "Code Review & Quality Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7dfaf25c-f698-824f-ad81-01014e94cfaa",
+      "col_1": "Reviewable",
+      "col_2": "https://reviewable.io/",
+      "col_3": "Code review platform designed to organize detailed reviews, track outstanding feedback, and manage review discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fbaf25c-f698-83ed-b5db-81db9918a36e",
+      "col_1": "Danger",
+      "col_2": "https://danger.systems/",
+      "col_3": "Automates routine pull-request checks and adds review feedback based on project rules, changed files, and repository conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0aaf25c-f698-8291-af2f-014569cdb2cb",
+      "col_1": "CodeRabbit",
+      "col_2": "https://www.coderabbit.ai/",
+      "col_3": "AI-powered code review tool that analyzes pull requests and provides feedback on potential bugs, design issues, and readability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2eaf25c-f698-8228-8b62-813a0ff06297",
+      "col_1": "Semgrep",
+      "col_2": "https://semgrep.dev/",
+      "col_3": "Static analysis and customizable rules for finding potentially unsafe patterns and enforcing code conventions during development and review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14faf25c-f698-82c8-8fbe-81c1dfcc30a9",
+      "col_1": "GitLab Code Review",
+      "col_2": "https://docs.gitlab.com/user/project/merge_requests/",
+      "col_3": "Merge request workflows for discussing code changes, reviewing diffs, and enforcing project approval requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4faf25c-f698-8328-acb6-01d6a97ffda5",
+      "col_1": "GitHub Pull Requests",
+      "col_2": "https://github.com/features/code-review",
+      "col_3": "Supports inline comments, approvals, review discussions, and branch protection for reviewing iOS code changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a1af25c-f698-8252-8c83-013c0eed1123",
+      "col_1": "SonarCloud",
+      "col_2": "https://sonarcloud.io/",
+      "col_3": "Hosted code analysis that integrates with repositories and pull requests to highlight potential quality problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f3af25c-f698-83bf-a67f-813dbcd816e2",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Code-quality platform for analyzing supported source code and reporting bugs, code smells, and maintainability issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c0af25c-f698-83f5-85c6-01b99441b808",
+      "col_1": "Graphite",
+      "col_2": "https://graphite.dev/",
+      "col_3": "Code review platform with stacked pull requests and AI-assisted review workflows for teams managing complex changes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

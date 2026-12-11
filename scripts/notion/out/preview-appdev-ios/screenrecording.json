@@ -1,0 +1,131 @@
+{
+  "slug": "screenrecording",
+  "notionId": "4fdaf25c-f698-8392-a2a1-01396401ded3",
+  "dbId": "0acaf25c-f698-8228-91c4-01181a2f25cc",
+  "pageId": "a023c8b1-46fe-46f9-a6a2-b0297ad85e49",
+  "pageTitle": "Screen Recording & Demo Capture",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ca4af25c-f698-830e-86f6-812429f8cb42",
+      "col_1": "Kap",
+      "col_2": "https://getkap.co/",
+      "col_3": "Open-source macOS screen recorder for capturing app walkthroughs and creating GIF or video demonstrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f4af25c-f698-82a5-99f0-015a7992a16d",
+      "col_1": "iOS Screen Recording",
+      "col_2": "https://support.apple.com/en-us/102653",
+      "col_3": "Built-in iPhone and iPad feature for recording app interactions directly on the device, including supported audio capture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f6af25c-f698-820b-a485-81cd06824405",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Free, open-source recording and streaming software suitable for capturing simulator windows, desktop workflows, narration, and technical demonstrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "024af25c-f698-82a0-8d86-01c126f66570",
+      "col_1": "QuickTime Player",
+      "col_2": "https://support.apple.com/guide/quicktime-player/welcome/mac",
+      "col_3": "macOS utility that can record an iPhone or iPad screen when connected to a Mac, useful for capturing real-device app behavior and demonstrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36baf25c-f698-8370-8887-81264aba2761",
+      "col_1": "CleanShot X",
+      "col_2": "https://cleanshot.com/",
+      "col_3": "macOS screen-capture utility with screen recording, annotations, and sharing workflows useful for bug reports and product documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e8af25c-f698-8346-9840-0139f5ac8744",
+      "col_1": "Xcode Simulator Recording",
+      "col_2": "https://developer.apple.com/documentation/xcode/simulator",
+      "col_3": "Records simulator sessions for demonstrating app behavior and documenting UI flows during development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14baf25c-f698-83a3-9605-01d2bb6f548a",
+      "col_1": "AppSpector",
+      "col_2": "https://appspector.com/",
+      "col_3": "Mobile debugging and inspection platform with session-oriented tools for examining app behavior; verify current SDK and recording capabilities before choosing it specifically for video capture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a8af25c-f698-83e9-b6d2-01f46b02e31c",
+      "col_1": "Loom",
+      "col_2": "https://www.loom.com/",
+      "col_3": "Screen and camera recording platform for sharing walkthroughs, bug reproductions, and asynchronous feedback with development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50faf25c-f698-833d-aa5e-01a7755920c4",
+      "col_1": "Screen Studio",
+      "col_2": "https://screen.studio/",
+      "col_3": "macOS recording tool for polished software demos, with automatic zoom effects and editing features that help highlight app interactions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

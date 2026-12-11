@@ -1,0 +1,243 @@
+{
+  "slug": "jobboards",
+  "notionId": "128af25c-f698-83b1-9af6-01894fd3d3c5",
+  "dbId": "a22af25c-f698-83cf-bfc2-813998a14b9e",
+  "pageId": "739bedc5-08dd-49af-ac42-3f77cc65cee3",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "678af25c-f698-8220-a768-81edc3ff723c",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com",
+      "col_3": "Australian job board featuring blockchain, Web3, and smart contract development roles.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "975af25c-f698-83e6-a668-016a6a554799",
+      "col_1": "Indeed",
+      "col_2": "http://www.indeed.com",
+      "col_3": "General job board featuring blockchain development, Web3, DeFi, and cryptocurrency technology roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b1af25c-f698-83ff-815c-013b360bc181",
+      "col_1": "Remotive",
+      "col_2": "https://remotive.com/remote-jobs",
+      "col_3": "Remote blockchain development, Web3, DeFi, and smart contract opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb5af25c-f698-82a5-9858-01347124799e",
+      "col_1": "Glassdoor",
+      "col_2": "https://www.glassdoor.com/Job/index.htm",
+      "col_3": "Blockchain and Web3 jobs with company reviews, salary data, and interview insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b59af25c-f698-838a-9f02-81887e6d0ef3",
+      "col_1": "Remote.co",
+      "col_2": "https://remote.co/remote-jobs",
+      "col_3": "Remote blockchain and Web3 jobs in smart contracts and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39aaf25c-f698-82c3-b223-81a01f9a695b",
+      "col_1": "Dice",
+      "col_2": "https://www.dice.com/jobs",
+      "col_3": "Tech job board featuring blockchain engineering, smart contracts, and Web3 infrastructure roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "57caf25c-f698-821e-8b89-817e448c6796",
+      "col_1": "Remote Rocketship",
+      "col_2": "http://remoterocketship.com/jobs/blockchain-developer/",
+      "col_3": "Remote blockchain developer jobs in Web3 applications, smart contracts, and cryptocurrency infrastructure.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "898af25c-f698-8370-b67d-01ad3edc0b2c",
+      "col_1": "Simplyhired",
+      "col_2": "https://www.simplyhired.com/",
+      "col_3": "SimplyHired is an online job search platform that aggregates job listings from multiple sources, helping users discover opportunities, compare salaries, and find jobs based on their skills and location.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9afaf25c-f698-835c-a7bd-012956cfa533",
+      "col_1": "BuiltIn",
+      "col_2": "https://builtin.com/jobs",
+      "col_3": "US tech job board featuring blockchain, Web3, and smart contract development roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3b4af25c-f698-825e-a611-01fbc1c7f281",
+      "col_1": "Reed",
+      "col_2": "https://www.reed.co.uk",
+      "col_3": "UK job board featuring blockchain developers, Solidity engineers, and Web3 development roles.",
+      "targetCountries": "GB, US"
+    },
+    {
+      "id": "c44af25c-f698-82e9-adbb-01e58b6d9f05",
+      "col_1": "Remote Ok",
+      "col_2": "https://remoteok.com",
+      "col_3": "Remote jobs in blockchain engineering, Web3 development, and smart contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "902af25c-f698-832b-ba57-010e068a7ed3",
+      "col_1": "Braintrust",
+      "col_2": "https://app.usebraintrust.com/jobs",
+      "col_3": "Talent network for blockchain developers and Web3 engineers seeking freelance and contract projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "132af25c-f698-837a-bff9-813f1551dd3c",
+      "col_1": "Wellfound (formerly AngelList)",
+      "col_2": "https://wellfound.com",
+      "col_3": "Startup jobs in blockchain, Web3, smart contracts, and DeFi, often with remote and equity options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-82d4-82e4-0145fc421b22",
+      "col_1": "Naukri",
+      "col_2": "https://www.naukri.com/",
+      "col_3": "Indian job board featuring blockchain development, Solidity, Web3, and smart contract roles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "697af25c-f698-8285-b090-01946c89c50a",
+      "col_1": "Web3.career",
+      "col_2": "https://web3.career",
+      "col_3": "Specialized job board for blockchain developers, Solidity engineers, and smart contract developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e3af25c-f698-826b-b4d1-8186e72f3d71",
+      "col_1": "Welcome To The Jungle",
+      "col_2": "https://www.welcometothejungle.com/en",
+      "col_3": "International opportunities in blockchain engineering, Web3, and smart contract development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1aaf25c-f698-83aa-8b0c-81877c725a71",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs",
+      "col_3": "Worldwide jobs in blockchain engineering, Solidity, smart contracts, DeFi, and Web3.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b1af25c-f698-8344-94e0-81ba697a3956",
+      "col_1": "CryptoJobsList",
+      "col_2": "https://cryptojobslist.com/",
+      "col_3": "Crypto and Web3 jobs in blockchain engineering, DeFi, smart contracts, and protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "347af25c-f698-825d-8585-01de5379bd67",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com",
+      "col_3": "Remote jobs for blockchain developers, smart contract engineers, and Web3 developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "988af25c-f698-82b6-96ae-812d26b09ab7",
+      "col_1": "JustRemote",
+      "col_2": "https://justremote.co",
+      "col_3": "Remote opportunities in blockchain development, smart contracts, and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93faf25c-f698-832e-8c59-01716ae218ba",
+      "col_1": "Cryptocurrency Jobs",
+      "col_2": "https://cryptocurrencyjobs.co",
+      "col_3": "Crypto and blockchain jobs in protocol development, Web3, security, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10eaf25c-f698-8363-80e3-0117b3fe2a4f",
+      "col_1": "JobServe",
+      "col_2": "https://jobserve.com/in/en/Job-Search/",
+      "col_3": "IT job board featuring blockchain development, smart contracts, and Web3 opportunities, particularly in the UK.",
+      "targetCountries": "GB"
+    },
+    {
+      "id": "826af25c-f698-83b3-a2cc-0156961b5758",
+      "col_1": "Remote3",
+      "col_2": "https://remote3.co",
+      "col_3": "Remote Web3 jobs in blockchain development, smart contracts, and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "108af25c-f698-8365-ba3f-0116c1a6f653",
+      "col_1": "Instahyre",
+      "col_2": "https://www.instahyre.com/search-jobs",
+      "col_3": "Indian hiring platform for blockchain developers, Solidity engineers, and Web3 developers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "353af25c-f698-82ce-b7f8-818e7181368d",
+      "col_1": "Arc",
+      "col_2": "https://arc.dev/remote-jobs",
+      "col_3": "Remote talent platform offering freelance and contract opportunities for DevOps, Cloud, and infrastructure engineers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

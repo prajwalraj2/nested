@@ -1,0 +1,124 @@
+{
+  "slug": "photogrammetry",
+  "notionId": "420af25c-f698-8000-8c0d-d1cb845c58b8",
+  "dbId": "054af25c-f698-82fa-aba7-0117ec15931a",
+  "pageId": "5bcb477d-8a19-471c-bb68-ec0e860b5912",
+  "pageTitle": "Photogrammetry Software",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "43daf25c-f698-8315-a346-0131d0003c6a",
+      "col_1": "3DF Zephyr",
+      "col_2": "https://www.3dflow.net/3df-zephyr-photogrammetry-software/",
+      "col_3": "Reconstructs 3D models and textured surfaces from photographs, with workflows ranging from smaller objects to larger environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f5af25c-f698-8268-93ac-810e81b029d8",
+      "col_1": "Meshroom",
+      "col_2": "https://alicevision.org/",
+      "col_3": "Free, open-source photogrammetry application with a node-based workflow for reconstructing 3D models from image collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "418af25c-f698-8220-9113-01da62eea1ce",
+      "col_1": "Agisoft Metashape",
+      "col_2": "https://www.agisoft.com/",
+      "col_3": "Processes photographs into textured 3D models, point clouds, and orthographic products. Useful for object capture, architecture, and surveyed environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dceaf25c-f698-8308-b718-019c6fc60af8",
+      "col_1": "OpenDroneMap",
+      "col_2": "https://www.opendronemap.org/",
+      "col_3": "Open-source photogrammetry toolkit designed primarily for drone imagery, producing point clouds, textured models, and geospatial outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc2af25c-f698-822d-b942-01da9aff00f1",
+      "col_1": "Polycam",
+      "col_2": "https://poly.cam/",
+      "col_3": "Mobile-friendly capture platform with photogrammetry workflows for scanning objects and spaces. Convenient for collecting real-world assets for XR prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13faf25c-f698-8376-ad2a-01971728f8f8",
+      "col_1": "COLMAP",
+      "col_2": "https://colmap.github.io/",
+      "col_3": "Open-source structure-from-motion and multi-view stereo pipeline for estimating camera positions and reconstructing 3D scenes from images. Best suited to technical users and custom pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2deaf25c-f698-8366-a3cb-8171a9bb34e4",
+      "col_1": "RealityCapture",
+      "col_2": "https://www.capturingreality.com/",
+      "col_3": "Photogrammetry software for reconstructing detailed 3D models and textured environments from photographs and laser scans. Suitable for objects, buildings, and large scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "478af25c-f698-82b9-9ecf-8120f75dcb4e",
+      "col_1": "KIRI Engine",
+      "col_2": "https://www.kiriengine.app/",
+      "col_3": "Mobile and cloud-based 3D scanning platform offering photo-based reconstruction workflows for objects and other real-world subjects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "visualtesting",
+  "notionId": "784af25c-f698-8314-abd0-0106bd8f0ce0",
+  "dbId": "f71af25c-f698-833a-87d6-811866298f2f",
+  "pageId": "3f54466f-ea55-4874-9e22-c7db98afe64b",
+  "pageTitle": "Visual Regression & Screenshot Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e35af25c-f698-8351-9f28-01bf87626c19",
+      "col_1": "Percy",
+      "col_2": "https://percy.io/",
+      "col_3": "Visual regression testing platform that captures and compares UI snapshots within supported testing and CI workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18faf25c-f698-83fe-ac1c-010888630497",
+      "col_1": "Argos",
+      "col_2": "https://argos-ci.com/",
+      "col_3": "Screenshot comparison platform for visual regression workflows; evaluate native iOS capture integration before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59eaf25c-f698-835e-8501-81951797a3c4",
+      "col_1": "Applitools Eyes",
+      "col_2": "https://applitools.com/",
+      "col_3": "Visual testing platform that compares application screenshots and identifies visual differences using intelligent comparison techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82eaf25c-f698-8312-9461-014e5718cec4",
+      "col_1": "swift-snapshot-testing",
+      "col_2": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "col_3": "Swift testing library that captures and compares screenshots, view hierarchies, and other outputs against saved reference snapshots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfbaf25c-f698-829a-89f8-816244ffd678",
+      "col_1": "SnapshotTestingHEIC",
+      "col_2": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "col_3": "Refer to the main SnapshotTesting project for supported snapshot strategies and image formats rather than treating this as a separate core tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf3af25c-f698-82f4-8a26-8174d148ce47",
+      "col_1": "iOSSnapshotTestCase",
+      "col_2": "https://github.com/uber/ios-snapshot-test-case",
+      "col_3": "Snapshot testing framework for capturing UIKit views and detecting visual changes by comparing images with reference files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "953af25c-f698-83eb-a5f7-81fbce5be3f5",
+      "col_1": "fastlane Snapshot",
+      "col_2": "https://docs.fastlane.tools/actions/snapshot/",
+      "col_3": "Automates capturing localized App Store screenshots from iOS simulators using UI test configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f3af25c-f698-8393-9656-01730a99d3db",
+      "col_1": "Chromatic",
+      "col_2": "https://www.chromatic.com/",
+      "col_3": "Visual review and regression testing platform primarily for web component and Storybook workflows; less suitable as a primary native iOS testing tool.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

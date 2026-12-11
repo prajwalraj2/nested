@@ -1,0 +1,131 @@
+{
+  "slug": "xaccounts",
+  "notionId": "6eeaf25c-f698-82dc-b8e0-81a9e6a1e5bf",
+  "dbId": "13aaf25c-f698-82a2-b48a-81a9272b4911",
+  "pageId": "c37f971b-fba3-4469-86a3-aeebaf5f77b0",
+  "pageTitle": "X Accounts & Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e8eaf25c-f698-82f8-a8b1-81274e91afaf",
+      "col_1": "Kotlin",
+      "col_2": "https://x.com/kotlin",
+      "col_3": "Official Kotlin account covering Kotlin language updates, tools, community news, and Kotlin Multiplatform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea9af25c-f698-839f-ac7e-015a6cc7911c",
+      "col_1": "Google for Developers",
+      "col_2": "https://x.com/googledevs",
+      "col_3": "Google developer account covering Android, Google APIs, developer tools, events, and technical resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-82d5-bab5-81587693fb27",
+      "col_1": "Android Developers",
+      "col_2": "https://x.com/AndroidDev",
+      "col_3": "Official Android Developers account sharing Android development news, releases, tutorials, and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68daf25c-f698-82ce-96e2-81b9d78b9491",
+      "col_1": "Android Weekly",
+      "col_2": "https://x.com/androidweekly",
+      "col_3": "Account associated with Android Weekly, sharing Android development news, articles, libraries, and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e9af25c-f698-82ac-8fec-81d16b777935",
+      "col_1": "Android",
+      "col_2": "https://x.com/Android",
+      "col_3": "Official Android account covering the Android platform, features, updates, and ecosystem news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77faf25c-f698-823d-92ce-811b5c2ed15d",
+      "col_1": "Mark Murphy",
+      "col_2": "https://x.com/commonsguy",
+      "col_3": "Android developer and author sharing Android development knowledge, technical discussions, and industry insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90faf25c-f698-8244-9ce7-81b51b67f540",
+      "col_1": "Manuel Vivo",
+      "col_2": "https://x.com/manuelvicnt",
+      "col_3": "Android developer sharing content around Android architecture, Kotlin, Jetpack, and modern app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82eaf25c-f698-83cc-963b-814a9e4a250c",
+      "col_1": "Florina Muntenescu",
+      "col_2": "https://x.com/FMuntenescu",
+      "col_3": "Android developer and educator sharing Android architecture, Kotlin, Jetpack, and development resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "004af25c-f698-82ef-887a-81af13ba6e8b",
+      "col_1": "Chris Banes",
+      "col_2": "https://x.com/chrisbanes",
+      "col_3": "Android developer known for open-source Android libraries and discussions around Jetpack Compose and UI development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

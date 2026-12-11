@@ -1,0 +1,152 @@
+{
+  "slug": "appointmentscheduling",
+  "notionId": "a58af25c-f698-8269-95e3-81b8d3c5948b",
+  "dbId": "620af25c-f698-8252-b6d7-817e1d8a9c35",
+  "pageId": "73da55b0-5042-4deb-910e-a3fb1ce1b497",
+  "pageTitle": "Appointment scheduling software",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "246af25c-f698-83e6-b869-816ba4ce1010",
+      "col_1": "Doodle",
+      "col_2": "https://doodle.com/",
+      "col_3": "Group polls and booking pages for finding suitable meeting times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-8392-9bbb-018c5cca88f1",
+      "col_1": "SavvyCal",
+      "col_2": "https://savvycal.com/",
+      "col_3": "Scheduling links designed to make finding mutually convenient meeting times easier.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbaaf25c-f698-82a4-b063-81b6265a4993",
+      "col_1": "HubSpot Meetings",
+      "col_2": "https://www.hubspot.com/products/sales/meeting-scheduler",
+      "col_3": "Meeting links that coordinate availability and connect appointments with HubSpot CRM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-8376-be15-81ad160d0f2f",
+      "col_1": "Appointlet",
+      "col_2": "https://www.appointlet.com/",
+      "col_3": "Online meeting scheduling with availability rules and booking pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60eaf25c-f698-825b-a6c0-81b7b07530db",
+      "col_1": "Zoho Bookings",
+      "col_2": "https://www.zoho.com/bookings/",
+      "col_3": "Appointment scheduling with staff availability, calendar integrations, and booking workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ccaf25c-f698-83d1-b4f5-817a34f04071",
+      "col_1": "Square Appointments",
+      "col_2": "https://squareup.com/appointments",
+      "col_3": "Booking and appointment management with payment and business-management features in supported markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6acaf25c-f698-82f1-b5fd-01e58625240f",
+      "col_1": "Setmore",
+      "col_2": "https://www.setmore.com/",
+      "col_3": "Appointment booking pages, staff calendars, reminders, and customer scheduling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67eaf25c-f698-83c0-b4ff-8128e568cfd3",
+      "col_1": "SimplyBook.me",
+      "col_2": "https://simplybook.me/",
+      "col_3": "Online booking system for businesses offering appointments and services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82caf25c-f698-822e-94d1-81ff3b09f96f",
+      "col_1": "YouCanBookMe",
+      "col_2": "https://youcanbook.me/",
+      "col_3": "Creates booking pages connected to calendars, with customizable notifications and scheduling rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-83a9-85fe-811d93a60e0b",
+      "col_1": "Acuity Scheduling",
+      "col_2": "https://acuityscheduling.com/",
+      "col_3": "Appointment scheduling for service businesses, including intake forms and payment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36baf25c-f698-833c-9704-01f92f98c354",
+      "col_1": "Cal.com",
+      "col_2": "https://cal.com/",
+      "col_3": "Flexible scheduling platform with event types, availability rules, and integration options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad5af25c-f698-8343-a972-01f6b737d305",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Popular appointment scheduling tool with booking rules, calendar connections, and automated notifications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

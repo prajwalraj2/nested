@@ -1,0 +1,173 @@
+{
+  "slug": "wikitools",
+  "notionId": "4d9af25c-f698-83af-b6a3-01936e7dd8ec",
+  "dbId": "708af25c-f698-826d-af47-018376eae0ee",
+  "pageId": "5ab594fd-dffa-4a4b-ab19-fe1a3eeb53c6",
+  "pageTitle": "Wiki and documentation tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "408af25c-f698-83c6-a796-811030a9c667",
+      "col_1": "Microsoft SharePoint",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration",
+      "col_3": "Team sites and document management for organizations using Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "607af25c-f698-836e-a7cf-8147cf3f137f",
+      "col_1": "Google Sites",
+      "col_2": "https://sites.google.com/",
+      "col_3": "Simple no-code sites for internal reference pages, team resources, and lightweight wikis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6aaf25c-f698-822b-a306-81594f5a070b",
+      "col_1": "Document360",
+      "col_2": "https://document360.com/",
+      "col_3": "Documentation and knowledge base platform for structured content and published help centers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "037af25c-f698-83de-940e-813c02066d57",
+      "col_1": "ReadMe",
+      "col_2": "https://readme.com/",
+      "col_3": "Documentation platform particularly suited to developer and API documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "204af25c-f698-822d-84c4-810398d7fb1d",
+      "col_1": "DokuWiki",
+      "col_2": "https://www.dokuwiki.org/",
+      "col_3": "Open-source wiki software that stores content in plain-text files and does not require a database.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0faf25c-f698-827a-984e-812901e27a6c",
+      "col_1": "XWiki",
+      "col_2": "https://www.xwiki.org/",
+      "col_3": "Open-source enterprise wiki and collaborative knowledge platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-8377-82e7-8155b34a21ad",
+      "col_1": "Wiki.js",
+      "col_2": "https://js.wiki/",
+      "col_3": "Open-source wiki platform for teams wanting a customizable documentation system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94eaf25c-f698-8310-9c64-81d9dd2808cf",
+      "col_1": "BookStack",
+      "col_2": "https://www.bookstackapp.com/",
+      "col_3": "Self-hosted documentation organized into books, chapters, and pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97baf25c-f698-8305-9bd9-01749adf13b3",
+      "col_1": "MediaWiki",
+      "col_2": "https://www.mediawiki.org/",
+      "col_3": "Open-source wiki software used to build highly interconnected reference sites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e43af25c-f698-83ff-90ef-0104a31b1b9c",
+      "col_1": "Nuclino",
+      "col_2": "https://www.nuclino.com/",
+      "col_3": "Lightweight wiki with connected pages and collaborative documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c1af25c-f698-827f-8cc9-811dcfd39723",
+      "col_1": "Slab",
+      "col_2": "https://slab.com/",
+      "col_3": "Create a centralized internal wiki with organized topics and team knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92aaf25c-f698-82fc-baf0-01cea483de94",
+      "col_1": "Slite",
+      "col_2": "https://slite.com/",
+      "col_3": "Team documentation and internal wiki with a focus on searchable information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-8271-a952-810f01d9d3ef",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Publish structured documentation and knowledge sites with collaborative editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfbaf25c-f698-8358-babb-818978b5fbc1",
+      "col_1": "Confluence",
+      "col_2": "https://www.atlassian.com/software/confluence",
+      "col_3": "Create structured team spaces, meeting documentation, policies, and project pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "815af25c-f698-8353-933e-010360cb0fb2",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Build internal wikis, policies, reference pages, and linked documentation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

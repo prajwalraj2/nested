@@ -1,0 +1,138 @@
+{
+  "slug": "codingagents",
+  "notionId": "9a6af25c-f698-837e-b573-81a40bdfa771",
+  "dbId": "bd2af25c-f698-8363-86b0-01c521166a3e",
+  "pageId": "744b8d20-687b-428c-8aee-ef27053733d7",
+  "pageTitle": "Coding Agents and Terminal Assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "76baf25c-f698-831c-870b-8143854c58c4",
+      "col_1": "Goose",
+      "col_2": "https://block.github.io/goose/",
+      "col_3": "Open-source AI agent that can use tools and execute multi-step tasks, including software development and local automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fdaf25c-f698-83ed-97c2-0180da0c6d21",
+      "col_1": "OpenCode",
+      "col_2": "https://opencode.ai/",
+      "col_3": "Open-source terminal-based coding agent with an interactive terminal interface and support for multiple model providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7caf25c-f698-8268-9748-010a52c3414b",
+      "col_1": "Continue CLI",
+      "col_2": "https://docs.continue.dev/",
+      "col_3": "Open-source AI coding tools supporting customizable model configurations and agent-oriented development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc1af25c-f698-827c-88c5-8111f5613eb1",
+      "col_1": "Aider",
+      "col_2": "https://aider.chat/",
+      "col_3": "Open-source AI pair-programming tool that works with Git repositories, edits code, and helps developers implement changes through conversational commands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e12af25c-f698-82e0-a0b6-8139f1c39d8c",
+      "col_1": "GitHub Copilot CLI",
+      "col_2": "https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/overview",
+      "col_3": "Terminal coding assistant with repository-aware workflows, custom agents, command execution, and support for development tasks. GitHub Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "973af25c-f698-82f7-9d19-012fb709afd6",
+      "col_1": "Amazon Q Developer CLI",
+      "col_2": "https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/command-line.html",
+      "col_3": "Command-line AI assistant for development tasks, with particular usefulness for AWS projects and cloud workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-8388-a589-81d754c66cc9",
+      "col_1": "Gemini CLI",
+      "col_2": "https://github.com/google-gemini/gemini-cli",
+      "col_3": "Open-source AI agent for terminal-based coding, research, command execution, and other development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "513af25c-f698-8296-b515-01f65e5f0c80",
+      "col_1": "OpenAI Codex CLI",
+      "col_2": "https://github.com/openai/codex",
+      "col_3": "Open-source terminal coding agent that can inspect repositories, modify code, execute commands, and help fix bugs. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-8349-ba63-81d7ae72e4da",
+      "col_1": "Claude Code",
+      "col_2": "https://code.claude.com/",
+      "col_3": "Terminal-based coding agent that understands codebases, edits files, runs commands, and helps with multi-step software engineering tasks. Claude Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a0af25c-f698-8259-a2b3-01d984b0d5bd",
+      "col_1": "Plandex",
+      "col_2": "https://github.com/plandex-ai/plandex",
+      "col_3": "Open-source terminal-based AI coding agent designed to plan and implement larger changes across codebases. Check the repository's current maintenance and compatibility before adopting it.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

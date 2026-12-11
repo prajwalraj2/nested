@@ -1,0 +1,124 @@
+{
+  "slug": "replayanalysis",
+  "notionId": "e40af25c-f698-8317-bee1-016a324f26f1",
+  "dbId": "507af25c-f698-824e-aae9-0115bca0cc0e",
+  "pageId": "a3c9b7e5-942f-4de9-b993-1a533cff2ada",
+  "pageTitle": "Replay Analysis Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b14af25c-f698-82f8-aa0c-819dfa454892",
+      "col_1": "Refrag",
+      "col_2": "https://refrag.gg/",
+      "col_3": "CS2 practice and analysis platform with demo review through its Restrat feature, including synchronized review in an in-game environment. Refrag",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a5af25c-f698-82d6-a985-0126f03fc1ad",
+      "col_1": "Dota Terminal Replay Analyzer",
+      "col_2": "https://www.dotaterminal.com/match",
+      "col_3": "Browser-based Dota 2 replay analysis with combat timelines, item purchases, laning data, teamfights, and farming heatmaps. Dota Terminal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c9af25c-f698-8216-aec3-81cd16eaff84",
+      "col_1": "ReDota",
+      "col_2": "https://timkurvers.github.io/redota/",
+      "col_3": "Open-source browser experiment for revisiting Dota 2 matches through an interactive map and replay visualization. timkurvers.github.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d6af25c-f698-835d-a39b-013f67444fe6",
+      "col_1": "Noesis",
+      "col_2": "https://www.noesis.gg/",
+      "col_3": "CS2 demo analysis with 2D replay, player positions, grenade information, and heatmaps for match and opponent review. Noesis",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "751af25c-f698-832f-a502-011414516fcb",
+      "col_1": "CS2 Demo Viewer",
+      "col_2": "https://www.cs2.app/demo-viewer",
+      "col_3": "Browser-based CS2 demo viewer with 2D tactical playback, a 3D map view, utility information, and match statistics. CS2.APP",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1eaf25c-f698-8240-ad39-013d1ee67809",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 match analytics and replay parsing for examining performance, match events, and detailed game data. opendota.net+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-829c-80ea-01052445577e",
+      "col_1": "MapSense",
+      "col_2": "https://mapsense.gg/",
+      "col_3": "Browser-based CS2 demo analysis focused on tactical playback, positioning, utility usage, and reviewing lost rounds. MapSense",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c7af25c-f698-829f-8b24-819b077b7179",
+      "col_1": "DotaJudge",
+      "col_2": "https://dotajudge.com/",
+      "col_3": "Analyzes Dota 2 replays against role-specific performance benchmarks and identifies potential mistakes involving farming, deaths, and item timings. DotaJudge",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

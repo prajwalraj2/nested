@@ -1,0 +1,124 @@
+{
+  "slug": "buyerverification",
+  "notionId": "14faf25c-f698-839d-b3fa-014a777d7cb8",
+  "dbId": "917af25c-f698-82ff-b9c2-8174f0acee32",
+  "pageId": "7d2fa0b9-49bc-46ec-a6f8-b5aea81857c8",
+  "pageTitle": "Buyer Verification & Background Checks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "18baf25c-f698-8272-a9ed-81ba104fc74f",
+      "col_1": "Canada Federal Corporation Search",
+      "col_2": "https://ised-isde.canada.ca/cc/lgcy/fdrlCrpSrch.html",
+      "col_3": "Government search for Canadian federally incorporated companies and their corporate details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a47af25c-f698-8216-8110-81543eaf1111",
+      "col_1": "OpenCorporates",
+      "col_2": "https://opencorporates.com/",
+      "col_3": "Searchable global company database aggregating company registration information from many jurisdictions. Useful when identifying the correct national registry and researching overseas entities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "110af25c-f698-839e-9961-012568fca952",
+      "col_1": "SEC EDGAR - United States",
+      "col_2": "https://www.sec.gov/edgar/search/",
+      "col_3": "Official US Securities and Exchange Commission database for searching public company filings, financial disclosures, management information and corporate reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b14af25c-f698-8237-a3ed-81928ee77f50",
+      "col_1": "Companies House - United Kingdom",
+      "col_2": "https://find-and-update.company-information.service.gov.uk/",
+      "col_3": "Official UK company registry. Search companies, directors, incorporation details, filing history, accounts and company status.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15daf25c-f698-8328-b86b-81791369c003",
+      "col_1": "GLEIF - LEI Search",
+      "col_2": "https://search.gleif.org/",
+      "col_3": "Global Legal Entity Identifier database for checking legal entity names, registration details, identifiers and available ownership relationship information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34aaf25c-f698-83a1-bd61-01940ed032be",
+      "col_1": "Australian Business Register - ABN Lookup",
+      "col_2": "https://abr.business.gov.au/",
+      "col_3": "Australian government service for checking Australian Business Numbers, entity names, business status and GST registration details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c44af25c-f698-8270-8983-81a280a48b95",
+      "col_1": "EU VIES VAT Number Validation",
+      "col_2": "https://ec.europa.eu/taxation_customs/vies/",
+      "col_3": "European Commission service for checking whether an EU business VAT number is valid. Useful for checking the tax identity supplied by an EU buyer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f77af25c-f698-8229-83ae-011d9689d34e",
+      "col_1": "New Zealand Companies Register",
+      "col_2": "https://companies-register.companiesoffice.govt.nz/",
+      "col_3": "Official company register for checking New Zealand companies, directors, registration details and filing information.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

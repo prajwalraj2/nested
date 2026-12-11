@@ -1,0 +1,103 @@
+{
+  "slug": "bundlers",
+  "notionId": "420af25c-f698-8053-ac05-ca0ee2cd1e6d",
+  "dbId": "ad6af25c-f698-8209-9069-817effa29f13",
+  "pageId": "7c487a9e-eac0-49ff-91ea-83de24bcb8ff",
+  "pageTitle": "Account Abstraction Bundlers & Paymasters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c6daf25c-f698-8380-acff-01294cfcc4c1",
+      "col_1": "Alchemy Account Kit / Wallet APIs",
+      "col_2": "https://www.alchemy.com/docs/wallets",
+      "col_3": "Account abstraction tools for building smart accounts, submitting UserOperations through bundler infrastructure, and sponsoring gas through configurable policies. Network and feature support varies. Alchemy Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c76af25c-f698-836b-8665-018adfddd794",
+      "col_1": "permissionless.js",
+      "col_2": "https://docs.pimlico.io/references/permissionless",
+      "col_3": "Open-source TypeScript library built on viem for integrating ERC-4337 smart accounts, bundlers, paymasters, and UserOperations. Supports multiple smart-account implementations and compatible bundler endpoints, helping reduce provider lock-in. Pimlico Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e8af25c-f698-821c-aa9f-0135cbf162b1",
+      "col_1": "Biconomy Account Abstraction",
+      "col_2": "https://docs.biconomy.io/",
+      "col_3": "Account abstraction development tools for smart accounts, programmable transactions, and gas sponsorship. Verify current hosted-service availability before adopting it, particularly if you depend on Biconomy's managed bundler infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "344af25c-f698-838a-944a-8122a7306c4e",
+      "col_1": "Alto - Self-Hosted Bundler",
+      "col_2": "https://github.com/pimlicolabs/alto",
+      "col_3": "Open-source TypeScript implementation of an ERC-4337 bundler that teams can run themselves. Suitable for operating bundler infrastructure and learning how UserOperations are validated and submitted. Alto is a bundler, not a complete paymaster service by itself. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b5af25c-f698-8359-9948-812448663f2f",
+      "col_1": "Pimlico - Bundler & Paymaster Infrastructure",
+      "col_2": "https://docs.pimlico.io/",
+      "col_3": "Managed ERC-4337 infrastructure for submitting UserOperations and sponsoring gas fees. Supports verifying paymasters for sponsored transactions and ERC-20 paymaster options on supported networks. Pimlico Docs",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

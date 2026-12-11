@@ -1,0 +1,215 @@
+{
+  "slug": "mcpservers",
+  "notionId": "e90af25c-f698-8216-83c8-01f2f36c15e3",
+  "dbId": "200af25c-f698-82d4-96d1-01721731a633",
+  "pageId": "803c16eb-41bb-4a5c-b108-730d6592e39d",
+  "pageTitle": "MCP Servers for Marketers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f7eaf25c-f698-8297-8ba4-01f785b19102",
+      "col_1": "Notion MCP",
+      "col_2": "https://developers.notion.com/docs/get-started-with-mcp",
+      "col_3": "Remote server for searching, reading, creating and updating pages, databases and comments, such as briefs and content calendars.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a5af25c-f698-82cc-8f89-8166fcb27b71",
+      "col_1": "Webflow MCP",
+      "col_2": "https://developers.webflow.com/mcp/reference/overview",
+      "col_3": "Webflow-hosted server at mcp.webflow.com/mcp for managing Webflow sites and CMS content from an AI client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57aaf25c-f698-83d0-89f9-012b933b5ebe",
+      "col_1": "WordPress MCP Adapter",
+      "col_2": "https://github.com/WordPress/mcp-adapter",
+      "col_3": "The official WordPress package that exposes WordPress abilities as MCP tools, resources and prompts for AI agents. You install it as a plugin on a self-hosted site.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bddaf25c-f698-8355-8348-018abeb43de4",
+      "col_1": "Buffer MCP",
+      "col_2": "https://support.buffer.com/article/980-connecting-buffer-to-automation-tools-and-ai-assistants",
+      "col_3": "Connects Buffer to Claude, ChatGPT and Perplexity so you can manage posts and the queue from the AI tool. Analytics aren't available through it yet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e3af25c-f698-83de-8a90-014f10f2cc22",
+      "col_1": "Zapier MCP",
+      "col_2": "https://docs.zapier.com/mcp/home",
+      "col_3": "One connection giving AI assistants access to 8,000+ apps and 30,000+ actions. It is useful when a tool has no native MCP server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06daf25c-f698-8367-b944-810030b741ec",
+      "col_1": "Supermetrics MCP",
+      "col_2": "https://docs.supermetrics.com/docs/supermetrics-mcp-server",
+      "col_3": "Connects AI apps to the marketing data sources in your Supermetrics account through one connection. It covers 150+ ad, analytics, CRM and ecommerce sources. It needs a subscription that includes API access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "287af25c-f698-820f-9795-012885baabc0",
+      "col_1": "Windsor.ai MCP",
+      "col_2": "https://mcp.windsor.ai/",
+      "col_3": "Remote server covering 325+ marketing, analytics, CRM and warehouse sources. It can also pause or enable campaigns and change budgets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f76af25c-f698-8389-a81e-01c874206a20",
+      "col_1": "Apify MCP",
+      "col_2": "https://docs.apify.com/integrations/mcp",
+      "col_3": "Remote server at mcp.apify.com that gives AI agents access to Apify's scraping tools. It is useful for competitor, social and ad-library research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "281af25c-f698-8235-8067-01bcb78d9f4c",
+      "col_1": "Canva MCP",
+      "col_2": "https://www.canva.dev/docs/apps/mcp/",
+      "col_3": "Remote server for design generation, editing, search, brand assets, export and comments. The separate Canva Dev MCP is only for developers building Canva apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "611af25c-f698-8237-bbc3-81d98e40208a",
+      "col_1": "Klaviyo MCP",
+      "col_2": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+      "col_3": "Remote server at mcp.klaviyo.com/mcp, with query parameters such as a read-only mode. It supports tasks from campaign creation to flow performance reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cefaf25c-f698-835d-acb2-019a186716dc",
+      "col_1": "HubSpot MCP (Remote)",
+      "col_2": "https://developers.hubspot.com/mcp",
+      "col_3": "Remote server that lets authorized AI tools connect to a HubSpot account's CRM data. It is separate from HubSpot's developer MCP server, which is for building apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "098af25c-f698-83c9-b7d6-8130a391c5a7",
+      "col_1": "Amazon Ads MCP",
+      "col_2": "https://advertising.amazon.com/en-us/library/news/amazon-ads-mcp-server-open-beta/",
+      "col_3": "Open beta server for creating and updating campaigns, running reports and accessing billing data. It is available to Amazon Ads partners with active API credentials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11eaf25c-f698-834e-8ea1-010039e58cd4",
+      "col_1": "Microsoft Advertising MCP",
+      "col_2": "https://about.ads.microsoft.com/en/solutions/technology/mcp-server",
+      "col_3": "Lets Copilot, Claude and ChatGPT pull live Microsoft Advertising campaign data. It was announced June 17, 2026 as an open pilot focused on read-only reporting and audits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f1af25c-f698-8216-bf55-81a708d61490",
+      "col_1": "TikTok for Business MCP",
+      "col_2": "https://business-api.tiktok.com/portal/docs/how-to-connect-to-tiktok-for-business-mcp-server/v1.3",
+      "col_3": "Official server connecting AI agents to TikTok Ads with no developer credentials needed. A full version loads about 400 tools, and a layered version starts with about 40.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d56af25c-f698-826a-aa9c-014a42c2effb",
+      "col_1": "Meta Ads MCP",
+      "col_2": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+      "col_3": "Meta-hosted server at mcp.facebook.com/ads for reporting, creating and editing ads, and managing catalogs. It launched in open beta on April 29, 2026.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59faf25c-f698-83c3-8be7-81b3d795112b",
+      "col_1": "Google Ads MCP",
+      "col_2": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "col_3": "Lists accessible accounts and runs GAQL queries for campaign metrics, budgets and status. It is read-only, so it can't create or change campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "605af25c-f698-82f6-8039-8171664d76db",
+      "col_1": "Google Analytics MCP",
+      "col_2": "https://developers.google.com/analytics/devguides/MCP",
+      "col_3": "Google's server for reading Analytics data from an LLM. It is read-only and cannot change your Analytics settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aabaf25c-f698-82a0-a823-81430d3a041b",
+      "col_1": "Similarweb MCP",
+      "col_2": "https://www.similarweb.com/corp/ai/mcp/",
+      "col_3": "Competitive context on traffic sources, keyword rankings, audience demographics and industry benchmarks. A Similarweb plan may be required.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad1af25c-f698-821f-84e3-0146632abc4f",
+      "col_1": "DataForSEO MCP",
+      "col_2": "https://github.com/dataforseo/mcp-server-typescript",
+      "col_3": "Official server covering SERP, keyword data, on-page, backlinks, business data and domain analytics modules. It needs a DataForSEO API login.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84faf25c-f698-8290-80a1-8169c1cc6af7",
+      "col_1": "Semrush MCP",
+      "col_2": "https://developer.semrush.com/api/basics/semrush-mcp/",
+      "col_3": "Official server giving AI agents access to Semrush's public APIs, metered with the same unit system as the Semrush API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "959af25c-f698-8309-b637-0175b137c418",
+      "col_1": "Ahrefs MCP",
+      "col_2": "https://docs.ahrefs.com/mcp/docs/introduction",
+      "col_3": "Hosted server that lets AI tools query Ahrefs data for keyword research, backlinks, rank tracking and brand visibility. It needs a Lite plan or higher.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

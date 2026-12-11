@@ -1,0 +1,110 @@
+{
+  "slug": "versioncontrol",
+  "notionId": "52eaf25c-f698-8349-b7dd-018c01a07156",
+  "dbId": "f22af25c-f698-830e-84ce-017706d64a04",
+  "pageId": "6b9bc46f-7c58-4445-b1cb-31e7c5cc775a",
+  "pageTitle": "Version Control",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f04af25c-f698-83d7-8e85-018db9bf677e",
+      "col_1": "Darcs",
+      "col_2": "https://darcs.net/",
+      "col_3": "Distributed version control system based around a patch-oriented model for managing and exchanging changes between repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4eaf25c-f698-8238-95e6-814801afbb75",
+      "col_1": "Perforce Helix Core (P4)",
+      "col_2": "https://www.perforce.com/products/helix-core",
+      "col_3": "Enterprise version control system suited to large codebases, massive files, binary assets, and teams requiring centralized control and granular permissions. (Perforce)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "607af25c-f698-8261-9aa4-0146df680e37",
+      "col_1": "Mercurial",
+      "col_2": "https://www.mercurial-scm.org/",
+      "col_3": "Distributed version control system designed for managing source-code history with a focus on simplicity and performance. (Perforce)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae2af25c-f698-822d-a186-01640d94140c",
+      "col_1": "Apache Subversion (SVN)",
+      "col_2": "https://subversion.apache.org/",
+      "col_3": "Centralized version control system for managing files and directories with version history, commonly found in established enterprise and legacy environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b56af25c-f698-83c1-b379-819d55e14fbc",
+      "col_1": "Git",
+      "col_2": "https://git-scm.com/",
+      "col_3": "Distributed version control system widely used for tracking source-code changes, branching, merging, and collaborative software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a0af25c-f698-8369-84bd-810c8abc8333",
+      "col_1": "Fossil",
+      "col_2": "https://fossil-scm.org/",
+      "col_3": "Distributed version control system that combines source-code versioning with an integrated wiki, issue tracking, documentation, forum, and web interface. (Fossil)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

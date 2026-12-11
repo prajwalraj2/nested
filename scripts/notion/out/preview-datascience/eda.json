@@ -1,0 +1,131 @@
+{
+  "slug": "eda",
+  "notionId": "c88af25c-f698-8296-9c4a-01f7e7f7f5b5",
+  "dbId": "66aaf25c-f698-8312-975c-811bac52e0c2",
+  "pageId": "afc3b4e2-5a28-4407-97fc-bf42525b8ee5",
+  "pageTitle": "EDA Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "81daf25c-f698-837d-8cc9-81ec8e490085",
+      "col_1": "DataExplorer",
+      "col_2": "https://github.com/boxuancui/DataExplorer",
+      "col_3": "R package for automated exploratory analysis, including variable summaries, missingness, distributions, and correlations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "400af25c-f698-8389-a710-81c6b611c195",
+      "col_1": "DataPrep.EDA",
+      "col_2": "https://github.com/sfu-db/dataprep",
+      "col_3": "Python toolkit for generating exploratory reports and visualizing distributions, correlations, and missing-data patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20aaf25c-f698-8208-ab57-814b6dfcdd6b",
+      "col_1": "D-Tale",
+      "col_2": "https://github.com/man-group/dtale",
+      "col_3": "Interactive interface for exploring pandas DataFrames, viewing statistics, plotting relationships, and inspecting data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41faf25c-f698-8290-b77e-81aea481e70a",
+      "col_1": "Sweetviz",
+      "col_2": "https://github.com/fbdesignpro/sweetviz",
+      "col_3": "Python library that automatically generates visual reports for dataset structure, distributions, associations, and comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c2af25c-f698-82d1-a8e8-0100ca8f6246",
+      "col_1": "Lux",
+      "col_2": "https://github.com/lux-org/lux",
+      "col_3": "Python library that recommends visualizations and exploratory views based on a pandas DataFrame.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfcaf25c-f698-829f-a80b-012f821fe3c2",
+      "col_1": "JupyterLab",
+      "col_2": "https://jupyter.org/",
+      "col_3": "Interactive notebook environment for exploring datasets using Python, R, SQL integrations, charts, and statistical libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46baf25c-f698-8288-b99b-015fe7b12669",
+      "col_1": "pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Python library for inspecting, filtering, summarizing, and exploring structured datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f11af25c-f698-83d9-98dd-81319954bf52",
+      "col_1": "ydata-profiling",
+      "col_2": "https://github.com/ydataai/ydata-profiling",
+      "col_3": "Generates detailed dataset profiling reports covering variable types, missing values, distributions, correlations, and warnings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d03af25c-f698-82dc-8001-81feec9e5b38",
+      "col_1": "Polars",
+      "col_2": "https://pola.rs/",
+      "col_3": "High-performance DataFrame library for exploring and analyzing large tabular datasets through expressive queries.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

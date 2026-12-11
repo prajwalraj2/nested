@@ -1,0 +1,131 @@
+{
+  "slug": "unittesting",
+  "notionId": "b3faf25c-f698-8232-a867-81648ca91ddc",
+  "dbId": "1cdaf25c-f698-827a-ba8f-0143e39341ba",
+  "pageId": "06ae9ca8-a9b6-4839-b4ed-1d1be07077e5",
+  "pageTitle": "Unit Testing & UI Testing Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d0faf25c-f698-83d2-8f02-811baeb73adb",
+      "col_1": "OHHTTPStubs",
+      "col_2": "https://github.com/AliSoftware/OHHTTPStubs",
+      "col_3": "Library for stubbing HTTP and HTTPS requests in iOS tests to simulate server responses and network conditions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "836af25c-f698-8284-b351-01fa66a32680",
+      "col_1": "SnapshotTesting",
+      "col_2": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "col_3": "Framework for recording and comparing rendered UI, data structures, and other outputs against approved snapshots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0faf25c-f698-83b0-94a1-01cff1f8942e",
+      "col_1": "Swift Testing",
+      "col_2": "https://developer.apple.com/documentation/testing",
+      "col_3": "Apple's modern Swift testing framework featuring expressive test APIs, parameterized tests, and clear test organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97baf25c-f698-822f-80de-8149c6965c76",
+      "col_1": "XCUITest",
+      "col_2": "https://developer.apple.com/documentation/xctest/user_interface_tests",
+      "col_3": "Apple's UI testing framework for automating interactions with app screens and verifying user-facing behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dbaf25c-f698-822c-8d2f-81d6af2fa581",
+      "col_1": "Cuckoo",
+      "col_2": "https://github.com/Brightify/Cuckoo",
+      "col_3": "Mocking framework for Swift that generates mock implementations to isolate dependencies during unit testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80daf25c-f698-82a0-b501-01afab1d519d",
+      "col_1": "XCTest",
+      "col_2": "https://developer.apple.com/documentation/xctest",
+      "col_3": "Apple's testing framework for unit tests, performance tests, and UI automation within Xcode projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "643af25c-f698-8316-8f42-811dd8b07547",
+      "col_1": "Quick",
+      "col_2": "https://github.com/Quick/Quick",
+      "col_3": "Behavior-driven development framework for organizing Swift and Objective-C tests using readable specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c8af25c-f698-83ca-a6c0-0176afd5e115",
+      "col_1": "Nimble",
+      "col_2": "https://github.com/Quick/Nimble",
+      "col_3": "Matcher framework that makes test assertions more expressive and readable in Swift testing projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e5af25c-f698-83b5-9a03-0144ffee93ea",
+      "col_1": "ViewInspector",
+      "col_2": "https://github.com/nalexn/ViewInspector",
+      "col_3": "Open-source library for inspecting SwiftUI view hierarchies in unit tests without relying entirely on simulator-based UI automation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

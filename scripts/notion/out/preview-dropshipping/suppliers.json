@@ -1,0 +1,201 @@
+{
+  "slug": "suppliers",
+  "notionId": "41faf25c-f698-80f0-abcb-c92ca353d536",
+  "dbId": "976af25c-f698-8352-a451-816be709ce0b",
+  "pageId": "a78b49ec-66dc-411a-94b2-247007801094",
+  "pageTitle": "Dropshipping Suppliers & Supplier Directories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Supplier / Platform",
+      "notionName": "Supplier / Platform",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 19 values are URLs",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "b0baf25c-f698-8252-8b5a-015d35eaf038",
+      "col_1": "DeoDap Wholesale",
+      "col_2": "https://deodap.in/",
+      "col_3": "Wholesale product catalog for resellers and online sellers. Confirm whether the specific account or plan supports your intended dropshipping workflow. No MOQ+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bbbaf25c-f698-8339-bd84-81b03c5966e3",
+      "col_1": "Avasam",
+      "col_2": "https://www.avasam.com",
+      "col_3": "Supplier and dropshipping platform with a focus on vetted suppliers and automated workflows. Its primary market is the UK, so include it only when a supplier explicitly supports suitable US fulfillment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c91af25c-f698-83ad-8a08-81b71f202f2d",
+      "col_1": "Indian Trade Mart",
+      "col_2": "https://indiantrademart.com/",
+      "col_3": "Indian B2B marketplace for discovering suppliers and product categories across multiple cities. Verify each supplier and negotiate fulfillment terms directly. Indian Trade Mart",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7f6af25c-f698-825d-aca1-815044f8c371",
+      "col_1": "Worldwide Brands",
+      "col_2": "https://www.worldwidebrands.com",
+      "col_3": "Wholesale supplier directory that helps retailers find suppliers, including dropshippers. It is primarily a directory rather than a fulfillment provider; independently confirm supplier location and policies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ecbaf25c-f698-8228-ba74-0194074db9a4",
+      "col_1": "ExportersIndia",
+      "col_2": "https://www.exportersindia.com/",
+      "col_3": "Supplier directory for finding Indian manufacturers, exporters, wholesalers, and traders. Contact vendors to discuss low-MOQ sourcing and fulfillment arrangements.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "df4af25c-f698-83cb-a1c5-01f2dabf2d94",
+      "col_1": "Wholesale Central",
+      "col_2": "https://www.wholesalecentral.com",
+      "col_3": "Directory of wholesale suppliers, including businesses that may offer dropshipping. Contact suppliers directly to verify whether they support individual-order fulfillment and US domestic shipping.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "96aaf25c-f698-820c-ac4e-018c0653dc96",
+      "col_1": "Udaan",
+      "col_2": "https://udaan.com/",
+      "col_3": "B2B commerce platform for business buyers in India. Investigate product availability and purchasing terms; do not assume listed products are available for dropshipping or direct-to-customer fulfillment.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3ddaf25c-f698-83e0-aab1-818554a867aa",
+      "col_1": "Pet Stores USA",
+      "col_2": "https://petstoresusa.com",
+      "col_3": "Pet-product dropshipping supplier serving retailers with products for pet-related niches. Confirm account requirements, fulfillment coverage, and current catalog terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "46eaf25c-f698-83b1-a6a4-8126b644332a",
+      "col_1": "TradeIndia",
+      "col_2": "https://www.tradeindia.com/",
+      "col_3": "Indian B2B marketplace for finding suppliers across product categories and contacting businesses about wholesale or dropshipping arrangements. Tradeindia",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0b2af25c-f698-831b-8e6a-814cff8a851c",
+      "col_1": "National Dropshippers",
+      "col_2": "https://www.nationaldropshippers.com",
+      "col_3": "Dropshipping supplier service offering a range of product categories. Evaluate membership fees, product pricing, inventory location, and shipping policies before joining.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "793af25c-f698-83fb-8095-8198785f1746",
+      "col_1": "IndiaMART",
+      "col_2": "https://www.indiamart.com/",
+      "col_3": "Large Indian B2B marketplace for discovering manufacturers, wholesalers, distributors, and product suppliers. Ask suppliers whether they support single-order fulfillment and direct shipping.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "383af25c-f698-8395-b069-010b380fa6f1",
+      "col_1": "GreenDropShip",
+      "col_2": "https://www.greendropship.com",
+      "col_3": "Specializes in natural, organic, specialty food, and related consumer products. Relevant to sellers building health-conscious grocery or specialty-product stores; check shipping restrictions and eligible destinations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "384af25c-f698-824f-a97f-81fcd344658c",
+      "col_1": "TradeIndia - Dropshipping Services",
+      "col_2": "https://www.tradeindia.com/business-services/drop-shipping-services.html",
+      "col_3": "Directory of businesses advertising dropshipping-related products and services. Contact each supplier to verify product suitability, fulfillment terms, and legitimacy. Tradeindia",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0e0af25c-f698-8263-8554-81e2f2bc729b",
+      "col_1": "Sunrise Wholesale Merchandise",
+      "col_2": "https://www.sunrisewholesalemerchandise.com",
+      "col_3": "Wholesale and dropshipping supplier offering assorted product categories, with services aimed at US retailers. Confirm current membership terms and product availability.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "136af25c-f698-828f-a5eb-81ca74db187c",
+      "col_1": "Baapstore",
+      "col_2": "https://baapstore.com/",
+      "col_3": "Indian dropshipping platform with product catalogs, reseller plans, and shipping under the seller's brand. Offers COD and catalog files for supported selling channels. Baapstore+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "272af25c-f698-820a-bcd2-8118304b4747",
+      "col_1": "Doba",
+      "col_2": "https://www.doba.com",
+      "col_3": "Dropshipping platform offering product sourcing and supplier connections across multiple categories. Verify which products ship from US warehouses and the associated fulfillment costs.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a59af25c-f698-83d0-8826-011db171d1a9",
+      "col_1": "DeoDap Dropshipping",
+      "col_2": "https://dropshipping.deodap.com/",
+      "col_3": "India-focused dropshipping supplier offering a product catalog, direct-to-customer fulfillment, white-label shipping, and COD support. Check plan pricing, product costs, and service terms before joining. Start Your Dropshipping Business in India+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "56aaf25c-f698-82d7-b878-018351ef0894",
+      "col_1": "Wholesale2B",
+      "col_2": "https://www.wholesale2b.com",
+      "col_3": "Offers product catalogs and dropshipping services with integrations for ecommerce sellers. Review supplier location, shipping estimates, and product-level availability before listing items.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c83af25c-f698-82f9-86c5-81ef8e2387a1",
+      "col_1": "Inventory Source",
+      "col_2": "https://www.inventorysource.com",
+      "col_3": "Supplier directory and dropshipping automation platform connecting retailers with suppliers, including US-based wholesalers. Check individual supplier terms, fees, and inventory locations.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

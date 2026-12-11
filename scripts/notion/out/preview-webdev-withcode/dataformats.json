@@ -1,0 +1,194 @@
+{
+  "slug": "dataformats",
+  "notionId": "421af25c-f698-800f-8044-c949f79e6d84",
+  "dbId": "ea0af25c-f698-825b-8ae3-0164bb6efc62",
+  "pageId": "1fdd5cc0-1893-4fe7-9f03-bfcba086af33",
+  "pageTitle": "JSON, YAML, XML & Data Format Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "09aaf25c-f698-8311-9faa-0109015a1719",
+      "col_1": "Meld",
+      "col_2": "https://meldmerge.org/",
+      "col_3": "Desktop visual comparison and merge tool for files and directories, useful for reviewing configuration changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e2af25c-f698-8204-9fbe-81e356e97152",
+      "col_1": "Diffchecker",
+      "col_2": "https://www.diffchecker.com/",
+      "col_3": "Compares text and configuration files to identify additions, deletions, and changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdaaf25c-f698-8396-828b-01684b16e8d0",
+      "col_1": "CyberChef",
+      "col_2": "https://gchq.github.io/CyberChef/",
+      "col_3": "Browser-based workbench for transforming and inspecting data, including JSON, XML, Base64, compression, and encoding operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec0af25c-f698-832c-9f62-01f311cdcd52",
+      "col_1": "XSLT Fiddle",
+      "col_2": "https://xsltfiddle.liberty-development.net/",
+      "col_3": "Online environment for experimenting with XSLT transformations on XML data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47aaf25c-f698-8321-8845-0163cf395f4d",
+      "col_1": "XPath Tester",
+      "col_2": "https://www.freeformatter.com/xpath-tester.html",
+      "col_3": "Tests XPath expressions against XML documents to select specific nodes and values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3eaf25c-f698-83ca-9e06-0136e45725b2",
+      "col_1": "XML Validator",
+      "col_2": "https://www.xmlvalidation.com/",
+      "col_3": "Checks XML documents for well-formedness and validation errors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f64af25c-f698-83b9-8a45-01b8ae8ef5b9",
+      "col_1": "XML Formatter",
+      "col_2": "https://www.xmlformatter.org/",
+      "col_3": "Formats and prettifies XML documents for easier inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-8285-a497-81be0662a501",
+      "col_1": "yq",
+      "col_2": "https://github.com/mikefarah/yq",
+      "col_3": "Command-line utility for querying and transforming YAML, JSON, XML, and related structured formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73caf25c-f698-82ae-a22d-81691b46594a",
+      "col_1": "YAML Formatter",
+      "col_2": "https://yamlformatter.com/",
+      "col_3": "Formats and validates YAML documents in the browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8baf25c-f698-83f5-9261-81ed1b0b4c0d",
+      "col_1": "YAML Lint",
+      "col_2": "https://www.yamllint.com/",
+      "col_3": "Checks YAML syntax and highlights common formatting and indentation problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-839d-9ade-819999f0db81",
+      "col_1": "Swagger Editor",
+      "col_2": "https://editor.swagger.io/",
+      "col_3": "Edits and validates OpenAPI specifications written in YAML or JSON.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32baf25c-f698-82d6-b34f-81d23fe42880",
+      "col_1": "JSON Schema",
+      "col_2": "https://json-schema.org/",
+      "col_3": "Defines rules for validating JSON structures, data types, required fields, and constraints.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3faf25c-f698-827d-b747-01b975318bdd",
+      "col_1": "JSONata",
+      "col_2": "https://jsonata.org/",
+      "col_3": "Query and transformation language for extracting and reshaping JSON data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d15af25c-f698-83f2-8a91-81bb7c0e1608",
+      "col_1": "jq",
+      "col_2": "https://jqlang.org/",
+      "col_3": "Command-line JSON processor for querying, filtering, transforming, and extracting data from scripts and pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6faf25c-f698-83a4-8398-01fa384ddda7",
+      "col_1": "JSON Editor Online",
+      "col_2": "https://jsoneditoronline.org/",
+      "col_3": "Provides a structured editor for viewing, editing, formatting, and comparing JSON data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "033af25c-f698-830d-93bd-01375e7ae88c",
+      "col_1": "JSON Crack",
+      "col_2": "https://jsoncrack.com/",
+      "col_3": "Visualizes JSON, YAML, XML, and other structured data as interactive graphs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "630af25c-f698-822d-b8ed-01ea09d82dc2",
+      "col_1": "JSON Formatter & Validator",
+      "col_2": "https://jsonformatter.org/",
+      "col_3": "Formats, validates, minifies, and inspects JSON documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc3af25c-f698-82d5-bc04-0137c8334f02",
+      "col_1": "JSONLint",
+      "col_2": "https://jsonlint.com/",
+      "col_3": "Validates JSON syntax and identifies formatting errors.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

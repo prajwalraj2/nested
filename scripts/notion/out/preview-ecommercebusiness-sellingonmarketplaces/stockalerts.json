@@ -1,0 +1,159 @@
+{
+  "slug": "stockalerts",
+  "notionId": "41faf25c-f698-80fe-a46c-f2e514dc309a",
+  "dbId": "e08af25c-f698-826a-be48-012c03b118b3",
+  "pageId": "00bb43df-c0b2-4e72-92bf-a5c21ec84e60",
+  "pageTitle": "Low-stock alerts and inventory reporting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "536af25c-f698-8304-8d82-810b96b0dd25",
+      "col_1": "Odoo Inventory",
+      "col_2": "https://www.odoo.com/app/inventory",
+      "col_3": "Supports replenishment rules and stock planning within its inventory-management workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc4af25c-f698-82d9-a81a-01af9c066efe",
+      "col_1": "Vinculum — Vin eRetail",
+      "col_2": "https://www.vinculumgroup.com/products/vin-eretail/",
+      "col_3": "Supports replenishment and stock-transfer workflows for retail operations. Vin eRetail",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82eaf25c-f698-8385-bf34-818714b9e11d",
+      "col_1": "EasyEcom",
+      "col_2": "https://www.easyecom.io/",
+      "col_3": "Centralizes inventory across connected channels and warehouse operations. Ask about configurable stock thresholds, replenishment suggestions, and forecasting availability.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8d4af25c-f698-83e4-87f3-812994032b81",
+      "col_1": "Unicommerce Inventory Management",
+      "col_2": "https://unicommerce.com/products/inventory-management-system/",
+      "col_3": "Provides low-stock alerts and inventory visibility across sales channels and locations. Unicommerce",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8f6af25c-f698-82f5-9a3a-816f797db427",
+      "col_1": "Fishbowl Inventory",
+      "col_2": "https://www.fishbowlinventory.com/",
+      "col_3": "Inventory and warehouse management platform with stock reporting and reorder workflows for businesses managing physical products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "541af25c-f698-8383-a96e-8129df6b05b5",
+      "col_1": "Cin7 Core",
+      "col_2": "https://www.cin7.com/",
+      "col_3": "Inventory management system for tracking stock across locations and coordinating replenishment and purchasing workflows. Reporting and alert features vary by configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da1af25c-f698-8318-9727-81c443b4d14a",
+      "col_1": "Zoho Inventory",
+      "col_2": "https://www.zoho.com/us/inventory/",
+      "col_3": "Inventory management software with stock tracking and reorder-point features to help sellers identify low-stock products and plan replenishment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3daf25c-f698-8387-a924-01d31faa3c8f",
+      "col_1": "Linnworks",
+      "col_2": "https://www.linnworks.com/",
+      "col_3": "Centralized inventory platform for monitoring stock levels and coordinating inventory operations across connected marketplaces. Check the current plan for specific alert and reporting features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aafaf25c-f698-828d-86ca-01aae71150fe",
+      "col_1": "Sellercloud",
+      "col_2": "https://www.sellercloud.com/",
+      "col_3": "Multichannel inventory management platform with inventory reporting and operational workflows for monitoring stock across supported marketplaces and warehouses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddeaf25c-f698-8273-9f64-818c8e2a9a53",
+      "col_1": "Walmart Seller App",
+      "col_2": "https://marketplace.walmart.com/seller-app/",
+      "col_3": "Mobile seller utility with inventory-related notifications and account monitoring features to help sellers respond to stock and operational issues.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a2baf25c-f698-8222-8c2a-81420c5aa896",
+      "col_1": "Walmart Marketplace Seller Center",
+      "col_2": "https://seller.walmart.com/",
+      "col_3": "Manage inventory quantities and review marketplace operations for Walmart listings. Use the available inventory views and reports to identify products needing replenishment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "74faf25c-f698-8217-a017-011e22959567",
+      "col_1": "Amazon Seller Central - Manage All Inventory",
+      "col_2": "https://sellercentral.amazon.com/",
+      "col_3": "Review listing availability and inventory quantities, update stock levels, and identify products that need attention in your Amazon catalog.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cfaaf25c-f698-83ce-a9bc-817306c7a3e1",
+      "col_1": "Amazon Seller Central - FBA Inventory",
+      "col_2": "https://sellercentral.amazon.com/inventoryplanning",
+      "col_3": "Monitor FBA inventory, review replenishment recommendations, and identify stock-related risks for products fulfilled by Amazon. Features depend on account eligibility and inventory program.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

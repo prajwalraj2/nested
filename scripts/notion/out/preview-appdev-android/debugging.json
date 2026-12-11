@@ -1,0 +1,117 @@
+{
+  "slug": "debugging",
+  "notionId": "a16af25c-f698-82bd-ba83-01995f683a36",
+  "dbId": "e48af25c-f698-8200-897f-81e199b86541",
+  "pageId": "0b7d68ee-917f-4c27-8360-63210dd6aa7b",
+  "pageTitle": "Android Debugging & Log Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cabaf25c-f698-820b-a013-81b69a02e7c6",
+      "col_1": "PIDcat",
+      "col_2": "https://github.com/JakeWharton/pidcat",
+      "col_3": "A third-party command-line Logcat formatter designed to filter output by Android application and improve readability. Useful for developers who prefer terminal-based debugging; check compatibility with your current Android tooling before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "136af25c-f698-8303-8c63-815fb293a8b9",
+      "col_1": "scrcpy",
+      "col_2": "https://github.com/Genymobile/scrcpy",
+      "col_3": "Mirrors and controls a connected Android device from Windows, macOS, or Linux. Helpful for reproducing UI bugs, interacting with a physical device while watching logs, and recording behavior during debugging. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76baf25c-f698-83a5-957c-012720994347",
+      "col_1": "Android Studio Logcat",
+      "col_2": "https://developer.android.com/studio/debug/logcat",
+      "col_3": "The primary Android log viewer. Displays application and system logs in real time, filters messages by package, process, priority, and tag, and links exceptions and stack traces to source code. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "547af25c-f698-82d6-8cd7-0125430a6bce",
+      "col_1": "Android SDK Platform-Tools",
+      "col_2": "https://developer.android.com/tools/releases/platform-tools",
+      "col_3": "Provides ADB and other essential command-line utilities. Install and update these tools to debug connected Android devices outside Android Studio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad5af25c-f698-8366-8b4e-812f5332181f",
+      "col_1": "ADB Logcat",
+      "col_2": "https://developer.android.com/tools/logcat",
+      "col_3": "Command-line log inspection using adb logcat. Useful for filtering errors, examining system messages, capturing logs, and diagnosing problems on emulators or physical devices. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43faf25c-f698-834a-853f-81a44103f58c",
+      "col_1": "Android Studio Debugger",
+      "col_2": "https://developer.android.com/studio/debug",
+      "col_3": "Lets you pause app execution at breakpoints, inspect variables and call stacks, evaluate expressions, and step through Kotlin or Java code to locate bugs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59eaf25c-f698-8382-a476-01e2dcdfed16",
+      "col_1": "Android Debug Bridge (ADB)",
+      "col_2": "https://developer.android.com/tools/adb",
+      "col_3": "Connects your development computer to Android devices and emulators. Supports shell commands, app installation, process interaction, and log collection. It's a foundational companion to Logcat.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

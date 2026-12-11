@@ -1,0 +1,180 @@
+{
+  "slug": "videogeneration",
+  "notionId": "cc1af25c-f698-832e-964a-8193d579025a",
+  "dbId": "7f0af25c-f698-839d-b272-0183523da952",
+  "pageId": "a9d43ece-9e26-4c64-a36b-59a84894a768",
+  "pageTitle": "Video-generation tools and APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "21eaf25c-f698-8301-85e1-019eeaf39a26",
+      "col_1": "Hugging Face Inference Providers",
+      "col_2": "https://huggingface.co/docs/inference-providers/index",
+      "col_3": "Explore hosted inference options for supported models; check current provider and model availability before implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "863af25c-f698-8345-ae78-01444c915a6d",
+      "col_1": "Hugging Face Model Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Discover video-generation checkpoints, model cards, supported tasks, and licensing details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb2af25c-f698-83a9-b1c1-81f581827f34",
+      "col_1": "Runway Model Router",
+      "col_2": "https://docs.dev.runwayml.com/model-routers/generating/",
+      "col_3": "Route supported generative-media requests through a configured model router instead of hard-coding a single model into an application. Runway Dev",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53baf25c-f698-82d9-a2ee-817e0d1bdf3e",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Run hosted video-generation models through APIs without managing GPU infrastructure directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8aeaf25c-f698-83bf-b4c1-81b836e33642",
+      "col_1": "ComfyUI",
+      "col_2": "https://www.comfy.org/",
+      "col_3": "Create node-based workflows for supported video models, combining conditioning, generation, frame processing, and other stages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e6af25c-f698-82d8-882d-815f364973ca",
+      "col_1": "Hugging Face Diffusers — Video Generation",
+      "col_2": "https://huggingface.co/docs/diffusers/en/using-diffusers/text-img2vid",
+      "col_3": "Build Python pipelines for text-to-video and image-to-video generation with supported models and configurable inference parameters. Hugging Face+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "725af25c-f698-8296-9a13-01e3c6c8f459",
+      "col_1": "Hugging Face — Wan Models",
+      "col_2": "https://huggingface.co/Wan-AI",
+      "col_3": "Discover model checkpoints and related resources for Wan video-generation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-829c-9a0b-81b48a9f5e72",
+      "col_1": "LTX-Video",
+      "col_2": "https://github.com/Lightricks/LTX-Video",
+      "col_3": "Develop text-to-video and image-to-video pipelines with an emphasis on efficient generation. Hugging Face+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f3af25c-f698-82a3-b619-0121d6397370",
+      "col_1": "HunyuanVideo",
+      "col_2": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+      "col_3": "Explore video-generation research and model implementations from Tencent for custom inference workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "582af25c-f698-8352-9f08-81c8da570136",
+      "col_1": "Wan — Model Family",
+      "col_2": "https://github.com/Wan-Video/Wan2.1",
+      "col_3": "Explore open video-generation models and code for text-to-video and image-to-video experimentation. Verify individual model versions and licenses before deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7aaf25c-f698-83ad-b9ca-812121df8d99",
+      "col_1": "Pika",
+      "col_2": "https://pika.art/",
+      "col_3": "Create short AI-generated clips and stylized visual transformations for creative content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d3af25c-f698-8296-aad7-81ed4acf30d8",
+      "col_1": "Adobe Firefly - Video",
+      "col_2": "https://firefly.adobe.com/",
+      "col_3": "Generate and explore AI video within Adobe's creative workflow. Useful for creative teams producing marketing and visual content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "677af25c-f698-82c1-b545-812e73db1f07",
+      "col_1": "OpenAI Sora",
+      "col_2": "https://sora.com/",
+      "col_3": "Create videos from prompts and visual ideas. Check current product access and API availability separately before choosing it for a backend integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "267af25c-f698-8379-95b5-01150cc620fc",
+      "col_1": "Kling AI Developer Platform",
+      "col_2": "https://kling.ai/dev/api",
+      "col_3": "API access to video-generation models with features including image-to-video, multi-shot generation, motion control, and audio-video generation on supported models. Image & Video Generation for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc5af25c-f698-83a7-a89c-8155cceb7103",
+      "col_1": "Runway API",
+      "col_2": "https://docs.dev.runwayml.com/api/",
+      "col_3": "Integrate text-to-video, image-to-video, video-to-video, character animation, and other generative-media operations into applications. Runway Dev+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c9af25c-f698-8372-b635-01a579853871",
+      "col_1": "Google Veo - Gemini API",
+      "col_2": "https://ai.google.dev/gemini-api/docs/veo",
+      "col_3": "Generate short videos from text or images, with capabilities such as native audio, reference-image guidance, and video extension depending on model version. Google AI for Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

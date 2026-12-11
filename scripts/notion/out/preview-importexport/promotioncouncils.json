@@ -1,0 +1,278 @@
+{
+  "slug": "promotioncouncils",
+  "notionId": "e82af25c-f698-8211-a183-0186974fb742",
+  "dbId": "c50af25c-f698-8223-ad01-0117d58a0cdc",
+  "pageId": "2418644b-ee6a-400b-8ac3-7702ec5d9443",
+  "pageTitle": "Export Promotion Councils",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Official Website",
+      "notionName": "Official Website",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "1e1af25c-f698-82ad-9196-81ea93698a71",
+      "col_1": "MPEDA",
+      "col_2": "https://mpeda.gov.in/",
+      "col_3": "Subsidies for cold chain setup, participation in Seafood Expo Global, traceability tech",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "aa0af25c-f698-8260-b630-81f6527dd8a0",
+      "col_1": "Export-Import Bank of the United States (EXIM)",
+      "col_2": "https://www.exim.gov/",
+      "col_3": "Provides export financing, credit insurance and loan guarantees to help US companies sell goods and services internationally.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ab0af25c-f698-839d-872e-018b896f9dbb",
+      "col_1": "WOOLEX / WERFEXCIL",
+      "col_2": "https://woolindia.org/",
+      "col_3": "Financial assistance for R&D, participation in Heimtextil, Pitti Filati",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "05daf25c-f698-8265-a2e0-0177e3d39c65",
+      "col_1": "JUTE EPC",
+      "col_2": "https://juteindia.org/",
+      "col_3": "Subsidies for product diversification, participation in Heimtextil, eco-fairs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f10af25c-f698-82e0-a5ad-01ba103d6f75",
+      "col_1": "International Trade Administration (ITA)",
+      "col_2": "https://www.trade.gov/",
+      "col_3": "Main US government export promotion organization. Provides export counselling, market research, trade missions, buyer connections and international market-entry assistance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "437af25c-f698-8398-b13b-81064207c68a",
+      "col_1": "HEPC",
+      "col_2": "https://handicrafts-epc.com/",
+      "col_3": "Subsidies for packaging, participation in Ambiente, NY Now, craft fairs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0f8af25c-f698-834e-bab1-0158d20a037e",
+      "col_1": "TEA BOARD",
+      "col_2": "https://teaboard.gov.in/",
+      "col_3": "Subsidies for branding, participation in World Tea Expo, sustainability certification",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1a1af25c-f698-83a0-aff2-8143cc0d2452",
+      "col_1": "State Trade Expansion Program (STEP)",
+      "col_2": "https://www.sba.gov/funding-programs/grants/state-trade-expansion-program-step",
+      "col_3": "SBA-funded state programmes that help eligible small businesses participate in trade shows, missions and other export-development activities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4b5af25c-f698-8221-be23-017c18c91568",
+      "col_1": "GJEPC",
+      "col_2": "https://gjepc.org/",
+      "col_3": "Access to IIJS, VicenzaOro; subsidies for design tech, export credit support",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "974af25c-f698-8242-9bfa-0191d1fef9f7",
+      "col_1": "COFFEE BOARD",
+      "col_2": "https://indiacoffee.org/",
+      "col_3": "Subsidies for participation in SCA Expo, World of Coffee; R&D for specialty blends",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "79caf25c-f698-8269-9609-018999d53a3d",
+      "col_1": "District Export Councils (DECs)",
+      "col_2": "https://www.trade.gov/district-export-councils",
+      "col_3": "Network of volunteer trade experts who provide export guidance, mentoring, workshops and business connections.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7c7af25c-f698-82cd-b60b-011079853ddd",
+      "col_1": "FIEO",
+      "col_2": "https://fieo.org/",
+      "col_3": "Access to FIEO export manuals, legal aid, networking with 15,000+ exporters",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2a6af25c-f698-82d2-b62a-81d7736482ea",
+      "col_1": "RUBBER BOARD",
+      "col_2": "https://rubberboard.org.in/",
+      "col_3": "Subsidies for product innovation, participation in Tire Technology Expo",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "03faf25c-f698-8216-9597-015d633cd36b",
+      "col_1": "U.S. Commercial Service",
+      "col_2": "https://www.trade.gov/us-commercial-service",
+      "col_3": "Helps US businesses find overseas buyers, distributors and partners through trade specialists and international offices.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f5faf25c-f698-825a-9e19-0181cf7fcdf4",
+      "col_1": "SPORTS GOODS EPC",
+      "col_2": "https://sportsgoodsexport.com/",
+      "col_3": "Subsidies for participation in ISPO, FIBO; design & tech upgradation support",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f81af25c-f698-83ed-afb6-01a4ddaf0e17",
+      "col_1": "INDIA TRADE PROMOTION ORG (ITPO)",
+      "col_2": "https://itpoindia.co.in/",
+      "col_3": "Subsidized stall booking, buyer matchmaking, export readiness workshops",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a96af25c-f698-82b2-aadf-01f685d18969",
+      "col_1": "U.S. Trade and Development Agency (USTDA)",
+      "col_2": "https://www.ustda.gov/",
+      "col_3": "Connects US companies with international infrastructure and development projects that can generate export opportunities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "791af25c-f698-8234-b2f2-81eeac4f122a",
+      "col_1": "PLASTICS EPC",
+      "col_2": "https://plexconcil.org/",
+      "col_3": "Subsidies for participation in K-Show, Chinaplas; R&D support for bioplastics",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "469af25c-f698-824c-b1e7-81a78091ca56",
+      "col_1": "TEXPROCIL",
+      "col_2": "https://texprocil.org/",
+      "col_3": "Financial aid for sample development, access to Texfair, sustainability training",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e7baf25c-f698-82a4-b6de-01f8ccbe8266",
+      "col_1": "State International Development Organizations (SIDO)",
+      "col_2": "https://www.sidoamerica.org/",
+      "col_3": "Network representing state-level international trade and economic development agencies that help businesses expand globally.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "999af25c-f698-837d-8a78-01a303e2601d",
+      "col_1": "COIR BOARD",
+      "col_2": "https://coirboard.gov.in/",
+      "col_3": "Subsidies for product development, participation in Heimtextil, GreenTech",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c75af25c-f698-8369-b717-01aecd6c8f25",
+      "col_1": "PHARMEXCIL",
+      "col_2": "https://pharmexcil.com/",
+      "col_3": "Access to regulatory consultants, subsidized audit support, networking with global buyers",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "003af25c-f698-8339-bf3a-01338f2927a5",
+      "col_1": "Small Business Administration – Office of International Trade",
+      "col_2": "https://www.sba.gov/about-sba/sba-locations/headquarters-offices/office-international-trade",
+      "col_3": "Supports small businesses entering international markets through export counselling, financing connections and state export programmes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d3aaf25c-f698-825c-abad-0152f929c014",
+      "col_1": "LEATHER EPC",
+      "col_2": "https://cleindia.org/",
+      "col_3": "Subsidies for sample development, participation in Lineapelle, MICAM",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ff4af25c-f698-832f-9d79-81aa60175cc2",
+      "col_1": "EEPC India",
+      "col_2": "https://www.eepcindia.org/",
+      "col_3": "Subsidies for patent filing, participation in international expos, mentorship for MSMEs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "736af25c-f698-8299-827c-8191510bc90d",
+      "col_1": "U.S. Department of Agriculture – Foreign Agricultural Service (FAS)",
+      "col_2": "https://www.fas.usda.gov/",
+      "col_3": "Promotes US agricultural exports through market development, trade missions, market intelligence and international trade programmes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b92af25c-f698-82d5-957b-811bef0f66aa",
+      "col_1": "PEPC",
+      "col_2": "https://pepcindia.org/",
+      "col_3": "Access to project finance guidance, participation in international infrastructure fairs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "198af25c-f698-8390-a82b-8177c8b57e0e",
+      "col_1": "SRTEPC",
+      "col_2": "https://srtepc.org/",
+      "col_3": "Subsidies for participation in fashion weeks, access to global luxury buyers",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "acfaf25c-f698-830d-a40f-010d91910aec",
+      "col_1": "APEDA",
+      "col_2": "https://apeda.gov.in/",
+      "col_3": "Access to APEDA labs, financial assistance for packaging/branding, participation in global food fairs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "609af25c-f698-839c-a47b-01cb40359e4c",
+      "col_1": "SEPC",
+      "col_2": "https://sepcindia.org/",
+      "col_3": "Subsidies for participation in GITEX, Web Summit; skill development programs",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

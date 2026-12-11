@@ -1,0 +1,110 @@
+{
+  "slug": "terrain",
+  "notionId": "2f8af25c-f698-836d-9a03-0152a675f14a",
+  "dbId": "b11af25c-f698-8230-b914-81bc19e1afb3",
+  "pageId": "8105323b-f863-4b71-b0bf-293c78b43ad0",
+  "pageTitle": "Terrain Generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8a5af25c-f698-8341-9ca0-0168a9280bb6",
+      "col_1": "World Machine",
+      "col_2": "https://www.world-machine.com/",
+      "col_3": "Node-based terrain generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c5af25c-f698-828e-a07b-01e19ff4d04a",
+      "col_1": "Gaea",
+      "col_2": "https://www.gaea.app/",
+      "col_3": "Realistic procedural landscapes and erosion",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d9af25c-f698-83bd-96c1-01c9b3ddc1f2",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Custom terrain meshes and procedural modeling",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebaaf25c-f698-831a-bc20-0111f41af3df",
+      "col_1": "TerraBrush",
+      "col_2": "https://store.godotengine.org/asset/spimort/terrabrush/",
+      "col_3": "Terrain editing in Godot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "854af25c-f698-825c-ac2d-81d11de90039",
+      "col_1": "Unity Terrain Tools",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.terrain-tools@latest",
+      "col_3": "Sculpting and refining Unity terrain",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b43af25c-f698-8238-b962-81dbb5026dab",
+      "col_1": "Unreal Engine Landscape",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-outdoor-terrain",
+      "col_3": "In-engine outdoor terrain creation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

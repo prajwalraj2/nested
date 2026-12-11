@@ -1,0 +1,138 @@
+{
+  "slug": "scenemanagement",
+  "notionId": "9faaf25c-f698-8353-80b2-013c1a53edfd",
+  "dbId": "f1caf25c-f698-82c9-a5e1-017b7fe46f8f",
+  "pageId": "ac4de1db-0ed9-4680-8429-13354b3d9cf8",
+  "pageTitle": "Stream scene management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0f4af25c-f698-836c-9118-81701b6c11f0",
+      "col_1": "Bitfocus Companion",
+      "col_2": "https://bitfocus.io/companion",
+      "col_3": "Configurable control and automation software for compatible broadcast devices and applications. More relevant to advanced setups with multiple production systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b3af25c-f698-823b-93b9-01ed0898bb50",
+      "col_1": "OBS Studio — Scenes and Sources",
+      "col_2": "https://obsproject.com/kb/OBS-Studio-Overview",
+      "col_3": "Core scene system for arranging gameplay, camera feeds, text, images, browser sources, audio, and capture devices. Supports multiple scenes and transitions. OBS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed9af25c-f698-8350-af57-01476d63da7c",
+      "col_1": "vMix",
+      "col_2": "https://www.vmix.com/",
+      "col_3": "Provides advanced live switching and production control for multi-camera broadcasts, event graphics, and more complex show layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaaaf25c-f698-82d0-80ed-812ff1a81987",
+      "col_1": "OBS Studio — Scene Collections",
+      "col_2": "https://obsproject.com/kb/",
+      "col_3": "Lets creators keep separate sets of scenes and sources for different shows, games, or production layouts. Consult the current OBS documentation for management and backup guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88eaf25c-f698-83bc-9015-81c79622efe5",
+      "col_1": "Aitum",
+      "col_2": "https://aitum.tv/",
+      "col_3": "Provides tools for OBS-oriented workflows, including vertical layouts and multistreaming-related capabilities. Check the current plugin and product documentation for supported features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "020af25c-f698-8327-9cc9-010257476870",
+      "col_1": "OBS Studio — Profiles",
+      "col_2": "https://obsproject.com/kb/profiles",
+      "col_3": "Saves streaming and output settings so creators can switch between different resolutions, bitrates, or streaming configurations. Profiles are separate from scene collections. OBS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-8379-ae92-0147a6bf2d91",
+      "col_1": "XSplit Broadcaster",
+      "col_2": "https://www.xsplit.com/broadcaster",
+      "col_3": "Provides scene and source management in a single production workspace. Useful for Windows-based streamers who prefer a guided layout workflow. Live streaming and recording software",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f5af25c-f698-83bf-bbdc-81e3ecc409ac",
+      "col_1": "Streamlabs Desktop",
+      "col_2": "https://streamlabs.com/",
+      "col_3": "Combines scene setup with creator-oriented overlays and integrated streaming features. Useful when a streamer wants to manage the basic layout and engagement elements in one application. Streamlabs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c0af25c-f698-8336-9db4-01e25db51b4f",
+      "col_1": "Touch Portal",
+      "col_2": "https://www.touch-portal.com/",
+      "col_3": "Turns a compatible phone or tablet into a customizable control panel for shortcuts and supported integrations. Useful as a lower-cost alternative to dedicated control hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45baf25c-f698-829a-8d33-812ecb53cc26",
+      "col_1": "Elgato Stream Deck",
+      "col_2": "https://www.elgato.com/stream-deck",
+      "col_3": "Physical and software-based controls for scene changes, audio mute, replay triggers, and other supported production actions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

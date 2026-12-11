@@ -1,0 +1,145 @@
+{
+  "slug": "agentteams",
+  "notionId": "6d7af25c-f698-826a-ace6-8125225d3bca",
+  "dbId": "17faf25c-f698-82ad-b4bd-8116cc7959a0",
+  "pageId": "9766c8c4-bfdf-4c6f-b26f-ce294605390e",
+  "pageTitle": "Role-based agent teams",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f89af25c-f698-8358-9f3f-810b46c4a62e",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "col_3": "SDK for integrating AI models and functions into applications. Relevant when role-based AI components must work alongside existing enterprise services and application logic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "072af25c-f698-8233-9c1a-01673e2a7fed",
+      "col_1": "LlamaIndex",
+      "col_2": "https://developers.llamaindex.ai/python/framework/",
+      "col_3": "Supports agents and data-connected application components. Useful for assigning specialist roles to document search, retrieval, analysis, and knowledge-intensive tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "291af25c-f698-83bb-8e65-8119243f6909",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for building AI applications with agent and workflow abstractions. Consider it for teams building role-specific AI capabilities in JavaScript or TypeScript projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "744af25c-f698-8335-bc3e-01575aed96e0",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Build teams with explicit state and control over how specialized agents interact. Best when role-based collaboration requires custom routing, branching, persistence, or recovery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf5af25c-f698-8328-88e2-014fca318e81",
+      "col_1": "AutoGen AgentChat",
+      "col_2": "https://microsoft.github.io/autogen/dev/user-guide/agentchat-user-guide/tutorial/teams.html",
+      "col_3": "Provides multi-agent team patterns such as round-robin conversations, model-selected speakers, and handoff-based collaboration. Useful for experimenting with conversational team designs. AutoGen",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "637af25c-f698-8208-9be4-01041e3be399",
+      "col_1": "OpenAI Agents SDK — TypeScript",
+      "col_2": "https://openai.github.io/openai-agents-js/",
+      "col_3": "TypeScript option for building specialist agents that hand control to another agent or assist a central manager. Fits Node.js and web application stacks. OpenAI Agents SDK+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93baf25c-f698-8238-974a-01177e27f834",
+      "col_1": "OpenAI Agents SDK — Python",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Define specialist agents and connect them through handoffs or by exposing agents as tools to a manager. Suitable for focused agent roles such as billing, support, research, or analysis. OpenAI Agents SDK+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b3af25c-f698-82f1-811d-8103ff836ca7",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/",
+      "col_3": "Build agents with distinct instructions and capabilities, then compose them into coordinated systems. Useful for teams working with Google's AI ecosystem and code-first agent development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0caaf25c-f698-83dc-bcb3-01614b8b5e6e",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "col_3": "Develop specialized agents and coordinate them within larger agent applications. Particularly relevant to Python and .NET developers building enterprise-oriented solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2aaaf25c-f698-833d-89ad-0194a8b8900e",
+      "col_1": "Agno Teams",
+      "col_2": "https://docs.agno.com/teams/overview",
+      "col_3": "Create teams of specialized agents with a leader that can delegate tasks and synthesize results. Supports different coordination modes, nested teams, and separate member outputs. Agno+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "324af25c-f698-8356-981a-81f068d11dd1",
+      "col_1": "CrewAI",
+      "col_2": "https://www.crewai.com/",
+      "col_3": "One of the clearest starting points for role-based agent teams. Define agents with specific roles, goals, tools, and tasks, then coordinate their work through a crew. CrewAI",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

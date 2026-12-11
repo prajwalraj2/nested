@@ -1,0 +1,194 @@
+{
+  "slug": "codequality",
+  "notionId": "deeaf25c-f698-8251-bfdb-81add4aa82e4",
+  "dbId": "76aaf25c-f698-8326-afc0-01861a627213",
+  "pageId": "5014119c-3ce0-4f5f-9c59-7ea581b884fe",
+  "pageTitle": "Code Quality, Linting & Formatting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "25eaf25c-f698-835b-8630-01f0fbf22b7d",
+      "col_1": "PHPStan",
+      "col_2": "https://phpstan.org/",
+      "col_3": "Performs static analysis on PHP backend code that may support a cross-platform mobile application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aeaf25c-f698-82fd-a139-019b8dd3a5ec",
+      "col_1": "Spotless",
+      "col_2": "https://github.com/diffplug/spotless",
+      "col_3": "Automates formatting and style checks for languages including Kotlin, Java, and other supported file types through build tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "820af25c-f698-835d-bd9e-0112036f7634",
+      "col_1": "Checkstyle",
+      "col_2": "https://checkstyle.org/",
+      "col_3": "Enforces coding standards and style rules in Java projects, including Android-related JVM code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b69af25c-f698-82c4-9b5d-015f0c30b7a8",
+      "col_1": "Semgrep",
+      "col_2": "https://semgrep.dev/",
+      "col_3": "Uses customizable static-analysis rules to detect coding mistakes and security problems across supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f71af25c-f698-8236-830d-810aa9d7e2c6",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Analyzes supported languages for bugs, code smells, security vulnerabilities, and maintainability issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d45af25c-f698-822f-8d1a-81901963caf9",
+      "col_1": "Android Lint",
+      "col_2": "https://developer.android.com/studio/write/lint",
+      "col_3": "Detects Android-specific issues involving correctness, performance, accessibility, security, and resource usage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26eaf25c-f698-8280-a051-01bb7b7d52a2",
+      "col_1": "Detekt",
+      "col_2": "https://detekt.dev/",
+      "col_3": "Performs static analysis on Kotlin code to identify complexity, code smells, and maintainability problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "449af25c-f698-835f-b31a-81e9bb9aa94d",
+      "col_1": "ktlint",
+      "col_2": "https://pinterest.github.io/ktlint/",
+      "col_3": "Lints and formats Kotlin code according to configurable Kotlin coding conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b45af25c-f698-82a1-b4ca-81dce595d43b",
+      "col_1": "SwiftFormat",
+      "col_2": "https://github.com/nicklockwood/SwiftFormat",
+      "col_3": "Automatically formats Swift source code to maintain consistent style.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea8af25c-f698-82e0-a1f1-01fa0ce7754b",
+      "col_1": "SwiftLint",
+      "col_2": "https://github.com/realm/SwiftLint",
+      "col_3": "Enforces Swift style and coding conventions and identifies common issues in iOS code and native modules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "413af25c-f698-8222-acf9-81fc1a7d6098",
+      "col_1": "Very Good Analysis",
+      "col_2": "https://pub.dev/packages/very_good_analysis",
+      "col_3": "Offers a stricter set of Dart lint rules for teams that want more rigorous code-quality conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a5af25c-f698-82d4-8b3c-815ca9d103b1",
+      "col_1": "Flutter Lints",
+      "col_2": "https://pub.dev/packages/flutter_lints",
+      "col_3": "Provides recommended lint rules for Flutter projects to encourage consistent and maintainable Dart code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d2af25c-f698-83ac-90a4-0139829e05ca",
+      "col_1": "Dart Formatter",
+      "col_2": "https://dart.dev/tools/dart-format",
+      "col_3": "Automatically formats Dart source code according to the standard Dart formatting conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4faf25c-f698-8324-813b-01a86f6bb67c",
+      "col_1": "Dart Analyzer",
+      "col_2": "https://dart.dev/tools/dart-analyze",
+      "col_3": "Analyzes Dart code to identify errors, warnings, and potential problems in Flutter and Dart projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "972af25c-f698-8203-b9bf-01fa75042dd0",
+      "col_1": "Biome",
+      "col_2": "https://biomejs.dev/",
+      "col_3": "Provides integrated linting and formatting for JavaScript, TypeScript, JSON, and related web development files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e59af25c-f698-83d8-af7e-01b3462e2a2d",
+      "col_1": "TypeScript",
+      "col_2": "https://www.typescriptlang.org/",
+      "col_3": "Adds static type checking to JavaScript projects, helping detect errors in React Native, Expo, and other TypeScript-based apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "045af25c-f698-8263-9092-017eaf266d7e",
+      "col_1": "Prettier",
+      "col_2": "https://prettier.io/",
+      "col_3": "Automatically formats JavaScript, TypeScript, JSON, CSS, and other supported languages consistently across a project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e4af25c-f698-83f2-b433-818fef021ff9",
+      "col_1": "ESLint",
+      "col_2": "https://eslint.org/",
+      "col_3": "Analyzes JavaScript and TypeScript code for potential bugs, problematic patterns, and configurable coding-rule violations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

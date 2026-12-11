@@ -1,0 +1,138 @@
+{
+  "slug": "distributedtraining",
+  "notionId": "a25af25c-f698-8206-9a78-0152e08ad210",
+  "dbId": "9dcaf25c-f698-82da-a0f5-0171c810de17",
+  "pageId": "9e6b5927-16d3-49e5-839d-13913a44573b",
+  "pageTitle": "Distributed Training",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6a6af25c-f698-830b-9f46-81a3f719bcdd",
+      "col_1": "PyTorch Distributed",
+      "col_2": "https://pytorch.org/tutorials/beginner/dist_overview.html",
+      "col_3": "Native PyTorch APIs for multi-GPU and multi-node training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "666af25c-f698-834e-a189-81071736426a",
+      "col_1": "Horovod",
+      "col_2": "https://horovod.ai/",
+      "col_3": "Distributed deep learning training framework supporting multiple major frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "739af25c-f698-8278-be02-01a5c09de1e9",
+      "col_1": "Hugging Face Accelerate",
+      "col_2": "https://huggingface.co/docs/accelerate",
+      "col_3": "Simplifies running PyTorch training code across multiple GPUs and distributed environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5baaf25c-f698-83cf-aca8-81e294253eba",
+      "col_1": "DeepSpeed",
+      "col_2": "https://www.deepspeed.ai/",
+      "col_3": "Distributed training system with memory-efficient training, ZeRO, and model parallelism.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "847af25c-f698-8277-b611-01a94d364378",
+      "col_1": "Colossal-AI",
+      "col_2": "https://www.colossalai.org/",
+      "col_3": "Toolkit for scaling model training using multiple parallelism strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36faf25c-f698-8228-a16f-819913145b16",
+      "col_1": "PyTorch FSDP",
+      "col_2": "https://pytorch.org/docs/stable/fsdp.html",
+      "col_3": "Shards model parameters, gradients, and optimizer states across devices to train larger models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe1af25c-f698-83f4-94b8-81b6f01e92f2",
+      "col_1": "Ray Train",
+      "col_2": "https://docs.ray.io/en/latest/train/train.html",
+      "col_3": "Scales training workloads across distributed compute clusters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c2af25c-f698-83e3-be96-81e688636a0c",
+      "col_1": "Megatron-LM",
+      "col_2": "https://github.com/NVIDIA/Megatron-LM",
+      "col_3": "Large-scale transformer training with tensor, pipeline, and data parallelism.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "880af25c-f698-832d-a55a-81ac89358436",
+      "col_1": "NVIDIA NeMo",
+      "col_2": "https://github.com/NVIDIA/NeMo",
+      "col_3": "Framework for developing and training large-scale language, speech, and multimodal models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "480af25c-f698-83e1-a288-8140f9720c77",
+      "col_1": "MosaicML Composer",
+      "col_2": "https://github.com/mosaicml/composer",
+      "col_3": "Training library with performance-oriented algorithms and distributed training support.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

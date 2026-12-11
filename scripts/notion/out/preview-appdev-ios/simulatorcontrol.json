@@ -1,0 +1,124 @@
+{
+  "slug": "simulatorcontrol",
+  "notionId": "7aeaf25c-f698-83c1-80cd-819b45d9c9f2",
+  "dbId": "45caf25c-f698-82a3-969a-01a4e8af0eba",
+  "pageId": "92870c59-ffb0-479e-af41-485ea70f36c9",
+  "pageTitle": "Simulator Control & Automation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "39baf25c-f698-822a-afbf-016c7ff2d511",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/",
+      "col_3": "Cross-platform mobile automation framework with an iOS driver for automating app interactions through supported simulators and physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1baf25c-f698-829b-84f5-0143fa348df0",
+      "col_1": "Fastlane Snapshot",
+      "col_2": "https://docs.fastlane.tools/actions/snapshot/",
+      "col_3": "Automates taking localized App Store screenshots by launching apps across configured iOS simulators and executing UI test flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa6af25c-f698-82c4-b594-01549b803bdc",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.mobile.dev/",
+      "col_3": "Mobile UI automation framework with readable flow definitions for launching apps and testing user journeys on supported iOS simulators and devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65aaf25c-f698-831a-94a3-01c8b4092617",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "End-to-end testing framework primarily for React Native apps, with simulator-driven workflows for testing realistic app interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b27af25c-f698-8255-98f9-8121eec67607",
+      "col_1": "Fastlane Scan",
+      "col_2": "https://docs.fastlane.tools/actions/scan/",
+      "col_3": "Runs iOS tests through xcodebuild, helping automate test execution across configured simulators and integrate testing into CI pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "332af25c-f698-82dd-b546-81ec90ec3653",
+      "col_1": "idb (iOS Development Bridge)",
+      "col_2": "https://github.com/facebook/idb",
+      "col_3": "Facebook's command-line and companion tooling for automating interactions with iOS simulators and physical devices, including app installation, UI interaction, and testing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2cdaf25c-f698-835a-aa34-81c45661f4a8",
+      "col_1": "Xcode UI Testing",
+      "col_2": "https://developer.apple.com/documentation/xctest/user_interface_tests",
+      "col_3": "Apple's XCTest-based UI automation framework for simulating taps, typing, navigation, and other interactions in iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7deaf25c-f698-8248-bcf0-017b4dc5ffc0",
+      "col_1": "simctl",
+      "col_2": "https://developer.apple.com/documentation/xcrun/simctl",
+      "col_3": "Apple's command-line utility for managing iOS simulators, including booting devices, installing and launching apps, changing supported settings, and capturing screenshots or recordings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "podcasts",
+  "notionId": "420af25c-f698-803a-9677-f37c44c39bb2",
+  "dbId": "738af25c-f698-821e-b411-01e411cca0e0",
+  "pageId": "371e5f94-d21f-492a-b1f5-c63bf363f9ee",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 49 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d0caf25c-f698-8252-bde2-81d6ed51256b",
+      "col_1": "2 Genius YouTubers advice on How to Grow on YouTube",
+      "col_2": "https://www.youtube.com/watch?v=15lyO5qmtg0",
+      "col_3": "English",
+      "col_4": "Interviewed MKBHD and Mrwhosetheboss on How to grow on YouTube",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "810af25c-f698-82c2-ae8a-81a7b9d02e7e",
+      "col_1": "Tanmay Reveals 0 to 1 Million Content Creator Path | Advanced Content Creation",
+      "col_2": "https://www.youtube.com/watch?v=75tkthAzZog",
+      "col_3": "English",
+      "col_4": "Conversation between Tanmay and Varun on How grow big on YouTube",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51caf25c-f698-8225-8800-813eb3a54076",
+      "col_1": "The Ultimate Guide to Growing on YouTube in 2024",
+      "col_2": "https://www.youtube.com/watch?v=WCO1c_qZY40",
+      "col_3": "English",
+      "col_4": "Thinking about starting a YouTube channel in 2024? Omar & Nolan tell you what you need to know",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52daf25c-f698-82c5-835b-01882dd19c1f",
+      "col_1": "Genius YouTube Advice for 15 Minutes Straight",
+      "col_2": "https://www.youtube.com/watch?v=X2huNCHDwMQ",
+      "col_3": "English",
+      "col_4": "15 minutes of advice from the top YouTube creators",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "744af25c-f698-83c3-9056-81275c089ca8",
+      "col_1": "MrBeast advice on how to grow on YouTube in 2024",
+      "col_2": "https://www.youtube.com/watch?v=zDWxyxj7cR0",
+      "col_3": "English",
+      "col_4": "MrBeast advice on how to grow on YouTube in 2024",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db7af25c-f698-8233-8114-817d9485bdd9",
+      "col_1": "The Think Media Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLWReDWw62yEjzEBhDWRYPynrInZUI7wMu&si=JwEs1qUKv1TE2J9u",
+      "col_3": "English",
+      "col_4": "The #1 Podcast for Growing Your YouTube Channel & Turning it Into an Online Business!",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

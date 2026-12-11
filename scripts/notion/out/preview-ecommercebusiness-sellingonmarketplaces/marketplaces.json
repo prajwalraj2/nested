@@ -1,0 +1,222 @@
+{
+  "slug": "marketplaces",
+  "notionId": "746af25c-f698-82ba-bda9-01e5b0287454",
+  "dbId": "1f0af25c-f698-8316-8bde-811fb9c93052",
+  "pageId": "d4bc7fdf-ddb4-42ca-b438-ce9eb57c6da8",
+  "pageTitle": "All E-commerce Marketplaces",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "4daaf25c-f698-8276-88cf-01cbf63e5731",
+      "col_1": "Sears Marketplace",
+      "col_2": "https://www.sears.com/en_us/marketplace.html",
+      "col_3": "Third-party marketplace for products across home, appliances, tools and other retail categories; verify current seller onboarding.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f99af25c-f698-833b-8db9-8113aa6acca0",
+      "col_1": "Walmart Marketplace",
+      "col_2": "https://marketplace.walmart.com/",
+      "col_3": "Marketplace for approved businesses to sell products to Walmart's online customer base.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c00af25c-f698-8275-a935-01c1f31f7e76",
+      "col_1": "eBay",
+      "col_2": "https://www.ebay.com/sellercenter",
+      "col_3": "Established marketplace for new, used, refurbished, collectible and niche products, with auction and fixed-price listings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "032af25c-f698-83f0-a50c-81179a941298",
+      "col_1": "Fruugo",
+      "col_2": "https://sell.fruugo.com/en/",
+      "col_3": "Cross-border marketplace that lets retailers reach shoppers in multiple countries, including the US, subject to seller eligibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8f5af25c-f698-834d-824d-8189fd054ce1",
+      "col_1": "Bonanza",
+      "col_2": "https://www.bonanza.com/",
+      "col_3": "General marketplace for independent sellers, with products spanning fashion, collectibles, home goods and more.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "78caf25c-f698-821e-88e4-81fa52b190cc",
+      "col_1": "Best Buy Marketplace",
+      "col_2": "https://www.bestbuy.com/site/electronics/marketplace/pcmcat248200050007.c?id=pcmcat248200050007",
+      "col_3": "Third-party marketplace focused on consumer electronics, appliances and related product categories; seller onboarding is selective.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ab8af25c-f698-8371-a982-81365b7e89a1",
+      "col_1": "Etsy Seller",
+      "col_2": "https://www.etsy.com/in-en/sell",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bcaf25c-f698-8234-8fd8-8125499907ba",
+      "col_1": "Target Plus",
+      "col_2": "https://plus.target.com/",
+      "col_3": "Curated, invite-only third-party marketplace for selected brands and retailers selling through Target.com.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8e0af25c-f698-8259-83d4-01ed76a2dad5",
+      "col_1": "Newegg",
+      "col_2": "https://www.newegg.com/sellers",
+      "col_3": "Marketplace particularly relevant to computers, electronics, gaming, hardware and technology products.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5e8af25c-f698-821b-9ed7-81db4c4c0734",
+      "col_1": "eBid",
+      "col_2": "https://www.ebid.net/",
+      "col_3": "Multi-category marketplace with auction-style and fixed-price listings as an alternative to larger marketplaces.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bfeaf25c-f698-83d4-a3d1-01609c693e6f",
+      "col_1": "Tata CLiQ",
+      "col_2": "https://sellerzone.tatacliq.com/faces/commons/userLogin.jsp",
+      "col_3": "Marketplace owned by Tata Group.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a00af25c-f698-836f-a6a0-0108d118f18d",
+      "col_1": "Amazon",
+      "col_2": "https://sell.amazon.com/",
+      "col_3": "One of the largest ecommerce marketplaces in the US. Sellers can list products across categories and use Fulfillment by Amazon (FBA) or fulfill orders themselves.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "939af25c-f698-83f4-b9bb-81f380a29b8d",
+      "col_1": "Nykaa",
+      "col_2": "https://seller.nykaa.com/login",
+      "col_3": "One of the largest beauty-focused ecommerce platforms in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8d9af25c-f698-8210-bfab-815b30a15c0b",
+      "col_1": "Ajio",
+      "col_2": "https://seller.ajio.com/",
+      "col_3": "Fashion marketplace owned by Reliance Retail.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "046af25c-f698-83fd-bc73-8165d09eae9c",
+      "col_1": "Pepperfry",
+      "col_2": "https://www.pepperfry.com/form/partners-partnerwithus.html",
+      "col_3": "Specialized marketplace for furniture brands and manufacturers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a49af25c-f698-825f-b38c-8143b22fce26",
+      "col_1": "Shopclues",
+      "col_2": "https://storemanager.shopclues.com/",
+      "col_3": "Popular for budget and wholesale-style products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d5faf25c-f698-826e-9d62-81094e8fd030",
+      "col_1": "Messho",
+      "col_2": "https://supplier.meesho.com/",
+      "col_3": "Strong in Tier 2/3 markets and reseller-based selling",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a49af25c-f698-8250-8d85-017808446939",
+      "col_1": "Snapdeal Seller",
+      "col_2": "https://sellers.snapdeal.com/",
+      "col_3": "Focuses on budget and unbranded products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "855af25c-f698-83dd-97ef-81c11409dcca",
+      "col_1": "Myntra",
+      "col_2": "https://partners.myntrainfo.com/",
+      "col_3": "Premium fashion marketplace under Flipkart Group.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a4daf25c-f698-83a5-933e-018e36a4909f",
+      "col_1": "Flipkart Seller Hub",
+      "col_2": "https://seller.flipkart.com/",
+      "col_3": "One of the largest Indian marketplaces owned by Walmart",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "336af25c-f698-8373-af3f-81b711ec0b64",
+      "col_1": "Amazon Global Selling",
+      "col_2": "https://sell.amazon.in/grow-your-business/amazon-global-selling",
+      "col_3": "Enables Indian sellers to sell on Amazon US, UK, UAE and other global marketplaces.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4eaaf25c-f698-825e-9f7f-01d0cb49b69d",
+      "col_1": "Amazon India",
+      "col_2": "https://sell.amazon.in/",
+      "col_3": "Largest ecommerce marketplace in India with FBA logistics support.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "c39af25c-f698-834c-ad2d-01fc4fe60c57",
+  "dbId": "73eaf25c-f698-8380-a028-017ddf546be2",
+  "pageId": "5c274535-8d79-4bd2-95b5-8c087c10d350",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 33 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist/Video",
+      "notionName": "Playlist/Video",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "009af25c-f698-831d-bac7-01fa8900eb2e",
+      "col_1": "Logo Design Course",
+      "col_2": "https://youtube.com/playlist?list=PLW-zSkCnZ-gDer-VZlBbe1f9-G0zNYdtg&si=GPfRbN9BG4h169ld",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Logo Design Course Playlist by GFXMentor",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b39af25c-f698-8386-b9a2-01b548a43d92",
+      "col_1": "Mastering Logo Design in Illustrator",
+      "col_2": "https://www.youtube.com/watch?v=YycxaAK2MZ4&ab_channel=EnvatoTuts%2B",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Logo Design Mastery using Illustrator",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a1af25c-f698-835a-91ca-813e98416cc5",
+      "col_1": "Logo Design",
+      "col_2": "https://youtube.com/playlist?list=PLYfCBK8IplO5wgWG3s1oEOKY7QTT5H_5o&si=cwrfU6OcgNAM2_Ch",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This playlist focuses on logo design. Here there is a series of videos that delve into the details of certain techniques and actions that can help you during your logo design process.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "245af25c-f698-8361-83a5-01c7a146b8bc",
+      "col_1": "Design Process In Action",
+      "col_2": "https://youtube.com/playlist?list=PLYfCBK8IplO5ErnY_Z7tkK6kzmegOjHu3&si=zkOXCEFPHXsgj0yE",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This Playlist covers the full design process in designing a logo.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e4af25c-f698-83ff-9a95-01dcc80f519c",
+      "col_1": "Logo Design by Future Academy",
+      "col_2": "https://youtube.com/playlist?list=PLroLjS4HDi0BlyoVlqO1br_04fMCBoskB&si=HHIbSlC0N-KzmVOM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Cover Typography, Logo Designing, Business in Logo Designing, Tips & Tricks, etc etc",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "010af25c-f698-8274-a337-810514c37ce2",
+      "col_1": "FULL 1 Hour Logo Design Course (Everything You Need To Know)",
+      "col_2": "https://youtu.be/l9_BM1opTj8?si=5VEQXg8Y57pUhpeV",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This is a 1 hour full course on logo design, and it is jam-packed with tips and tricks for you and your logo design workflow. You will learn key skill sin logo design psychology, logotype theory, shape psychology, Adobe Illustrator tips for designing logos, and even a full logo design process at the very end.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfbaf25c-f698-8201-bf92-01496e37851d",
+      "col_1": "Logo Design Full Course 2026 | Learn Logo Design with Real Projects",
+      "col_2": "https://youtu.be/va6RYj--Cyw?si=jR61trhNPhtFCWPR",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Full blown latest logo designing course in Hindi. Logo Design Full Course 2026 | Learn Logo Design with Real Projects",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "79baf25c-f698-83b8-a36f-01a775786fa8",
+      "col_1": "Pro Logo Design Course",
+      "col_2": "https://youtube.com/playlist?list=PLYfCBK8IplO6eQSxf_9rhEXQhAHwOujcY&si=kmWxoXCv-I-07du7",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This logo design course covers Design discovery, concept, books, logo design process, types of logos, etc.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

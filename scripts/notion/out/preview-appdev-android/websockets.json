@@ -1,0 +1,124 @@
+{
+  "slug": "websockets",
+  "notionId": "61baf25c-f698-83a5-9a6c-010e45938a6b",
+  "dbId": "196af25c-f698-83f0-b16d-81a3ffbe12bc",
+  "pageId": "b59156f3-d038-484d-a09c-6f88a3a1ae0d",
+  "pageTitle": "WebSocket & Real-Time Communication",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "814af25c-f698-8228-b783-81badc930a61",
+      "col_1": "OkHttp WebSocket",
+      "col_2": "https://square.github.io/okhttp/",
+      "col_3": "WebSocket support built into OkHttp. Provides a listener-based API for opening connections, sending and receiving messages, and responding to connection events. A practical choice for native Android apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05baf25c-f698-83cc-a84e-812589aa60a2",
+      "col_1": "Eclipse Paho Android Service",
+      "col_2": "https://github.com/eclipse-paho/paho.mqtt.android",
+      "col_3": "Android-oriented MQTT client/service integration with features such as TLS, reconnects, and offline buffering. Check release activity and Android compatibility carefully before choosing it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f4af25c-f698-832b-923c-017ac2cc13d3",
+      "col_1": "Stream Chat Android SDK",
+      "col_2": "https://getstream.io/chat/docs/sdk/android/",
+      "col_3": "Chat SDK with messaging UI components, real-time message updates, threads, reactions, and other chat features. Useful when building a complete chat experience without implementing all messaging infrastructure yourself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "698af25c-f698-8255-b794-01a7e0ab8546",
+      "col_1": "LiveKit Android SDK",
+      "col_2": "https://github.com/livekit/client-sdk-android",
+      "col_3": "Real-time audio and video SDK for building calls, meetings, live audio rooms, and interactive broadcasts. Uses WebRTC-based media communication rather than serving as a general-purpose WebSocket client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7aaf25c-f698-821d-a519-01ec35fd4c2a",
+      "col_1": "Socket.IO Java Client",
+      "col_2": "https://github.com/socketio/socket.io-client-java",
+      "col_3": "Java client for Socket.IO servers, supporting event-based messaging, acknowledgements, and reconnection. Use it when your backend specifically uses Socket.IO; it is not interchangeable with a plain WebSocket client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebbaf25c-f698-82c3-ae04-81ad0346fbbe",
+      "col_1": "Scarlet",
+      "col_2": "https://github.com/Tinder/Scarlet",
+      "col_3": "Kotlin library that wraps WebSocket connections with higher-level abstractions and lifecycle management. Can simplify real-time client code, but verify current maintenance and compatibility before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "244af25c-f698-8206-b335-01a4f7f9f094",
+      "col_1": "Eclipse Paho MQTT Java Client",
+      "col_2": "https://github.com/eclipse-paho/paho.mqtt.java",
+      "col_3": "Asynchronous MQTT client usable on Java-compatible platforms, including Android. Supports publish/subscribe messaging for IoT devices, telemetry, and lightweight event delivery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "093af25c-f698-82df-bacd-810b6e37f625",
+      "col_1": "Ktor Client WebSockets",
+      "col_2": "https://ktor.io/docs/client-websockets.html",
+      "col_3": "Adds WebSocket communication to Ktor Client using Kotlin coroutines. Supports text and binary frames, connection configuration, and keepalive pings. Well suited to Kotlin-first and multiplatform projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

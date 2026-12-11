@@ -1,0 +1,161 @@
+{
+  "slug": "hostedmodels",
+  "notionId": "04daf25c-f698-83f4-9c80-815236fc9123",
+  "dbId": "d6caf25c-f698-82eb-99d1-01501fcbe7e1",
+  "pageId": "f477cbea-552c-4b6b-9515-b9bb1682d09b",
+  "pageTitle": "Hosted and proprietary model catalogs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0adaf25c-f698-8293-ab0f-010fd7720439",
+      "col_1": "OpenRouter",
+      "col_2": "https://openrouter.ai/models",
+      "col_3": "Browse a multi-provider catalog of hosted models with unified API access and model comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a37af25c-f698-82fc-88e5-01f2a16880bd",
+      "col_1": "xAI Models",
+      "col_2": "https://docs.x.ai/docs/models",
+      "col_3": "Official model documentation for xAI's Grok family and related API capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-83fe-a43e-01ce1694204d",
+      "col_1": "Perplexity API Models",
+      "col_2": "https://docs.perplexity.ai/",
+      "col_3": "Explore Perplexity's API documentation and model options for search-grounded AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "562af25c-f698-83ac-b2b4-012cdb85b8b7",
+      "col_1": "Mistral AI Models",
+      "col_2": "https://mistral.ai/models",
+      "col_3": "Browse Mistral's model portfolio, including hosted models for language and reasoning tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eadaf25c-f698-8322-be65-817970050d2d",
+      "col_1": "AI21 Labs Models",
+      "col_2": "https://www.ai21.com/",
+      "col_3": "Explore AI21's language models and enterprise generative AI offerings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-822e-8903-818384d14ab8",
+      "col_1": "Cohere Models",
+      "col_2": "https://cohere.com/models",
+      "col_3": "Explore Cohere's enterprise-focused language, embedding, and reranking models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee8af25c-f698-820a-a619-0141c4a18ef6",
+      "col_1": "NVIDIA NIM & AI Models",
+      "col_2": "https://build.nvidia.com/",
+      "col_3": "Discover NVIDIA-hosted model endpoints, optimized inference microservices, and models from multiple developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "576af25c-f698-8367-9aaf-017cc8765410",
+      "col_1": "IBM watsonx.ai Foundation Models",
+      "col_2": "https://www.ibm.com/products/watsonx-ai",
+      "col_3": "Explore foundation models and enterprise AI development capabilities within IBM's platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7faf25c-f698-82f0-85be-81327af1754f",
+      "col_1": "Amazon Bedrock Model Catalog",
+      "col_2": "https://aws.amazon.com/bedrock/model-choice/",
+      "col_3": "Compare and access managed foundation models from multiple AI providers through AWS. AWS+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caeaf25c-f698-8280-b587-0185e33d0b68",
+      "col_1": "Microsoft Foundry Models",
+      "col_2": "https://azure.microsoft.com/en-us/products/ai-foundry/models",
+      "col_3": "Explore hosted models from providers including OpenAI, Anthropic, Microsoft, Mistral, and others. Microsoft Azure",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-8290-a253-81651830ab6a",
+      "col_1": "Google Cloud Vertex AI Model Garden",
+      "col_2": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-garden/explore-models",
+      "col_3": "Discover Google and third-party models available through Vertex AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8baaf25c-f698-8238-9fc1-011fa8ff88e4",
+      "col_1": "Google Gemini Models",
+      "col_2": "https://ai.google.dev/gemini-api/docs/models",
+      "col_3": "Official Gemini API model catalog covering supported models and their capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb7af25c-f698-8376-8f09-812d189f4be5",
+      "col_1": "Anthropic Claude Models",
+      "col_2": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+      "col_3": "Explore Claude model families and their capabilities for reasoning, coding, and agentic workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7efaf25c-f698-82f8-80df-81746be0687e",
+      "col_1": "OpenAI Models",
+      "col_2": "https://platform.openai.com/docs/models",
+      "col_3": "Official catalog and documentation for OpenAI models, including capabilities and API support.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

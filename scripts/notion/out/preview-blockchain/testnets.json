@@ -1,0 +1,103 @@
+{
+  "slug": "testnets",
+  "notionId": "e19af25c-f698-839c-a644-8176445e73cd",
+  "dbId": "d5baf25c-f698-83de-8ada-81ebe4e55f51",
+  "pageId": "b15c9ef3-09f7-4c72-9a6f-0f83fa63cfbc",
+  "pageTitle": "Local Testnet & Forking Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "272af25c-f698-8213-8466-012c97d893c4",
+      "col_1": "Kurtosis Ethereum Package",
+      "col_2": "https://github.com/ethpandaops/ethereum-package",
+      "col_3": "Creates configurable, multi-client Ethereum test networks in containers. Best for intermediate developers testing interactions between execution and consensus clients rather than just application contracts.\n\nethereum.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dacaf25c-f698-8252-b99f-812de489c0b0",
+      "col_1": "Hardhat Network Forking",
+      "col_2": "https://hardhat.org/docs/guides/forking",
+      "col_3": "Forks an existing EVM network's state into a local simulated environment, allowing you to test against deployed contracts and protocol integrations without changing the real blockchain.\n\nHardhat 3\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "674af25c-f698-83cb-9d06-01fb695df4d9",
+      "col_1": "OP Supersim",
+      "col_2": "https://github.com/ethereum-optimism/supersim",
+      "col_3": "Provides a local multi-chain environment for developing and testing Optimism Superchain applications, including interactions across supported Layer 2 networks and forked chain states.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1caf25c-f698-831d-9c15-81330c9d278d",
+      "col_1": "Anvil Fork Mode",
+      "col_2": "https://getfoundry.sh/anvil/overview",
+      "col_3": "Runs a local fork of an EVM-compatible network using Foundry. Useful for experimenting with deployed contracts, testing transactions, and reproducing on-chain scenarios locally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b4af25c-f698-8221-8eb1-015b80a6159b",
+      "col_1": "Tenderly Virtual TestNets",
+      "col_2": "https://docs.tenderly.co/virtual-testnets",
+      "col_3": "Creates managed development networks based on existing blockchain state. Useful for testing contract interactions, simulating scenarios, and sharing reproducible environments with a team.\n\nTenderly\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

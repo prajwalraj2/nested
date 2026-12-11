@@ -1,0 +1,194 @@
+{
+  "slug": "subreddits",
+  "notionId": "41faf25c-f698-80b6-8311-d626c028e20a",
+  "dbId": "9adaf25c-f698-8393-955f-81bf6bc9510e",
+  "pageId": "691f3200-b783-430f-bc47-c799946fbca6",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Text",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Subreddit Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f11af25c-f698-8270-b676-8124e5ed15ea",
+      "col_1": "Supplychain",
+      "col_2": "https://www.reddit.com/r/supplychain/",
+      "col_3": "Supply chains are delivering a faster, more connected world. Join r/supplychain in discussing careers, innovations, operations, and plenty more!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e0af25c-f698-82c1-b735-817de58675e3",
+      "col_1": "Startups",
+      "col_2": "https://www.reddit.com/r/startups/",
+      "col_3": "The place to discuss startup problems and solutions. Startups are companies that are designed to grow and scale rapidly.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "700af25c-f698-82a5-8d63-81925e0d65cb",
+      "col_1": "Custom Brokers",
+      "col_2": "https://www.reddit.com/r/CustomsBroker/",
+      "col_3": "A community for customs brokers and international trade professionals to discuss customs clearance, tariff classification, import-export regulations, trade compliance, duties, documentation and border procedures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff8af25c-f698-83f6-bae7-01be57fd117b",
+      "col_1": "Exportersindia",
+      "col_2": "https://www.reddit.com/r/exportersindia/",
+      "col_3": "A community for Indian exporters to discuss international trade, share export-related knowledge, exchange experiences and resolve queries related to export procedures, documentation, regulations and markets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "762af25c-f698-82c4-9455-018c1ff23467",
+      "col_1": "SupplyChainLogistics",
+      "col_2": "https://www.reddit.com/r/SupplyChainLogistics/",
+      "col_3": "A forum for discussing supply chain management and logistics, including procurement, warehousing, inventory management, transportation, distribution, fulfillment and operational efficiency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e90af25c-f698-82b9-a63b-81e9a298eb99",
+      "col_1": "India",
+      "col_2": "https://www.reddit.com/r/india/",
+      "col_3": "India: United We Stand. The Official Subreddit for India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "027af25c-f698-8220-ad14-0158bb5dbbb0",
+      "col_1": "Freightforwarding",
+      "col_2": "https://www.reddit.com/r/freightforwarding/",
+      "col_3": "A community for freight forwarding professionals and businesses to discuss international cargo transportation, freight rates, customs clearance, shipping documentation, logistics operations and industry challenges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "070af25c-f698-824c-b71f-816134585896",
+      "col_1": "GeopoliticsIndia",
+      "col_2": "https://www.reddit.com/r/GeopoliticsIndia/",
+      "col_3": "A space for in-depth discussions and analyses of geopolitical events that affect India and its relationship with other countries in the world.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8dfaf25c-f698-83de-8ef1-812999603001",
+      "col_1": "Indian_Business",
+      "col_2": "https://www.reddit.com/r/Indian_Business/",
+      "col_3": "For anything related to Indian Businesses. Example: For processes in starting the businesses or doing the businesses.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "361af25c-f698-82bc-97b0-81d3fa38ba99",
+      "col_1": "Shipping",
+      "col_2": "https://www.reddit.com/r/shipping/",
+      "col_3": "A community for discussing the shipping industry, maritime transport, cargo movement, vessel operations, ports, freight services and developments in global shipping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91daf25c-f698-836f-9875-81c2e6d35467",
+      "col_1": "Export",
+      "col_2": "https://www.reddit.com/r/Export/",
+      "col_3": "A community focused on export business, international market development, finding overseas buyers, export documentation, trade regulations and strategies for selling products in global markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0adaf25c-f698-8247-b3ec-01a63a6cb1ca",
+      "col_1": "Indianstartups",
+      "col_2": "https://www.reddit.com/r/indianstartups/",
+      "col_3": "A discussion forum for entrepreneurs to network, help each other and discuss everything about startups in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d08af25c-f698-83a3-8705-01deb9f2ded6",
+      "col_1": "logistics",
+      "col_2": "https://www.reddit.com/r/logistics/",
+      "col_3": "This is a place to discuss all things related to logistics. Logistics is a broad category that may pertain to transportation, compliance, warehousing, purchasing and planning and much more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8faaf25c-f698-82dd-bb21-819a3d4973f2",
+      "col_1": "ImportExport",
+      "col_2": "https://www.reddit.com/r/importexport/",
+      "col_3": "A forum for discussions about importing and exporting goods, international sourcing, trade documentation, customs clearance, shipping, compliance and cross-border business operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e25af25c-f698-8320-accc-818b8063e1fd",
+      "col_1": "IndiaBusiness",
+      "col_2": "https://www.reddit.com/r/IndiaBusiness/",
+      "col_3": "Discuss everything about Business and Entrepreneurship in India, from Manufacturing, Outsourcing, Wholesaling, Retailing to Online Selling, Freelancing, Services and Startups.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eecaf25c-f698-82a8-80a2-81faeb4261b5",
+      "col_1": "smallbusiness",
+      "col_2": "https://www.reddit.com/r/smallbusiness/",
+      "col_3": "A community for small business owners, entrepreneurs and aspiring business operators to discuss business management, marketing, finance, sales, operations, growth strategies and everyday business challenges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b77af25c-f698-825a-a7a6-81d75e5697a9",
+      "col_1": "StartUpIndia",
+      "col_2": "https://www.reddit.com/r/StartUpIndia/",
+      "col_3": "Startup Community For Indians",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "606af25c-f698-830e-a097-01b529942907",
+      "col_1": "Internationaltrade",
+      "col_2": "https://www.reddit.com/r/Internationaltrade/",
+      "col_3": "A community for discussing global trade, international commerce, import-export regulations, trade agreements, tariffs, customs procedures and cross-border business opportunities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

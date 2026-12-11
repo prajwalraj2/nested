@@ -1,0 +1,208 @@
+{
+  "slug": "backendframeworks",
+  "notionId": "c7eaf25c-f698-8317-af57-01ed7b165d8e",
+  "dbId": "7c5af25c-f698-836c-b164-814e61fd4c4c",
+  "pageId": "6bc7b30d-6943-4e4f-8ea0-69494ecfc10d",
+  "pageTitle": "Backend Frameworks & App Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ee5af25c-f698-835f-bee1-011e9a684273",
+      "col_1": "Apache Tomcat",
+      "col_2": "https://tomcat.apache.org/",
+      "col_3": "Java servlet container for hosting Java web applications and compatible server-side components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81baf25c-f698-824f-8d81-01851b05e29c",
+      "col_1": "Vapor",
+      "col_2": "https://vapor.codes/",
+      "col_3": "Server-side Swift framework for creating web services and APIs using Swift.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "593af25c-f698-8360-a3f6-815c14d92957",
+      "col_1": "Actix Web",
+      "col_2": "https://actix.rs/",
+      "col_3": "High-performance Rust web framework for building asynchronous APIs and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2caaf25c-f698-8283-bd40-012e51479eeb",
+      "col_1": "AdonisJS",
+      "col_2": "https://adonisjs.com/",
+      "col_3": "TypeScript-first Node.js framework with an integrated structure for routing, database access, validation, and authentication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c6af25c-f698-836e-848a-0157f7c609f7",
+      "col_1": "Hono",
+      "col_2": "https://hono.dev/",
+      "col_3": "Small web framework for building APIs across JavaScript runtimes, including Node.js, Cloudflare Workers, and Bun.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "750af25c-f698-822b-bc23-81f29a9d57cd",
+      "col_1": "ASP.NET Core",
+      "col_2": "https://dotnet.microsoft.com/en-us/apps/aspnet",
+      "col_3": "Microsoft's framework for building APIs and backend services with C# and .NET.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "493af25c-f698-8329-8c57-01e3b44f8e13",
+      "col_1": "Rust Axum",
+      "col_2": "https://github.com/tokio-rs/axum",
+      "col_3": "Rust web framework for building modular HTTP services using the Tokio asynchronous ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c61af25c-f698-820e-b81d-81472e7d5c50",
+      "col_1": "Ktor",
+      "col_2": "https://ktor.io/",
+      "col_3": "Kotlin framework for building asynchronous servers and HTTP APIs, with Kotlin Multiplatform ecosystem integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-827d-891b-012cd29929c5",
+      "col_1": "Gin",
+      "col_2": "https://gin-gonic.com/",
+      "col_3": "Lightweight Go web framework for building HTTP APIs and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-83ca-890c-019a7da0bf36",
+      "col_1": "Spring Boot",
+      "col_2": "https://spring.io/projects/spring-boot",
+      "col_3": "Java framework for building production-ready APIs and backend services with the Spring ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc5af25c-f698-82f4-aa86-8114685ca654",
+      "col_1": "Flask",
+      "col_2": "https://flask.palletsprojects.com/",
+      "col_3": "Lightweight Python web framework suitable for custom APIs, microservices, and small application backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a44af25c-f698-835a-8ae4-01d0591f52d4",
+      "col_1": "Go",
+      "col_2": "https://go.dev/",
+      "col_3": "Programming language with a standard HTTP library and concurrency support for building efficient backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdbaf25c-f698-8217-96d1-8133a34764ab",
+      "col_1": "FastAPI",
+      "col_2": "https://fastapi.tiangolo.com/",
+      "col_3": "Python framework for building APIs with type hints, request validation, asynchronous support, and automatic OpenAPI documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b07af25c-f698-83d5-bffa-01c2c292c170",
+      "col_1": "Django",
+      "col_2": "https://www.djangoproject.com/",
+      "col_3": "Python web framework with an ORM, authentication, administration tools, and features for building application backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "647af25c-f698-8303-bf49-0105deb38a54",
+      "col_1": "Ruby on Rails",
+      "col_2": "https://rubyonrails.org/",
+      "col_3": "Full-stack Ruby framework with conventions and built-in features for developing database-backed applications and APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "623af25c-f698-82dc-911b-01b6c4e10da8",
+      "col_1": "Fastify",
+      "col_2": "https://fastify.dev/",
+      "col_3": "High-performance Node.js web framework for building APIs with schema-based validation and serialization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "101af25c-f698-8258-b619-015a206f7db6",
+      "col_1": "NestJS",
+      "col_2": "https://nestjs.com/",
+      "col_3": "Structured Node.js framework with dependency injection and modular architecture for maintainable APIs and backend applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e60af25c-f698-8344-a0b9-01fe4084f499",
+      "col_1": "Laravel",
+      "col_2": "https://laravel.com/",
+      "col_3": "PHP framework with routing, database access, authentication integrations, queues, and tools for application APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e0af25c-f698-83c4-be2b-81c0efe429b0",
+      "col_1": "Express.js",
+      "col_2": "https://expressjs.com/",
+      "col_3": "Minimal Node.js web framework for building REST APIs, middleware, and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69eaf25c-f698-82c7-8fd6-81e1c0a0a6a7",
+      "col_1": "Node.js",
+      "col_2": "https://nodejs.org/",
+      "col_3": "JavaScript runtime for building scalable backend services and APIs using JavaScript or TypeScript.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

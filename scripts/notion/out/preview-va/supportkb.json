@@ -1,0 +1,208 @@
+{
+  "slug": "supportkb",
+  "notionId": "13faf25c-f698-8270-b9e4-81a8e0f054af",
+  "dbId": "756af25c-f698-833b-ada7-81ec76ac70c6",
+  "pageId": "8817eae8-f6ee-411c-a0e7-e1d8c5261d29",
+  "pageTitle": "Customer service knowledge bases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "197af25c-f698-83ec-aa90-0188059ec6fd",
+      "col_1": "BookStack",
+      "col_2": "https://www.bookstackapp.com/",
+      "col_3": "Open-source platform for organizing internal documentation into books, chapters, and pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caeaf25c-f698-8319-b7a1-012d583d76e3",
+      "col_1": "ReadMe",
+      "col_2": "https://readme.com/",
+      "col_3": "Documentation platform especially useful for API and developer support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "081af25c-f698-8378-9806-810ba924876d",
+      "col_1": "GitHub Wiki",
+      "col_2": "https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis",
+      "col_3": "Documentation space for projects and technical teams using GitHub.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85daf25c-f698-824c-81ba-8181b12385ed",
+      "col_1": "Document360 Knowledge Base",
+      "col_2": "https://document360.com/knowledge-base/",
+      "col_3": "Dedicated help documentation for customers and internal support teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2eaf25c-f698-823e-a8bc-018944d85814",
+      "col_1": "Stonly",
+      "col_2": "https://www.stonly.com/",
+      "col_3": "Interactive knowledge base and step-by-step guidance for customer support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fdaf25c-f698-8361-902a-8193229aee98",
+      "col_1": "Slite",
+      "col_2": "https://slite.com/",
+      "col_3": "Team documentation and searchable internal knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c38af25c-f698-8258-8de0-01724064a2cc",
+      "col_1": "Tettra",
+      "col_2": "https://tettra.com/",
+      "col_3": "Team knowledge base with question-and-answer workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbfaf25c-f698-8256-a7c2-81bf67d9c88e",
+      "col_1": "Slab",
+      "col_2": "https://slab.com/",
+      "col_3": "Internal knowledge base for team documentation and shared answers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "344af25c-f698-8253-9130-812fb5dcec77",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Documentation platform for product, technical, and customer-facing knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f82af25c-f698-8281-a2ef-0129efcadc02",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Flexible workspace for internal support guides, FAQs, and client-specific knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1aaf25c-f698-826f-96c0-814999b0f0ce",
+      "col_1": "Confluence",
+      "col_2": "https://www.atlassian.com/software/confluence",
+      "col_3": "Team wiki for policies, procedures, troubleshooting, and internal documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddcaf25c-f698-83a1-a7b2-81acfff5c3f1",
+      "col_1": "Guru",
+      "col_2": "https://www.getguru.com/",
+      "col_3": "Internal knowledge management and verified information for teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "657af25c-f698-82fc-941d-01fb18d366ea",
+      "col_1": "HelpDocs",
+      "col_2": "https://www.helpdocs.io/",
+      "col_3": "Creates customer-facing help centers and searchable support documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c67af25c-f698-82ee-a6a6-01f9d2e92c59",
+      "col_1": "Helpjuice",
+      "col_2": "https://www.helpjuice.com/",
+      "col_3": "Searchable knowledge base with article organization and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba7af25c-f698-83ee-ba8e-81afc96570ac",
+      "col_1": "Document360",
+      "col_2": "https://document360.com/",
+      "col_3": "Dedicated knowledge base platform for product documentation and support content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-823d-ba60-0104124957de",
+      "col_1": "Zoho Desk Knowledge Base",
+      "col_2": "https://www.zoho.com/desk/",
+      "col_3": "Knowledge base for support articles, customer self-service, and agent reference material.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a64af25c-f698-82a0-a844-81456c042ae7",
+      "col_1": "Intercom Knowledge",
+      "col_2": "https://www.intercom.com/help/en/articles/9357912-knowledge-explained",
+      "col_3": "Organizes support knowledge for help centers and supported AI-assisted service workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-8363-8de0-011bdd2ef3ce",
+      "col_1": "Help Scout Docs",
+      "col_2": "https://www.helpscout.com/knowledge-base/",
+      "col_3": "Creates searchable help articles connected to Help Scout support workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5afaf25c-f698-82a9-aacb-81099512ba51",
+      "col_1": "Freshdesk Knowledge Base",
+      "col_2": "https://www.freshworks.com/freshdesk/",
+      "col_3": "Publishes help articles, troubleshooting guides, and self-service content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64caf25c-f698-8263-9a2d-81a7b7987c14",
+      "col_1": "Zendesk Knowledge",
+      "col_2": "https://www.zendesk.com/in/help-center/knowledge-base-software/",
+      "col_3": "Customer-facing and internal knowledge base capabilities integrated with Zendesk.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

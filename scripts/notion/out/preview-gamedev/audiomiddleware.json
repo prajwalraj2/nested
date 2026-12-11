@@ -1,0 +1,110 @@
+{
+  "slug": "audiomiddleware",
+  "notionId": "45faf25c-f698-82bc-8fd3-81be0e49e02c",
+  "dbId": "43faf25c-f698-833c-bc81-01f2a449cec6",
+  "pageId": "ebde2a36-7ccf-46b8-bc31-744ad155f20c",
+  "pageTitle": "Audio Middleware (Wwise, FMOD)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fa6af25c-f698-83ae-ad32-8161679969e1",
+      "col_1": "FMOD Unreal Integration",
+      "col_2": "https://www.fmod.com/docs/2.03/unreal/user-guide.html",
+      "col_3": "FMOD implementation in Unreal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2caf25c-f698-8292-8baf-01b6cf474038",
+      "col_1": "FMOD Studio",
+      "col_2": "https://fmod.com/studio",
+      "col_3": "Adaptive audio and real-time mixing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adaaf25c-f698-8269-9fda-81f827dc2341",
+      "col_1": "FMOD Unity Integration",
+      "col_2": "https://www.fmod.com/unity",
+      "col_3": "FMOD implementation in Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22aaf25c-f698-830f-96f0-015a16a5ab70",
+      "col_1": "Wwise Sample Projects",
+      "col_2": "https://github.com/audiokinetic/Gyms",
+      "col_3": "Learning through working examples",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b15af25c-f698-8276-806b-81f52655c281",
+      "col_1": "Wwise",
+      "col_2": "https://www.audiokinetic.com/en/",
+      "col_3": "Full interactive audio authoring and runtime",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "366af25c-f698-8311-8114-012a9decd8bd",
+      "col_1": "Elias 4",
+      "col_2": "https://elias.audio/elias4/",
+      "col_3": "Adaptive music and visual audio scripting",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

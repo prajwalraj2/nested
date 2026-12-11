@@ -1,0 +1,140 @@
+{
+  "slug": "videocalls",
+  "notionId": "d89af25c-f698-8303-a0f5-0194a7c2cfc8",
+  "dbId": "6b9af25c-f698-82cf-b47d-01df2ee2eed5",
+  "pageId": "5743124c-78d1-442d-85aa-674f9e9fdb6f",
+  "pageTitle": "Video Communication & Screen Sharing",
+  "notionTitle": "Video Communication & Screen Sharing [Final-1.0]",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing Models",
+      "notionName": "Pricing Models",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 111 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ca6af25c-f698-82d1-ac5a-0180bf0d39b8",
+      "col_1": "Dialpad",
+      "col_2": "https://www.dialpad.com/pricing/",
+      "col_3": "Only Paid Plans ",
+      "col_4": "Business communication platform combining video meetings, screen sharing, team messaging, and cloud calling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66daf25c-f698-8205-887e-81b361694ea3",
+      "col_1": "Jitsi Meet",
+      "col_2": "https://jitsi.org/",
+      "col_3": "Free Plan Available",
+      "col_4": "Open-source video conferencing solution for browser-based meetings, screen sharing, and online collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d9af25c-f698-8336-aa8c-016100621cd4",
+      "col_1": "Zoom",
+      "col_2": "https://www.zoom.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Video communication platform for meetings, screen sharing, webinars, virtual events, and team collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e47af25c-f698-82a4-82e0-019f8a268d91",
+      "col_1": "Microsoft Teams",
+      "col_2": "https://www.microsoft.com/microsoft-teams/",
+      "col_3": "Available For Free",
+      "col_4": "Collaboration and communication platform combining video meetings, screen sharing, chat, file sharing, and teamwork.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "951af25c-f698-8338-bc4c-01d6b0e29922",
+      "col_1": "Webex",
+      "col_2": "https://www.webex.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Video conferencing and collaboration platform for meetings, screen sharing, presentations, webinars, and team communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d18af25c-f698-8239-94ac-81710a5c1776",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com",
+      "col_3": "Available For Free",
+      "col_4": "Video conferencing platform for online meetings, screen sharing, presentations, and team communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed3af25c-f698-8361-872a-81c8ddd8e411",
+      "col_1": "Zoho Meeting",
+      "col_2": "https://www.zoho.com/meeting/",
+      "col_3": "Free Plan Available",
+      "col_4": "Online meeting and webinar platform for video calls, screen sharing, presentations, and remote collaboration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

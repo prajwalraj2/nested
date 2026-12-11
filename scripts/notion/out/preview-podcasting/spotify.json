@@ -1,0 +1,110 @@
+{
+  "slug": "spotify",
+  "notionId": "685af25c-f698-83f1-a4f4-81c93f5a6f61",
+  "dbId": "860af25c-f698-83e5-a455-01786a9f6ec5",
+  "pageId": "785ed6bb-3a38-4b92-9038-2c65ad3384d4",
+  "pageTitle": "Spotify podcast distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "82caf25c-f698-8216-b345-816aa0956620",
+      "col_1": "Spotify Podcast Distribution Support",
+      "col_2": "https://support.spotify.com/creators/article/distributing-your-show-to-other-platforms/",
+      "col_3": "Guidance on distributing a show beyond Spotify using its RSS feed and other platform submission processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a43af25c-f698-838a-bc50-811da254072d",
+      "col_1": "Spotify for Creators",
+      "col_2": "https://creators.spotify.com/",
+      "col_3": "Official creator dashboard for publishing and managing eligible podcasts on Spotify.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d4af25c-f698-83e6-9813-016e542d6764",
+      "col_1": "Spotify",
+      "col_2": "https://open.spotify.com/",
+      "col_3": "Public listening platform for podcast discovery and playback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28eaf25c-f698-8384-9264-8153fefd97da",
+      "col_1": "Spotify for Creators Support",
+      "col_2": "https://support.spotify.com/creators/",
+      "col_3": "Official help center for podcast distribution, feed settings, and account issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "579af25c-f698-83de-be68-813b4b49a722",
+      "col_1": "Spotify Podcast RSS Feed Guide",
+      "col_2": "https://support.spotify.com/us/creators/article/finding-and-enabling-your-rss-feed/",
+      "col_3": "Explains where to find and enable an RSS feed for a show hosted with Spotify for Creators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b36af25c-f698-8342-8afe-018a93e23abc",
+      "col_1": "Spotify Podcast Analytics",
+      "col_2": "https://creators.spotify.com/",
+      "col_3": "Review eligible show and episode analytics from the creator dashboard.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "screenshots",
+  "notionId": "39caf25c-f698-8382-89ad-812524977308",
+  "dbId": "aa0af25c-f698-82a0-b0cc-811efbb94323",
+  "pageId": "49e28e6e-6b86-4882-a9c0-93d7718fe17c",
+  "pageTitle": "App Store Screenshot & Preview Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d8caf25c-f698-82b7-9ecc-01a80f2c9f7e",
+      "col_1": "Screenshots Pro",
+      "col_2": "https://screenshots.pro/",
+      "col_3": "Creates and localizes app store screenshots using templates and device mockups. Check current support for Apple's required dimensions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a5af25c-f698-829f-9552-81c77fceae35",
+      "col_1": "AppLaunchpad",
+      "col_2": "https://theapplaunchpad.com/",
+      "col_3": "Screenshot design tool for generating app store visuals with templates and device frames. Verify current product availability and supported export formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d7af25c-f698-82b6-99c6-013e43601ad5",
+      "col_1": "Canva",
+      "col_2": "https://www.canva.com/",
+      "col_3": "Offers templates and graphic design tools for assembling screenshot layouts, promotional graphics, and localized store creatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dbaf25c-f698-8399-8288-01a98db768bf",
+      "col_1": "Figma",
+      "col_2": "https://www.figma.com/",
+      "col_3": "Provides flexible design tools for building custom App Store screenshot layouts, feature callouts, and reusable localization templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d3af25c-f698-82f6-a408-81bd467e46e6",
+      "col_1": "Fastlane Frameit",
+      "col_2": "https://docs.fastlane.tools/actions/frameit/",
+      "col_3": "Adds device frames and captions to app screenshots through an automated workflow, useful for repeatable release asset generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9faf25c-f698-82e0-bda9-0108cf77aea7",
+      "col_1": "Rotato",
+      "col_2": "https://rotato.app/",
+      "col_3": "Creates polished 3D device mockups and animated app presentations for marketing and promotional assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "689af25c-f698-8399-a5fc-0119f82c7c82",
+      "col_1": "AppScreens",
+      "col_2": "https://appscreens.com/",
+      "col_3": "Creates App Store screenshot sets with device frames, customizable layouts, backgrounds, and localized designs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb6af25c-f698-82a4-8e4b-811fca97efb7",
+      "col_1": "Previewed",
+      "col_2": "https://previewed.app/",
+      "col_3": "Generates app promotional visuals and device mockups for App Store listings, presentations, and marketing materials.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

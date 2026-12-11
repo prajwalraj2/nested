@@ -1,0 +1,112 @@
+{
+  "slug": "kotlintooling",
+  "notionId": "636af25c-f698-8290-8344-01616a694966",
+  "dbId": "1f2af25c-f698-835c-9e22-81b77cdb7e0c",
+  "pageId": "187918d1-39ba-4174-9b71-ea6be9a03923",
+  "pageTitle": "Kotlin & Java Development Tooling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3a7af25c-f698-83b1-ae90-81d217d17609",
+      "col_1": "Kotlin Command-Line Compiler",
+      "col_2": "https://kotlinlang.org/docs/command-line.html",
+      "col_3": "Official Kotlin compiler for compiling Kotlin source code from the terminal. Useful for language experiments, scripting, and standalone compilation workflows alongside Android's Gradle-based build system. Kotlin Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-8298-91c4-81a2922f2e60",
+      "col_1": "JSpecify",
+      "col_2": "https://jspecify.dev/",
+      "col_3": "Standardized Java nullness annotations that help developers and compatible analysis tools express nullable and non-null types, improving API clarity and reducing null-related bugs. JSpecify+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab2af25c-f698-8285-95bc-815f99b5f8b3",
+      "col_1": "Detekt",
+      "col_2": "https://detekt.dev/",
+      "col_3": "Static analysis tool for Kotlin that identifies code smells, complexity issues, style violations, and potential maintainability problems. Supports custom rules and Gradle integration. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "472af25c-f698-835e-ab62-81192f058bd2",
+      "col_1": "Kotlin Language Server",
+      "col_2": "https://github.com/fwcd/kotlin-language-server",
+      "col_3": "Open-source language server providing code completion, diagnostics, navigation, and other IDE-like features for Kotlin in compatible editors. Check its current compatibility and maintenance status before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a2af25c-f698-8318-adf1-01c6a6b15c3e",
+      "col_1": "Kotlin Compiler Reference",
+      "col_2": "https://kotlinlang.org/docs/compiler-reference.html",
+      "col_3": "Official reference for Kotlin compiler options, language and API versions, warnings, and compilation settings. Useful for configuring and troubleshooting Kotlin compilation. Kotlin Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e49af25c-f698-8293-99a1-01119fd6be7d",
+      "col_1": "Eclipse Temurin JDK",
+      "col_2": "https://adoptium.net/temurin/",
+      "col_3": "OpenJDK distribution for running Java-based development tools and builds. Android developers can use a compatible JDK with Gradle and Android Gradle Plugin; check the required Java version for the project. projects.eclipse.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "458af25c-f698-83bc-b278-012f76e0f91a",
+      "col_1": "ktlint",
+      "col_2": "https://github.com/ktlint/ktlint",
+      "col_3": "Kotlin linter and formatter that enforces coding conventions, supports .editorconfig, and can automatically fix many formatting issues. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

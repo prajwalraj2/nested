@@ -1,0 +1,334 @@
+{
+  "slug": "ytubeplaylist",
+  "notionId": "316af25c-f698-83b2-b846-01e9458bd346",
+  "dbId": "c24af25c-f698-82fd-a1f2-8127a2c8ab03",
+  "pageId": "c74b2beb-1571-4651-8010-121de0ed9bbb",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 47 chars",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ac2af25c-f698-82ba-8da5-81a68fca6629",
+      "col_1": "Next.js Tutorial 2026 (UPDATED) - Full Course - Start Your Next.js Journey Here",
+      "col_2": "https://www.youtube.com/watch?v=jZInNd6djz4",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Updated full Next.js course for 2026, covering core features and building an app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d78af25c-f698-8316-8d80-81e009286b0e",
+      "col_1": "Next.js Tutorial for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLC3y8-rFHvwgC9mj0qv972IO5DmD-H0ZH&si=hzHc-Zag7ZfkwGu7",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full Next.js course from beginner to advance level",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "476af25c-f698-8325-b24d-81c95277a9a3",
+      "col_1": "Django One Shot Course - Build a Job Portal & Get Hired as a Python Developer | Sagar Chouksey",
+      "col_2": "https://www.youtube.com/watch?v=ICAwIO38KpM",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Hindi one-shot Django course that builds a job portal project, aimed at aspiring Python developers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d3daf25c-f698-8222-9c92-81f969508db5",
+      "col_1": "HTML & CSS",
+      "col_2": "https://youtube.com/playlist?list=PLillGF-RfqbZTASqIqdvm1R5mLrQq79CU&si=Dtc0CrKYm-4u60Tf",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "HTML & CSS Course for absolute beginners",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3deaf25c-f698-83d8-b28d-8195078370ea",
+      "col_1": "Node.js Videos",
+      "col_2": "https://youtube.com/playlist?list=PLillGF-RfqbZ2ybcoD2OaabW2P7Ws8CWu&si=XO7r0FIEDReGPVpH",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist of videos on various Node.js concepts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c46af25c-f698-83af-92c5-019bcef9bd91",
+      "col_1": "System Design Course – APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
+      "col_2": "https://www.youtube.com/watch?v=C842vFY5kRo",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "System design course covering APIs, databases, caching, CDNs, load balancing, and production infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "450af25c-f698-83c2-936d-01d90a7ed40a",
+      "col_1": "Next.js 14 Crash Course, Projects, and Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PL6QREj8te1P7gixBDSU8JLvQndTEEX3c3&si=rNwH4fOmYC3TjU9u",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Series of real-world projects that you can learn Next.js with.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-82b1-9ad9-0184765450d8",
+      "col_1": "Go Programming - Full Course",
+      "col_2": "https://www.youtube.com/watch?v=V-lI7AmusGs",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course on the Go language, from syntax to building programs, useful for backend development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac6af25c-f698-8213-8108-81ec817c1036",
+      "col_1": "MongoDB Complete Course Tutorial in Hindi🔥Free Notes + Projects",
+      "col_2": "https://youtu.be/rU9ZODw5yvU?si=m3QnCu7lT7PeRKdO",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Complete MongoDB Course Tutorial | learn Basic to Advanced MongoDB including Aggregation Framework and Projects with MongoDB Drivers",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "db3af25c-f698-83e6-a884-0101841b92f2",
+      "col_1": "Frontend Web Development Bootcamp Course (JavaScript, HTML, CSS)",
+      "col_2": "https://www.youtube.com/watch?v=snnhT3OofYE",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Bootcamp-style course on frontend development with HTML, CSS, and JavaScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a67af25c-f698-8208-a015-8182698a97a5",
+      "col_1": "MongoDB Crash Course 2026",
+      "col_2": "https://www.youtube.com/watch?v=M1dKYQ7GsTg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Short course on MongoDB basics for 2026, covering databases, collections, and queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bcaf25c-f698-83a1-b310-0191ec1b78f3",
+      "col_1": "Intro to Backend Web Development – Node.js & Express Tutorial for Beginners",
+      "col_2": "https://youtu.be/KOutPbKc9UM?si=Ct2IInQyA2gdl-yg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner introduction to backend development, building servers and APIs with Node.js and Express.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cdaf25c-f698-8354-86bf-814cd6ab8b61",
+      "col_1": "Complete React Course",
+      "col_2": "https://youtu.be/-mJFZp84TIY?si=qx5tGqIeGSPkEXFE",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Complete react course by CodeWithHarry",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3e6af25c-f698-82db-927c-81c300174931",
+      "col_1": "React JS Full Course - Learn Everything | Web Development",
+      "col_2": "https://www.youtube.com/watch?v=f0zxJz5oR6U",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full React course covering the core concepts of building web interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "769af25c-f698-8364-b8bd-01e047bf0f62",
+      "col_1": "The Complete Web Development Roadmap",
+      "col_2": "https://www.youtube.com/watch?v=GxmfcnU3feo",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Roadmap video laying out what to learn, and in what order, to become a web developer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f3af25c-f698-8211-858e-01af5e1efd7d",
+      "col_1": "Express JS Tutorial in Hindi",
+      "col_2": "https://youtu.be/7H_QH9nipNs?si=wyxlHm2hLv_Z0In9",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "NodeJs ExpressJs crash course in Hindi",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "290af25c-f698-8236-a4d1-81914165e8f7",
+      "col_1": "Software Testing Course – Playwright, E2E, and AI Agents",
+      "col_2": "https://www.youtube.com/watch?v=jydYq7oAtD8",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Course on software testing with Playwright and end-to-end tests, including AI agents in testing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4dbaf25c-f698-82ba-806a-01535dfb29a6",
+      "col_1": "Full Stack Web Development Full Course (2025) | Web Development Full Course FREE | Intellipaat",
+      "col_2": "https://youtu.be/F4zr1aMevB4?si=m-6nAC72zE725aE5",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Free full course from Intellipaat covering frontend and backend web development with the main tools and a project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b2af25c-f698-8347-a1ad-81ac38e59f15",
+      "col_1": "Complete JavaScript Tutorial",
+      "col_2": "https://youtu.be/KGkiIBTq0y0?si=Adjaf5fBQDQpWvro",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Basic to Advanced JavaScript, Modern JavaScript, and OOPS in JavaScript",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b52af25c-f698-82a6-a21e-81f3ce05414a",
+      "col_1": "Learn React With This One Project",
+      "col_2": "https://www.youtube.com/watch?v=9aTRnV6g0eQ",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Project-based React tutorial that teaches core concepts by building a single app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df7af25c-f698-83a3-9cbd-01ad55d4d413",
+      "col_1": "Become a Fullstack Developer from Scratch – Full Beginner's Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=LzMnsfqjzkA",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner full-stack course that takes learners from the basics to building complete web apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b7af25c-f698-837b-9679-81ce41c2d115",
+      "col_1": "CSS Tutorial for Beginners",
+      "col_2": "https://youtu.be/ESnrn1kAD4E?si=-i6HdzxlAR21Kpmt",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Complete CSS with Project, Notes & Code",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1f6af25c-f698-8382-9543-8178c6bb6a8d",
+      "col_1": "Next.js 16 Full Course | Build and Deploy a Production-Ready Full Stack App",
+      "col_2": "https://youtu.be/I1V9YWqRIeI?si=UzQNEGINGMD-fF7i",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course on building and deploying a production-ready full-stack app with Next.js 16.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "714af25c-f698-8213-bae3-01fe167a0c49",
+      "col_1": "Complete HTML Tutorial in 1 Video",
+      "col_2": "https://youtu.be/k7ELO356Npo?si=XF1sd0fe6Y1LPJP9",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Full HTML 5 Course with basics to advance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "132af25c-f698-82c9-a6d4-81ed7b98b30c",
+      "col_1": "ReactJS Tutorial for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLC3y8-rFHvwgg3vaYJgHGnModB54rxOk3&si=hsT9atHxckMh58-E",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "React JS | Redux | Hooks | TypeScript",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5daaf25c-f698-82e3-aabf-0144eaa66d2f",
+      "col_1": "Complete JS Domination",
+      "col_2": "https://youtube.com/playlist?list=PLbtI3_MArDOnNvk8CCCSR01CQ8B8iNh-A&si=LP0gtB54GWHrYYDa",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Hindi JavaScript playlist that covers the language from the basics onward.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 11
+}

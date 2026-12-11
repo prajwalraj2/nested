@@ -1,0 +1,124 @@
+{
+  "slug": "appstoreconnect",
+  "notionId": "e75af25c-f698-8246-bfec-8111842930f1",
+  "dbId": "f35af25c-f698-8331-b879-01829a7cbb6b",
+  "pageId": "fcdc8b6c-e95a-49e0-b418-b48eb0f4dfbf",
+  "pageTitle": "App Store Connect & Publishing Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f0caf25c-f698-8311-88d2-0135b46c21e8",
+      "col_1": "Xcode",
+      "col_2": "https://developer.apple.com/xcode/",
+      "col_3": "Apple's development environment for archiving, validating, signing, and uploading iOS app builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b3af25c-f698-82a5-b3db-01a0f422950d",
+      "col_1": "Fastlane",
+      "col_2": "https://fastlane.tools/",
+      "col_3": "Automates release tasks such as uploading builds, managing store metadata, collecting screenshots, and coordinating TestFlight workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d27af25c-f698-8388-8344-017f9af53258",
+      "col_1": "App Store Connect API",
+      "col_2": "https://developer.apple.com/documentation/appstoreconnectapi",
+      "col_3": "Enables programmatic management of supported app resources, builds, metadata, TestFlight workflows, and reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d68af25c-f698-8248-b4fe-018541c0eae2",
+      "col_1": "Transporter",
+      "col_2": "https://apps.apple.com/us/app/transporter/id1450874784",
+      "col_3": "Apple's macOS application for validating and delivering app builds and other supported content to App Store Connect.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-822d-b57a-0100be383321",
+      "col_1": "Fastlane Pilot",
+      "col_2": "https://docs.fastlane.tools/actions/pilot/",
+      "col_3": "Automates TestFlight build uploads and supported beta-testing management tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a56af25c-f698-82f1-b04e-01a0d6dbc1cc",
+      "col_1": "Fastlane Deliver",
+      "col_2": "https://docs.fastlane.tools/actions/deliver/",
+      "col_3": "Automates supported App Store Connect metadata and screenshot management, binary uploads, and submission-related tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2eaf25c-f698-820c-abff-01d186408f82",
+      "col_1": "App Store Connect",
+      "col_2": "https://appstoreconnect.apple.com/",
+      "col_3": "Apple's central portal for submitting apps, managing versions and metadata, handling TestFlight, and monitoring app performance and sales.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b7af25c-f698-82a8-bb4d-017d75b92212",
+      "col_1": "Xcode Cloud",
+      "col_2": "https://developer.apple.com/xcode-cloud/",
+      "col_3": "Apple's integrated CI/CD service for automating builds and tests and supporting app distribution workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

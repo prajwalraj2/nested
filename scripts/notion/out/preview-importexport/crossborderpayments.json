@@ -1,0 +1,117 @@
+{
+  "slug": "crossborderpayments",
+  "notionId": "1c5af25c-f698-82ab-9594-81ebeae99c59",
+  "dbId": "a93af25c-f698-83f8-9a96-01bac211ee76",
+  "pageId": "e9b143b1-acbd-4563-bb32-68e2586fb5a9",
+  "pageTitle": "Cross-Border Payment Platforms | International Business Payment Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Text",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "15faf25c-f698-8325-8f87-81033c82d053",
+      "col_1": "Instarem",
+      "col_2": "https://www.instarem.com/en-in/",
+      "col_3": "Provides international money transfer and cross-border payment services, helping individuals and businesses send money globally with competitive exchange rates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a84af25c-f698-83d9-8df0-810525004f01",
+      "col_1": "Wise (formerly TransferWise)",
+      "col_2": "https://wise.com/",
+      "col_3": "Enables businesses and individuals to send, receive, and manage international payments with competitive exchange rates and transparent fees.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ffaf25c-f698-838e-8ba9-01c46adb0260",
+      "col_1": "Payoneer",
+      "col_2": "https://www.payoneer.com/",
+      "col_3": "Offers global business payment solutions, including receiving international payments, paying overseas suppliers, and managing multiple currency balances.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ecaf25c-f698-8225-81cd-8107324429d8",
+      "col_1": "Razorpay International",
+      "col_2": "https://razorpay.com/international/",
+      "col_3": "Enables Indian businesses to accept international payments from global customers through multiple payment methods and currencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-8216-9b3b-812c41cd680a",
+      "col_1": "Skydo",
+      "col_2": "https://www.skydo.com/",
+      "col_3": "Specializes in cross-border payments for Indian freelancers, exporters, and businesses, offering international collections with transparent fees and simplified compliance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af7af25c-f698-837a-af5e-0137b2922bd5",
+      "col_1": "Stripe (via Partner Banks)",
+      "col_2": "https://stripe.com/",
+      "col_3": "Provides payment processing infrastructure that helps businesses accept online payments internationally, manage subscriptions, and handle global transactions, subject to country availability and partner arrangements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d94af25c-f698-824e-9acc-01b6cb1b4d02",
+      "col_1": "PayPal",
+      "col_2": "https://www.paypal.com/in/home",
+      "col_3": "Provides secure international payment solutions that allow businesses to accept payments from customers worldwide and manage cross-border transactions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

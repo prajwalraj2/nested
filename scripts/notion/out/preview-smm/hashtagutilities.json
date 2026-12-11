@@ -1,0 +1,124 @@
+{
+  "slug": "hashtagutilities",
+  "notionId": "91daf25c-f698-830e-b387-81a9129e4085",
+  "dbId": "791af25c-f698-833a-ad6c-819bf60f9c1c",
+  "pageId": "3ed912db-a730-4e02-9168-41dcb3fe70fa",
+  "pageTitle": "Hashtag utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b61af25c-f698-82ab-95af-8153406f9e53",
+      "col_1": "Inflact Hashtag Generator",
+      "col_2": "https://inflact.com/tools/instagram-hashtag-generator/",
+      "col_3": "Generates Instagram hashtag suggestions from keywords and content inputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d8af25c-f698-834b-a00a-0136ea765a6f",
+      "col_1": "RiteTag",
+      "col_2": "https://ritetag.com/",
+      "col_3": "Suggests hashtags and provides signals to help assess hashtag use on supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "052af25c-f698-82e5-b34b-81e4a214bae1",
+      "col_1": "Display Purposes",
+      "col_2": "https://displaypurposes.com/",
+      "col_3": "Hashtag discovery utility for finding related tags and exploring hashtag ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83eaf25c-f698-8368-bc50-81d2778be570",
+      "col_1": "Pinterest Trends",
+      "col_2": "https://trends.pinterest.com/",
+      "col_3": "Explore search and interest trends that can inform Pinterest content topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2edaf25c-f698-8281-a61f-01aacaf1bc5e",
+      "col_1": "Google Trends",
+      "col_2": "https://trends.google.com/",
+      "col_3": "Compare search interest over time and discover related queries for content research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79eaf25c-f698-8311-847e-01a1a71e46f2",
+      "col_1": "All Hashtag",
+      "col_2": "https://www.all-hashtag.com/",
+      "col_3": "Hashtag generator and related hashtag utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "384af25c-f698-82fb-97a5-815211f45af9",
+      "col_1": "TikTok Creative Center",
+      "col_2": "https://ads.tiktok.com/business/creativecenter/",
+      "col_3": "Explore TikTok trends, including popular hashtags, songs, creators, and videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2faf25c-f698-8302-9c69-8181ea60809f",
+      "col_1": "Hashtagify",
+      "col_2": "https://hashtagify.me/",
+      "col_3": "Hashtag research and trend analysis for supported networks and topics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

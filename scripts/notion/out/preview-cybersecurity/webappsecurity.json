@@ -1,0 +1,103 @@
+{
+  "slug": "webappsecurity",
+  "notionId": "b4eaf25c-f698-8391-87a5-814ccd0b6f0d",
+  "dbId": "06faf25c-f698-8348-ac31-01a111053b4b",
+  "pageId": "a06809d6-bd88-473e-9bee-1cfd645ca277",
+  "pageTitle": "Web Application Security Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cf9af25c-f698-8238-83de-81d7e9be488b",
+      "col_1": "Burp Suite Community Edition",
+      "col_2": "https://portswigger.net/burp/communitydownload",
+      "col_3": "Popular toolkit for manually testing web applications, inspecting HTTP traffic, and investigating common security vulnerabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b6af25c-f698-83e4-adfa-81e20fe9dbb1",
+      "col_1": "Nuclei",
+      "col_2": "https://github.com/projectdiscovery/nuclei",
+      "col_3": "Template-based scanner for detecting known vulnerabilities and security misconfigurations in web applications and other authorized targets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad2af25c-f698-83c5-9600-813bd8143654",
+      "col_1": "OWASP ZAP",
+      "col_2": "https://www.zaproxy.org/",
+      "col_3": "Free, open-source web application security testing tool that supports automated scanning, crawling, and manual testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf2af25c-f698-83d4-a8ea-81c1f3284b65",
+      "col_1": "Wapiti",
+      "col_2": "https://wapiti.sourceforge.io/",
+      "col_3": "Open-source black-box scanner that crawls web applications and tests for issues such as SQL injection, cross-site scripting, and file disclosure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c3af25c-f698-82de-b6d4-81ac70ac1eea",
+      "col_1": "Invicti",
+      "col_2": "https://www.invicti.com/",
+      "col_3": "Commercial web application security testing platform that automates vulnerability discovery and helps validate findings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

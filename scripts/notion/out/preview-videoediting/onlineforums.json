@@ -1,0 +1,117 @@
+{
+  "slug": "onlineforums",
+  "notionId": "2feaf25c-f698-8384-8f66-01eba6b131a4",
+  "dbId": "ea8af25c-f698-8241-88e1-014036d79047",
+  "pageId": "23642aca-82db-4f68-937d-f1ee37014af0",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b1eaf25c-f698-832f-903a-81bd89e5418f",
+      "col_1": "LiftGammaGain",
+      "col_2": "https://liftgammagain.com/",
+      "col_3": "Professional community for colorists and post-production artists discussing color grading, finishing, workflows, and industry techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-833c-976e-81b4111f0a9a",
+      "col_1": "CreativePro Network",
+      "col_2": "https://creativepro.com/forums/",
+      "col_3": "Creative-professional community offering discussions, tutorials, training, and resources around Adobe software and digital content production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41faf25c-f698-8320-bb9d-81bf94c42a77",
+      "col_1": "Adobe Community",
+      "col_2": "https://community.adobe.com/p/premiere",
+      "col_3": "Adobe's community forum for Premiere Pro, After Effects, and other Creative Cloud applications, with troubleshooting, workflows, tutorials, and user discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d56af25c-f698-82cb-9c05-81decccb134e",
+      "col_1": "VideoHelp Forum",
+      "col_2": "https://forum.videohelp.com/",
+      "col_3": "Long-running video community covering video editing, encoding, formats, codecs, authoring, capture, and technical troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17eaf25c-f698-8351-9907-01f5275dfc7f",
+      "col_1": "Blackmagic Design Forum",
+      "col_2": "https://forum.blackmagicdesign.com/",
+      "col_3": "Official discussion forum for DaVinci Resolve and Blackmagic Design products, with technical help, editing workflows, color, Fusion, and Fairlight discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e73af25c-f698-82c7-8306-01cee033aad4",
+      "col_1": "Creative COW",
+      "col_2": "https://creativecow.net/forums/forum/adobe-premiere-pro/",
+      "col_3": "Professional forum for video editors and post-production professionals covering editing, Premiere Pro, DaVinci Resolve, After Effects, color grading, motion graphics, and VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9eaf25c-f698-8274-8872-81451d23d90f",
+      "col_1": "DVXuser",
+      "col_2": "https://www.dvxuser.com/",
+      "col_3": "Filmmaking and video-production forum covering cameras, editing, cinematography, audio, post-production, and production workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

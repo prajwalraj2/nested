@@ -1,0 +1,229 @@
+{
+  "slug": "filestorage",
+  "notionId": "b0daf25c-f698-83d9-94ba-016be68d3702",
+  "dbId": "5abaf25c-f698-8229-b7d6-812772888943",
+  "pageId": "e2dc3217-e475-4ac6-9cfb-8de4db3ded29",
+  "pageTitle": "File, Image & Media Storage",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 23 values are URLs",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9b5af25c-f698-8356-b96d-016b8e7c5cc2",
+      "col_1": "Filestack",
+      "col_2": "https://www.filestack.com/",
+      "col_3": "File upload and processing platform for handling images, documents, and other media in applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcaaf25c-f698-83ca-8e3d-81a7ec00c985",
+      "col_1": "Kingfisher",
+      "col_2": "https://github.com/onevcat/Kingfisher",
+      "col_3": "Swift library for downloading, caching, and displaying images in Apple-platform applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "652af25c-f698-83c0-b0ee-81515254cd1e",
+      "col_1": "Uploadcare",
+      "col_2": "https://uploadcare.com/",
+      "col_3": "File upload infrastructure with image processing, storage, and content delivery features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b65af25c-f698-8341-8bc4-8111d1e97745",
+      "col_1": "FFmpeg",
+      "col_2": "https://ffmpeg.org/",
+      "col_3": "Multimedia framework for converting, processing, and streaming audio and video files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b35af25c-f698-822d-ad6f-8191f825bcfc",
+      "col_1": "ImageKit",
+      "col_2": "https://imagekit.io/",
+      "col_3": "Image and video optimization, transformation, and delivery through a CDN.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd4af25c-f698-8384-9b39-819fbe6d38f5",
+      "col_1": "Transloadit",
+      "col_2": "https://transloadit.com/",
+      "col_3": "File processing and encoding service for automating image, audio, video, and document workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "508af25c-f698-8346-a6d4-01b55f406713",
+      "col_1": "Cloudinary",
+      "col_2": "https://cloudinary.com/",
+      "col_3": "Media platform for uploading, transforming, optimizing, and delivering images and videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44aaf25c-f698-8321-918a-818ae33f75e7",
+      "col_1": "Uppy",
+      "col_2": "https://uppy.io/",
+      "col_3": "Modular upload interface and JavaScript library supporting multiple upload sources and resumable uploads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c5af25c-f698-834b-8ba6-81356fe998ca",
+      "col_1": "DigitalOcean Spaces",
+      "col_2": "https://www.digitalocean.com/products/spaces",
+      "col_3": "S3-compatible object storage with integrated CDN delivery for application files and media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67baf25c-f698-83e6-9888-0180655bb42b",
+      "col_1": "tus",
+      "col_2": "https://tus.io/",
+      "col_3": "Open protocol and implementations for resumable file uploads over HTTP, useful for unreliable mobile connections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f45af25c-f698-8206-9d1c-811950caa2fe",
+      "col_1": "Backblaze B2 Cloud Storage",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Cost-oriented object storage for application uploads, backups, and media archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-8335-9ac5-814ccdc94f01",
+      "col_1": "MinIO",
+      "col_2": "https://min.io/",
+      "col_3": "S3-compatible object storage for self-hosted and private-cloud deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "985af25c-f698-83b7-8267-81020073efde",
+      "col_1": "Cloudflare R2",
+      "col_2": "https://developers.cloudflare.com/r2/",
+      "col_3": "S3-compatible object storage for application media and files, with no egress fees under its standard pricing model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "336af25c-f698-83c0-aa7c-0197c7cbb644",
+      "col_1": "Wasabi Cloud Storage",
+      "col_2": "https://wasabi.com/cloud-storage",
+      "col_3": "Object storage suited to large media libraries, backups, and other storage-intensive workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-83d1-bd77-014abd5750bf",
+      "col_1": "Azure Blob Storage",
+      "col_2": "https://azure.microsoft.com/en-us/products/storage/blobs",
+      "col_3": "Cloud object storage for unstructured data, including documents, images, and video files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a41af25c-f698-834f-ab8d-81018614a148",
+      "col_1": "Bunny.net Storage",
+      "col_2": "https://bunny.net/storage/",
+      "col_3": "Object storage integrated with a content delivery network for serving files and media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-833d-9b1b-81ea2e8fc0fd",
+      "col_1": "CachedNetworkImage",
+      "col_2": "https://pub.dev/packages/cached_network_image",
+      "col_3": "Flutter package for loading and caching network images in mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "486af25c-f698-826a-b793-01097ffa53e3",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage",
+      "col_3": "Object storage for application files, media assets, backups, and large datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "892af25c-f698-83bc-8e9f-01448e8111b7",
+      "col_1": "Cloudflare Stream",
+      "col_2": "https://developers.cloudflare.com/stream/",
+      "col_3": "Managed video storage, encoding, and delivery for applications that need video playback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3caf25c-f698-83d7-8636-81f3004254b7",
+      "col_1": "React Native Image",
+      "col_2": "https://reactnative.dev/docs/image",
+      "col_3": "Built-in React Native component for displaying images from local assets and remote sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01caf25c-f698-838c-83ee-01957588e8cc",
+      "col_1": "Amazon S3",
+      "col_2": "https://aws.amazon.com/s3/",
+      "col_3": "Scalable object storage for user uploads, documents, images, videos, and application assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a9af25c-f698-82a3-8794-81619e1ef9c5",
+      "col_1": "Mux",
+      "col_2": "https://www.mux.com/",
+      "col_3": "Video infrastructure for uploading, encoding, streaming, and analyzing video playback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "285af25c-f698-821f-8f07-01e7c3e715e1",
+      "col_1": "Coil",
+      "col_2": "https://coil-kt.github.io/coil/",
+      "col_3": "Kotlin image-loading library for Android, with asynchronous loading and caching support.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "versioncontrol",
+  "notionId": "5faaf25c-f698-82f0-8e7c-01b09c35f250",
+  "dbId": "204af25c-f698-8253-903d-8109604dd09d",
+  "pageId": "70b28726-1f72-4dfe-b0c9-51743ec8da95",
+  "pageTitle": "Version Control & Git Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b5caf25c-f698-82ba-884c-018d9b2286e5",
+      "col_1": "Git",
+      "col_2": "https://git-scm.com/",
+      "col_3": "Distributed version control system for tracking code changes, branching, merging, and managing project history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6adaf25c-f698-83ab-b0ad-01f6ecd385bb",
+      "col_1": "GitLab",
+      "col_2": "https://gitlab.com/",
+      "col_3": "DevSecOps and Git repository platform offering source control, code review, CI/CD, and project management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd8af25c-f698-83ab-8297-8110020acc8d",
+      "col_1": "DVC",
+      "col_2": "https://dvc.org/",
+      "col_3": "Data and machine-learning version control tool for tracking datasets, models, and reproducible experiment pipelines alongside Git.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d0af25c-f698-8221-8aa7-81a7b7be8677",
+      "col_1": "lakeFS",
+      "col_2": "https://lakefs.io/",
+      "col_3": "Git-like version control for data lakes, enabling branching, commits, and reproducible workflows for large datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c09af25c-f698-82ae-afee-81d5940cfad6",
+      "col_1": "Bitbucket",
+      "col_2": "https://bitbucket.org/",
+      "col_3": "Git repository hosting and collaboration platform with pull requests and integrations for development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23daf25c-f698-82fd-9d27-01531814669b",
+      "col_1": "GitHub",
+      "col_2": "https://github.com/",
+      "col_3": "Git-based development platform for hosting repositories, reviewing pull requests, managing issues, and collaborating on open-source projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

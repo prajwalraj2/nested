@@ -1,0 +1,222 @@
+{
+  "slug": "events",
+  "notionId": "b8caf25c-f698-8212-b6a9-01e72e685841",
+  "dbId": "8fbaf25c-f698-8320-8fca-81e4b3ef3a18",
+  "pageId": "0a582497-4b82-419f-829a-4ff9c3567479",
+  "pageTitle": "Events | Meetups | Conferences |Summits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b5baf25c-f698-820f-b9f4-01fd2a50f86c",
+      "col_1": "Cardano Hackathon",
+      "col_2": "https://developers.cardano.org/",
+      "col_3": "Developer-focused activities for building applications and tooling on Cardano using technologies such as Plutus and Aiken.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "930af25c-f698-8283-8609-814235a673ff",
+      "col_1": "Solana Accelerate",
+      "col_2": "https://solana.com/accelerate",
+      "col_3": "Solana ecosystem event bringing together developers, founders, infrastructure teams, and Web3 builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6caaf25c-f698-83fe-b5cd-81f7ef7f199b",
+      "col_1": "NEARCON",
+      "col_2": "https://nearcon.org/",
+      "col_3": "NEAR's major ecosystem conference covering protocol development, decentralized applications, infrastructure, AI/Web3, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19daf25c-f698-83b2-b1e7-014ccd593b2f",
+      "col_1": "Consensus",
+      "col_2": "https://consensus.coindesk.com/",
+      "col_3": "Major global blockchain and Web3 conference featuring technology, protocol, developer, infrastructure, regulatory, and ecosystem tracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b79af25c-f698-838a-b429-818e90059a24",
+      "col_1": "Avalanche Summit",
+      "col_2": "https://www.avalanchesummit.com/",
+      "col_3": "Avalanche ecosystem conference covering L1 development, smart contracts, infrastructure, DeFi, applications, and blockchain technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06aaf25c-f698-830a-8d5b-018a00111a1a",
+      "col_1": "Blockchain Expo Global",
+      "col_2": "https://blockchain-expo.com/global/",
+      "col_3": "Blockchain technology conference covering Web3 infrastructure, enterprise blockchain, development, applications, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7daf25c-f698-83ce-9173-0189d23923d6",
+      "col_1": "Sui Basecamp",
+      "col_2": "https://sui.io/basecamp",
+      "col_3": "Sui ecosystem gathering featuring developers, Move programming, applications, infrastructure, and Web3 builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c9af25c-f698-8288-ac58-01fd142e55b6",
+      "col_1": "Blockchain Expo Europe",
+      "col_2": "https://blockchain-expo.com/europe/",
+      "col_3": "European blockchain technology event covering Web3, decentralized applications, infrastructure, enterprise blockchain, and developer technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46aaf25c-f698-8387-a345-81ecf17b63d8",
+      "col_1": "ETHGlobal",
+      "col_2": "https://ethglobal.com/events",
+      "col_3": "Online and regional hackathons where developers build Ethereum/Web3 projects, compete for bounties, and collaborate with other builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "873af25c-f698-821a-8a3f-016b25fc19f9",
+      "col_1": "Devconnect",
+      "col_2": "https://devconnect.org/",
+      "col_3": "Ethereum developer-focused gathering that brings together independent technical conferences, workshops, research sessions, and builder communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-8322-8dc3-0143f717b829",
+      "col_1": "Chainlink SmartCon",
+      "col_2": "https://smartcon.chain.link/",
+      "col_3": "Chainlink's flagship conference covering decentralized oracle infrastructure, smart contracts, CCIP, DeFi, tokenization, and Web3 development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fdaf25c-f698-82aa-82ae-817bf664f931",
+      "col_1": "ETHDenver",
+      "col_2": "https://www.ethdenver.com/",
+      "col_3": "Large Ethereum and Web3 builder gathering combining hackathons, technical talks, workshops, networking, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abeaf25c-f698-820d-8dbc-81ff183b1bc3",
+      "col_1": "ETHIndia",
+      "col_2": "https://ethindia.co/",
+      "col_3": "Major Ethereum developer event in India featuring hackathons, workshops, talks, bounties, and networking for Web3 developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "497af25c-f698-838b-acc6-0118a6c3079b",
+      "col_1": "DappCon",
+      "col_2": "https://www.dappcon.io/",
+      "col_3": "Ethereum-focused developer conference covering decentralized applications, infrastructure, smart contracts, and Web3 development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80faf25c-f698-82eb-9e9b-01af295a75ba",
+      "col_1": "Ethereum Community Conference (EthCC)",
+      "col_2": "https://www.ethcc.io/",
+      "col_3": "Major European Ethereum conference featuring technical talks, workshops, protocol discussions, developer sessions, and ecosystem networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-8220-951f-01fa2ef64cf0",
+      "col_1": "Web3 Summit",
+      "col_2": "https://web3summit.com/",
+      "col_3": "Web3 technology summit bringing together developers, researchers, infrastructure builders, and decentralized technology communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dfaf25c-f698-8281-b0a5-0122bde3b803",
+      "col_1": "India Blockchain Week",
+      "col_2": "https://indiablockchainweek.com/",
+      "col_3": "India Blockchain Week (IBW) is a major Web3 and blockchain event in India, bringing together developers, founders, investors, and industry leaders through conferences, networking, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b3af25c-f698-8207-b38b-813c32ecad9a",
+      "col_1": "Devcon",
+      "col_2": "https://devcon.org/",
+      "col_3": "Ethereum's major developer conference, bringing together protocol researchers, developers, infrastructure builders, application developers, and the wider Ethereum community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c04af25c-f698-8214-9701-0129f8643698",
+      "col_1": "Cosmoverse",
+      "col_2": "https://cosmoverse.org/",
+      "col_3": "Major Cosmos ecosystem conference covering Cosmos SDK, IBC, Interchain development, application-specific chains, infrastructure, and Web3 applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bacaf25c-f698-8272-a348-010594e60176",
+      "col_1": "Solana Breakpoint",
+      "col_2": "https://solana.com/breakpoint",
+      "col_3": "Solana's flagship global conference covering protocol technology, developer tooling, applications, infrastructure, and the Solana ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2cdaf25c-f698-82a1-8e91-819ea7e818ba",
+      "col_1": "ETHGlobal",
+      "col_2": "https://ethglobal.com/",
+      "col_3": "One of the largest global Ethereum builder platforms, running hackathons, conferences, workshops, and developer events for Web3 builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7faf25c-f698-8378-a5ef-816f98ab33b6",
+      "col_1": "Cardano Summit",
+      "col_2": "https://summit.cardano.org/",
+      "col_3": "Cardano ecosystem summit covering protocol development, smart contracts, applications, research, infrastructure, and community initiatives.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

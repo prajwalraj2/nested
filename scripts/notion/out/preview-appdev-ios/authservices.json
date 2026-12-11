@@ -1,0 +1,138 @@
+{
+  "slug": "authservices",
+  "notionId": "4eeaf25c-f698-82ec-b69d-81858f32c8a5",
+  "dbId": "103af25c-f698-832c-8d52-01d085fc57a4",
+  "pageId": "932bcb2c-7680-4dac-b5af-344800c2983c",
+  "pageTitle": "Authentication & Authorization Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1b4af25c-f698-83bc-90ea-0167ec31ca70",
+      "col_1": "Auth0",
+      "col_2": "https://auth0.com/",
+      "col_3": "Identity platform for implementing authentication, OAuth 2.0, OpenID Connect, and access-token-based authorization in mobile apps and APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e3af25c-f698-834f-8e9e-01a594a45437",
+      "col_1": "OpenID Foundation",
+      "col_2": "https://openid.net/",
+      "col_3": "Standards organization providing specifications and resources for interoperable identity and authentication systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c7af25c-f698-8285-92c2-8164ae4950c6",
+      "col_1": "Microsoft Entra External ID",
+      "col_2": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-external-id",
+      "col_3": "Customer identity platform for managing external users, authentication journeys, and access to application services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "239af25c-f698-83d2-9c1c-815e4ae24955",
+      "col_1": "Supabase Auth",
+      "col_2": "https://supabase.com/docs/guides/auth",
+      "col_3": "Authentication service supporting password-based sign-in, social providers, sessions, and integration with PostgreSQL row-level security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc4af25c-f698-83ce-8014-012d812bedd4",
+      "col_1": "OAuth 2.0",
+      "col_2": "https://oauth.net/2/",
+      "col_3": "Authorization framework used to grant applications limited access to protected resources without sharing a user's password with the client app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-8266-b615-01d283db8e53",
+      "col_1": "Firebase Authentication",
+      "col_2": "https://firebase.google.com/docs/auth",
+      "col_3": "Managed authentication supporting email/password, phone numbers, and federated sign-in providers for iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c98af25c-f698-8310-9c10-012012a5afa9",
+      "col_1": "Clerk",
+      "col_2": "https://clerk.com/",
+      "col_3": "Authentication and user-management platform with session handling and identity features; check its current native iOS SDK support for your chosen integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aeaf25c-f698-8381-a8cd-01a60a4d0458",
+      "col_1": "Amazon Cognito",
+      "col_2": "https://aws.amazon.com/pm/amazon-cognito/",
+      "col_3": "Managed user directories, sign-in flows, and identity federation for applications built on AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f1af25c-f698-8351-9ef8-81f4425e79ef",
+      "col_1": "Keycloak",
+      "col_2": "https://www.keycloak.org/",
+      "col_3": "Open-source identity and access management server supporting standards such as OAuth 2.0 and OpenID Connect.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03caf25c-f698-82f9-b371-81a7502f36c2",
+      "col_1": "Apple App Attest",
+      "col_2": "https://developer.apple.com/documentation/devicecheck/establishing-your-app-s-integrity",
+      "col_3": "Apple capability for helping a backend assess whether requests originate from a legitimate instance of an app running on an Apple device.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

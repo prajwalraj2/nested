@@ -1,0 +1,166 @@
+{
+  "slug": "apphosting",
+  "notionId": "421af25c-f698-809b-8149-c260f0a7bf2b",
+  "dbId": "b82af25c-f698-8270-affe-819438a38676",
+  "pageId": "8f530e95-301a-489b-a9be-f92dc98dac17",
+  "pageTitle": "Frontend & Full-Stack App Hosting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e08af25c-f698-8281-b9a9-0143ea441112",
+      "col_1": "Northflank",
+      "col_2": "https://northflank.com/",
+      "col_3": "Application platform for deploying services, jobs, databases, and containerized workloads with build and release automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "625af25c-f698-839a-867a-01c967d35989",
+      "col_1": "CapRover",
+      "col_2": "https://caprover.com/",
+      "col_3": "Self-hosted application deployment platform with a web interface, container-based deployments, and one-click application templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "380af25c-f698-83f6-93ec-01549db9ac79",
+      "col_1": "Dokku",
+      "col_2": "https://dokku.com/",
+      "col_3": "Lightweight, self-hosted platform-as-a-service that deploys applications using a Heroku-like Git push workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "412af25c-f698-835b-a7f1-0190d47a8d64",
+      "col_1": "Coolify",
+      "col_2": "https://coolify.io/",
+      "col_3": "Open-source, self-hostable deployment platform for applications, databases, and services on your own servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-8298-8a98-01de40e5c75f",
+      "col_1": "Azure App Service",
+      "col_2": "https://azure.microsoft.com/products/app-service",
+      "col_3": "Managed hosting for web applications and APIs with deployment integrations, scaling options, and support for multiple runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92aaf25c-f698-8398-8b22-81997a9f6459",
+      "col_1": "AWS App Runner",
+      "col_2": "https://aws.amazon.com/apprunner/",
+      "col_3": "Managed service for deploying web applications and APIs from source code or container images without managing the underlying servers directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "babaf25c-f698-83c1-b4ff-8170f6e42fa9",
+      "col_1": "Google Cloud Run",
+      "col_2": "https://cloud.google.com/run",
+      "col_3": "Runs containerized web applications and APIs on managed infrastructure, scaling according to incoming traffic and configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc0af25c-f698-83e9-b99e-81988f7252f2",
+      "col_1": "DigitalOcean App Platform",
+      "col_2": "https://www.digitalocean.com/products/app-platform",
+      "col_3": "Managed platform for deploying web applications, APIs, static sites, and workers from source repositories or container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f25af25c-f698-836e-b302-81e53f2e8398",
+      "col_1": "Fly.io",
+      "col_2": "https://fly.io/",
+      "col_3": "Runs containerized applications on globally distributed infrastructure, with control over regions, networking, and application deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e1af25c-f698-8246-81d3-014f6f3098b5",
+      "col_1": "Heroku",
+      "col_2": "https://www.heroku.com/",
+      "col_3": "Managed application platform supporting web apps, APIs, background workers, add-ons, and deployment through Git or container workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f9af25c-f698-8235-bf6e-012bfe3f3e8b",
+      "col_1": "Railway",
+      "col_2": "https://railway.com/",
+      "col_3": "Deploys web applications, APIs, workers, and databases from repositories or containers, with environment and service management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-8244-bf18-814761cd04ed",
+      "col_1": "Render",
+      "col_2": "https://render.com/",
+      "col_3": "Hosts web services, backend APIs, static sites, background workers, and managed databases through a unified deployment platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddaaf25c-f698-8281-b9cc-0168d619fca5",
+      "col_1": "Netlify",
+      "col_2": "https://www.netlify.com/",
+      "col_3": "Hosts modern frontend and full-stack frameworks with automated deployments, serverless functions, and preview environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e51af25c-f698-82ad-b454-01cd4e76dea9",
+      "col_1": "Vercel",
+      "col_2": "https://vercel.com/",
+      "col_3": "Frontend cloud platform with native Next.js support, server-side rendering, serverless functions, preview deployments, and CDN delivery.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

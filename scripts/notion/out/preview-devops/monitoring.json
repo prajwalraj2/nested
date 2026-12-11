@@ -1,0 +1,166 @@
+{
+  "slug": "monitoring",
+  "notionId": "4c5af25c-f698-82cf-860e-817b0d73d69d",
+  "dbId": "a9caf25c-f698-8388-b557-0112141cb5aa",
+  "pageId": "6beb4956-f482-4e19-873e-256108658fea",
+  "pageTitle": "Observability Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ceeaf25c-f698-82f1-8690-01212f8c7611",
+      "col_1": "ScienceLogic",
+      "col_2": "https://sciencelogic.com/",
+      "col_3": "AIOps and observability platform for hybrid and multi-cloud infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad6af25c-f698-8296-bdc2-01547329a2cc",
+      "col_1": "SolarWinds Observability",
+      "col_2": "https://www.solarwinds.com/observability",
+      "col_3": "Unified observability across applications, infrastructure, networks, databases, and logs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "612af25c-f698-8334-adeb-014a5e12a05c",
+      "col_1": "LogicMonitor",
+      "col_2": "https://www.logicmonitor.com/",
+      "col_3": "SaaS-based observability and monitoring across infrastructure, networks, applications, and cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6faf25c-f698-83e0-9ddd-01bc9112fb4c",
+      "col_1": "Splunk Observability Cloud",
+      "col_2": "https://www.splunk.com/en_us/products/observability.html",
+      "col_3": "Enterprise observability platform for infrastructure, applications, metrics, traces, and real-time monitoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff6af25c-f698-8269-aad4-819174f77716",
+      "col_1": "Elastic Observability",
+      "col_2": "https://www.elastic.co/observability",
+      "col_3": "Observability platform combining logs, metrics, traces, APM, and infrastructure monitoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e95af25c-f698-83f8-8fcf-0116b60388eb",
+      "col_1": "Grafana Cloud",
+      "col_2": "https://grafana.com/products/cloud/",
+      "col_3": "Managed observability platform built around metrics, logs, traces, profiles, and dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97eaf25c-f698-839e-b655-815574f60ac9",
+      "col_1": "New Relic",
+      "col_2": "https://newrelic.com/",
+      "col_3": "Unified observability platform for applications, infrastructure, logs, metrics, and traces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ccaf25c-f698-8230-baa2-0189344d8b2d",
+      "col_1": "Honeycomb",
+      "col_2": "https://www.honeycomb.io/",
+      "col_3": "High-cardinality observability platform focused on understanding complex distributed systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a7af25c-f698-833b-bb39-815b4c6877e0",
+      "col_1": "Dynatrace",
+      "col_2": "https://www.dynatrace.com/",
+      "col_3": "Full-stack observability platform with automated application and infrastructure analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-8343-9c44-81fa42f242cb",
+      "col_1": "SigNoz",
+      "col_2": "https://signoz.io/",
+      "col_3": "Open-source, OpenTelemetry-native observability platform for metrics, traces, and logs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c52af25c-f698-820c-8159-0135babf02ee",
+      "col_1": "Datadog",
+      "col_2": "https://www.datadoghq.com/",
+      "col_3": "Unified observability across metrics, logs, traces, infrastructure, applications, and security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08daf25c-f698-8239-9793-013993d97e9b",
+      "col_1": "Coralogix",
+      "col_2": "https://coralogix.com/",
+      "col_3": "Unified observability platform for logs, metrics, traces, and security telemetry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2edaf25c-f698-8313-ba41-813c9057b3df",
+      "col_1": "OpenTelemetry",
+      "col_2": "https://opentelemetry.io/",
+      "col_3": "OpenTelemetry is an open source observability framework for cloud native software. It provides a single set of APIs, libraries, agents, and collector services to capture distributed traces and metrics from your application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21baf25c-f698-8346-8d12-817adb7d0d18",
+      "col_1": "Sumo Logic",
+      "col_2": "https://www.sumologic.com/",
+      "col_3": "Cloud-native observability and analytics across logs, metrics, traces, and applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "subdomains",
+  "notionId": "cfbaf25c-f698-8222-9272-81272a0ce73b",
+  "dbId": "547af25c-f698-83c6-8944-810ca4de3769",
+  "pageId": "e6dec1f2-be8e-4c32-a2a7-f9a9c275b112",
+  "pageTitle": "Subdomain Discovery",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "912af25c-f698-8269-a09b-0183134206bf",
+      "col_1": "Findomain",
+      "col_2": "https://github.com/Findomain/Findomain",
+      "col_3": "Discovers subdomains using certificate transparency and other supported sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b5af25c-f698-83e3-b3cd-815d48ee951e",
+      "col_1": "Assetfinder",
+      "col_2": "https://github.com/tomnomnom/assetfinder",
+      "col_3": "Finds domains and subdomains associated with a target domain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-83ba-80e1-0138be099f1b",
+      "col_1": "OWASP Amass",
+      "col_2": "https://github.com/owasp-amass/amass",
+      "col_3": "Maps an organization's external attack surface through DNS enumeration and asset discovery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "720af25c-f698-8312-86c9-01478ad97b81",
+      "col_1": "Subfinder",
+      "col_2": "https://github.com/projectdiscovery/subfinder",
+      "col_3": "Fast, passive subdomain enumeration using multiple public data sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "525af25c-f698-836e-a50e-01973acf6da7",
+      "col_1": "ProjectDiscovery Chaos",
+      "col_2": "https://chaos.projectdiscovery.io/",
+      "col_3": "Provides subdomain data from ProjectDiscovery's dataset for supported domains.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1efaf25c-f698-8238-b4b1-814c82f43c47",
+      "col_1": "Sublist3r",
+      "col_2": "https://github.com/aboul3la/Sublist3r",
+      "col_3": "Python-based tool for discovering subdomains through public search engines and other sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf0af25c-f698-8230-bde8-0121bb9aeefd",
+      "col_1": "crt.sh",
+      "col_2": "https://crt.sh/",
+      "col_3": "Searches public certificate transparency records to identify hostnames listed in TLS certificates.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

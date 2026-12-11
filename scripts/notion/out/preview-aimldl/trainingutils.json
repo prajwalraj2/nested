@@ -1,0 +1,110 @@
+{
+  "slug": "trainingutils",
+  "notionId": "420af25c-f698-8021-9e23-f3f7506e5ffe",
+  "dbId": "497af25c-f698-83da-8ef0-01bce58d6a99",
+  "pageId": "8b6ac4b8-00f7-4792-b7fa-98a7070a887a",
+  "pageTitle": "Training Utilities & Callback Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "20caf25c-f698-823b-bc8c-013d2d7eb8f8",
+      "col_1": "fastai Callbacks",
+      "col_2": "https://docs.fast.ai/callback.core.html",
+      "col_3": "Callback system for extending and controlling fastai training loops.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92faf25c-f698-83ef-8af0-81b783423877",
+      "col_1": "Keras Callbacks",
+      "col_2": "https://keras.io/api/callbacks/",
+      "col_3": "Built-in callback collection for early stopping, checkpointing, learning-rate scheduling, logging, and custom training behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b0af25c-f698-83ad-b407-8166e46223dd",
+      "col_1": "Hugging Face Trainer Callbacks",
+      "col_2": "https://huggingface.co/docs/transformers/main_classes/callback",
+      "col_3": "Callback interface for monitoring and modifying training workflows using the Transformers Trainer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "942af25c-f698-8217-bd7d-01513e40649b",
+      "col_1": "PyTorch Lightning Callbacks",
+      "col_2": "https://lightning.ai/docs/pytorch/stable/api/lightning.pytorch.callbacks.Callback.html",
+      "col_3": "Reusable callbacks for controlling training events, saving models, monitoring metrics, and managing training workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10daf25c-f698-8355-9223-81f44be0558b",
+      "col_1": "PyTorch Ignite Handlers",
+      "col_2": "https://pytorch.org/ignite/handlers.html",
+      "col_3": "Event-driven handlers for checkpointing, early stopping, scheduling, timing, and training control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "732af25c-f698-83b8-9d45-01626d1701b2",
+      "col_1": "TensorFlow Model Training Utilities",
+      "col_2": "https://www.tensorflow.org/api_docs/python/tf/keras/callbacks",
+      "col_3": "TensorFlow-accessible callback utilities for training monitoring, checkpointing, and learning-rate control.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "dnsssl",
+  "notionId": "421af25c-f698-8054-b1b4-c0c69cd50ae6",
+  "dbId": "666af25c-f698-8263-9ba5-01a61431bcee",
+  "pageId": "6541a079-2e68-4839-9021-1dce4c9e8d72",
+  "pageTitle": "Domain, DNS & SSL/TLS Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d11af25c-f698-836c-8494-0106b0ffae14",
+      "col_1": "What's My DNS?",
+      "col_2": "https://www.whatsmydns.net/",
+      "col_3": "Visualizes DNS resolution across global resolvers to help troubleshoot record changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86caf25c-f698-8316-b112-01398ade1dae",
+      "col_1": "DNSChecker",
+      "col_2": "https://dnschecker.org/",
+      "col_3": "Checks DNS record propagation from multiple locations around the world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b30af25c-f698-828d-88bc-01926e3b7a54",
+      "col_1": "Google Admin Toolbox Dig",
+      "col_2": "https://toolbox.googleapps.com/apps/dig/",
+      "col_3": "Queries DNS records to inspect A, AAAA, CNAME, MX, TXT, and other record types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97daf25c-f698-8370-92e4-812103bf803f",
+      "col_1": "DNSViz",
+      "col_2": "https://dnsviz.net/",
+      "col_3": "Analyzes DNS configuration and DNSSEC chains to help identify resolution and validation problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-837f-a958-81a41f14cf3a",
+      "col_1": "SSL Labs Server Test",
+      "col_2": "https://www.ssllabs.com/ssltest/",
+      "col_3": "Tests a publicly accessible server's TLS configuration and reports certificate and protocol issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3eaf25c-f698-8398-8143-018b8a82a5f9",
+      "col_1": "ZeroSSL",
+      "col_2": "https://zerossl.com/",
+      "col_3": "TLS certificate issuance and management, including automated certificate workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-82c8-8ae0-81cb997fa190",
+      "col_1": "Certbot",
+      "col_2": "https://certbot.eff.org/",
+      "col_3": "Tool for obtaining and renewing Let's Encrypt certificates on supported servers and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c9af25c-f698-828e-9b92-81d77d22df2e",
+      "col_1": "Let's Encrypt",
+      "col_2": "https://letsencrypt.org/",
+      "col_3": "Free, automated certificate authority for obtaining HTTPS certificates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "607af25c-f698-8364-aeb0-81319c219d38",
+      "col_1": "DNSimple",
+      "col_2": "https://dnsimple.com/",
+      "col_3": "Domain registration and DNS management with automation-friendly workflows and certificate integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b5af25c-f698-82b4-9185-813d2d6e516f",
+      "col_1": "Azure DNS",
+      "col_2": "https://azure.microsoft.com/products/dns",
+      "col_3": "DNS hosting and domain name resolution integrated with Microsoft Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d14af25c-f698-8256-bf80-0198328d6e21",
+      "col_1": "Google Cloud DNS",
+      "col_2": "https://cloud.google.com/dns",
+      "col_3": "Managed, scalable DNS hosting integrated with Google Cloud infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94daf25c-f698-83ec-a7df-816594d557a8",
+      "col_1": "Amazon Route 53",
+      "col_2": "https://aws.amazon.com/route53/",
+      "col_3": "Managed DNS, domain registration for supported extensions, health checks, and DNS-based traffic routing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d72af25c-f698-82b1-8eb5-81bdb39e56fe",
+      "col_1": "Gandi",
+      "col_2": "https://www.gandi.net/",
+      "col_3": "Domain registration and DNS management for individuals and organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91baf25c-f698-8263-9d69-016d73cb0829",
+      "col_1": "Dynadot",
+      "col_2": "https://www.dynadot.com/",
+      "col_3": "Domain registration, DNS settings, and domain portfolio management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf9af25c-f698-8264-8943-81fd69baa9ae",
+      "col_1": "Squarespace Domains",
+      "col_2": "https://domains.squarespace.com/",
+      "col_3": "Domain registration and management, including DNS configuration for connecting domains to websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b85af25c-f698-82be-b23b-815e3a95910d",
+      "col_1": "Namecheap",
+      "col_2": "https://www.namecheap.com/",
+      "col_3": "Domain registration, DNS management, and SSL certificate services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "998af25c-f698-8264-a0bb-01c77693444d",
+      "col_1": "Porkbun",
+      "col_2": "https://porkbun.com/",
+      "col_3": "Domain registrar with DNS management, DNSSEC support, and domain security features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23aaf25c-f698-821a-8bdf-81c20b717163",
+      "col_1": "Cloudflare",
+      "col_2": "https://www.cloudflare.com/",
+      "col_3": "DNS hosting, proxying, CDN, DNSSEC, and SSL/TLS settings for websites and applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

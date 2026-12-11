@@ -1,0 +1,173 @@
+{
+  "slug": "apiclients",
+  "notionId": "d68af25c-f698-826f-916b-813a81005dd2",
+  "dbId": "faeaf25c-f698-82f7-8cd2-810d9c1f25b4",
+  "pageId": "69d60eef-d2e8-4d0e-b2c6-9e317e26f59a",
+  "pageTitle": "API Clients & Request Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "741af25c-f698-8382-b3ce-811652aab71f",
+      "col_1": "Thunder Client",
+      "col_2": "https://www.thunderclient.com/",
+      "col_3": "Lightweight API testing extension for Visual Studio Code, allowing developers to send requests, manage collections, and test endpoints inside their editor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb1af25c-f698-83e3-86d2-01a6f7161e03",
+      "col_1": "RapidAPI Client",
+      "col_2": "https://paw.cloud/",
+      "col_3": "Paw was a macOS API client; its historical product identity is associated with RapidAPI. Verify current availability and product status before including it as an active recommendation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54eaf25c-f698-8374-8907-0151917262bd",
+      "col_1": "HTTP Toolkit",
+      "col_2": "https://httptoolkit.com/",
+      "col_3": "HTTP debugging application that can inspect requests and responses from applications, browsers, and other clients, with interception and debugging features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b00af25c-f698-82fc-9f90-0180e0008f1b",
+      "col_1": "curl",
+      "col_2": "https://curl.se/",
+      "col_3": "Command-line utility for transferring data over HTTP and numerous other protocols, widely used for testing endpoints, headers, authentication, and server responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00faf25c-f698-824d-b448-0190f66e22c6",
+      "col_1": "HTTPie",
+      "col_2": "https://httpie.io/",
+      "col_3": "Human-friendly HTTP client available as a command-line tool and desktop application for sending requests and inspecting API responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e19af25c-f698-832c-bed6-8179a40065ec",
+      "col_1": "Yaak",
+      "col_2": "https://yaak.app/",
+      "col_3": "Desktop API client designed for testing HTTP APIs with a streamlined interface and local-first workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30baf25c-f698-83f4-a87f-812e439ac8ac",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Open-source API development tool with a browser-based interface for testing HTTP requests, GraphQL operations, and real-time communication protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc5af25c-f698-83a3-ba0b-81ac2967422c",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Open-source API client that stores collections as files in a local repository, making requests and environments convenient to version-control with Git.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c0af25c-f698-82c4-aacc-819b410853ca",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for designing and testing REST, GraphQL, and other API requests, with environment variables and authentication support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "977af25c-f698-822b-82b7-814ab849a127",
+      "col_1": "Kreya",
+      "col_2": "https://kreya.app/",
+      "col_3": "Desktop API client with support for REST, gRPC, authentication, environment configuration, and reusable request workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "445af25c-f698-8253-9f88-81691e25d83a",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "Popular API platform for sending requests, organizing collections, managing environments, testing responses, and collaborating with development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d40af25c-f698-82c0-9bb3-818a03ece307",
+      "col_1": "Step CI",
+      "col_2": "https://stepci.com/",
+      "col_3": "API testing framework for defining request sequences and assertions in workflow files, useful for repeatable API checks and automated testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df3af25c-f698-8328-871a-817e2a3f454e",
+      "col_1": "Hurl",
+      "col_2": "https://hurl.dev/",
+      "col_3": "Command-line tool for defining and executing HTTP requests in text files, with assertions on status codes, headers, and response bodies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "629af25c-f698-832f-816d-015a3088ab75",
+      "col_1": "Yaak CLI / HTTPie CLI",
+      "col_2": "https://httpie.io/cli",
+      "col_3": "HTTPie CLI provides scriptable HTTP requests for terminal-based API debugging and automation; it is particularly useful in developer workflows and shell scripts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "747af25c-f698-82e9-a122-0114b719bcff",
+      "col_1": "REST Client for VS Code",
+      "col_2": "https://marketplace.visualstudio.com/items?itemName=humao.rest-client",
+      "col_3": "VS Code extension that sends HTTP requests directly from .http or .rest files, allowing API tests to live alongside source code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

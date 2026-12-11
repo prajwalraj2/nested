@@ -1,0 +1,173 @@
+{
+  "slug": "frontendframeworks",
+  "notionId": "9b4af25c-f698-83b9-8220-01e18c8daedd",
+  "dbId": "01faf25c-f698-82cf-90e3-011844e78bfe",
+  "pageId": "65c2ea72-496f-4798-bd3f-9d2e545d41ad",
+  "pageTitle": "Frontend Frameworks & Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2d9af25c-f698-82b5-b580-016ef30d29ba",
+      "col_1": "jQuery",
+      "col_2": "https://jquery.com/",
+      "col_3": "Established JavaScript library that simplifies DOM manipulation, event handling, and AJAX in existing websites and legacy applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e29af25c-f698-8354-a223-01838a73bfc9",
+      "col_1": "htmx",
+      "col_2": "https://htmx.org/",
+      "col_3": "Adds AJAX requests, HTML-driven interactions, and other dynamic behavior through HTML attributes, often with minimal custom JavaScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "424af25c-f698-83fd-af74-019fc684336a",
+      "col_1": "Alpine.js",
+      "col_2": "https://alpinejs.dev/",
+      "col_3": "Lightweight JavaScript framework for adding reactive interactions directly to HTML, particularly useful for enhancing server-rendered pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-8306-ad7e-013f86f62d20",
+      "col_1": "Lit",
+      "col_2": "https://lit.dev/",
+      "col_3": "Library for building lightweight, reactive web components based on browser-native custom elements and Shadow DOM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d71af25c-f698-8398-938f-012ada1f32d3",
+      "col_1": "Preact",
+      "col_2": "https://preactjs.com/",
+      "col_3": "Lightweight alternative to React with a familiar component-based API and a small runtime footprint.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "776af25c-f698-82dd-bb11-018f9ed67d6a",
+      "col_1": "SolidJS",
+      "col_2": "https://www.solidjs.com/",
+      "col_3": "Reactive JavaScript library for building interfaces with fine-grained updates and a JSX-based component model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da7af25c-f698-8285-9e1d-01a0455c140e",
+      "col_1": "Marko",
+      "col_2": "https://markojs.com/",
+      "col_3": "Component-based UI framework emphasizing server rendering, streaming, and efficient interactive web experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96baf25c-f698-8222-8b4a-016c5ec0601f",
+      "col_1": "Svelte",
+      "col_2": "https://svelte.dev/",
+      "col_3": "Component-based UI framework that compiles components into efficient JavaScript, with a concise syntax and built-in reactive features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "966af25c-f698-8375-86c0-012ec3f87d65",
+      "col_1": "Mithril",
+      "col_2": "https://mithril.js.org/",
+      "col_3": "Small JavaScript framework for building single-page applications with routing and request utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-820b-aec6-812b0c9f7897",
+      "col_1": "Angular",
+      "col_2": "https://angular.dev/",
+      "col_3": "Full-featured TypeScript-based framework for building structured web applications with dependency injection, components, and built-in development tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "906af25c-f698-82f6-bf55-81242a985bab",
+      "col_1": "Qwik",
+      "col_2": "https://qwik.dev/",
+      "col_3": "Web framework focused on resumability and fine-grained lazy loading to reduce the amount of JavaScript executed during initial page loading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd7af25c-f698-8253-be72-814819857272",
+      "col_1": "Stimulus",
+      "col_2": "https://stimulus.hotwired.dev/",
+      "col_3": "Modest JavaScript framework that connects behavior to HTML through controllers, making it useful for server-rendered applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6aaf25c-f698-8209-9b38-8186fe8a1238",
+      "col_1": "Vue.js",
+      "col_2": "https://vuejs.org/",
+      "col_3": "Progressive JavaScript framework for building interfaces with reactive data, reusable components, and approachable templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d01af25c-f698-8251-9a0e-810ed9129048",
+      "col_1": "Backbone.js",
+      "col_2": "https://backbonejs.org/",
+      "col_3": "Lightweight JavaScript library providing models, collections, and views for structuring browser-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd1af25c-f698-8352-88cd-0183ca75bfcc",
+      "col_1": "React",
+      "col_2": "https://react.dev/",
+      "col_3": "JavaScript library for building component-based user interfaces, from interactive widgets to complex single-page applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

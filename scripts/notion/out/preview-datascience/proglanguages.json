@@ -1,0 +1,110 @@
+{
+  "slug": "proglanguages",
+  "notionId": "d8aaf25c-f698-826a-b691-815328571a1b",
+  "dbId": "289af25c-f698-8261-b2f2-0138f4f2ecb7",
+  "pageId": "b48ad3bb-4179-4c1f-bffd-9f84e5d4cbf1",
+  "pageTitle": "Programming Languages",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 4 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e53af25c-f698-8200-9304-0199406d0da3",
+      "col_1": "R",
+      "col_2": "https://www.r-project.org/",
+      "col_3": "Statistical programming language designed around data analysis, statistical modeling, and visualization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ceaf25c-f698-8306-9fa1-0168777ac62b",
+      "col_1": "Scala",
+      "col_2": "https://www.scala-lang.org/",
+      "col_3": "JVM language commonly used for large-scale data processing, particularly with Apache Spark.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e69af25c-f698-83a0-91f2-011d7cb3b214",
+      "col_1": "MATLAB",
+      "col_2": "https://www.mathworks.com/products/matlab.html",
+      "col_3": "Technical computing environment widely used for numerical analysis, mathematical modeling, engineering, and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-8384-94b2-01dd2e5f1a62",
+      "col_1": "SQL",
+      "col_2": "https://www.sql.org/",
+      "col_3": "Core language for querying, transforming, and analyzing structured data stored in relational databases and data warehouses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "588af25c-f698-8336-a9eb-8147457f3b36",
+      "col_1": "Python",
+      "col_2": "https://www.python.org/",
+      "col_3": "The most widely used general-purpose language across data science, machine learning, AI, automation, and scientific computing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04eaf25c-f698-830e-97c1-81f8001e1af0",
+      "col_1": "Julia",
+      "col_2": "https://julialang.org/",
+      "col_3": "High-performance language designed for numerical, scientific, and technical computing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

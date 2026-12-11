@@ -1,0 +1,124 @@
+{
+  "slug": "appicons",
+  "notionId": "946af25c-f698-8382-8d74-0161e8b7a3e8",
+  "dbId": "e4aaf25c-f698-824d-9ff1-01db2c29f5c4",
+  "pageId": "74a96d47-5f12-42d3-b3f3-e6b50e65168c",
+  "pageTitle": "App Icon & Listing Asset Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "813af25c-f698-83f7-a0a2-019bc9adacca",
+      "col_1": "IconKitchen",
+      "col_2": "https://icon.kitchen/",
+      "col_3": "Generates app icons from customizable templates and source artwork for supported mobile platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2adaf25c-f698-8207-aa01-0154661aba01",
+      "col_1": "Icon Composer",
+      "col_2": "https://developer.apple.com/icon-composer/",
+      "col_3": "Apple's tool for creating layered app icons for supported Apple platforms, including the new appearance and material effects supported by the system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f03af25c-f698-83c4-a37f-81e19fbd6969",
+      "col_1": "Affinity",
+      "col_2": "https://affinity.studio/",
+      "col_3": "Design software for creating vector and raster artwork, including app icons and App Store marketing graphics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "004af25c-f698-830e-8576-01c3e027bc93",
+      "col_1": "RealFaviconGenerator",
+      "col_2": "https://realfavicongenerator.net/",
+      "col_3": "Generates website favicons and related browser icons; useful for a companion website, but not a replacement for iOS App Store icon preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6daf25c-f698-8326-95ac-015bd4a98587",
+      "col_1": "Figma",
+      "col_2": "https://www.figma.com/",
+      "col_3": "Design app icons, promotional graphics, feature illustrations, and reusable App Store listing assets with collaborative design workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fcaf25c-f698-823e-9530-81a7932dfd2a",
+      "col_1": "Canva",
+      "col_2": "https://www.canva.com/",
+      "col_3": "Creates marketing graphics, promotional artwork, and listing visuals using templates and export tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a75af25c-f698-8240-9cf3-019b6e13ef24",
+      "col_1": "Adobe Illustrator",
+      "col_2": "https://www.adobe.com/products/illustrator.html",
+      "col_3": "Professional vector-design software for creating scalable app icons, logos, and custom promotional illustrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86eaf25c-f698-820e-a684-81ba571a0e64",
+      "col_1": "App Icon Generator",
+      "col_2": "https://www.appicon.co/",
+      "col_3": "Generates app icon sizes from a supplied source image for supported Apple platforms and other target platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

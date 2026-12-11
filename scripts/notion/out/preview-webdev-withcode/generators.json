@@ -1,0 +1,173 @@
+{
+  "slug": "generators",
+  "notionId": "421af25c-f698-8021-980a-ec208c09b934",
+  "dbId": "052af25c-f698-82a7-8fd7-0184d2d91f66",
+  "pageId": "3cc39f21-be8a-4495-97bd-18e9d22ecdc7",
+  "pageTitle": "Timestamp, UUID & Hash Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "70faf25c-f698-82d4-80aa-81d980b55f84",
+      "col_1": "BLAKE3",
+      "col_2": "https://github.com/BLAKE3-team/BLAKE3",
+      "col_3": "Official implementation and resources for the fast BLAKE3 cryptographic hash function.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ceaf25c-f698-834a-8446-0169bc70be47",
+      "col_1": "Online Hash Calculator",
+      "col_2": "https://www.dcode.fr/hash-function",
+      "col_3": "Provides hash-related calculations and utilities for exploring different digest algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adfaf25c-f698-831d-8919-01c1d61b1583",
+      "col_1": "QuickHash",
+      "col_2": "https://quickhash-gui.org/",
+      "col_3": "Desktop utility for hashing files and comparing checksums across supported algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba5af25c-f698-83be-9578-8113d5af9f0d",
+      "col_1": "SHA-512 Online",
+      "col_2": "https://emn178.github.io/online-tools/sha512.html",
+      "col_3": "Generates SHA-512 digests for checking and development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f6af25c-f698-8208-b133-810c070def51",
+      "col_1": "SHA256 Online",
+      "col_2": "https://emn178.github.io/online-tools/sha256.html",
+      "col_3": "Calculates SHA-256 hashes for text and other supported input.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64caf25c-f698-8226-88ed-01af7435b8ec",
+      "col_1": "MD5 Hash Generator",
+      "col_2": "https://www.md5hashgenerator.com/",
+      "col_3": "Calculates MD5 digests for supplied text; MD5 is unsuitable for security-sensitive password storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2caaf25c-f698-8236-b9ce-817fe916de28",
+      "col_1": "CyberChef",
+      "col_2": "https://gchq.github.io/CyberChef/",
+      "col_3": "Includes timestamp parsing, hashing, encoding, and other data transformation operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b4af25c-f698-8228-8b5b-018970f66645",
+      "col_1": "ISO 8601 Converter",
+      "col_2": "https://www.timestamp-converter.com/",
+      "col_3": "Converts timestamps and date-time values into common representations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "404af25c-f698-82d5-a928-015083e7d253",
+      "col_1": "Time.is",
+      "col_2": "https://time.is/Unix_time",
+      "col_3": "Shows Unix time and explains timestamp-based time representation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b4af25c-f698-8292-b7ca-815433187e2e",
+      "col_1": "Unix Timestamp",
+      "col_2": "https://unixtimestamp.com/",
+      "col_3": "Displays current Unix time and provides timestamp conversion utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "838af25c-f698-824e-b579-0131368a901b",
+      "col_1": "Epoch Converter",
+      "col_2": "https://www.epochconverter.com/",
+      "col_3": "Converts Unix timestamps into human-readable dates and converts dates back to timestamps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62faf25c-f698-8366-984a-01051b875868",
+      "col_1": "UUID RFC 9562",
+      "col_2": "https://www.rfc-editor.org/rfc/rfc9562",
+      "col_3": "Official specification describing UUID formats and versions, including UUIDv4 and UUIDv7.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffbaf25c-f698-839b-bd30-81c9839c0758",
+      "col_1": "Online UUID Generator",
+      "col_2": "https://onlineuuidgenerator.com/",
+      "col_3": "Browser-based UUID generation for development and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "468af25c-f698-82bf-a9bb-010d6108dbac",
+      "col_1": "UUIDTools",
+      "col_2": "https://www.uuidtools.com/",
+      "col_3": "Generates and inspects UUIDs, including version-specific formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "279af25c-f698-831e-a345-01e1596c8fc8",
+      "col_1": "UUID Generator",
+      "col_2": "https://www.uuidgenerator.net/",
+      "col_3": "Generates UUIDs in multiple versions for database records, applications, and test data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

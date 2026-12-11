@@ -1,0 +1,152 @@
+{
+  "slug": "heatmaps",
+  "notionId": "a4aaf25c-f698-82a9-8442-011430622319",
+  "dbId": "6a5af25c-f698-82a8-af67-81ee1da6a3aa",
+  "pageId": "d584f3b3-5253-4b0f-a69b-2fde9f62cd37",
+  "pageTitle": "Customer journey, session recording and heatmaps",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "49eaf25c-f698-83eb-981c-81a027e62ca3",
+      "col_1": "Contentsquare",
+      "col_2": "https://contentsquare.com/",
+      "col_3": "Digital experience analytics platform with behavioral analysis and journey insights, generally more suitable for larger ecommerce businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-83cd-9620-818ceb068a11",
+      "col_1": "Mixpanel",
+      "col_2": "https://mixpanel.com/",
+      "col_3": "Event-based analytics for building funnels and analyzing user journeys, such as product views to add-to-cart to checkout to purchase. Useful when key ecommerce events are configured.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27daf25c-f698-83c4-817d-0140934b9679",
+      "col_1": "Heap",
+      "col_2": "https://www.heap.io/",
+      "col_3": "Supports digital journey analysis and behavioral insights to help teams investigate user interactions and conversion paths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af5af25c-f698-8246-b04a-81bead8850b1",
+      "col_1": "LogRocket",
+      "col_2": "https://logrocket.com/",
+      "col_3": "Session replay and frontend error diagnostics, especially useful for custom storefronts and headless ecommerce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a52af25c-f698-823e-bdc8-01235aa7da37",
+      "col_1": "Smartlook",
+      "col_2": "https://www.smartlook.com/",
+      "col_3": "Session recordings and event-based analytics for websites and apps; check current plans and product fit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cbaf25c-f698-8390-9522-012e6c3a0a04",
+      "col_1": "FullStory",
+      "col_2": "https://www.fullstory.com/",
+      "col_3": "Digital experience analytics and session replay for investigating user friction and technical issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04eaf25c-f698-8366-acf3-01731e8a8e30",
+      "col_1": "Mouseflow",
+      "col_2": "https://mouseflow.com/",
+      "col_3": "Session replay, heatmaps, funnels and form analytics for identifying friction in the shopping journey.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8daaf25c-f698-838d-bd27-816b7fbcc244",
+      "col_1": "Hotjar",
+      "col_2": "https://www.hotjar.com/",
+      "col_3": "Offers heatmaps, session recordings, and feedback tools for understanding visitor interactions and finding potential obstacles to conversion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "570af25c-f698-827e-99e0-81f26da80d8b",
+      "col_1": "Lucky Orange",
+      "col_2": "https://www.luckyorange.com/",
+      "col_3": "Heatmaps, session recordings, live visitor views, surveys and conversion funnel tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a83af25c-f698-83d7-a954-81440c15548d",
+      "col_1": "Lucky Orange",
+      "col_2": "https://www.luckyorange.com/",
+      "col_3": "Combines dynamic heatmaps, session recordings, and conversion funnels to help store owners investigate visitor drop-offs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-82d5-926e-01f464b2f152",
+      "col_1": "Contentsquare",
+      "col_2": "https://contentsquare.com/",
+      "col_3": "Digital experience analytics, heatmaps, session replay, funnels and experience diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48faf25c-f698-82cb-8647-81dc1a8a8178",
+      "col_1": "Microsoft Clarity",
+      "col_2": "https://clarity.microsoft.com/",
+      "col_3": "Session replays, click and scroll heatmaps, and behavior insights; a strong starting option for smaller stores.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

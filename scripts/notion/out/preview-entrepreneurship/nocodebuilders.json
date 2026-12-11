@@ -1,0 +1,208 @@
+{
+  "slug": "nocodebuilders",
+  "notionId": "41caf25c-f698-803f-8cf4-f6b85a03c57a",
+  "dbId": "487af25c-f698-821d-a4e3-81304770ce91",
+  "pageId": "f5966a50-7a96-416f-b215-a1f621b66736",
+  "pageTitle": "No-Code / Low Code Website & Mobile App Builder",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Type",
+      "notionName": "Type",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Category",
+      "why": "every value empty"
+    },
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e31af25c-f698-82df-9010-81bf3312a1ff",
+      "col_1": "Glide",
+      "col_2": "https://glideapps.com",
+      "col_3": "App Builder",
+      "col_4": "Build apps from Google Sheets or Airtable.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f33af25c-f698-8240-8aa2-815e5cbd670c",
+      "col_1": "Thunkable",
+      "col_2": "https://thunkable.com",
+      "col_3": "App Builder",
+      "col_4": "Drag-and-drop mobile app builder.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "114af25c-f698-82f5-b679-01e3ad7ae9e8",
+      "col_1": "Bravo Studio",
+      "col_2": "https://bravostudio.app",
+      "col_3": "App Builder",
+      "col_4": "Convert Figma designs into mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-8350-bdb5-81fe6ea34073",
+      "col_1": "AppGyver",
+      "col_2": "https://appgyver.com",
+      "col_3": "App Builder",
+      "col_4": "Enterprise-grade no-code mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d88af25c-f698-8388-a957-819946ff14e3",
+      "col_1": "BuildFire",
+      "col_2": "https://buildfire.com",
+      "col_3": "App Builder",
+      "col_4": "Apps for e-commerce & content creators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eedaf25c-f698-8398-898f-81e66725662a",
+      "col_1": "Framer",
+      "col_2": "https://framer.com",
+      "col_3": "Website Builder",
+      "col_4": "High-fidelity visual website builder for startups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58aaf25c-f698-8303-b320-819ee5debc78",
+      "col_1": "WordPress.com",
+      "col_2": "https://wordpress.com",
+      "col_3": "Website Builder",
+      "col_4": "Easy hosted version of WordPress for site building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d1af25c-f698-83c9-aee9-01c5d96f9a8d",
+      "col_1": "Squarespace",
+      "col_2": "https://squarespace.com",
+      "col_3": "Website Builder",
+      "col_4": "All-in-one platform for websites, blogs, stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d5af25c-f698-83db-acb5-014d39ee48ac",
+      "col_1": "Dorik",
+      "col_2": "https://dorik.com",
+      "col_3": "Website Builder",
+      "col_4": "Simple website builder for landing pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc7af25c-f698-8390-87f7-01cd535f0705",
+      "col_1": "Wix",
+      "col_2": "https://wix.com",
+      "col_3": "Website Builder",
+      "col_4": "Drag-and-drop website creator for beginners & SMBs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-8379-9318-8106d9ff7998",
+      "col_1": "Tilda",
+      "col_2": "https://tilda.cc",
+      "col_3": "Website Builder",
+      "col_4": "Minimal website builder with pre-built blocks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea9af25c-f698-8271-b73a-81917b584450",
+      "col_1": "Zyro",
+      "col_2": "https://zyro.com",
+      "col_3": "Website Builder",
+      "col_4": "AI-powered website builder.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-8335-9039-8189a07a3aac",
+      "col_1": "Webflow",
+      "col_2": "https://webflow.com",
+      "col_3": "Website Builder",
+      "col_4": "Visual builder for responsive websites with CMS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb2af25c-f698-8255-844b-01f38e6f2e70",
+      "col_1": "Bubble",
+      "col_2": "https://bubble.io",
+      "col_3": "App Builder",
+      "col_4": "Build full web apps without coding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f34af25c-f698-83a8-b219-01f3c9cbb7ea",
+      "col_1": "Adalo",
+      "col_2": "https://adalo.com",
+      "col_3": "App Builder",
+      "col_4": "Mobile app creation with drag-and-drop UI.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

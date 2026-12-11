@@ -1,0 +1,196 @@
+{
+  "slug": "courses",
+  "notionId": "930af25c-f698-82d6-94b1-81daf5b9f49a",
+  "dbId": "8f6af25c-f698-835d-8650-01b62f6fdd5d",
+  "pageId": "bb7bfd61-9f43-473b-9e54-69cb0768c6b6",
+  "pageTitle": "Online Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 29 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 122 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ddbaf25c-f698-8206-a7e2-019a3ae9a96e",
+      "col_1": "ActionVFX Academy",
+      "col_2": "https://www.actionvfx.com/academy/courses",
+      "col_3": "Paid Course",
+      "col_4": "VFX learning resources covering compositing, practical effects integration, green-screen work, tracking, and filmmaking techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5eaf25c-f698-8337-926b-81ea4c8407e5",
+      "col_1": "Foundry Learn",
+      "col_2": "https://learn.foundry.com/",
+      "col_3": "Paid Course",
+      "col_4": "Official training resources for Nuke, Mari, Katana, and other Foundry tools used in professional VFX pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9aaf25c-f698-83ac-932c-81f5f8a86817",
+      "col_1": "Houdini Courses — SideFX",
+      "col_2": "https://www.sidefx.com/learn-main-menu/start-here/",
+      "col_3": "Paid Course",
+      "col_4": "Official Houdini learning resources covering procedural modeling, FX, simulations, animation, lighting, rendering, and production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dffaf25c-f698-83c4-bcb9-015bdc397f9d",
+      "col_1": "Gnomon",
+      "col_2": "https://www.gnomon.edu/",
+      "col_3": "Paid Course",
+      "col_4": "Industry-focused education covering VFX, 3D, animation, game art, modeling, texturing, lighting, compositing, and visual effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d8af25c-f698-83ea-ba07-81abf1c0805d",
+      "col_1": "CG Cookie",
+      "col_2": "https://cgcookie.com/",
+      "col_3": "Paid Course",
+      "col_4": "Blender-focused learning platform with courses and tutorials covering 3D modeling, animation, simulations, procedural workflows, and VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb1af25c-f698-82f3-aa35-815195b564f9",
+      "col_1": "Unity VFX Graph - Beginner To Intermediate",
+      "col_2": "https://www.udemy.com/course/unity-visual-effect-graph-beginner-to-intermediate/",
+      "col_3": "Paid Course",
+      "col_4": "Learn the new Visual Effect tool from Unity and start making some awesome Magic Effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "559af25c-f698-82f1-809a-8119f6d77351",
+      "col_1": "Introduction to Nuke VFX Compositing: The Essentials - NK101",
+      "col_2": "https://www.udemy.com/course/introduction-to-nuke-compositing-nk101/",
+      "col_3": "Paid Course",
+      "col_4": "A full Nuke visual effects training course for VFX Compositing in Nuke. Final project of a Junior Compositor shot!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80aaf25c-f698-83a5-b6e5-811b200336e3",
+      "col_1": "CG Spectrum",
+      "col_2": "https://www.cgspectrum.com/courses/visual-effects",
+      "col_3": "Paid Course",
+      "col_4": "Online training in VFX, 3D animation, game development, compositing, modeling, lighting, and other digital-production disciplines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74baf25c-f698-8376-917e-81972bb002fd",
+      "col_1": "Unreal Engine 5: One Course Solution For Niagara VFX",
+      "col_2": "https://www.udemy.com/course/unreal-engine-5-one-course-solution-for-niagara-vfx/",
+      "col_3": "Paid Course",
+      "col_4": "Use Niagara to create stunning, game-ready VFX in Unreal Engine 5 through a step by step approach",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c18af25c-f698-8287-83f1-81a8fbeb33ae",
+      "col_1": "Rebelway",
+      "col_2": "https://www.rebelway.net/",
+      "col_3": "Paid Course",
+      "col_4": "Specialized online VFX education covering Houdini FX, environment creation, real-time VFX, destruction, simulations, and cinematic effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0faf25c-f698-821d-b3be-019efb374387",
+      "col_1": "The Complete Adobe After Effects Bootcamp: Basic to Advanced",
+      "col_2": "https://www.udemy.com/course/after-effects-cc-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Adobe After Effects CC: Master Motion Graphics, VFX Visual Effects, VFX Compositing with 55+ Real World Project",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "921af25c-f698-8225-b584-81614e0ffdfc",
+      "col_1": "School of Motion",
+      "col_2": "https://www.schoolofmotion.com/courses",
+      "col_3": "Paid Course",
+      "col_4": "Structured online courses in motion design, After Effects, Cinema 4D, animation, compositing, and related visual-effects skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbfaf25c-f698-83af-a4fd-81159ff5f381",
+      "col_1": "After Effects CC Masters: VFX, Motion Graphics, Animation+",
+      "col_2": "https://www.udemy.com/course/after-effects-cc/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Beginner to Advanced Adobe After Effects CC: Motion Graphics, Kinetic Typography, Visual Effects VFX, Animation+",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6baf25c-f698-822b-a797-817b0cf54e06",
+      "col_1": "Video Copilot Tutorials",
+      "col_2": "https://www.videocopilot.net/tutorials/",
+      "col_3": "Paid Course",
+      "col_4": "Extensive After Effects and VFX tutorials covering compositing, motion graphics, 3D, effects, tracking, and cinematic workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

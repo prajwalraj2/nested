@@ -1,0 +1,138 @@
+{
+  "slug": "roombooking",
+  "notionId": "533af25c-f698-827b-9e03-01648e635ff3",
+  "dbId": "d0faf25c-f698-8337-99d0-01fa100bdd5f",
+  "pageId": "dd8f9080-b075-489d-9279-d887c28d04cc",
+  "pageTitle": "Meeting room and resource booking tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "194af25c-f698-8230-8600-81d78bfb02e3",
+      "col_1": "Resource Guru",
+      "col_2": "https://resourceguruapp.com/",
+      "col_3": "Schedules shared resources and equipment alongside people and project assignments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d95af25c-f698-8236-a21c-812205ea4990",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Can schedule rooms and shared resources when the organization's Google Workspace administrator has configured them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8daaf25c-f698-82a6-a114-01819c936c17",
+      "col_1": "Eptura",
+      "col_2": "https://eptura.com/",
+      "col_3": "Workplace and space-management solutions, including meeting-room and resource scheduling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-835e-abd8-01082f72c17f",
+      "col_1": "Microsoft Teams Rooms",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-teams/microsoft-teams-rooms",
+      "col_3": "Meeting-room technology for hybrid meetings and shared conference spaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70caf25c-f698-8275-a26a-81568a475db1",
+      "col_1": "Microsoft Outlook Calendar",
+      "col_2": "https://outlook.office.com/calendar/",
+      "col_3": "Can book rooms and other configured resources through an organization's Microsoft 365 environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-8305-a671-01eca449eb91",
+      "col_1": "Envoy",
+      "col_2": "https://envoy.com/",
+      "col_3": "Workplace management platform with room and desk booking features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "997af25c-f698-8210-bda3-01404fb4b163",
+      "col_1": "Skedda",
+      "col_2": "https://www.skedda.com/",
+      "col_3": "Meeting-room and workplace resource booking with availability and reservation management. Skedda",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbeaf25c-f698-83bb-aa19-817b34d9aed8",
+      "col_1": "Condeco",
+      "col_2": "https://www.condecosoftware.com/",
+      "col_3": "Workplace scheduling and meeting-room booking solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-820b-a4c8-018368b4a738",
+      "col_1": "Joan",
+      "col_2": "https://www.getjoan.com/",
+      "col_3": "Meeting-room and workspace booking solutions with room display options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d50af25c-f698-832a-b9f8-01fd9c49c794",
+      "col_1": "Robin",
+      "col_2": "https://robinpowered.com/",
+      "col_3": "Workplace scheduling and room-booking software for offices and hybrid teams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "selfhostednodes",
+  "notionId": "734af25c-f698-8210-a3e3-811cb313922e",
+  "dbId": "ed5af25c-f698-8242-9765-01588604cef1",
+  "pageId": "1b1939aa-2201-4ea9-a421-ad2f1f2fdbdf",
+  "pageTitle": "Self-Hosted Node Software",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "05faf25c-f698-83b4-9ddd-8131d9cf5e20",
+      "col_1": "Bitcoin Core",
+      "col_2": "https://bitcoincore.org/en/",
+      "col_3": "Reference implementation for running a Bitcoin full node. Downloads and verifies blockchain data and provides interfaces for applications that need direct access to Bitcoin node functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c14af25c-f698-8302-ae22-81890be2972a",
+      "col_1": "Reth",
+      "col_2": "https://reth.rs/",
+      "col_3": "Rust-based Ethereum execution client designed for modularity and performance. A useful option for developers exploring Ethereum client implementations or operating alternative execution infrastructure.\n\nethereum.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d38af25c-f698-8381-8d45-8176e6808e22",
+      "col_1": "Sui Full Node",
+      "col_2": "https://docs.sui.io/operators/full-node",
+      "col_3": "Runs a Sui full node that independently verifies network data and serves blockchain queries to applications. Requires careful planning for hardware, storage, syncing, and updates.\n\nSui Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "083af25c-f698-8256-8b46-0197f2da91c0",
+      "col_1": "Hyperledger Besu",
+      "col_2": "https://besu.hyperledger.org/",
+      "col_3": "Java-based Ethereum client supporting public Ethereum networks and permissioned networks. Offers JSON-RPC interfaces and features useful for enterprise blockchain applications.\n\nethereum.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffeaf25c-f698-82b9-afbf-813d2bba13b5",
+      "col_1": "Nethermind",
+      "col_2": "https://www.nethermind.io/",
+      "col_3": "Ethereum execution client built with .NET, offering node operation, RPC access, tracing, and monitoring features. Useful for developers who want an alternative to Geth.\n\nEthereum Launchpad",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-839a-af87-81b159702edc",
+      "col_1": "Geth (Go Ethereum)",
+      "col_2": "https://geth.ethereum.org/",
+      "col_3": "Widely used Ethereum execution client for syncing blockchain data, executing transactions, and exposing RPC endpoints to applications. For a current Ethereum mainnet node, it must work alongside a consensus client.\n\nethereum.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-83e4-88fd-01cf3c501857",
+      "col_1": "Agave Validator",
+      "col_2": "https://docs.anza.xyz/",
+      "col_3": "Solana validator software maintained by Anza. Supports running Solana nodes and interacting with the network; running production infrastructure requires substantial hardware and operational knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54baf25c-f698-82ea-8687-81fae64889ab",
+      "col_1": "Erigon",
+      "col_2": "https://github.com/erigontech/erigon",
+      "col_3": "Ethereum execution client designed with an emphasis on performance and efficient blockchain data storage. More suitable for developers and operators comfortable managing node resources and configuration.\n\nEthereum Launchpad",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

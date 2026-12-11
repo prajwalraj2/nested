@@ -1,0 +1,98 @@
+{
+  "slug": "localevents",
+  "notionId": "681af25c-f698-823f-bc50-81cffb2f60c5",
+  "dbId": "2dbaf25c-f698-821b-9a70-81bbdeac7f2e",
+  "pageId": "6ef51ba9-1638-42f2-9dbb-3da8b7e0d2ed",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "9afaf25c-f698-83cc-85e7-817876656888",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com",
+      "col_3": "Community platform for discovering and joining local tech groups, meetups, workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67faf25c-f698-834d-a068-8127228d97dd",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration and ticketing platform for tech conferences, workshops, meetups, and professional events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c67af25c-f698-83cb-bd0e-01b9dd0b9dfc",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Event discovery and ticketing platform for tech conferences, workshops, meetups, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbcaf25c-f698-83a3-ae8c-815b244a59c3",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Event platform for discovering and hosting tech events, conferences, workshops, and community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4baaf25c-f698-82b0-a7ba-811aa9f3dcbb",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/",
+      "col_3": "Community platform for discovering tech events, developer communities, workshops, and networking opportunities.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

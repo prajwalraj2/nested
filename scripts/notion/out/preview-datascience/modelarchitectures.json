@@ -1,0 +1,138 @@
+{
+  "slug": "modelarchitectures",
+  "notionId": "4d3af25c-f698-8250-87b7-8160da4b83c0",
+  "dbId": "5c3af25c-f698-83a7-9cc7-8117334fce42",
+  "pageId": "ab244281-87dd-4a83-a57f-21578254df23",
+  "pageTitle": "Model Architectures & Components",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8a4af25c-f698-8345-a15c-81c1bc322458",
+      "col_1": "Hugging Face Model Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Discover pretrained models, model architectures, and reusable checkpoints.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b22af25c-f698-8233-9767-815825c6da91",
+      "col_1": "Neural Network Intelligence (NNI)",
+      "col_2": "https://nni.readthedocs.io/",
+      "col_3": "Tools for neural architecture search and model experimentation; check current project activity before adopting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae6af25c-f698-82a1-aa7b-81bf82bb82e5",
+      "col_1": "torchvision Models",
+      "col_2": "https://pytorch.org/vision/stable/models.html",
+      "col_3": "Reference implementations and pretrained models for common computer vision tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "749af25c-f698-82a9-be90-01f0c5549bff",
+      "col_1": "TorchVision Ops",
+      "col_2": "https://pytorch.org/vision/stable/ops.html",
+      "col_3": "Reusable computer vision operators such as region-of-interest operations and non-maximum suppression.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34baf25c-f698-8287-9a2e-81135bbb49c4",
+      "col_1": "Hugging Face Diffusers",
+      "col_2": "https://huggingface.co/docs/diffusers",
+      "col_3": "Components and pipelines for diffusion models and generative image, audio, and video systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "222af25c-f698-82ed-a76c-0103f709c1fc",
+      "col_1": "Hugging Face Transformers",
+      "col_2": "https://huggingface.co/docs/transformers",
+      "col_3": "Implementations and pretrained checkpoints for transformers across NLP, vision, audio, and multimodal tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-827d-a4b6-01bc3631a692",
+      "col_1": "Keras Applications",
+      "col_2": "https://keras.io/api/applications/",
+      "col_3": "Pretrained neural network architectures for vision and related applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64aaf25c-f698-831e-a0fb-81288cf66b08",
+      "col_1": "timm",
+      "col_2": "https://huggingface.co/docs/timm",
+      "col_3": "Collection of image models, pretrained weights, layers, and training utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97baf25c-f698-83e2-8d3b-81e7c113cacf",
+      "col_1": "PyTorch Geometric",
+      "col_2": "https://pytorch-geometric.readthedocs.io/",
+      "col_3": "Neural network layers and models for graph-structured data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3baaf25c-f698-82b3-aa41-81fc96dc6537",
+      "col_1": "DGL — Deep Graph Library",
+      "col_2": "https://www.dgl.ai/",
+      "col_3": "Framework for implementing graph neural networks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

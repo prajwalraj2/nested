@@ -1,0 +1,284 @@
+{
+  "slug": "courses",
+  "notionId": "5cfaf25c-f698-839e-bdbd-8137e96a079c",
+  "dbId": "542af25c-f698-8372-9c25-018c7a2f0681",
+  "pageId": "9bf70205-523d-4ece-aa3a-55b24695b98c",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 116 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "155af25c-f698-8398-bba9-0132417ba0fc",
+      "col_1": "edX – Blockchain",
+      "col_2": "https://www.edx.org/learn/blockchain",
+      "col_3": "Free to Audit",
+      "col_4": "University and professional blockchain courses covering distributed ledgers, Ethereum, smart contracts, applications, and blockchain architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-8364-a3c0-014460102bb3",
+      "col_1": "Blockchain Developer Bootcamp",
+      "col_2": "https://github.com/ConsenSys-Academy/Blockchain-Developer-Bootcamp",
+      "col_3": "Free Course",
+      "col_4": "Open-source version of ConsenSys Academy's Blockchain Developer Bootcamp",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c14af25c-f698-825c-82f2-817366dc27f2",
+      "col_1": "freeCodeCamp – Blockchain & Web3 Courses",
+      "col_2": "https://www.freecodecamp.org/news/tag/blockchain/",
+      "col_3": "Free Course",
+      "col_4": "Free long-form programming courses covering Solidity, Ethereum, smart contracts, Web3, DeFi, and blockchain development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a8af25c-f698-828d-a4bb-811cdb349625",
+      "col_1": "Blockchain and Bitcoin Fundamentals",
+      "col_2": "https://www.udemy.com/course/blockchain-and-bitcoin-fundamentals",
+      "col_3": "Paid Course",
+      "col_4": "Learn the key elements of blockchain and Bitcoin in this bestselling video course and accompanying PDF glossary.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54eaf25c-f698-8277-8fd3-814b92720293",
+      "col_1": "Speedrun Ethereum",
+      "col_2": "https://speedrunethereum.com/",
+      "col_3": "Free Course",
+      "col_4": "Hands-on Ethereum curriculum where developers build progressively more advanced smart-contract and dApp projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d27af25c-f698-83cb-ba96-012973f7899f",
+      "col_1": "Ethereum Blockchain Developer Bootcamp With Solidity (2024)",
+      "col_2": "https://www.udemy.com/course/blockchain-developer",
+      "col_3": "Paid Course",
+      "col_4": "Become An Ethereum Blockchain Developer With One Course. Master Solidity, Web3.JS, Truffle, Metamask, Remix & More.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a9af25c-f698-8211-9778-01997ce15c6e",
+      "col_1": "RareSkills Blockchain Bootcamp",
+      "col_2": "https://www.rareskills.io/",
+      "col_3": "Paid Course",
+      "col_4": "Advanced blockchain engineering education covering Solidity, EVM internals, DeFi, smart-contract security, and protocol development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40baf25c-f698-8241-9514-81db51a846c8",
+      "col_1": "Blockchain A-Z",
+      "col_2": "https://www.udemy.com/course/build-your-blockchain-az",
+      "col_3": "Paid Course",
+      "col_4": "Harness the power of the most disruptive technology since the internet through real life examples! Master Blockchain Now",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "078af25c-f698-834a-bbc6-01ef2b495808",
+      "col_1": "Dapp University",
+      "col_2": "https://www.dappuniversity.com/",
+      "col_3": "Paid Course",
+      "col_4": "Practical blockchain-development courses and tutorials covering Solidity, Ethereum, smart contracts, React, Web3, and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c8af25c-f698-83d9-a0fb-01e045f969ae",
+      "col_1": "Blockchain Developer",
+      "col_2": "https://www.udacity.com/course/blockchain-developer--nd1310",
+      "col_3": "Paid Course",
+      "col_4": "Master blockchain, from fundamentals to smart contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "223af25c-f698-8267-ada2-019f658dc7e3",
+      "col_1": "ZK Learning / ZK Hack",
+      "col_2": "https://zkhack.dev/",
+      "col_3": "Free Course",
+      "col_4": "Technical learning and workshops focused on zero-knowledge proofs, cryptography, zkVMs, and zero-knowledge blockchain development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e09af25c-f698-8239-b8b7-8136b5a708ea",
+      "col_1": "Chainlink Developer Bootcamp",
+      "col_2": "https://chain.link/bootcamps",
+      "col_3": "Free Course",
+      "col_4": "Developer education covering smart contracts and Chainlink technologies, including data feeds, automation, VRF, and decentralized oracle infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09baf25c-f698-8327-af99-01ab93059379",
+      "col_1": "Blockchain With Solidity",
+      "col_2": "https://www.udacity.com/course/blockchain-with-solidity--cd13282",
+      "col_3": "Paid Course",
+      "col_4": "This introductory Solidity course covers essential topics for aspiring blockchain developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "459af25c-f698-822c-9129-01329580473f",
+      "col_1": "Aptos Learn",
+      "col_2": "https://learn.aptoslabs.com/",
+      "col_3": "Free Course",
+      "col_4": "Developer learning resources covering Move, smart contracts, Aptos development, transactions, and decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d8af25c-f698-834c-af66-012d19d9e7d9",
+      "col_1": "Alchemy University",
+      "col_2": "https://www.alchemy.com/university",
+      "col_3": "Free Course",
+      "col_4": "Web3 developer education covering Ethereum, Solidity, smart contracts, APIs, NFTs, dApps, and blockchain infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-826e-85c2-811bfa895263",
+      "col_1": "Ethereum and Solidity: The Complete Developer's Guide",
+      "col_2": "https://www.udemy.com/course/ethereum-and-solidity-the-complete-developers-guide",
+      "col_3": "Paid Course",
+      "col_4": "Use Ethereum, Solidity, and Smart Contracts to build production-ready apps based on the blockchain",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e0af25c-f698-82ce-ae83-01a58cf5bf74",
+      "col_1": "Polkadot Developer Docs",
+      "col_2": "https://docs.polkadot.com/",
+      "col_3": "Free Course",
+      "col_4": "Technical learning resources for building blockchains and applications with the Polkadot SDK and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "176af25c-f698-8244-a97b-018d09e8729c",
+      "col_1": "CryptoZombies",
+      "col_2": "https://cryptozombies.io/",
+      "col_3": "Free Course",
+      "col_4": "Interactive, game-based course for learning Solidity and smart-contract development by building an onchain game.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "093af25c-f698-83c7-9f3e-81af7226a0f5",
+      "col_1": "Blockchain Revolution Specialization",
+      "col_2": "https://www.coursera.org/specializations/blockchain-revolution-enterprise",
+      "col_3": "Free to Audit",
+      "col_4": "Learn the fundamentals of blockchain technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4deaf25c-f698-8321-b7af-01fb382f9bb6",
+      "col_1": "Polkadot Blockchain Academy",
+      "col_2": "https://polkadot-blockchain-academy.github.io/pba-content/",
+      "col_3": "Free Course",
+      "col_4": "Intensive blockchain-development curriculum covering cryptography, blockchain architecture, Substrate, Polkadot SDK, Rust, and protocol development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "282af25c-f698-839f-9f0c-018d5b572036",
+      "col_1": "Ethereum Developer Resources",
+      "col_2": "https://ethereum.org/developers/learning-tools/",
+      "col_3": "Free Course",
+      "col_4": "Official Ethereum learning hub with tutorials, documentation, developer courses, coding resources, and tools for building on Ethereum.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a76af25c-f698-83d8-b2f3-814d3ff3ab01",
+      "col_1": "Blockchain Specialization",
+      "col_2": "https://www.coursera.org/specializations/blockchain",
+      "col_3": "Free to Audit",
+      "col_4": "Learn how the blockchain is leading to a paradigm shift in decentralized application programming",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1caf25c-f698-827d-ad56-01d79d8cf266",
+      "col_1": "Metaschool",
+      "col_2": "https://metaschool.so/",
+      "col_3": "Free Course",
+      "col_4": "Interactive Web3 developer courses covering Solidity, Ethereum, smart contracts, dApps, DeFi, and multiple blockchain ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "266af25c-f698-82ca-84a0-01e06fb3e837",
+      "col_1": "Cyfrin Updraft",
+      "col_2": "https://www.cyfrin.io/products/education",
+      "col_3": "Free Course",
+      "col_4": "Developer-focused Web3 education covering Solidity, Foundry, smart-contract security, testing, DeFi, and professional blockchain development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1daf25c-f698-820c-a238-813bfc284607",
+      "col_1": "Web3 University",
+      "col_2": "https://www.web3.university/",
+      "col_3": "Free Course",
+      "col_4": "Developer-oriented educational resources covering blockchain, Solidity, smart contracts, Web3 applications, and ecosystem technologies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

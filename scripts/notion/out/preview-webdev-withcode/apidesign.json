@@ -1,0 +1,180 @@
+{
+  "slug": "apidesign",
+  "notionId": "2b9af25c-f698-825b-b0b0-01f438c3ba38",
+  "dbId": "e03af25c-f698-82bc-8a19-01b5137d4ca7",
+  "pageId": "61026130-61d9-4824-bb8b-1cff85b58c0f",
+  "pageTitle": "API Design & Specification",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c26af25c-f698-8302-9bfd-013216842f72",
+      "col_1": "Pact",
+      "col_2": "https://pact.io/",
+      "col_3": "Consumer-driven contract testing framework that verifies interactions between services against agreed request and response expectations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "446af25c-f698-8378-9f08-81280ca2cec1",
+      "col_1": "Smithy",
+      "col_2": "https://smithy.io/",
+      "col_3": "Interface definition language for modeling APIs and services, supporting validation and code generation across multiple protocols and languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd0af25c-f698-83ef-bbb0-81b227eb63f9",
+      "col_1": "JSON Schema",
+      "col_2": "https://json-schema.org/",
+      "col_3": "Vocabulary for describing and validating JSON data structures, useful for API payloads, configuration, and request or response contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce8af25c-f698-83c4-9522-01a38959cf80",
+      "col_1": "RAML",
+      "col_2": "https://raml.org/",
+      "col_3": "REST API modeling language for describing resources, methods, data types, and reusable API definitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d2af25c-f698-834f-a66c-81087c428b4e",
+      "col_1": "GraphQL Schema Language",
+      "col_2": "https://graphql.org/",
+      "col_3": "Defines GraphQL types, fields, queries, mutations, and relationships that form the contract between a GraphQL server and its clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e1af25c-f698-83ac-92d5-01edf83524a2",
+      "col_1": "API Blueprint",
+      "col_2": "https://apiblueprint.org/",
+      "col_3": "Markdown-based API description format for documenting HTTP interfaces; primarily relevant to projects already using the format.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6faf25c-f698-824e-81fd-01fdc45f5a5d",
+      "col_1": "Buf",
+      "col_2": "https://buf.build/",
+      "col_3": "Toolchain for Protocol Buffers that supports schema linting, breaking-change detection, code generation, and schema management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-8327-9765-812b4ab2a1e0",
+      "col_1": "TypeSpec",
+      "col_2": "https://typespec.io/",
+      "col_3": "Language for describing API contracts and data models that can generate OpenAPI and other service definitions from a concise source.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbdaf25c-f698-8269-bc5d-810d5dd8fe8c",
+      "col_1": "Spectral",
+      "col_2": "https://github.com/stoplightio/spectral",
+      "col_3": "Flexible API description linter that applies configurable rules to OpenAPI, AsyncAPI, and other structured specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e07af25c-f698-8333-8651-01a44b8ea2aa",
+      "col_1": "Protocol Buffers",
+      "col_2": "https://protobuf.dev/",
+      "col_3": "Language-neutral schema and serialization system used to define structured messages and service contracts, commonly with gRPC.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d78af25c-f698-8395-b4ff-817637638050",
+      "col_1": "AsyncAPI",
+      "col_2": "https://www.asyncapi.com/",
+      "col_3": "Specification for event-driven APIs and asynchronous messaging systems, including message channels, operations, and protocol bindings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "502af25c-f698-82da-919a-0177343d3034",
+      "col_1": "Redocly",
+      "col_2": "https://redocly.com/",
+      "col_3": "API tooling for authoring, validating, linting, and managing OpenAPI definitions and API standards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-828b-9e15-015997574391",
+      "col_1": "Apidog",
+      "col_2": "https://apidog.com/",
+      "col_3": "API design platform combining specification editing, schema modeling, request testing, and documentation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89daf25c-f698-820b-ab86-0134a40a7b9b",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "API design platform for creating OpenAPI specifications, modeling schemas, and establishing consistent API design workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61daf25c-f698-8361-8215-0171cbf85646",
+      "col_1": "Swagger Editor",
+      "col_2": "https://editor.swagger.io/",
+      "col_3": "Browser-based editor for writing and validating OpenAPI definitions with immediate feedback on specification errors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f82af25c-f698-836e-9841-81f0662d8d13",
+      "col_1": "OpenAPI Specification",
+      "col_2": "https://www.openapis.org/",
+      "col_3": "Industry-standard, language-agnostic specification for describing HTTP APIs, including endpoints, parameters, request bodies, responses, and authentication.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "xtools",
+  "notionId": "e6faf25c-f698-82f1-b3ba-011f1aaa5238",
+  "dbId": "195af25c-f698-838c-a3f7-810f6a04dac5",
+  "pageId": "c2210aad-a06c-44c8-84aa-311e22435950",
+  "pageTitle": "X professional and publishing Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7b7af25c-f698-83ea-a310-81d074864f8e",
+      "col_1": "X",
+      "col_2": "https://x.com/",
+      "col_3": "Publish posts, reply to conversations, manage lists, and interact with audiences directly on X.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-8365-b587-019ec3b608e1",
+      "col_1": "X Help Center",
+      "col_2": "https://help.x.com/",
+      "col_3": "Official documentation for account management, publishing, analytics, safety, and platform features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d85af25c-f698-8365-ac76-8152a4cccbb7",
+      "col_1": "X Business",
+      "col_2": "https://business.x.com/",
+      "col_3": "Official business resources for using X to communicate with customers and promote brands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5aaf25c-f698-8260-b23a-81f5a475a0ca",
+      "col_1": "X Ads Manager",
+      "col_2": "https://ads.x.com/",
+      "col_3": "Create, manage, and measure advertising campaigns on X.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3aaf25c-f698-825d-b72e-01e68a32f980",
+      "col_1": "X Pro",
+      "col_2": "https://pro.x.com/",
+      "col_3": "Advanced multi-column interface for monitoring timelines, lists, searches, and conversations; availability may depend on the current X subscription and account requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "318af25c-f698-838d-bf1a-011cb66ab642",
+      "col_1": "X Developer Platform",
+      "col_2": "https://developer.x.com/",
+      "col_3": "Documentation and API resources for approved integrations, publishing workflows, and programmatic access to X data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "loadbalancing",
+  "notionId": "ecfaf25c-f698-828a-a66a-81f59721c286",
+  "dbId": "abdaf25c-f698-8222-8cd9-81526ec24b4a",
+  "pageId": "c6fc9eb4-6fd7-43b7-a840-661464c829d9",
+  "pageTitle": "Load Balancing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d3eaf25c-f698-8261-bc81-816febf052d6",
+      "col_1": "MetalLB",
+      "col_2": "https://metallb.io/",
+      "col_3": "Load-balancer implementation for bare-metal Kubernetes clusters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "660af25c-f698-834d-a91a-8107afee8fb2",
+      "col_1": "Citrix ADC",
+      "col_2": "https://www.citrix.com/products/citrix-adc/",
+      "col_3": "Application delivery controller providing load balancing and traffic management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a4af25c-f698-82f1-a353-01493a1821df",
+      "col_1": "Cloudflare Load Balancing",
+      "col_2": "https://www.cloudflare.com/load-balancing/",
+      "col_3": "Global traffic distribution with health checks and intelligent failover.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d4af25c-f698-82bd-81e3-01854d61a7f0",
+      "col_1": "Google Cloud Load Balancing",
+      "col_2": "https://cloud.google.com/load-balancing",
+      "col_3": "Globally distributed managed load balancing across Google Cloud services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2aaf25c-f698-82ec-86e1-014428200944",
+      "col_1": "Azure Load Balancer",
+      "col_2": "https://azure.microsoft.com/products/load-balancer",
+      "col_3": "Managed Layer 4 load balancing for Azure workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7baf25c-f698-83e6-8d8a-012f0dc26078",
+      "col_1": "AWS Elastic Load Balancing",
+      "col_2": "https://aws.amazon.com/elasticloadbalancing/",
+      "col_3": "Managed load balancing across AWS applications and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c78af25c-f698-8263-9e67-01f71ff7fced",
+      "col_1": "Traefik",
+      "col_2": "https://traefik.io/",
+      "col_3": "Cloud-native reverse proxy and load balancer with automatic service discovery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-82fe-a32f-8148b8d9a696",
+      "col_1": "Envoy Proxy",
+      "col_2": "https://www.envoyproxy.io/",
+      "col_3": "High-performance L4/L7 proxy designed for modern distributed applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d4af25c-f698-824a-906f-8170b390f79d",
+      "col_1": "NGINX",
+      "col_2": "https://nginx.org/",
+      "col_3": "Web server and reverse proxy widely used for HTTP load balancing and traffic management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22daf25c-f698-82f9-8734-81b00d907d21",
+      "col_1": "LVS",
+      "col_2": "https://www.linuxvirtualserver.org/",
+      "col_3": "Linux-based Layer 4 load-balancing framework for highly available services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "437af25c-f698-83cf-ae01-81bd63a296ee",
+      "col_1": "HAProxy",
+      "col_2": "https://www.haproxy.org/",
+      "col_3": "High-performance open-source load balancer and reverse proxy for TCP and HTTP traffic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "740af25c-f698-827b-89c3-812a5bbe9191",
+      "col_1": "Caddy",
+      "col_2": "https://caddyserver.com/",
+      "col_3": "Modern web server and reverse proxy with load-balancing capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

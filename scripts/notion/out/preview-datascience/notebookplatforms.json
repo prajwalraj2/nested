@@ -1,0 +1,152 @@
+{
+  "slug": "notebookplatforms",
+  "notionId": "4baaf25c-f698-83c7-87ab-81dd6216cdb0",
+  "dbId": "9e4af25c-f698-82c9-b0e8-0168ae8fda86",
+  "pageId": "45eba7a4-7477-4480-b316-021d82801b15",
+  "pageTitle": "Notebook Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d1eaf25c-f698-826e-b4e0-01f3520118ed",
+      "col_1": "JetBrains Datalore",
+      "col_2": "https://datalore.jetbrains.com/",
+      "col_3": "Cloud notebook platform supporting Python, SQL, interactive visualizations, and collaborative analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5caf25c-f698-82a5-9079-8190139fa8f8",
+      "col_1": "Microsoft Fabric Notebooks",
+      "col_2": "https://learn.microsoft.com/en-us/fabric/data-engineering/how-to-use-notebook",
+      "col_3": "Notebook environment integrated with Microsoft Fabric for data engineering, analytics, and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2efaf25c-f698-8289-b2f1-014e83ebe9b5",
+      "col_1": "Amazon SageMaker Studio",
+      "col_2": "https://aws.amazon.com/sagemaker/",
+      "col_3": "Managed environment for developing, running, and collaborating on data science and machine learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a80af25c-f698-83fd-8a71-0160216091dc",
+      "col_1": "Databricks Notebooks",
+      "col_2": "https://www.databricks.com/product/notebooks",
+      "col_3": "Collaborative notebooks integrated with data engineering, distributed processing, and machine learning on Databricks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "becaf25c-f698-8329-b884-010a135e0fa2",
+      "col_1": "Hex",
+      "col_2": "https://hex.tech/",
+      "col_3": "Collaborative notebook environment combining SQL, Python, data apps, and analytics workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cdaf25c-f698-82af-83ce-014bddeadfcc",
+      "col_1": "Deepnote",
+      "col_2": "https://deepnote.com/",
+      "col_3": "Collaborative data science notebooks with shared workspaces, integrations, and team-oriented workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c20af25c-f698-8246-afee-01b4383cecdf",
+      "col_1": "marimo",
+      "col_2": "https://marimo.io/",
+      "col_3": "Reactive Python notebook that automatically updates dependent cells and supports reproducible, executable notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c45af25c-f698-82a1-9714-01df76c7ebfb",
+      "col_1": "Kaggle Notebooks",
+      "col_2": "https://www.kaggle.com/code",
+      "col_3": "Hosted notebooks integrated with datasets, competitions, and machine learning projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cfaf25c-f698-839b-881c-8183f0e4356c",
+      "col_1": "Polynote",
+      "col_2": "https://polynote.org/",
+      "col_3": "Open-source notebook environment with support for multiple languages, including Scala and Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "101af25c-f698-839e-bc09-0113ea378478",
+      "col_1": "Google Colab",
+      "col_2": "https://colab.research.google.com/",
+      "col_3": "Hosted Python notebooks with collaboration features and access to optional GPU and TPU compute.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "557af25c-f698-83ff-97ba-81613b04331e",
+      "col_1": "JupyterLab",
+      "col_2": "https://jupyter.org/",
+      "col_3": "Web-based interactive development environment for notebooks, terminals, files, and data science workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f5af25c-f698-8272-b3e0-81d8ff93fff3",
+      "col_1": "Jupyter Notebook",
+      "col_2": "https://jupyter.org/",
+      "col_3": "Open-source notebook application for running code, documenting analysis, and visualizing results interactively.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

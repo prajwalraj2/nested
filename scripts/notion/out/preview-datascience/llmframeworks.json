@@ -1,0 +1,152 @@
+{
+  "slug": "llmframeworks",
+  "notionId": "4c3af25c-f698-83c7-8242-81c701db16b8",
+  "dbId": "29aaf25c-f698-8287-b6b7-81d3e7a8a05a",
+  "pageId": "b3c14418-5997-4f0d-94fb-2eacc5b26d02",
+  "pageTitle": "LLM Application Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9fcaf25c-f698-8311-b0e7-81de2a9dc634",
+      "col_1": "PydanticAI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework for building typed, validated, and observable AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d2af25c-f698-820b-918b-81aec7beb80b",
+      "col_1": "Outlines",
+      "col_2": "https://github.com/dottxt-ai/outlines",
+      "col_3": "Constrain generation to structured formats and valid output patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "391af25c-f698-821f-80cd-0199b9236684",
+      "col_1": "Marvin",
+      "col_2": "https://www.askmarvin.ai/",
+      "col_3": "Developer tools for working with AI functions and structured language-model outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47eaf25c-f698-8360-a9cf-81fd5179cc77",
+      "col_1": "Instructor",
+      "col_2": "https://python.useinstructor.com/",
+      "col_3": "Extract structured, validated data from LLM outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "019af25c-f698-830b-a089-01983c2ef7dd",
+      "col_1": "Guidance",
+      "col_2": "https://github.com/guidance-ai/guidance",
+      "col_3": "Control model generation with structured constraints and programmatic templates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3baf25c-f698-8267-a805-01a7f389c91b",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Program and optimize language-model pipelines instead of relying entirely on hand-written prompts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d15af25c-f698-824c-beeb-01983d8f3b6c",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/",
+      "col_3": "SDK for integrating AI models into applications using plugins, functions, and orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fcaf25c-f698-8225-96a4-81de8b8881a8",
+      "col_1": "Haystack",
+      "col_2": "https://haystack.deepset.ai/",
+      "col_3": "Build modular search, RAG, and language-model pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dcaf25c-f698-8397-8f3e-01cde7775695",
+      "col_1": "LiteLLM",
+      "col_2": "https://www.litellm.ai/",
+      "col_3": "Unified interface for calling multiple model providers; also useful as a gateway.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a07af25c-f698-826a-a187-0173ce5a157e",
+      "col_1": "LlamaIndex",
+      "col_2": "https://www.llamaindex.ai/",
+      "col_3": "Framework for building LLM applications grounded in private and external data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e8af25c-f698-8202-bb71-015322447b5b",
+      "col_1": "Vercel AI SDK",
+      "col_2": "https://ai-sdk.dev/",
+      "col_3": "TypeScript toolkit for integrating models and streaming AI interfaces into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "787af25c-f698-83d9-a7ab-017691ecc699",
+      "col_1": "LangChain",
+      "col_2": "https://www.langchain.com/",
+      "col_3": "Framework ecosystem for connecting LLMs with tools, data sources, and application logic.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

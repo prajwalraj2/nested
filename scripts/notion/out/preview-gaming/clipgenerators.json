@@ -1,0 +1,145 @@
+{
+  "slug": "clipgenerators",
+  "notionId": "dd3af25c-f698-83e5-a27a-017805596f8d",
+  "dbId": "4b7af25c-f698-8304-883a-0116532f1ea7",
+  "pageId": "d14a6e8a-741b-4ea0-b467-bddcf0deffe0",
+  "pageTitle": "Automatic Highlight and Clip Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "020af25c-f698-82c6-89eb-01423955fd17",
+      "col_1": "YouTube Clips",
+      "col_2": "https://support.google.com/youtube/",
+      "col_3": "YouTube's clipping features may help create and share short segments from eligible videos or livestreams; availability depends on the content and current platform rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a8af25c-f698-821f-ba4c-81051c23a6b1",
+      "col_1": "Twitch Clips",
+      "col_2": "https://help.twitch.tv/s/article/how-to-use-clips",
+      "col_3": "Lets viewers and creators make short clips from eligible Twitch streams and share standout moments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "073af25c-f698-82ac-907a-01bea0afaa79",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Free recording and streaming software with replay-buffer functionality for saving recent gameplay; setup is more manual than AI highlight services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9caaf25c-f698-82b8-b149-8169b51dbe4d",
+      "col_1": "Xbox Game Bar",
+      "col_2": "https://support.microsoft.com/windows/",
+      "col_3": "Built into Windows, offering gameplay recording and manual capture shortcuts without needing a separate full editing application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a24af25c-f698-82f3-a57d-8178e97028a9",
+      "col_1": "Insights Capture",
+      "col_2": "https://insights.gg/",
+      "col_3": "Gameplay recording and clipping platform aimed at saving and sharing gaming moments; check current product availability and supported titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae0af25c-f698-834a-b692-015bf07b62b2",
+      "col_1": "NVIDIA App",
+      "col_2": "https://www.nvidia.com/en-us/software/nvidia-app/",
+      "col_3": "NVIDIA gaming software that includes recording and gameplay capture features on supported hardware; check current supported games for automatic highlights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "057af25c-f698-82af-b249-815f1dd74588",
+      "col_1": "SteelSeries Moments",
+      "col_2": "https://steelseries.com/gg/moments",
+      "col_3": "Gameplay clipping and highlight capture through SteelSeries GG, with features dependent on the game and current software support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce3af25c-f698-826d-b4fb-01b49098148a",
+      "col_1": "Medal",
+      "col_2": "https://medal.tv/",
+      "col_3": "Gaming clip capture and sharing platform with replay-buffer and clipping features; useful for saving standout plays.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c18af25c-f698-83c7-bd03-01058695b9e8",
+      "col_1": "Outplayed",
+      "col_2": "https://outplayed.tv/",
+      "col_3": "Gameplay capture and highlight application that automatically records moments in supported games and organizes clips by match.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c5af25c-f698-83cb-b349-011d61ca38a8",
+      "col_1": "Powder",
+      "col_2": "https://powder.gg/",
+      "col_3": "AI clipping tool designed to identify notable moments in gaming footage and streams, including game-specific highlights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26aaf25c-f698-82b0-9da9-819999ce8f39",
+      "col_1": "Eklipse",
+      "col_2": "https://eklipse.gg/",
+      "col_3": "AI-powered gaming highlight generator that can analyze supported streams or uploaded gameplay and produce clips for sharing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

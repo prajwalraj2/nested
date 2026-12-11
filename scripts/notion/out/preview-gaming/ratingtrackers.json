@@ -1,0 +1,152 @@
+{
+  "slug": "ratingtrackers",
+  "notionId": "7b9af25c-f698-82e3-8b56-012c0afd508a",
+  "dbId": "293af25c-f698-83be-9da1-0110a7f8e6b6",
+  "pageId": "da4563d7-c855-4965-9038-20d0457cfa3b",
+  "pageTitle": "Competitive Rankings & Rating Trackers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "759af25c-f698-8251-bbe2-8113966e5be8",
+      "col_1": "PUBG: BATTLEGROUNDS — Official Leaderboards",
+      "col_2": "https://pubg.com/",
+      "col_3": "Official game destination; in-game leaderboards and records can be used to compare seasonal and regional performance. Check the latest game updates for supported categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf4af25c-f698-836e-9705-0145e0216900",
+      "col_1": "CSDB.gg",
+      "col_2": "https://csdb.gg/stats/",
+      "col_3": "Combines available CS2 Premier and FACEIT rating information with player statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09eaf25c-f698-8212-a696-01242261e381",
+      "col_1": "CS2 Tracker",
+      "col_2": "https://tracker.gg/cs2",
+      "col_3": "CS2 player ratings, match records, and performance information across supported modes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d1af25c-f698-82a1-ab56-01108b08c200",
+      "col_1": "Apex Legends Tracker",
+      "col_2": "https://apex.tracker.gg/",
+      "col_3": "Apex Legends ranked and seasonal performance data, including supported leaderboard categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e08af25c-f698-82f3-bddb-015ceb654e6c",
+      "col_1": "Rocket League Tracker",
+      "col_2": "https://rocketleague.tracker.network/",
+      "col_3": "Tracks competitive ratings and their progression across supported Rocket League playlists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c02af25c-f698-83bf-9171-8112b0238def",
+      "col_1": "STRATZ",
+      "col_2": "https://stratz.com/",
+      "col_3": "Dota 2 rankings, player profiles, and performance analytics for competitive improvement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2cbaf25c-f698-838d-99d1-013540c8f424",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 player ratings, ranked statistics, and performance records using available game data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59caf25c-f698-833b-9a6c-81f6146b2eaa",
+      "col_1": "LeagueOfGraphs",
+      "col_2": "https://www.leagueofgraphs.com/",
+      "col_3": "League of Legends ranked statistics, player rankings, champion performance, and regional comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8caf25c-f698-82f5-a749-81e3c9ca22ed",
+      "col_1": "OP.GG",
+      "col_2": "https://op.gg/",
+      "col_3": "League of Legends rank lookup, ranked history, player profiles, and regional leaderboard information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "148af25c-f698-8347-950d-01c5a141c6a0",
+      "col_1": "VALORANT Tracker",
+      "col_2": "https://tracker.gg/valorant",
+      "col_3": "Track supported VALORANT rank data, peak ratings, match trends, and player performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af0af25c-f698-828f-b88f-016fb66857e6",
+      "col_1": "ESEA League",
+      "col_2": "https://www.faceit.com/en/esealeague",
+      "col_3": "Structured Counter-Strike competition with league-based team progression and competitive standings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecdaf25c-f698-82a8-9467-81ed28ff87b2",
+      "col_1": "FACEIT",
+      "col_2": "https://www.faceit.com/",
+      "col_3": "Competitive matchmaking, Elo-based ratings, levels, ladders, and leagues for supported games.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

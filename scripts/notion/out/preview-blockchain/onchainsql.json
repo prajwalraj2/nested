@@ -1,0 +1,96 @@
+{
+  "slug": "onchainsql",
+  "notionId": "0d8af25c-f698-83d4-8c3c-012c9217b969",
+  "dbId": "949af25c-f698-8329-b837-8183919bf88a",
+  "pageId": "e548e21d-1dcc-4ef0-a9cf-3ab9c4a3520b",
+  "pageTitle": "On-Chain SQL & Analytics Query Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b4aaf25c-f698-831f-8954-016f7b6a7471",
+      "col_1": "Google Cloud Blockchain Analytics",
+      "col_2": "https://docs.cloud.google.com/blockchain-analytics/docs",
+      "col_3": "Google Cloud service that exposes indexed blockchain data through BigQuery SQL, including blocks, transactions, logs, and call traces for supported EVM-compatible chains. Currently marked as Preview. Google Cloud Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61caf25c-f698-8350-9c08-0124f47034f4",
+      "col_1": "Google BigQuery Public Datasets",
+      "col_2": "https://docs.cloud.google.com/bigquery/public-data",
+      "col_3": "BigQuery service for querying publicly available datasets using SQL. Blockchain dataset availability varies, so verify the specific dataset and its update status before relying on it for production analytics. Google Cloud Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6daf25c-f698-82c0-873a-0103c626c872",
+      "col_1": "Flipside",
+      "col_2": "https://flipsidecrypto.xyz/",
+      "col_3": "Blockchain analytics platform for exploring structured on-chain data, running SQL-based analyses, and creating visualizations to study protocol metrics and user activity. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfcaf25c-f698-8385-a3e9-8139d6e6a600",
+      "col_1": "Dune",
+      "col_2": "https://dune.com/",
+      "col_3": "On-chain analytics platform for writing SQL queries against blockchain datasets and creating shareable charts and dashboards. Useful for analyzing DeFi activity, token transfers, DEX trades, and wallet behavior. Dune Docs",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

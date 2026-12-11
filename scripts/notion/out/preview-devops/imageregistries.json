@@ -1,0 +1,138 @@
+{
+  "slug": "imageregistries",
+  "notionId": "131af25c-f698-83d2-b9e4-819722575e6c",
+  "dbId": "4dcaf25c-f698-828d-80b0-81ddffaa1997",
+  "pageId": "4f4f1732-7a8b-468a-8c5c-1fb5140e27c7",
+  "pageTitle": "Container Image Registries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "488af25c-f698-8355-90f1-8141ca0e9c73",
+      "col_1": "Sonatype Nexus Repository",
+      "col_2": "https://www.sonatype.com/products/sonatype-nexus-repository",
+      "col_3": "Repository manager supporting Docker and OCI container images alongside other package formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98daf25c-f698-82d2-8025-01082f3cb31c",
+      "col_1": "GitHub Container Registry",
+      "col_2": "https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-container-registry",
+      "col_3": "Container registry integrated with GitHub repositories, packages, and CI/CD workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "973af25c-f698-8311-a76f-81b5b999601a",
+      "col_1": "Google Artifact Registry",
+      "col_2": "https://cloud.google.com/artifact-registry",
+      "col_3": "Google Cloud registry for container images and other software artifacts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddbaf25c-f698-82d3-a6cd-814c432f36aa",
+      "col_1": "GitLab Container Registry",
+      "col_2": "https://docs.gitlab.com/user/packages/container_registry/",
+      "col_3": "Integrated registry for storing and managing container images alongside GitLab projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fafaf25c-f698-830b-9cf9-01c1f892bc22",
+      "col_1": "JFrog Artifactory",
+      "col_2": "https://jfrog.com/artifactory/",
+      "col_3": "Universal artifact repository supporting Docker and OCI container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81faf25c-f698-8247-b22d-014db79a6c51",
+      "col_1": "Harbor",
+      "col_2": "https://goharbor.io/",
+      "col_3": "Open-source enterprise container registry with security scanning, signing, replication, and access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d7af25c-f698-825a-a5e3-81d9877bcf01",
+      "col_1": "Amazon Elastic Container Registry (ECR)",
+      "col_2": "https://aws.amazon.com/ecr/",
+      "col_3": "Managed AWS registry for storing and deploying container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d68af25c-f698-8304-a744-0131ded9ccf3",
+      "col_1": "Docker Hub",
+      "col_2": "https://hub.docker.com/",
+      "col_3": "Public container registry for discovering, storing, and distributing container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6caaf25c-f698-83e1-a9bc-8190eb480bc0",
+      "col_1": "Quay",
+      "col_2": "https://www.quay.io/",
+      "col_3": "Enterprise container registry for storing, scanning, and distributing container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e4af25c-f698-8291-bfae-81bb194d0dd5",
+      "col_1": "Azure Container Registry (ACR)",
+      "col_2": "https://azure.microsoft.com/products/container-registry/",
+      "col_3": "Managed private registry for storing and distributing container images and artifacts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

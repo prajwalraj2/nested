@@ -1,0 +1,131 @@
+{
+  "slug": "nnarchitectures",
+  "notionId": "420af25c-f698-80a2-976c-c5ef9b2c0bb1",
+  "dbId": "9a3af25c-f698-833c-b4c2-01d848302117",
+  "pageId": "2998fc39-4264-4056-aa2a-7a0775c31d29",
+  "pageTitle": "Neural Network Architecture Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "435af25c-f698-83e0-b732-012c6ec3eff6",
+      "col_1": "KerasHub",
+      "col_2": "https://keras.io/keras_hub/",
+      "col_3": "Provides pretrained model architectures and presets for tasks such as text generation, classification, and image generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff8af25c-f698-82d8-ad80-0107dc4ec772",
+      "col_1": "Hugging Face Transformers",
+      "col_2": "https://huggingface.co/docs/transformers/",
+      "col_3": "Provides implementations of transformer-based architectures for language, vision, audio, and multimodal tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c9af25c-f698-8207-aa34-812957986214",
+      "col_1": "TorchVision Models",
+      "col_2": "https://pytorch.org/vision/stable/models.html",
+      "col_3": "Official PyTorch model collection covering image classification, object detection, segmentation, video, and other vision tasks. Torchvision 0.12 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "354af25c-f698-8267-9c82-812416b167e6",
+      "col_1": "timm — PyTorch Image Models",
+      "col_2": "https://huggingface.co/docs/timm/",
+      "col_3": "Extensive collection of computer-vision architectures, pretrained models, layers, and utilities for training and evaluation. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a3af25c-f698-8235-992f-01f0f2c9cc98",
+      "col_1": "Keras Applications",
+      "col_2": "https://keras.io/api/applications/",
+      "col_3": "Collection of established neural-network architectures with pretrained weights, including ResNet, EfficientNet, MobileNet, VGG, and Xception. Keras",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-82ec-baa0-013f430cd96d",
+      "col_1": "TensorFlow Hub",
+      "col_2": "https://www.tensorflow.org/hub",
+      "col_3": "Repository for reusable pretrained models and model components compatible with supported TensorFlow workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b90af25c-f698-83de-adf9-81d1bc7539a0",
+      "col_1": "ModelScope",
+      "col_2": "https://www.modelscope.cn/",
+      "col_3": "Model ecosystem with pretrained architectures and implementations spanning language, vision, speech, and multimodal applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec4af25c-f698-8260-b5d4-01a8fc6ec3f8",
+      "col_1": "Hugging Face Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Searchable catalog of model architectures, pretrained checkpoints, and community-published model implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d24af25c-f698-8301-af8c-01897b8c8f23",
+      "col_1": "TorchHub",
+      "col_2": "https://pytorch.org/hub/",
+      "col_3": "Repository and loading interface for discovering and using published PyTorch models.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

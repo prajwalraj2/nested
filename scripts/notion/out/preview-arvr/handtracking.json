@@ -1,0 +1,124 @@
+{
+  "slug": "handtracking",
+  "notionId": "420af25c-f698-801f-b4bd-de1e342c69e9",
+  "dbId": "6e5af25c-f698-82a7-845d-01801d0eb424",
+  "pageId": "d2c7ca50-4989-4056-bf3d-24e556212d94",
+  "pageTitle": "Hand Tracking & Gesture Recognition",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3f8af25c-f698-823d-a210-81846612a053",
+      "col_1": "Ultraleap Gemini",
+      "col_2": "https://www.ultraleap.com/",
+      "col_3": "Hand-tracking technology for detecting hand positions, finger movements, and gestures. Useful for interactive installations, kiosks, and compatible XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1caf25c-f698-8214-aa02-817e427b2d6b",
+      "col_1": "MediaPipe Hand Landmarker",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker",
+      "col_3": "Detects hand landmarks and handedness from images or video. A useful option for custom gesture-recognition prototypes using computer vision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3faf25c-f698-825d-b519-8194cd634254",
+      "col_1": "Meta Quest Hand Tracking",
+      "col_2": "https://developers.meta.com/vr/documentation/unity/unity-handtracking-overview/",
+      "col_3": "Tracks hands and finger poses on supported Meta Quest devices. Supports controller-free interactions and integrates with Meta's Unity Interaction SDK.\n\nMeta Horizon OS Developers\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12eaf25c-f698-83d7-ab56-8183125710c4",
+      "col_1": "MANUS SDK",
+      "col_2": "https://docs.manus-meta.com/3.2.0/Plugins/SDK/getting%20started/",
+      "col_3": "Integrates MANUS instrumented gloves with applications through C++ and Python SDKs. Useful when projects require glove-based finger tracking for simulation, research, or precise hand input.\n\nKnowledge Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a3af25c-f698-824e-8d56-01d375f87e83",
+      "col_1": "Apple ARKit Hand Tracking",
+      "col_2": "https://developer.apple.com/documentation/arkit/handtrackingprovider",
+      "col_3": "Provides hand anchors and skeletal joint information for supported visionOS experiences, allowing developers to implement custom gestures and spatial interactions.\n\nApple Developer Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a0af25c-f698-834e-93c5-01c3a246f130",
+      "col_1": "Godot XR Hand Tracking",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/xr/",
+      "col_3": "Godot's XR APIs and related tools can expose supported hand-tracking data for hand-driven interactions. Check the relevant runtime and feature support for your target headset.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f93af25c-f698-82d4-bd2e-0146f1eac4ae",
+      "col_1": "OpenXR Hand Tracking",
+      "col_2": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "col_3": "Standardized hand-tracking capabilities through the OpenXR ecosystem, where supported by the runtime and device. Useful for developers building cross-platform XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "784af25c-f698-83b3-828c-816a3e222a09",
+      "col_1": "MediaPipe Gesture Recognizer",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/vision/gesture_recognizer",
+      "col_3": "Recognizes predefined hand gestures alongside hand landmarks from images or video. Suitable for prototypes that map gestures to application commands.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

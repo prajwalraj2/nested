@@ -1,0 +1,89 @@
+{
+  "slug": "contractides",
+  "notionId": "c92af25c-f698-824d-89e8-815ccc882b56",
+  "dbId": "916af25c-f698-8376-9c16-0156f4048e72",
+  "pageId": "14c10316-9bb7-4709-adab-2ebbb6660648",
+  "pageTitle": "Smart Contract IDEs & Online Playgrounds",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ddcaf25c-f698-82a8-87fa-01342d7ddf75",
+      "col_1": "Tenderly Sandbox",
+      "col_2": "https://tenderly.co/",
+      "col_3": "Browser-based environment for prototyping and simulating smart-contract interactions, useful for testing ideas before setting up a full project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce6af25c-f698-8201-8ee2-810ea3b0420f",
+      "col_1": "ChainIDE",
+      "col_2": "https://chainide.com/",
+      "col_3": "Cloud-based, multi-chain development IDE for writing and experimenting with blockchain applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b21af25c-f698-836f-b261-0147133dfc13",
+      "col_1": "Remix IDE",
+      "col_2": "https://app.remix.live/",
+      "col_3": "Browser-based IDE for writing, compiling, deploying, and interacting with Solidity smart contracts. Excellent for beginners because it requires no local setup.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

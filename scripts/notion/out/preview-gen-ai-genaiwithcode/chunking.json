@@ -1,0 +1,180 @@
+{
+  "slug": "chunking",
+  "notionId": "87caf25c-f698-8377-878f-818251a3c2e8",
+  "dbId": "470af25c-f698-83e5-b708-81bf1db3c64d",
+  "pageId": "0261eb0c-38f2-4082-a5e9-b798b3aff3df",
+  "pageTitle": "Chunking and document transformation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 29 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b8faf25c-f698-83f3-a2e4-01a8741c68fc",
+      "col_1": "LlamaIndex Sentence Window Parser",
+      "col_2": "https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/modules/",
+      "col_3": "Creates sentence-level nodes with surrounding context available as a window. Useful when precise retrieval needs additional nearby context. LlamaIndex Python Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-8211-898d-81c9002aa3aa",
+      "col_1": "LlamaIndex CodeSplitter",
+      "col_2": "https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/modules/",
+      "col_3": "Splits source code using language-aware boundaries and line limits, helping preserve code structure for coding assistants and repository RAG. LlamaIndex Python Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "882af25c-f698-8236-b8be-818f3f3aee69",
+      "col_1": "Haystack Markdown Header Splitter",
+      "col_2": "https://docs.haystack.deepset.ai/reference/preprocessors-api",
+      "col_3": "Splits Markdown at heading levels, preserves heading hierarchy in metadata, and supports additional splitting of oversized sections. Haystack Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "258af25c-f698-8254-bf9f-81ce1ec93390",
+      "col_1": "Unstructured by-title Chunking",
+      "col_2": "https://docs.unstructured.io/api-reference/partition/chunking",
+      "col_3": "Keeps chunks within document-section boundaries rather than combining content from different sections indiscriminately. Unstructured",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f78af25c-f698-82cd-84dc-01ac5f41213c",
+      "col_1": "Markdown Header Text Splitter",
+      "col_2": "https://reference.langchain.com/python/langchain-text-splitters/markdown/MarkdownHeaderTextSplitter",
+      "col_3": "Splits Markdown by headings and retains header context as metadata, helping preserve the relationship between sections and subsections. LangChain Reference+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83aaf25c-f698-82f5-a7cc-01f67fd0c60c",
+      "col_1": "Semantic Text Splitter",
+      "col_2": "https://github.com/benbrandt/text-splitter",
+      "col_3": "Splits text using structural boundaries and size constraints, with support for formats such as Markdown and code. Useful when simple character-based splitting breaks meaningful units.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac9af25c-f698-8249-877d-81acd3b6b7f9",
+      "col_1": "Unstructured Chunking",
+      "col_2": "https://docs.unstructured.io/api-reference/partition/chunking",
+      "col_3": "Chunks structured document elements while supporting strategies such as basic and title-aware chunking. Useful when document headings and tables matter. Unstructured",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "990af25c-f698-83a8-a83e-01f99c421d5a",
+      "col_1": "LlamaIndex Semantic Chunking",
+      "col_2": "https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/modules/",
+      "col_3": "Provides a semantic chunking approach that uses changes in meaning to determine boundaries rather than relying only on fixed lengths. Evaluate it against simpler splitters for your own data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f85af25c-f698-826a-a429-01131f80408d",
+      "col_1": "Haystack DocumentSplitter",
+      "col_2": "https://docs.haystack.deepset.ai/docs/documentsplitter",
+      "col_3": "Splits documents by words, sentences, passages, pages, lines, or tokens, with configurable overlap and metadata preservation. Haystack Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c4af25c-f698-82b4-be78-81042fab2dbd",
+      "col_1": "LangChain Token Text Splitter",
+      "col_2": "https://reference.langchain.com/python/langchain-text-splitters/",
+      "col_3": "Splits text according to token limits, useful when chunk sizes need to fit embedding-model limits or LLM context budgets. LangChain Reference",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-82ce-97c9-01a96798f844",
+      "col_1": "LlamaIndex Node Parsers",
+      "col_2": "https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/",
+      "col_3": "Converts documents into nodes or chunks while carrying forward metadata. Includes sentence, token, Markdown, code, and other specialized parsers. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "285af25c-f698-82c8-9d75-81aaa0da2c09",
+      "col_1": "LangChain Recursive Character Text Splitter",
+      "col_2": "https://reference.langchain.com/python/langchain-text-splitters/character/RecursiveCharacterTextSplitter",
+      "col_3": "Recursively tries preferred separators to create chunks while retaining natural boundaries where possible. A practical baseline for plain text. LangChain Reference",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81eaf25c-f698-83c2-982c-81a13b63f9eb",
+      "col_1": "LangChain Text Splitters",
+      "col_2": "https://reference.langchain.com/python/langchain-text-splitters/",
+      "col_3": "Collection of text splitters for recursive, character-based, token-based, language-specific, Markdown, and HTML-aware chunking. A strong starting point for general RAG applications. LangChain Reference+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b3af25c-f698-83c6-a7b3-81437561beb1",
+      "col_1": "Unstructured by-similarity Chunking",
+      "col_2": "https://docs.unstructured.io/api-reference/partition/chunking",
+      "col_3": "Offers a similarity-oriented strategy for grouping related document elements. Useful to investigate when document sections vary considerably in topic and structure. Unstructured",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd3af25c-f698-83ef-981e-811de2896a92",
+      "col_1": "LlamaIndex Hierarchical Node Parser",
+      "col_2": "https://docs.llamaindex.ai/en/stable/module_guides/loading/node_parsers/modules/",
+      "col_3": "Creates nodes at multiple granularities, allowing retrieval systems to work with smaller passages while retaining links to larger parent sections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-82f9-83c9-81beb39cdfbb",
+      "col_1": "HTML Header Text Splitter",
+      "col_2": "https://reference.langchain.com/python/langchain-text-splitters/html/HTMLHeaderTextSplitter",
+      "col_3": "Organizes extracted HTML content by heading hierarchy, useful for technical documentation and web-page knowledge bases. LangChain Reference",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

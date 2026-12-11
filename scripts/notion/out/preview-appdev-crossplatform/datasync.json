@@ -1,0 +1,208 @@
+{
+  "slug": "datasync",
+  "notionId": "bf2af25c-f698-82ed-81b6-0141a25e4f27",
+  "dbId": "146af25c-f698-8291-8a70-01ce5d89e7e1",
+  "pageId": "952039a6-246b-4c64-9dca-3f0d0c4da7b7",
+  "pageTitle": "Data Synchronization & Offline-First Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8faaf25c-f698-83dc-a009-012f93ef3570",
+      "col_1": "Replicache Patterns",
+      "col_2": "https://doc.replicache.dev/",
+      "col_3": "Technical documentation covering synchronization patterns, client mutations, and server integration for Replicache-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bbaf25c-f698-8277-82cc-01b8524be2fc",
+      "col_1": "WatermelonDB Sync",
+      "col_2": "https://watermelondb.dev/docs/Sync/Intro",
+      "col_3": "Synchronization protocol and implementation guidance for integrating WatermelonDB with a backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "278af25c-f698-82ef-b56d-815521a20cfa",
+      "col_1": "Flutter Workmanager",
+      "col_2": "https://pub.dev/packages/workmanager",
+      "col_3": "Flutter plugin for scheduling background tasks on supported platforms, useful for deferred synchronization work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a34af25c-f698-8247-9e66-01b501c05c39",
+      "col_1": "Background Tasks",
+      "col_2": "https://developer.apple.com/documentation/backgroundtasks",
+      "col_3": "Apple's framework for scheduling supported background processing and refresh tasks in iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26faf25c-f698-836e-9315-81ef8870b415",
+      "col_1": "TinyBase",
+      "col_2": "https://tinybase.org/",
+      "col_3": "Reactive local-first data store for JavaScript applications, with synchronization and persistence integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "427af25c-f698-8242-9319-01b37a431f15",
+      "col_1": "WatermelonDB",
+      "col_2": "https://watermelondb.dev/",
+      "col_3": "Reactive local database for React Native with support for building offline-first application architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c08af25c-f698-82b8-a238-81fa956e1e60",
+      "col_1": "WorkManager",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/workmanager",
+      "col_3": "Android library for scheduling persistent background work, including suitable synchronization tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "332af25c-f698-83f0-8682-01b4b33e40c8",
+      "col_1": "Realm",
+      "col_2": "https://www.mongodb.com/docs/realm/",
+      "col_3": "On-device database technology historically associated with mobile synchronization; review current SDK and sync availability before selecting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "702af25c-f698-8255-8da3-0137018d124e",
+      "col_1": "Offline-first guidance for Android",
+      "col_2": "https://developer.android.com/topic/architecture/data-layer/offline-first",
+      "col_3": "Official Android architecture guidance for designing applications that prioritize local data and synchronize with network sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4baf25c-f698-8208-949d-01dface465af",
+      "col_1": "PouchDB",
+      "col_2": "https://pouchdb.com/",
+      "col_3": "JavaScript database inspired by CouchDB, supporting local storage and replication with compatible remote databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "884af25c-f698-833d-ae0b-8157a5999bbf",
+      "col_1": "Ditto",
+      "col_2": "https://www.ditto.com/",
+      "col_3": "Database and synchronization platform designed for real-time data sharing across devices, including disconnected environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-8332-b7ff-010619155c5e",
+      "col_1": "CouchDB",
+      "col_2": "https://couchdb.apache.org/",
+      "col_3": "Document database with replication support for applications that need distributed data storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d00af25c-f698-8310-a774-01eac353f536",
+      "col_1": "Replicache-compatible Zero",
+      "col_2": "https://zero.rocicorp.dev/",
+      "col_3": "Reactive data synchronization platform designed to keep client-side application data in sync with a backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "059af25c-f698-8263-bc4f-01e19ab37172",
+      "col_1": "Couchbase Lite",
+      "col_2": "https://www.couchbase.com/products/lite/",
+      "col_3": "Embedded database for mobile and edge applications, with synchronization options through Couchbase's ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2aaf25c-f698-83db-ada9-013ebd664068",
+      "col_1": "RxDB",
+      "col_2": "https://rxdb.info/",
+      "col_3": "Reactive database for JavaScript applications with replication capabilities for offline-first data workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "562af25c-f698-8379-91f4-0140ff38ff07",
+      "col_1": "Automerge",
+      "col_2": "https://automerge.org/",
+      "col_3": "Local-first synchronization framework using conflict-free replicated data types for shared data and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "deeaf25c-f698-824a-93b9-819e57d4d848",
+      "col_1": "Replicache",
+      "col_2": "https://replicache.dev/",
+      "col_3": "Local-first data synchronization toolkit designed to provide responsive application experiences; verify current availability and project status before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e5af25c-f698-8383-9e7c-81e4fb77ee44",
+      "col_1": "ElectricSQL",
+      "col_2": "https://electric-sql.com/",
+      "col_3": "Open-source synchronization system for keeping local application data synchronized with PostgreSQL-backed services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "695af25c-f698-837f-a1bf-81dd41ab1316",
+      "col_1": "Yjs",
+      "col_2": "https://yjs.dev/",
+      "col_3": "CRDT framework for building collaborative applications that merge concurrent changes across clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c3af25c-f698-82fa-b0ba-81be939559f1",
+      "col_1": "PowerSync",
+      "col_2": "https://www.powersync.com/",
+      "col_3": "Synchronizes backend database data into local SQLite databases for offline-capable applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

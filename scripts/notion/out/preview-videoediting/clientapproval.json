@@ -1,0 +1,138 @@
+{
+  "slug": "clientapproval",
+  "notionId": "525af25c-f698-83d9-8262-8151e23328ea",
+  "dbId": "b7caf25c-f698-826a-b89c-01193ee89c2e",
+  "pageId": "b0ed23e9-ca9f-4f9e-8145-0d75d5db67a3",
+  "pageTitle": "Client Approval Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "99baf25c-f698-8252-9a50-01cde4b5ac81",
+      "col_1": "Krock.io",
+      "col_2": "https://krock.io/",
+      "col_3": "Creative review workflows for video, animation, and other visual assets, with feedback and approval tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1abaf25c-f698-83b5-ad57-815f1f8f4662",
+      "col_1": "Autodesk Flow Production Tracking",
+      "col_2": "https://www.autodesk.com/products/flow-production-tracking/overview",
+      "col_3": "Production tracking and review workflows for film, television, animation, and VFX pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85eaf25c-f698-82ae-8999-018c4d9c0c99",
+      "col_1": "Ziflow",
+      "col_2": "https://www.ziflow.com/",
+      "col_3": "Creative operations and proofing platform for multi-stage approvals, review rules, and version control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b7af25c-f698-82c2-96c2-811412d6cdb2",
+      "col_1": "Kollaborate",
+      "col_2": "https://www.kollaborate.tv/",
+      "col_3": "Post-production review and media collaboration for teams that need to coordinate feedback on video assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a4af25c-f698-825f-a7ec-018965e5ff4f",
+      "col_1": "Vimeo",
+      "col_2": "https://vimeo.com/",
+      "col_3": "Hosting and review capabilities for sharing videos with clients and collecting feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-82b0-89ab-81e7fe547ddb",
+      "col_1": "PageProof",
+      "col_2": "https://pageproof.com/",
+      "col_3": "Online proofing and approval workflows for creative assets; check its current video-format support for your workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b73af25c-f698-826d-8160-812130e42608",
+      "col_1": "Wipster",
+      "col_2": "https://wipster.io/",
+      "col_3": "Video review and approval platform for creative teams, agencies, and clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e55af25c-f698-835e-a448-0163787f7b9f",
+      "col_1": "ReviewStudio",
+      "col_2": "https://reviewstudio.com/",
+      "col_3": "Proofing and approval workflows for creative content, including video and image-based deliverables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b4af25c-f698-829b-8713-815259c2ab8e",
+      "col_1": "Frame.io",
+      "col_2": "https://frame.io/",
+      "col_3": "Collect feedback, manage versions, and coordinate review and approval around video deliverables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d6af25c-f698-8284-bfc1-819ed9cd48df",
+      "col_1": "Filestage",
+      "col_2": "https://filestage.io/",
+      "col_3": "Structured review and approval workflows for videos and other creative deliverables, including reviewer assignments and approval tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

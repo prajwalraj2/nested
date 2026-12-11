@@ -1,0 +1,194 @@
+{
+  "slug": "issuetracking",
+  "notionId": "35baf25c-f698-8383-9d79-0147f23f4d41",
+  "dbId": "32caf25c-f698-835f-ba0e-81adde6c981b",
+  "pageId": "651242e5-561a-477e-b58e-f1173f5e1454",
+  "pageTitle": "Project & Issue Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c92af25c-f698-8307-8d5e-013466592a15",
+      "col_1": "Backlog",
+      "col_2": "https://backlog.com/",
+      "col_3": "Project management and issue tracking platform combining tasks, bug reports, Git repositories, and team collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55eaf25c-f698-8267-8a86-019977deb17d",
+      "col_1": "Redmine",
+      "col_2": "https://www.redmine.org/",
+      "col_3": "Open-source project management and issue tracking system with roadmaps, milestones, time tracking, and repository integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac7af25c-f698-8398-b516-81d4b4aff2f6",
+      "col_1": "Bugzilla",
+      "col_2": "https://www.bugzilla.org/",
+      "col_3": "Open-source bug tracking system for recording defects, assigning owners, tracking status, and managing reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93caf25c-f698-82ce-ab11-81f0c47f54d9",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Simple Kanban-style boards for organizing development tasks, bug backlogs, and lightweight project workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccdaf25c-f698-8383-b958-81443d69e62e",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Manages project tasks, responsibilities, timelines, dependencies, and cross-functional delivery plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "710af25c-f698-8231-a8c8-01f1b9db1c0f",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "All-in-one work management platform with tasks, sprints, dependencies, dashboards, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6baf25c-f698-822b-a265-8120bb65d201",
+      "col_1": "Shortcut",
+      "col_2": "https://shortcut.com/",
+      "col_3": "Software project management platform for organizing stories, epics, iterations, team workflows, and milestones.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "781af25c-f698-8273-a150-818fc318ae19",
+      "col_1": "Taiga",
+      "col_2": "https://taiga.io/",
+      "col_3": "Agile project management tool supporting Scrum backlogs, sprint planning, Kanban boards, and issue tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4faf25c-f698-8217-a6e5-014eddb83baf",
+      "col_1": "OpenProject",
+      "col_2": "https://www.openproject.org/",
+      "col_3": "Open-source project management platform with task tracking, Agile boards, roadmaps, and project planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e2af25c-f698-8338-9272-01fa7c90cbbd",
+      "col_1": "Bitbucket Jira integration",
+      "col_2": "https://support.atlassian.com/bitbucket-cloud/docs/use-jira-issues-in-bitbucket/",
+      "col_3": "Connects development work in Bitbucket with Jira issues for tracking implementation and delivery progress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7adaf25c-f698-82f0-9b42-81141ea7f18a",
+      "col_1": "Azure Boards",
+      "col_2": "https://azure.microsoft.com/products/devops/boards",
+      "col_3": "Manages work items, backlogs, sprint planning, Kanban boards, and delivery tracking for software teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "639af25c-f698-8210-8e70-016b85b312aa",
+      "col_1": "Plane",
+      "col_2": "https://plane.so/",
+      "col_3": "Project management platform with work items, cycles, modules, roadmaps, and self-hosting options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0acaf25c-f698-820a-85c2-81daae3d7a33",
+      "col_1": "YouTrack",
+      "col_2": "https://www.jetbrains.com/youtrack/",
+      "col_3": "Issue tracking and project management with Agile boards, customizable workflows, reports, and time tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47baf25c-f698-831b-bea0-0147cae5783b",
+      "col_1": "GitLab Issues",
+      "col_2": "https://docs.gitlab.com/user/project/issues/",
+      "col_3": "Tracks development tasks, bugs, and milestones within GitLab repositories and integrated DevOps workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d0af25c-f698-82e0-9a4e-013c78360cbe",
+      "col_1": "GitHub Projects",
+      "col_2": "https://github.com/features/issues",
+      "col_3": "Organizes issues and pull requests into configurable board, table, and roadmap views.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "205af25c-f698-822e-b12a-818b6dfd0363",
+      "col_1": "GitHub Issues",
+      "col_2": "https://github.com/features/issues",
+      "col_3": "Tracks bugs, tasks, and feature requests directly alongside source code, pull requests, labels, and milestones.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e2af25c-f698-83ba-8360-0173872930dc",
+      "col_1": "Linear",
+      "col_2": "https://linear.app/",
+      "col_3": "Developer-focused issue tracker for managing bugs, feature requests, cycles, projects, and product roadmaps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "114af25c-f698-83c2-8285-8190535db361",
+      "col_1": "Jira",
+      "col_2": "https://www.atlassian.com/software/jira",
+      "col_3": "Issue tracking and Agile project management with backlogs, Scrum boards, sprints, workflows, and roadmaps.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

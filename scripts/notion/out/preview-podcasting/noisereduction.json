@@ -1,0 +1,152 @@
+{
+  "slug": "noisereduction",
+  "notionId": "b60af25c-f698-82bc-9cf9-81f77ddcef46",
+  "dbId": "0fcaf25c-f698-8370-a38b-81c80de6dbf9",
+  "pageId": "2178a8c1-5376-4d1e-8a80-9b226371b197",
+  "pageTitle": "Noise reduction and cleanup",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8d6af25c-f698-83ca-b91e-017ad0818b34",
+      "col_1": "Bertom Denoiser",
+      "col_2": "https://bertomaudio.com/",
+      "col_3": "Audio plugin options for reducing background noise in supported DAWs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adbaf25c-f698-82f3-8f91-01545dfdcebf",
+      "col_1": "Waves NS1",
+      "col_2": "https://www.waves.com/plugins/ns1-noise-suppressor",
+      "col_3": "Simple noise suppression plugin for dialogue and voice recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12eaf25c-f698-824b-aa5c-810938fa7835",
+      "col_1": "Cleanvoice",
+      "col_2": "https://cleanvoice.ai/",
+      "col_3": "Automated podcast cleanup, including background noise and unwanted mouth sounds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f4af25c-f698-82b4-ab62-0160893a0503",
+      "col_1": "NVIDIA Broadcast",
+      "col_2": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "col_3": "AI microphone noise removal for supported NVIDIA RTX systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68aaf25c-f698-8308-bb21-0143f0851c44",
+      "col_1": "Krisp",
+      "col_2": "https://krisp.ai/",
+      "col_3": "Real-time background-noise cancellation for recording and communication apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47aaf25c-f698-83f0-a193-016379835a5b",
+      "col_1": "Acon Digital Restoration Suite",
+      "col_2": "https://acondigital.com/products/restoration-suite/",
+      "col_3": "Dedicated tools for reducing noise, clicks, hum, and other recording defects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5aaf25c-f698-8201-b5b0-817575a247b8",
+      "col_1": "Waves Clarity Vx",
+      "col_2": "https://www.waves.com/plugins/clarity-vx",
+      "col_3": "AI-powered background-noise reduction for voice recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "766af25c-f698-83c3-abe5-81ee6e506e4e",
+      "col_1": "Audacity",
+      "col_2": "https://www.audacityteam.org/",
+      "col_3": "Free noise-reduction and filtering tools for manual cleanup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a79af25c-f698-8364-b652-8156b940068f",
+      "col_1": "Auphonic",
+      "col_2": "https://auphonic.com/",
+      "col_3": "Automated podcast post-production with noise reduction, leveling, and loudness processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-8332-a285-8158a1be17b0",
+      "col_1": "Descript Studio Sound",
+      "col_2": "https://www.descript.com/",
+      "col_3": "AI voice enhancement built into a transcript-based editing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fadaf25c-f698-8307-8a24-017cd1926f99",
+      "col_1": "iZotope RX",
+      "col_2": "https://www.izotope.com/en/products/rx.html",
+      "col_3": "Audio repair suite with specialized noise reduction and dialogue-cleanup tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7eaf25c-f698-8351-a9d6-01a8191b407c",
+      "col_1": "Adobe Podcast Enhance Speech",
+      "col_2": "https://podcast.adobe.com/enhance",
+      "col_3": "Browser-based AI speech enhancement for cleaning up recorded voices.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

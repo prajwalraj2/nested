@@ -1,0 +1,212 @@
+{
+  "slug": "courses",
+  "notionId": "934af25c-f698-82e0-a4c1-818eabe67ffa",
+  "dbId": "e0aaf25c-f698-83be-9207-814be34f7d06",
+  "pageId": "1da0eb1a-1410-49b8-b59a-fa1a7797cae6",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 32 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "296af25c-f698-82b6-ab64-81a38017efaf",
+      "col_1": "Android Development",
+      "col_2": "https://www.linkedin.com/learning/topics/android-development",
+      "col_3": "Paid Course",
+      "col_4": "Collection of Android development courses covering Kotlin, Android Studio, Jetpack Compose, UI, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66daf25c-f698-83a7-bffb-01db8d91b88f",
+      "col_1": "Kotlin for Java Developers",
+      "col_2": "https://www.coursera.org/learn/kotlin-for-java-developers",
+      "col_3": "Free to Audit",
+      "col_4": "Kotlin course covering language fundamentals and concepts useful for developers transitioning into Kotlin-based Android development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25aaf25c-f698-8291-90c9-81065dcb04cc",
+      "col_1": "Developing Android Apps with Kotlin",
+      "col_2": "https://www.udacity.com/course/developing-android-apps-with-kotlin--ud9012",
+      "col_3": "Free Course",
+      "col_4": "Intermediate Android course focused on Kotlin, architecture, networking, databases, and modern Android development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af6af25c-f698-82f6-97a5-01ec33aea21f",
+      "col_1": "Android Development for Beginners",
+      "col_2": "https://www.udacity.com/course/new-android-fundamentals--ud851",
+      "col_3": "Free Course",
+      "col_4": "Beginner course covering Android fundamentals, UI development, activities, layouts, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-8378-837d-815d2f2089f1",
+      "col_1": "Advanced Android Application Development Course",
+      "col_2": "https://www.learnvern.com/course/advance-android-programming-tutorial",
+      "col_3": "Free to Audit",
+      "col_4": "Advanced Android Developer course is unique and user-friendly in all aspects. It is designed in Hindi to reach the masses and encourage them to acquire the best skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbdaf25c-f698-822c-9fb9-81f405e642a9",
+      "col_1": "Android Online Training",
+      "col_2": "https://www.tutorialspoint.com/android_online_training/index.asp",
+      "col_3": "Free Course",
+      "col_4": "This course has been designed for software professionals who want to learn the basics of Android and its programming concepts in simple and easy steps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a2af25c-f698-83df-aa65-01c8480a5025",
+      "col_1": "Android App Development Specialization",
+      "col_2": "https://www.coursera.org/specializations/android-app-development",
+      "col_3": "Free to Audit",
+      "col_4": "Master the knowledge and skills necessary to develop maintainable mobile computing apps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e52af25c-f698-8310-85ed-019b2ef18b2f",
+      "col_1": "Kotlin for Android: Beginner to Advanced",
+      "col_2": "https://www.udemy.com/course/devslopes-android-kotlin/",
+      "col_3": "Paid Course",
+      "col_4": "Kotlin is an expressive, concise & powerful development language on Android. Learn everything you need to know to start",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "308af25c-f698-82db-92e4-81c965e88aef",
+      "col_1": "Coding With Mitch",
+      "col_2": "https://codingwithmitch.com/courses/",
+      "col_3": "Free Courses",
+      "col_4": "Several Courses on Mobile App Development including cross platform apps and native apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-82ae-8472-81e638f584aa",
+      "col_1": "Android Basics with Compose",
+      "col_2": "https://developer.android.com/courses/android-basics-compose/course",
+      "col_3": "Free Course",
+      "col_4": "Android Basics with Compose is a self-paced, online course on how to build Android apps using the latest best practices. It covers the basics of building apps with Jetpack Compose, the recommended toolkit for building user interfaces on Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da6af25c-f698-82ab-b589-818774481136",
+      "col_1": "Kodeco",
+      "col_2": "https://www.kodeco.com/android",
+      "col_3": "Free to Audit",
+      "col_4": "Learn iOS and Swift, Android and Kotlin & Dart and Flutter development with the largest and highest-quality catalog of video courses and books on the Internet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "542af25c-f698-83d7-8bba-014e934aed7e",
+      "col_1": "Android Jetpack Compose: The Comprehensive Bootcamp",
+      "col_2": "https://www.udemy.com/course/kotling-android-jetpack-compose-/",
+      "col_3": "Paid Course",
+      "col_4": "Kotlin Android App Development: Firebase Firestore, Hilt & Dagger, ROOM DB, ViewModel, Navigation & Clean Architecture",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db8af25c-f698-824e-9f27-81c6e961b82d",
+      "col_1": "Google Play Academy",
+      "col_2": "https://playacademy.withgoogle.com/courses/",
+      "col_3": "Free to Audit",
+      "col_4": "Learn how to create safe and secure experiences while staying compliant with Google Play policies, and how to design for engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bcaf25c-f698-8331-afa5-8198f50f5f42",
+      "col_1": "The Comprehensive Android App Development Masterclass",
+      "col_2": "https://www.udemy.com/course/android-development-java-android-studio-masterclass/",
+      "col_3": "Paid Course",
+      "col_4": "Master Android App Development: ROOM Database, ML Kit Face Recognition, Firestore, Firebase, Maps and Android Studio IDE",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5daf25c-f698-8361-ad1b-01a76e6f224a",
+      "col_1": "The Complete Android 14 & Kotlin Development Masterclass",
+      "col_2": "https://www.udemy.com/course/android-kotlin-developer/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Android 14 App Development From Beginner to Advanced Developer. Build Apps like Trello, 7Min Workout, Weather App",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c70af25c-f698-826f-a970-01311e4e4e5f",
+      "col_1": "Android Basics in Kotlin",
+      "col_2": "https://developer.android.com/courses/android-basics-kotlin/course",
+      "col_3": "Free Course",
+      "col_4": "In this course, you'll learn the basics of building Android apps with the Kotlin programming language.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 12
+}

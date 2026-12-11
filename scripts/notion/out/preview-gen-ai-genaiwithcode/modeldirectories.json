@@ -1,0 +1,124 @@
+{
+  "slug": "modeldirectories",
+  "notionId": "10daf25c-f698-8396-ab22-016385d4d73a",
+  "dbId": "55daf25c-f698-8356-aaad-8100604bb0b3",
+  "pageId": "ffd37371-f2c1-4c6e-9d4d-c2ef73ebb4c2",
+  "pageTitle": "LLM model directories and discovery platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b53af25c-f698-83d9-a929-81010d93c516",
+      "col_1": "Artificial Analysis",
+      "col_2": "https://artificialanalysis.ai/",
+      "col_3": "Compare AI models across intelligence, speed, latency, pricing, and other performance dimensions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a5af25c-f698-822b-b000-01b8f97ab871",
+      "col_1": "LMArena",
+      "col_2": "https://arena.ai/leaderboard",
+      "col_3": "Explore and compare models through user preference rankings and interactive model evaluations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "783af25c-f698-83d1-ba39-815aa9a84ff9",
+      "col_1": "Hugging Face Models",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Major model hub for discovering LLMs, vision, audio, multimodal, embedding, and specialized models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b3af25c-f698-82d8-8f0a-817fc3f2c3a8",
+      "col_1": "Kaggle Models",
+      "col_2": "https://www.kaggle.com/models",
+      "col_3": "Discover models and related resources for machine learning experimentation and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdcaf25c-f698-822c-8263-81dba56e3542",
+      "col_1": "OpenRouter Models",
+      "col_2": "https://openrouter.ai/models",
+      "col_3": "Explore models available through a unified catalog, with provider availability, context limits, and pricing information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "618af25c-f698-83a5-ae51-81150baa7434",
+      "col_1": "Replicate Explore",
+      "col_2": "https://replicate.com/explore",
+      "col_3": "Discover runnable models for text, image, video, audio, and other generative AI tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-83be-8e06-8170cfc7b550",
+      "col_1": "ModelScope",
+      "col_2": "https://modelscope.cn/models",
+      "col_3": "Discover community and research models across language, vision, speech, and other AI tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "285af25c-f698-8312-a2d5-8152c92c59f7",
+      "col_1": "Ollama Library",
+      "col_2": "https://ollama.com/library",
+      "col_3": "Browse models packaged for convenient use with the Ollama local model runtime.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

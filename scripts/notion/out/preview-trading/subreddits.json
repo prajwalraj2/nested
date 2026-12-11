@@ -1,0 +1,208 @@
+{
+  "slug": "subreddits",
+  "notionId": "017af25c-f698-8365-89db-817ad4c72f6a",
+  "dbId": "376af25c-f698-834a-85fe-8177b8c9c978",
+  "pageId": "1834b3c6-205e-45d2-a05c-2369e4e332e5",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "7bfaf25c-f698-8220-867a-819eafc05255",
+      "col_1": "r/stocks",
+      "col_2": "https://www.reddit.com/r/stocks/",
+      "col_3": "One of the largest stock-investing communities. Discussions cover US-listed companies, earnings, stock analysis, market news and investment ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d9af25c-f698-83b6-afa4-815f39351049",
+      "col_1": "r/SecurityAnalysis",
+      "col_2": "https://www.reddit.com/r/SecurityAnalysis/",
+      "col_3": "Research-oriented community for in-depth company analysis, financial modelling, valuation and investment theses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "39faf25c-f698-830d-8b2b-81d18944a617",
+      "col_1": "r/SmallStreetBets",
+      "col_2": "https://www.reddit.com/r/SmallStreetBets/",
+      "col_3": "Smaller-account trading discussions, speculative stock ideas and retail-investor trade experiences.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9ecaf25c-f698-834b-9cdc-81ebdea284da",
+      "col_1": "r/Accounting",
+      "col_2": "https://www.reddit.com/r/Accounting/",
+      "col_3": "Helpful for understanding financial statements, accounting concepts and company financial reporting.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "74eaf25c-f698-832b-bce0-019d7aedf897",
+      "col_1": "r/pennystocks",
+      "col_2": "https://www.reddit.com/r/pennystocks/",
+      "col_3": "Discusses low-priced and speculative stocks, small-cap companies and high-risk trading opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f55af25c-f698-8270-b0bc-81cce78f44e1",
+      "col_1": "StockMarketIndia",
+      "col_2": "https://www.reddit.com/r/StockMarketIndia",
+      "col_3": "Community for Indian traders & investors discussing equities, F&O, commodities, and technical setups; active pre-market threads and trade journaling, good for daily market pulse.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eb8af25c-f698-8270-9c02-816f02d6308d",
+      "col_1": "r/swingtrading",
+      "col_2": "https://www.reddit.com/r/swingtrading/",
+      "col_3": "Focuses on swing-trading strategies, technical setups, trade management and holding positions over multiple days or weeks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "807af25c-f698-83f3-a51d-016cab9aac62",
+      "col_1": "Investing",
+      "col_2": "https://www.reddit.com/r/investing/",
+      "col_3": "Global investing community with occasional India coverage; useful for macro perspectives, global market correlations, and timeless investing principles — supplement with India-specific subs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "862af25c-f698-826c-86e7-016d8cc523f4",
+      "col_1": "r/Daytrading",
+      "col_2": "https://www.reddit.com/r/Daytrading/",
+      "col_3": "For active traders discussing intraday strategies, setups, risk management, trading psychology and execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccbaf25c-f698-8263-89ee-8108af0b1bd4",
+      "col_1": "IndianStreetBets",
+      "col_2": "https://www.reddit.com/r/IndianStreetBets/",
+      "col_3": "High-energy, meme-friendly community inspired by r/WallStreetBets; features aggressive F&O trades, momentum plays, and speculative ideas ,entertaining but high-risk; use with caution.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "600af25c-f698-827f-9142-81d2d5a41ce9",
+      "col_1": "r/Trading",
+      "col_2": "https://www.reddit.com/r/Trading/",
+      "col_3": "General trading discussions, strategies, market analysis, trading platforms and experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-829b-8a16-0185554b0d20",
+      "col_1": "IndianStocks",
+      "col_2": "https://www.reddit.com/r/IndianStocks/",
+      "col_3": "Focused on micro/macro economic analysis of Indian equities; encourages deep-dive stock ideas, earnings discussions, and sectoral trends, suited for research-driven investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6a7af25c-f698-833a-81d3-817d10718a3a",
+      "col_1": "r/wallstreetbets",
+      "col_2": "https://www.reddit.com/r/wallstreetbets/",
+      "col_3": "High-volume community known for speculative trades, options, meme stocks, earnings plays and retail-trader sentiment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "20eaf25c-f698-834d-91a1-817fa0bdc2f5",
+      "col_1": "IndianStockMarket",
+      "col_2": "https://www.reddit.com/r/IndianStockMarket/",
+      "col_3": "Broad discussion forum for NSE/BSE traders; covers market news, technical analysis, IPO reviews, and beginner questions — good mix of trading & investing content.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "66baf25c-f698-8225-ae42-01162c30a983",
+      "col_1": "r/StockMarket",
+      "col_2": "https://www.reddit.com/r/StockMarket/",
+      "col_3": "Discussions about market movements, trading ideas, economic news, technical analysis and individual stocks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f93af25c-f698-829d-872f-81fe7359838a",
+      "col_1": "IndiaInvestments",
+      "col_2": "https://www.reddit.com/r/IndiaInvestments/",
+      "col_3": "India's largest & most disciplined investing community; emphasizes long-term wealth creation, fundamental analysis, portfolio reviews, and rational discussion ideal for serious retail investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "192af25c-f698-82d4-bd21-011881aff416",
+      "col_1": "r/investing",
+      "col_2": "https://www.reddit.com/r/investing/",
+      "col_3": "Broad investing community covering stocks, ETFs, bonds, portfolio strategy, market trends and long-term wealth building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c7af25c-f698-83dc-9619-017b81b22c2b",
+      "col_1": "DalalStreetTalks",
+      "col_2": "https://www.reddit.com/r/DalalStreetTalks/",
+      "col_3": "Active community for Indian retail traders; focuses on intraday/F&O strategies, stock tips, market sentiment, and real-time trade discussions great for short-term traders seeking peer validation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "43baf25c-f698-8218-a124-01db22083c0e",
+      "col_1": "r/ValueInvesting",
+      "col_2": "https://www.reddit.com/r/ValueInvesting/",
+      "col_3": "Focuses on intrinsic value, company valuation, financial statements, undervalued stocks and long-term investment philosophies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e4af25c-f698-824f-8de3-013242a01a3d",
+      "col_1": "Algotrading",
+      "col_2": "https://www.reddit.com/r/algotrading/",
+      "col_3": "A place for redditors to discuss quantitative trading, statistical methods, econometrics, programming, implementation, automated strategies, and bounce ideas off each other for constructive criticism.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

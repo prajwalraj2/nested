@@ -1,0 +1,117 @@
+{
+  "slug": "soundeffects",
+  "notionId": "e87af25c-f698-832c-ad4a-01753db64975",
+  "dbId": "9f1af25c-f698-8207-b820-81f6c47d1eb0",
+  "pageId": "06e2ddf1-ecb7-47c2-837b-ab557dded4a0",
+  "pageTitle": "Sound Effects Creation & Editing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e78af25c-f698-83ac-af3d-81072c98fdf3",
+      "col_1": "iZotope RX",
+      "col_2": "https://www.izotope.com/en/products/rx/features",
+      "col_3": "Audio cleanup and restoration",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b82af25c-f698-839f-869c-81796e3907d5",
+      "col_1": "ocenaudio",
+      "col_2": "https://www.ocenaudio.com/",
+      "col_3": "Lightweight, quick audio editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c6af25c-f698-82d1-8a0f-01cce6d9e7f5",
+      "col_1": "Audacity",
+      "col_2": "https://www.audacityteam.org/",
+      "col_3": "Free editing and basic sound-effect creation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d6af25c-f698-82b5-af29-818e32736105",
+      "col_1": "Krotos Studio",
+      "col_2": "https://krotos.studio/",
+      "col_3": "Designing layered Foley and custom effects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1daf25c-f698-8233-89b8-818db00777e4",
+      "col_1": "SoX",
+      "col_2": "https://sourceforge.net/projects/sox/",
+      "col_3": "Batch-processing audio assets through commands",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "836af25c-f698-822e-9524-81103484110e",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Professional sound editing and processing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4caf25c-f698-826d-961a-01f03dcb463f",
+      "col_1": "Steinberg SpectraLayers",
+      "col_2": "https://www.steinberg.net/spectralayers/",
+      "col_3": "Spectral editing and sound separation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

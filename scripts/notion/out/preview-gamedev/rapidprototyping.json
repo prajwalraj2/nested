@@ -1,0 +1,131 @@
+{
+  "slug": "rapidprototyping",
+  "notionId": "aafaf25c-f698-82e0-a774-8174c46d2bf5",
+  "dbId": "ba8af25c-f698-8228-8395-018afda45b66",
+  "pageId": "a8f2e364-11b9-4e6c-a553-d0bb5d43c171",
+  "pageTitle": "Rapid Game Prototyping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "333af25c-f698-83b7-9c96-816c60c4d3e6",
+      "col_1": "Unity",
+      "col_2": "https://unity.com/",
+      "col_3": "General-purpose gameplay experiments and cross-platform concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb7af25c-f698-823f-9c13-01d884f7bd90",
+      "col_1": "Bitsy",
+      "col_2": "https://bitsy.org/",
+      "col_3": "Tiny exploration and narrative prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0baaf25c-f698-83fc-9b06-818eb437de83",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Free, flexible 2D and 3D prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25caf25c-f698-83c7-b9e0-81ca58247405",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.unrealengine.com/",
+      "col_3": "3D gameplay prototypes with Blueprint visual scripting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dbaf25c-f698-82c1-a044-81b453223700",
+      "col_1": "GameMaker",
+      "col_2": "https://gamemaker.io/",
+      "col_3": "Fast 2D gameplay development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e9af25c-f698-82d7-b6f9-81b6c68db7a3",
+      "col_1": "LÖVE (Love2D)",
+      "col_2": "https://love2d.org/",
+      "col_3": "Lightweight code-first 2D experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b8af25c-f698-8284-9bdf-018b9b14a310",
+      "col_1": "PICO-8",
+      "col_2": "https://www.lexaloffle.com/pico-8.php",
+      "col_3": "Small, constrained game concepts and quick playable demos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a94af25c-f698-8203-83cb-819b0c1b422f",
+      "col_1": "Construct 3",
+      "col_2": "https://www.construct.net/",
+      "col_3": "Rapid 2D prototypes using event-based logic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f43af25c-f698-8248-985f-815146811f84",
+      "col_1": "GDevelop",
+      "col_2": "https://gdevelop.io/",
+      "col_3": "Quick no-code gameplay experiments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

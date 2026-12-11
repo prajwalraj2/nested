@@ -1,0 +1,166 @@
+{
+  "slug": "networkops",
+  "notionId": "ad1af25c-f698-83a0-9101-019f3d32a9aa",
+  "dbId": "ce4af25c-f698-82bd-b5ba-81a66a118358",
+  "pageId": "cbbf011f-55e0-489b-921e-c00a1a686f66",
+  "pageTitle": "Network Operation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e42af25c-f698-8372-8f19-81460be62a11",
+      "col_1": "Cacti",
+      "col_2": "https://www.cacti.net/",
+      "col_3": "Network graphing and performance monitoring using time-series data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25daf25c-f698-8397-bf4d-81fdf1381719",
+      "col_1": "OpenNMS",
+      "col_2": "https://www.opennms.com/",
+      "col_3": "Enterprise network monitoring and network management platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61baf25c-f698-83d8-b3ef-81649687aa6c",
+      "col_1": "Observium",
+      "col_2": "https://www.observium.org/",
+      "col_3": "Network monitoring and capacity planning for physical and virtual network infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a8af25c-f698-83e4-afbb-81db4fe1cb15",
+      "col_1": "Icinga",
+      "col_2": "https://icinga.com/",
+      "col_3": "Open-source monitoring for network devices, services, hosts, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49daf25c-f698-8338-85ef-814871b42910",
+      "col_1": "LibreNMS",
+      "col_2": "https://www.librenms.org/",
+      "col_3": "Open-source network monitoring and automatic device discovery platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7deaf25c-f698-83b7-a280-81778ca9a15e",
+      "col_1": "Checkmk",
+      "col_2": "https://checkmk.com/",
+      "col_3": "Infrastructure and network monitoring with broad device and protocol support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d97af25c-f698-8330-93fd-011343f4de4b",
+      "col_1": "SolarWinds Network Performance Monitor",
+      "col_2": "https://www.solarwinds.com/network-performance-monitor",
+      "col_3": "Enterprise network performance monitoring, fault detection, and visualization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06aaf25c-f698-83ae-8c19-8100c6c3e4af",
+      "col_1": "ThousandEyes",
+      "col_2": "https://www.thousandeyes.com/",
+      "col_3": "Network and internet monitoring with visibility into application delivery paths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a8af25c-f698-83cd-9f18-016c04a19296",
+      "col_1": "Nagios XI",
+      "col_2": "https://www.nagios.com/products/nagios-xi/",
+      "col_3": "Enterprise network and infrastructure monitoring with alerting and reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b9af25c-f698-82ef-abe1-81df83d0bab2",
+      "col_1": "Kentik",
+      "col_2": "https://www.kentik.com/",
+      "col_3": "Network observability and traffic monitoring across cloud, internet, and enterprise networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11daf25c-f698-83d0-ba74-81ca3702a84f",
+      "col_1": "Zabbix",
+      "col_2": "https://www.zabbix.com/",
+      "col_3": "Open-source monitoring for networks, devices, servers, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "940af25c-f698-83d2-a035-01ccc0d43858",
+      "col_1": "LibreSpeed",
+      "col_2": "https://github.com/librespeed/speedtest",
+      "col_3": "Self-hosted network throughput testing for measuring connection performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e84af25c-f698-8285-bb1b-016cbe1b33d8",
+      "col_1": "ntopng",
+      "col_2": "https://www.ntop.org/products/traffic-analysis/ntop/",
+      "col_3": "Network traffic monitoring and flow analysis platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "005af25c-f698-8370-ab10-81560070be81",
+      "col_1": "PRTG Network Monitor",
+      "col_2": "https://www.paessler.com/prtg",
+      "col_3": "Network monitoring for devices, traffic, bandwidth, availability, and performance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

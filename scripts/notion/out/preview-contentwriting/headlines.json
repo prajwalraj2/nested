@@ -1,0 +1,164 @@
+{
+  "slug": "headlines",
+  "notionId": "427af25c-f698-8202-8b96-8102a5a9d810",
+  "dbId": "65aaf25c-f698-8356-a7be-01eb17277a2e",
+  "pageId": "31ad1259-aa41-459d-a664-b8aa6a6559d6",
+  "pageTitle": "Headline Analyzers & Word Counters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "397af25c-f698-8391-b3ee-81d352d53cc0",
+      "col_1": "WordCount.com",
+      "col_2": "https://wordcount.com/",
+      "col_3": "Word Counters",
+      "col_4": "Simple online word and character counter for quickly checking the length of written content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b7af25c-f698-8215-8188-0132759b19ca",
+      "col_1": "Portent Content Idea Generator",
+      "col_2": "https://portent.com/tools/title-maker",
+      "col_3": "Word Counters",
+      "col_4": "Generates creative title and content ideas from a topic, helping writers overcome writer's block and brainstorm article titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd6af25c-f698-8202-8d10-01f90a73f122",
+      "col_1": "WordCounter.net",
+      "col_2": "https://wordcounter.net/",
+      "col_3": "Word Counters",
+      "col_4": "Online writing tool that counts words and characters while also providing basic readability and writing statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c5af25c-f698-8342-8f1c-81f24fdf87ca",
+      "col_1": "Character Count Online",
+      "col_2": "https://www.charactercountonline.com/",
+      "col_3": "Word Counters",
+      "col_4": "Counts characters, words, sentences, and other text metrics, useful for staying within length limits for different content formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c53af25c-f698-822c-97f5-8196146ccd94",
+      "col_1": "MonsterInsights Headline Analyzer",
+      "col_2": "https://www.monsterinsights.com/headline-analyzer/",
+      "col_3": "Headline Analyzers",
+      "col_4": "Scores headlines and provides recommendations for creating engaging, clear, and click-worthy titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ddaf25c-f698-8232-9447-01327257d18a",
+      "col_1": "Capitalize My Title – Headline Analyzer",
+      "col_2": "https://capitalizemytitle.com/headline-analyzer/",
+      "col_3": "Headline Analyzers",
+      "col_4": "Analyzes headlines and provides readability, SEO, sentiment, and title-quality insights for improving article titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86baf25c-f698-83be-8c87-011c7a14595a",
+      "col_1": "AMI Headline Analyzer",
+      "col_2": "https://www.aminstitute.com/headline/",
+      "col_3": "Headline Analyzers",
+      "col_4": "Analyzes headline wording based on emotional and psychological appeal, helping writers create more attention-grabbing titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a77af25c-f698-83de-942d-819f524ab715",
+      "col_1": "IsItWP Headline Analyzer",
+      "col_2": "https://www.isitwp.com/headline-analyzer/",
+      "col_3": "Headline Analyzers",
+      "col_4": "Evaluates headlines and provides suggestions to make titles more compelling, readable, and effective for attracting clicks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d50af25c-f698-828a-9bd8-01544f9e1431",
+      "col_1": "CoSchedule Headline Analyzer",
+      "col_2": "https://coschedule.com/headline-analyzer",
+      "col_3": "Headline Analyzers",
+      "col_4": "Analyzes headlines for factors such as word balance, clarity, emotional impact, and overall effectiveness to help create stronger titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ebaf25c-f698-8334-add4-01d7940fbf85",
+      "col_1": "Google Docs",
+      "col_2": "https://docs.google.com/document/u/0/",
+      "col_3": "Word Counters",
+      "col_4": "Online document editor for writing, editing, collaboration, and tracking document word and character counts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

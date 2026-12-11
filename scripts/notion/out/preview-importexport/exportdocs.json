@@ -1,0 +1,278 @@
+{
+  "slug": "exportdocs",
+  "notionId": "fb6af25c-f698-82d0-9969-81bf37f52014",
+  "dbId": "9daaf25c-f698-822a-bb43-81902d8c0619",
+  "pageId": "7e026036-1840-4f1a-9d22-ed594a15941d",
+  "pageTitle": "Export Documents Required",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "d48af25c-f698-8339-bcd0-01e572c54f5d",
+      "col_1": "Electronic Export Information (EEI)",
+      "col_2": "https://www.census.gov/foreign-trade/aes/index.html",
+      "col_3": "Electronic declaration containing exporter, buyer, destination, Schedule B classification, value, quantity and other shipment information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "608af25c-f698-82ea-96e0-81c0eca0ba93",
+      "col_1": "Air Waybill (AWB)",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Transport document issued by the airline or its agent for international air cargo.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "896af25c-f698-82a0-9713-8194cea3ef59",
+      "col_1": "EEI Filing Exemption Citation (NOEEI)",
+      "col_2": "https://www.trade.gov/electronic-export-information-eei",
+      "col_3": "Citation placed on applicable shipping documents when the shipment qualifies for an EEI filing exemption.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f49af25c-f698-8271-bf3c-81963fc7e181",
+      "col_1": "Schedule B Number",
+      "col_2": "https://www.census.gov/foreign-trade/schedules/b/",
+      "col_3": "Commodity classification number used for US export reporting and EEI filing.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8aaaf25c-f698-8363-8eef-817a83fe11c2",
+      "col_1": "Bill of Lading (B/L)",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Sea-freight transport document issued by the carrier. Serves as cargo receipt and evidence of the contract of carriage.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d94af25c-f698-8234-b971-01f07b7753e0",
+      "col_1": "ACE AESDirect",
+      "col_2": "https://ace.cbp.gov/",
+      "col_3": "Government portal for submitting EEI through the Automated Commercial Environment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "46eaf25c-f698-83e5-9a3d-81f99bbaf015",
+      "col_1": "Bill of Export",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Customs declaration used for applicable exports through land customs stations or other prescribed procedures.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "814af25c-f698-823c-a327-81bf4feba036",
+      "col_1": "Packing List",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Specifies package numbers, contents, quantities, gross and net weight, dimensions and packaging details.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e51af25c-f698-83ab-bd1c-01ead8d433ac",
+      "col_1": "Export Declaration Records",
+      "col_2": "https://www.census.gov/foreign-trade/aes/index.html",
+      "col_3": "Records supporting the export transaction and compliance with US Foreign Trade Regulations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7aeaf25c-f698-82fa-86ad-014b4d78479f",
+      "col_1": "Pro Forma Invoice",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Preliminary quotation or invoice issued before shipment, often used for buyer approval, payment arrangements and import permit applications.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "335af25c-f698-82b4-ab0c-01ecd9315eb2",
+      "col_1": "Dock Receipt",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Receipt confirming that export cargo has been delivered to the port terminal or shipping facility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7f0af25c-f698-828f-b863-01f9e09bd351",
+      "col_1": "Postal Bill of Export",
+      "col_2": "https://www.indiapost.gov.in/",
+      "col_3": "Customs declaration for eligible goods exported through the postal channel.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b20af25c-f698-821f-9117-81b638601e15",
+      "col_1": "Automated Export System (AES)",
+      "col_2": "https://www.cbp.gov/trade/automated/aes",
+      "col_3": "US government electronic system through which applicable EEI filings are submitted.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eb8af25c-f698-8390-8d9b-81179eb12dc2",
+      "col_1": "Internal Transaction Number (ITN)",
+      "col_2": "https://www.trade.gov/filing-your-export-shipments-through-automated-export-system-aes",
+      "col_3": "Confirmation number generated after a successful AES filing. Provided to the carrier as proof of filing when required.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6e5af25c-f698-838e-879a-812e11d92a7f",
+      "col_1": "Export Manifest",
+      "col_2": "https://www.cbp.gov/trade/automated",
+      "col_3": "Carrier-submitted electronic manifest containing information about cargo departing the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d2faf25c-f698-8395-95ae-8137dd7be1ad",
+      "col_1": "Bill of Lading (B/L)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Sea-freight transport document issued by the shipping line or its agent. Acts as a receipt for cargo and evidence of the contract of carriage.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "946af25c-f698-83a9-ad44-8158722c2ca6",
+      "col_1": "Delivery Order",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Carrier or agent document authorising cargo delivery or release, where applicable.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "579af25c-f698-836c-aa3c-81e9751899a9",
+      "col_1": "Truck / Road Transport Document",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Transport receipt or shipment record for goods exported by road, including cross-border shipments to Canada and Mexico.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "094af25c-f698-826e-ad4f-017d426f7064",
+      "col_1": "Proof of AES Filing",
+      "col_2": "https://www.trade.gov/filing-your-export-shipments-through-automated-export-system-aes",
+      "col_3": "Evidence of successful EEI submission, normally identified by the ITN.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "406af25c-f698-8300-a894-81555b62f432",
+      "col_1": "Certificate of Insurance",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Evidence of cargo insurance coverage where required by the sales contract or delivery terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "625af25c-f698-82db-aece-81811cc969fa",
+      "col_1": "Airway Bill (AWB)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Air-cargo transport document issued by the airline or its agent.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b4aaf25c-f698-82ce-a260-01ace7fe774d",
+      "col_1": "Shipping Bill",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Main customs export declaration filed electronically for goods exported from India. Includes product classification, value, export scheme and other shipment details.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dd8af25c-f698-835c-9690-8132bf4a7118",
+      "col_1": "Packing List",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Describes package contents, carton numbers, quantities, weights, dimensions and packaging details.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "44aaf25c-f698-83b3-9ecf-8129ceff8eca",
+      "col_1": "Commercial Invoice cum Packing List",
+      "col_2": "https://www.dgft.gov.in/",
+      "col_3": "Combined invoice and packing document where the exporter uses a single document containing all required details.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "465af25c-f698-8319-9ca4-81b334da0099",
+      "col_1": "Lorry Receipt (LR) / Truck Receipt",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Road transport receipt for applicable inland or cross-border cargo movements.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5f8af25c-f698-83e8-9558-818ef04e5b48",
+      "col_1": "Railway Receipt (RR)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Transport document for goods moved by rail.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a37af25c-f698-83a9-9b64-01dee935a9b5",
+      "col_1": "Commercial Invoice",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Issued by the Indian exporter to the overseas buyer. Includes product description, HS code, quantity, unit price, total value, currency, buyer details and Incoterms.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "455af25c-f698-8211-b74f-0128a1638414",
+      "col_1": "Commercial Invoice",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Issued by the US exporter to the overseas buyer. Contains seller and buyer details, product descriptions, quantities, unit prices, total value, currency and payment terms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "61baf25c-f698-822c-80d1-81dbe961e14e",
+      "col_1": "Export Shipping Instructions",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Instructions provided by the exporter to the freight forwarder or carrier for preparing shipping documents and arranging cargo movement.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d9eaf25c-f698-82d2-b231-811ec7f18efb",
+      "col_1": "Shipper's Letter of Instruction (SLI)",
+      "col_2": "https://www.trade.gov/common-export-documents",
+      "col_3": "Document authorising and instructing a freight forwarder or authorised agent to handle export shipment arrangements and applicable filings.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

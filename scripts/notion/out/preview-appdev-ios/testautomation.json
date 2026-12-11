@@ -1,0 +1,131 @@
+{
+  "slug": "testautomation",
+  "notionId": "4f5af25c-f698-8385-8473-019c29298ee2",
+  "dbId": "5cfaf25c-f698-8204-9769-01335eab1d96",
+  "pageId": "16c192d8-32b8-4491-aad1-ad9d824f9e99",
+  "pageTitle": "Test Automation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "142af25c-f698-83b0-82e3-01ecf0de17e7",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/",
+      "col_3": "Open-source automation framework for testing native, hybrid, and mobile web apps on iOS and Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fdaf25c-f698-82a7-bc47-01a6d5bf2eb7",
+      "col_1": "BrowserStack App Automate",
+      "col_2": "https://www.browserstack.com/app-automate",
+      "col_3": "Cloud-based platform for running automated mobile app tests on real iOS and Android devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0faf25c-f698-8397-9296-819e83a24c8a",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.mobile.dev/",
+      "col_3": "Mobile UI testing framework that uses readable YAML flows to automate app navigation, interactions, and end-to-end scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e70af25c-f698-82bc-a93c-0146d6487214",
+      "col_1": "Xcode Cloud",
+      "col_2": "https://developer.apple.com/xcode-cloud/",
+      "col_3": "Apple's CI service for automatically building apps and running tests across configured workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-834a-8c94-81f8e7bc4af9",
+      "col_1": "KIF",
+      "col_2": "https://github.com/kif-framework/KIF",
+      "col_3": "iOS UI testing framework that allows tests to interact with app elements using accessibility identifiers and labels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f90af25c-f698-8280-b065-8176ef8eea07",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "End-to-end testing framework primarily designed for React Native apps, with automated synchronization between the app and tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "360af25c-f698-8365-9c35-0174049739bf",
+      "col_1": "fastlane Scan",
+      "col_2": "https://docs.fastlane.tools/actions/scan/",
+      "col_3": "Automates running iOS tests using Apple's testing tools, including simulator selection and test result collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "459af25c-f698-82d4-9209-811c59841f01",
+      "col_1": "EarlGrey",
+      "col_2": "https://github.com/google/EarlGrey",
+      "col_3": "Google's native iOS UI automation framework for writing tests with synchronization and interaction support; assess current maintenance before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "300af25c-f698-82e1-be0b-810d85135099",
+      "col_1": "Firebase Test Lab",
+      "col_2": "https://firebase.google.com/docs/test-lab",
+      "col_3": "Cloud testing service for running supported mobile test suites across a range of devices; verify current iOS support and available test types before selecting it.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

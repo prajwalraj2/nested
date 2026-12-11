@@ -1,0 +1,154 @@
+{
+  "slug": "browsertesting",
+  "notionId": "870af25c-f698-8302-8adb-01844e32005f",
+  "dbId": "368af25c-f698-825f-9466-01947a55410a",
+  "pageId": "41fe0689-6c54-4084-976e-6db4d76c4e81",
+  "pageTitle": "Cross-Device & Browser Compatibility Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3d0af25c-f698-82c7-87ee-016668f565d0",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Automates web tests across Chromium, Firefox, and WebKit, making it useful for detecting browser-engine differences in CI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eeaf25c-f698-830b-b059-81e88fc28372",
+      "col_1": "Sauce Labs Platform Configurator",
+      "col_2": "https://saucelabs.com/platform/platform-configurator",
+      "col_3": "Helps configure browser and device combinations for compatible automated test environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc9af25c-f698-8314-85d3-8105dbd7b72f",
+      "col_1": "webhint",
+      "col_2": "https://webhint.io/",
+      "col_3": "Audits websites for web best practices, including compatibility-related issues, with CLI and editor integrations. webhint.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "072af25c-f698-83d5-a9fb-81ea3036da31",
+      "col_1": "Browserslist",
+      "col_2": "https://github.com/browserslist/browserslist",
+      "col_3": "Defines target browsers for tools such as Autoprefixer and JavaScript transpilers, helping teams align build output with their supported browser versions. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6baf25c-f698-82c4-a543-813e16514401",
+      "col_1": "Can I Use",
+      "col_2": "https://caniuse.com/",
+      "col_3": "Checks browser support for HTML, CSS, and JavaScript features so developers can assess compatibility before adopting web APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a87af25c-f698-8254-95c1-01cedc1ebfc9",
+      "col_1": "Browserling",
+      "col_2": "https://www.browserling.com/",
+      "col_3": "Launches interactive remote browsers for checking rendering and behavior in different browser environments without local installation. Browserling",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0aaf25c-f698-8204-ae46-010ed19872af",
+      "col_1": "TestingBot",
+      "col_2": "https://testingbot.com/",
+      "col_3": "Provides cloud browser and device testing for manual sessions and automated compatibility checks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e32af25c-f698-83e6-8c40-01e8f176e82b",
+      "col_1": "Sauce Labs",
+      "col_2": "https://saucelabs.com/",
+      "col_3": "Cloud testing platform for browser and mobile environments, with support for automated test execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "914af25c-f698-8357-b37c-01d17ec95191",
+      "col_1": "Browserslist Playground",
+      "col_2": "https://browsersl.ist/",
+      "col_3": "Lets developers experiment with Browserslist queries and inspect the browser versions selected by a configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24faf25c-f698-831e-83dd-816a6e31bb70",
+      "col_1": "LambdaTest",
+      "col_2": "https://www.lambdatest.com/",
+      "col_3": "Cloud-based browser and device testing platform for checking website compatibility across browser and operating-system combinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-83be-bc20-818ae2b5f76c",
+      "col_1": "Selenium",
+      "col_2": "https://www.selenium.dev/",
+      "col_3": "Browser automation ecosystem for running compatibility tests across supported browsers and operating systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81eaf25c-f698-82eb-9335-81ea13c30802",
+      "col_1": "BrowserStack Live",
+      "col_2": "https://www.browserstack.com/live",
+      "col_3": "Test websites interactively across desktop browsers and real mobile devices, including different operating systems and browser versions. BrowserStack",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "260af25c-f698-837a-8cf4-81acba920299",
+      "col_1": "WebdriverIO",
+      "col_2": "https://webdriver.io/",
+      "col_3": "Browser automation framework that supports cross-browser test suites and integration with remote browser providers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

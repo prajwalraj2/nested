@@ -1,0 +1,89 @@
+{
+  "slug": "xrframeworks",
+  "notionId": "420af25c-f698-8087-a81b-c4581fe0c818",
+  "dbId": "40caf25c-f698-8242-aedb-017eb22692ec",
+  "pageId": "6dd9cec5-2f0f-411e-9863-361805c6cb16",
+  "pageTitle": "Cross-Platform XR Development Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 3 values are URLs",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Tool",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8a0af25c-f698-83d9-9dee-817de5d6ec43",
+      "col_1": "StereoKit",
+      "col_2": "https://stereokit.net/",
+      "col_3": "Open-source C# and C++ library for building XR applications with OpenXR. Offers lightweight spatial UI, hand tracking, and interaction tools without requiring a full game engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e0af25c-f698-821b-acc4-81ac28bc8c97",
+      "col_1": "Mixed Reality Toolkit 3 (MRTK3)",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/",
+      "col_3": "Open-source Unity framework offering reusable spatial UI, input, and interaction components for mixed-reality applications. Check current device compatibility and project recommendations before selecting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ffaf25c-f698-824e-bb5a-816e89b4744b",
+      "col_1": "Unity AR Foundation",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation/manual/index.html",
+      "col_3": "Unity framework for building AR applications across supported platforms using a common API for plane detection, image tracking, anchors, and environment understanding. Feature availability depends on the target device and provider plugin.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

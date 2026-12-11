@@ -1,0 +1,173 @@
+{
+  "slug": "aicodereview",
+  "notionId": "1f3af25c-f698-836a-b364-812e03441187",
+  "dbId": "340af25c-f698-8334-9e3d-013623ec8217",
+  "pageId": "44db9563-8d26-48a0-a2ad-aede821d8f16",
+  "pageTitle": "AI code review and debugging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "66eaf25c-f698-836a-9ec1-0100628ca914",
+      "col_1": "Codacy",
+      "col_2": "https://www.codacy.com/",
+      "col_3": "Automated code-quality and security analysis platform that helps teams detect issues and enforce coding standards across repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "253af25c-f698-82c9-8d7a-0149843f7137",
+      "col_1": "DeepSource",
+      "col_2": "https://deepsource.com/",
+      "col_3": "Automated code analysis platform combining static analysis, code-quality checks, security findings, and remediation assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b16af25c-f698-83cc-a7bf-01d3a7481737",
+      "col_1": "Sourcery",
+      "col_2": "https://sourcery.ai/",
+      "col_3": "AI-assisted code review and refactoring tool that helps identify issues and improve code quality, particularly in Python workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70caf25c-f698-82aa-b9b9-810e3e4cac1d",
+      "col_1": "Snyk Code",
+      "col_2": "https://snyk.io/product/snyk-code/",
+      "col_3": "Static application security testing tool that identifies security vulnerabilities in source code and helps developers remediate them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "342af25c-f698-83ef-8446-81eef0a97c21",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Static analysis and code-quality platform that detects bugs, vulnerabilities, and maintainability issues across supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "157af25c-f698-8315-98e7-0193bffc50f6",
+      "col_1": "Qodo",
+      "col_2": "https://www.qodo.ai/",
+      "col_3": "AI code review and quality platform focused on contextual reviews, coding standards, and software reliability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36aaf25c-f698-8336-a8b3-816ef9b7c4fb",
+      "col_1": "Greptile",
+      "col_2": "https://www.greptile.com/",
+      "col_3": "Repository-aware AI code reviewer designed to find bugs by analyzing changes in the context of the broader codebase.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1eaf25c-f698-8376-9562-81f0271c8314",
+      "col_1": "Gitar",
+      "col_2": "https://gitar.ai/",
+      "col_3": "AI code review and remediation platform focused on identifying issues in pull requests and helping developers address them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfeaf25c-f698-8314-a468-0133b286200d",
+      "col_1": "Cursor Bugbot",
+      "col_2": "https://cursor.com/bugbot",
+      "col_3": "AI code reviewer that analyzes pull requests for bugs and potential regressions, with workflows for investigating and fixing findings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e7af25c-f698-8203-bb2c-01b4436b13bc",
+      "col_1": "PR-Agent",
+      "col_2": "https://github.com/The-PR-Agent/PR-Agent",
+      "col_3": "Open-source AI-powered pull-request review tool that can generate summaries, review changes, and provide suggestions using supported model providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "520af25c-f698-8384-92a6-01d90b1f2f1c",
+      "col_1": "OpenAI Codex",
+      "col_2": "https://openai.com/codex/",
+      "col_3": "Coding agent for investigating issues, implementing bug fixes, modifying repositories, and performing development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb5af25c-f698-82d3-a090-0182d6cd86b0",
+      "col_1": "GitHub Copilot Code Review",
+      "col_2": "https://github.com/features/copilot/code-review",
+      "col_3": "Reviews pull requests and provides AI-generated feedback directly within GitHub's development workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e9af25c-f698-8321-84bd-014532c18493",
+      "col_1": "Claude Code",
+      "col_2": "https://code.claude.com/",
+      "col_3": "Terminal coding agent that can investigate bugs, trace execution paths, modify code, run tests, and help diagnose failures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd1af25c-f698-837a-8c4e-816877d2591f",
+      "col_1": "Amazon Q Developer",
+      "col_2": "https://aws.amazon.com/q/developer/",
+      "col_3": "AI development assistant for investigating code problems, explaining errors, generating fixes, and supporting AWS-related debugging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c18af25c-f698-83f3-9a6a-816a4a9ca792",
+      "col_1": "CodeRabbit",
+      "col_2": "https://www.coderabbit.ai/",
+      "col_3": "AI-powered pull-request reviewer that summarizes changes, identifies potential bugs, provides inline feedback, and suggests fixes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "influencertracking",
+  "notionId": "ee2af25c-f698-820b-91e6-81e16017386a",
+  "dbId": "11baf25c-f698-8341-8c83-018f23bf5a23",
+  "pageId": "b8c92023-75e0-4ff4-afae-2737835e46eb",
+  "pageTitle": "Influencer Campaign Tracking & Reporting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cf5af25c-f698-8347-ad04-01850ae16a18",
+      "col_1": "Sprout Social",
+      "col_2": "https://sproutsocial.com/",
+      "col_3": "Report on social content performance, engagement, and campaign-related social metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f46af25c-f698-83b2-99cb-010ec99b36b4",
+      "col_1": "Socialinsider",
+      "col_2": "https://www.socialinsider.io/",
+      "col_3": "Analyze social media content performance and benchmark creator campaign engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d12af25c-f698-8280-870a-01c4b52d4326",
+      "col_1": "Bitly",
+      "col_2": "https://bitly.com/",
+      "col_3": "Create trackable campaign links and measure clicks from influencer promotions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73faf25c-f698-8277-85b0-81c5e7fbfde1",
+      "col_1": "Google Analytics",
+      "col_2": "https://analytics.google.com/",
+      "col_3": "Measure website traffic, conversions, and revenue from influencer campaigns using tagged links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b2af25c-f698-82d6-8710-815045020fdd",
+      "col_1": "impact.com",
+      "col_2": "https://impact.com/",
+      "col_3": "Attribute creator and affiliate partnerships to clicks, conversions, and revenue.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "567af25c-f698-83ea-9d1e-8191a8bb85c6",
+      "col_1": "Kolsquare",
+      "col_2": "https://www.kolsquare.com/",
+      "col_3": "Track campaign reach, engagement, earned media value, and influencer performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88aaf25c-f698-828f-9adc-81a13510bb7e",
+      "col_1": "Traackr",
+      "col_2": "https://www.traackr.com/",
+      "col_3": "Measure influencer marketing performance, campaign efficiency, and creator program ROI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d5af25c-f698-839d-87f8-01a126220589",
+      "col_1": "Influencity",
+      "col_2": "https://influencity.com/",
+      "col_3": "Analyze influencer campaign metrics, audience reach, engagement, and reporting data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05baf25c-f698-83c0-a942-0177688bce3e",
+      "col_1": "Upfluence",
+      "col_2": "https://www.upfluence.com/",
+      "col_3": "Measure influencer campaign performance, traffic, conversions, and sales attribution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b01af25c-f698-82f6-821b-01df3bdb4b7b",
+      "col_1": "Aspire",
+      "col_2": "https://www.aspire.io/",
+      "col_3": "Monitor creator campaign performance, content, engagement, and campaign outcomes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "866af25c-f698-836f-9319-815b06294334",
+      "col_1": "GRIN",
+      "col_2": "https://grin.co/",
+      "col_3": "Track influencer campaign results, creator deliverables, conversions, and ecommerce impact.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fbaf25c-f698-821c-a906-81427a493ee5",
+      "col_1": "CreatorIQ",
+      "col_2": "https://www.creatoriq.com/",
+      "col_3": "Measure creator campaign performance and consolidate reporting across influencer programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-8368-a129-01e58c670a55",
+      "col_1": "Modash",
+      "col_2": "https://www.modash.io/",
+      "col_3": "Monitor creator campaign results, tracked content, reach, and engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dabaf25c-f698-8272-9abe-81159f1ff4a3",
+      "col_1": "HypeAuditor",
+      "col_2": "https://hypeauditor.com/",
+      "col_3": "Track influencer campaign performance, engagement, reach, and audience quality.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

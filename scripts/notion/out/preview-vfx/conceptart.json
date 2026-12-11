@@ -1,0 +1,110 @@
+{
+  "slug": "conceptart",
+  "notionId": "dc7af25c-f698-8388-bd27-811cd830ece6",
+  "dbId": "908af25c-f698-838d-9b74-0166368e788a",
+  "pageId": "8cd4c81d-7726-4b39-b4f6-7433209e04be",
+  "pageTitle": "Concept Art & Visual Development",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "398af25c-f698-8311-898f-015de1399bca",
+      "col_1": "Corel Painter",
+      "col_2": "https://www.painterartist.com/",
+      "col_3": "Digital painting application with natural-media brushes for illustrative concept work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-8351-970d-01baca7dd5ad",
+      "col_1": "Adobe Photoshop",
+      "col_2": "https://www.adobe.com/products/photoshop.html",
+      "col_3": "Industry-standard image editing and digital painting software for concept art and matte-painting development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a4af25c-f698-83f9-b9ef-01b5f457258c",
+      "col_1": "Krita",
+      "col_2": "https://krita.org/",
+      "col_3": "Free, open-source digital painting application for concept art, sketches, and visual exploration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b64af25c-f698-8263-9274-81a4ef6694cd",
+      "col_1": "Clip Studio Paint",
+      "col_2": "https://www.clipstudio.net/",
+      "col_3": "Digital illustration and drawing software suitable for character concepts, storyboards, and visual development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffcaf25c-f698-82c4-8e4d-81b6b73554a4",
+      "col_1": "PureRef",
+      "col_2": "https://www.pureref.com/",
+      "col_3": "Reference-board application for organizing visual inspiration, photographs, and design references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b6af25c-f698-83f8-88e0-01bd3d35ae07",
+      "col_1": "Milanote",
+      "col_2": "https://milanote.com/",
+      "col_3": "Visual workspace for organizing moodboards, concepts, references, and creative planning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

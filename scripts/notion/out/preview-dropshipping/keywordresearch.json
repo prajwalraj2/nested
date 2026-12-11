@@ -1,0 +1,145 @@
+{
+  "slug": "keywordresearch",
+  "notionId": "41faf25c-f698-80a9-af46-d20f073ad762",
+  "dbId": "721af25c-f698-824d-881f-8128d8661050",
+  "pageId": "bd35e157-4106-49c3-b981-24d7cd1e111f",
+  "pageTitle": "Keyword demand and customer problem research",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4e4af25c-f698-8256-b838-0174f4b01e5d",
+      "col_1": "Reddit Search",
+      "col_2": "https://www.reddit.com/search/",
+      "col_3": "Find customer complaints, product recommendations, unmet needs, and recurring problems discussed in communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f8af25c-f698-83c5-936c-81954969e9e5",
+      "col_1": "Google Search Console",
+      "col_2": "https://search.google.com/search-console/about",
+      "col_3": "Identify actual queries that lead people to your store after it begins receiving organic search impressions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8caf25c-f698-8249-8713-0188ddf84ba2",
+      "col_1": "Keyword Tool",
+      "col_2": "https://keywordtool.io/",
+      "col_3": "Generate keyword ideas from supported search engines and platforms for product and niche research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c0af25c-f698-82c0-beb9-81be457902de",
+      "col_1": "Ubersuggest",
+      "col_2": "https://neilpatel.com/ubersuggest/",
+      "col_3": "Explore keyword suggestions, search-volume estimates, and competing websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "606af25c-f698-8344-8430-8152bf241ee3",
+      "col_1": "Ahrefs",
+      "col_2": "https://ahrefs.com/",
+      "col_3": "Investigate keyword demand, related search terms, competing websites, and organic search opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-83ae-8a37-015227e8f5b2",
+      "col_1": "Semrush",
+      "col_2": "https://www.semrush.com/",
+      "col_3": "Research keywords, search intent, competitor visibility, and niche search opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e50af25c-f698-822f-9990-017ce750b4d0",
+      "col_1": "AlsoAsked",
+      "col_2": "https://alsoasked.com/",
+      "col_3": "Explore related questions and question relationships that can reveal customer concerns and purchase considerations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbbaf25c-f698-8367-9782-01db3e05b97c",
+      "col_1": "AnswerThePublic",
+      "col_2": "https://answerthepublic.com/",
+      "col_3": "Find questions and related search phrases people use around a product, niche, or customer problem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b9af25c-f698-82b7-9a28-0113148bde55",
+      "col_1": "Google Autocomplete",
+      "col_2": "https://www.google.com/",
+      "col_3": "Explore search suggestions to uncover common product queries, use cases, and customer questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4abaf25c-f698-8215-b4fe-01eb665c4be0",
+      "col_1": "Quora",
+      "col_2": "https://www.quora.com/",
+      "col_3": "Research questions and concerns around product categories, buying decisions, and everyday problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "653af25c-f698-83c5-a96e-010fb64cd981",
+      "col_1": "Google Keyword Planner",
+      "col_2": "https://ads.google.com/home/tools/keyword-planner/",
+      "col_3": "Discover related keywords, estimated search demand, and commercial-intent phrases.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

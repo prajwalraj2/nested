@@ -1,0 +1,189 @@
+{
+  "slug": "authlibraries",
+  "notionId": "f72af25c-f698-8350-8f3d-010b69c53330",
+  "dbId": "c7daf25c-f698-8344-acd0-01423252be6d",
+  "pageId": "c5a5750d-a647-4d8a-bb9b-cb0895467b88",
+  "pageTitle": "Authentication & Authorization Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "481af25c-f698-831e-a553-81febc06ef8c",
+      "col_1": "Logto",
+      "col_2": "https://logto.io/",
+      "col_3": "Identity platform for adding authentication, organizations, and authorization capabilities to applications, with open-source and managed options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61caf25c-f698-82c2-b20c-01d3b07117dd",
+      "col_1": "Ory",
+      "col_2": "https://www.ory.sh/",
+      "col_3": "Identity infrastructure offering authentication, authorization, identity management, and access-control services with self-hosted and managed deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc5af25c-f698-8202-ac68-818a8be9f415",
+      "col_1": "jose",
+      "col_2": "https://github.com/panva/jose",
+      "col_3": "JavaScript library for JSON Web Tokens, JSON Web Signatures, JSON Web Encryption, and related JOSE standards. Useful for token validation and cryptographic operations, not a complete sign-in system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e3af25c-f698-82da-b521-81df31c0d662",
+      "col_1": "Amazon Cognito",
+      "col_2": "https://aws.amazon.com/pm/cognito/",
+      "col_3": "AWS identity service for application user pools, sign-in flows, federation, and token-based access to protected resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47daf25c-f698-82b9-883e-8115a0b443ab",
+      "col_1": "OpenFGA",
+      "col_2": "https://openfga.dev/",
+      "col_3": "Fine-grained authorization engine for modeling relationships and answering questions such as whether a user can access a particular resource.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "763af25c-f698-827c-b52a-810a158cdc79",
+      "col_1": "Firebase Authentication",
+      "col_2": "https://firebase.google.com/docs/auth",
+      "col_3": "Managed authentication service with SDKs and integrations for email/password, social identity providers, phone authentication, and other sign-in methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "358af25c-f698-8381-949f-81354cca923c",
+      "col_1": "Cerbos",
+      "col_2": "https://www.cerbos.dev/",
+      "col_3": "Authorization solution for centralized, policy-based access decisions across applications and services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "054af25c-f698-824b-a6fb-0145107f32c3",
+      "col_1": "Supabase Auth",
+      "col_2": "https://supabase.com/auth",
+      "col_3": "Authentication service integrated with Supabase databases and row-level security, supporting password, social, and passwordless sign-in methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-8254-b982-8140c3d7e9b1",
+      "col_1": "CASL",
+      "col_2": "https://casl.js.org/",
+      "col_3": "JavaScript authorization library for defining and checking permissions across users, resources, and application actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "749af25c-f698-8216-960e-01170a308b00",
+      "col_1": "Keycloak",
+      "col_2": "https://www.keycloak.org/",
+      "col_3": "Open-source identity and access-management platform supporting single sign-on, identity federation, OAuth 2.0, OpenID Connect, SAML, and authorization policies.\n\nKeycloak",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33caf25c-f698-8248-839f-01345306d2f1",
+      "col_1": "Iron Session",
+      "col_2": "https://github.com/vvo/iron-session",
+      "col_3": "Stateless, cookie-based session management for JavaScript applications, using encrypted cookies rather than a traditional server-side session store.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e93af25c-f698-83ed-ac46-81ad7f6a629b",
+      "col_1": "Auth0",
+      "col_2": "https://auth0.com/",
+      "col_3": "Identity platform offering hosted login, social authentication, single sign-on, multi-factor authentication, and access-token integration for applications and APIs.\n\nAuth0 Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eaaf25c-f698-83df-ba25-810fe84f5cdc",
+      "col_1": "Lucia",
+      "col_2": "https://lucia-auth.com/",
+      "col_3": "Authentication learning resource and implementation guide for building sessions and authentication flows. The former Lucia authentication library has been deprecated, so it should not be presented as an actively maintained drop-in auth library.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e7af25c-f698-8258-90dc-01831407e714",
+      "col_1": "Clerk",
+      "col_2": "https://clerk.com/",
+      "col_3": "Managed authentication and user-management platform with prebuilt sign-in components, session handling, organization management, and framework integrations.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "420af25c-f698-822d-83ce-01566af4ae63",
+      "col_1": "Passport.js",
+      "col_2": "https://www.passportjs.org/",
+      "col_3": "Node.js authentication middleware with a broad strategy ecosystem for local credentials, OAuth providers, and other authentication flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "761af25c-f698-8215-8664-01bfa7f58985",
+      "col_1": "Auth.js",
+      "col_2": "https://authjs.dev/",
+      "col_3": "Open-source authentication library supporting OAuth providers, email-based sign-in, credentials, and passkeys across compatible JavaScript frameworks.\n\nGetting Started\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b5af25c-f698-82b8-b912-81ee6dc6a73d",
+      "col_1": "SuperTokens",
+      "col_2": "https://supertokens.com/",
+      "col_3": "Authentication framework and service offering session management, passwordless sign-in, social login, and multi-factor authentication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af1af25c-f698-82c8-9852-019abb127b77",
+      "col_1": "Better Auth",
+      "col_2": "https://better-auth.com/",
+      "col_3": "TypeScript authentication framework with email/password login, social sign-in, sessions, passkeys, two-factor authentication, organizations, and access-control features.\n\nBetter Auth",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

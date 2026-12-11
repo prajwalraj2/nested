@@ -1,0 +1,166 @@
+{
+  "slug": "visualhosting",
+  "notionId": "a60af25c-f698-83dc-9b92-013b7063f126",
+  "dbId": "2c1af25c-f698-82e5-878c-01c902849f1c",
+  "pageId": "e8a663bd-c6d2-4878-b68b-a20cdc48bce8",
+  "pageTitle": "Visual model hosting and inference platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "48daf25c-f698-82e6-ab1f-01cf2b51dced",
+      "col_1": "Ollama",
+      "col_2": "https://ollama.com/",
+      "col_3": "Run supported local multimodal models for experimentation and private development workflows; check model-specific image-input support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77aaf25c-f698-83eb-ab05-81636c055905",
+      "col_1": "Hugging Face Diffusers",
+      "col_2": "https://huggingface.co/docs/diffusers/index",
+      "col_3": "Build custom image and video inference pipelines that can be adapted to local GPU hosting or managed deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-83f4-ae72-01f04e3d7afa",
+      "col_1": "Hugging Face Model Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Discover model weights, model cards, supported tasks, dependencies, and licensing information before selecting a deployment target.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9daf25c-f698-83e6-903b-8120aa24ad74",
+      "col_1": "NVIDIA Triton Inference Server",
+      "col_2": "https://github.com/triton-inference-server/server",
+      "col_3": "Serve supported models through a configurable inference server, useful for production deployments and mixed-model workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc2af25c-f698-82d7-aa89-01f028e2edcb",
+      "col_1": "NVIDIA NIM",
+      "col_2": "https://developer.nvidia.com/nim",
+      "col_3": "Deploy supported optimized AI inference microservices; check the available model catalog for relevant vision and generative-media workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "120af25c-f698-837a-82b9-01b04e6cba6e",
+      "col_1": "RunPod",
+      "col_2": "https://www.runpod.io/",
+      "col_3": "GPU cloud for running diffusion pipelines, custom inference servers, and visual AI applications on rented GPU infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43baf25c-f698-82c4-96d0-8167223c9a1f",
+      "col_1": "Modal",
+      "col_2": "https://modal.com/",
+      "col_3": "Python-oriented cloud compute for running GPU workloads and deploying custom model inference functions and services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79aaf25c-f698-83fe-a172-814f510ecdb9",
+      "col_1": "Baseten",
+      "col_2": "https://www.baseten.co/",
+      "col_3": "Production model-serving platform for deploying and scaling custom AI models behind inference APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e17af25c-f698-83e7-b2f2-81287ecd8491",
+      "col_1": "Hugging Face Inference Endpoints",
+      "col_2": "https://huggingface.co/docs/inference-endpoints/index",
+      "col_3": "Deploy supported models to dedicated, managed infrastructure and expose them through API endpoints. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66faf25c-f698-8396-8122-811394cd6326",
+      "col_1": "Runware",
+      "col_2": "https://runware.ai/",
+      "col_3": "API-focused platform for integrating image-generation and other generative-media models into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2aaaf25c-f698-82d0-bf0d-01fd5eaa9ff4",
+      "col_1": "Together AI",
+      "col_2": "https://www.together.ai/",
+      "col_3": "Hosted inference platform with APIs for supported generative models, including selected image and video-generation workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86daf25c-f698-8305-bc13-81e1e5f6467f",
+      "col_1": "Hugging Face Inference Providers",
+      "col_2": "https://huggingface.co/docs/inference-providers/index",
+      "col_3": "Access supported models through a common interface and client SDK, with model and task availability varying by provider. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a88af25c-f698-8339-b983-013e2baafb74",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Run supported image and video models through hosted APIs; useful for testing models and deploying applications without managing GPUs directly. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "409af25c-f698-8260-957b-81c55b593175",
+      "col_1": "Fal",
+      "col_2": "https://fal.ai/",
+      "col_3": "Generative-media inference platform with APIs for image, video, audio, and 3D models, plus serverless hosting for custom models and pipelines. fal",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

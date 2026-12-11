@@ -1,0 +1,215 @@
+{
+  "slug": "subreddits",
+  "notionId": "ddeaf25c-f698-8258-9d8f-81d40509d8c8",
+  "dbId": "cb9af25c-f698-836a-82cb-81edfb6417f2",
+  "pageId": "79b3ec77-f632-46a1-be95-0503aededa5d",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e65af25c-f698-839a-bc60-01028ae0e139",
+      "col_1": "r/AndroidDev",
+      "col_2": "https://www.reddit.com/r/AndroidDev/",
+      "col_3": "Android development community covering tools, frameworks, and mobile development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac1af25c-f698-82f7-b8ad-01809eaaaaba",
+      "col_1": "r/AskProgramming",
+      "col_2": "https://www.reddit.com/r/AskProgramming/",
+      "col_3": "Programming Q&A community useful for solving cross-platform development problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96caf25c-f698-83ef-8929-81d78ceddb13",
+      "col_1": "r/Kotlin",
+      "col_2": "https://www.reddit.com/r/Kotlin/",
+      "col_3": "Kotlin programming community with discussions relevant to multiplatform development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "650af25c-f698-8233-85fa-0181a0f89f98",
+      "col_1": "r/csharp",
+      "col_2": "https://www.reddit.com/r/csharp/",
+      "col_3": "C# community relevant to .NET-based cross-platform application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b43af25c-f698-83c4-82bb-017ca95ce370",
+      "col_1": "r/KotlinMultiplatform",
+      "col_2": "https://www.reddit.com/r/KotlinMultiplatform/",
+      "col_3": "Community for Kotlin Multiplatform and shared-code application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-8239-b52b-018e785b65c1",
+      "col_1": "r/dotnet",
+      "col_2": "https://www.reddit.com/r/dotnet/",
+      "col_3": ".NET community covering technologies used for cross-platform application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "401af25c-f698-836b-80b9-81ec5adb3975",
+      "col_1": "r/dotnetMAUI",
+      "col_2": "https://www.reddit.com/r/dotnetMAUI/",
+      "col_3": "Discussions focused on .NET MAUI development and applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b0af25c-f698-83ba-887f-013dee57933b",
+      "col_1": "r/typescript",
+      "col_2": "https://www.reddit.com/r/typescript/",
+      "col_3": "TypeScript community relevant to cross-platform JavaScript application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a4af25c-f698-83da-bf86-81f5f0f5be3f",
+      "col_1": "r/MAUI",
+      "col_2": "https://www.reddit.com/r/MAUI/",
+      "col_3": "Community for .NET MAUI cross-platform application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3baaf25c-f698-82f6-9afb-010eef94d67d",
+      "col_1": "r/javascript",
+      "col_2": "https://www.reddit.com/r/javascript/",
+      "col_3": "JavaScript community relevant to React Native and hybrid app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9eeaf25c-f698-82bb-9073-811be0287773",
+      "col_1": "r/Ionic",
+      "col_2": "https://www.reddit.com/r/Ionic/",
+      "col_3": "Discussions about Ionic for cross-platform mobile and web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-83bb-9f1c-81b66ad401c4",
+      "col_1": "r/programming",
+      "col_2": "https://www.reddit.com/r/programming/",
+      "col_3": "Broad programming community covering languages, technologies, and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6daf25c-f698-8243-9fba-81d9357e9a4f",
+      "col_1": "r/Expo",
+      "col_2": "https://www.reddit.com/r/Expo/",
+      "col_3": "Community for Expo and React Native app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "861af25c-f698-83ec-bf7a-81731ccd04c8",
+      "col_1": "r/learnprogramming",
+      "col_2": "https://www.reddit.com/r/learnprogramming/",
+      "col_3": "Programming learning community useful for developers entering app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8caaf25c-f698-8368-8f1a-01d664d67a79",
+      "col_1": "r/reactnative",
+      "col_2": "https://www.reddit.com/r/reactnative/",
+      "col_3": "Community for building cross-platform apps with React Native.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8291-a8a5-01770e20ac36",
+      "col_1": "r/appdev",
+      "col_2": "https://www.reddit.com/r/appdev/",
+      "col_3": "Community for application development, including mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92baf25c-f698-8316-8a74-01bcc660e22c",
+      "col_1": "r/Flutter",
+      "col_2": "https://www.reddit.com/r/Flutter/",
+      "col_3": "Discussions, projects, and resources related to Flutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4eeaf25c-f698-82cb-8f38-818d7722882e",
+      "col_1": "r/mobiledev",
+      "col_2": "https://www.reddit.com/r/mobiledev/",
+      "col_3": "Broad community for mobile application development and industry discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f94af25c-f698-8266-be12-014343ee4e5a",
+      "col_1": "r/FlutterDev",
+      "col_2": "https://www.reddit.com/r/FlutterDev/",
+      "col_3": "Community for Flutter development, cross-platform apps, and Dart.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0adaf25c-f698-836a-b38f-81631648ad8e",
+      "col_1": "r/learnjavascript",
+      "col_2": "https://www.reddit.com/r/learnjavascript/",
+      "col_3": "Community for learning JavaScript, a key language for several cross-platform frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "137af25c-f698-8227-b1ab-01d0009ad157",
+      "col_1": "r/iOSProgramming",
+      "col_2": "https://www.reddit.com/r/iOSProgramming/",
+      "col_3": "Community for iOS development, including mobile development technologies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

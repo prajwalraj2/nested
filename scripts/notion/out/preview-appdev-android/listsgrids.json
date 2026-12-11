@@ -1,0 +1,133 @@
+{
+  "slug": "listsgrids",
+  "notionId": "852af25c-f698-832c-9eda-81aef12c1e05",
+  "dbId": "e28af25c-f698-83cf-ab1b-012ee82ed0dc",
+  "pageId": "76d2da6b-5dac-43f6-8d6f-95c213b9aa41",
+  "pageTitle": "Lists, Grids, Tables & RecyclerView Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "158af25c-f698-83b7-9222-01b08d93ee41",
+      "col_1": "Groupie",
+      "col_2": "https://github.com/lisawray/groupie",
+      "col_3": "Organizes complex RecyclerView content into groups with support for headers, footers, expandable sections, and multiple item types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9daf25c-f698-8247-84c0-013e55b20f0c",
+      "col_1": "RecyclerViewTable (rtable)",
+      "col_2": "https://github.com/viktor/rtable",
+      "col_3": "Lightweight RecyclerView-based table with column headers and pagination. Its repository uses older AndroidX dependencies, so treat it as a legacy option and assess maintenance before use. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ddaf25c-f698-823b-8d40-810ef144a40d",
+      "col_1": "Epoxy",
+      "col_2": "https://github.com/airbnb/epoxy",
+      "col_3": "Helps build complex RecyclerView screens from model-driven components, with generated models and efficient item updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74baf25c-f698-8201-b790-018c55fe5115",
+      "col_1": "ItemTouchHelper",
+      "col_2": "https://developer.android.com/reference/androidx/recyclerview/widget/ItemTouchHelper",
+      "col_3": "Adds swipe gestures and drag-and-drop item movement to RecyclerView, useful for reorderable lists and swipe actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c2af25c-f698-823b-b176-010fbbb2c7a1",
+      "col_1": "RecyclerView",
+      "col_2": "https://developer.android.com/develop/ui/views/layout/recyclerview",
+      "col_3": "Android's standard View-based component for efficiently displaying large or changing datasets in lists and grids with reusable item views.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00daf25c-f698-83fd-9a5c-818375fb54b9",
+      "col_1": "AndroidX Paging",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/paging/v3-overview",
+      "col_3": "Loads large datasets incrementally from local databases or network sources and integrates with both RecyclerView and Compose lazy lists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c0af25c-f698-8272-a05f-0199178e6c03",
+      "col_1": "TableView for Android",
+      "col_2": "https://github.com/evrencoskun/TableView",
+      "col_3": "Specialized table component for displaying rows, columns, and cells, with features including sorting, filtering, column visibility, and pagination. Verify compatibility with your current Android toolchain before adoption. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "770af25c-f698-83ce-a370-81f64cb9501a",
+      "col_1": "ConcatAdapter",
+      "col_2": "https://developer.android.com/reference/androidx/recyclerview/widget/ConcatAdapter",
+      "col_3": "Combines multiple RecyclerView adapters into one list, useful for placing headers, content sections, and footers together.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f6af25c-f698-820f-a602-81f0fd202b9a",
+      "col_1": "ListAdapter & DiffUtil",
+      "col_2": "https://developer.android.com/reference/androidx/recyclerview/widget/ListAdapter",
+      "col_3": "Simplifies RecyclerView updates by calculating differences between old and new lists, enabling efficient item updates instead of refreshing the entire collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf7af25c-f698-83fe-b2b8-81be8159be3a",
+      "col_1": "Jetpack Compose Lazy Lists & Grids",
+      "col_2": "https://developer.android.com/develop/ui/compose/lists",
+      "col_3": "Official Compose collection components, including LazyColumn, LazyRow, LazyVerticalGrid, and staggered grids for efficiently displaying scrollable data. Android Developers+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

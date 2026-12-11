@@ -1,0 +1,180 @@
+{
+  "slug": "transactional",
+  "notionId": "41faf25c-f698-80aa-9b70-fbcfd4490279",
+  "dbId": "b7faf25c-f698-820b-ac24-812343462ace",
+  "pageId": "06dc294a-d04f-4543-ab05-833e5d17b526",
+  "pageTitle": "Transactional Email / Email APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c17af25c-f698-8292-a38c-8110b977cbcd",
+      "col_1": "Mandrill (Mailchimp Transactional)",
+      "col_2": "https://mailchimp.com/features/transactional-email/",
+      "col_3": "Freemium",
+      "col_4": "Mailchimp Transactional (formerly Mandrill) is an email delivery API for sending automated transactional emails such as password resets, order confirmations, account notifications, and shipping updates. It is not fully freemium; new users can try it with up to 500 free email sends, after which paid plans start at $20 per 25,000 emails/month.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "080af25c-f698-83dc-baf7-014366942389",
+      "col_1": "Brid",
+      "col_2": "https://bird.com/email-api",
+      "col_3": "Freemium",
+      "col_4": "Bird is a cloud communication platform that provides APIs and tools for businesses to manage email, SMS, WhatsApp, voice, and customer messaging. It offers free tiers for some products, with paid plans and usage-based pricing for higher usage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c03af25c-f698-83a1-9a19-817e5e076008",
+      "col_1": "ZeptoMail",
+      "col_2": "https://www.zoho.com/zeptomail/",
+      "col_3": "Freemium",
+      "col_4": "Transactional email service from Zoho designed for application-generated emails through APIs or SMTP, with templates, tracking, and delivery analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "402af25c-f698-8290-80b3-01349b4b9e2f",
+      "col_1": "Brevo",
+      "col_2": "https://www.brevo.com/products/transactional-email/",
+      "col_3": "Freemium",
+      "col_4": "Multi-channel platform offering transactional email APIs and SMTP alongside email marketing, SMS, WhatsApp, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa7af25c-f698-837e-a22e-81120a680eca",
+      "col_1": "Mailtrap",
+      "col_2": "https://mailtrap.io/",
+      "col_3": "Freemium",
+      "col_4": "Email platform combining transactional sending with email testing, sandbox environments, API/SMTP delivery, templates, and debugging tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5aaf25c-f698-838d-afd9-81fdb5cfbd18",
+      "col_1": "SMTP2GO",
+      "col_2": "https://www.smtp2go.com/",
+      "col_3": "Freemium",
+      "col_4": "Email delivery platform providing SMTP and API sending, delivery tracking, analytics, bounce handling, and email authentication tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37eaf25c-f698-8235-aadf-0107696d635b",
+      "col_1": "MailerSend",
+      "col_2": "https://www.mailersend.com/",
+      "col_3": "Freemium",
+      "col_4": "Transactional email platform with REST API, SMTP relay, templates, webhooks, analytics, and inbound email capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd6af25c-f698-82de-8647-011dc2c3eee1",
+      "col_1": "Twilio SendGrid",
+      "col_2": "https://sendgrid.com/",
+      "col_3": "Paid",
+      "col_4": "Email API and SMTP platform for transactional email, templates, delivery analytics, webhooks, and large-scale application sending.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-8395-b916-012d1611cf25",
+      "col_1": "Mailgun",
+      "col_2": "https://www.mailgun.com/",
+      "col_3": "Freemium",
+      "col_4": "Developer-focused email API and SMTP platform offering transactional sending, email validation, logs, webhooks, and inbound routing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b1af25c-f698-8357-856b-81c8557a4641",
+      "col_1": "Postmark",
+      "col_2": "https://postmarkapp.com/",
+      "col_3": "Freemium",
+      "col_4": "Transactional email platform focused on fast delivery, message streams, templates, delivery tracking, and application emails.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "876af25c-f698-8205-99f3-819a39edcafb",
+      "col_1": "Amazon SES",
+      "col_2": "https://aws.amazon.com/ses/",
+      "col_3": "Paid",
+      "col_4": "AWS email service for high-volume transactional sending through APIs or SMTP, with scalable infrastructure and pay-as-you-go pricing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92baf25c-f698-83a7-af11-01ece7cafde6",
+      "col_1": "Resend",
+      "col_2": "https://resend.com/",
+      "col_3": "Freemium",
+      "col_4": "Developer-first email API for transactional emails, with modern APIs, SDKs, React Email integration, templates, and webhooks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

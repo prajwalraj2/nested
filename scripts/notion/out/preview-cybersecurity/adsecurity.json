@@ -1,0 +1,98 @@
+{
+  "slug": "adsecurity",
+  "notionId": "6fdaf25c-f698-8376-af63-01dfdb98a8bd",
+  "dbId": "954af25c-f698-8355-a24d-8122ea17172e",
+  "pageId": "b6ecbddb-ef28-4f39-83c0-cfd934abe4aa",
+  "pageTitle": "Active Directory Security Assessment",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cd2af25c-f698-8211-95db-811d621b5c3e",
+      "col_1": "AD ACL Scanner",
+      "col_2": "https://github.com/canix1/ADACLScanner",
+      "col_3": "PowerShell-based tool for reviewing and reporting Active Directory access control lists (ACLs), helping identify potentially risky permissions.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d8af25c-f698-82b8-8182-817e76a3d4d8",
+      "col_1": "BloodHound Community Edition",
+      "col_2": "https://github.com/SpecterOps/BloodHound",
+      "col_3": "Maps relationships and permissions in Active Directory to reveal potential privilege-escalation paths and unintended access to high-value accounts.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "171af25c-f698-82a9-bc97-8161411e241f",
+      "col_1": "Purple Knight",
+      "col_2": "https://www.semperis.com/purple-knight/",
+      "col_3": "Free assessment tool that checks Active Directory and hybrid identity environments for indicators of exposure and compromise, with prioritized remediation guidance.\n\nPurple Knight\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-8263-84c2-01efe85fd4df",
+      "col_1": "Forest Druid",
+      "col_2": "https://www.semperis.com/forest-druid/",
+      "col_3": "Helps defenders identify and prioritize attack paths to Tier 0 assets, such as domain controllers and other highly privileged identity infrastructure.\n\nAD Security and Recovery Solutions\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "712af25c-f698-82f3-8385-017ef57bd507",
+      "col_1": "PingCastle",
+      "col_2": "https://www.pingcastle.com/",
+      "col_3": "Audits Active Directory health and highlights risky configurations, privileged accounts, trust relationships, and other security weaknesses.\n\nPingCastle\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

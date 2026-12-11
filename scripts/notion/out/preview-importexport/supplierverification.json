@@ -1,0 +1,124 @@
+{
+  "slug": "supplierverification",
+  "notionId": "af7af25c-f698-8398-8746-81f9809e53c5",
+  "dbId": "77baf25c-f698-8276-a983-014ea1aa6be8",
+  "pageId": "5362d76d-57da-4ef7-9510-fe03df3cbf34",
+  "pageTitle": "Supplier Verification & Business Background Checks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 27 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "463af25c-f698-8330-a6af-812f2d4546c9",
+      "col_1": "MCA — Company/LLP Name Search",
+      "col_2": "https://www.mca.gov.in/content/mca/global/en/mca/fo-llp-services/company-llp-name-search.html",
+      "col_3": "Search Indian companies and LLPs by name and identify their CIN or LLPIN and registration status.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0faaf25c-f698-826e-adce-817b636edfd0",
+      "col_1": "Udyam Registration Verification",
+      "col_2": "https://udyamregistration.gov.in/",
+      "col_3": "Verify MSME registration information supplied by a prospective small-business supplier.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "457af25c-f698-8375-b705-013629d089a5",
+      "col_1": "BIS — Verify Licence/Certification",
+      "col_2": "https://www.bis.gov.in/",
+      "col_3": "Check relevant BIS licence and certification information when a supplier claims BIS certification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f86af25c-f698-820c-b009-81c2dc11b262",
+      "col_1": "GST Portal — Search Taxpayer",
+      "col_2": "https://services.gst.gov.in/services/searchtp",
+      "col_3": "Verify a supplier's GSTIN, legal name, trade name, registration status, registration date and principal place of business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aefaf25c-f698-82d7-b87e-819c68fc802c",
+      "col_1": "DGFT — View IEC Details",
+      "col_2": "https://www.dgft.gov.in/",
+      "col_3": "Use DGFT's View IEC functionality to check an Indian business's Importer Exporter Code details. Relevant when evaluating an exporter or importer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a93af25c-f698-82c8-ae27-81fa61e586d4",
+      "col_1": "IP India — Public Search",
+      "col_2": "https://ipindia.gov.in/",
+      "col_3": "Search Indian trademarks, patents and other intellectual-property records to investigate ownership or claims involving a supplier's brand or technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f84af25c-f698-8357-8727-8102633b80a3",
+      "col_1": "ICEGATE — IEC/BIN Status",
+      "col_2": "https://enquiry.icegate.gov.in/",
+      "col_3": "Customs enquiry services, including relevant registration and IEC/BIN status checks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "292af25c-f698-8372-a378-8111d944cab6",
+      "col_1": "MCA — Company Master Data",
+      "col_2": "https://www.mcacdm.nic.in/company-master-details",
+      "col_3": "Ministry of Corporate Affairs database for company and LLP master information. Useful for checking incorporation details, company status, registered state and industrial classification.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

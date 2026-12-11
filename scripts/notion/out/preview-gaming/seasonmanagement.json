@@ -1,0 +1,124 @@
+{
+  "slug": "seasonmanagement",
+  "notionId": "62baf25c-f698-827f-8430-819fd94d1a2d",
+  "dbId": "ca5af25c-f698-8258-bafb-01c02830ab6f",
+  "pageId": "6366ab65-2909-4393-af22-85f5b566f14e",
+  "pageTitle": "League and Season Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8b3af25c-f698-839d-8b76-011786bfed85",
+      "col_1": "CompOPS",
+      "col_2": "https://compops.gg/",
+      "col_3": "Supports league seasons, divisions, schedules, standings, playoffs, team approvals, and persistent player and team records. CompOPS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-82b3-a222-81f6e5ade3c7",
+      "col_1": "FACEIT",
+      "col_2": "https://www.faceit.com/",
+      "col_3": "Competitive platform used for supported games and organized leagues. Suitable only where its game ecosystem, region, and organizer features match the competition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b64af25c-f698-8239-bcd1-01a15f553d58",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Flexible low-cost option for season points, roster eligibility, penalties, attendance, and standings when the league is small enough for manual administration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bfaf25c-f698-8283-a5c8-81a1560abb88",
+      "col_1": "Challengermode",
+      "col_2": "https://challengermode.com/",
+      "col_3": "Can support recurring competitive activities and organized tournament formats. Verify whether your specific season structure is supported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17caf25c-f698-834e-9860-81396ca22adf",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Build an internal season hub with schedules, team contacts, rules, meeting notes, operations checklists, and decision logs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-838f-afda-81c17c721fbb",
+      "col_1": "COMPETIZE",
+      "col_2": "https://www.competize.com/en/",
+      "col_3": "General-purpose tournament and league management with registration, schedules, live results, standings, and rankings. Useful for recurring campus or community leagues. COMPETIZE",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad6af25c-f698-83d0-9b08-81aecaa349da",
+      "col_1": "Toornament",
+      "col_2": "https://www.toornament.com/",
+      "col_3": "Useful for building competition structures, managing participants, and publishing results across tournament stages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f28af25c-f698-8244-88f4-012bbadc5bd4",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Community-maintained esports wiki with extensive historical competition and league information. Use as a research reference, not as your league-management database or official authority.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

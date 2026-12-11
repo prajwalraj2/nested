@@ -1,0 +1,159 @@
+{
+  "slug": "conversiontracking",
+  "notionId": "eb5af25c-f698-838f-a372-8130ef60b7fe",
+  "dbId": "73daf25c-f698-8212-9341-81722a9e2131",
+  "pageId": "332804d0-fa56-440a-a5c8-a55b173af977",
+  "pageTitle": "Advertising Pixel & Conversion Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool / Platform",
+      "notionName": "Tool / Platform",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "870af25c-f698-82a9-94f3-810a83aa1b73",
+      "col_1": "Meta Conversions API",
+      "col_2": "https://developers.facebook.com/docs/marketing-api/conversions-api/",
+      "col_3": "Send supported conversion events from a server or integration to Meta for advertising measurement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46baf25c-f698-822e-8ded-01f601d40bd6",
+      "col_1": "Shopify Customer Events",
+      "col_2": "https://help.shopify.com/en/manual/promoting-marketing/pixels/custom-pixels",
+      "col_3": "Shopify's customer-event and custom-pixel framework for connecting supported tracking and analytics integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24caf25c-f698-83a9-8b6b-81c10a9b7c16",
+      "col_1": "Google Analytics Events",
+      "col_2": "https://developers.google.com/analytics/devguides/collection/ga4/events",
+      "col_3": "Configure recommended and custom events to measure actions such as product views, add-to-cart and purchases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "677af25c-f698-8337-b8f2-012629f4b0fd",
+      "col_1": "LinkedIn Insight Tag",
+      "col_2": "https://business.linkedin.com/marketing-solutions",
+      "col_3": "Tracks website conversions and audience activity from LinkedIn campaigns. Usually more relevant to B2B ecommerce than typical consumer-product dropshipping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5daf25c-f698-82e0-a637-014d824e65ea",
+      "col_1": "Snap Pixel",
+      "col_2": "https://forbusiness.snapchat.com/",
+      "col_3": "Measures website conversions from Snapchat advertising and supports campaign optimization and audience creation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-837e-b18d-81c9543504b6",
+      "col_1": "Pinterest Tag",
+      "col_2": "https://business.pinterest.com/",
+      "col_3": "Tracks actions visitors take after engaging with Pinterest ads, helping measure campaign conversions and build audiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a22af25c-f698-82b8-b96d-8123b1bfefea",
+      "col_1": "Google Tag Manager",
+      "col_2": "https://tagmanager.google.com/",
+      "col_3": "Manages website tags and tracking events from a central interface, often reducing the need to edit site code for every tracking change.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5baf25c-f698-830e-8b56-81e291c02fd6",
+      "col_1": "Google tag",
+      "col_2": "https://support.google.com/tagmanager/answer/11994839",
+      "col_3": "Connects websites to Google measurement and advertising products, enabling conversion measurement and related analytics integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "170af25c-f698-8332-80b7-810253cd8d5b",
+      "col_1": "Segment",
+      "col_2": "https://segment.com/",
+      "col_3": "Customer data platform for collecting and routing customer events to connected analytics and marketing destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "582af25c-f698-8217-a900-8146a9ba1950",
+      "col_1": "TikTok Pixel",
+      "col_2": "https://ads.tiktok.com/",
+      "col_3": "Measures website events and conversions from TikTok ad campaigns. Useful for dropshippers promoting products through TikTok Ads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9eaaf25c-f698-833d-a351-01a77fe00ce5",
+      "col_1": "Elevar",
+      "col_2": "https://www.getelevar.com/",
+      "col_3": "Ecommerce tracking and data infrastructure focused on conversion-event quality and marketing integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3daf25c-f698-82da-8bb5-01c3feba3478",
+      "col_1": "Meta Pixel",
+      "col_2": "https://www.facebook.com/business/tools/meta-pixel",
+      "col_3": "Tracks website actions for Facebook and Instagram advertising, including product views, add-to-cart events, and purchases. Helps with campaign measurement, optimization, and retargeting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "994af25c-f698-837a-bbdd-01640482c80c",
+      "col_1": "Stape",
+      "col_2": "https://stape.io/",
+      "col_3": "Managed server-side tracking infrastructure and related tools, including Google Tag Manager server-side hosting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

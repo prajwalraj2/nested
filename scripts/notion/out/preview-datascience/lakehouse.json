@@ -1,0 +1,138 @@
+{
+  "slug": "lakehouse",
+  "notionId": "1ddaf25c-f698-836f-a7d4-0180feee57bc",
+  "dbId": "70aaf25c-f698-8219-9ec6-016cec316a11",
+  "pageId": "bfa5e945-7474-45b4-8445-b245e21025d9",
+  "pageTitle": "Lakehouse Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4ecaf25c-f698-8207-8ff6-81e9d738648a",
+      "col_1": "Snowflake",
+      "col_2": "https://www.snowflake.com/",
+      "col_3": "Data platform supporting warehouse analytics and lake-oriented data architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e25af25c-f698-837d-944d-81114bb4d996",
+      "col_1": "Apache Doris",
+      "col_2": "https://doris.apache.org/",
+      "col_3": "Open-source analytical database supporting real-time analytics and lakehouse-style query workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca9af25c-f698-8321-9b0a-0149ae944eae",
+      "col_1": "Databricks Lakehouse",
+      "col_2": "https://www.databricks.com/product/data-lakehouse",
+      "col_3": "Unified platform for data engineering, SQL analytics, machine learning, and AI on lakehouse architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea9af25c-f698-834a-b1dd-81cbfd167448",
+      "col_1": "Onehouse",
+      "col_2": "https://www.onehouse.ai/",
+      "col_3": "Managed lakehouse platform built around Apache Hudi and open data lake architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81faf25c-f698-824e-805f-01a6df9861f7",
+      "col_1": "Cloudera Data Platform",
+      "col_2": "https://www.cloudera.com/products/cloudera-data-platform.html",
+      "col_3": "Hybrid data platform for managing data engineering, analytics, and AI across cloud and on-premises environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ffaf25c-f698-832e-aded-819b544aa7ad",
+      "col_1": "Dremio",
+      "col_2": "https://www.dremio.com/",
+      "col_3": "Lakehouse platform for SQL analytics and querying data across lake storage and other sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4faf25c-f698-82c7-9f9e-017f823bd328",
+      "col_1": "Microsoft Fabric",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-fabric",
+      "col_3": "Integrated analytics platform bringing data engineering, lakehouse storage, warehousing, BI, and AI together.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c5af25c-f698-8240-b4c3-81c985bdb50c",
+      "col_1": "AWS SageMaker Lakehouse",
+      "col_2": "https://aws.amazon.com/sagemaker/lakehouse/",
+      "col_3": "AWS lakehouse capabilities for accessing and working with data across supported lake and warehouse sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3baf25c-f698-823b-81a6-01717434b776",
+      "col_1": "Google BigLake",
+      "col_2": "https://cloud.google.com/biglake",
+      "col_3": "Storage and governance capabilities for analyzing data in open formats across supported Google Cloud services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "127af25c-f698-8249-bab6-81c866ba9225",
+      "col_1": "Starburst",
+      "col_2": "https://www.starburst.io/",
+      "col_3": "Distributed SQL analytics platform built around Trino for querying data across multiple systems.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

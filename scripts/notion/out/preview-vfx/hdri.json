@@ -1,0 +1,110 @@
+{
+  "slug": "hdri",
+  "notionId": "79eaf25c-f698-8230-aa83-81a9fe51590a",
+  "dbId": "dedaf25c-f698-8217-8418-81fdeed221c4",
+  "pageId": "d4c5fd8e-e219-45d8-9809-7207872f2f3d",
+  "pageTitle": "HDRI Lighting & Image-Based Illumination",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4f4af25c-f698-8338-99f8-017ba6d40659",
+      "col_1": "Adobe Substance 3D",
+      "col_2": "https://www.adobe.com/products/substance3d.html",
+      "col_3": "Tools and asset resources for material authoring and 3D look development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb2af25c-f698-8347-9be0-014969c5805d",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Supports HDRI environment lighting through world shaders and image-based illumination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b4af25c-f698-8249-a793-01a2e3abde7f",
+      "col_1": "HDRI Skies",
+      "col_2": "https://hdri-skies.com/",
+      "col_3": "HDRI environments for outdoor lighting, skies, and scene illumination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-8325-8998-01dea40d6a2a",
+      "col_1": "Poly Haven",
+      "col_2": "https://polyhaven.com/",
+      "col_3": "Free HDRIs for realistic environment lighting, reflections, and look development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29daf25c-f698-82c3-a83e-01370b33892c",
+      "col_1": "HDRMAPS",
+      "col_2": "https://hdrmaps.com/",
+      "col_3": "HDR environment maps for lighting and reflections in 3D scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "040af25c-f698-8303-9a12-810f94756a63",
+      "col_1": "Chaos Cosmos",
+      "col_2": "https://www.chaos.com/cosmos",
+      "col_3": "Library of assets and environment resources for supported Chaos rendering workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

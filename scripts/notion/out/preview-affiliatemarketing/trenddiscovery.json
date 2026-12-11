@@ -1,0 +1,212 @@
+{
+  "slug": "trenddiscovery",
+  "notionId": "6d6af25c-f698-8255-b30a-811603b2e9d4",
+  "dbId": "924af25c-f698-8314-b693-8136b66cae0b",
+  "pageId": "a5ec70cd-ef8d-4e8a-a1dc-1c2dbb8a721e",
+  "pageTitle": "Search & Trend Discovery Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool Name",
+      "notionName": "Tool Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "73faf25c-f698-827b-8ac6-01a2037d02c9",
+      "col_1": "Trends24",
+      "col_2": "https://trends24.in/",
+      "col_3": "Available for Free",
+      "col_4": "Track trending topics and hashtags on X by location and time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-8377-9f32-01acc9a47b6f",
+      "col_1": "TikTok Trends",
+      "col_2": "https://ads.tiktok.com/business/creativecenter/inspiration/popular/trends/",
+      "col_3": "Available for Free",
+      "col_4": "Explore trending TikTok hashtags, songs, videos, creators, and content patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "effaf25c-f698-83f3-8434-01a7af657483",
+      "col_1": "Pinterest Trends",
+      "col_2": "https://trends.pinterest.com/",
+      "col_3": "Available for Free",
+      "col_4": "Discover trending searches, emerging interests, and seasonal trends on Pinterest.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ccaf25c-f698-83cb-b9eb-81eb21060796",
+      "col_1": "Ahrefs Keywords Explorer",
+      "col_2": "https://ahrefs.com/keywords-explorer",
+      "col_3": "Free Trial Availble",
+      "col_4": "Research keywords, search demand, related terms, SERPs, traffic potential, and search intent.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8acaf25c-f698-82b4-b91c-81c8ebfdf345",
+      "col_1": "Semrush Topic Research",
+      "col_2": "https://www.semrush.com/topic-research/",
+      "col_3": "Free Trial Availble",
+      "col_4": "Generate topic ideas, related questions, headlines, and content angles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73faf25c-f698-82d0-bb4b-81af9ca0179b",
+      "col_1": "Google Alerts",
+      "col_2": "https://www.google.com/alerts",
+      "col_3": "Available for Free",
+      "col_4": "Monitor the web for new mentions of keywords, brands, topics, or competitors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf3af25c-f698-830f-800a-81aadb4a50a0",
+      "col_1": "BuzzSumo Topic Research",
+      "col_2": "https://buzzsumo.com/content-research/",
+      "col_3": "Free Trial Availble",
+      "col_4": "Discover popular content, trending topics, questions, and content opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56caf25c-f698-8373-bf11-81c38fa053cc",
+      "col_1": "Ubersuggest",
+      "col_2": "https://neilpatel.com/ubersuggest/",
+      "col_3": "Free Plan Available",
+      "col_4": "Research keywords, content ideas, search volume, competitors, and SEO opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "541af25c-f698-8386-a1cd-8141826b8c9f",
+      "col_1": "Semantic Scholar",
+      "col_2": "https://www.semanticscholar.org/",
+      "col_3": "Available for Free",
+      "col_4": "Discover and research academic papers, topics, and emerging research trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b97af25c-f698-82bb-b67f-8165ebd4188d",
+      "col_1": "QuestionDB",
+      "col_2": "https://questiondb.io/",
+      "col_3": "Free Plan Available",
+      "col_4": "Find real questions people are asking online around specific keywords and topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63baf25c-f698-83be-8a11-8158dc9434a6",
+      "col_1": "Glimpse",
+      "col_2": "https://meetglimpse.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Identify emerging trends and gain deeper insights into Google search behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "320af25c-f698-8310-b56f-8145adddeb71",
+      "col_1": "Exploding Topics",
+      "col_2": "https://explodingtopics.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Discover emerging topics, trends, and products before they become mainstream.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8daaf25c-f698-83ae-834a-81601075206f",
+      "col_1": "Google Autocomplete",
+      "col_2": "https://www.google.com/",
+      "col_3": "Available for Free",
+      "col_4": "Discover popular search suggestions and related queries as you type.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "699af25c-f698-8262-b50f-819703ce4601",
+      "col_1": "AnswerThePublic",
+      "col_2": "https://answerthepublic.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Find questions, searches, and content ideas people have around a keyword.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c5af25c-f698-82ec-a97a-016b2e956f70",
+      "col_1": "AlsoAsked",
+      "col_2": "https://alsoasked.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Discover related questions people ask around a specific search topic or keyword.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6feaf25c-f698-82c9-aed4-013207e6568d",
+      "col_1": "Google Trends",
+      "col_2": "https://trends.google.com/trends/",
+      "col_3": "Available for Free",
+      "col_4": "Explore search trends, popular topics, and changes in search interest over time.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 16
+}

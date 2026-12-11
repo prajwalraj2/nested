@@ -1,0 +1,166 @@
+{
+  "slug": "designtokens",
+  "notionId": "f72af25c-f698-82af-a9e6-01db21660b94",
+  "dbId": "4c9af25c-f698-8348-a254-01ea8c607ab4",
+  "pageId": "7e0e5898-322e-46b6-b8fe-2223efada299",
+  "pageTitle": "Design Tokens & Theme Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9feaf25c-f698-82b0-8cbf-01f5d7249786",
+      "col_1": "Adobe Spectrum Design Tokens",
+      "col_2": "https://spectrum.adobe.com/",
+      "col_3": "Adobe's design-system resources, including shared design foundations and tokens used to maintain consistent interface styling across products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f6af25c-f698-822d-9685-81b8b599e5b9",
+      "col_1": "Material Theme Builder",
+      "col_2": "https://material-foundation.github.io/material-theme-builder/",
+      "col_3": "Tool for creating Material Design color schemes and generating theme resources from selected colors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f27af25c-f698-82d9-9f4b-819c9ea2eb21",
+      "col_1": "Open Props",
+      "col_2": "https://open-props.style/",
+      "col_3": "Ready-to-use CSS custom properties for colors, spacing, typography, shadows, easing, and other design foundations. Also relevant to Section 5.2 as a styling toolkit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ddaf25c-f698-832b-bc2d-013d81f5fe23",
+      "col_1": "StyleX",
+      "col_2": "https://stylexjs.com/",
+      "col_3": "Styling system with design-token support, typed variables, and compile-time CSS generation for consistent application styling. Also listed in Section 5.4 for its styling capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b4af25c-f698-839b-9a6f-81a1334377ed",
+      "col_1": "CSS Custom Properties",
+      "col_2": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties",
+      "col_3": "Native CSS mechanism for declaring reusable variables that support shared design values, runtime theming, and light/dark mode customization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5eaf25c-f698-821d-8eb6-816098b262f7",
+      "col_1": "Design Tokens Community Group (DTCG)",
+      "col_2": "https://www.designtokens.org/",
+      "col_3": "Community initiative developing interoperable design-token format specifications to improve consistency between design tools and development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "424af25c-f698-830f-b12d-015d21b95e80",
+      "col_1": "Terrazzo",
+      "col_2": "https://terrazzo.app/",
+      "col_3": "Design-token tooling for transforming token definitions into usable outputs through a configurable processing pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "518af25c-f698-83a9-af1b-8189d0787f2b",
+      "col_1": "Tailwind CSS Theme Variables",
+      "col_2": "https://tailwindcss.com/docs/theme",
+      "col_3": "CSS theme variables that define design tokens used to generate Tailwind utility classes and maintain a consistent visual system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd5af25c-f698-829f-a20a-8171bdc52b87",
+      "col_1": "Supernova",
+      "col_2": "https://www.supernova.io/",
+      "col_3": "Design-system management platform for documenting design decisions, managing tokens, and connecting design systems with code and documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a0af25c-f698-83d4-913c-01422ba2177f",
+      "col_1": "Chakra UI Theming",
+      "col_2": "https://chakra-ui.com/docs/theming/overview",
+      "col_3": "Theme configuration system for defining design tokens, semantic colors, typography, and component styling in Chakra UI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "808af25c-f698-83bf-8655-0185bfb617e8",
+      "col_1": "Specify",
+      "col_2": "https://specifyapp.com/",
+      "col_3": "Design-system platform for collecting design assets and tokens and distributing them into development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d51af25c-f698-8365-be40-811154ca502b",
+      "col_1": "Tokens Studio",
+      "col_2": "https://tokens.studio/",
+      "col_3": "Design-token management tool integrated with Figma for creating, organizing, synchronizing, and sharing tokens across design and development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f1af25c-f698-8320-992f-81664c673627",
+      "col_1": "Primer Primitives",
+      "col_2": "https://primer.style/primitives/",
+      "col_3": "GitHub's design primitives for colors, spacing, typography, and other foundational values used by its design system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b89af25c-f698-8358-ae80-815de18759c7",
+      "col_1": "Style Dictionary",
+      "col_2": "https://styledictionary.com/",
+      "col_3": "Open-source platform for transforming design tokens into platform-specific outputs, including CSS custom properties, JavaScript, JSON, and native application formats.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

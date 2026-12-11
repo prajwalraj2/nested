@@ -1,0 +1,105 @@
+{
+  "slug": "ide",
+  "notionId": "ea7af25c-f698-83dd-a613-013290bc0240",
+  "dbId": "f72af25c-f698-825b-bf03-81bd7d096804",
+  "pageId": "34ba2e5a-8239-48fc-a242-9109a5d0a341",
+  "pageTitle": "IDE | Development Environment | Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-80e1-985d-f73692efbf5e",
+      "col_1": "Android Studio",
+      "col_2": "https://developer.android.com/studio",
+      "col_3": "The official IDE for Android app development. Provides a complete environment for Kotlin and Java coding, Jetpack Compose and XML UI design, Gradle builds, Android emulators, debugging, profiling, testing, and APK/AAB generation. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abcaf25c-f698-831a-854b-01a50e0f2be0",
+      "col_1": "Sublime Text",
+      "col_2": "https://www.sublimetext.com/",
+      "col_3": "Fast, lightweight code editor for editing Android source files, XML layouts, configuration files, and scripts. Offers syntax highlighting, multiple selections, and a package ecosystem. Sublime Text+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbfaf25c-f698-827b-b46c-81287ee6d808",
+      "col_1": "GNU Emacs",
+      "col_2": "https://www.gnu.org/software/emacs/",
+      "col_3": "Extensible editor with programming modes, syntax highlighting, and packages for customizing a Kotlin or Java development workflow. GNU Project",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f2af25c-f698-8208-873d-81aa897aecfb",
+      "col_1": "Visual Studio Code",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Lightweight, extensible code editor suitable for editing Kotlin, Java, XML, Gradle, and Android project files. Supports language extensions, Git integration, and terminal workflows. Official Kotlin support is available through the Kotlin by JetBrains extension, currently in Alpha. The JetBrains Blog+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17caf25c-f698-8284-9112-01d486ccaec0",
+      "col_1": "Vim",
+      "col_2": "https://www.vim.org/",
+      "col_3": "Highly configurable text editor useful for editing Kotlin, Java, XML, Gradle, and configuration files, particularly in terminal-based development environments. vim.org+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "264af25c-f698-83dd-b651-81ade1f7b535",
+      "col_1": "Neovim",
+      "col_2": "https://neovim.io/",
+      "col_3": "Extensible, keyboard-driven editor suitable for developers who prefer terminal-based workflows. Supports language-server integration, syntax parsing, and plugins for working with Kotlin and Android project files. Neovim",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

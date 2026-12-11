@@ -1,0 +1,103 @@
+{
+  "slug": "firewalls",
+  "notionId": "407af25c-f698-8287-98da-819e98b2d6f5",
+  "dbId": "605af25c-f698-8397-878a-013efe707437",
+  "pageId": "3ef91b43-e11a-4835-bdb8-d7443a930cdd",
+  "pageTitle": "Firewall Testing & Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "205af25c-f698-82ae-82d6-819e54e2cfc5",
+      "col_1": "ManageEngine Firewall Analyzer",
+      "col_2": "https://www.manageengine.com/products/firewall/firewall-analyzer.html",
+      "col_3": "Analyzes firewall logs and rules, identifies unused or risky policies, tracks configuration changes, and supports security audits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "510af25c-f698-8261-b5d9-01856283021f",
+      "col_1": "OPNsense",
+      "col_2": "https://opnsense.org/",
+      "col_3": "Open-source firewall and routing platform for building a lab, configuring access rules, and testing firewall behavior in a controlled environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a93af25c-f698-833d-9e51-018919141335",
+      "col_1": "pfSense",
+      "col_2": "https://www.pfsense.org/",
+      "col_3": "Firewall and router platform that lets users configure filtering rules, network segmentation, VPNs, and access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3daf25c-f698-83a1-9852-81794fb3b977",
+      "col_1": "Tufin",
+      "col_2": "https://www.tufin.com/solutions/firewall-optimization",
+      "col_3": "Helps organizations optimize firewall rules, identify redundant or overly permissive policies, and automate policy cleanup and auditing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b8af25c-f698-833e-ac10-011c023ce9b9",
+      "col_1": "FireMon Security Manager",
+      "col_2": "https://www.firemon.com/products/security-manager",
+      "col_3": "Centralizes network security policies across firewall vendors and helps teams assess rule risk, manage changes, and maintain policy compliance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

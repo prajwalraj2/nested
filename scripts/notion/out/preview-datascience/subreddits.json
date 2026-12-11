@@ -1,0 +1,299 @@
+{
+  "slug": "subreddits",
+  "notionId": "f0baf25c-f698-837b-990d-81d8e0ae2e7f",
+  "dbId": "b13af25c-f698-82f8-9c90-8138b74d4c11",
+  "pageId": "7cdba696-fb0a-4992-9edc-49e13a0d29bd",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 33,
+      "total": 33,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6f3af25c-f698-82db-90de-017043358406",
+      "col_1": "r/dataisbeautiful",
+      "col_2": "https://www.reddit.com/r/dataisbeautiful/",
+      "col_3": "Useful for studying visualization techniques, presentation of analytical findings, and visual storytelling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "647af25c-f698-836f-9cc0-0143c93634b5",
+      "col_1": "r/learnSQL",
+      "col_2": "https://www.reddit.com/r/learnSQL/",
+      "col_3": "Designed for learning SQL, with help on queries, database concepts, exercises, troubleshooting, and developing practical SQL skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de6af25c-f698-82ad-9d3d-010074a0a026",
+      "col_1": "r/ETL",
+      "col_2": "https://www.reddit.com/r/ETL/",
+      "col_3": "Discussions around extracting, transforming, and loading data and building data integration workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47eaf25c-f698-8300-84a9-019dc1d002c9",
+      "col_1": "r/visualization",
+      "col_2": "https://www.reddit.com/r/visualization/",
+      "col_3": "Discussions and examples covering data visualization, information visualization, and visual communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "937af25c-f698-8331-a0ec-01525dd3f32c",
+      "col_1": "r/learnpython",
+      "col_2": "https://www.reddit.com/r/learnpython/",
+      "col_3": "Learning community for Python, one of the primary programming languages used in data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-8284-9fbd-818d3bb2312a",
+      "col_1": "r/dataengineering",
+      "col_2": "https://www.reddit.com/r/dataengineering/",
+      "col_3": "Major community for data engineering, pipelines, warehouses, ETL/ELT, orchestration, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d10af25c-f698-824f-a19c-019f22f49241",
+      "col_1": "r/SQL",
+      "col_2": "https://www.reddit.com/r/SQL/",
+      "col_3": "Community for SQL queries, database concepts, optimization, troubleshooting, and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0faf25c-f698-82a7-8969-81cd2ef14336",
+      "col_1": "r/learnmachinelearning",
+      "col_2": "https://www.reddit.com/r/learnmachinelearning/",
+      "col_3": "Learning resources and discussions for machine learning, including study paths, courses, algorithms, projects, and beginner questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b26af25c-f698-836a-8319-013bc5fd319e",
+      "col_1": "r/tableau",
+      "col_2": "https://www.reddit.com/r/tableau/",
+      "col_3": "Tableau-focused discussions involving data visualization, dashboards, development, optimization, troubleshooting, and real-world use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "184af25c-f698-83c3-b6f2-81fe5c660692",
+      "col_1": "r/PostgreSQL",
+      "col_2": "https://www.reddit.com/r/PostgreSQL/",
+      "col_3": "PostgreSQL community covering database development, administration, optimization, and applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "480af25c-f698-831e-9947-81893cbb8e48",
+      "col_1": "r/learndatascience",
+      "col_2": "https://www.reddit.com/r/learndatascience/",
+      "col_3": "Resources and guidance for learning data science, including statistics, programming, machine learning, projects, study paths, and career preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "713af25c-f698-82e5-8ed5-019cfea4d31b",
+      "col_1": "r/statistics",
+      "col_2": "https://www.reddit.com/r/statistics/",
+      "col_3": "Broad statistics community covering theory, applications, research, methods, and statistical practice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef4af25c-f698-8329-9a9a-81bf617118da",
+      "col_1": "r/mysql",
+      "col_2": "https://www.reddit.com/r/mysql/",
+      "col_3": "Discussions about MySQL databases, queries, administration, development, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02caf25c-f698-83db-bfd0-81bb72dcbdaa",
+      "col_1": "r/datascience",
+      "col_2": "https://www.reddit.com/r/datascience/",
+      "col_3": "Data science topics spanning machine learning, statistics, tools, workflows, industry practices, projects, and career-related discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daaaf25c-f698-8228-b9c8-014513ad7d5f",
+      "col_1": "r/statistics",
+      "col_2": "https://www.reddit.com/r/statistics/",
+      "col_3": "Statistical concepts and applications covering probability, statistical methods, data analysis, research, and practical statistics questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "371af25c-f698-83f0-8c44-81e87f5e26dd",
+      "col_1": "r/Kaggle",
+      "col_2": "https://www.reddit.com/r/Kaggle/",
+      "col_3": "Community for Kaggle competitions, datasets, notebooks, machine learning projects, and data science learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99baf25c-f698-828c-90ed-81cc668885a3",
+      "col_1": "r/datasets",
+      "col_2": "https://www.reddit.com/r/datasets/",
+      "col_3": "Community for discovering, sharing, discussing, and requesting datasets for analysis and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d5af25c-f698-8386-a53d-01b4c7f50de8",
+      "col_1": "r/dataisbeautiful",
+      "col_2": "https://www.reddit.com/r/dataisbeautiful/",
+      "col_3": "Popular community showcasing data visualizations, charts, statistical graphics, and data-driven storytelling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "260af25c-f698-82d9-9d72-81ddf5ec2751",
+      "col_1": "r/Database",
+      "col_2": "https://www.reddit.com/r/Database/",
+      "col_3": "General discussions around database technologies, architecture, design, and administration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e11af25c-f698-8257-b3d0-810b463fec75",
+      "col_1": "r/dataengineering",
+      "col_2": "https://www.reddit.com/r/dataengineering/",
+      "col_3": "News and discussions covering data pipelines, databases, data formats, storage, data modeling, governance, NoSQL, distributed systems, streaming, batch processing, Big Data, and workflow engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bbaf25c-f698-82f8-aac8-01629103a78b",
+      "col_1": "r/SQL",
+      "col_2": "https://www.reddit.com/r/SQL/",
+      "col_3": "Questions and discussions about SQL, database querying, query optimization, data modeling, and solving practical SQL problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22baf25c-f698-8390-a640-015bcb43b8eb",
+      "col_1": "r/apachespark",
+      "col_2": "https://www.reddit.com/r/apachespark/",
+      "col_3": "Community for Apache Spark, distributed computing, data processing, and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3aaf25c-f698-829c-b5bf-01ac3795d082",
+      "col_1": "r/dataanalytics",
+      "col_2": "https://www.reddit.com/r/dataanalytics/",
+      "col_3": "Community focused on data analytics, business intelligence, visualization, and analytics careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca4af25c-f698-82f8-84a5-817ebd59ae61",
+      "col_1": "r/Python",
+      "col_2": "https://www.reddit.com/r/Python/",
+      "col_3": "Python programming discussions featuring projects, libraries, tools, programming questions, tutorials, news, and applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f63af25c-f698-83d2-a0dc-81a0f3956b56",
+      "col_1": "r/databricks",
+      "col_2": "https://www.reddit.com/r/databricks/",
+      "col_3": "Community covering Databricks, lakehouse architectures, data engineering, analytics, and machine learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45baf25c-f698-83cd-bdfd-81f5f2164446",
+      "col_1": "r/dataanalysis",
+      "col_2": "https://www.reddit.com/r/dataanalysis/",
+      "col_3": "Discussions around data analysis, analytical methods, dashboards, reporting, and analyst careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d70af25c-f698-821c-adc1-013f8f2fe3a0",
+      "col_1": "r/PowerBI",
+      "col_2": "https://www.reddit.com/r/PowerBI/",
+      "col_3": "Microsoft Power BI discussions covering dashboards, reports, DAX, Power Query, data modeling, visualization, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fdaf25c-f698-83ea-8f0f-814ad81de06a",
+      "col_1": "r/snowflake",
+      "col_2": "https://www.reddit.com/r/snowflake/",
+      "col_3": "Discussions around Snowflake data warehousing, analytics, architecture, and data engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92aaf25c-f698-83b9-9581-01bbe07e38c5",
+      "col_1": "r/AskStatistics",
+      "col_2": "https://www.reddit.com/r/AskStatistics/",
+      "col_3": "Questions and discussions about statistics, statistical methods, probability, and data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-8348-921e-01e5fc8ae3c0",
+      "col_1": "r/MLQuestions",
+      "col_2": "https://www.reddit.com/r/MLQuestions/",
+      "col_3": "Questions and answers covering machine learning concepts, implementation, and practical problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "304af25c-f698-82a6-8baf-012518be36b8",
+      "col_1": "r/bigdata",
+      "col_2": "https://www.reddit.com/r/bigdata/",
+      "col_3": "Community focused on large-scale data processing, distributed systems, analytics, and big-data technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a20af25c-f698-8373-a0c5-81cf98e330ed",
+      "col_1": "r/analytics",
+      "col_2": "https://www.reddit.com/r/analytics/",
+      "col_3": "Discussions about analytics, measurement, business data, and analytical techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4dcaf25c-f698-8253-bbe1-014a35516106",
+      "col_1": "r/MachineLearning",
+      "col_2": "https://www.reddit.com/r/MachineLearning/",
+      "col_3": "Covers machine learning research, algorithms, papers, tools, datasets, applications, and developments across the ML field.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

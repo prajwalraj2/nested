@@ -1,0 +1,252 @@
+{
+  "slug": "podcasts",
+  "notionId": "1b2af25c-f698-831b-96be-01fa2a8b4abe",
+  "dbId": "cd4af25c-f698-823d-9b7c-8179591035aa",
+  "pageId": "9766e35e-12d2-44be-983c-d5328880c25b",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f78af25c-f698-83f3-a44b-0121a7d14c55",
+      "col_1": "Dark Reading Podcast",
+      "col_2": "https://www.darkreading.com/podcasts",
+      "col_3": "English",
+      "col_4": "Cybersecurity news, analysis and expert discussions covering enterprise security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26caf25c-f698-8338-b598-813c9c18066a",
+      "col_1": "Darknet Diaries",
+      "col_2": "https://darknetdiaries.com/",
+      "col_3": "English",
+      "col_4": "Story-driven cybersecurity podcast covering real breaches, hacking incidents, cybercrime and security investigations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f81af25c-f698-82ac-83db-81b983a5c604",
+      "col_1": "SecurityWeek Podcast",
+      "col_2": "https://podcast.securityweek.com/",
+      "col_3": "English",
+      "col_4": "Interviews and discussions with cybersecurity leaders about enterprise threats, technologies and security trends. (Buzzsprout)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40caf25c-f698-82b6-8fd1-81d80fe3f2f2",
+      "col_1": "How Freshers can Make $600-$800 per Week with Bug Bounty",
+      "col_2": "https://youtu.be/RIFkVFcW9Yo?si=h-NwTOSmEMcyQT6i",
+      "col_3": "Hindi",
+      "col_4": "In this insightful session, we talk to Pushpak, who started his journey as a BCA student and later secured an internship at Amazon in 2023. Today, he is actively working in the field of cybersecurity and earning money through bug bounty hunting, making around $500 per successful hack.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4aeaf25c-f698-82a7-8239-018604c5053b",
+      "col_1": "Offensive Security Podcast",
+      "col_2": "https://www.offsec.com/podcast/",
+      "col_3": "English",
+      "col_4": "Offensive-security discussions from the organization behind OSCP and other professional security training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7adaf25c-f698-82c0-a8f8-8187ce95b4ae",
+      "col_1": "Hacker Talk",
+      "col_2": "https://open.spotify.com/show/6hqxffdmfoEsF4eJDhalxT",
+      "col_3": "English",
+      "col_4": "Every second week, Hacker Talk brings you interesting conversation between some of the world best hackers, cyber security professionals and information security people.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40eaf25c-f698-82c3-b12f-01b97b288698",
+      "col_1": "Defensive Security Podcast",
+      "col_2": "https://defensivesecurity.org/",
+      "col_3": "English",
+      "col_4": "Discussions focused on defensive security, incident response, malware, detection and security operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "539af25c-f698-833e-a07c-81d4f7450581",
+      "col_1": "Darknet Daries",
+      "col_2": "https://darknetdiaries.com/",
+      "col_3": "English",
+      "col_4": "Darknet Diaries is an investigative podcast created by Jack Rhysider, chronicling true stories about hackers, malware, botnets, cryptography, cryptocurrency, cybercrime, and Internet privacy, all subjects falling under the umbrella of 'tales from the dark side of the Internet’",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6acaf25c-f698-82fd-a839-816b6e65e3ef",
+      "col_1": "The 443 – Security Simplified",
+      "col_2": "https://securityweekly.com/the-443-security-simplified/",
+      "col_3": "English",
+      "col_4": "Security news and discussions designed to make complex cybersecurity developments easier to understand.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "940af25c-f698-83b1-9289-012a0f1e0b18",
+      "col_1": "Hacker Public Radio",
+      "col_2": "https://hackerpublicradio.org/",
+      "col_3": "English",
+      "col_4": "Hacker Public Radio is an podcast that releases shows every weekday Monday through Friday",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c97af25c-f698-8296-89a0-817ae2f60c93",
+      "col_1": "Hacked",
+      "col_2": "https://www.hackedpodcast.com/",
+      "col_3": "English",
+      "col_4": "Conversations and stories about hacking, cybersecurity incidents and the people behind them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e6af25c-f698-82f5-85d4-81b67658a73d",
+      "col_1": "CYBER",
+      "col_2": "https://podcasts.apple.com/us/podcast/cyber/id1441708044",
+      "col_3": "English",
+      "col_4": "Hacking. Hackers. Disinformation campaigns. Encryption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d4af25c-f698-83ca-bb06-0111a9dd4577",
+      "col_1": "Risky Business",
+      "col_2": "https://risky.biz/podcasts/",
+      "col_3": "English",
+      "col_4": "Weekly security news and industry analysis aimed at cybersecurity professionals and security leaders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-8367-84eb-0163289cc508",
+      "col_1": "Decoding the Ethical Hacker's Journey",
+      "col_2": "https://youtu.be/VrLkUT4Y9yc?si=ifejSYef9rDC77BL",
+      "col_3": "Hindi",
+      "col_4": "Cybersecurity, Skills Sets, Packages & Jobs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a6eaf25c-f698-824a-9d86-818a7f4c09bb",
+      "col_1": "Smashing Security",
+      "col_2": "https://www.smashingsecurity.com/",
+      "col_3": "English",
+      "col_4": "Accessible discussions about cybercrime, scams, privacy, hacking and technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-83fb-8829-01dfee46742a",
+      "col_1": "Cyber Crime, Dark Web, Hacking Or Scams Ka Sach",
+      "col_2": "https://youtu.be/DvbO_LL0A1A?si=IF9D-hpEYeFbuSaV",
+      "col_3": "Hindi",
+      "col_4": "In this podcast, Sahil ( who is a ceo of cybersecurity company ) talks about various aspects of hacking. He gives out information regarding Scams, Dark wed, Hacking, etc.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8b2af25c-f698-83a1-9885-8145503239c0",
+      "col_1": "Security Now",
+      "col_2": "https://www.grc.com/securitynow.htm",
+      "col_3": "English",
+      "col_4": "Long-running technical podcast discussing vulnerabilities, privacy, security technologies and emerging threats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27caf25c-f698-834f-8ef3-8199f1294713",
+      "col_1": "How Hackers Hack Your Phone, Credit Cards, ATMs and Cards RealTalk",
+      "col_2": "https://youtu.be/XzkmapfOeQc?si=9JPD03K4N-LPicXT",
+      "col_3": "Hindi",
+      "col_4": "In this podcast Shelesh Rauthan ( who is cybersecurity expert) talks about various aspects of hacking. He gives all the information, tools, resources that is involved in hacking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "294af25c-f698-8200-82fc-814d225f1d5f",
+      "col_1": "CyberWire Daily",
+      "col_2": "https://thecyberwire.com/podcasts/daily-podcast",
+      "col_3": "English",
+      "col_4": "Frequent cybersecurity news and analysis covering threats, vulnerabilities, incidents and the security industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a18af25c-f698-83f9-ac8b-01c38ce93327",
+      "col_1": "TOP Cybersecurity Expert On Cyber Crimes, Frauds & Data Hacking",
+      "col_2": "https://youtu.be/JiNHP5ZwiaI?si=dD31IRP6p_K_4mWi",
+      "col_3": "English",
+      "col_4": "Podcast between Raj Shamani and Trishneet who is the Founder & CEO of TAC Security. The discussion revolved around, Cybersecurity & Cybercrime at nation level, Impact of Cybersecurity on Common People.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6a5af25c-f698-835c-a014-01b23b3cbe71",
+      "col_1": "Hacker Valley",
+      "col_2": "https://hackervalley.com/",
+      "col_3": "English",
+      "col_4": "Cybersecurity careers, leadership, personal development and conversations with security professionals.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

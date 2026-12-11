@@ -1,0 +1,173 @@
+{
+  "slug": "connectivity",
+  "notionId": "5f5af25c-f698-838c-a88a-815d5be375b4",
+  "dbId": "d41af25c-f698-839b-9403-0167548a2a00",
+  "pageId": "9255d6bd-f7c1-4240-b8d2-9625cb112cff",
+  "pageTitle": "Network Connectivity",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f03af25c-f698-8364-a172-0121de3ca0c9",
+      "col_1": "Google Cloud Interconnect",
+      "col_2": "https://cloud.google.com/network-connectivity/docs/interconnect",
+      "col_3": "Dedicated or partner-based private connectivity to Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e64af25c-f698-82f1-99e5-01ad3f6012ef",
+      "col_1": "Google Cloud VPN",
+      "col_2": "https://cloud.google.com/network-connectivity/docs/vpn",
+      "col_3": "Managed encrypted VPN connectivity between networks and Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-8284-b2eb-8136f4741469",
+      "col_1": "Azure ExpressRoute",
+      "col_2": "https://azure.microsoft.com/products/expressroute",
+      "col_3": "Private dedicated connectivity between on-premises infrastructure and Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62baf25c-f698-8322-823d-8196178a2731",
+      "col_1": "Azure VPN Gateway",
+      "col_2": "https://azure.microsoft.com/products/vpn-gateway",
+      "col_3": "Managed VPN connectivity between Azure and external networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a63af25c-f698-8202-8956-012301d39f01",
+      "col_1": "Headscale",
+      "col_2": "https://headscale.net/",
+      "col_3": "Open-source self-hosted implementation of the Tailscale control server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bebaf25c-f698-8272-b493-01b78742995b",
+      "col_1": "AWS Direct Connect",
+      "col_2": "https://aws.amazon.com/directconnect/",
+      "col_3": "Dedicated private network connectivity between on-premises environments and AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0eaf25c-f698-833f-a24a-81f3bee05943",
+      "col_1": "Nebula",
+      "col_2": "https://github.com/slackhq/nebula",
+      "col_3": "Open-source overlay networking system for securely connecting distributed hosts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f5af25c-f698-8284-ace4-017618a054bd",
+      "col_1": "AWS Site-to-Site VPN",
+      "col_2": "https://aws.amazon.com/vpn/",
+      "col_3": "Managed encrypted connectivity between on-premises networks and AWS VPCs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "214af25c-f698-82f8-8a85-81fb6da287d8",
+      "col_1": "Cloudflare WAN",
+      "col_2": "https://www.cloudflare.com/magic-wan/",
+      "col_3": "Cloud-based connectivity and networking for connecting offices, data centers, and cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ceaaf25c-f698-820c-8c1f-81e31e8f17bf",
+      "col_1": "Netmaker",
+      "col_2": "https://www.netmaker.io/",
+      "col_3": "WireGuard-based network infrastructure for connecting distributed systems and cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a1af25c-f698-838b-be61-01ec994c350a",
+      "col_1": "OpenVPN",
+      "col_2": "https://openvpn.net/",
+      "col_3": "VPN platform for creating secure connections between users, systems, and networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "248af25c-f698-8316-9e5d-8176acab819f",
+      "col_1": "ZeroTier",
+      "col_2": "https://www.zerotier.com/",
+      "col_3": "Software-defined networking platform for creating virtual private networks across devices and locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1faf25c-f698-82f9-895d-01b4777ec15e",
+      "col_1": "WireGuard",
+      "col_2": "https://www.wireguard.com/",
+      "col_3": "Modern VPN protocol for secure, high-performance network connectivity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-8377-9ff0-81cfdcd6da4c",
+      "col_1": "Equinix Network Edge",
+      "col_2": "https://www.equinix.com/services/network-edge",
+      "col_3": "Virtual network services and connectivity across cloud and enterprise environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b20af25c-f698-834b-afff-81f8b4570a7d",
+      "col_1": "Tailscale",
+      "col_2": "https://tailscale.com/",
+      "col_3": "Zero-config private networking built on WireGuard for connecting devices, servers, and cloud resources.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

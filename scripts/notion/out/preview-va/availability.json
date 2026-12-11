@@ -1,0 +1,138 @@
+{
+  "slug": "availability",
+  "notionId": "d27af25c-f698-8378-acdf-812bf0ae10ef",
+  "dbId": "5d1af25c-f698-827c-b42e-01491866b5a0",
+  "pageId": "19d5dd9c-a1d1-42f9-b938-b6695a5c0f8c",
+  "pageTitle": "Availability and time-slot management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "93caf25c-f698-831d-b262-81ec87dd8d3d",
+      "col_1": "LettuceMeet",
+      "col_2": "https://lettucemeet.com/",
+      "col_3": "Group scheduling tool for comparing availability across participants.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4eaf25c-f698-8345-9a30-01c7eea383e2",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Controls available hours, meeting buffers, booking limits, and connected-calendar conflicts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf7af25c-f698-82e8-a7ab-01b2150129e1",
+      "col_1": "Reclaim.ai",
+      "col_2": "https://reclaim.ai/",
+      "col_3": "Automatically schedules tasks and protects focus time around existing commitments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be3af25c-f698-8336-92da-817b5048749f",
+      "col_1": "Rallly",
+      "col_2": "https://rallly.co/",
+      "col_3": "Creates scheduling polls for groups choosing a meeting date and time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-82a3-be2f-0150fb51d853",
+      "col_1": "World Time Buddy",
+      "col_2": "https://www.worldtimebuddy.com/",
+      "col_3": "Compares time zones and helps coordinate suitable meeting times internationally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae2af25c-f698-827a-8b61-81ed87ab9be7",
+      "col_1": "Doodle",
+      "col_2": "https://doodle.com/",
+      "col_3": "Finds suitable times for group meetings through availability polls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a62af25c-f698-83ba-9e91-01dc137e0178",
+      "col_1": "Cal.com",
+      "col_2": "https://cal.com/",
+      "col_3": "Supports scheduling rules, availability windows, buffers, and calendar connections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5aaf25c-f698-832c-bc99-0148b75904b3",
+      "col_1": "Morgen",
+      "col_2": "https://www.morgen.so/",
+      "col_3": "Helps organize tasks and events across connected calendars.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42aaf25c-f698-8399-adf0-816a2aa5d80d",
+      "col_1": "SavvyCal",
+      "col_2": "https://savvycal.com/",
+      "col_3": "Helps participants compare availability and select mutually suitable times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "331af25c-f698-82b8-932e-81e978160b23",
+      "col_1": "When2meet",
+      "col_2": "https://www.when2meet.com/",
+      "col_3": "Simple group availability grid for identifying overlapping free time.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

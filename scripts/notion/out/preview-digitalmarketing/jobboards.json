@@ -1,0 +1,257 @@
+{
+  "slug": "jobboards",
+  "notionId": "b93af25c-f698-82ad-abb0-814656319eac",
+  "dbId": "0adaf25c-f698-8224-ad36-012ecf687779",
+  "pageId": "f1f07f5e-98d9-40af-a5c0-d5f61e9d3acb",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Counties",
+  "rows": [
+    {
+      "id": "be9af25c-f698-825a-af32-811acd9f66e8",
+      "col_1": "Y Combinator Jobs",
+      "col_2": "https://www.ycombinator.com/jobs",
+      "col_3": "Startup job board connecting candidates with roles at Y Combinator-backed companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38baf25c-f698-82af-9c26-8124589682d2",
+      "col_1": "Wellfound",
+      "col_2": "https://wellfound.com/jobs",
+      "col_3": "Startup-focused job platform covering marketing, growth, product, and other startup roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b8af25c-f698-8314-af1d-8136dd90ad4d",
+      "col_1": "FlexJobs",
+      "col_2": "https://www.flexjobs.com/",
+      "col_3": "Job platform specializing in vetted remote, hybrid, flexible, and freelance opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f11af25c-f698-8308-bf3f-815a39d0faeb",
+      "col_1": "Jobgether",
+      "col_2": "https://jobgether.com/remote-jobs",
+      "col_3": "Job search platform matching candidates with remote and flexible jobs based on location and preferences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d78af25c-f698-83d7-92fe-81394fafd5ac",
+      "col_1": "AMA Job Board",
+      "col_2": "https://jobs.ama.org/",
+      "col_3": "Marketing-focused job board from the American Marketing Association covering marketing and communications roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1edaf25c-f698-83a5-ab1d-0131393ea9bb",
+      "col_1": "Dice",
+      "col_2": "https://www.dice.com/jobs?q=Marketing&radius=30&radiusUnit=mi",
+      "col_3": "Technology-focused job board also listing marketing roles within the tech industry.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "652af25c-f698-8248-af80-81aeb87a8cf9",
+      "col_1": "Built In",
+      "col_2": "https://builtin.com/jobs/marketing",
+      "col_3": "Tech and startup job platform with marketing, growth, product, and business roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e8faf25c-f698-8257-a6d3-01bfc3681389",
+      "col_1": "Jobspresso",
+      "col_2": "https://jobspresso.co/remote-marketing-jobs/",
+      "col_3": "Remote job board featuring marketing, customer support, tech, and other remote positions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79daf25c-f698-83f2-9385-0107fd082a86",
+      "col_1": "Indeed",
+      "col_2": "https://www.indeed.com/",
+      "col_3": "Major global job search platform covering marketing roles across industries and work arrangements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-8258-8a48-010c0f8f7b96",
+      "col_1": "Welcome to the Jungle",
+      "col_2": "https://global.welcometothejungle.com/",
+      "col_3": "Job platform featuring roles across technology, startups, marketing, and other professional fields.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "825af25c-f698-82d9-87a4-811213398596",
+      "col_1": "Michael Page",
+      "col_2": "https://www.michaelpage.co.in/jobs/marketing",
+      "col_3": "Recruitment platform offering marketing and specialist professional roles across multiple markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e41af25c-f698-83ba-be7c-8165c1c25781",
+      "col_1": "Himalayas",
+      "col_2": "https://himalayas.app/jobs",
+      "col_3": "Remote job platform with location, timezone, salary, and employment-type filters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "668af25c-f698-836b-830f-8128cb7bb0c1",
+      "col_1": "Mediabistro",
+      "col_2": "https://www.mediabistro.com/",
+      "col_3": "Job board specializing in media, marketing, advertising, content, and creative roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac6af25c-f698-82b5-a90e-01ccce1ebc7d",
+      "col_1": "Dynamite Jobs",
+      "col_2": "https://dynamitejobs.com/category/marketing",
+      "col_3": "Remote job board featuring marketing, growth, content, and digital roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd3af25c-f698-8259-ab3a-01822431d2d7",
+      "col_1": "Lenny's Jobs",
+      "col_2": "https://www.lennysjobs.com/",
+      "col_3": "Job board focused on product, growth, marketing, and startup roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c1af25c-f698-83f3-80d9-0146b05ad441",
+      "col_1": "Remotive",
+      "col_2": "https://remotive.com/remote-jobs/marketing",
+      "col_3": "Remote job platform with marketing roles and filters for location, skills, seniority, and employment type.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0baf25c-f698-83af-9631-81dc1d2bdffa",
+      "col_1": "Reed",
+      "col_2": "https://www.reed.co.uk/jobs/marketing-jobs?q=marketing&keywords=marketing",
+      "col_3": "UK-focused job board with a large selection of marketing and business roles.",
+      "targetCountries": "GB"
+    },
+    {
+      "id": "d04af25c-f698-8290-9912-81e263ad424b",
+      "col_1": "SEEK",
+      "col_2": "https://au.seek.com/search?promptid=f8801fe0-296d-4114-85c4-f3438653d12b",
+      "col_3": "Major Australian job platform covering marketing and other professional roles.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "baaaf25c-f698-8304-b278-811d1d92dfd7",
+      "col_1": "LinkedIn Jobs",
+      "col_2": "https://www.linkedin.com/jobs/",
+      "col_3": "Broad professional job platform with extensive marketing roles and remote, hybrid, and on-site filters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf7af25c-f698-83c5-befd-01acda3c4d10",
+      "col_1": "Working Nomads",
+      "col_2": "https://www.workingnomads.com/remote-marketing-jobs",
+      "col_3": "Remote job platform featuring marketing, digital, content, and growth positions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9efaf25c-f698-8332-af18-013f75a3b20c",
+      "col_1": "Startup Jobs",
+      "col_2": "https://startup.jobs/?q=Marketing",
+      "col_3": "Startup-focused job board featuring marketing and other startup roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3daf25c-f698-83ea-9049-816e234f83ca",
+      "col_1": "Remote.co",
+      "col_2": "https://remote.co/remote-jobs/marketing",
+      "col_3": "Remote job board with dedicated marketing and other professional categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64aaf25c-f698-829b-ac68-81d0194c6e83",
+      "col_1": "MarketingHire",
+      "col_2": "https://jobs.marketinghire.com/jobs",
+      "col_3": "Marketing-focused job board covering marketing, advertising, communications, and related roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "063af25c-f698-82a1-bb1c-010022113e78",
+      "col_1": "Glassdoor",
+      "col_2": "https://www.glassdoor.com/Job/",
+      "col_3": "Job search platform combining job listings with company reviews and salary information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b78af25c-f698-839c-adcc-012272d05ecf",
+      "col_1": "Remote OK",
+      "col_2": "https://remoteok.com/remote-marketing-jobs",
+      "col_3": "Remote job board with marketing, growth, content, SEO, and advertising roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "925af25c-f698-834c-8831-81eb1a0f69fe",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com/?categories%5B%5D=9",
+      "col_3": "Remote-first job board with a dedicated sales and marketing category.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5faf25c-f698-8366-804d-01c14c66d434",
+      "col_1": "MKT1 Jobs",
+      "col_2": "https://jobs.mkt1.co/",
+      "col_3": "Job board focused on B2B and startup marketing roles.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

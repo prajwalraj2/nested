@@ -1,0 +1,117 @@
+{
+  "slug": "musiccomposition",
+  "notionId": "553af25c-f698-82c0-abed-011a0a168fd1",
+  "dbId": "877af25c-f698-8213-9e1d-811747b837c2",
+  "pageId": "5cbb7c90-41c2-4054-abe0-77f5c2ea0e6b",
+  "pageTitle": "Music Composition & Production",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "52aaf25c-f698-834b-867c-816c358510bb",
+      "col_1": "Dorico",
+      "col_2": "https://www.steinberg.net/dorico/",
+      "col_3": "Professional soundtrack notation and arranging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "985af25c-f698-8286-ac2a-01e9e00a5786",
+      "col_1": "LABS",
+      "col_2": "https://labs.spitfireaudio.com/",
+      "col_3": "Accessible sampled instruments and atmospheric sounds",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94faf25c-f698-82d8-a5cc-013e07b2ffd6",
+      "col_1": "Kontakt",
+      "col_2": "https://www.native-instruments.com/en/products/komplete/samplers/kontakt-8/",
+      "col_3": "Sampled instruments and orchestral libraries",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09caf25c-f698-8254-a8d5-8122c0590099",
+      "col_1": "Surge XT",
+      "col_2": "https://surge-synthesizer.github.io/",
+      "col_3": "Free, open-source synthesis",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "642af25c-f698-83e2-9ff5-8183b5ee1d78",
+      "col_1": "Spitfire Audio",
+      "col_2": "https://www.spitfireaudio.com/",
+      "col_3": "Orchestral and cinematic instrument libraries",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dedaf25c-f698-8321-998c-014b91a442e5",
+      "col_1": "MuseScore Studio",
+      "col_2": "https://musescore.org/",
+      "col_3": "Free music notation and orchestral score writing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54daf25c-f698-83bc-85d7-8157e47fd202",
+      "col_1": "Vital",
+      "col_2": "https://vital.audio/",
+      "col_3": "Original synthesizer sounds and electronic textures",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

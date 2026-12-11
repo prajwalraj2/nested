@@ -1,0 +1,262 @@
+{
+  "slug": "courses",
+  "notionId": "27eaf25c-f698-8361-aca7-81b17c90c439",
+  "dbId": "bd2af25c-f698-8309-be5b-8169a919d604",
+  "pageId": "6af48cef-a965-4bbe-bd93-d6592da7d70e",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 42 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Topic Category",
+      "notionName": "Topic Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 134 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "597af25c-f698-8225-82b9-81a276549d4a",
+      "col_1": "Artificial Intelligence for Beginners - A Curriculum",
+      "col_2": "https://github.com/microsoft/AI-For-Beginners",
+      "col_3": "Free Course",
+      "col_4": "Artificial Intelligence",
+      "col_5": "This Course includes practical lessons, quizzes, and labs. The curriculum is beginner-friendly and covers tools like TensorFlow and PyTorch, as well as ethics in AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "522af25c-f698-824a-b450-01470dbdaf46",
+      "col_1": "TensorFlow Developer Certificate learning resources",
+      "col_2": "https://www.tensorflow.org/resources/learn-ml",
+      "col_3": "Free Course",
+      "col_4": "Deep Learning",
+      "col_5": "Learning materials for neural networks, TensorFlow, model training, and deep learning implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7daaf25c-f698-830e-baad-812ac028cfd8",
+      "col_1": "Deep Learning Fundamentals",
+      "col_2": "https://cognitiveclass.ai/courses/introduction-deep-learning",
+      "col_3": "Free Course",
+      "col_4": "Deep Learning",
+      "col_5": "This free course presents a holistic approach to Deep Learning and answers fundamental questions about what Deep Learning is and why it matters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdcaf25c-f698-820c-8ba2-810234c6e7f0",
+      "col_1": "Neural Networks: Zero to Hero — Andrej Karpathy",
+      "col_2": "https://karpathy.ai/zero-to-hero.html",
+      "col_3": "Free Course",
+      "col_4": "Deep Learning",
+      "col_5": "Build neural networks from scratch, implement backpropagation, understand language modelling, and learn the mechanics of training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c1af25c-f698-83dd-a273-01f3407ca104",
+      "col_1": "Professional Certificate in Deep Learning",
+      "col_2": "https://www.edx.org/certificates/professional-certificate/ibm-deep-learning",
+      "col_3": "Free to Audit",
+      "col_4": "Deep Learning",
+      "col_5": "Fundamental concepts of Deep Learning, including various Neural Networks for supervised and unsupervised learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-8214-8b54-018ac9117291",
+      "col_1": "MIT 6.S191: Introduction to Deep Learning",
+      "col_2": "https://introtodeeplearning.com/",
+      "col_3": "Free Course",
+      "col_4": "Deep Learning",
+      "col_5": "Neural network foundations, deep learning architectures, optimization, and research-oriented applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4caf25c-f698-82e0-84d0-014c69c5dfeb",
+      "col_1": "Machine Learning Crash Course",
+      "col_2": "https://developers.google.com/machine-learning/crash-course",
+      "col_3": "Free Course",
+      "col_4": "Machine Learning",
+      "col_5": "Google's fast-paced, practical introduction to machine learning, featuring a series of lessons with video lectures, interactive visualizations, and hands-on practice exercises.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26daf25c-f698-83d5-a77d-0192ebe580c9",
+      "col_1": "Practical Deep Learning for Coders — fast.ai",
+      "col_2": "https://course.fast.ai/",
+      "col_3": "Free Course",
+      "col_4": "Deep Learning",
+      "col_5": "Project-based deep learning with practical model training, computer vision, NLP, and tabular data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-8266-8489-01b96fd46cd7",
+      "col_1": "Deep Learning Specialization",
+      "col_2": "https://www.coursera.org/specializations/deep-learning",
+      "col_3": "Free to Audit",
+      "col_4": "Deep Learning",
+      "col_5": "Master the fundamentals of deep learning and break into AI. Recently updated with cutting-edge techniques!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28daf25c-f698-82a0-bb5e-81573f466b79",
+      "col_1": "Deep Learning Specialization — DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/specializations/deep-learning/",
+      "col_3": "Free to Audit",
+      "col_4": "Deep Learning",
+      "col_5": "Neural networks, optimization, CNNs, sequence models, and practical deep learning implementation. DeepLearning.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53faf25c-f698-83d3-8b46-81ee60d0c4d7",
+      "col_1": "Machine Learning Specialization",
+      "col_2": "https://www.coursera.org/specializations/machine-learning-introduction",
+      "col_3": "Free to Audit",
+      "col_4": "Machine Learning",
+      "col_5": "Master fundamental AI concepts and develop practical machine learning skills in the beginner-friendly, 3-course program by AI visionary Andrew Ng",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f4af25c-f698-82bb-800d-017d04b4dc8e",
+      "col_1": "Harvard CS50's Introduction to Artificial Intelligence with Python",
+      "col_2": "https://cs50.harvard.edu/ai/",
+      "col_3": "Free Course",
+      "col_4": "Artificial Intelligence",
+      "col_5": "Classical AI foundations, graph search, constraint satisfaction, logic, probability, optimization, machine learning, and hands-on Python projects. edX",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ffaf25c-f698-823a-b166-819b2e91e806",
+      "col_1": "Machine Learning A-Z",
+      "col_2": "https://www.udemy.com/course/machinelearning",
+      "col_3": "Paid Course",
+      "col_4": "Machine Learning",
+      "col_5": "Learn to create Machine Learning Algorithms in Python and R from two Data Science experts. Code templates included.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20caf25c-f698-8202-bebf-81198089dde8",
+      "col_1": "Stanford Engineering Everywhere — CS229",
+      "col_2": "https://see.stanford.edu/Course/CS229",
+      "col_3": "Free Course",
+      "col_4": "Machine Learning",
+      "col_5": "Recorded lectures, course notes, and assignments covering regression, classification, SVMs, clustering, PCA, and reinforcement learning. CS229 - Machine Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dedaf25c-f698-8345-bbbe-018b0c7668fb",
+      "col_1": "Artificial Intelligence A-Z 2024: Build 7 AI + LLM & ChatGPT",
+      "col_2": "https://www.udemy.com/course/artificial-intelligence-az",
+      "col_3": "Paid Course",
+      "col_4": "Machine Learning",
+      "col_5": "Combine the power of Data Science, Machine Learning and Deep Learning to create powerful AI for Real-World applications!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92faf25c-f698-83ef-8bdd-01c45c983ae2",
+      "col_1": "MIT 6.036: Introduction to Machine Learning",
+      "col_2": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+6.036+1T2019/about",
+      "col_3": "Free Course",
+      "col_4": "Machine Learning",
+      "col_5": "Classical ML principles, representation, overfitting, generalization, classification, probabilistic models, and reinforcement learning. MIT Open Learning Library",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c23af25c-f698-8389-8056-81e49109fd56",
+      "col_1": "Machine Learning, Data Science and Generative AI with Python",
+      "col_2": "https://www.udemy.com/course/data-science-and-machine-learning-with-python-hands-on",
+      "col_3": "Paid Course",
+      "col_4": "Machine Learning",
+      "col_5": "Complete hands-on machine learning and GenAI tutorial with data science, Tensorflow, GPT, OpenAI, and neural networks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13daf25c-f698-8344-8461-01fa39c98dc0",
+      "col_1": "Stanford CS229: Machine Learning",
+      "col_2": "https://cs229.stanford.edu/",
+      "col_3": "Free Course",
+      "col_4": "Machine Learning",
+      "col_5": "Comprehensive university course covering supervised and unsupervised learning, SVMs, clustering, dimensionality reduction, learning theory, and reinforcement learning. CS229 Machine Learning",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

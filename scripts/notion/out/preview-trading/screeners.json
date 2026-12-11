@@ -1,0 +1,369 @@
+{
+  "slug": "screeners",
+  "notionId": "be7af25c-f698-83a4-884b-01a282be9db6",
+  "dbId": "193af25c-f698-83e2-9c11-81b62d72fee5",
+  "pageId": "b4559934-84e5-4e50-952f-e506dc4de8b0",
+  "pageTitle": "Screeners | Stock Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "App Name",
+      "notionName": "App Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 43,
+      "total": 43,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 43,
+      "total": 43,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 43,
+      "total": 43,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name & Description",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "bbcaf25c-f698-8210-ae70-0134f6a96bc0",
+      "col_1": "Barchart",
+      "col_2": "https://www.barchart.com/stocks/stocks-screener",
+      "col_3": "Stock screening platform offering fundamental and technical filters, price performance, earnings metrics, volatility, volume and market analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b89af25c-f698-8372-b691-018346bf4576",
+      "col_1": "Macrotrends",
+      "col_2": "https://www.macrotrends.net/",
+      "col_3": "Financial research platform providing historical company financials, valuation ratios, revenue and earnings growth data, long-term charts and investment research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "308af25c-f698-83cf-b9e4-816000b11059",
+      "col_1": "Barchart Stock Screener",
+      "col_2": "https://www.barchart.com/stocks/stocks-screener",
+      "col_3": "Stock scanner offering technical and fundamental screening, price movements, momentum, volume, volatility, moving averages and performance filters.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f9eaf25c-f698-8259-a224-018ddd76475c",
+      "col_1": "TradingView Stock Screener",
+      "col_2": "https://www.tradingview.com/screener/",
+      "col_3": "Technical and fundamental stock screening tool offering filters for RSI, MACD, moving averages, volume, price performance, volatility and other trading conditions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ac3af25c-f698-83c5-a26f-01d911c0589e",
+      "col_1": "ChartMill",
+      "col_2": "https://www.chartmill.com/",
+      "col_3": "Technical and fundamental stock screening platform offering trend analysis, chart pattern detection, momentum indicators, stock ratings and custom filters.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "774af25c-f698-83eb-a5b7-818a0925aff7",
+      "col_1": "StockCharts ACP",
+      "col_2": "https://stockcharts.com/",
+      "col_3": "Advanced charting and technical analysis environment offering market indicators, custom chart layouts, technical scans and stock market research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "546af25c-f698-8307-a5a8-01614b002e39",
+      "col_1": "Yahoo Finance",
+      "col_2": "https://finance.yahoo.com/screener/",
+      "col_3": "Financial research platform offering stock screening, valuation filters, market capitalisation, financial performance, watchlists, company data and historical price information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "06caf25c-f698-83ca-bf39-01c9c94cb371",
+      "col_1": "Stock Rover",
+      "col_2": "https://www.stockrover.com/",
+      "col_3": "Comprehensive investment research and stock screening platform offering hundreds of fundamental metrics, financial ratios, valuation filters, dividend analysis, portfolio analytics and stock comparisons.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ec3af25c-f698-839d-9ac0-0154de0b75aa",
+      "col_1": "TIKR",
+      "col_2": "https://www.tikr.com/",
+      "col_3": "Global investment research platform offering stock discovery, financial statements, valuation analysis, historical financial data, analyst estimates and company comparisons.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ee8af25c-f698-83c9-a595-01e8d9977251",
+      "col_1": "StockEdge Scans",
+      "col_2": "https://web.stockedge.com/scan-groups",
+      "col_3": "All-in-one app with pre-built EOD scans (FII/DII activity, volume shockers, fundamental ratios); ideal for daily research & learning for Indian retail traders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dc1af25c-f698-8310-8b01-01ad49395495",
+      "col_1": "thinkorswim Stock Hacker",
+      "col_2": "https://www.schwab.com/trading/thinkorswim",
+      "col_3": "Advanced stock scanning tool offering custom technical and fundamental conditions, unusual volume scans, options filters and real-time market scanning.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "502af25c-f698-820d-8545-01b1cd453cc4",
+      "col_1": "MarketInOut",
+      "col_2": "https://www.marketinout.com/",
+      "col_3": "Stock screening and technical analysis platform offering custom filters, chart pattern scans, technical indicators, fundamental conditions and stock market analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0f9af25c-f698-82ec-81ac-81099059bc33",
+      "col_1": "Chartink Screener",
+      "col_2": "https://chartink.com/screener",
+      "col_3": "India's favorite free technical screener; build complex scans using price, volume & indicators; popular for breakout, momentum & pattern-based strategies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7c3af25c-f698-82e7-a600-81ba49f960c6",
+      "col_1": "Zacks Stock Screener",
+      "col_2": "https://www.zacks.com/screening/stock-screener",
+      "col_3": "Stock screening platform offering filters based on earnings estimates, earnings growth, analyst revisions, valuation, profitability and proprietary Zacks Rank ratings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "22aaf25c-f698-83d9-b224-813a3af66069",
+      "col_1": "WallStreetZen",
+      "col_2": "https://www.wallstreetzen.com/",
+      "col_3": "Stock research platform offering stock screening, fundamental analysis, financial health scores, valuation metrics, analyst ratings and company comparisons.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1e1af25c-f698-8205-b714-016cf610ac34",
+      "col_1": "Trade Ideas Holly AI",
+      "col_2": "https://www.trade-ideas.com/",
+      "col_3": "AI-powered trading analysis system providing automated stock trade ideas, real-time scanning, strategy-based signals and trading opportunity discovery.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8c4af25c-f698-8338-ac10-81dec321df4e",
+      "col_1": "Investing.com Screener",
+      "col_2": "https://in.investing.com/stock-screener",
+      "col_3": "Global platform with India market coverage; offers advanced filters, real-time data, technical ratings, and economic calendar integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03faf25c-f698-82c0-be9c-81d7031a6f6f",
+      "col_1": "Koyfin",
+      "col_2": "https://www.koyfin.com/",
+      "col_3": "Financial analytics platform offering advanced stock screeners, fundamental data, financial statements, valuation metrics, market charts and portfolio analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "897af25c-f698-8354-9c18-81276c682d3b",
+      "col_1": "MarketScreener",
+      "col_2": "https://www.marketscreener.com/",
+      "col_3": "Global equity research platform offering stock screening, financial ratios, analyst estimates, company comparisons, valuation metrics and investment research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a1baf25c-f698-836d-a63a-01a2b95a786b",
+      "col_1": "ET Money Screener",
+      "col_2": "https://www.etmoney.com/stocks",
+      "col_3": "Clean, mobile-first screener from ET Money; focuses on simplicity with ready-made filters (quality, momentum, undervalued) for retail investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c0daf25c-f698-82c1-8a76-01866e704d05",
+      "col_1": "TrendSpider",
+      "col_2": "https://trendspider.com/",
+      "col_3": "Automated technical analysis and stock scanning platform offering multi-timeframe scans, candlestick pattern detection, trendline analysis, custom alerts and strategy backtesting.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a3caf25c-f698-8227-990a-019f42e02aa6",
+      "col_1": "TC2000",
+      "col_2": "https://www.tc2000.com/",
+      "col_3": "Stock and options scanning platform offering real-time market scans, custom technical conditions, price and volume filters, charting, watchlists and alerts.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a6aaf25c-f698-82bb-94d3-0155e2aa9ac2",
+      "col_1": "Moneycontrol Screener",
+      "col_2": "https://www.moneycontrol.com/stock-scanner/fundamental/",
+      "col_3": "India's most visited financial portal; offers free fundamental filters, pre-built screens (value, growth, dividend), and integrated news/analysis.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5baaf25c-f698-8282-9ec0-8192297e7dbe",
+      "col_1": "TradeStation Scanner",
+      "col_2": "https://www.tradestation.com/",
+      "col_3": "Trading and scanning platform offering custom technical scans, EasyLanguage scripting, automated strategy development, historical backtesting and market monitoring.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a06af25c-f698-8287-81e1-01b63c726db7",
+      "col_1": "Scanz",
+      "col_2": "https://scanz.com/",
+      "col_3": "Real-time stock market scanner designed for active traders, offering pre-market scans, momentum scans, unusual volume detection, news scanning and breakout identification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8caaf25c-f698-8226-845b-819e3e0bcdca",
+      "col_1": "TradingView Screener",
+      "col_2": "https://in.tradingview.com/stock-screener/",
+      "col_3": "Powerful global screener with NSE/BSE support; filter stocks using 100+ technical/fundamental criteria, with real-time charts & alert integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "270af25c-f698-83e4-bf80-014b12268334",
+      "col_1": "GuruFocus",
+      "col_2": "https://www.gurufocus.com/",
+      "col_3": "Fundamental investment research platform offering stock screeners, valuation metrics, financial strength indicators, insider transactions, institutional ownership and value-investing tools.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1f1af25c-f698-8264-bf9b-01902f880163",
+      "col_1": "Morningstar",
+      "col_2": "https://www.morningstar.com/",
+      "col_3": "Investment research platform offering stock and ETF screening, company valuations, financial analysis, analyst ratings, investment comparisons and portfolio research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1a7af25c-f698-82c3-8b04-01b815d3ecdd",
+      "col_1": "TradingView",
+      "col_2": "https://www.tradingview.com/screener/",
+      "col_3": "Multi-market stock screener offering fundamental and technical filters, financial ratios, performance metrics, market capitalisation, custom conditions and chart integration.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0beaf25c-f698-8357-83b8-013df2b52f4e",
+      "col_1": "Finology Ticker",
+      "col_2": "https://ticker.finology.in/screener",
+      "col_3": "Research-first platform by Finology; combines intuitive screening with business model analysis, red-flag alerts, and educational content for Indian equities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "963af25c-f698-82c3-bfaf-0120a4dd7420",
+      "col_1": "Finviz",
+      "col_2": "https://finviz.com/screener/stocks",
+      "col_3": "Popular US stock screening platform offering fundamental and technical filters, valuation ratios, financial performance, insider transactions, institutional ownership, stock heatmaps and chart visualisation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9d0af25c-f698-82ce-b59f-8133bad962b0",
+      "col_1": "Stock Analysis",
+      "col_2": "https://stockanalysis.com/stocks/screener/",
+      "col_3": "Stock screening and research platform offering filters for market capitalisation, valuation, profitability, growth, dividends, financial health and company fundamentals.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8a4af25c-f698-838e-a535-8128671396ff",
+      "col_1": "Simply Wall St",
+      "col_2": "https://simplywall.st/",
+      "col_3": "Investment research platform offering visual stock analysis, valuation models, financial health assessments, growth forecasts, dividend analysis and stock discovery tools.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "972af25c-f698-830d-9446-01671e961647",
+      "col_1": "Tickertape Screener",
+      "col_2": "https://www.tickertape.in/screener",
+      "col_3": "User-friendly screener with \"Investment Checklists\", valuation metrics, and analyst forecasts; great for beginners & long-term Indian investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b13af25c-f698-8244-9b81-81d6eaf829d5",
+      "col_1": "Finviz Elite",
+      "col_2": "https://finviz.com/elite.ashx",
+      "col_3": "Advanced version of Finviz offering real-time stock screening, advanced technical and fundamental filters, alerts, portfolio tracking and market visualisation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2eaaf25c-f698-83cf-a281-8102024b0b48",
+      "col_1": "Trade Ideas",
+      "col_2": "https://www.trade-ideas.com/",
+      "col_3": "Real-time stock scanning platform offering advanced technical filters, momentum scans, unusual volume detection, breakout alerts, pre-market scanners and AI-powered trading analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2eeaf25c-f698-822e-8d18-81d9ebd9992e",
+      "col_1": "Trendlyne US",
+      "col_2": "https://us.trendlyne.com/us/markets-today/",
+      "col_3": "Trendlyne is a stock market research and analytics platform that provides real-time market updates, stock analysis, financial data, screeners, and investment insights to help investors make informed decisions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bd2af25c-f698-83c6-8e34-01f8d12d4bbb",
+      "col_1": "Screener.in",
+      "col_2": "https://www.screener.in/",
+      "col_3": "Minimalist, free platform for deep fundamental analysis of Indian stocks; offers customizable queries, peer comparison, and 10+ years of financial data.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "450af25c-f698-83ae-8839-81d445709c43",
+      "col_1": "Value Line",
+      "col_2": "https://www.valueline.com/",
+      "col_3": "Investment research platform providing stock rankings, financial analysis, company reports, valuation metrics and investment screening resources.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d1caf25c-f698-83d2-bbd4-01e9c204b6f9",
+      "col_1": "Seeking Alpha",
+      "col_2": "https://seekingalpha.com/screeners",
+      "col_3": "Investment research platform offering stock and ETF screening, quantitative ratings, dividend analysis, earnings data, valuation metrics and investment ideas.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3dfaf25c-f698-83be-91b3-814db7830a8c",
+      "col_1": "Trendlyne",
+      "col_2": "https://trendlyne.com/stock-screeners/by-type/",
+      "col_3": "Smart screener blending fundamentals, technicals, analyst ratings, insider trades & sentiment scores; powerful \"Forecaster\" & \"Superstars\" models for NSE stocks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "267af25c-f698-83d9-8673-01e6fb3dd7a1",
+      "col_1": "ChartMill",
+      "col_2": "https://www.chartmill.com/",
+      "col_3": "Stock screening platform combining fundamental and technical filters, stock ratings, chart patterns, financial ratios and custom screening conditions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5dcaf25c-f698-82c5-b530-8123ff818cb7",
+      "col_1": "StockFetcher",
+      "col_2": "https://www.stockfetcher.com/",
+      "col_3": "Custom stock screening platform allowing traders to build technical scans using indicators, chart patterns, price movements, volume conditions and user-defined formulas.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

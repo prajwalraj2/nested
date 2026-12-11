@@ -1,0 +1,138 @@
+{
+  "slug": "recordsmanagement",
+  "notionId": "15baf25c-f698-83b8-bb57-81fd212b6e0c",
+  "dbId": "b82af25c-f698-83c5-b942-0107903e3648",
+  "pageId": "f9d3fd4d-ac42-47af-9e5d-0943fda8c815",
+  "pageTitle": "Document and records management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "de0af25c-f698-83dc-b65d-813c5acc7607",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Cloud file storage, synchronization, sharing, and document organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-8278-9379-818d623ff6b4",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Stores and organizes files with sharing and collaboration controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac8af25c-f698-8300-b03d-01e3fdc0f2b7",
+      "col_1": "Box",
+      "col_2": "https://www.box.com/",
+      "col_3": "Business content management with file-sharing and access-control features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0daf25c-f698-83b1-8757-01208adedaa5",
+      "col_1": "Microsoft SharePoint",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration",
+      "col_3": "Document libraries, permissions, version history, and team records management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17aaf25c-f698-8298-b4c3-01a18b0f91c2",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Maintains searchable client documentation, internal references, and operational records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-826c-bd7a-010d04f95877",
+      "col_1": "DocuWare",
+      "col_2": "https://start.docuware.com/",
+      "col_3": "Document management and workflow automation for business records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b44af25c-f698-8360-ba18-81d0ae5c45df",
+      "col_1": "M-Files",
+      "col_2": "https://www.m-files.com/",
+      "col_3": "Document management organized around metadata, business context, and controlled access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-820c-a83e-01ce94c36f59",
+      "col_1": "Evernote",
+      "col_2": "https://evernote.com/",
+      "col_3": "Stores notes, reference material, attachments, and searchable information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbdaf25c-f698-824d-856a-811b363249eb",
+      "col_1": "OneDrive",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Cloud storage integrated with Microsoft 365 applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-83cb-a211-81e8dfcfb459",
+      "col_1": "Adobe Acrobat",
+      "col_2": "https://www.adobe.com/acrobat.html",
+      "col_3": "Reads, edits, converts, and manages PDF documents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

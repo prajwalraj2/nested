@@ -1,0 +1,138 @@
+{
+  "slug": "foundationmodels",
+  "notionId": "554af25c-f698-8392-add4-8190c0190c5f",
+  "dbId": "137af25c-f698-83c1-900d-8170b0d1926b",
+  "pageId": "29356760-4247-4b86-af02-cf98c03e15d3",
+  "pageTitle": "Foundation Models & Model Hubs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cabaf25c-f698-8219-9727-815fcc238499",
+      "col_1": "ModelScope",
+      "col_2": "https://modelscope.cn/",
+      "col_3": "Model community and repository featuring AI models, datasets, and inference tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4eaf25c-f698-8237-ab9e-810f98a4ea43",
+      "col_1": "LMArena",
+      "col_2": "https://lmarena.ai/",
+      "col_3": "Compare model responses through human preference evaluations and leaderboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b97af25c-f698-83ca-9d70-8128c61ca06d",
+      "col_1": "GitHub Models",
+      "col_2": "https://github.com/marketplace/models",
+      "col_3": "Explore and experiment with models through GitHub's model tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-83e5-a86b-81d1d7f4778f",
+      "col_1": "NVIDIA NGC",
+      "col_2": "https://catalog.ngc.nvidia.com/",
+      "col_3": "Access optimized AI models, containers, and deployment resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f3af25c-f698-839f-bb5a-810f89b23686",
+      "col_1": "Kaggle Models",
+      "col_2": "https://www.kaggle.com/models",
+      "col_3": "Discover models and experiment with them in data science notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e7af25c-f698-8265-baef-0175862c8dc1",
+      "col_1": "Artificial Analysis",
+      "col_2": "https://artificialanalysis.ai/",
+      "col_3": "Compare AI models using independent intelligence, speed, and pricing benchmarks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "788af25c-f698-837f-80ef-011d7b71534e",
+      "col_1": "Epoch AI",
+      "col_2": "https://epoch.ai/",
+      "col_3": "Research AI models, training compute, and broader trends in AI development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd3af25c-f698-82f9-92ca-0168560407a5",
+      "col_1": "Ollama Model Library",
+      "col_2": "https://ollama.com/library",
+      "col_3": "Browse models available for local execution through Ollama.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56faf25c-f698-8383-bd06-81802ca04f13",
+      "col_1": "OpenRouter Models",
+      "col_2": "https://openrouter.ai/models",
+      "col_3": "Compare model offerings, context windows, capabilities, and pricing across providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26eaf25c-f698-82ce-881c-0114eceffb2e",
+      "col_1": "Hugging Face Hub",
+      "col_2": "https://huggingface.co/models",
+      "col_3": "Discover, compare, download, and share models across text, vision, audio, and multimodal tasks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

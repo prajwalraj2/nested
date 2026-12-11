@@ -1,0 +1,124 @@
+{
+  "slug": "crashreporting",
+  "notionId": "feaaf25c-f698-8263-aba1-01af3069220f",
+  "dbId": "fc6af25c-f698-82c2-afd4-81cff11c5915",
+  "pageId": "bcac7a35-38ac-4748-b6ba-2e7416ca8306",
+  "pageTitle": "Crash Reporting & Error Monitoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a65af25c-f698-8286-8613-01977cd47b13",
+      "col_1": "Bugsnag",
+      "col_2": "https://www.bugsnag.com/platforms/ios/",
+      "col_3": "Mobile error monitoring service for detecting crashes and application errors, with diagnostics to help prioritize and investigate problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a08af25c-f698-8398-a7d5-813b4ec37b50",
+      "col_1": "Apple's Organizer Crash Reports",
+      "col_2": "https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs",
+      "col_3": "Xcode's crash diagnostics help developers inspect reports from distributed apps and investigate failures using available symbols and stack traces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11eaf25c-f698-82ef-8e27-8109b002a60d",
+      "col_1": "Firebase Crashlytics",
+      "col_2": "https://firebase.google.com/docs/crashlytics",
+      "col_3": "Crash reporting service for collecting crash reports, grouping related issues, and reviewing stack traces and affected users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "172af25c-f698-827e-b77a-810ea0b53c2a",
+      "col_1": "Embrace",
+      "col_2": "https://embrace.io/",
+      "col_3": "Mobile observability platform that correlates crashes, app events, network activity, and session context to help investigate production issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ceaaf25c-f698-8358-8260-018a8db06036",
+      "col_1": "Sentry",
+      "col_2": "https://sentry.io/for/ios/",
+      "col_3": "Error monitoring platform for iOS apps that captures crashes, exceptions, diagnostic context, and supported performance data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e21af25c-f698-826c-b300-01e51c67e175",
+      "col_1": "Instabug",
+      "col_2": "https://www.instabug.com/",
+      "col_3": "Mobile observability platform offering crash reporting, error monitoring, and diagnostic information from real-world app sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "739af25c-f698-8303-a949-8159294a4f03",
+      "col_1": "PLCrashReporter",
+      "col_2": "https://github.com/microsoft/plcrashreporter",
+      "col_3": "Open-source crash-reporting library that captures crash information for integration into custom diagnostic workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "234af25c-f698-8399-a98d-01bddf19977b",
+      "col_1": "Backtrace",
+      "col_2": "https://backtrace.io/",
+      "col_3": "Error and crash diagnostics platform for collecting and analyzing application failures, particularly in complex production environments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

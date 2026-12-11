@@ -1,0 +1,103 @@
+{
+  "slug": "statgraphics",
+  "notionId": "854af25c-f698-824b-8f48-01a75f328940",
+  "dbId": "7e4af25c-f698-8353-a8af-01dd83d8e8d4",
+  "pageId": "adae93cb-87e2-4aa3-8332-7562c2c57006",
+  "pageTitle": "Statistical Graphics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8daaf25c-f698-83d2-8803-01b8a49b1f2b",
+      "col_1": "statsmodels",
+      "col_2": "https://www.statsmodels.org/",
+      "col_3": "Statistical modeling with diagnostic plots and analytical summaries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aacaf25c-f698-830a-9604-813281f8a516",
+      "col_1": "Seaborn",
+      "col_2": "https://seaborn.pydata.org/",
+      "col_3": "Statistical plots including distributions, regression, categorical comparisons, and relationships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2daf25c-f698-83e6-bbff-019ebc79abd6",
+      "col_1": "Matplotlib",
+      "col_2": "https://matplotlib.org/",
+      "col_3": "Customizable plots for scientific and statistical analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-838b-a73c-81b94d486a69",
+      "col_1": "ggplot2",
+      "col_2": "https://ggplot2.tidyverse.org/",
+      "col_3": "Layer-based statistical graphics for R.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1faf25c-f698-83dd-9c41-01d862470f75",
+      "col_1": "ArviZ",
+      "col_2": "https://python.arviz.org/",
+      "col_3": "Visualization and diagnostics for Bayesian statistical models.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

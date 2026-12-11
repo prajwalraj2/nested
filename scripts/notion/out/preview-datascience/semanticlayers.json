@@ -1,0 +1,145 @@
+{
+  "slug": "semanticlayers",
+  "notionId": "a56af25c-f698-83f9-8ae0-0142a59be8ed",
+  "dbId": "970af25c-f698-8324-b0e5-01ed95d30f3e",
+  "pageId": "42f1e086-3bdb-45a4-86ca-c17ad09e439b",
+  "pageTitle": "Semantic & Metrics Layers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0edaf25c-f698-8270-b6d1-016550deebeb",
+      "col_1": "GoodData",
+      "col_2": "https://www.gooddata.com/",
+      "col_3": "Analytics platform with semantic modeling and governed metrics for embedded and enterprise analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c2af25c-f698-837e-8c3a-81700547deaa",
+      "col_1": "Transform",
+      "col_2": "https://www.transform.co/",
+      "col_3": "Metrics platform designed to centralize metric definitions and make them consistent across analytics tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f29af25c-f698-83f3-a7d5-81d9e906c70c",
+      "col_1": "Malloy",
+      "col_2": "https://www.malloydata.dev/",
+      "col_3": "Analytical modeling language for expressing reusable data relationships, calculations, and queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a4af25c-f698-8315-82be-81671bf7ca0e",
+      "col_1": "MetricFlow",
+      "col_2": "https://github.com/dbt-labs/metricflow",
+      "col_3": "Metrics framework for defining and querying business metrics from modeled data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32baf25c-f698-82de-abbc-0149f8cd5cea",
+      "col_1": "Apache Superset",
+      "col_2": "https://superset.apache.org/",
+      "col_3": "Open-source BI platform with datasets and reusable metric definitions for dashboards and SQL analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cfaf25c-f698-8211-b38e-01fb8d9c223c",
+      "col_1": "Microsoft Power BI Semantic Models",
+      "col_2": "https://learn.microsoft.com/en-us/power-bi/connect-data/service-datasets-understand",
+      "col_3": "Reusable analytical models defining relationships, measures, and business logic for Power BI reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "830af25c-f698-8344-8f6a-81ba663e762a",
+      "col_1": "Looker",
+      "col_2": "https://cloud.google.com/looker",
+      "col_3": "BI and semantic modeling platform using LookML to define reusable business logic and metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "340af25c-f698-83b0-8bb3-01e7166e3723",
+      "col_1": "AtScale",
+      "col_2": "https://www.atscale.com/",
+      "col_3": "Enterprise semantic layer connecting BI tools and applications to governed analytical data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de7af25c-f698-839d-97ce-81a3a4b04363",
+      "col_1": "Cube",
+      "col_2": "https://cube.dev/",
+      "col_3": "Semantic layer for defining metrics, dimensions, access policies, and analytical APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e4af25c-f698-8237-abef-013b510d1858",
+      "col_1": "dbt Semantic Layer",
+      "col_2": "https://www.getdbt.com/product/semantic-layer",
+      "col_3": "Defines governed metrics on top of dbt models and makes them accessible through supported integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "446af25c-f698-82d1-b38e-81e50bbce586",
+      "col_1": "Wren AI",
+      "col_2": "https://www.getwren.ai/",
+      "col_3": "Semantic modeling and context tools designed to support natural-language analytics and text-to-SQL workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

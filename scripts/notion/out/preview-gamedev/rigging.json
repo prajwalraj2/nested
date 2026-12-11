@@ -1,0 +1,117 @@
+{
+  "slug": "rigging",
+  "notionId": "3afaf25c-f698-8296-b9b0-81109f61625f",
+  "dbId": "001af25c-f698-83da-9a86-81f7118e8e85",
+  "pageId": "58bc1db5-392a-4a57-bcb3-b8e49c96f7fb",
+  "pageTitle": "Rigging & Skinning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "62daf25c-f698-8291-82ba-01dcc3847a9f",
+      "col_1": "Auto-Rig Pro",
+      "col_2": "https://blendermarket.com/products/auto-rig-pro",
+      "col_3": "Advanced Blender rigging and retargeting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9faf25c-f698-82f2-a922-01cb4c1581d4",
+      "col_1": "Rigify",
+      "col_2": "https://docs.blender.org/manual/en/latest/addons/rigging/rigify/",
+      "col_3": "Generating animator-friendly Blender rigs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-82a5-888c-81e8c604c87f",
+      "col_1": "mGear",
+      "col_2": "https://www.mgear-framework.com/",
+      "col_3": "Modular, customizable Maya rigging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9abaf25c-f698-8348-9092-81e3c52b71c2",
+      "col_1": "Autodesk Maya",
+      "col_2": "https://www.autodesk.com/products/maya/overview",
+      "col_3": "Professional custom character rigs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-8259-bead-815fc8c4fbde",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Free, all-round rigging and weight painting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b3af25c-f698-8267-8076-817eaec43d07",
+      "col_1": "AccuRIG",
+      "col_2": "https://actorcore.reallusion.com/accurig",
+      "col_3": "Free automated character rigging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3caf25c-f698-83ea-a0d5-01701a9736ae",
+      "col_1": "Advanced Skeleton",
+      "col_2": "https://www.animationstudios.com.au/advanced-skeleton",
+      "col_3": "Automated rig generation in Maya",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

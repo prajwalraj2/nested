@@ -1,0 +1,110 @@
+{
+  "slug": "tradefinancebanks",
+  "notionId": "90daf25c-f698-82e0-a136-01522ff65b2e",
+  "dbId": "fa7af25c-f698-838e-8956-019efe27174a",
+  "pageId": "0820be2e-9177-42d8-9816-5f71d1131bde",
+  "pageTitle": "Trade Finance Banks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 37 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b9eaf25c-f698-8336-bb0c-01f2dd650467",
+      "col_1": "RBL Bank - Trade & Remittance Services",
+      "col_2": "https://www.rbl.bank.in/wholesale-banking/products-and-services/transaction-banking/trade-and-remittance-services",
+      "col_3": "Inward and outward remittances, export bill monitoring, EDPMS-related assistance and international trade banking services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f8af25c-f698-8302-817b-01f15505b4d2",
+      "col_1": "Central Bank of India - International Banking",
+      "col_2": "https://www.centralbank.bank.in/en/International_Banking",
+      "col_3": "Digital trade and non-trade outward remittances, import LC requests, export bill lodgement, export bill realisation and trade documentation services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d67af25c-f698-82bd-a359-01d877fb263c",
+      "col_1": "HDFC Bank - Trade Remittance Services",
+      "col_2": "https://www.hdfc.bank.in/msme-banking/trade-services/remittances",
+      "col_3": "International business payments and receipts through SWIFT, online transfer tracking and trade remittance services for MSMEs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "584af25c-f698-8245-a3a8-81b02a11c97d",
+      "col_1": "Axis Bank - Business Remittances",
+      "col_2": "https://www.axis.bank.in/business-banking/remittances",
+      "col_3": "Business inward and outward international remittances, with online settlement instructions and foreign exchange services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fabaf25c-f698-8242-bec7-013e243cb149",
+      "col_1": "IDFC FIRST Bank - Business Remittances",
+      "col_2": "https://www.idfcfirst.bank.in/business-banking/remittances",
+      "col_3": "Digital inward and outward business remittances, online foreign exchange booking, transaction tracking and document submission.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-82dc-a61f-0170841dc086",
+      "col_1": "ICICI Bank - Trade Remittances",
+      "col_2": "https://www.icici.bank.in/business-banking/trade-solutions/remittances",
+      "col_3": "Inward and outward trade remittances, international payments in multiple currencies, digital transaction processing and Bank Inward Remittance Certificates.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

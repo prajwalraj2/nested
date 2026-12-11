@@ -1,0 +1,117 @@
+{
+  "slug": "voiceinput",
+  "notionId": "420af25c-f698-804f-889f-ce8f2fe5c1e2",
+  "dbId": "fdbaf25c-f698-834e-9664-812306696dcd",
+  "pageId": "2dfcb5f7-6e1b-42f5-913a-74ea729837f9",
+  "pageTitle": "Voice Input & Speech Commands",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6bfaf25c-f698-83ae-8b49-0125fcd55a46",
+      "col_1": "Picovoice Porcupine",
+      "col_2": "https://picovoice.ai/docs/porcupine/",
+      "col_3": "Wake-word detection SDK for triggering voice interaction with a custom phrase before processing a command. Useful for voice-activated XR assistants.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c1af25c-f698-836b-b884-01ea976cd844",
+      "col_1": "Android XR SpeechRecognizer",
+      "col_2": "https://developer.android.com/develop/xr/jetpack-xr-sdk/asr",
+      "col_3": "Supports speech recognition for compatible Android XR audio and display glasses, converting spoken utterances into text for application commands.\n\nAndroid Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbdaf25c-f698-83c1-b3c9-01a6e181cb15",
+      "col_1": "Microsoft Azure AI Speech SDK",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/speech-sdk",
+      "col_3": "Provides speech-to-text and related speech services across supported programming languages. Suitable for XR applications requiring transcription or cloud-connected voice workflows.\n\nMicrosoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b35af25c-f698-8206-9669-81370d8149b2",
+      "col_1": "Vosk Speech Recognition",
+      "col_2": "https://alphacephei.com/vosk/",
+      "col_3": "Offline speech-recognition toolkit with APIs for multiple programming languages. Useful for privacy-conscious or network-independent voice-input prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e0af25c-f698-82a1-adc2-8117220599b4",
+      "col_1": "Picovoice Rhino",
+      "col_2": "https://picovoice.ai/docs/rhino/",
+      "col_3": "Recognizes predefined spoken commands and converts them directly into intents and parameters. Useful for hands-free XR controls such as “open menu,” “select object,” or “turn on lights.”\n\nPicovoice Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a43af25c-f698-8259-9595-8151109dddb5",
+      "col_1": "OpenAI Whisper",
+      "col_2": "https://github.com/openai/whisper",
+      "col_3": "Open-source speech-recognition model for transcribing spoken language. Can support voice-command prototypes when paired with application-side command parsing; it is not a turnkey XR input SDK.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1daf25c-f698-82bd-9722-815150bc3ab2",
+      "col_1": "Unity Microphone API",
+      "col_2": "https://docs.unity3d.com/ScriptReference/Microphone.html",
+      "col_3": "Captures microphone audio inside Unity applications. Provides a starting point for integrating an external speech-recognition engine or a custom voice-command pipeline.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

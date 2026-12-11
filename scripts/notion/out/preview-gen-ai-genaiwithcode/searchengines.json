@@ -1,0 +1,138 @@
+{
+  "slug": "searchengines",
+  "notionId": "c61af25c-f698-8328-a270-81f24f23a590",
+  "dbId": "878af25c-f698-83f0-affe-8181ffea6f45",
+  "pageId": "fdabd30c-7b3c-45f7-93f6-396762894a1f",
+  "pageTitle": "Full-Text & Neural Search Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4cdaf25c-f698-8351-bc2d-81fddce43684",
+      "col_1": "Meilisearch",
+      "col_2": "https://www.meilisearch.com/",
+      "col_3": "Search engine focused on straightforward integration, instant search experiences, typo tolerance, and application-facing search APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "049af25c-f698-83a3-8318-8168a1fdbc95",
+      "col_1": "OpenSearch AI Search",
+      "col_2": "https://docs.opensearch.org/latest/vector-search/ai-search/",
+      "col_3": "Supports semantic, hybrid, multimodal, and neural sparse search with configurable embedding models. OpenSearch Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb1af25c-f698-8251-a84c-01fe6090499c",
+      "col_1": "Elasticsearch Semantic Search",
+      "col_2": "https://www.elastic.co/docs/solutions/search/search-approaches",
+      "col_3": "Combines traditional lexical retrieval with embedding-based semantic retrieval and hybrid search workflows. Elastic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e53af25c-f698-83f8-a438-81f0af4d94a9",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Supports combining lexical matching, nearest-neighbor retrieval, structured filters, and custom ranking expressions. Vespa Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "189af25c-f698-8273-8308-8187f9661c8b",
+      "col_1": "Typesense",
+      "col_2": "https://typesense.org/",
+      "col_3": "Developer-friendly, typo-tolerant search engine designed for responsive search-as-you-type experiences. Typesense",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c92af25c-f698-83d6-85c5-0143f72c756f",
+      "col_1": "OpenSearch",
+      "col_2": "https://opensearch.org/",
+      "col_3": "Open-source search and analytics platform with keyword, neural, vector, hybrid, and neural sparse search capabilities. OpenSearch Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57daf25c-f698-8321-8166-817632d0bfd7",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Search and serving engine combining full-text queries, vector retrieval, structured filtering, and sophisticated ranking in one system. Vespa Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2aaf25c-f698-82f8-b483-8187dda7fba5",
+      "col_1": "Apache Lucene",
+      "col_2": "https://lucene.apache.org/",
+      "col_3": "Search library underlying several major search engines; useful when building or extending custom lexical retrieval systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e8af25c-f698-8255-89e1-01ff8f6aa5f0",
+      "col_1": "Apache Solr",
+      "col_2": "https://solr.apache.org/",
+      "col_3": "Lucene-based search platform suited to advanced text indexing, filtering, faceting, and scalable search applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "399af25c-f698-8335-a313-81fe58b65bcd",
+      "col_1": "Elasticsearch",
+      "col_2": "https://www.elastic.co/elasticsearch",
+      "col_3": "Mature distributed search engine with full-text queries, BM25 relevance scoring, vector search, hybrid retrieval, and ranking features. Elasticsearch Reference+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

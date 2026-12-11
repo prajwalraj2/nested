@@ -1,0 +1,117 @@
+{
+  "slug": "e2etesting",
+  "notionId": "d77af25c-f698-8367-9e78-01706479b8b4",
+  "dbId": "ca6af25c-f698-833a-929b-8199dda9043b",
+  "pageId": "4bfabc91-8760-45d4-b758-dd9d5fde7b83",
+  "pageTitle": "End-to-End & Automated App Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2edaf25c-f698-82a0-8b0f-81617d0dd6d8",
+      "col_1": "UI Automator",
+      "col_2": "https://developer.android.com/training/testing/other-components/ui-automator",
+      "col_3": "Automates complete workflows involving system UI, app switching, permission dialogs, notifications, and other interactions beyond a single screen.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7feaf25c-f698-8357-bce8-01bd759fcb2e",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "E2E testing framework designed primarily for React Native apps. Uses synchronization with the application to make automated user journeys more reliable.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "098af25c-f698-82a6-95a8-01c8d6420a12",
+      "col_1": "Firebase Test Lab",
+      "col_2": "https://firebase.google.com/docs/test-lab",
+      "col_3": "Runs automated tests on hosted Android devices and configurations. Supports instrumentation tests and Robo tests that explore app interfaces automatically.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-829f-9641-8194a2bd242c",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/docs/en/latest/",
+      "col_3": "Cross-platform automation framework for testing complete app workflows on Android and iOS. Useful for teams that want WebDriver-based tests and broad language support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c6af25c-f698-82d8-aed2-01236637ba85",
+      "col_1": "Espresso",
+      "col_2": "https://developer.android.com/training/testing/espresso",
+      "col_3": "Native Android UI testing framework for verifying interactions and screen behavior. Works well for deterministic, code-driven tests of Android Views and can form part of larger user-flow suites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd0af25c-f698-838e-ad62-8146937a1c21",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.dev/",
+      "col_3": "Open-source E2E automation framework using readable YAML flows. Tests Android apps through the UI layer, supports native Android, Jetpack Compose, Flutter, and React Native, and can automate system dialogs and permissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c97af25c-f698-8229-8e33-0140e6dfcfa6",
+      "col_1": "Cucumber",
+      "col_2": "https://cucumber.io/",
+      "col_3": "Supports behavior-driven development (BDD), allowing teams to express scenarios in Gherkin syntax such as “Given, When, Then.” Can organize E2E scenarios when paired with a compatible Android automation driver.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

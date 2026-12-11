@@ -1,0 +1,164 @@
+{
+  "slug": "ytube",
+  "notionId": "ef5af25c-f698-82f8-ad4d-01d26aacbd5d",
+  "dbId": "380af25c-f698-8396-8034-8119bb18c310",
+  "pageId": "f5548ee9-1c06-4635-906b-06ca0f17a9df",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c16af25c-f698-82c2-a046-815e707ebc3a",
+      "col_1": "Virtual Ms Mariam",
+      "col_2": "https://www.youtube.com/@Virtualmsmariam",
+      "col_3": "English",
+      "col_4": "Tips & tricks on becoming a good virtual assistant.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8baf25c-f698-8259-9a8e-81165ee1dfcb",
+      "col_1": "Virtudesk Virtual Assistants",
+      "col_2": "https://www.youtube.com/@virtudesk",
+      "col_3": "English",
+      "col_4": "Virtual Assistant Testimonial | Virtual Assistant work | Niches | Tips to get clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "952af25c-f698-83e1-b794-0166e1a6598b",
+      "col_1": "VA Networking",
+      "col_2": "https://www.youtube.com/@VANetworking",
+      "col_3": "English",
+      "col_4": "Virtual assistance industry content covering networking, training, business development, tools, and professional opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-826a-9f63-01296b2a852c",
+      "col_1": "Tool Finder",
+      "col_2": "https://www.youtube.com/@toolfinderhq",
+      "col_3": "English",
+      "col_4": "Reviews, tutorials, and workflows for productivity applications that can help VAs organize tasks, projects, communication, and client work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d93af25c-f698-831f-ad65-812c74411527",
+      "col_1": "The Virtual Savvy",
+      "col_2": "https://www.youtube.com/@thevirtualsavvy",
+      "col_3": "English",
+      "col_4": "Virtual Assistant Business | Marketing your services | Tools for Virtual Assistant",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "478af25c-f698-8218-a1b7-8192cad25f35",
+      "col_1": "Simpletivity",
+      "col_2": "https://www.youtube.com/@Simpletivity",
+      "col_3": "English",
+      "col_4": "Productivity tutorials covering digital organization, task management, calendars, email, automation, and tools useful for virtual assistants.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "296af25c-f698-827a-a4c0-8177c92dc4b2",
+      "col_1": "Marie Forleo",
+      "col_2": "https://www.youtube.com/@marieforleo",
+      "col_3": "English",
+      "col_4": "Entrepreneurship and business education covering client relationships, productivity, marketing, mindset, and building a service-based business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "796af25c-f698-825c-9dfa-01f5bb4ed2ca",
+      "col_1": "Latasha James",
+      "col_2": "https://www.youtube.com/@latashajames",
+      "col_3": "English",
+      "col_4": "Freelancing and online-business education covering client management, social media services, productivity, and building a service-based business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cdaf25c-f698-82e0-9ac8-815a3f4e963b",
+      "col_1": "ErinBooth",
+      "col_2": "https://www.youtube.com/@ErinBooth",
+      "col_3": "English",
+      "col_4": "Virtual Assistant Skill training | Getting Clients | Pricing as a Virtual Assistant | Tools for Virtual Assistant",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7aaf25c-f698-82f8-b641-01c36fa9a0ce",
+      "col_1": "Amy Porterfield",
+      "col_2": "https://www.youtube.com/@AmyPorterfield",
+      "col_3": "English",
+      "col_4": "Online-business education covering digital marketing, email marketing, courses, audience building, and business systems relevant to specialist VAs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 3
+}

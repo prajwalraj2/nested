@@ -1,0 +1,110 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "096af25c-f698-83bc-ac1d-81abf9a542af",
+  "dbId": "b67af25c-f698-8306-93d5-81b4bf7f3c10",
+  "pageId": "e01cdc79-a64c-4ac5-b6d1-8092e913c460",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 2,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4a3af25c-f698-831c-adf8-81f351680280",
+      "col_1": "Java Bootcamp",
+      "col_2": "https://the-java-bootcamp.slack.com/join/shared_invite/zt-2ti9w9zpx-jbkwRMA4uIpA~Nl9ZTfUUQ#/shared-invite/email",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e08af25c-f698-8318-ba4f-81fafea09a47",
+      "col_1": "Android United",
+      "col_2": "http://android-united.community/",
+      "col_3": "Community for Android developers covering Android development, Kotlin, Jetpack Compose, architecture, and career discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47aaf25c-f698-82b6-a481-8183075d9d0e",
+      "col_1": "Mobile Dev Memo",
+      "col_2": "https://mobile-dev-memo.slack.com/",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d1af25c-f698-8284-9958-010b1a910a9c",
+      "col_1": "Kotlinlang",
+      "col_2": "https://kotlinlang.slack.com/",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d8af25c-f698-8277-8580-8127bbb8180b",
+      "col_1": "Android Chat",
+      "col_2": "https://androidchat.co/",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "321af25c-f698-8318-a1a4-01562a63630e",
+      "col_1": "Kotlin Slack",
+      "col_2": "https://slack-chats.kotlinlang.org/",
+      "col_3": "Official Kotlin community on Slack with channels for Kotlin development, Android, Kotlin Multiplatform, libraries, and tooling.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

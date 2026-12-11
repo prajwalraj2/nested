@@ -1,0 +1,124 @@
+{
+  "slug": "interactiontoolkits",
+  "notionId": "420af25c-f698-803d-a366-d4804561269d",
+  "dbId": "339af25c-f698-8258-99be-81471e8ef048",
+  "pageId": "11e981ee-ef21-4f3c-9ddb-99cdfb15d281",
+  "pageTitle": "XR Interaction Toolkits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e93af25c-f698-8322-b4c5-8126a7e686d2",
+      "col_1": "WebXR Input API",
+      "col_2": "https://developer.mozilla.org/en-US/docs/Web/API/WebXR_Device_API",
+      "col_3": "Browser API documentation covering XR sessions and device input concepts for web-based immersive experiences. Useful when implementing controller input in WebXR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e4af25c-f698-838c-ab39-819fed761eb5",
+      "col_1": "Godot XR Tools",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/xr/",
+      "col_3": "Open-source XR interaction framework for Godot, with reusable locomotion and object-interaction features for compatible XR setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2abaf25c-f698-82e1-a2fa-016c0155ea1a",
+      "col_1": "StereoKit",
+      "col_2": "https://stereokit.net/",
+      "col_3": "Lightweight, open-source mixed-reality development library with input, hand interaction, spatial UI, and rendering features. Useful for developers building custom C# XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8aaf25c-f698-82fa-9941-81a39d043063",
+      "col_1": "Unity XR Interaction Toolkit",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@latest",
+      "col_3": "Unity's general-purpose interaction framework for VR and AR. Includes interactors, interactables, locomotion, interaction events, and reusable UI interaction components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fdaf25c-f698-82d9-9fd3-01066d6346a8",
+      "col_1": "OpenXR Interaction Profiles",
+      "col_2": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "col_3": "Defines standardized input interaction profiles for supported XR controllers and devices. Useful when implementing or troubleshooting cross-device input through OpenXR.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "862af25c-f698-8229-bdb3-01e9722848b6",
+      "col_1": "Unreal Engine VR Template & Interaction Components",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/vr-template-in-unreal-engine",
+      "col_3": "Offers a starting point for VR interactions in Unreal Engine, including grabbing objects, teleportation, and controller-based interaction patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac7af25c-f698-82fb-affd-818549a81888",
+      "col_1": "Meta XR Interaction SDK",
+      "col_2": "https://developers.meta.com/horizon/documentation/unity/unity-isdk-interaction-sdk-overview/",
+      "col_3": "Provides interaction components for Meta Quest experiences, including hand and controller interactions, object manipulation, and common interaction patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "386af25c-f698-83f0-ba02-81c3a7e12ac2",
+      "col_1": "MRTK3 (Mixed Reality Toolkit)",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/",
+      "col_3": "Modular Unity toolkit for mixed-reality interactions and spatial experiences, including input integration and reusable interaction components. Verify compatibility with your target platform and current package support.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

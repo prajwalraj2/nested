@@ -1,0 +1,124 @@
+{
+  "slug": "staticanalysis",
+  "notionId": "ccbaf25c-f698-8238-a9de-81a51311c882",
+  "dbId": "817af25c-f698-82a2-8d0c-81524b9e44f8",
+  "pageId": "c7ae0452-d491-4131-bbac-9390250cbc3b",
+  "pageTitle": "Static Analysis & Linting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cf9af25c-f698-83e5-83a4-81b32ad6bfa4",
+      "col_1": "SonarCloud",
+      "col_2": "https://sonarcloud.io/",
+      "col_3": "Hosted code-quality analysis for repositories, helping teams identify potential bugs and maintainability problems in supported codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "335af25c-f698-8349-98b9-810d4a882790",
+      "col_1": "OCLint",
+      "col_2": "https://oclint.org/",
+      "col_3": "Static analysis tool focused on identifying code smells and potential quality issues in C, C++, and Objective-C codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fdaf25c-f698-83a3-b69a-81cfff66b6c3",
+      "col_1": "Periphery",
+      "col_2": "https://github.com/peripheryapp/periphery",
+      "col_3": "Detects unused Swift declarations, including types, functions, properties, and other code that may be safe to remove.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f71af25c-f698-83f0-bf71-81b71126db0c",
+      "col_1": "Semgrep",
+      "col_2": "https://semgrep.dev/",
+      "col_3": "Rule-based static analysis tool for detecting code patterns, potential defects, and security issues using customizable rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af0af25c-f698-830f-a050-0147a538982d",
+      "col_1": "SwiftLint",
+      "col_2": "https://github.com/realm/SwiftLint",
+      "col_3": "Popular Swift linter that enforces configurable style rules and flags common code-quality issues across Swift projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3afaf25c-f698-83e7-b0dc-014c523462db",
+      "col_1": "Clang Static Analyzer",
+      "col_2": "https://clang.llvm.org/docs/ClangStaticAnalyzer.html",
+      "col_3": "Static analysis tool for detecting certain bugs in C, C++, and Objective-C code, making it relevant to mixed-language iOS projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "500af25c-f698-8374-ad29-01dbc75a48c5",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Static analysis platform that detects bugs, code smells, and maintainability issues in supported languages, including Swift through supported analysis options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2caf25c-f698-83b3-99d4-818cc7cc9c61",
+      "col_1": "SwiftFormat",
+      "col_2": "https://github.com/nicklockwood/SwiftFormat",
+      "col_3": "Automatically reformats Swift source code and can enforce consistent syntax and formatting conventions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

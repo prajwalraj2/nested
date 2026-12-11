@@ -1,0 +1,180 @@
+{
+  "slug": "notebookextensions",
+  "notionId": "12eaf25c-f698-82be-80ec-010545acf23b",
+  "dbId": "bd3af25c-f698-83d8-ae60-81a7f77eb9d1",
+  "pageId": "b8234c2d-f38f-4404-9c71-04fe1b34e670",
+  "pageTitle": "Notebook Extensions",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f8eaf25c-f698-82cc-882e-0130116fe85f",
+      "col_1": "Nbextensions Configurator",
+      "col_2": "https://github.com/Jupyter-contrib/jupyter_nbextensions_configurator",
+      "col_3": "Dashboard for enabling, disabling, and configuring classic Jupyter Notebook extensions. (GitHub)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa9af25c-f698-8393-b681-814c388a4032",
+      "col_1": "jupyter-contrib-nbextensions",
+      "col_2": "https://github.com/ipython-contrib/jupyter_contrib_nbextensions",
+      "col_3": "Large collection of extensions for the classic Jupyter Notebook interface, including code-folding and other notebook enhancements. It is independent of the Jupyter core project. (GitHub)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9daf25c-f698-83b8-990c-01a78b9ef02d",
+      "col_1": "Jupyter Widgets Ecosystem",
+      "col_2": "https://jupyter.org/widgets",
+      "col_3": "Directory and showcase of widget libraries such as ipyleaflet, bqplot, pythreejs, K3D-Jupyter, and other interactive notebook components. (Jupyter)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba4af25c-f698-8232-9a06-81218a573314",
+      "col_1": "JupyterLab Variable Inspector",
+      "col_2": "https://github.com/lckr/jupyterlab-variableInspector",
+      "col_3": "Provides an interface for inspecting variables and their values while working in JupyterLab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfcaf25c-f698-82ca-8001-817647239f50",
+      "col_1": "Jupyter Widgets / ipywidgets",
+      "col_2": "https://ipywidgets.readthedocs.io/",
+      "col_3": "Interactive widget framework for adding controls and dynamic interfaces to notebooks. Jupyter describes widgets as a way to interactively visualize and control data. (Jupyter)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dcaf25c-f698-83a0-a9b8-0190ce483a51",
+      "col_1": "JupyterLab LSP",
+      "col_2": "https://github.com/jupyter-lsp/jupyterlab-lsp",
+      "col_3": "Adds language-server features such as completion, diagnostics, hover information, jump-to-definition, and other coding assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "989af25c-f698-83d8-8255-015b1405226e",
+      "col_1": "JupyterLab DrawIO",
+      "col_2": "https://github.com/QuantStack/jupyterlab-drawio",
+      "col_3": "Integrates diagrams created with draw.io directly into JupyterLab projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afeaf25c-f698-8228-bda5-8103a13e2028",
+      "col_1": "JupyterLab Git Extension",
+      "col_2": "https://github.com/jupyterlab/jupyterlab-git",
+      "col_3": "Adds Git functionality directly to JupyterLab for working with repositories and version-controlled notebook projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "228af25c-f698-82e7-ba8d-8118bb47b899",
+      "col_1": "JupyterLab Spreadsheet",
+      "col_2": "https://github.com/quigleyj97/jupyterlab-spreadsheet-editor",
+      "col_3": "Adds spreadsheet-style viewing and editing capabilities to JupyterLab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "532af25c-f698-82a3-bd67-816f134eb439",
+      "col_1": "JupyterLab Extension Examples",
+      "col_2": "https://github.com/jupyterlab/extension-examples",
+      "col_3": "Official examples and tutorials for building JupyterLab extensions, including starter extensions and widgets. (GitHub)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d4af25c-f698-8337-bf2f-81dd399c9aa6",
+      "col_1": "JupyterLab Contrib Extensions",
+      "col_2": "https://jupyterlab-contrib.github.io/extensions.html",
+      "col_3": "Community-maintained directory of JupyterLab extensions covering dashboards, databases, GPU management, visualization, productivity, and other areas. (JupyterLab Contrib)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9daf25c-f698-8322-8234-81516e154491",
+      "col_1": "JupyterLab Table of Contents",
+      "col_2": "https://github.com/jupyterlab/jupyterlab-toc",
+      "col_3": "Adds an interactive table-of-contents panel for navigating notebook headings and document structure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c4af25c-f698-8318-9a1e-818772f8afe1",
+      "col_1": "JupyterLab Extension Manager",
+      "col_2": "https://jupyterlab.readthedocs.io/en/4.6.x/user/extensions.html",
+      "col_3": "Built-in interface for discovering and managing JupyterLab extensions; current JupyterLab 4 uses PyPI as the default extension source. (JupyterLab Documentation)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae8af25c-f698-820a-a404-01f4e6a94fd7",
+      "col_1": "JupyterLab Debugger",
+      "col_2": "https://jupyterlab.readthedocs.io/en/stable/user/debugger.html",
+      "col_3": "Debugging extension integrated into JupyterLab, providing breakpoints, stepping, call stacks, variables, and source inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cbaf25c-f698-8372-b823-81c4bb250c76",
+      "col_1": "JupyterLab Extensions",
+      "col_2": "https://jupyterlab.readthedocs.io/en/stable/user/extensions.html",
+      "col_3": "Official guide to installing, managing, configuring, and developing JupyterLab extensions. (JupyterLab Documentation)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "621af25c-f698-83ae-a774-01bd436a5460",
+      "col_1": "Voilà",
+      "col_2": "https://voila.readthedocs.io/",
+      "col_3": "Turns Jupyter notebooks into standalone web applications and provides a JupyterLab preview extension. (GitHub)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

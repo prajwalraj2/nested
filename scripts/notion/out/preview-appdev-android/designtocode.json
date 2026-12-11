@@ -1,0 +1,133 @@
+{
+  "slug": "designtocode",
+  "notionId": "327af25c-f698-82e5-8db4-81270eed5e5c",
+  "dbId": "328af25c-f698-82fe-b1af-01acbc5dc482",
+  "pageId": "12273c13-f8f0-4ac1-9c74-59fa85ebd4dc",
+  "pageTitle": "Design-to-Code & Figma-to-Android Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "96faf25c-f698-8386-b2ee-81a1f7b7d07b",
+      "col_1": "Figma Code Connect",
+      "col_2": "https://www.figma.com/developers/code-connect",
+      "col_3": "Connects components in Figma to real components in a codebase, helping teams align design-system components with their implementation instead of relying only on generated snippets. Figma",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-83bf-a04f-01d8e17abb19",
+      "col_1": "Figma Dev Mode",
+      "col_2": "https://www.figma.com/dev-mode/",
+      "col_3": "Developer-focused design inspection for measurements, spacing, colors, typography, component properties, assets, and implementation handoff. It helps developers translate designs into code but does not automatically produce a complete production-ready app. Help Center+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "076af25c-f698-8337-8786-0132e84fc163",
+      "col_1": "Tokens Studio for Figma",
+      "col_2": "https://tokens.studio/",
+      "col_3": "Manages design tokens such as colors, typography, spacing, and themes inside Figma, helping teams synchronize design decisions with token-based implementation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcfaf25c-f698-8328-a710-01416f4e5ed3",
+      "col_1": "Relay for Android Studio",
+      "col_2": "https://developer.android.com/develop/ui/compose/tooling/relay",
+      "col_3": "Google's design-to-code workflow for importing packaged Figma components into Jetpack Compose projects. Useful for generating composable UI components from supported design inputs. Verify current plugin availability and compatibility before adopting it. Google Codelabs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "770af25c-f698-8301-b78d-8135556cd7f4",
+      "col_1": "Locofy.ai",
+      "col_2": "https://www.locofy.ai/",
+      "col_3": "Converts supported design files into code for web and mobile development workflows. Check its current output targets carefully: generated React Native or web code is not equivalent to native Jetpack Compose code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "916af25c-f698-82c1-ae3b-0166afb5e1bb",
+      "col_1": "Style Dictionary",
+      "col_2": "https://styledictionary.com/",
+      "col_3": "Transforms design tokens into platform-specific formats. Useful for generating consistent color, typography, and spacing resources across Android and other platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75baf25c-f698-836f-a52c-81134e416d6c",
+      "col_1": "Figma MCP Server",
+      "col_2": "https://developers.figma.com/docs/figma-mcp-server/",
+      "col_3": "Provides structured design context to compatible AI development tools, helping them interpret Figma layouts and components while generating or modifying code. Generated code still requires developer review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e09af25c-f698-82d1-b424-01958e4c5ec1",
+      "col_1": "Figma REST API",
+      "col_2": "https://developers.figma.com/docs/api/",
+      "col_3": "Enables custom scripts and integrations to retrieve design-file data, inspect components, and build automated design handoff or asset-processing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c74af25c-f698-835c-9256-01dabd787301",
+      "col_1": "Figma for VS Code",
+      "col_2": "https://help.figma.com/hc/en-us/sections/15023066873239-Dev-Mode",
+      "col_3": "Brings Figma design context into the code editor, helping developers inspect designs and coordinate implementation without constantly switching applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-82b5-ae20-01b1ab2ee228",
+      "col_1": "Builder.io Visual Copilot",
+      "col_2": "https://www.builder.io/",
+      "col_3": "AI-assisted design-to-code tooling that transforms supported designs into frontend code. More appropriate for web and hybrid interfaces than for direct native Android code generation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

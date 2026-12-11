@@ -1,0 +1,131 @@
+{
+  "slug": "logviewing",
+  "notionId": "26aaf25c-f698-824e-8a40-81b07a0eb7d5",
+  "dbId": "5a5af25c-f698-8329-914e-0139dbf1fe53",
+  "pageId": "0def634d-34fd-4f36-bb49-4e4039ee490c",
+  "pageTitle": "Log Viewing & System Diagnostics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "323af25c-f698-8365-8d84-8133d9eb85be",
+      "col_1": "log command-line utility",
+      "col_2": "https://developer.apple.com/documentation/os/logging",
+      "col_3": "Apple's unified logging system and command-line tooling for querying, streaming, and filtering system and application logs on macOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-8314-919f-0132fe852e4d",
+      "col_1": "MetricKit",
+      "col_2": "https://developer.apple.com/documentation/metrickit",
+      "col_3": "Collects diagnostic and performance metrics from users' devices, including supported crash, hang, and performance information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-8313-93d4-81b761163ab4",
+      "col_1": "Xcode Devices and Simulators",
+      "col_2": "https://developer.apple.com/documentation/xcode/devices-and-simulator",
+      "col_3": "Displays connected-device information and provides access to device logs, diagnostic data, and crash reports for development troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f6af25c-f698-82c1-b298-81eca7e91d52",
+      "col_1": "Firebase Crashlytics",
+      "col_2": "https://firebase.google.com/docs/crashlytics",
+      "col_3": "Provides crash reports, stack traces, and issue grouping to help identify and prioritize stability problems in released iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cacaf25c-f698-8250-838b-810f59a966aa",
+      "col_1": "Sentry",
+      "col_2": "https://sentry.io/for/ios/",
+      "col_3": "Captures application errors, crashes, and diagnostic context to help developers investigate failures occurring in production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "242af25c-f698-82c7-9d92-81b6c6d9c034",
+      "col_1": "Xcode Organizer",
+      "col_2": "https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs",
+      "col_3": "Helps developers inspect crash reports, diagnostic logs, and related issues collected from development and distributed apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb8af25c-f698-8253-b261-01556ef03538",
+      "col_1": "libimobiledevice",
+      "col_2": "https://libimobiledevice.org/",
+      "col_3": "Open-source command-line tooling for communicating with connected iOS devices, including supported diagnostic and device-information workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12faf25c-f698-8291-a20d-8133eb4b2657",
+      "col_1": "os.Logger",
+      "col_2": "https://developer.apple.com/documentation/os/logger",
+      "col_3": "Apple's Swift logging API for writing structured diagnostic messages with log levels and privacy-aware handling of sensitive values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "720af25c-f698-833a-ae4d-811bb95f6d44",
+      "col_1": "Console",
+      "col_2": "https://developer.apple.com/documentation/os/console",
+      "col_3": "Apple's macOS log viewer for inspecting system and application messages from a Mac or connected iPhone and iPad.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

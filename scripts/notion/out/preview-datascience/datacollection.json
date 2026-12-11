@@ -1,0 +1,194 @@
+{
+  "slug": "datacollection",
+  "notionId": "9dfaf25c-f698-8283-859f-8176671210bb",
+  "dbId": "601af25c-f698-822d-9c89-81c8e3ffe04b",
+  "pageId": "7790732b-69f1-4c8f-afa1-ef5a54084948",
+  "pageTitle": "Data Collection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e54af25c-f698-823b-ba09-817d1ccca4b6",
+      "col_1": "LimeSurvey",
+      "col_2": "https://www.limesurvey.org/",
+      "col_3": "Open-source survey platform supporting customizable questionnaires, branching logic, and self-hosting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6caaf25c-f698-8217-bcd7-01522e4206d1",
+      "col_1": "Alchemer",
+      "col_2": "https://www.alchemer.com/",
+      "col_3": "Flexible survey and feedback platform with advanced forms, workflows, and data-collection capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d45af25c-f698-82a7-bdbe-01b8e03834d9",
+      "col_1": "Bright Data",
+      "col_2": "https://brightdata.com/solutions/data-collection",
+      "col_3": "Large-scale automated data collection platform for extracting structured information from websites and web sources. (Bright Data)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49baf25c-f698-8347-b147-01a1555c3a3c",
+      "col_1": "Qualtrics",
+      "col_2": "https://www.qualtrics.com/",
+      "col_3": "Enterprise research and survey platform supporting advanced questionnaires, research workflows, and data collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-832d-83d5-81a78578563d",
+      "col_1": "Tally",
+      "col_2": "https://tally.so/",
+      "col_3": "Lightweight online form builder for surveys, questionnaires, registrations, and structured data capture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f0af25c-f698-831c-b1d3-8107149aeb6d",
+      "col_1": "Formbricks",
+      "col_2": "https://formbricks.com/",
+      "col_3": "Open-source survey and feedback platform for collecting product and user research data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-834f-998c-813a51c08899",
+      "col_1": "SurveyMonkey",
+      "col_2": "https://www.surveymonkey.com/",
+      "col_3": "Survey platform for structured research, feedback collection, questionnaires, and respondent analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-820a-867a-0166e68a301a",
+      "col_1": "REDCap",
+      "col_2": "https://projectredcap.org/",
+      "col_3": "Secure research data-capture platform widely used for clinical, academic, and institutional research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "368af25c-f698-82b7-b7be-019bd2db6f07",
+      "col_1": "Jotform",
+      "col_2": "https://www.jotform.com/",
+      "col_3": "Form-building platform for collecting submissions, documents, payments, registrations, and business data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "849af25c-f698-8363-b601-0109f4157822",
+      "col_1": "SurveyCTO",
+      "col_2": "https://www.surveycto.com/",
+      "col_3": "Data-collection platform designed for research and field surveys, including offline mobile collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16eaf25c-f698-8307-a1fb-019ad12e368f",
+      "col_1": "Typeform",
+      "col_2": "https://www.typeform.com/",
+      "col_3": "Interactive form and survey platform designed for user-friendly respondent experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d94af25c-f698-82a9-a8af-015381e48671",
+      "col_1": "Fulcrum",
+      "col_2": "https://www.fulcrumapp.com/",
+      "col_3": "Mobile field-data collection platform supporting forms, GPS, photos, inspections, and location-based workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcfaf25c-f698-829f-b87b-0129eecaa1c1",
+      "col_1": "Microsoft Forms",
+      "col_2": "https://forms.microsoft.com/",
+      "col_3": "Form and survey platform integrated with Microsoft 365 for collecting structured responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2faf25c-f698-836d-87a2-0101b9543299",
+      "col_1": "Airtable Forms",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Form-based data capture connected directly to Airtable databases for structured collection and organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8baf25c-f698-832d-a428-01430537f42a",
+      "col_1": "Google Forms",
+      "col_2": "https://www.google.com/forms/about/",
+      "col_3": "Simple form builder for surveys, registrations, questionnaires, and structured response collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "062af25c-f698-8384-a899-01eda498a26c",
+      "col_1": "Formstack Forms",
+      "col_2": "https://www.formstack.com/products/forms",
+      "col_3": "Online form builder for collecting structured business information and integrating submissions with workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4baf25c-f698-8300-9a93-8170f4d6938c",
+      "col_1": "ODK",
+      "col_2": "https://getodk.org/",
+      "col_3": "Open-source data-collection ecosystem for building forms and collecting field data, including offline-first workflows. (ODK)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b6af25c-f698-82af-a406-815418c87b15",
+      "col_1": "KoboToolbox",
+      "col_2": "https://www.kobotoolbox.org/",
+      "col_3": "Open-source platform for collecting structured data through web forms and mobile field applications, including offline collection. (KoboToolbox Support)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

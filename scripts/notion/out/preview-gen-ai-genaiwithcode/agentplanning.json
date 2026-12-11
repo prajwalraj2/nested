@@ -1,0 +1,159 @@
+{
+  "slug": "agentplanning",
+  "notionId": "075af25c-f698-8352-b9fe-015cb590caa5",
+  "dbId": "7e7af25c-f698-824e-a1dd-8151a3edb6a0",
+  "pageId": "6176e35a-96dd-4e37-8e2f-b7ca29d8bb84",
+  "pageTitle": "Agent planning and task decomposition",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "797af25c-f698-8226-b422-814e9f4d6292",
+      "col_1": "LangChain — Plan-and-Execute Agents",
+      "col_2": "https://blog.langchain.dev/planning-agents/",
+      "col_3": "Explains plan-and-execute architectures, where a planner creates a multi-step plan and executors complete individual tasks before replanning. Valuable as a design reference rather than a standalone production framework. LangChain Blog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "221af25c-f698-8392-803b-013c6dbe683a",
+      "col_1": "BabyAGI",
+      "col_2": "https://github.com/yoheinakajima/babyagi",
+      "col_3": "An influential experimental project exploring task creation, prioritization, and execution loops. Useful for studying the evolution of autonomous task-management patterns; assess its current maintenance and suitability before adopting it in production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b56af25c-f698-820a-8c3b-01344b850940",
+      "col_1": "AutoGen",
+      "col_2": "https://github.com/microsoft/autogen",
+      "col_3": "Multi-agent framework for experimenting with task solving through agent conversations. Useful when decomposition involves asking different specialist agents to solve or critique individual subtasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "317af25c-f698-83a3-9d86-01d5f05ec597",
+      "col_1": "smolagents",
+      "col_2": "https://github.com/huggingface/smolagents",
+      "col_3": "Lightweight Python framework for experimenting with tool-using agents. Useful for implementing and studying simple plan-and-act loops without a large orchestration stack.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a90af25c-f698-8371-a105-01c32e543b07",
+      "col_1": "LlamaIndex Workflows",
+      "col_2": "https://developers.llamaindex.ai/python/workflows/",
+      "col_3": "Build event-driven sequences of steps around data retrieval, document analysis, and generation. Useful for decomposing knowledge-intensive tasks into smaller processing stages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a4af25c-f698-83ae-94f3-8150f095f86c",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "col_3": "Develop agents and workflows for structured multi-step tasks. Relevant for Python and .NET applications that need agent planning integrated with business processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3eaf25c-f698-8205-94f4-0195f9ceb102",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Build modular, optimizable LLM programs for tasks such as classification, decision-making, and structured reasoning. Useful for improving individual planning components against examples and evaluation metrics. DSPy",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c28af25c-f698-83cd-9e7f-018b45142271",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Use typed models and structured outputs to represent plans, subtasks, and execution results. Particularly helpful when every planned step must conform to a schema before execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b5af25c-f698-832a-9c04-81a565a54649",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Build a planner that delegates subtasks to tools or specialist agents. A flexible foundation for implementing your own planning loop, task limits, and completion checks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d54af25c-f698-82f4-a75a-817f8d463467",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/",
+      "col_3": "Compose agents and workflow components to structure multi-step execution. Useful for implementing explicit sequences, branching logic, and specialized planning components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d71af25c-f698-8387-84bb-01e19c63ab16",
+      "col_1": "CrewAI",
+      "col_2": "https://docs.crewai.com/",
+      "col_3": "Define tasks, expected outputs, dependencies, and agents responsible for execution. Useful for decomposing larger projects into coordinated tasks, although its main emphasis is role-based teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fbaf25c-f698-823b-bfdd-81a0187a8bf2",
+      "col_1": "LangChain Deep Agents",
+      "col_2": "https://docs.langchain.com/oss/javascript/deepagents/overview",
+      "col_3": "Agent harness with built-in task planning, todo tracking, context management, and subagent delegation. Useful for complex tasks that require multiple steps and evolving plans. Docs by LangChain",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9faaf25c-f698-831b-89dd-817daf457ed1",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Build custom planning agents with graph-based execution, explicit state, conditional routing, and feedback loops. A strong choice when you need to control how plans are created, executed, and revised. LangChain Reference+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

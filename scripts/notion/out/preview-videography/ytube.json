@@ -1,0 +1,420 @@
+{
+  "slug": "ytube",
+  "notionId": "4f6af25c-f698-839b-bb7e-0134bd1fd428",
+  "dbId": "db9af25c-f698-82b9-b6a0-81a69ffd385a",
+  "pageId": "63f8f733-d7e2-4a4d-9e0a-48fc30154ca9",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 42,
+      "total": 42,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 42,
+      "total": 42,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 42,
+      "total": 42,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 42,
+      "total": 42,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "914af25c-f698-820f-945c-013852b2e534",
+      "col_1": "Sony Cine",
+      "col_2": "https://www.youtube.com/@sonycine",
+      "col_3": "English",
+      "col_4": "Sony's cinema-focused channel featuring professional cameras, cinematographers, filmmaking techniques, production stories, and behind-the-scenes content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "220af25c-f698-82ea-bb9a-81d7a423b3e8",
+      "col_1": "Full Time Filmmaker",
+      "col_2": "https://www.youtube.com/@fulltimefilmmaker",
+      "col_3": "English",
+      "col_4": "Filmmaking | Camera Review | Transitions | Cinematography | Full Time Film making | Shooting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea6af25c-f698-8394-a349-813719173631",
+      "col_1": "Sam Newton",
+      "col_2": "https://www.youtube.com/@SamNewton",
+      "col_3": "English",
+      "col_4": "Film Directing | Travel Films | Vlogging | Music Videos | Short Films",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e06af25c-f698-82f7-bad6-01eab2bfa1de",
+      "col_1": "FilmSkills",
+      "col_2": "https://www.youtube.com/@FilmSkills",
+      "col_3": "English",
+      "col_4": "Filmmaking education covering cinematography, directing, production, screenwriting, lighting, editing, and other practical film-production skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "039af25c-f698-8371-a303-815539a7171b",
+      "col_1": "RocketJump Film School",
+      "col_2": "https://www.youtube.com/@RJFilmSchool",
+      "col_3": "English",
+      "col_4": "RocketJump Film School is, at first glance, an ongoing series of online filmmaking tutorials that follows RocketJump as our company gears up for bigger, better productions and as we learn to push ourselves as filmmakers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "269af25c-f698-8336-b472-81986c6ea571",
+      "col_1": "Film Editing Pro",
+      "col_2": "https://www.youtube.com/@FilmEditingPro",
+      "col_3": "English",
+      "col_4": "Post-production education covering editing techniques, storytelling, pacing, sound, color, and professional video-editing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0daf25c-f698-839d-9b6c-01478d88547f",
+      "col_1": "Peter McKinnon",
+      "col_2": "https://www.youtube.com/@PeterMcKinnon",
+      "col_3": "English",
+      "col_4": "Talks about photography and cinematography",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b10af25c-f698-8272-8e29-01be5ab61ad3",
+      "col_1": "RocketJump",
+      "col_2": "https://www.youtube.com/@RocketJump",
+      "col_3": "English",
+      "col_4": "Creative production channel known for short films, filmmaking experiments, visual effects, action production, and behind-the-scenes filmmaking content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95faf25c-f698-824e-bd35-013bd358de5c",
+      "col_1": "Film Courage",
+      "col_2": "https://www.youtube.com/@filmcourage",
+      "col_3": "English",
+      "col_4": "Extensive interviews and educational discussions with filmmakers, directors, writers, producers, cinematographers, and other film professionals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "601af25c-f698-82cb-b050-817be4e58d74",
+      "col_1": "Corridor Crew",
+      "col_2": "https://www.youtube.com/@CorridorCrew",
+      "col_3": "English",
+      "col_4": "VFX and filmmaking channel featuring production experiments, visual effects, filmmaking challenges, behind-the-scenes content, and creative video production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f25af25c-f698-8300-aa05-01fb9bc186c2",
+      "col_1": "No Film School",
+      "col_2": "https://www.youtube.com/@nofilmschool",
+      "col_3": "English",
+      "col_4": "Filmmaking education and industry content covering cinematography, directing, screenwriting, gear, production, and filmmaking careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b00af25c-f698-8277-a992-81be1f1b7637",
+      "col_1": "Cooke Optics TV",
+      "col_2": "https://www.youtube.com/@CookeOptics",
+      "col_3": "English",
+      "col_4": "Cinematography-focused channel featuring detailed conversations with cinematographers about lenses, lighting, camera work, visual storytelling, and filmmaking craft.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c5af25c-f698-8386-bf35-81b78a5eaa45",
+      "col_1": "Niklas Christl",
+      "col_2": "https://www.youtube.com/@NiklasChristl",
+      "col_3": "English",
+      "col_4": "Filmmaking | Storytelling | Self-discipline | Travel Vlogging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e9af25c-f698-82bf-bbc6-01d8facfe217",
+      "col_1": "Rob Ellis",
+      "col_2": "https://www.youtube.com/@RobEllisCinematographer",
+      "col_3": "English",
+      "col_4": "Filmmaking education covering cinematography, lighting, camera techniques, filmmaking gear, and practical production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b3af25c-f698-8320-8861-01e6b4d4b100",
+      "col_1": "Epic Light Media",
+      "col_2": "https://www.youtube.com/@EpicLightMedia",
+      "col_3": "English",
+      "col_4": "Filmmaking and cinematography channel focused on lighting, camera work, commercial production, filmmaking gear, and visual storytelling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2eaf25c-f698-8250-851c-019627af3997",
+      "col_1": "CineD",
+      "col_2": "https://www.youtube.com/@CineD",
+      "col_3": "English",
+      "col_4": "Video-production channel covering camera reviews, cinema technology, filmmaking equipment, cinematography, interviews, and production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "512af25c-f698-821a-bf46-011c109e6156",
+      "col_1": "Nainoa Langer",
+      "col_2": "https://www.youtube.com/@NainoaLanger",
+      "col_3": "English",
+      "col_4": "Videography | Filmmaking | Cinematography | Vlogging | Video Editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f7af25c-f698-8364-96c4-81e5d4027525",
+      "col_1": "RED Digital Cinema",
+      "col_2": "https://www.youtube.com/@reddigitalcinema",
+      "col_3": "English",
+      "col_4": "Cinema-camera channel featuring RED cameras, cinematography, filmmaker stories, production techniques, and behind-the-scenes footage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fcaf25c-f698-83ec-8e89-014a7a2a06c7",
+      "col_1": "Emmett Sparling",
+      "col_2": "https://www.youtube.com/@emmettsparling6945",
+      "col_3": "English",
+      "col_4": "Photography | Videography | Vlogging | Short Films |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a4af25c-f698-82dd-bf36-01d2b13e1744",
+      "col_1": "Cinecom.net",
+      "col_2": "https://www.youtube.com/@CinecomCrew",
+      "col_3": "English",
+      "col_4": "Creative filmmaking and video-production tutorials covering cinematography, camera effects, editing, visual effects, and practical production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "304af25c-f698-83cb-ab87-817c5e1fc0df",
+      "col_1": "kold",
+      "col_2": "https://www.youtube.com/@koldstudios",
+      "col_3": "English",
+      "col_4": "Filmmaking | Davinci Resolve 18 | Video Editing | Vlogging | Camera Review",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a6af25c-f698-834f-8000-816d44901cdb",
+      "col_1": "Wandering DP",
+      "col_2": "https://www.youtube.com/@wanderingdp",
+      "col_3": "English",
+      "col_4": "Cinematography education focused on lighting, camera movement, exposure, visual storytelling, and professional cinematography breakdowns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "419af25c-f698-83c9-95d0-01906f79ab64",
+      "col_1": "Elliot Grafton",
+      "col_2": "https://www.youtube.com/@elliotgrafton",
+      "col_3": "English",
+      "col_4": "CINEMATIC | BTS | HOW TO'S | FILMING & EDITING | BUSINESS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a45af25c-f698-820d-b5c8-01cf1dbf4522",
+      "col_1": "CHRIS CONNOR",
+      "col_2": "https://www.youtube.com/@ChrisConnorFilms",
+      "col_3": "English",
+      "col_4": "Concept Art, Commercial, and Film work",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "181af25c-f698-822c-9c69-0151b5e233d0",
+      "col_1": "Kellan Reck",
+      "col_2": "https://www.youtube.com/@KellanReck",
+      "col_3": "English",
+      "col_4": "This channel is all about teaching ways to improve your photography and video production skills. Through quick tips, long examples, vlogs, and more, you'll see how creating content can be enjoyable and rewarding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef9af25c-f698-8307-9621-01da7108dd29",
+      "col_1": "Tomorrows Filmmakers",
+      "col_2": "https://www.youtube.com/@TomorrowsFilmmakers",
+      "col_3": "English",
+      "col_4": "Tomorrow’s Filmmakers is one of the largest online film academies in the world with over 1,200+ video lessons and 120+ hours of content taught by leading professionals in the industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d05af25c-f698-8349-9625-0102f6305a89",
+      "col_1": "Blackmagic Design",
+      "col_2": "https://www.youtube.com/@BlackmagicDesignOfficial",
+      "col_3": "English",
+      "col_4": "Covers professional cameras, DaVinci Resolve, color grading, editing, cinematography, post-production, and filmmaking workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d9af25c-f698-82ec-b300-81ae4a2178f9",
+      "col_1": "DSLR Video Shooter",
+      "col_2": "https://www.youtube.com/@DSLRVideoShooter",
+      "col_3": "English",
+      "col_4": "Video-production channel covering cameras, lighting, audio, filmmaking gear, studio setups, and practical shooting techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b2af25c-f698-83e5-a123-8135b4dd7009",
+      "col_1": "Joris Hermans",
+      "col_2": "https://www.youtube.com/@JorisHermans",
+      "col_3": "English",
+      "col_4": "Talks about how to make videos, videography, filmmaking, photography and Davinci Resolve editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed2af25c-f698-8236-9e77-013352cb5a61",
+      "col_1": "ARRI",
+      "col_2": "https://www.youtube.com/@ARRIChannel",
+      "col_3": "English",
+      "col_4": "Professional filmmaking channel featuring cinematography, camera and lighting technology, filmmaker interviews, behind-the-scenes productions, and educational content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "390af25c-f698-8321-8e86-01e215e590b5",
+      "col_1": "The Film Look",
+      "col_2": "https://www.youtube.com/@TheFilmLook",
+      "col_3": "English",
+      "col_4": "Independent filmmaking channel covering cinematography, lighting, camera techniques, color grading, visual effects, and low-budget production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfdaf25c-f698-838c-840b-01e0c3e22619",
+      "col_1": "Daniel Schiffer",
+      "col_2": "https://www.youtube.com/@DanielSchiffer",
+      "col_3": "English",
+      "col_4": "Product-video and commercial filmmaking channel focused on cinematography, lighting, camera movement, creative transitions, and production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da3af25c-f698-82b2-a253-01af5dedff42",
+      "col_1": "Jacques Crafford",
+      "col_2": "https://www.youtube.com/@jacques_crafford",
+      "col_3": "English",
+      "col_4": "Solo Filmmaking, Lighting & Color Grading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "320af25c-f698-835e-b49f-81e304ff5e07",
+      "col_1": "Aputure",
+      "col_2": "https://www.youtube.com/@aputurelighting",
+      "col_3": "English",
+      "col_4": "Filmmaking education focused heavily on professional lighting, cinematography, lighting techniques, behind-the-scenes production, and filmmaking gear.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d4af25c-f698-82a6-ace3-01b14e8e5f4e",
+      "col_1": "StudioBinder",
+      "col_2": "https://www.youtube.com/@StudioBinder",
+      "col_3": "English",
+      "col_4": "Comprehensive filmmaking education covering cinematography, directing, screenwriting, shot composition, film analysis, and production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b0af25c-f698-82b1-9f4a-01c29df93d6b",
+      "col_1": "Crimson Engine",
+      "col_2": "https://www.youtube.com/@Crimsonengine",
+      "col_3": "English",
+      "col_4": "An Australian filmmaker, based in the US. lighting, cameras and filmmaking gear,",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffcaf25c-f698-838c-ad98-01e425e27489",
+      "col_1": "Indy Mogul",
+      "col_2": "https://www.youtube.com/@indymogul",
+      "col_3": "English",
+      "col_4": "Filmmaking tutorials focused on practical production techniques, lighting, camera work, filmmaking equipment, and creative DIY approaches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "265af25c-f698-823b-8379-01a01bdf04bb",
+      "col_1": "Zacuto",
+      "col_2": "https://www.youtube.com/@zacutousa",
+      "col_3": "English",
+      "col_4": "Professional filmmaking channel featuring cinematography discussions, camera equipment, filmmaker interviews, production techniques, and industry content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "209af25c-f698-8213-92c3-810006264f38",
+      "col_1": "AniThing",
+      "col_2": "https://www.youtube.com/@AniThingFilms",
+      "col_3": "Hindi",
+      "col_4": "Aspiring Filmmaker who loves to create visual creativity with a little humor, with a Cinematic touch.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5a9af25c-f698-8357-a453-8139a7e575bd",
+      "col_1": "Gerald Undone",
+      "col_2": "https://www.youtube.com/@geraldundone",
+      "col_3": "English",
+      "col_4": "In-depth camera and filmmaking technology reviews covering cameras, lenses, microphones, recording formats, codecs, and production equipment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5caf25c-f698-83db-a2e8-81575f3c52d6",
+      "col_1": "Zach Ramelan",
+      "col_2": "https://www.youtube.com/@ZachRamelan",
+      "col_3": "English",
+      "col_4": "Cinematography | Making Movies | Short Films | Tutorials | Vlogging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d3af25c-f698-83f2-b999-01a7a7e597d2",
+      "col_1": "Aidin Robbins",
+      "col_2": "https://www.youtube.com/@AidinRobbins",
+      "col_3": "English",
+      "col_4": "Filmmaking | Video Editing | Cinematography Editing | Short Film | Sound Design | Color Grading",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 18
+}

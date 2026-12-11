@@ -1,0 +1,124 @@
+{
+  "slug": "dataprofiling",
+  "notionId": "29caf25c-f698-8360-9754-0198b9b45a4a",
+  "dbId": "1f7af25c-f698-822b-ad79-01610c642a61",
+  "pageId": "2080c5a8-768e-4a55-b7f5-262c9f85d350",
+  "pageTitle": "Data Profiling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "12caf25c-f698-83fe-8eb1-81cfc7364852",
+      "col_1": "Great Expectations",
+      "col_2": "https://greatexpectations.io/",
+      "col_3": "Defines verifiable expectations about data and checks whether datasets meet them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "837af25c-f698-8323-b32f-014280b316fe",
+      "col_1": "Pandera",
+      "col_2": "https://pandera.readthedocs.io/",
+      "col_3": "Validates DataFrame schemas and data-level rules in Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-8258-90d9-81628f8072d8",
+      "col_1": "Soda",
+      "col_2": "https://www.soda.io/",
+      "col_3": "Checks data quality and helps detect unexpected changes and reliability issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b7af25c-f698-83dd-a70a-013d08c9494d",
+      "col_1": "Amazon Deequ",
+      "col_2": "https://github.com/awslabs/deequ",
+      "col_3": "Spark-based data quality library for computing metrics and validating large datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49faf25c-f698-82a7-9546-01da9cf21fe4",
+      "col_1": "ydata-profiling",
+      "col_2": "https://ydata-profiling.ydata.ai/",
+      "col_3": "Profiles columns and relationships using statistical summaries and visual reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2beaf25c-f698-8325-a6fb-8100345919e6",
+      "col_1": "DataProfiler",
+      "col_2": "https://github.com/capitalone/DataProfiler",
+      "col_3": "Profiles structured data and helps identify schema, data types, and statistical characteristics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c58af25c-f698-823a-ac6a-81d538889adc",
+      "col_1": "whylogs",
+      "col_2": "https://whylogs.ai/",
+      "col_3": "Creates statistical profiles that help characterize datasets and monitor changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f5af25c-f698-8374-b25c-8128ef6ee330",
+      "col_1": "Apache Griffin",
+      "col_2": "https://griffin.apache.org/",
+      "col_3": "Open-source data quality solution for assessing data quality in big-data environments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

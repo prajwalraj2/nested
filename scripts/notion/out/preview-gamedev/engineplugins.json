@@ -1,0 +1,117 @@
+{
+  "slug": "engineplugins",
+  "notionId": "421af25c-f698-80b6-ac7e-f56b3e8edb41",
+  "dbId": "015af25c-f698-8325-940b-0133af14a26d",
+  "pageId": "1db42e4c-e08b-4155-9662-997e8bdc9aee",
+  "pageTitle": "Engine Plugins & Extensions",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d21af25c-f698-8287-bcc8-0161586f1845",
+      "col_1": "Godot Asset Store",
+      "col_2": "https://store.godotengine.org/",
+      "col_3": "Finding Godot add-ons",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c2af25c-f698-830e-84fe-01c8683094c6",
+      "col_1": "Construct Addon Exchange",
+      "col_2": "https://www.construct.net/en/make-games/addons",
+      "col_3": "Adding community features to Construct",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "502af25c-f698-8273-8b9d-018382b6750a",
+      "col_1": "Roblox Creator Store",
+      "col_2": "https://create.roblox.com/store",
+      "col_3": "Extending Roblox Studio",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f63af25c-f698-8288-bac7-01ea7f7f4fa9",
+      "col_1": "GDevelop Extensions",
+      "col_2": "https://gdevelop.io/page/extensions-and-sharing",
+      "col_3": "Adding reusable functionality to GDevelop",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91caf25c-f698-836e-ae9f-8137020e1bb8",
+      "col_1": "Fab",
+      "col_2": "https://www.fab.com/",
+      "col_3": "Finding Unreal Engine plugins",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5aaf25c-f698-836e-964f-01d5b769c704",
+      "col_1": "Unity Package Manager",
+      "col_2": "https://docs.unity3d.com/Manual/Packages.html",
+      "col_3": "Managing Unity packages and extensions",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-8249-bde9-81cd6c74fc26",
+      "col_1": "OpenUPM",
+      "col_2": "https://openupm.com/",
+      "col_3": "Discovering third-party Unity packages",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

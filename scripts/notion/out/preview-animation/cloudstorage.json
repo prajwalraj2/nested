@@ -1,0 +1,117 @@
+{
+  "slug": "cloudstorage",
+  "notionId": "07eaf25c-f698-82bc-8fa4-81007979b9ad",
+  "dbId": "9e9af25c-f698-8342-bc9b-0133a26d9e04",
+  "pageId": "cfa9dd3a-ce78-4eb0-b7eb-ab219bad07ed",
+  "pageTitle": "Cloud Storage Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "435af25c-f698-82b7-8d6e-0157194fb24d",
+      "col_1": "Backblaze B2",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Cloud object storage suited for cost-effective backup and long-term storage of large video libraries, footage, project archives, and production assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a2af25c-f698-83c5-ad61-814c82b2b3f4",
+      "col_1": "iCloud Drive",
+      "col_2": "https://www.icloud.com/iclouddrive/",
+      "col_3": "Apple's cloud storage solution for storing and syncing video files, project assets, and media across Mac, iPhone, and iPad.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d63af25c-f698-8291-a114-81672bda21fc",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Cloud storage for organizing and sharing video footage, project files, exports, assets, and client deliverables with collaborators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd7af25c-f698-835b-b48c-01e7d5f75b43",
+      "col_1": "OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Microsoft cloud storage for backing up, syncing, and sharing video files, editing projects, footage, and creative assets across devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03daf25c-f698-83f7-8c38-81bf862cfe71",
+      "col_1": "Wasabi",
+      "col_2": "https://wasabi.com/cloud-storage/",
+      "col_3": "Cloud object storage designed for storing large media libraries, video archives, footage, and production backups with predictable storage pricing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae1af25c-f698-8395-9c7c-0189df6e10a2",
+      "col_1": "LucidLink",
+      "col_2": "https://www.lucidlink.com/",
+      "col_3": "Cloud-based file system designed specifically for media workflows, allowing distributed video teams to access large project files without traditional downloading and syncing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7faf25c-f698-8295-b47e-01d698447524",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Cloud storage platform widely used for storing, syncing, sharing, and collaborating on large video projects, footage, and production assets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "contractframeworks",
+  "notionId": "2caaf25c-f698-8369-be49-8132079fd32b",
+  "dbId": "ab5af25c-f698-82be-887d-01db19b3aff9",
+  "pageId": "86156815-4f33-47b3-9491-bf6a3536b2cf",
+  "pageTitle": "Smart Contract Development Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f15af25c-f698-830c-adfe-81e7dcb17c83",
+      "col_1": "Hardhat",
+      "col_2": "https://hardhat.org/",
+      "col_3": "Flexible Ethereum development environment for compiling, testing, debugging, and deploying smart contracts using JavaScript or TypeScript tooling and plugins. Use Hardhat 3 for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "997af25c-f698-8359-a467-81e46c69f946",
+      "col_1": "Anchor",
+      "col_2": "https://www.anchor-lang.com/",
+      "col_3": "Framework for building Solana programs, primarily using Rust. Provides project scaffolding, program interfaces, testing utilities, and a structured development workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b40af25c-f698-8364-abd7-81269ba6c7ab",
+      "col_1": "Ape Framework",
+      "col_2": "https://docs.apeworx.io/ape/stable/",
+      "col_3": "Python-based smart-contract development framework for compiling, testing, scripting, deploying, and interacting with contracts across supported networks. A good option for developers who prefer Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bfaf25c-f698-82cb-9bac-813e93aa3005",
+      "col_1": "Foundry",
+      "col_2": "https://getfoundry.sh/",
+      "col_3": "Fast, command-line toolkit for Ethereum and EVM development, including compiling, testing, deploying, and interacting with smart contracts. Particularly useful for developers learning Solidity testing and professional development workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "mllibraries",
+  "notionId": "d1daf25c-f698-83b0-ac8b-01567b8218b5",
+  "dbId": "0dcaf25c-f698-83c9-a630-012fe29108f6",
+  "pageId": "53cd2ce6-5303-4dc7-bc3d-bdaafec345a1",
+  "pageTitle": "Classical ML Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "479af25c-f698-8367-ae21-016730dda4c1",
+      "col_1": "LightGBM",
+      "col_2": "https://lightgbm.readthedocs.io/",
+      "col_3": "Efficient gradient boosting for large datasets and high-dimensional features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39aaf25c-f698-837b-80d7-81bdc95c35eb",
+      "col_1": "XGBoost",
+      "col_2": "https://xgboost.ai/",
+      "col_3": "Optimized gradient-boosted trees for structured and tabular data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c9af25c-f698-83c2-bbb1-81ad3158fbfb",
+      "col_1": "imodels",
+      "col_2": "https://github.com/csinva/imodels",
+      "col_3": "Interpretable rule-based models and compact decision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b0af25c-f698-82c9-a944-0158a80438d8",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Essential Python library for classification, regression, clustering, preprocessing, pipelines, and model evaluation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32faf25c-f698-827f-9d65-811891b4f803",
+      "col_1": "Statsmodels",
+      "col_2": "https://www.statsmodels.org/",
+      "col_3": "Statistical modeling, regression, inference, and diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b99af25c-f698-83c0-b6b3-8195ab9c8354",
+      "col_1": "CatBoost",
+      "col_2": "https://catboost.ai/",
+      "col_3": "Gradient boosting with strong support for categorical features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7feaf25c-f698-8383-b8e8-81032e5a4095",
+      "col_1": "H2O-3",
+      "col_2": "https://h2o.ai/platform/ai-cloud/make/",
+      "col_3": "Distributed machine learning platform with algorithms for structured data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

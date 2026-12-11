@@ -1,0 +1,117 @@
+{
+  "slug": "openxrframeworks",
+  "notionId": "420af25c-f698-803f-8fc3-f00ce08fde0d",
+  "dbId": "643af25c-f698-83a0-b1ed-81be987bbd4e",
+  "pageId": "019539f3-0263-4ed9-a8eb-7aaa5f541cb6",
+  "pageTitle": "Lightweight & Open-Source XR Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Tool",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d40af25c-f698-835e-95de-0100d0c7dd7f",
+      "col_1": "Monado",
+      "col_2": "https://monado.freedesktop.org/",
+      "col_3": "Open-source OpenXR runtime focused on Linux, supporting XR hardware and experimental development. Useful for exploring XR infrastructure and runtime implementations rather than building application interfaces directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a4af25c-f698-8362-aa1d-8128dc8f056b",
+      "col_1": "WebXR Device API",
+      "col_2": "https://www.w3.org/TR/webxr/",
+      "col_3": "W3C web standard providing browser APIs for accessing compatible VR and AR devices, tracking, and immersive sessions. It is a foundational API, not a complete development framework, and support varies by browser and device. W3C+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4faf25c-f698-8219-aa50-015c32ccf394",
+      "col_1": "Three.js",
+      "col_2": "https://threejs.org/",
+      "col_3": "Lightweight JavaScript 3D library with WebXR support for building custom browser-based VR and AR experiences with control over rendering and interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c72af25c-f698-83dc-9e7e-0191f36db197",
+      "col_1": "Babylon.js",
+      "col_2": "https://www.babylonjs.com/",
+      "col_3": "Open-source 3D engine with WebXR support, controller input, and built-in tools for creating immersive browser-based applications. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-83fe-98fb-815f870d85ea",
+      "col_1": "A-Frame",
+      "col_2": "https://aframe.io/",
+      "col_3": "Open-source web framework for building 3D, VR, and AR experiences using HTML-like markup and JavaScript. Beginner-friendly for creating browser-based immersive scenes. A-Frame+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd3af25c-f698-82cb-b476-819047f782df",
+      "col_1": "StereoKit",
+      "col_2": "https://stereokit.net/",
+      "col_3": "Open-source C# and C++ XR library built around OpenXR, with spatial UI, hand tracking, rendering, and input support for native immersive applications. StereoKit Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07daf25c-f698-839d-8995-019227b62387",
+      "col_1": "Godot XR Tools",
+      "col_2": "https://github.com/GodotVR/godot-xr-tools",
+      "col_3": "Open-source toolkit for Godot with reusable VR interaction, locomotion, and UI components. Useful for developing immersive applications and VR games. Godot Engine (4.7) documentation in English+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

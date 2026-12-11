@@ -1,0 +1,152 @@
+{
+  "slug": "statichosting",
+  "notionId": "421af25c-f698-8078-8575-da92ee621772",
+  "dbId": "3c7af25c-f698-82db-9b6b-01078ba4977a",
+  "pageId": "7608fe82-83bd-40d3-ae15-f60458fd3f89",
+  "pageTitle": "Static Website Hosting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d1eaf25c-f698-82d9-912e-81ce23a94ab1",
+      "col_1": "Surfer",
+      "col_2": "https://surfer.sh/",
+      "col_3": "Lightweight static-site publishing tool designed for straightforward deployments of built frontend assets. Check current maintenance and compatibility before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da3af25c-f698-8298-8779-81353bceab9f",
+      "col_1": "Firebase App Hosting",
+      "col_2": "https://firebase.google.com/docs/app-hosting",
+      "col_3": "Deploys dynamic web applications, particularly framework-based apps; included here for teams comparing Firebase's static and application hosting options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "873af25c-f698-826d-bd95-01987a91c7d5",
+      "col_1": "Render Static Sites",
+      "col_2": "https://render.com/docs/static-sites",
+      "col_3": "Deploys static sites from Git repositories with automatic builds, custom domains, and managed HTTPS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d6af25c-f698-83b6-8575-017f8f1c43e3",
+      "col_1": "Surge",
+      "col_2": "https://surge.sh/",
+      "col_3": "Offers simple command-line publishing for static websites, making it useful for quick demos and small projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "042af25c-f698-8304-b855-816d89947d46",
+      "col_1": "Azure Static Web Apps",
+      "col_2": "https://azure.microsoft.com/products/app-service/static",
+      "col_3": "Hosts static frontend applications with repository-based deployment and optional integration with serverless APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0daf25c-f698-830c-8af7-8171bd58bb3f",
+      "col_1": "Amazon S3 Static Website Hosting",
+      "col_2": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/WebsiteHosting.html",
+      "col_3": "Hosts static website files from an S3 bucket; HTTPS and CDN delivery generally require CloudFront or another suitable layer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "630af25c-f698-8327-a7c1-017f8b1d0470",
+      "col_1": "Firebase Hosting",
+      "col_2": "https://firebase.google.com/docs/hosting",
+      "col_3": "Provides fast static asset hosting with SSL, custom domains, CDN delivery, and optional integration with Firebase services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df9af25c-f698-82da-85f7-8192933fd1ac",
+      "col_1": "GitLab Pages",
+      "col_2": "https://docs.gitlab.com/user/project/pages/",
+      "col_3": "Publishes static websites from GitLab repositories using CI/CD pipelines and supports custom domains and HTTPS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04faf25c-f698-82ea-bab2-01e2ab74df86",
+      "col_1": "Vercel",
+      "col_2": "https://vercel.com/",
+      "col_3": "Frontend deployment platform with Git integration, preview deployments, CDN delivery, and support for static sites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1deaf25c-f698-83fa-9ff1-819d29dd49fa",
+      "col_1": "Netlify",
+      "col_2": "https://www.netlify.com/",
+      "col_3": "Static hosting platform with Git-based deployments, deploy previews, custom domains, and integrated web development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05eaf25c-f698-820d-8b31-019e170c3722",
+      "col_1": "Cloudflare Pages",
+      "col_2": "https://pages.cloudflare.com/",
+      "col_3": "Deploys static sites from Git repositories or direct uploads, with CDN delivery, custom domains, and preview deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "811af25c-f698-82ef-bf21-81c25c4552e0",
+      "col_1": "GitHub Pages",
+      "col_2": "https://pages.github.com/",
+      "col_3": "Hosts static websites directly from GitHub repositories, making it useful for project pages, portfolios, and documentation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

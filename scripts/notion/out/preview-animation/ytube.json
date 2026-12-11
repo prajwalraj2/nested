@@ -1,0 +1,372 @@
+{
+  "slug": "ytube",
+  "notionId": "4e6af25c-f698-832d-aab3-81585c5f8a09",
+  "dbId": "eb4af25c-f698-8361-b0e0-812e12a538cf",
+  "pageId": "e4b0164e-a13c-4a31-b794-26513612411a",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "a9baf25c-f698-826c-9fc5-8160fa50729e",
+      "col_1": "Sir Wade Neistadt",
+      "col_2": "https://www.youtube.com/@SirWade",
+      "col_3": "English",
+      "col_4": "Videos about animation for aspiring and professional artists | Maya | Blender |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab0af25c-f698-8273-b7bf-01f212636d5e",
+      "col_1": "School of Motion",
+      "col_2": "https://www.youtube.com/@schoolofmotion",
+      "col_3": "English",
+      "col_4": "Videos on Motion Design | After Effects, Cinema 4D, Photoshop, Illustrator | 2D / 3D Animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79eaf25c-f698-83e5-872c-8122b8c745e4",
+      "col_1": "Polyfjord",
+      "col_2": "https://www.youtube.com/@Polyfjord",
+      "col_3": "English",
+      "col_4": "Blender-focused channel exploring procedural modeling, geometry nodes, animation, simulations, visual effects, and creative 3D techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d39af25c-f698-8216-88d8-81b483cba5ae",
+      "col_1": "Jackie Droujko",
+      "col_2": "https://www.youtube.com/@JackieDroujko",
+      "col_3": "English",
+      "col_4": "Animation Flim Making | Character Design | filmmaker and professional character design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "777af25c-f698-83a3-af5f-816a8414b334",
+      "col_1": "Plainly Simple",
+      "col_2": "https://www.youtube.com/@plainlysimple",
+      "col_3": "English",
+      "col_4": "Frame-by-Frame Animation | Animation Master Class | Motion Design | Short Flims",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b81af25c-f698-8300-82f3-81189ea61eb8",
+      "col_1": "Inspiration Tuts",
+      "col_2": "https://www.youtube.com/@InspirationTuts",
+      "col_3": "English",
+      "col_4": "3D modeling, texturing, rigging, animation, lighting, and rendering",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "040af25c-f698-83f4-a65f-01ccf1507cf6",
+      "col_1": "Pierrick Picaut",
+      "col_2": "https://www.youtube.com/@PierrickPicaut_P2DESIGN",
+      "col_3": "English",
+      "col_4": "Educational channel covering animation, motion design, 3D, visual effects, and creative software workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa6af25c-f698-8242-a53f-811b04a8559e",
+      "col_1": "Ian Hubert",
+      "col_2": "https://www.youtube.com/@IanHubert2",
+      "col_3": "English",
+      "col_4": "Professional 3D artist sharing Blender techniques, environments, animation, visual effects, procedural workflows, and creative production methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed6af25c-f698-8309-a7ac-812407d05a80",
+      "col_1": "Winged Canvas",
+      "col_2": "https://www.youtube.com/@Wingedcanvas",
+      "col_3": "English",
+      "col_4": "Free online art classes for art nerds from home or anywhere in the world!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95baf25c-f698-827a-ae54-01fc71dc6b9f",
+      "col_1": "New Frame Plus",
+      "col_2": "https://www.youtube.com/@NewFramePlus",
+      "col_3": "English",
+      "col_4": "Focuses on video-game animation, character movement, animation principles, game animation analysis, and technical aspects of interactive animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-8210-b46b-01a68bb8859f",
+      "col_1": "Howard Wimshurst",
+      "col_2": "https://www.youtube.com/@HowardWimshurst",
+      "col_3": "English",
+      "col_4": "Educational channel focused on 2D animation, drawing, character movement, animation principles, and traditional animation techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00baf25c-f698-82f7-ae03-810c806ae236",
+      "col_1": "William Faucher",
+      "col_2": "https://www.youtube.com/@WilliamFaucher",
+      "col_3": "English",
+      "col_4": "Advance Videos on  Unreal Engine Tutorial | Videos on VFX/CGI |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebdaf25c-f698-83bb-98ba-81526e963cf5",
+      "col_1": "Nafay 3D",
+      "col_2": "https://www.youtube.com/@nafay3d",
+      "col_3": "English",
+      "col_4": "Blender 3D Course | Unreal Engine Course | Character Animation | How to make career as a Animator",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0f9af25c-f698-83e4-99ae-817e4dc9aa01",
+      "col_1": "Grant Abbitt",
+      "col_2": "https://www.youtube.com/@grabbitt",
+      "col_3": "English",
+      "col_4": "Beginner-friendly Blender channel covering 3D modeling, animation, game assets, sculpting, environments, and practical projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-82d0-ade8-811ab1ffdde7",
+      "col_1": "Unreal Sensei",
+      "col_2": "https://www.youtube.com/@UnrealSensei",
+      "col_3": "English",
+      "col_4": "Learn Everything about Unreal | Unreal Engine Tutorials | Challenges | Projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "117af25c-f698-8247-8618-815431b5a5b0",
+      "col_1": "Moderndayjames",
+      "col_2": "https://www.youtube.com/@ModernDayJames",
+      "col_3": "English",
+      "col_4": "Advance Video on Character Animation | Facial Animation Video | Body Animation Sketch",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03faf25c-f698-83a7-9491-8111a2623016",
+      "col_1": "Ethan Becker",
+      "col_2": "https://www.youtube.com/@EthanBecker70",
+      "col_3": "English",
+      "col_4": "Background design/painting, Character design, Storyboards |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7eaf25c-f698-8249-a4a2-81f2288ff07a",
+      "col_1": "Toniko Pantoja",
+      "col_2": "https://www.youtube.com/@TonikoPantoja",
+      "col_3": "English",
+      "col_4": "Storyboard Animation | 2D Animation | Character Designing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24faf25c-f698-8294-ab08-019b06ec8016",
+      "col_1": "Ducky 3D",
+      "col_2": "https://www.youtube.com/@TheDucky3D",
+      "col_3": "English",
+      "col_4": "Blender-focused channel covering 3D animation, procedural modeling, motion graphics, materials, effects, and creative experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa8af25c-f698-836b-9ac1-01a96da759b3",
+      "col_1": "Manu Mercurial",
+      "col_2": "https://www.youtube.com/@ManuMercurial",
+      "col_3": "English",
+      "col_4": "2D Animator and Storyteller | Character Animation | Character Ilustration",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb0af25c-f698-83dd-b9d8-817b6731c0d5",
+      "col_1": "Default Cube",
+      "col_2": "https://www.youtube.com/@DefaultCube",
+      "col_3": "English",
+      "col_4": "Blender tutorials focused on procedural workflows, geometry nodes, simulations, animation, modeling, and technical 3D techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dfaf25c-f698-834e-8854-0138d5361190",
+      "col_1": "Tinynocky",
+      "col_2": "https://www.youtube.com/@tinynocky",
+      "col_3": "English",
+      "col_4": "Videos on styleish and cinematic renders using blender!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-8209-b77a-810dd40eda00",
+      "col_1": "Jean-Denis Haas",
+      "col_2": "https://www.youtube.com/@jeandenishaas",
+      "col_3": "English",
+      "col_4": "On this channel you will find animation tips, acting and animation analysis and tutorials for beginning to advanced animators",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45eaf25c-f698-8233-be02-81d53a251d84",
+      "col_1": "Curtis Holt",
+      "col_2": "https://www.youtube.com/@CurtisHolt",
+      "col_3": "English",
+      "col_4": "Blender education channel covering 3D modeling, animation, geometry nodes, simulations, procedural workflows, and creative projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fcaf25c-f698-83e3-b39c-01e0c43fdcee",
+      "col_1": "The Animation Workshop",
+      "col_2": "https://www.youtube.com/@viborganimation",
+      "col_3": "English",
+      "col_4": "Animation education content covering 2D and 3D animation, filmmaking, character development, drawing, and professional animation practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "918af25c-f698-832d-af81-0195915a307b",
+      "col_1": "CG Fast Track",
+      "col_2": "https://www.youtube.com/@CGFastTrack",
+      "col_3": "English",
+      "col_4": "An ultra beginner-friendly way to learn Blender from beginner to advanced",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4caf25c-f698-83be-bab0-01befae4b03f",
+      "col_1": "C G Geek",
+      "col_2": "https://www.youtube.com/@CGGeek",
+      "col_3": "English",
+      "col_4": "Animation, Blender Tutorials, Tech Reviews, Visual Effects, and all the stuffs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ceaf25c-f698-8272-9c38-016edbf10595",
+      "col_1": "Brookes Eggleston - Character Design Forge",
+      "col_2": "https://www.youtube.com/@CharacterDesignForge",
+      "col_3": "English",
+      "col_4": "Character Design Forge is your source for becoming a better character designer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d6af25c-f698-831e-9e0c-01c67b0537dc",
+      "col_1": "Blender Studio",
+      "col_2": "https://www.youtube.com/@BlenderStudio",
+      "col_3": "English",
+      "col_4": "This is the official Blender Studio channel. | Blender Official Updates | Blender Tutorials | Short Animation Movies",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-8205-9ff5-810e3de5808d",
+      "col_1": "Blender Guru",
+      "col_2": "https://www.youtube.com/@blenderguru",
+      "col_3": "English",
+      "col_4": "In depth tutorial on Blender 3D | Projects | Challenges |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcaaf25c-f698-8211-8518-8188f1c26e93",
+      "col_1": "BaM Animation",
+      "col_2": "https://www.youtube.com/@BaMAnimation",
+      "col_3": "English",
+      "col_4": "Animation education channel covering animation principles, drawing, character acting, timing, posing, and traditional animation techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf3af25c-f698-82fc-9542-8197f784e740",
+      "col_1": "ANIMOTION by Sharin Y",
+      "col_2": "https://www.youtube.com/@Animotion1",
+      "col_3": "English",
+      "col_4": "Motion Graphics and Animation how-to tutorials for you who want to do awesome stuff on After Effects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaaaf25c-f698-825f-8857-8127446bea7c",
+      "col_1": "Animation Mentor",
+      "col_2": "https://www.youtube.com/@AnimationMentor",
+      "col_3": "English",
+      "col_4": "Animation education channel featuring lessons, tips, interviews, demonstrations, and insights from professional animators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21caf25c-f698-838b-bbe5-01a749946ff6",
+      "col_1": "Alex Grigg // Animation for Anyone",
+      "col_2": "https://www.youtube.com/@AlexGriggAnimation",
+      "col_3": "English",
+      "col_4": "Animation for Anyone is an educational series focusing on the ideas behind animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04baf25c-f698-83ee-ab19-8123a43f3d68",
+      "col_1": "Alan Becker",
+      "col_2": "https://www.youtube.com/@AlanBeckerTutorials",
+      "col_3": "English",
+      "col_4": "Animation-focused channel covering 2D animation techniques, timing, movement, character animation, and creative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9efaf25c-f698-831e-93a3-012b47c6b207",
+      "col_1": "Aaron Blaise",
+      "col_2": "https://www.youtube.com/@AaronBlaiseArt",
+      "col_3": "English",
+      "col_4": "Professional animator and Disney veteran sharing tutorials and lessons on drawing, character animation, animation fundamentals, and visual storytelling.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 22
+}

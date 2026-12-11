@@ -1,0 +1,152 @@
+{
+  "slug": "outlierdetection",
+  "notionId": "50baf25c-f698-83ad-9f35-012aa53971e9",
+  "dbId": "cdcaf25c-f698-834e-a5d1-8172ae783f91",
+  "pageId": "e5ca6a06-1812-47b8-a794-31c160eb68b4",
+  "pageTitle": "Outlier Detection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ef1af25c-f698-83fb-897d-81c425f210bc",
+      "col_1": "ELKI",
+      "col_2": "https://elki-project.github.io/",
+      "col_3": "Explore research-oriented data-mining algorithms, including density-based and distance-based outlier detection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb9af25c-f698-8391-8815-8147b6c5cd40",
+      "col_1": "R — mvoutlier",
+      "col_2": "https://cran.r-project.org/package=mvoutlier",
+      "col_3": "Identify outliers in multivariate datasets using robust statistical methods and diagnostic visualizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "517af25c-f698-83c2-b2ff-014fc44b9a40",
+      "col_1": "R — anomalize",
+      "col_2": "https://business-science.github.io/anomalize/",
+      "col_3": "Detect and visualize anomalies in time-series data using decomposition and statistical methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e17af25c-f698-82ae-881e-01e8848af376",
+      "col_1": "R — outliers",
+      "col_2": "https://cran.r-project.org/package=outliers",
+      "col_3": "Perform common statistical outlier tests, including Grubbs' test and tests for multiple outliers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "defaf25c-f698-8309-af83-012ce0ebfc9d",
+      "col_1": "OutlierDetection.jl",
+      "col_2": "https://github.com/OutlierDetectionJL/OutlierDetection.jl",
+      "col_3": "Apply multiple outlier-detection algorithms within the Julia ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "923af25c-f698-8246-ab06-01eaacbb2e24",
+      "col_1": "Darts",
+      "col_2": "https://unit8co.github.io/darts/",
+      "col_3": "Work with time-series forecasting and anomaly-detection models through a unified Python interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8aaf25c-f698-82ed-82f5-012f7614892f",
+      "col_1": "Alibi Detect",
+      "col_2": "https://docs.seldon.ai/alibi-detect/",
+      "col_3": "Detect outliers, drift, and adversarial examples using statistical, distance-based, and machine-learning approaches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "210af25c-f698-82ab-bb92-012909314b89",
+      "col_1": "ADTK",
+      "col_2": "https://adtk.readthedocs.io/",
+      "col_3": "Detect anomalies in time-series data using statistical rules, outlier detectors, and anomaly-detection pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "101af25c-f698-826c-aac2-81ddb0cadd37",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "col_3": "Apply Isolation Forest, Local Outlier Factor, One-Class SVM, and other methods to detect unusual observations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a54af25c-f698-82d1-a724-818e5c1cd4b6",
+      "col_1": "River",
+      "col_2": "https://riverml.xyz/",
+      "col_3": "Build online machine-learning pipelines with anomaly-detection methods for continuously arriving data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e45af25c-f698-8372-a6b5-01a0b11a1f82",
+      "col_1": "PyOD",
+      "col_2": "https://pyod.readthedocs.io/",
+      "col_3": "Comprehensive Python library offering many outlier-detection algorithms, including isolation-based, density-based, and neural methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "352af25c-f698-83e6-8cbc-01e73081b169",
+      "col_1": "PySAD",
+      "col_2": "https://github.com/selimfirat/pysad",
+      "col_3": "Apply streaming anomaly-detection algorithms to sequential data and online monitoring workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

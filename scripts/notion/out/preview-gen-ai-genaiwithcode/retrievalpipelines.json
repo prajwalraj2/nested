@@ -1,0 +1,126 @@
+{
+  "slug": "retrievalpipelines",
+  "notionId": "8edaf25c-f698-8264-83e6-01fa0d27f60d",
+  "dbId": "c26af25c-f698-828a-813d-8175ba8732da",
+  "pageId": "94cea163-94e7-4d5c-ad1d-85bad627c648",
+  "pageTitle": "Hybrid retrieval and reranking pipelines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b18af25c-f698-83f7-8217-81768a1d8e2b",
+      "col_1": "Qdrant Query API",
+      "col_2": "https://qdrant.tech/documentation/concepts/hybrid-queries/",
+      "col_3": "Supports hybrid and multi-stage queries, including dense and sparse retrieval and result fusion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47baf25c-f698-8301-b4ff-0196983fffe0",
+      "col_1": "Pinecone Hybrid Search",
+      "col_2": "https://docs.pinecone.io/guides/search/hybrid-search",
+      "col_3": "Supports combining dense semantic retrieval with sparse lexical signals, useful for finding both conceptually related content and exact terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe7af25c-f698-83a5-8835-81f0712a8173",
+      "col_1": "OpenSearch Hybrid Search",
+      "col_2": "https://docs.opensearch.org/latest/vector-search/ai-search/hybrid-search/",
+      "col_3": "Supports combining keyword and neural search results through hybrid queries and search pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05aaf25c-f698-83e1-8230-811f060bcf4f",
+      "col_1": "LangChain Ensemble Retriever",
+      "col_2": "https://python.langchain.com/docs/how_to/ensemble_retriever/",
+      "col_3": "Combines multiple retrievers, such as BM25 and vector search, using rank-based fusion. Useful when building custom RAG pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "930af25c-f698-8217-9762-018a90f911ea",
+      "col_1": "Elasticsearch Hybrid Search",
+      "col_2": "https://www.elastic.co/docs/solutions/search/hybrid-search",
+      "col_3": "Combines lexical and semantic retrieval in Elasticsearch, with ranking techniques for merging search results. Useful for production search applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2daf25c-f698-8393-b104-01426916bbec",
+      "col_1": "Weaviate Hybrid Search",
+      "col_2": "https://docs.weaviate.io/weaviate/concepts/search/hybrid-search",
+      "col_3": "Combines vector similarity search with BM25 keyword search and configurable fusion strategies. A strong option for learning hybrid retrieval. Weaviate Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-83eb-a5bf-814209e7a321",
+      "col_1": "Azure AI Search",
+      "col_2": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview",
+      "col_3": "Combines full-text and vector queries, with semantic ranking options for enterprise RAG applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4daf25c-f698-83da-a4bb-818408dd9327",
+      "col_1": "Vespa",
+      "col_2": "https://docs.vespa.ai/en/ranking.html",
+      "col_3": "Provides configurable ranking pipelines that combine lexical, vector, and other signals. Useful for advanced, large-scale search systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90eaf25c-f698-8269-877a-819acac13914",
+      "col_1": "LlamaIndex Fusion Retriever",
+      "col_2": "https://docs.llamaindex.ai/en/stable/examples/retrievers/reciprocal_rerank_fusion/",
+      "col_3": "Combines results from multiple retrievers and can use reciprocal-rank fusion to produce a unified ranking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

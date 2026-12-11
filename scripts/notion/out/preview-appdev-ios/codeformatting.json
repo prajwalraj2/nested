@@ -1,0 +1,124 @@
+{
+  "slug": "codeformatting",
+  "notionId": "829af25c-f698-83f4-8d3c-01837e901eb2",
+  "dbId": "d2caf25c-f698-8345-ba24-01b56b8594fc",
+  "pageId": "244277ee-0456-4226-b2f9-4188e7e45d35",
+  "pageTitle": "Code Formatting & Style Enforcement",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "efdaf25c-f698-8253-9e4d-81c61a9d315e",
+      "col_1": "Lefthook",
+      "col_2": "https://github.com/evilmartians/lefthook",
+      "col_3": "Git hooks manager for automating formatting, linting, and other repository checks before commits or pushes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-83fd-b475-81a292d1639f",
+      "col_1": "SwiftLint",
+      "col_2": "https://github.com/realm/SwiftLint",
+      "col_3": "Enforces configurable Swift style and linting rules, helping teams maintain consistent code conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "769af25c-f698-82d7-af9d-01aebf733699",
+      "col_1": "Xcode Build Phases",
+      "col_2": "https://developer.apple.com/documentation/xcode/customizing-the-build-phases-of-a-target",
+      "col_3": "Integrates scripts and custom checks into Xcode's build workflow to enforce project-specific formatting and quality rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7faf25c-f698-83d8-bab8-012f4567e7e3",
+      "col_1": "pre-commit",
+      "col_2": "https://pre-commit.com/",
+      "col_3": "Framework for running configured checks and formatting tools automatically before Git commits are created.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "737af25c-f698-836f-911e-8172b2d728b0",
+      "col_1": "Danger",
+      "col_2": "https://danger.systems/",
+      "col_3": "Automates pull-request feedback by checking changes against team conventions and reporting issues before review is complete.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2baf25c-f698-8350-9263-018b6e4ba928",
+      "col_1": "SwiftFormat for Xcode",
+      "col_2": "https://github.com/nicklockwood/SwiftFormat",
+      "col_3": "Integrate SwiftFormat into Xcode build phases or development workflows to format source files consistently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da6af25c-f698-827a-a4e5-819a186baa59",
+      "col_1": "SwiftFormat",
+      "col_2": "https://github.com/nicklockwood/SwiftFormat",
+      "col_3": "Swift source formatter that automatically applies consistent formatting rules and supports configurable project-wide style conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e13af25c-f698-8347-bda1-01abedd1b9f5",
+      "col_1": "EditorConfig",
+      "col_2": "https://editorconfig.org/",
+      "col_3": "Defines shared editor settings such as indentation and line endings across supported editors and IDEs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

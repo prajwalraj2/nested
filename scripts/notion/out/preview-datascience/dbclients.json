@@ -1,0 +1,152 @@
+{
+  "slug": "dbclients",
+  "notionId": "aacaf25c-f698-8377-bed9-01e746a3f573",
+  "dbId": "3faaf25c-f698-83e1-9796-815b4c19b9f1",
+  "pageId": "c86b7698-8d9d-41ee-8c3e-843a335c3a1c",
+  "pageTitle": "Database Clients & GUIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "28caf25c-f698-83fa-9014-017d44136244",
+      "col_1": "CloudBeaver",
+      "col_2": "https://cloudbeaver.io/",
+      "col_3": "Web-based database management interface that supports multiple database engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d5af25c-f698-83bf-987d-016e384d5a1a",
+      "col_1": "Redis Insight",
+      "col_2": "https://redis.io/insight/",
+      "col_3": "GUI for exploring Redis-compatible databases, inspecting keys, running commands, and monitoring performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-832c-9c19-81c8ef09b900",
+      "col_1": "MongoDB Compass",
+      "col_2": "https://www.mongodb.com/products/tools/compass",
+      "col_3": "Graphical interface for exploring MongoDB documents, running queries, and inspecting aggregation pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd3af25c-f698-822c-9eed-01bc4f94f011",
+      "col_1": "Azure Data Studio",
+      "col_2": "https://learn.microsoft.com/en-us/azure-data-studio/",
+      "col_3": "Former cross-platform database editor from Microsoft; it was retired in February 2026, so avoid adopting it for new workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "753af25c-f698-831b-965c-812d3c48d78d",
+      "col_1": "TablePlus",
+      "col_2": "https://tableplus.com/",
+      "col_3": "Native database client for querying, browsing, and editing data across supported database engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "039af25c-f698-8370-b43a-811ab71ec791",
+      "col_1": "Beekeeper Studio",
+      "col_2": "https://www.beekeeperstudio.io/",
+      "col_3": "Desktop database client with a visual query editor, table browsing, and support for multiple database systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-82fc-8126-013918b425c2",
+      "col_1": "MySQL Workbench",
+      "col_2": "https://www.mysql.com/products/workbench/",
+      "col_3": "MySQL GUI for SQL development, database administration, schema design, and data modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a2af25c-f698-83d8-a5c4-81b33ac164f7",
+      "col_1": "pgAdmin",
+      "col_2": "https://www.pgadmin.org/",
+      "col_3": "Open-source administration and query interface designed specifically for PostgreSQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a52af25c-f698-8376-9564-81e4efeaca00",
+      "col_1": "DataGrip",
+      "col_2": "https://www.jetbrains.com/datagrip/",
+      "col_3": "Database IDE with intelligent SQL completion, schema navigation, query execution, and database introspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17eaf25c-f698-8353-b999-018dbc9d1b83",
+      "col_1": "HeidiSQL",
+      "col_2": "https://www.heidisql.com/",
+      "col_3": "Windows database client for browsing data, executing SQL, and managing supported database servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6faf25c-f698-83ca-834b-0126e4301cf8",
+      "col_1": "Adminer",
+      "col_2": "https://www.adminer.org/",
+      "col_3": "Lightweight, single-file web interface for managing supported relational databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "073af25c-f698-8275-9f32-81d85a0c3233",
+      "col_1": "DBeaver",
+      "col_2": "https://dbeaver.io/",
+      "col_3": "Cross-platform database client supporting numerous relational and NoSQL databases, with SQL editing and data browsing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

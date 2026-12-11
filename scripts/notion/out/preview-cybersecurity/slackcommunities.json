@@ -1,0 +1,110 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "c96af25c-f698-826a-98f9-01e8749d0614",
+  "dbId": "e4caf25c-f698-8307-a4df-010e22cb66b3",
+  "pageId": "b882704f-edff-4858-b40e-192c88bd1ae9",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "427af25c-f698-8090-8694-d187c54dc38f",
+      "col_1": "Kubernetes Slack",
+      "col_2": "https://inviter.co/kubernetes",
+      "col_3": "Official Kubernetes community Slack for users and contributors, with channels for help, development, and project discussion. It touches on cluster and container security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "282af25c-f698-8211-8c4b-81430c62bccb",
+      "col_1": "Cyber Security Tribe Community",
+      "col_2": "https://www.cybersecuritytribe.com/cyber-security-community-sign-up",
+      "col_3": "Join the community to discuss key issues regarding cybersecurity and learn how others are actively protecting their organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-82e0-892e-0129f6f9e700",
+      "col_1": "ISMG Connect",
+      "col_2": "https://ismg.events/ismg-connect/",
+      "col_3": "Community from Information Security Media Group (ISMG) that connects security and risk leaders through discussion, events, and shared insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b3af25c-f698-8282-94ba-810a1accc202",
+      "col_1": "OWASP on Slack",
+      "col_2": "https://owasp.org/slack/invite",
+      "col_3": "Connect with OWASP chapters, project leaders, and security professionals around the world. Our Slack workspace is the hub for community discussion, announcements, and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb7af25c-f698-82a5-9f64-01970b06f692",
+      "col_1": "CNCF Slack",
+      "col_2": "https://cncf-slack.netlify.app/",
+      "col_3": "Cloud-native security community discussing Kubernetes, containers, supply-chain security, and cloud-native security architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-831c-b141-01d04e34f3f5",
+      "col_1": "DFIR Community",
+      "col_2": "https://dfircommunity.slack.com/",
+      "col_3": "Digital forensics and incident-response community for practitioners, researchers, and investigators.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

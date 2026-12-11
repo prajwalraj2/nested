@@ -1,0 +1,96 @@
+{
+  "slug": "workstations",
+  "notionId": "a7daf25c-f698-839d-8ed6-01b8fb1305d4",
+  "dbId": "317af25c-f698-8262-9412-81bfab7f7c27",
+  "pageId": "a1673781-9517-47ee-9765-803914df02c5",
+  "pageTitle": "Computers & Editing Workstations",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a4daf25c-f698-835f-981e-011377d064bb",
+      "col_1": "HP Workstations",
+      "col_2": "https://www.hp.com/in-en/workstations/overview.html",
+      "col_3": "Workstation options for demanding professional video and graphics workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "108af25c-f698-8333-b1be-81c790ebfa05",
+      "col_1": "Lenovo Creator PCs",
+      "col_2": "https://www.lenovo.com/in/en/creator/pcs-for-digital-content-creators",
+      "col_3": "Laptops and desktops for video editing and other creative workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f08af25c-f698-82fe-b813-018af274fbb4",
+      "col_1": "Apple MacBook Pro",
+      "col_2": "https://www.apple.com/in/macbook-pro",
+      "col_3": "Mac laptops for professional editing, motion graphics, and demanding creative projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abcaf25c-f698-82d7-ba5a-818717a562f6",
+      "col_1": "ASUS ProArt PCs & Laptops",
+      "col_2": "https://www.asus.com/in/proart",
+      "col_3": "Creator-focused computers and laptops designed for visual production.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

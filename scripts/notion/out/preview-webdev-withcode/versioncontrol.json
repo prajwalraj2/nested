@@ -1,0 +1,131 @@
+{
+  "slug": "versioncontrol",
+  "notionId": "a2aaf25c-f698-829e-a01d-81f005270d2f",
+  "dbId": "e6faf25c-f698-828f-9f32-81eaf65b0c04",
+  "pageId": "40403b8c-c7c0-4509-b061-43c25dba4594",
+  "pageTitle": "Version Control Systems",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c27af25c-f698-82b1-81a0-019f632308d1",
+      "col_1": "Darcs",
+      "col_2": "https://darcs.net/",
+      "col_3": "Distributed version control system built around patches, allowing developers to record and exchange changes with a patch-oriented workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31daf25c-f698-8344-aa0b-81028834e47b",
+      "col_1": "Plastic SCM / Unity Version Control",
+      "col_2": "https://unity.com/solutions/version-control",
+      "col_3": "Version control solution with workflows for source code and large binary assets, particularly relevant to game development and distributed creative teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fcaf25c-f698-8225-a30c-815ced4e5c6d",
+      "col_1": "Bazaar (bzr)",
+      "col_2": "https://bazaar.canonical.com/",
+      "col_3": "Historical distributed version control system formerly associated with Canonical. Primarily relevant when maintaining older projects; verify maintenance status before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fddaf25c-f698-824b-b9a8-01b3d4451803",
+      "col_1": "Apache Subversion (SVN)",
+      "col_2": "https://subversion.apache.org/",
+      "col_3": "Centralized version control system that maintains a shared repository and is still used in established enterprise and legacy development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d4af25c-f698-8253-8f79-817d1b9f8cd9",
+      "col_1": "Perforce Helix Core",
+      "col_2": "https://www.perforce.com/products/helix-core",
+      "col_3": "Version control platform designed for large codebases, binary assets, and teams working on games, media, and enterprise software.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-83f5-8b95-813bf7d59210",
+      "col_1": "Pijul",
+      "col_2": "https://pijul.org/",
+      "col_3": "Distributed version control system based on a theory of patches, designed to manage changes and dependencies between modifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab8af25c-f698-834c-89b7-01965f5df06a",
+      "col_1": "Mercurial",
+      "col_2": "https://www.mercurial-scm.org/",
+      "col_3": "Distributed version control system with a consistent command-line interface and revision history management for collaborative software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-82af-a511-01ab8fcda50c",
+      "col_1": "Git",
+      "col_2": "https://git-scm.com/",
+      "col_3": "The most widely used distributed version control system for tracking source changes, creating branches, merging work, and collaborating on software projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2caf25c-f698-823b-9a59-81c66415123a",
+      "col_1": "Fossil",
+      "col_2": "https://fossil-scm.org/",
+      "col_3": "Distributed version control system that integrates source tracking with built-in issue tracking, a wiki, and project documentation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

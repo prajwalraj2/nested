@@ -1,0 +1,147 @@
+{
+  "slug": "cssprocessors",
+  "notionId": "625af25c-f698-8241-ab3d-811378cb571b",
+  "dbId": "468af25c-f698-82de-a6f7-81bdaef7df92",
+  "pageId": "b1415d46-dd6a-4163-8d94-6844f127f521",
+  "pageTitle": "CSS Preprocessors & Postprocessors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "339af25c-f698-8230-8e74-81a5f3167b64",
+      "col_1": "CSSO",
+      "col_2": "https://github.com/css/csso",
+      "col_3": "CSS optimizer and minifier that restructures stylesheets to reduce output size.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "735af25c-f698-820e-8a98-01d488951b39",
+      "col_1": "PurgeCSS",
+      "col_2": "https://purgecss.com/",
+      "col_3": "Removes unused CSS selectors by examining source files, helping reduce production stylesheet size.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffdaf25c-f698-835b-bd67-81524e8fde0e",
+      "col_1": "cssnano",
+      "col_2": "https://cssnano.github.io/cssnano/",
+      "col_3": "PostCSS-based CSS optimization and minification tool that reduces stylesheet size for production builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7eaf25c-f698-836d-bb90-816dbf721b6a",
+      "col_1": "Lightning CSS",
+      "col_2": "https://lightningcss.dev/",
+      "col_3": "Fast CSS parser, transformer, bundler, and minifier that handles modern syntax, browser targeting, vendor prefixes, and CSS Modules.\n\nlightningcss.dev\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c9af25c-f698-83b3-8e59-8166509ecc50",
+      "col_1": "PostCSS Preset Env",
+      "col_2": "https://github.com/csstools/postcss-plugins/tree/main/plugins/postcss-preset-env",
+      "col_3": "PostCSS plugin that enables selected modern CSS features and transforms supported syntax for compatibility with target browsers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c74af25c-f698-82ff-a9b4-01786c755ab2",
+      "col_1": "Autoprefixer",
+      "col_2": "https://github.com/postcss/autoprefixer",
+      "col_3": "PostCSS plugin that automatically adds required vendor prefixes based on target browser support data.\n\npostcss.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "863af25c-f698-8207-a7d0-019224dc5c05",
+      "col_1": "PostCSS",
+      "col_2": "https://postcss.org/",
+      "col_3": "CSS transformation framework that uses JavaScript plugins to process stylesheets, add browser compatibility transformations, and enable custom CSS workflows.\n\npostcss.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "631af25c-f698-83dd-a32a-013c5d3c50c0",
+      "col_1": "Stylus",
+      "col_2": "https://stylus-lang.com/",
+      "col_3": "Expressive CSS preprocessor with flexible syntax, variables, functions, and mixins for generating CSS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c4af25c-f698-82f4-972f-8126fbae6caf",
+      "col_1": "Sass Embedded",
+      "col_2": "https://sass-lang.com/documentation/js-api/",
+      "col_3": "Sass's embedded compiler interface for integrating Sass compilation into JavaScript tooling and build systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b6af25c-f698-83de-bdc6-8125e6697974",
+      "col_1": "Less",
+      "col_2": "https://lesscss.org/",
+      "col_3": "CSS-compatible preprocessor that adds variables, mixins, functions, and other stylesheet features, with compilation to regular CSS.\n\nLess.js",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "591af25c-f698-8325-902f-81b552d3f0c7",
+      "col_1": "postcss-nesting",
+      "col_2": "https://github.com/csstools/postcss-plugins/tree/main/plugins/postcss-nesting",
+      "col_3": "PostCSS plugin for processing CSS nesting syntax according to the CSS Nesting specification. Useful when a build pipeline needs explicit nesting transformation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6aaf25c-f698-8289-bd73-8149ff8738c9",
+      "col_1": "Sass (Dart Sass)",
+      "col_2": "https://sass-lang.com/",
+      "col_3": "Widely used CSS preprocessor supporting variables, nesting, mixins, functions, and modular stylesheets compiled into standard CSS.\n\nsass-lang.com\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

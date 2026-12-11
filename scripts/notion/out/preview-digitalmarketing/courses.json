@@ -1,0 +1,228 @@
+{
+  "slug": "courses",
+  "notionId": "a3baf25c-f698-8205-80a3-81b77c574ccf",
+  "dbId": "2ebaf25c-f698-823c-a30e-0163bd088985",
+  "pageId": "5187f170-c2a1-4476-ba0d-881ab637a53d",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "aa5af25c-f698-823b-a77b-817defcf10bb",
+      "col_1": "Meta Blueprint",
+      "col_2": "https://www.facebookblueprint.com/student/catalog",
+      "col_3": "Free Course",
+      "col_4": "Videos, ebooks, guides, templates,\nand more to help you grow your traffic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e32af25c-f698-82d2-89ec-0120b709befd",
+      "col_1": "Ahrefs Academy",
+      "col_2": "https://ahrefs.com/academy/digital-marketing-course",
+      "col_3": "Free Course",
+      "col_4": "Free digital marketing course covering SEO, content marketing, blogging, link building, affiliate marketing, and core online marketing skills. (Ahrefs)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "733af25c-f698-8221-b65a-01c6cbbaf3b5",
+      "col_1": "Digital Marketing Training",
+      "col_2": "https://neilpatel.com/training/",
+      "col_3": "Free Course",
+      "col_4": "Videos, ebooks, guides, templates,\nand more to help you grow your traffic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "becaf25c-f698-834b-b5e0-81357895e66e",
+      "col_1": "Semrush Academy",
+      "col_2": "https://www.semrush.com/academy/",
+      "col_3": "Free Course",
+      "col_4": "Free marketing courses covering SEO, content marketing, analytics, PPC, social media, e-commerce, competitive research, AI, and Semrush tools. (Semrush)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a5af25c-f698-82bc-b348-0198cdd92eb8",
+      "col_1": "Digital Marketing course by Ws Cube Tech",
+      "col_2": "https://www.wscubetech.com/landing-pages/online-digital-marketing-course-india.html",
+      "col_3": "Paid Course",
+      "col_4": "This course has well-structured & comprehensive curriculum designed according to latest trends and industry standards!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db6af25c-f698-83d4-b3c5-81f0fc48265b",
+      "col_1": "HubSpot Academy",
+      "col_2": "https://academy.hubspot.com/courses/digital-marketing",
+      "col_3": "Free Course",
+      "col_4": "Free digital marketing certification covering digital strategy, SEO, content, social media, email marketing, advertising, and customer acquisition. (HubSpot Academy)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "098af25c-f698-83b0-95b8-81c810a27030",
+      "col_1": "Google Digital Marketing & E-commerce Professional Certificate",
+      "col_2": "https://in.coursera.org/professional-certificates/google-digital-marketing-ecommerce?",
+      "col_3": "Free to Audit",
+      "col_4": "This is your path to a career in digital marketing. In this program, you’ll learn in-demand skills that can have you job-ready in less than 6 months. No degree or experience required.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a8af25c-f698-8261-9f9b-81130e709c81",
+      "col_1": "Google Skillshop",
+      "col_2": "https://skillshop.withgoogle.com/",
+      "col_3": "Free Course",
+      "col_4": "Official Google training platform offering courses and certifications for Google Ads, Analytics, Marketing Platform, and other Google products. (Skillshop)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbbaf25c-f698-83b4-ab08-814d31880ac7",
+      "col_1": "Email Marketing Course",
+      "col_2": "https://academy.brevo.com/course/email-marketing-course-english",
+      "col_3": "Free Course",
+      "col_4": "In this email marketing course, you will learn email marketing from the ground up. Upon completion of the certification, you'll have the knowledge to create an email marketing strategy that builds lasting engagement & stronger relationships!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c83af25c-f698-83bd-b329-81f565be86db",
+      "col_1": "Google Digital Marketing & E-commerce Certificate",
+      "col_2": "https://grow.google/certificates/digital-marketing-ecommerce/",
+      "col_3": "Free Course",
+      "col_4": "Structured career certificate covering digital marketing strategy, search, social media, email, analytics, advertising, and e-commerce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d4af25c-f698-82fa-9489-0113815d6b02",
+      "col_1": "Intro to Digital Marketing Course",
+      "col_2": "https://careerfoundry.com/en/courses/intro-to-digital-marketing/",
+      "col_3": "Free Course",
+      "col_4": "Learn how to analyze your campaign results and effectively communicate your findings and recommendations to colleagues and stakeholders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "257af25c-f698-83ac-ae07-81643b4025a7",
+      "col_1": "The Complete Digital Marketing Guide - 24 Courses in 1",
+      "col_2": "https://www.udemy.com/course/digital-marketing-guide/",
+      "col_3": "Paid Course",
+      "col_4": "Digital Marketing, Social Media, ChatGPT, Prompt Engineering, Google Ads, Facebook, SEO, WordPress, Instagram, YouTube.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4aaf25c-f698-820b-a68a-01f4e4def435",
+      "col_1": "Digital Marketing Specialization",
+      "col_2": "https://www.coursera.org/specializations/digital-marketing",
+      "col_3": "Free to Audit",
+      "col_4": "Drive Customer Behavior Online. A six-course overview of the latest digital marketing skills, taught by industry experts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a4af25c-f698-8279-a0d8-81f015c77129",
+      "col_1": "Social Media MarketingCertification Course",
+      "col_2": "https://education.hootsuite.com/courses/social-marketing-certification",
+      "col_3": "Paid Course",
+      "col_4": "Become a social media expert by taking the Social Media Marketing Certification Course",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dafaf25c-f698-82c8-a049-81ef59ef0d3c",
+      "col_1": "Inbound Marketing Free Certification Course",
+      "col_2": "https://academy.hubspot.com/courses/inbound-marketing?library=true",
+      "col_3": "Free Course",
+      "col_4": "Inbound Marketing Course: Attract Customers Through Valuable Content and Tailored Experiences",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "038af25c-f698-82b9-ab9c-81539d43bc52",
+      "col_1": "Fundamentals of Marketing Analytics",
+      "col_2": "https://www.semrush.com/academy/courses/fundamentals-of-marketing-analytics/",
+      "col_3": "Free Course",
+      "col_4": "Gain a competitive edge by learning the fundamentals of marketing analytics. You will discover methods to measure campaigns through platforms such as Google Analytics, Google Search Console and Semrush to help analyze and optimize your strategy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecbaf25c-f698-821d-87e8-01f3905d5070",
+      "col_1": "Grow with Google",
+      "col_2": "https://grow.google/intl/en_in/",
+      "col_3": "Free Course",
+      "col_4": "A Google initiative offering free learning resources, courses, and career development tools to help people build digital, professional, and job-ready skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "918af25c-f698-83ab-8a24-81e9085909eb",
+      "col_1": "HubSpot Academy",
+      "col_2": "https://academy.hubspot.com/courses?contentType=TRACK",
+      "col_3": "Free Course",
+      "col_4": "Learn how to rank your website higher in search engines with HubSpot’s SEO II certification course. This course will teach you technical SEO and analytics tactics, including optimizing for Google Page Experience, conducting a technical SEO audit, creating a website migration plan, and analyzing SEO performance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 14
+}

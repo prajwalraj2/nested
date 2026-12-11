@@ -1,0 +1,103 @@
+{
+  "slug": "discordservers",
+  "notionId": "2e0af25c-f698-8275-b2a6-813eec8e7585",
+  "dbId": "458af25c-f698-83c0-b58d-81a01ab38111",
+  "pageId": "0932bd60-ad1f-47fa-8182-dc8e12f45ed6",
+  "pageTitle": "Discord Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b79af25c-f698-8207-91e2-01ebee820a74",
+      "col_1": "Flutter Community",
+      "col_2": "https://discord.gg/flutter",
+      "col_3": "Large community for Flutter developers, projects, and technical discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe6af25c-f698-8298-8a37-010b67dd6ec7",
+      "col_1": "Reactiflux",
+      "col_2": "https://discord.gg/reactiflux",
+      "col_3": "Major React community with channels for React Native development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bcaf25c-f698-83e4-a559-01aa9bbe9eaf",
+      "col_1": "Expo",
+      "col_2": "https://discord.com/invite/expo",
+      "col_3": "Official Expo community for React Native and Expo development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "468af25c-f698-825d-8a49-818f998c7de1",
+      "col_1": "Developers",
+      "col_2": "https://discord.com/servers/developers-1369636126096097300",
+      "col_3": "Active server for Developers and others to chill & chat. Coding support |⚡DEV tag | Collaborate & Hire coder's",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bfaf25c-f698-83cb-b25e-0198cf0604a0",
+      "col_1": "CodeX Development",
+      "col_2": "https://discord.com/servers/codex-development-1301573144817045524",
+      "col_3": "A growing team of developers dedicated to sharing code, supporting beginners, and building skilled programmers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

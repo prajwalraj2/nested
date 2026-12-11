@@ -1,0 +1,145 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "f18af25c-f698-82ec-a919-015cdd837bc3",
+  "dbId": "f4daf25c-f698-8326-be63-818858c05461",
+  "pageId": "3538c1ea-fac6-4a1d-8e93-f0a6fafc3554",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2c8af25c-f698-8271-a849-0158876c9fe2",
+      "col_1": "Chef Community",
+      "col_2": "https://chefcommunity.slack.com/signup#/domain-signup",
+      "col_3": "The Chef community is a mixture of employees, professionals, and hobbyists who come from all over the world and work together to make Chef and DevOps better. Community members fulfill many roles, including mentoring, teaching, and connecting with other members of the community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a16af25c-f698-838a-befe-0158a6c12489",
+      "col_1": "Grafana Labs",
+      "col_2": "https://slack.grafana.com/",
+      "col_3": "Community Slack for Grafana Labs users and contributors to discuss Grafana, observability, dashboards, plugins, and related tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "003af25c-f698-83a7-ba45-81b6b7365443",
+      "col_1": "All Day DevOps",
+      "col_2": "https://alldaydevops.slack.com/",
+      "col_3": "All Day DevOps Slack is an online community workspace where DevOps and technology professionals connect, share knowledge, discuss tools and practices, and network with others in the industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41caf25c-f698-8288-900f-01b95dff3ad2",
+      "col_1": "Elastic Stack Community",
+      "col_2": "https://elasticstack.slack.com/join/shared_invite/zt-47pr9glf7-Luj2rGsUp1tZuWTZy5JfzQ#/shared-invite/email",
+      "col_3": "Community for Elasticsearch, Kibana, Logstash, observability, security, and Elastic Stack users to discuss, troubleshoot, and share knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c21af25c-f698-82e4-ac2f-817aa89735c7",
+      "col_1": "HangOps Slack",
+      "col_2": "signup.hangops.com",
+      "col_3": "A long-standing, invite-only community (with easy signup) for operations professionals. Known for its Show and Tell and Jobs channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-83b4-b68d-01e34e94677c",
+      "col_1": "SRE Community",
+      "col_2": "https://sre-community.slack.com/join/shared_invite/zt-3ft615lz7-tsdTYT19KaXVei0GOZMMlg?utm_source=chatgpt.com#/shared-invite/email",
+      "col_3": "Community for SRE and DevOps practitioners to discuss incidents, on-call practices, reliability, tooling, and operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad1af25c-f698-8391-bbc7-810ef544fde7",
+      "col_1": "Platform Engineering Community",
+      "col_2": "https://platformengin-b0m7058.slack.com/join/shared_invite/zt-3saixzoma-OtfNYF2s5yLnj6XZFd_r~Q#/shared-invite/email",
+      "col_3": "Community for Platform Engineers, DevOps, SREs, and developers working on internal platforms, tooling, golden paths, and developer experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaaaf25c-f698-83e5-89a1-8194a3c66e4c",
+      "col_1": "Rancher Users Slack",
+      "col_2": "https://slack.rancher.io/",
+      "col_3": "Cloud-native community for Rancher and Kubernetes users to ask questions, troubleshoot issues, and connect with other practitioners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c2af25c-f698-8208-9928-8173fec21bf7",
+      "col_1": "Kubernetes Slack",
+      "col_2": "https://slack.k8s.io/",
+      "col_3": "Official Kubernetes community with 170+ channels covering Kubernetes development, operations, troubleshooting, and cloud-native technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b33af25c-f698-8297-a7fd-81e15e07f9b6",
+      "col_1": "CNCF Slack",
+      "col_2": "https://slack.cncf.io/",
+      "col_3": "The massive, official home for all things Cloud Native. Join specific channels like #kubernetes-novice or #prometheus to talk directly to maintainers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "172af25c-f698-8223-9433-0114a99f9e24",
+      "col_1": "SweetOps Slack",
+      "col_2": "https://cloudposse.com/slack",
+      "col_3": "Hosted by Cloud Posse. A collaborative community focused specifically on Terraform-centric DevOps and building modular infrastructure.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

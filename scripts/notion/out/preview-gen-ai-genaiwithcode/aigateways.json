@@ -1,0 +1,152 @@
+{
+  "slug": "aigateways",
+  "notionId": "e9aaf25c-f698-82d3-95ab-01b27ae934f9",
+  "dbId": "e3faf25c-f698-827f-be28-01e8fa29c887",
+  "pageId": "6c3ac82a-cfdf-42ea-862f-7298c2ce4dfa",
+  "pageTitle": "Multi-provider AI Gateways and aggregators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "NOthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "703af25c-f698-82bb-88e6-011aa0a3350c",
+      "col_1": "Kong AI Gateway",
+      "col_2": "https://konghq.com/products/kong-ai-gateway",
+      "col_3": "Extends API gateway capabilities to AI workloads, including LLM-provider connectivity, traffic controls, and governance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edeaf25c-f698-83d2-8baf-01753d256f26",
+      "col_1": "TrueFoundry AI Gateway",
+      "col_2": "https://www.truefoundry.com/",
+      "col_3": "Gateway and platform for centralizing model access, routing, governance, and deployment across AI providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa7af25c-f698-8386-8040-819a4d9233eb",
+      "col_1": "Bifrost",
+      "col_2": "https://www.getbifrost.ai/",
+      "col_3": "AI gateway designed to unify model-provider access and support routing, reliability, and performance optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdeaf25c-f698-82bd-ae5e-013ab27f8f33",
+      "col_1": "Helicone",
+      "col_2": "https://www.helicone.ai/",
+      "col_3": "AI gateway and observability tooling for managing LLM requests, usage, latency, and costs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d5af25c-f698-830e-ac2f-01e1233844b1",
+      "col_1": "Orq.ai",
+      "col_2": "https://orq.ai/platform/ai-gateway",
+      "col_3": "AI development and orchestration platform with model-provider integrations, prompt workflows, and evaluation capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bdaf25c-f698-8272-b815-8162c1f69d2e",
+      "col_1": "Unify",
+      "col_2": "https://unify.ai/",
+      "col_3": "Helps developers compare and route requests to language models based on performance and cost considerations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d33af25c-f698-8349-aa4a-810ef72bdc49",
+      "col_1": "Eden AI",
+      "col_2": "https://www.edenai.co/",
+      "col_3": "Unified API platform covering multiple AI providers and tasks, including text, image, speech, and document processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "738af25c-f698-8222-ad8c-81e405860d06",
+      "col_1": "Cloudflare AI Gateway",
+      "col_2": "https://developers.cloudflare.com/ai-gateway/",
+      "col_3": "Gateway layer for managing AI-provider traffic with analytics, caching, rate limiting, and observability features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b70af25c-f698-8386-95a3-81b267f376f0",
+      "col_1": "Vercel AI Gateway",
+      "col_2": "https://vercel.com/ai-gateway",
+      "col_3": "Unified model access and routing for AI applications, particularly useful for developers building with Vercel and the AI SDK.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b4af25c-f698-83d0-8cb8-011e070550ac",
+      "col_1": "Portkey",
+      "col_2": "https://portkey.ai/",
+      "col_3": "AI gateway for routing requests across model providers, with reliability controls, observability, and guardrails.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56aaf25c-f698-8326-8482-0180e96b846c",
+      "col_1": "LiteLLM",
+      "col_2": "https://www.litellm.ai/",
+      "col_3": "Open-source SDK and self-hosted gateway providing a unified interface for 100+ LLM providers, with routing, fallbacks, budgets, and cost tracking. liteLLM+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13baf25c-f698-8326-ae4d-817126176c2a",
+      "col_1": "OpenRouter",
+      "col_2": "https://openrouter.ai/",
+      "col_3": "Unified API for accessing models from multiple AI providers, with model discovery and provider routing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

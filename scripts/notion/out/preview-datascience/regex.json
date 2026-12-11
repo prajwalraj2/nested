@@ -1,0 +1,138 @@
+{
+  "slug": "regex",
+  "notionId": "41baf25c-f698-83c0-a141-81b669dc8038",
+  "dbId": "d4eaf25c-f698-82d0-94bf-01ff39871082",
+  "pageId": "404d1c6d-915a-40fb-b975-1c47ec0a9d47",
+  "pageTitle": "Regex & Text Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a8aaf25c-f698-83d5-85e6-81e8029ed2f6",
+      "col_1": "ICU",
+      "col_2": "https://icu.unicode.org/",
+      "col_3": "Internationalization libraries for Unicode text processing, collation, and locale-aware operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5eaf25c-f698-820d-b8c3-818ca1600c4d",
+      "col_1": "Regex101",
+      "col_2": "https://regex101.com/",
+      "col_3": "Tests regular expressions with explanations, match highlighting, and multiple regex flavors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a50af25c-f698-83e7-b7d0-0191b4fd8248",
+      "col_1": "Python re documentation",
+      "col_2": "https://docs.python.org/3/library/re.html",
+      "col_3": "Reference for regular expressions in Python data-cleaning and text-processing pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b2af25c-f698-83b7-9091-01eef747a762",
+      "col_1": "CyberChef",
+      "col_2": "https://gchq.github.io/CyberChef/",
+      "col_3": "Performs text transformations, parsing, encoding, extraction, and data-processing operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dcaf25c-f698-8336-9a14-8179c066d6bd",
+      "col_1": "RegexPal",
+      "col_2": "https://www.regexpal.com/",
+      "col_3": "Lightweight tool for testing regular expressions against sample text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e5af25c-f698-82af-b6ee-01ab3a96d178",
+      "col_1": "Text Mechanic",
+      "col_2": "https://textmechanic.com/",
+      "col_3": "Provides browser-based tools for splitting, sorting, replacing, and transforming text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b92af25c-f698-8250-b7f6-8176fa9b2b82",
+      "col_1": "Unicode Text Converter",
+      "col_2": "https://www.unicode.org/",
+      "col_3": "Official Unicode resources for character properties, encodings, and text standards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94eaf25c-f698-837e-8e7e-81017e1cc9c3",
+      "col_1": "RegExr",
+      "col_2": "https://regexr.com/",
+      "col_3": "Interactive regex editor with examples and a searchable expression reference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eeaf25c-f698-82e9-83aa-011cf99e2e58",
+      "col_1": "Beyond Compare",
+      "col_2": "https://www.scootersoftware.com/",
+      "col_3": "Compares and merges text files, datasets exported as text, and directory contents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c1af25c-f698-8333-959a-81ca65d87f2c",
+      "col_1": "Diffchecker",
+      "col_2": "https://www.diffchecker.com/",
+      "col_3": "Compares text and highlights differences between versions of data or scripts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "deeplinks",
+  "notionId": "99baf25c-f698-83c8-ae78-0110864520bf",
+  "dbId": "701af25c-f698-832c-92af-81b4a01dfac6",
+  "pageId": "606e6de6-e35e-4384-92e3-d0993370b396",
+  "pageTitle": "Navigation Architecture & Deep-Link Routing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e12af25c-f698-8326-8cb1-011ed845f0fd",
+      "col_1": "Appyx",
+      "col_2": "https://bumble-tech.github.io/appyx/",
+      "col_3": "Navigation framework designed around flexible navigation models and gesture-driven transitions. Consider it for specialized navigation experiences, but verify maintenance status and compatibility with your current Android and Compose versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "637af25c-f698-8286-b86f-011afd6c0206",
+      "col_1": "Jetpack Navigation 3 (Nav3)",
+      "col_2": "https://developer.android.com/guide/navigation/navigation-3",
+      "col_3": "Google's Compose-first navigation library, designed around explicit back-stack state and customizable navigation displays. A strong option for new Compose apps that need flexible navigation and adaptive layouts. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f6af25c-f698-83ca-8b92-816698a1b455",
+      "col_1": "Android App Links",
+      "col_2": "https://developer.android.com/training/app-links",
+      "col_3": "Official system for associating website URLs with an Android app so verified links can open the relevant in-app content directly. Essential for apps that connect web pages to native screens. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe6af25c-f698-82bc-ab1c-01ef3e48d06f",
+      "col_1": "Decompose",
+      "col_2": "https://github.com/arkivanov/Decompose",
+      "col_3": "Lifecycle-aware component and navigation framework supporting Android, Compose Multiplatform, and other platforms. Offers explicit navigation state, child stacks, state preservation, and customizable routing. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "772af25c-f698-8398-90e9-0122b37ce895",
+      "col_1": "Voyager",
+      "col_2": "https://github.com/adrielcafe/voyager",
+      "col_3": "Compose-oriented navigation library with screen stacks and screen-model support. Can suit Compose Multiplatform projects that prefer navigation integrated with Compose screens. Check current project activity and compatibility before adopting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe6af25c-f698-8306-8622-0153ad17aede",
+      "col_1": "Jetpack Navigation Component",
+      "col_2": "https://developer.android.com/guide/navigation",
+      "col_3": "Established AndroidX navigation framework supporting navigation graphs, destinations, back-stack management, and deep links. Suitable for View/XML apps and Compose apps using the Navigation 2 APIs. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6caf25c-f698-835b-8195-81cbee1511b1",
+      "col_1": "Navigation 3 Recipes",
+      "col_2": "https://github.com/android/nav3-recipes",
+      "col_3": "Official example implementations for Jetpack Navigation 3. Useful for learning back-stack management, deep-link handling, and adaptable navigation layouts through working code. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a83af25c-f698-834e-91e6-81944888681c",
+      "col_1": "Android Studio App Links Assistant",
+      "col_2": "https://developer.android.com/studio/write/app-link-indexing",
+      "col_3": "Android Studio tool that helps configure, inspect, and validate deep links and Android App Links. Useful when setting up URL handling and troubleshooting manifest or domain-association issues. Google for Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

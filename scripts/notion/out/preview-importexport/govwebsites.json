@@ -1,0 +1,320 @@
+{
+  "slug": "govwebsites",
+  "notionId": "2c7af25c-f698-82a8-ba4a-019be821d542",
+  "dbId": "dc2af25c-f698-8255-aba9-01d65341467b",
+  "pageId": "ddc6dcc0-309d-4ca0-bec7-aa84e75672ac",
+  "pageTitle": "Important Government Websites ( Import/Export related )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 35,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "b36af25c-f698-8268-ba57-01085a7dfdc6",
+      "col_1": "Automated Export System (AES)",
+      "col_2": "https://www.census.gov/foreign-trade/aes/",
+      "col_3": "Electronic export reporting system used to file Electronic Export Information (EEI) for applicable shipments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2fcaf25c-f698-830f-b831-0104a95b2874",
+      "col_1": "Regulations.gov",
+      "col_2": "https://www.regulations.gov/",
+      "col_3": "Search proposed and final federal regulations and submit public comments on regulatory proposals.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3edaf25c-f698-82fd-94e2-81101f467702",
+      "col_1": "Bureau of Industry and Security (BIS)",
+      "col_2": "https://www.bis.gov/",
+      "col_3": "Export control regulations, export licences, restricted products, technology controls and Export Administration Regulations (EAR).",
+      "targetCountries": "US"
+    },
+    {
+      "id": "86baf25c-f698-83f7-a2c5-818aeb4ac0be",
+      "col_1": "Federal Register",
+      "col_2": "https://www.federalregister.gov/",
+      "col_3": "Official publication of new regulations, proposed rules, customs notices, trade restrictions and government announcements.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "821af25c-f698-82c0-adf2-01a24fa2a556",
+      "col_1": "DGCI&S",
+      "col_2": "https://dgciskol.gov.in/",
+      "col_3": "Official trade statistics",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e9daf25c-f698-83b7-a92b-8173a0c77a78",
+      "col_1": "COO Portal",
+      "col_2": "http://coo.dgft.gov.in/",
+      "col_3": "Certificate of Origin application",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "485af25c-f698-83cb-9862-8168b100987c",
+      "col_1": "Office of Foreign Assets Control (OFAC)",
+      "col_2": "https://ofac.treasury.gov/",
+      "col_3": "Economic sanctions programmes, restricted parties, sanctioned countries and compliance requirements for international transactions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f6eaf25c-f698-83f5-8313-8162bb372775",
+      "col_1": "CBIC",
+      "col_2": "https://www.cbic.gov.in/",
+      "col_3": "Customs & indirect tax policy",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9feaf25c-f698-8299-a469-816d3db0fac5",
+      "col_1": "Commerce Ministry",
+      "col_2": "https://www.commerce.gov.in/",
+      "col_3": "Trade policy, FTP, bilateral agreements",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "491af25c-f698-83c3-a3a1-816fdf40baaf",
+      "col_1": "Automated Commercial Environment (ACE)",
+      "col_2": "https://www.cbp.gov/trade/automated",
+      "col_3": "CBP's electronic system for submitting import and export data, declarations, payments and other trade-related transactions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "59eaf25c-f698-82d7-a35b-0118b227267d",
+      "col_1": "U.S. Customs and Border Protection (CBP)",
+      "col_2": "https://www.cbp.gov/",
+      "col_3": "Primary customs authority responsible for imports, border enforcement, customs procedures, duties and cargo clearance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9a2af25c-f698-8295-a97e-810a53b69ee0",
+      "col_1": "U.S. Department of Commerce",
+      "col_2": "https://www.commerce.gov/",
+      "col_3": "Federal department overseeing international trade, business development, economic policy and trade-related agencies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7aaaf25c-f698-838e-8bf8-814ef2421b74",
+      "col_1": "Consolidated Screening List (CSL)",
+      "col_2": "https://www.trade.gov/consolidated-screening-list",
+      "col_3": "Government screening resource for checking restricted and denied parties relevant to US export transactions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ae2af25c-f698-83e1-87f4-011172ae6e0c",
+      "col_1": "India Brand Equity Foundation",
+      "col_2": "https://www.ibef.org/",
+      "col_3": "India export data, reports, presentations",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "81aaf25c-f698-829a-bd0f-81a47553a0db",
+      "col_1": "MCA",
+      "col_2": "https://www.mca.gov.in/content/mca/global/en/home.html",
+      "col_3": "Company/LLP registration",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e22af25c-f698-8318-b4ac-8144550435df",
+      "col_1": "Indian Trade Portal",
+      "col_2": "https://indiantradeportal.in/",
+      "col_3": "Market access requirements by country",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a9faf25c-f698-82d1-aadc-8154724c803c",
+      "col_1": "Directorate of Defense Trade Controls (DDTC)",
+      "col_2": "https://www.pmddtc.state.gov/",
+      "col_3": "US Department of State authority responsible for defence trade controls, ITAR compliance and export authorisations for defence articles and services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fd9af25c-f698-8213-be0a-0118e6070a93",
+      "col_1": "U.S. Department of State – International Trade",
+      "col_2": "https://www.state.gov/",
+      "col_3": "International economic relations, trade policy, sanctions-related information and country-specific government resources.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "51aaf25c-f698-8384-a068-01d2dc9e1b70",
+      "col_1": "BIS – SNAP-R",
+      "col_2": "https://snapr.bis.gov/",
+      "col_3": "Online system for submitting export licence applications and related requests to BIS.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9bdaf25c-f698-826a-9706-8143a62be368",
+      "col_1": "E-Sanchit",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Paperless document upload for customs",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e87af25c-f698-83a5-aab5-0133e7d9797b",
+      "col_1": "U.S. Trade Representative (USTR)",
+      "col_2": "https://ustr.gov/",
+      "col_3": "Trade agreements, tariff policy, international trade negotiations, trade disputes and US trade policy.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e5daf25c-f698-833e-b2f1-015632db6b39",
+      "col_1": "RBI",
+      "col_2": "https://rbi.org.in/",
+      "col_3": "Forex regulations, FEMA, exchange rates",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6d0af25c-f698-82b2-b77a-811deb15f091",
+      "col_1": "USITC DataWeb",
+      "col_2": "https://dataweb.usitc.gov/",
+      "col_3": "Official US import and export statistics, searchable by product, country, time period and trade value.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "67daf25c-f698-8250-a482-81311f9669e6",
+      "col_1": "ICEGATE",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Customs filing, shipping bills, duty payment",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "629af25c-f698-82a9-a42b-810a68fab156",
+      "col_1": "SEZ Portal",
+      "col_2": "sezindia.nic.in",
+      "col_3": "SEZ registration & compliance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ae0af25c-f698-829f-8fdb-01690f818b01",
+      "col_1": "MSME / Udyam",
+      "col_2": "https://udyamregistration.gov.in/",
+      "col_3": "MSME registration",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ca9af25c-f698-823f-8ba2-01deb890f5e4",
+      "col_1": "U.S. International Trade Commission (USITC)",
+      "col_2": "https://www.usitc.gov/",
+      "col_3": "Trade investigations, tariff information, import injury cases, trade policy research and industry analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5fcaf25c-f698-83c5-9366-01bb5eebf709",
+      "col_1": "Harmonized Tariff Schedule (HTS)",
+      "col_2": "https://hts.usitc.gov/",
+      "col_3": "Official US tariff classification schedule used to identify imported products and applicable duty rates.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ee4af25c-f698-8359-ab28-81639997b2f3",
+      "col_1": "CBP – Importing into the United States",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export/importing-into-united-states",
+      "col_3": "Official guidance on importing goods, entry procedures, customs requirements, duties and importer responsibilities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "84baf25c-f698-8201-ab1b-8152296827ba",
+      "col_1": "DGFT",
+      "col_2": "https://www.dgft.gov.in/CP/",
+      "col_3": "IEC, licenses, FTP, ITC(HS) codes",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ca1af25c-f698-833d-a450-814ccd2c77b9",
+      "col_1": "Electronic Code of Federal Regulations (eCFR)",
+      "col_2": "https://www.ecfr.gov/",
+      "col_3": "Searchable current federal regulations, including customs, export controls, product standards and trade-related rules.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c94af25c-f698-82da-9198-010d949cd698",
+      "col_1": "NSWS",
+      "col_2": "https://www.nsws.gov.in/",
+      "col_3": "National Single Window (all approvals)",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "996af25c-f698-82a2-a13a-815010199bc8",
+      "col_1": "CBP – Exporting from the United States",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export/exporting-commercial-goods",
+      "col_3": "Official guidance on export procedures, documentation, reporting and customs requirements.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "23faf25c-f698-8376-8142-81f33a9acab3",
+      "col_1": "Trade Connect",
+      "col_2": "https://www.trade.gov.in/pages/home",
+      "col_3": "",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f5baf25c-f698-83a3-a780-0174c029ba1b",
+      "col_1": "International Trade Administration (ITA)",
+      "col_2": "https://www.trade.gov/",
+      "col_3": "Export assistance, international market research, trade regulations, country commercial guides and export promotion programmes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3e8af25c-f698-82b9-aa7b-81951fb30af7",
+      "col_1": "GST Portal",
+      "col_2": "https://www.gst.gov.in/",
+      "col_3": "GST registration, returns, LUT",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

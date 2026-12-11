@@ -1,0 +1,103 @@
+{
+  "slug": "trafficmonitoring",
+  "notionId": "f10af25c-f698-82e4-89e6-01b7604f4fc7",
+  "dbId": "bacaf25c-f698-83fc-aab1-811f11e1377a",
+  "pageId": "09d47790-0d9f-4dcf-abe5-434d93a17bd4",
+  "pageTitle": "Network Traffic Monitoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "950af25c-f698-830c-aa42-815d6d5c65c1",
+      "col_1": "PRTG Network Monitor",
+      "col_2": "https://www.paessler.com/prtg",
+      "col_3": "Provides centralized network monitoring through sensors for traffic, bandwidth, availability, and device performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6faf25c-f698-8274-9949-0163709cc644",
+      "col_1": "ManageEngine NetFlow Analyzer",
+      "col_2": "https://www.manageengine.com/products/netflow/",
+      "col_3": "Analyzes flow records to identify bandwidth consumption, top traffic sources, application usage, and network congestion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52caf25c-f698-83c6-a1da-815945c78a21",
+      "col_1": "Zabbix",
+      "col_2": "https://www.zabbix.com/network_monitoring",
+      "col_3": "Monitors network device health, interface traffic, bandwidth utilization, packet loss, and other performance metrics, with configurable alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "712af25c-f698-823a-b669-8166151b978b",
+      "col_1": "ntopng",
+      "col_2": "https://www.ntop.org/products/traffic-analysis/ntopng/",
+      "col_3": "Provides real-time and historical traffic visibility, including active hosts, applications, bandwidth usage, and network flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "034af25c-f698-822d-9985-81609b150d46",
+      "col_1": "ElastiFlow",
+      "col_2": "https://www.elastiflow.com/",
+      "col_3": "Collects and analyzes network flow data such as NetFlow, sFlow, and IPFIX to reveal traffic patterns, bandwidth usage, and anomalies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

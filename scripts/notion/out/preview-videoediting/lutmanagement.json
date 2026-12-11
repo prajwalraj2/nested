@@ -1,0 +1,110 @@
+{
+  "slug": "lutmanagement",
+  "notionId": "4a5af25c-f698-82db-9982-810b2cb00795",
+  "dbId": "a99af25c-f698-8271-be8b-8157a97b4900",
+  "pageId": "c6608a15-5add-4907-8623-9a8804507ab8",
+  "pageTitle": "LUT Management Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "086af25c-f698-833b-9188-010fc9531492",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Imports, organizes, applies, and exports LUTs as part of its color-grading workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60baf25c-f698-82a5-bc64-81a9d0461732",
+      "col_1": "IWLTBAP LUTs",
+      "col_2": "https://luts.iwltbap.com/",
+      "col_3": "Offers creative and technical LUT packs for different cameras and editing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36aaf25c-f698-82f6-9fd5-811dd16472f4",
+      "col_1": "LUTify.me",
+      "col_2": "https://lutify.me/",
+      "col_3": "Provides downloadable creative LUTs for consistent looks across compatible video and image workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83baf25c-f698-8293-8858-81bd05e78105",
+      "col_1": "Lattice",
+      "col_2": "https://videovillage.com/lattice/",
+      "col_3": "Creates, edits, converts, and manages color LUTs for professional video workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "953af25c-f698-8363-bbd7-8104312bc7b6",
+      "col_1": "LUTCalc",
+      "col_2": "https://cameramanben.github.io/LUTCalc/",
+      "col_3": "Free browser-based utility for generating and converting LUTs for camera log profiles and display transforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "880af25c-f698-8216-95e6-0129349bf077",
+      "col_1": "ColourSpace",
+      "col_2": "https://www.lightillusion.com/colourspace.html",
+      "col_3": "Professional color-management and calibration software with LUT generation and profiling workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "remotedev",
+  "notionId": "18eaf25c-f698-82f8-baba-01e97d7044f9",
+  "dbId": "687af25c-f698-829f-83cc-812273eb7166",
+  "pageId": "5eee51ce-128b-4d37-a662-770c5928fb5a",
+  "pageTitle": "Remote Development Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ff0af25c-f698-8254-8783-019c72cbeafe",
+      "col_1": "Daytona",
+      "col_2": "https://www.daytona.io/",
+      "col_3": "Development environment infrastructure for creating and managing isolated workspaces, useful for repeatable developer workflows and programmatically provisioned environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "141af25c-f698-82fe-a09d-016b6b5cb909",
+      "col_1": "Coder",
+      "col_2": "https://coder.com/",
+      "col_3": "Platform for creating and managing self-hosted remote development environments, useful for teams that need standardized, controlled development infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-8273-b643-819fcec41cee",
+      "col_1": "SSH",
+      "col_2": "https://www.openssh.com/",
+      "col_3": "Secure remote access foundation for connecting to development servers, running terminal commands, transferring files, and supporting remote editor workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76eaf25c-f698-836e-ac09-81bb4b233a5a",
+      "col_1": "VS Code Remote Development",
+      "col_2": "https://code.visualstudio.com/docs/remote/remote-overview",
+      "col_3": "Develop directly on remote machines, SSH servers, development containers, or WSL while using VS Code's editing, debugging, and language tooling.\n\nVisual Studio Code",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "897af25c-f698-833d-ab2b-013e9179523d",
+      "col_1": "DevPod",
+      "col_2": "https://devpod.sh/",
+      "col_3": "Open-source tool for creating reproducible development environments across different providers, using Dev Containers and connecting through supported editors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abfaf25c-f698-8324-b8ef-017a081ddc48",
+      "col_1": "Red Hat OpenShift Dev Spaces",
+      "col_2": "https://developers.redhat.com/products/openshift-dev-spaces/overview",
+      "col_3": "Kubernetes-based cloud development environments for teams building applications on OpenShift, with standardized workspaces and browser-accessible tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-831f-9b81-811624ce6a20",
+      "col_1": "JetBrains Gateway",
+      "col_2": "https://www.jetbrains.com/remote-development/gateway/",
+      "col_3": "Connect to remote machines and run supported JetBrains IDE backends remotely, keeping project files and most processing on the remote host.\n\nRemote Development for JetBrains IDEs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a8af25c-f698-82f7-b67f-819ad09271b7",
+      "col_1": "Gitpod",
+      "col_2": "https://www.gitpod.io/",
+      "col_3": "Provides cloud development environments that can be accessed through supported editors or the command line, helping teams standardize project setup.\n\nGitpod",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

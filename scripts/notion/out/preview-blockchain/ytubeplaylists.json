@@ -1,0 +1,253 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "0b8af25c-f698-825a-8d79-01d53f5e2f0c",
+  "dbId": "6a2af25c-f698-830c-992c-818b85a15779",
+  "pageId": "dcb50cc7-1f29-4cbe-a1c1-fa185da40349",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 51 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "072af25c-f698-8342-b7af-81f3b4692ce4",
+      "col_1": "Learn Blockchain & Solidity Development Full Course 2024",
+      "col_2": "https://www.youtube.com/watch?v=jcgfQEbptdo",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course on Solidity and smart-contract development with a hands-on blockchain project walkthrough.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74faf25c-f698-828a-8ab6-81ad79d1e7ce",
+      "col_1": "Solidity, Blockchain, and Smart Contract Course",
+      "col_2": "https://www.youtube.com/watch?v=M576WGiDBdQ",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Course on Solidity, Blockchain, and Smart Contract Course",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34daf25c-f698-83f4-bd4f-81808686cd79",
+      "col_1": "Master Solidity for Blockchain",
+      "col_2": "https://youtube.com/playlist?list=PLS5SEs8ZftgVnWHv2_mkvJjn5HBOkde3g&si=xkXQ3hdLICNTftE_",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Solidity development course from basic to advance by Dap university",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90aaf25c-f698-836b-8fc2-811c9909d9a5",
+      "col_1": "Free Blockchain Development Courses",
+      "col_2": "https://youtube.com/playlist?list=PLS5SEs8ZftgUNcUVXtn2KXiE1Ui9B5UrY&si=YTFo0rZTFvxVXXlZ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Blockchain development course from basic to advance by Dap university",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed1af25c-f698-828f-9cd9-81161fa76ce3",
+      "col_1": "Solidity Tutorial for Beginners - Full Course in 4 Hours (2023)",
+      "col_2": "https://www.youtube.com/watch?v=AYpftDFiIgk",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Four-hour beginner course covering Solidity syntax, smart contracts, mappings, arrays, and blockchain deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "297af25c-f698-82a3-be74-018a654017a9",
+      "col_1": "Learn Blockchain, Solidity, and Full Stack Web3 Development with JavaScript – 32-Hour Course",
+      "col_2": "https://youtu.be/gyMwXuJrbJQ?si=fQH4dnbYZ65C3r-B",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Detailed course on blockchain, smart contracts, Solidity, ERC20s, full-stack Web3 dapps, decentralized finance (DeFi), JavaScript, TypeScript, Chainlink, Ethereum, upgradable smart contracts, DAOs, the graph, moralis, aave, IPFS, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c9af25c-f698-8287-9d30-81c7f8bf0657",
+      "col_1": "Blockchain Full Course - 6 hours | Blockchain Tutorial | 3 courses in 1 | Hindi | Code Eater",
+      "col_2": "https://www.youtube.com/watch?v=6aF6p2VUORE",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Six-hour Hindi blockchain tutorial bundle covering foundational blockchain, smart contracts, and Web3 topics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "48caf25c-f698-832c-be54-01d63481d659",
+      "col_1": "Learn Solidity Smart Contract Development | Full 2024 Cyfrin Updraft Course",
+      "col_2": "https://youtu.be/-1GB6m39-rM?si=1mSCTNcWtsINHz-D",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This course will give you a full introduction into all of the core concepts related to blockchain, smart contracts, Solidity, ERC20s, full-stack Web3 dapps, decentralized finance (DeFi), Chainlink, Ethereum, upgradable smart contracts, DAOs, aave, IPFS, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15faf25c-f698-825c-ba00-01ce07c45d00",
+      "col_1": "Solana Developer Bootcamp 2024 - Learn Blockchain and Full Stack Web3 Development",
+      "col_2": "https://youtu.be/amAq-WHAFs8?si=HXm51LKkcPrISz3B",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Bootcamp covering Solana blockchain development and full-stack Web3 projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ceaf25c-f698-8284-a65b-01f9a6268223",
+      "col_1": "Solidity Tutorial",
+      "col_2": "https://youtube.com/playlist?list=PLbbtODcOYIoE0D6fschNU4rqtGFRpk3ea&si=DWk3bzYrmnMo8zfb",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full Solidity tutorials from basic to advance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f0af25c-f698-8291-9e72-012dd9169257",
+      "col_1": "Blockchain Developer Course With DeFi Project | Become a Web3 Developer in 2025!",
+      "col_2": "https://youtu.be/z-u7eO25N2Y?si=-MWWIXMFaS-hZCzs",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Blockchain and Web3 developer course featuring a practical DeFi project build.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e2af25c-f698-82d7-af76-8164e00f8ba1",
+      "col_1": "Blockchain Full Course - 4 Hours",
+      "col_2": "https://youtu.be/SyVMma1IkXM?si=SihqBSjQVYwHzfPv",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This Blockchain Tutorial Full Course will help you understand all the basic concepts of Blockchain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82faf25c-f698-8209-978e-81410f34f5bd",
+      "col_1": "Web3.js · Ethereum Blockchain Developer Crash Course",
+      "col_2": "https://youtube.com/playlist?list=PLS5SEs8ZftgXlCGXNfzKdq7nGBcIaVOdN&si=2U2F3DGIqvaHOmIJ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Tutorial series teaching how to interact with Ethereum smart contracts and nodes using Web3.js.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b1af25c-f698-83c6-9b9d-0106390d4d4f",
+      "col_1": "Blockchain Tutorial Videos",
+      "col_2": "https://youtube.com/playlist?list=PLEiEAq2VkUUKmhU6SO2P73pTdMZnHOsDB&si=HTYW6K-wgualPHBE",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This Simplilearn's Blockchain Tutorial videos playlist will help you understand the basics of Blockchain technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a40af25c-f698-83f2-8a9f-81790533e57e",
+      "col_1": "Web3 & Blockchain Course for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLDwY2XSsdFC0&si=_1urW0mr2Z8z8jhj",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Beginner playlist covering foundational blockchain architecture, Web3 concepts, and practical tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52baf25c-f698-82c2-b532-8101b2d56abb",
+      "col_1": "Solidity Course",
+      "col_2": "https://youtube.com/playlist?list=PLWUCKsxdKl0oksYr6IG_wRsaSUySQC0ck&si=iyfTZM_OjzrCLPQV",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Step-by-step Solidity tutorial playlist covering smart-contract fundamentals, data types, functions, and Ethereum development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "beeaf25c-f698-82ce-a484-81e67cffe61e",
+      "col_1": "Blockchain Basics Full Course",
+      "col_2": "https://www.youtube.com/watch?v=sw4NAjY1bg8",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner-friendly course introducing core blockchain and Web3 concepts step by step.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

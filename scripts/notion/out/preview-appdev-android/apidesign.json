@@ -1,0 +1,138 @@
+{
+  "slug": "apidesign",
+  "notionId": "914af25c-f698-8209-9d40-81a310daf43e",
+  "dbId": "e4baf25c-f698-8206-8e03-015906dcf538",
+  "pageId": "28d8b3bc-a2a0-496a-a1a7-7038334e2e50",
+  "pageTitle": "API Design, Documentation & Mock Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "174af25c-f698-82d7-b896-812983cf691b",
+      "col_1": "Mockoon",
+      "col_2": "https://mockoon.com/",
+      "col_3": "Desktop and CLI tools for creating and running mock REST APIs locally. Useful for developing Android screens against predictable endpoints without depending on a live server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f44af25c-f698-8292-aa13-81206c3f6e97",
+      "col_1": "Stoplight Prism",
+      "col_2": "https://stoplight.io/open-source/prism",
+      "col_3": "Open-source mock server and proxy that uses OpenAPI descriptions to simulate endpoints and validate requests. Android developers can integrate against a mock API while backend development continues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c81af25c-f698-839a-8e86-019147803e4c",
+      "col_1": "Swagger Editor",
+      "col_2": "https://editor.swagger.io/",
+      "col_3": "Browser-based editor for writing and validating OpenAPI specifications. Useful for defining endpoints and reviewing API contracts before implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "587af25c-f698-836f-9ae4-0165aa57b321",
+      "col_1": "Stoplight Studio",
+      "col_2": "https://stoplight.io/studio",
+      "col_3": "Visual API design environment for creating and editing API descriptions. Helps teams define consistent API structures and documentation before implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40caf25c-f698-8318-bbf9-01b61eb25a50",
+      "col_1": "Swagger UI",
+      "col_2": "https://github.com/swagger-api/swagger-ui",
+      "col_3": "Generates interactive API documentation from OpenAPI specifications, allowing developers to explore endpoints and try requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af7af25c-f698-832e-83a0-01bbbf5c0535",
+      "col_1": "Redocly",
+      "col_2": "https://redocly.com/",
+      "col_3": "OpenAPI documentation and governance platform for producing readable API references and maintaining consistent API specifications across teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f61af25c-f698-83fb-95bd-010338a80f9e",
+      "col_1": "OpenAPI Specification",
+      "col_2": "https://www.openapis.org/",
+      "col_3": "Standard format for describing HTTP APIs, including endpoints, parameters, authentication, request bodies, and responses. Provides a shared contract for Android and backend developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47aaf25c-f698-83a7-8648-01c0e0ba3805",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "API simulation tool for creating stubbed HTTP responses and simulating backend behavior. Useful for local integration testing and automated tests involving Android-facing APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a99af25c-f698-827a-b4e7-01a23a6fef37",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Browser-based API development tool for sending HTTP requests, inspecting responses, and testing endpoints. Helpful for quickly validating an API before connecting it to an Android client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fabaf25c-f698-834e-9307-01cc7c90a78b",
+      "col_1": "Postman API Builder & Mock Servers",
+      "col_2": "https://learning.postman.com/docs/design-apis/mock-apis/overview/",
+      "col_3": "Lets teams document APIs, save example responses, and create mock endpoints for app development before the real backend is ready.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

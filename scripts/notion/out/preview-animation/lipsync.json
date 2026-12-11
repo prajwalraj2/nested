@@ -1,0 +1,124 @@
+{
+  "slug": "lipsync",
+  "notionId": "64caf25c-f698-83d2-a590-01c939b0bb0c",
+  "dbId": "2ddaf25c-f698-820e-af12-010832b947cf",
+  "pageId": "3ea00e84-246d-465b-bfb8-a25010746d32",
+  "pageTitle": "Lip-Sync & Facial Animation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8dbaf25c-f698-83f0-9267-81341d23392f",
+      "col_1": "CrazyTalk Animator resources / Cartoon Animator",
+      "col_2": "https://www.reallusion.com/cartoon-animator/",
+      "col_3": "Current successor product for 2D talking-character and facial-animation workflows previously associated with CrazyTalk Animator.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efbaf25c-f698-82da-971a-81ec660cfbd6",
+      "col_1": "Moho",
+      "col_2": "https://moho.lostmarble.com/",
+      "col_3": "2D animation software with mouth switching, phoneme-based lip-sync, and facial rigging features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0baf25c-f698-839c-a406-81d9ffbde384",
+      "col_1": "SyncSketch",
+      "col_2": "https://syncsketch.com/",
+      "col_3": "Review and annotate animation alongside audio and video; useful for checking dialogue timing and facial performance with collaborators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "deeaf25c-f698-8211-9a42-019337795118",
+      "col_1": "Cartoon Animator",
+      "col_2": "https://www.reallusion.com/cartoon-animator/",
+      "col_3": "2D character animation software with automated lip-sync, facial puppeteering, and voice-driven animation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-8230-9fd6-8144b918079c",
+      "col_1": "Adobe Character Animator",
+      "col_2": "https://www.adobe.com/products/character-animator.html",
+      "col_3": "Automatically animates a 2D character's mouth from audio, with webcam-based facial tracking and performance recording.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e3af25c-f698-83ba-a2c6-0150fbde619e",
+      "col_1": "Rhubarb Lip Sync",
+      "col_2": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "col_3": "Free, open-source tool that analyzes dialogue audio and generates mouth-cue timings for 2D character animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7deaf25c-f698-829b-be1c-01e09c3dc6a7",
+      "col_1": "Toon Boom Harmony",
+      "col_2": "https://www.toonboom.com/products/harmony",
+      "col_3": "Professional 2D animation software supporting mouth charts, drawing substitutions, and dialogue synchronization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c50af25c-f698-8330-8b0d-81c20fa2c188",
+      "col_1": "Papagayo-NG",
+      "col_2": "https://github.com/morevnaproject/papagayo-ng",
+      "col_3": "Open-source phoneme-based lip-sync tool for timing mouth shapes to recorded dialogue.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

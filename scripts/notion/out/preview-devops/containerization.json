@@ -1,0 +1,124 @@
+{
+  "slug": "containerization",
+  "notionId": "e4eaf25c-f698-8215-b307-81f939b1adaf",
+  "dbId": "bd6af25c-f698-8273-9c6f-812870278107",
+  "pageId": "c8501fc8-82f7-4a11-8c27-d07432402fc0",
+  "pageTitle": "Containerization Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a59af25c-f698-829f-801e-8193ef106fa8",
+      "col_1": "nerdctl",
+      "col_2": "Official Site",
+      "col_3": "Docker-compatible CLI for containerd with additional features like lazy-pulling and encrypted images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5eaf25c-f698-835e-ace4-016d9f7c9a37",
+      "col_1": "Buildah",
+      "col_2": "https://buildah.io/",
+      "col_3": "OCI container image builder that does not require a running Docker daemon, suitable for rootless CI builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "990af25c-f698-824a-adb5-011392fd4cfb",
+      "col_1": "containerd",
+      "col_2": "https://containerd.io/",
+      "col_3": "Industry-standard container runtime used by Docker and Kubernetes as the low-level execution engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80baf25c-f698-83c9-99e4-01ad011e1591",
+      "col_1": "Lima",
+      "col_2": "https://lima-vm.io/",
+      "col_3": "Linux virtual machine manager for macOS enabling containerd and other Linux container tools without Docker Desktop.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-82c9-b31e-0101f14216a4",
+      "col_1": "Colima",
+      "col_2": "https://colima.run/",
+      "col_3": "Minimal container runtime for macOS and Linux with Docker and containerd support via Lima.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85faf25c-f698-82ad-b3f9-818c662a02a4",
+      "col_1": "Docker",
+      "col_2": "https://www.docker.com/",
+      "col_3": "The industry-standard container platform for building, shipping, and running containerised applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffdaf25c-f698-824c-805c-01d504e87b90",
+      "col_1": "Podman",
+      "col_2": "https://podman.io/",
+      "col_3": "Daemonless, rootless container engine compatible with Docker CLI for security-conscious environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "088af25c-f698-83e1-ae10-8176532c4ea6",
+      "col_1": "Finch",
+      "col_2": "Official Site",
+      "col_3": "AWS-developed open-source container development CLI for macOS built on Lima, nerdctl, and containerd.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

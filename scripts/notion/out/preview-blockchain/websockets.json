@@ -1,0 +1,103 @@
+{
+  "slug": "websockets",
+  "notionId": "cffaf25c-f698-82ec-8e38-019ca4df6d98",
+  "dbId": "0adaf25c-f698-83f7-a245-81e3e6c9c90b",
+  "pageId": "173571c8-3bc5-4ebf-8da4-31515013686c",
+  "pageTitle": "WebSocket & Real-Time Blockchain Connections",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "993af25c-f698-831b-b6c8-012ced373caa",
+      "col_1": "Helius WebSockets",
+      "col_2": "https://www.helius.dev/docs/api-reference/rpc/websocket",
+      "col_3": "Provides real-time Solana account, transaction-log, program, and signature notifications through Solana's WebSocket subscription methods. Useful for Solana dApps and monitoring on-chain activity.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5baf25c-f698-8313-acac-01dbb0f9cefc",
+      "col_1": "Ethereum WebSocket Tutorial",
+      "col_2": "https://ethereum.org/developers/tutorials/using-websockets/",
+      "col_3": "An educational guide to connecting to an Ethereum WebSocket endpoint and using subscriptions to receive blockchain updates. Good for learning the underlying concepts before choosing a provider.\n\nethereum.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-8266-8710-0170d8703b1c",
+      "col_1": "Alchemy Subscription API",
+      "col_2": "https://www.alchemy.com/docs/reference/subscription-api",
+      "col_3": "Provides WebSocket subscriptions for new blocks, transaction activity, smart contract logs, and account updates across supported networks. A practical managed option for building real-time blockchain applications.\n\nAlchemy Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97daf25c-f698-83a4-b415-0160bf71d722",
+      "col_1": "viem WebSocket Transport",
+      "col_2": "https://viem.sh/docs/clients/transports/websocket",
+      "col_3": "Connects TypeScript applications to blockchain RPC endpoints over WebSockets. Supports subscription-based event watching and configurable reconnection behavior, making it useful for EVM dApps.\n\nViem",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e78af25c-f698-8212-a922-0143bcc675e3",
+      "col_1": "Geth Pub/Sub",
+      "col_2": "https://geth.ethereum.org/docs/interacting-with-geth/rpc/pubsub",
+      "col_3": "Lets applications subscribe to Ethereum node events, including new block headers and matching contract logs. Useful when running your own Geth node and needing direct access to real-time chain updates.\n\ngo-ethereum",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

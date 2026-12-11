@@ -1,0 +1,117 @@
+{
+  "slug": "tradeintelligence",
+  "notionId": "9c9af25c-f698-83e3-8e38-01b10ae5888c",
+  "dbId": "a2faf25c-f698-82bf-b276-812bef91baad",
+  "pageId": "9bde20b6-5a19-4fc0-a97a-1a80324391a1",
+  "pageTitle": "Paid / Commercial Trade Intelligence Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Platform",
+      "notionName": "Platform",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "What It Provides",
+      "notionName": "What It Provides",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b20af25c-f698-8381-8793-8143d5749af9",
+      "col_1": "Panjiva",
+      "col_2": "https://www.panjiva.com/",
+      "col_3": "Supply chain intelligence (S&P Global)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "213af25c-f698-8246-94c0-81b7b8d125e2",
+      "col_1": "TradeInt",
+      "col_2": "https://tradeint.com/",
+      "col_3": "Indian customs data analytics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "914af25c-f698-8384-a1e0-81954fb07e12",
+      "col_1": "Zauba",
+      "col_2": "https://www.zauba.com/",
+      "col_3": "Indian customs import/export data",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c4af25c-f698-821d-a3ba-81b249ff4066",
+      "col_1": "Cybex Exim",
+      "col_2": "https://www.cybex.in/",
+      "col_3": "Indian shipment data",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-83ab-9858-01e386247446",
+      "col_1": "ImportGenius",
+      "col_2": "https://www.importgenius.com/",
+      "col_3": "US import records, bill of lading data",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "355af25c-f698-820c-a35b-01f2754d2af8",
+      "col_1": "Export Genius",
+      "col_2": "https://www.exportgenius.in/",
+      "col_3": "Shipment-level data, buyer-supplier mapping",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0aaf25c-f698-8353-92e2-817b86dde0a1",
+      "col_1": "Volza",
+      "col_2": "https://www.volza.com/",
+      "col_3": "Global buyer discovery, trade data",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

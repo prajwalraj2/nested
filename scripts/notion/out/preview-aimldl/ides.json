@@ -1,0 +1,152 @@
+{
+  "slug": "ides",
+  "notionId": "999af25c-f698-83c1-b739-01a0ab3610e6",
+  "dbId": "eacaf25c-f698-82cb-ae1a-01c7cb2267ee",
+  "pageId": "483806fd-22d9-43f7-a83e-60fbf12fa243",
+  "pageTitle": "IDEs & Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a41af25c-f698-8298-9e4f-0106a9490e6d",
+      "col_1": "IntelliJ IDEA",
+      "col_2": "https://www.jetbrains.com/idea/",
+      "col_3": "Full-featured IDE for JVM development, useful for Java-based ML projects and supported language plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51aaf25c-f698-824d-b88d-8129d1c1416e",
+      "col_1": "Eclipse IDE",
+      "col_2": "https://eclipseide.org/",
+      "col_3": "Extensible IDE that supports Java and other languages, with additional plugins for Python and scientific projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49caf25c-f698-821b-8835-8185f4631c0f",
+      "col_1": "IDLE",
+      "col_2": "https://docs.python.org/3/library/idle.html",
+      "col_3": "Python's bundled learning and development environment, useful for basic scripts and experimentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee0af25c-f698-8311-b8dc-81da12093a50",
+      "col_1": "Thonny",
+      "col_2": "https://thonny.org/",
+      "col_3": "Beginner-friendly Python IDE with a simple debugger and clear views of program execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70caf25c-f698-837b-a0a5-81454f885832",
+      "col_1": "JupyterLab",
+      "col_2": "https://jupyter.org/",
+      "col_3": "Browser-based interactive development environment; its notebook-specific capabilities will be covered in subsection 1.3.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e11af25c-f698-834d-b952-81004cc2223e",
+      "col_1": "RStudio",
+      "col_2": "https://posit.co/products/open-source/rstudio/",
+      "col_3": "IDE for R programming, statistical analysis, visualization, and reproducible research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d86af25c-f698-83c3-bfd6-81f1cffbaeb5",
+      "col_1": "Positron",
+      "col_2": "https://positron.posit.co/",
+      "col_3": "Data science IDE with integrated workflows for Python and R, including interactive data exploration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cbaf25c-f698-83db-8838-01a58e1629ac",
+      "col_1": "Spyder",
+      "col_2": "https://www.spyder-ide.org/",
+      "col_3": "Scientific Python IDE with an interactive console, variable explorer, and tools for numerical analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f78af25c-f698-833e-91e1-01f349797d2f",
+      "col_1": "PyCharm",
+      "col_2": "https://www.jetbrains.com/pycharm/",
+      "col_3": "Python-focused IDE with code navigation, debugging, testing, refactoring, and project management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39caf25c-f698-8376-b9b3-01576a7af0e1",
+      "col_1": "Visual Studio Code",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Extensible code editor with Python support, debugging, Git integration, and ML development extensions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfbaf25c-f698-8315-bb13-0191cc8173a6",
+      "col_1": "Notepad++",
+      "col_2": "https://notepad-plus-plus.org/",
+      "col_3": "Lightweight Windows code editor useful for scripts, configuration files, and quick edits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-8334-b07f-8164aa794c4e",
+      "col_1": "Visual Studio",
+      "col_2": "https://visualstudio.microsoft.com/",
+      "col_3": "Full IDE suited to C++, .NET, and performance-oriented AI/ML application development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

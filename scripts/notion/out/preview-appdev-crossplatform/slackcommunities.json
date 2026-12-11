@@ -1,0 +1,103 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "993af25c-f698-830e-ac10-81d75fa66335",
+  "dbId": "c72af25c-f698-836b-9c4d-01fa3e478e14",
+  "pageId": "47f43613-4f07-463f-8459-de64bf52733b",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "defaf25c-f698-83e0-869d-013a05db5b8b",
+      "col_1": "Kotlin Slack",
+      "col_2": "https://surveys.jetbrains.com/s3/kotlin-slack-sign-up",
+      "col_3": "Official Kotlin Slack community with channels for Kotlin Multiplatform and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9deaf25c-f698-83e6-a930-81a832b478fb",
+      "col_1": "Flutter Community",
+      "col_2": "https://fluttercommunity.dev/",
+      "col_3": "Community for Flutter developers sharing knowledge, packages, projects, and development practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-8214-bbdf-814573ce92bb",
+      "col_1": "Reactiflux",
+      "col_2": "https://www.reactiflux.com/",
+      "col_3": "Large React community with discussions covering React Native and the wider React ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11aaf25c-f698-8217-80af-81720439c25c",
+      "col_1": "React Native Community",
+      "col_2": "https://www.reactnativecommunity.org/",
+      "col_3": "Community supporting React Native developers, libraries, and open-source projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c0af25c-f698-83d3-99d0-01826a07ba43",
+      "col_1": "Mobile Dev Memo",
+      "col_2": "https://mobile-dev-memo.slack.com/",
+      "col_3": "Mobile Dev Memo is a Slack community for mobile developers to share knowledge, discuss industry trends, and collaborate.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

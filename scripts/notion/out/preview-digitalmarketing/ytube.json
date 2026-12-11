@@ -1,0 +1,300 @@
+{
+  "slug": "ytube",
+  "notionId": "cbcaf25c-f698-8265-a0f7-8177a255d55d",
+  "dbId": "f4baf25c-f698-82f7-a4cc-81c7ce0a3fe3",
+  "pageId": "c8260ff5-52d5-4d8f-b003-4d6bf8308d69",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "5e6af25c-f698-8210-a296-81488d129b42",
+      "col_1": "Marketing Fundas",
+      "col_2": "https://www.youtube.com/@MarketingFundas",
+      "col_3": "Hindi",
+      "col_4": "Marketing education covering digital marketing, advertising, branding, marketing concepts, business strategy, and practical examples.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ab3af25c-f698-82bc-8c2e-0138f9e4d706",
+      "col_1": "Sorav Jain",
+      "col_2": "https://www.youtube.com/@SoravJain",
+      "col_3": "English",
+      "col_4": "Digital marketing, social media marketing, content strategy, personal branding, Instagram marketing, and marketing trends.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f83af25c-f698-822b-9b0e-01e02b8902dd",
+      "col_1": "Loves Data",
+      "col_2": "https://www.youtube.com/@LovesData",
+      "col_3": "English",
+      "col_4": "Digital analytics tutorials covering GA4, Google Tag Manager, Looker Studio, measurement, reporting, and data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b84af25c-f698-8368-af89-01944bbe6dd3",
+      "col_1": "Analytics Mania",
+      "col_2": "https://www.youtube.com/@AnalyticsMania",
+      "col_3": "English",
+      "col_4": "Google Analytics and Google Tag Manager tutorials covering GA4, tracking, events, measurement, and analytics implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a02af25c-f698-829c-9135-01d102b8c566",
+      "col_1": "MeasureSchool",
+      "col_2": "https://www.youtube.com/@MeasureSchool",
+      "col_3": "English",
+      "col_4": "Marketing analytics tutorials covering Google Analytics, Google Tag Manager, tracking, conversion measurement, and data collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "906af25c-f698-8320-ae0a-0123134020fe",
+      "col_1": "Surfside PPC",
+      "col_2": "https://www.youtube.com/@SurfsidePPC",
+      "col_3": "English",
+      "col_4": "Practical tutorials covering Google Ads, Microsoft Ads, PPC campaigns, keyword research, conversion tracking, and paid search optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14aaf25c-f698-83af-8568-816c7ba33580",
+      "col_1": "Google Search Central",
+      "col_2": "https://www.youtube.com/@GoogleSearchCentral",
+      "col_3": "English",
+      "col_4": "Official Google guidance on Search, SEO, crawling, indexing, structured data, Search Console, and website visibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e6af25c-f698-83ff-898c-018efe71facd",
+      "col_1": "Income School",
+      "col_2": "https://www.youtube.com/@IncomeSchool",
+      "col_3": "English",
+      "col_4": "Internet marketing, blogging, SEO, website growth, content creation, and YouTube strategies for building online businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f4af25c-f698-826a-ac71-015cc24957ec",
+      "col_1": "Search Engine Journal",
+      "col_2": "https://www.youtube.com/@SearchEngineJournal",
+      "col_3": "English",
+      "col_4": "Digital marketing and search education covering SEO, PPC, content marketing, social media, and the latest search industry developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cbaf25c-f698-8340-ba54-01692ba7f131",
+      "col_1": "HubSpot Marketing",
+      "col_2": "https://www.youtube.com/@HubSpotMarketing",
+      "col_3": "English",
+      "col_4": "Marketing education covering social media, email marketing, SEO, paid advertising, content, business trends, and inbound marketing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "657af25c-f698-8336-b3d0-0190ae271f46",
+      "col_1": "Search Engine Land",
+      "col_2": "https://www.youtube.com/@SearchEngineLand",
+      "col_3": "English",
+      "col_4": "Search marketing news and education covering SEO, PPC, Google updates, AI search, paid advertising, and industry trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b53af25c-f698-837e-8542-018c64b402d2",
+      "col_1": "Google Analytics",
+      "col_2": "https://www.youtube.com/@GoogleAnalytics",
+      "col_3": "English",
+      "col_4": "Official Google Analytics channel covering analytics, Google Tag Manager, Google Tag, product updates, and measurement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "861af25c-f698-8384-bb47-01959635a692",
+      "col_1": "Moz",
+      "col_2": "https://www.youtube.com/@Moz",
+      "col_3": "English",
+      "col_4": "SEO education covering search strategy, technical SEO, keyword research, link building, content, and search industry insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eaaf25c-f698-822d-85aa-81379a1bd17b",
+      "col_1": "Google Ads",
+      "col_2": "https://www.youtube.com/@GoogleAds",
+      "col_3": "English",
+      "col_4": "Official Google Ads channel featuring tutorials, how-to guides, customer success stories, product updates, and advertising best practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2eaf25c-f698-833c-b480-01de7bcd3ce6",
+      "col_1": "Web Trainings Academy",
+      "col_2": "https://www.youtube.com/@webtrainings",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing, SEO, Google Ads, social media marketing, online business, entrepreneurship, and practical marketing training.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "18aaf25c-f698-8275-926a-810eb136bfa7",
+      "col_1": "Digital Scholar",
+      "col_2": "https://www.youtube.com/@DigitalScholarInstitute",
+      "col_3": "English",
+      "col_4": "Digital marketing education covering SEO, performance marketing, social media, content, analytics, and other digital skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f4af25c-f698-82ce-879a-81312a11ec8a",
+      "col_1": "Umar Tazkeer",
+      "col_2": "https://www.youtube.com/@UmarTazkeer",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing tutorials covering Google Ads, Facebook Ads, SEO, funnels, marketing fundamentals, and performance marketing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "654af25c-f698-825a-bbef-0114abaa9a37",
+      "col_1": "Digital Marketing Guruji",
+      "col_2": "https://www.youtube.com/@Digitalmarketingguruji",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing tutorials covering Facebook Ads, Google Ads, blogging, email marketing, and online business.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4b8af25c-f698-824f-9416-01ab823c4199",
+      "col_1": "Social Media Examiner",
+      "col_2": "https://www.youtube.com/@SocialMediaExaminer",
+      "col_3": "English",
+      "col_4": "Social media marketing strategies covering customer engagement, traffic generation, awareness, content, platforms, and social selling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80daf25c-f698-832f-9db5-01f98a5bc3a8",
+      "col_1": "Dheeraj Thukral",
+      "col_2": "https://www.youtube.com/@DheerajThukral",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing roadmaps, social media marketing, performance marketing, and practical career guidance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "57caf25c-f698-82e6-ab04-812dc30feba0",
+      "col_1": "Senator We Run Ads",
+      "col_2": "https://www.youtube.com/@SenatorWeRunAds",
+      "col_3": "English",
+      "col_4": "Online advertising, performance marketing, paid acquisition, advertising technology, and digital advertising strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c16af25c-f698-837e-a9f6-019711430cd0",
+      "col_1": "Brian Dean",
+      "col_2": "https://www.youtube.com/@BrianDean",
+      "col_3": "English",
+      "col_4": "SEO and link-building strategies, Google ranking techniques, content marketing, and YouTube SEO.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f42af25c-f698-8222-8a1f-81c82c97084a",
+      "col_1": "Semrush",
+      "col_2": "https://www.youtube.com/@semrush",
+      "col_3": "English",
+      "col_4": "Digital marketing education featuring SEO tutorials, case studies, keyword research, content marketing, competitive research, and Semrush tool guides.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "923af25c-f698-83c4-893a-8153263ee4ee",
+      "col_1": "Alex Hormozi",
+      "col_2": "https://www.youtube.com/@AlexHormozi",
+      "col_3": "English",
+      "col_4": "Business growth, online marketing, copywriting, customer acquisition, sales, and strategies for building service-based businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f3af25c-f698-8335-9617-812d90dc21f3",
+      "col_1": "Neil Patel",
+      "col_2": "https://www.youtube.com/@neilpatel",
+      "col_3": "English",
+      "col_4": "Digital marketing tutorials covering SEO, online marketing, content marketing, email marketing, traffic generation, and business growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cceaf25c-f698-83d1-9fbd-0120126d128c",
+      "col_1": "Ahrefs",
+      "col_2": "https://www.youtube.com/@AhrefsCom",
+      "col_3": "English",
+      "col_4": "Actionable tutorials covering SEO, keyword research, link building, content marketing, technical SEO, YouTube SEO, and digital marketing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bcaf25c-f698-8278-926c-81a81345a919",
+      "col_1": "Magnetic Marketing",
+      "col_2": "https://www.youtube.com/@Magnetic_Marketing",
+      "col_3": "English",
+      "col_4": "Marketing psychology, advertising, copywriting, direct response marketing, and marketing-focused discussions and podcasts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 19
+}

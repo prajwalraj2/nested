@@ -1,0 +1,152 @@
+{
+  "slug": "remotevideo",
+  "notionId": "358af25c-f698-8248-88fc-810767c5a7cf",
+  "dbId": "f3eaf25c-f698-8208-bfde-019b4c666d26",
+  "pageId": "667bfd50-a533-4124-9f35-4be02bd385b2",
+  "pageTitle": "Remote video interview recording",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d81af25c-f698-82d0-a328-81902ee463cc",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Free production and recording software that can capture remote guest feeds when configured with compatible sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d6af25c-f698-8224-8287-819c6e6d6b18",
+      "col_1": "VDO.Ninja",
+      "col_2": "https://vdo.ninja/",
+      "col_3": "Browser-based video contribution tool that can bring remote guests into a production setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd4af25c-f698-830b-82fc-81475955fa02",
+      "col_1": "Streamlabs Talk Studio",
+      "col_2": "https://streamlabs.com/",
+      "col_3": "Browser-based guest interviews and video production for creators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c2af25c-f698-8210-a931-81e6da67a61a",
+      "col_1": "Zoom Recording Studio",
+      "col_2": "https://www.zoom.com/en/products/webinars/use-cases/podcasting/",
+      "col_3": "Recording workflow for video podcasts and remote guest interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32caf25c-f698-83c4-b28d-813973ae9695",
+      "col_1": "Async",
+      "col_2": "https://async.com/",
+      "col_3": "Video interview recording with local capture and post-production features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-8290-bfc4-01a032344041",
+      "col_1": "Rechalo",
+      "col_2": "https://rechalo.com/",
+      "col_3": "Remote video interview recording with separate audio and video tracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c1af25c-f698-8255-bb33-0166f6b2b226",
+      "col_1": "Waveroom",
+      "col_2": "https://www.waveroom.com/",
+      "col_3": "Browser-based video and audio recording with separate tracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a0af25c-f698-8206-b10e-81a06b53e515",
+      "col_1": "Boomcaster",
+      "col_2": "https://boomcaster.com/",
+      "col_3": "Remote video recording with production controls for hosts and teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "983af25c-f698-8204-bbe9-017aaac185c2",
+      "col_1": "StreamYard",
+      "col_2": "https://streamyard.com/",
+      "col_3": "Browser studio for video interviews, guest conversations and live shows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b1af25c-f698-8223-b22c-0102661fb2a6",
+      "col_1": "SquadCast by Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Remote recording integrated with a transcript-based editing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-82ef-9baa-01c2d7b76489",
+      "col_1": "Zencastr",
+      "col_2": "https://zencastr.com/",
+      "col_3": "Remote video and audio recording for podcasts and creator interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-83f8-82f6-0195d672d9e9",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/",
+      "col_3": "Records remote video interviews with separate participant tracks for editing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

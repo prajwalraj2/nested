@@ -1,0 +1,124 @@
+{
+  "slug": "realitycapture",
+  "notionId": "420af25c-f698-8055-b6c0-d74cbcc4828a",
+  "dbId": "b74af25c-f698-837b-bd87-01ab27d7f786",
+  "pageId": "ea4898ed-c64d-44d1-9baf-f4cb12c11def",
+  "pageTitle": "Reality Capture & Reconstruction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2e2af25c-f698-83fa-9889-016f82ce9b33",
+      "col_1": "CloudCompare",
+      "col_2": "https://www.cloudcompare.org/",
+      "col_3": "Free, open-source software for aligning, comparing, segmenting, and processing large point clouds and 3D meshes. Useful for validating reconstructed environments.\n\nPresentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef3af25c-f698-83af-9b85-01aaf24ec692",
+      "col_1": "Leica Cyclone 3DR",
+      "col_2": "https://rcdocs.leica-geosystems.com/",
+      "col_3": "Reality-capture processing for 3D modeling, inspection, verification, and reporting using captured scan data. Open the documentation to find the Cyclone 3DR resources.\n\nrcdocs.leica-geosystems.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "836af25c-f698-8359-9cf0-81ef0081b8c1",
+      "col_1": "OpenDroneMap",
+      "col_2": "https://www.opendronemap.org/",
+      "col_3": "Reconstructs georeferenced 3D models, point clouds, and terrain products from drone imagery, particularly for large outdoor environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9faf25c-f698-83f3-8927-01a843043f86",
+      "col_1": "Meshroom",
+      "col_2": "https://alicevision.org/",
+      "col_3": "Open-source reconstruction pipeline that converts photographs into 3D models using photogrammetry. Best for image-based reconstruction rather than laser-scan registration.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35faf25c-f698-8250-99b2-81c533a6d0e3",
+      "col_1": "Agisoft Metashape",
+      "col_2": "https://www.agisoft.com/",
+      "col_3": "Reconstructs textured 3D models, point clouds, and other spatial outputs from photographs, supporting environment digitization and visualization workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd1af25c-f698-839d-90f7-81bef56a5edf",
+      "col_1": "Leica Cyclone REGISTER 360 PLUS",
+      "col_2": "https://dr.leica-geosystems.com/products/laser-scanners/software/leica-cyclone/leica-cyclone-register-360",
+      "col_3": "Registers multiple laser scans into a unified point cloud, preparing captured spaces for further processing and modeling.\n\nrcdocs.leica-geosystems.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12caf25c-f698-835c-a04e-01f90c9f0721",
+      "col_1": "Trimble Reality Capture",
+      "col_2": "https://geospatial.trimble.com/en/products/software/trimble-reality-capture",
+      "col_3": "Cloud-based platform for managing and reviewing point clouds, panoramic imagery, maps, and design models. Useful for digital-twin and built-environment workflows.\n\nTrimble Geospatial",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cddaf25c-f698-82a9-9c95-013f1bcbc3f4",
+      "col_1": "FARO SCENE",
+      "col_2": "https://www.faro.com/en/Products/Software/SCENE-Software",
+      "col_3": "Processes and registers laser scans into detailed point clouds. Includes VR viewing capabilities for exploring captured environments.\n\nFARO",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "networking",
+  "notionId": "99faf25c-f698-83ea-9d6a-01457d30dad2",
+  "dbId": "4dfaf25c-f698-8270-8a19-01ebfcbdfd1b",
+  "pageId": "e1966f90-1b67-4d99-b8f5-561890cebbe1",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Text",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "d22af25c-f698-8345-ac3a-81d9bc9290f0",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration and ticketing platform for tech conferences, workshops, meetups, and professional events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f86af25c-f698-8222-bd7c-01e162d9f1f3",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Event platform for discovering and hosting tech events, conferences, workshops, and community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fbaf25c-f698-82ec-9bbe-81552210661c",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/find/?keywords=devops&location=in--India--Bangalore",
+      "col_3": "Community platform for discovering and joining local tech groups, meetups, workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ffaf25c-f698-8268-b6c6-81200e744028",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/d/india--bangalore/devops/",
+      "col_3": "Event discovery and ticketing platform for tech conferences, workshops, meetups, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8daf25c-f698-825e-ac11-01455746f2e0",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/",
+      "col_3": "Community platform for discovering tech events, developer communities, workshops, and networking opportunities.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

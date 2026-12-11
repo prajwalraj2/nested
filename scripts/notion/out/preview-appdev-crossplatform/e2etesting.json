@@ -1,0 +1,208 @@
+{
+  "slug": "e2etesting",
+  "notionId": "8beaf25c-f698-83a1-b279-01dd1abc34ec",
+  "dbId": "f46af25c-f698-8310-9576-01be0489989d",
+  "pageId": "70e6f515-68c2-482f-9937-399d67766786",
+  "pageTitle": "Integration & End-to-End Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9a5af25c-f698-83b2-9d37-81cc02084a12",
+      "col_1": "Newman",
+      "col_2": "https://learning.postman.com/docs/collections/using-newman-cli/command-line-integration-with-newman/",
+      "col_3": "Command-line runner for executing Postman collections in automated test and CI workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "126af25c-f698-8268-81bd-0131009bf818",
+      "col_1": "Testcontainers",
+      "col_2": "https://testcontainers.com/",
+      "col_3": "Runs disposable containerized dependencies, such as databases and message brokers, for repeatable integration tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a3af25c-f698-8213-b0e3-812dfbbce5c3",
+      "col_1": "MockServer",
+      "col_2": "https://www.mock-server.com/",
+      "col_3": "Mocking and proxy tool for simulating external services during integration and API testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6abaf25c-f698-824f-a5b0-0191fdfd5eb4",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "API simulation and service virtualization tool for testing integrations against controlled HTTP responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e94af25c-f698-83e8-9a6e-01919e70d599",
+      "col_1": "Pact",
+      "col_2": "https://pact.io/",
+      "col_3": "Contract testing framework that checks whether API consumers and providers agree on their expected interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffdaf25c-f698-824b-a3bf-8145d85d22e5",
+      "col_1": "REST Assured",
+      "col_2": "https://rest-assured.io/",
+      "col_3": "Java library for testing REST APIs and verifying request and response behavior in integration tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40aaf25c-f698-82f0-8a42-01313673bbfc",
+      "col_1": "Karate",
+      "col_2": "https://karatelabs.io/",
+      "col_3": "Testing framework for API, integration, and web automation, with support for readable test scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa2af25c-f698-8354-8c7b-015198683c09",
+      "col_1": "XCUITest",
+      "col_2": "https://developer.apple.com/documentation/xctest",
+      "col_3": "Apple's UI testing technology for automating interactions with application interfaces on supported Apple platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4eeaf25c-f698-8221-a2f0-812ee8e3da9c",
+      "col_1": "XCTest UI Testing",
+      "col_2": "https://developer.apple.com/documentation/xctest/user_interface_tests",
+      "col_3": "Apple's UI automation capabilities for testing user interactions and workflows in iOS and other Apple-platform apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "821af25c-f698-8334-8bb4-01f31fa1e7b3",
+      "col_1": "UI Automator",
+      "col_2": "https://developer.android.com/training/testing/other-components/ui-automator",
+      "col_3": "Android automation framework for interacting with app interfaces and system UI beyond a single application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "840af25c-f698-82ba-a25d-013a3990e679",
+      "col_1": "Espresso",
+      "col_2": "https://developer.android.com/training/testing/espresso",
+      "col_3": "Android UI testing framework for validating interactions and assertions within native application screens.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0faf25c-f698-8250-a843-813904865013",
+      "col_1": "Android Instrumented Tests",
+      "col_2": "https://developer.android.com/training/testing/instrumented-tests",
+      "col_3": "Android testing approach for executing tests on devices or emulators with access to the Android framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "141af25c-f698-82a3-bf5d-0133a989ade8",
+      "col_1": "Flutter Integration Test",
+      "col_2": "https://docs.flutter.dev/cookbook/testing/integration/introduction",
+      "col_3": "Flutter's integration testing framework for validating complete app workflows on devices and emulators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "512af25c-f698-83f9-bb63-81644da4725e",
+      "col_1": "Selenium",
+      "col_2": "https://www.selenium.dev/",
+      "col_3": "Browser automation framework for testing web applications across browsers and operating systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "466af25c-f698-83c2-8c01-015e8afdc8f4",
+      "col_1": "WebdriverIO",
+      "col_2": "https://webdriver.io/",
+      "col_3": "Automation framework for browser and mobile application testing, including integrations with Appium.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a7af25c-f698-82c3-a6a9-01ed41f83ea0",
+      "col_1": "Cypress",
+      "col_2": "https://www.cypress.io/",
+      "col_3": "End-to-end testing framework for web applications with interactive debugging and automatic waiting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "090af25c-f698-8271-b99f-81047a84c8cf",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Browser automation and end-to-end testing framework for web applications, including web-based cross-platform app interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5aaf25c-f698-8218-807d-01afac4b4e86",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/",
+      "col_3": "Cross-platform automation framework for testing native, hybrid, and mobile web applications on Android and iOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80faf25c-f698-8213-9dee-81c1819f5a8c",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "End-to-end testing framework designed for React Native applications, with synchronization between tests and app activity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "312af25c-f698-832c-96ce-81fad694794d",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.mobile.dev/",
+      "col_3": "Mobile UI automation framework for testing complete user flows across Android and iOS, with readable flow definitions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

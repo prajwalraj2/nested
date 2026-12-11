@@ -1,0 +1,133 @@
+{
+  "slug": "dialogs",
+  "notionId": "550af25c-f698-82af-b828-01b06a9e2a15",
+  "dbId": "f44af25c-f698-8361-9f7c-01c979f212b0",
+  "pageId": "cfde7d47-369e-4c53-99fc-2f46d745a3e5",
+  "pageTitle": "Bottom Sheets, Dialogs, Menus & UI Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "99caf25c-f698-82c5-83f3-81993f011701",
+      "col_1": "Material Components for Android",
+      "col_2": "https://github.com/material-components/material-components-android",
+      "col_3": "View/XML components for Material-style dialogs, popup menus, snackbars, and bottom sheets. Useful for traditional Android layouts; review the project's maintenance status and compatibility before selecting it for a new app. GitHub+2",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "985af25c-f698-83ef-a1e1-81dc117ee085",
+      "col_1": "Sheets-Compose-Dialogs",
+      "col_2": "https://github.com/maxkeppeler/sheets-compose-dialogs",
+      "col_3": "Compose library offering reusable dialog, popup, and bottom-sheet interfaces for common use cases, including lists, options, color selection, ratings, and date/time selection. Check its release activity and Compose compatibility before adoption. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0eaf25c-f698-8304-9207-81e942ec920c",
+      "col_1": "AndroidX Snackbar",
+      "col_2": "https://developer.android.com/reference/com/google/android/material/snackbar/Snackbar",
+      "col_3": "Displays brief feedback messages, optionally with an action such as Undo or Retry. Commonly used for save confirmations, network errors, and reversible actions in View-based apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-8287-99f6-0178c081ca4c",
+      "col_1": "Compose Bottom Sheets",
+      "col_2": "https://developer.android.com/develop/ui/compose/components/bottom-sheets",
+      "col_3": "Official ModalBottomSheet and sheet-state APIs for presenting secondary content from the bottom of the screen. Suitable for filters, quick actions, and contextual controls without a third-party library. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a40af25c-f698-8258-a26a-0169fe4a2413",
+      "col_1": "AndroidX DialogFragment",
+      "col_2": "https://developer.android.com/guide/fragments/dialogs",
+      "col_3": "Lifecycle-aware dialog hosting for View-based Android applications. Useful for confirmation dialogs, custom dialog layouts, and dialogs that need to integrate with the Fragment lifecycle.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f04af25c-f698-8332-9959-81b261182a93",
+      "col_1": "Compose Material 3 Snackbar",
+      "col_2": "https://developer.android.com/develop/ui/compose/components/snackbar",
+      "col_3": "Compose-native transient messages with support for actions and dismissal. Use for feedback without interrupting the current screen with a modal dialog.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-826b-8348-81d02ea3ffff",
+      "col_1": "BottomSheetDialog Compose",
+      "col_2": "https://github.com/workspace/bottomsheetdialog-compose",
+      "col_3": "Adds a Compose-friendly interface around a bottom-sheet dialog for projects needing dialog-window behavior. Its documented compatibility targets older Compose releases, so verify compatibility with your current stack before use. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73caf25c-f698-837f-a571-81b3bf1b5c29",
+      "col_1": "AndroidX PopupMenu",
+      "col_2": "https://developer.android.com/reference/androidx/appcompat/widget/PopupMenu",
+      "col_3": "Displays an anchored popup menu containing actions or options. Suitable for overflow menus, contextual actions, and compact option lists in View-based interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc9af25c-f698-83d3-b12d-81a85dd48f82",
+      "col_1": "Jetpack Compose Material 3 Components",
+      "col_2": "https://developer.android.com/develop/ui/compose/components",
+      "col_3": "Official Compose components including dialogs, dropdown menus, tooltips, and other standard UI elements. Prefer these built-in components before adding a third-party dependency. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "532af25c-f698-838b-84ff-817ff33748bf",
+      "col_1": "Compose Unstyled",
+      "col_2": "https://composeunstyled.com/",
+      "col_3": "Accessible, unstyled Compose components, including bottom sheets, dropdown menus, and animated dialogs. Useful when you want to control the visual design without building all interaction behavior yourself. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

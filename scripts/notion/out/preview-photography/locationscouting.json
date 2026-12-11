@@ -1,0 +1,145 @@
+{
+  "slug": "locationscouting",
+  "notionId": "e36af25c-f698-824e-9601-0102aecc1031",
+  "dbId": "963af25c-f698-827a-92f0-81dd9fd45684",
+  "pageId": "9638816c-eab2-4375-9c1c-014a84f6e333",
+  "pageTitle": "Location scouting and bookmarking tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a84af25c-f698-823a-94b3-01497f77af95",
+      "col_1": "AllTrails",
+      "col_2": "https://www.alltrails.com/",
+      "col_3": "Save trails and examine route distance, elevation, and access details for outdoor assignments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11aaf25c-f698-83c8-8753-0126eab858d2",
+      "col_1": "OsmAnd",
+      "col_2": "https://osmand.net/",
+      "col_3": "Use detailed offline maps, GPS navigation, and saved points for remote outdoor locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "534af25c-f698-823e-9331-01ba74c5050a",
+      "col_1": "Organic Maps",
+      "col_2": "https://organicmaps.app/",
+      "col_3": "Use offline maps for scouting and navigation in areas with weak mobile connectivity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-8325-bb4f-010f96bce386",
+      "col_1": "Google My Maps",
+      "col_2": "https://www.google.com/mymaps",
+      "col_3": "Create custom scouting maps with pins, layers, notes, and multiple locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fbaf25c-f698-82c3-b9a9-01d8cb3b0824",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Track locations using custom fields, map-related records, tags, scouting status, and project links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d8af25c-f698-8264-bf85-017dbce447ef",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Create a location database with coordinates, access notes, sample images, permits, and best shooting times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a1af25c-f698-83b4-a039-81acc46d837c",
+      "col_1": "Mapstr",
+      "col_2": "https://mapstr.com/",
+      "col_3": "Build a personal map of saved places with tags and notes for future visits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-8292-b35e-01c834793b97",
+      "col_1": "The Photographer's Ephemeris (TPE)",
+      "col_2": "https://photoephemeris.com/en/",
+      "col_3": "Save locations and assess light direction, terrain, sightlines, and sun or moon alignment on maps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9deaf25c-f698-8235-acff-81bf6f0ab452",
+      "col_1": "PhotoPills",
+      "col_2": "https://www.photopills.com/",
+      "col_3": "Save points of interest and use map-based planning to evaluate sun, moon, and Milky Way alignment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14caf25c-f698-8255-bc9d-011da5c8d356",
+      "col_1": "Google Earth Projects",
+      "col_2": "https://earth.google.com/",
+      "col_3": "Organize places, placemarks, and map views for planned shoots and scouting research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b24af25c-f698-8263-a708-813a2876f2f7",
+      "col_1": "Google Maps Lists",
+      "col_2": "https://maps.google.com/",
+      "col_3": "Save locations into custom lists, add notes, and revisit scouting candidates from a phone or computer.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

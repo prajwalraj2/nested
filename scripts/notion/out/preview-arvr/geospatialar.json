@@ -1,0 +1,103 @@
+{
+  "slug": "geospatialar",
+  "notionId": "420af25c-f698-8009-a13f-e0c311aabcd3",
+  "dbId": "146af25c-f698-821a-9ed3-01aa25fadd51",
+  "pageId": "c8e12bdb-f13c-409d-a61a-0fe469b4cd65",
+  "pageTitle": "Visual Positioning & Geospatial AR",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d84af25c-f698-8271-b565-81bdeb099bd8",
+      "col_1": "Immersal REST API",
+      "col_2": "https://developers.immersal.com/docs/rest-api/",
+      "col_3": "Enables applications to submit images for spatial-map construction, manage and retrieve maps, and perform cloud-based visual localization through API requests. Requires appropriate authentication for protected operations. developers.immersal.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "497af25c-f698-829a-8333-01309f814061",
+      "col_1": "Niantic Spatial VPS",
+      "col_2": "https://www.nianticspatial.com/docs/nsdk/features/lightship_vps/",
+      "col_3": "Uses visual localization against mapped real-world locations to estimate device position and orientation, enabling persistent AR content at supported locations. Check current VPS coverage and the recommended workflow for new projects. Niantic Spatial Platform",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca0af25c-f698-8255-b053-813d55e1965a",
+      "col_1": "Apple ARKit Geo Anchors",
+      "col_2": "https://developer.apple.com/documentation/arkit/argeoanchor",
+      "col_3": "Places AR content at geographic coordinates using latitude, longitude, and altitude. Requires supported Apple hardware and outdoor geotracking in supported regions. Apple Developer Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19baf25c-f698-8281-b85f-01966f7fce80",
+      "col_1": "ARCore Geospatial API",
+      "col_2": "https://developers.google.com/ar/develop/geospatial",
+      "col_3": "Google's location-based AR system combines GPS, device sensors, and Visual Positioning System (VPS) data to localize devices and anchor content at geographic locations. Supports Android, Unity, and other documented development workflows. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b94af25c-f698-82dc-a0c3-0106b55c59b7",
+      "col_1": "Immersal SDK",
+      "col_2": "https://developers.immersal.com/docs/immersal-sdk/",
+      "col_3": "Provides markerless spatial mapping and visual positioning to align digital content with mapped physical environments. Useful for indoor navigation, industrial maintenance, and large-space AR; supports mobile and additional platform-specific workflows. developers.immersal.com+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

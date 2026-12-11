@@ -1,0 +1,147 @@
+{
+  "slug": "aicodereview",
+  "notionId": "3dfaf25c-f698-837b-b5e8-017d2bde56cf",
+  "dbId": "505af25c-f698-8272-bcb1-81477ef634d9",
+  "pageId": "0697be2f-c4d0-4a7e-b649-d0219b437496",
+  "pageTitle": "AI Code Review & Refactoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "453af25c-f698-83c9-8a51-0199900d9674",
+      "col_1": "Refact.ai",
+      "col_2": "https://refact.ai/",
+      "col_3": "AI coding assistant with capabilities for understanding, improving, and refactoring existing code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "535af25c-f698-8376-9a3c-01ee7ffe57a7",
+      "col_1": "Codacy",
+      "col_2": "https://www.codacy.com/",
+      "col_3": "Automates code quality checks, identifies maintainability issues, and helps teams enforce consistent standards across repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a9af25c-f698-8286-a40c-01b38b01be0a",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Analyzes code for bugs, security vulnerabilities, and maintainability problems using static analysis and quality rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "363af25c-f698-82f6-bd04-812629130325",
+      "col_1": "Snyk Code",
+      "col_2": "https://snyk.io/product/snyk-code/",
+      "col_3": "AI-assisted static application security testing that detects vulnerabilities in source code and helps developers understand and remediate security issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-83f5-8e57-81c25ed8250c",
+      "col_1": "Graphite",
+      "col_2": "https://graphite.dev/",
+      "col_3": "Developer platform with AI-assisted code review and pull-request workflows, including tools for reviewing changes and managing stacked pull requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9daf25c-f698-828d-9223-01bbd6251660",
+      "col_1": "Greptile",
+      "col_2": "https://greptile.com/",
+      "col_3": "AI code reviewer designed to understand repository-wide context and identify potential issues across files and interconnected code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e7af25c-f698-82a0-9c8f-81d385e9e451",
+      "col_1": "Cursor Bugbot",
+      "col_2": "https://cursor.com/bugbot",
+      "col_3": "Automatically reviews pull requests for bugs, security issues, and code quality problems, with explanations and suggested fixes.\n\nCursor Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b10af25c-f698-82b1-b384-81a2c217c382",
+      "col_1": "GitHub Copilot Code Review",
+      "col_2": "https://github.com/features/copilot/code-review",
+      "col_3": "Reviews pull requests, flags potential bugs and security risks, and provides actionable suggestions and fixes within GitHub workflows.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-83f8-9c4a-01ded2b2470c",
+      "col_1": "Qodo",
+      "col_2": "https://www.qodo.ai/",
+      "col_3": "AI code review and quality platform that evaluates changes in repository context and helps enforce coding standards across development workflows.\n\nQodo",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00faf25c-f698-8342-bc0e-017de0caf71c",
+      "col_1": "Aider",
+      "col_2": "https://aider.chat/",
+      "col_3": "AI pair-programming tool that edits existing codebases through natural-language instructions, making it useful for targeted fixes and refactoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "017af25c-f698-829e-8da8-01adcad224b5",
+      "col_1": "CodeRabbit",
+      "col_2": "https://www.coderabbit.ai/",
+      "col_3": "AI-powered code reviewer that analyzes pull requests, highlights potential bugs, explains findings, and suggests improvements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7baf25c-f698-822c-9444-8197d982fa08",
+      "col_1": "Continue",
+      "col_2": "https://www.continue.dev/",
+      "col_3": "Open-source AI development tooling that supports codebase-aware assistance and configurable workflows for understanding and improving code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

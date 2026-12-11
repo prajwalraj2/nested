@@ -1,0 +1,173 @@
+{
+  "slug": "aicoding",
+  "notionId": "79eaf25c-f698-83f6-85b7-81fd16c486e2",
+  "dbId": "ce7af25c-f698-82c4-94e8-01f442bd95fe",
+  "pageId": "040b5860-de3b-4f5f-ba6d-5d7ac2abda13",
+  "pageTitle": "AI Coding Assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0e8af25c-f698-8296-81f7-01cd25869a9d",
+      "col_1": "OpenAI Codex",
+      "col_2": "https://openai.com/codex/",
+      "col_3": "AI coding agent for delegating coding tasks, working with repositories, and assisting with software development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51daf25c-f698-8383-bcf9-012a1a1f2a94",
+      "col_1": "Claude",
+      "col_2": "https://claude.ai/",
+      "col_3": "General-purpose AI assistant useful for reasoning through architecture, explaining unfamiliar code, generating implementations, and debugging cross-platform projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "390af25c-f698-83d1-a5de-016161d00ea2",
+      "col_1": "Replit",
+      "col_2": "https://replit.com/",
+      "col_3": "Browser-based development platform with AI assistance for building, editing, running, and testing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c42af25c-f698-82d5-9c7b-815e6e9868bd",
+      "col_1": "Sourcegraph Cody",
+      "col_2": "https://sourcegraph.com/cody",
+      "col_3": "AI coding assistant designed to help developers understand codebases, answer code questions, and generate or edit code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6aaf25c-f698-8317-8557-015531556a32",
+      "col_1": "Roo Code",
+      "col_2": "https://roocode.com/",
+      "col_3": "Open-source AI coding agent for IDE workflows, supporting codebase analysis, file editing, and tool-assisted development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c4af25c-f698-827b-9b7b-019e4803e25c",
+      "col_1": "Cline",
+      "col_2": "https://cline.bot/",
+      "col_3": "IDE-based coding agent that can inspect projects, edit files, execute commands, and help implement development tasks with user oversight.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ddaf25c-f698-834f-8938-01fb1a7c8745",
+      "col_1": "Aider",
+      "col_2": "https://aider.chat/",
+      "col_3": "Terminal-based AI pair-programming tool that edits code in existing Git repositories and works with supported language models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a0af25c-f698-836f-886c-81fe9e807108",
+      "col_1": "Continue",
+      "col_2": "https://www.continue.dev/",
+      "col_3": "Open-source AI coding assistant that integrates chat, autocomplete, and code editing into supported IDEs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8caf25c-f698-8274-a656-016264a80ae7",
+      "col_1": "Tabnine",
+      "col_2": "https://www.tabnine.com/",
+      "col_3": "AI coding assistant offering code completion and code-generation support across supported languages and development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e94af25c-f698-82a4-b8df-819836ea1c5c",
+      "col_1": "JetBrains AI Assistant",
+      "col_2": "https://www.jetbrains.com/ai/",
+      "col_3": "AI coding assistance integrated into supported JetBrains IDEs, including code generation, explanations, and refactoring support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b6af25c-f698-83ff-ae45-01f3526a8afd",
+      "col_1": "Amazon Q Developer",
+      "col_2": "https://aws.amazon.com/q/developer/",
+      "col_3": "AI assistant for code generation, debugging, code explanations, and AWS-related development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f1af25c-f698-8335-aacd-81471203cb9a",
+      "col_1": "Gemini Code Assist",
+      "col_2": "https://codeassist.google/",
+      "col_3": "AI coding assistant for generating, explaining, and completing code, with support for common development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66aaf25c-f698-820f-97ac-019fa98abad6",
+      "col_1": "Windsurf",
+      "col_2": "https://windsurf.com/",
+      "col_3": "AI-powered development environment designed for codebase-aware assistance and agentic coding workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "103af25c-f698-832d-a1fe-01bb11e345db",
+      "col_1": "Cursor",
+      "col_2": "https://cursor.com/",
+      "col_3": "AI-powered code editor with codebase-aware chat, multi-file editing, code generation, and refactoring capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab8af25c-f698-8262-9cfa-81e6ace49ceb",
+      "col_1": "GitHub Copilot",
+      "col_2": "https://github.com/features/copilot",
+      "col_3": "AI coding assistant for code completion, code generation, explanations, and development tasks within supported IDEs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

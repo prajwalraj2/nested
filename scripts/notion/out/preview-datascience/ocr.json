@@ -1,0 +1,145 @@
+{
+  "slug": "ocr",
+  "notionId": "61baf25c-f698-82b4-b56b-015565e7c5d0",
+  "dbId": "008af25c-f698-8328-9d53-8119e99516c7",
+  "pageId": "9058c635-d495-45ba-ae05-9f316f502199",
+  "pageTitle": "6. OCR & Document Vision",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "11daf25c-f698-829d-9f00-019ac34b39ae",
+      "col_1": "Azure AI Document Intelligence",
+      "col_2": "https://azure.microsoft.com/en-us/products/ai-services/ai-document-intelligence",
+      "col_3": "Extracts text, fields, tables, and structure from documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17baf25c-f698-8272-8da3-01b28ac95e08",
+      "col_1": "Google Cloud Vision",
+      "col_2": "https://cloud.google.com/vision",
+      "col_3": "Managed OCR and image analysis APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ffaf25c-f698-8375-8abf-816acfc00e56",
+      "col_1": "Docling",
+      "col_2": "https://github.com/docling-project/docling",
+      "col_3": "Converts documents into structured representations for downstream processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c1af25c-f698-83a9-b03f-01bf1ea155df",
+      "col_1": "Unstructured",
+      "col_2": "https://unstructured.io/",
+      "col_3": "Extracts and structures content from PDFs, scanned documents, and other files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-8355-b573-81a76d521f08",
+      "col_1": "LayoutParser",
+      "col_2": "https://layout-parser.github.io/",
+      "col_3": "Toolkit for document layout detection and analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e8af25c-f698-837f-b9c8-01d968393586",
+      "col_1": "Surya",
+      "col_2": "https://github.com/datalab-to/surya",
+      "col_3": "Document OCR and layout-oriented processing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64faf25c-f698-82ca-ae58-8190d07d7ed0",
+      "col_1": "docTR",
+      "col_2": "https://github.com/mindee/doctr",
+      "col_3": "Deep learning-based text detection and recognition for document images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1aaf25c-f698-8269-a578-019577bec3ac",
+      "col_1": "EasyOCR",
+      "col_2": "https://github.com/JaidedAI/EasyOCR",
+      "col_3": "Python OCR library with support for multiple languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-83de-b155-0104ecc2a4a0",
+      "col_1": "PaddleOCR",
+      "col_2": "https://github.com/PaddlePaddle/PaddleOCR",
+      "col_3": "OCR toolkit for text detection, recognition, and document parsing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc0af25c-f698-83bd-af48-81a6c32a4609",
+      "col_1": "Tesseract OCR",
+      "col_2": "https://github.com/tesseract-ocr/tesseract",
+      "col_3": "Open-source OCR engine for extracting printed text from images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d93af25c-f698-8299-9a7a-0110da721958",
+      "col_1": "Amazon Textract",
+      "col_2": "https://aws.amazon.com/textract/",
+      "col_3": "Managed document text and form/table extraction service.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

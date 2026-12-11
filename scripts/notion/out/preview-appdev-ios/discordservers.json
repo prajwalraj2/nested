@@ -1,0 +1,110 @@
+{
+  "slug": "discordservers",
+  "notionId": "9c9af25c-f698-8203-a6ab-812bc616b218",
+  "dbId": "ef9af25c-f698-8225-9e19-8169060f8098",
+  "pageId": "e4b616df-afe3-477d-8cf0-c6d3582ac5e8",
+  "pageTitle": "Discord Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8c6af25c-f698-8244-9507-811993ba398b",
+      "col_1": "Swift & Objective-C",
+      "col_2": "https://discord.gg/swift",
+      "col_3": "Community for Swift and Objective-C developers working across iOS, macOS, watchOS, and tvOS. (OpenCommunity)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-8391-b093-81fcaf4c9237",
+      "col_1": "AppGuild",
+      "col_2": "https://www.appguild.co/",
+      "col_3": "Swift developer community focused on learning, collaboration, and building in the Apple development ecosystem. (AppGuild)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35baf25c-f698-8332-81ff-01e8f4a0fa79",
+      "col_1": "r/Apple",
+      "col_2": "https://discord.com/servers/332309672486895637",
+      "col_3": "Large Apple community covering Apple technology, devices, programming, and support. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "059af25c-f698-837f-9c92-81203d8e9a61",
+      "col_1": "iPhone | iOS",
+      "col_2": "https://discord.com/servers/iphone-ios-950207745250979860",
+      "col_3": "Large iOS community with discussions, support, apps, Apple news, and iOS-related topics. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecfaf25c-f698-8243-8078-810ee846520d",
+      "col_1": "SideStore",
+      "col_2": "https://discord.com/servers/949183273383395328",
+      "col_3": "iOS-focused community around SideStore and iOS app sideloading, including developer-related discussions. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72eaf25c-f698-820d-b8bb-01aa9afc98e2",
+      "col_1": "iOS Beta",
+      "col_2": "https://discord.com/servers/1117827388257083425",
+      "col_3": "Apple developer and tester community focused on iOS/iPadOS beta software, features, bugs, and troubleshooting. (Discord)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

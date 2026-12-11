@@ -1,0 +1,89 @@
+{
+  "slug": "uitemplates",
+  "notionId": "b39af25c-f698-8365-ba4a-8137a73381c9",
+  "dbId": "78faf25c-f698-8286-bcdf-81f1ff0bae29",
+  "pageId": "4b1cdc2d-ca67-426c-aae6-8399df8d6bfc",
+  "pageTitle": "Blockchain Application UI Templates",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 3 values are URLs",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Ntohikng",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c7af25c-f698-830e-9edf-818255cc2a63",
+      "col_1": "Sui dApp Starter",
+      "col_2": "https://github.com/MystenLabs/sui",
+      "col_3": "Official Sui ecosystem repository containing development resources and examples. Use the current documentation and maintained example projects to find a suitable starting template for a Sui frontend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12eaf25c-f698-8298-9992-011cf4f89b1a",
+      "col_1": "thirdweb Templates",
+      "col_2": "https://thirdweb.com/templates",
+      "col_3": "Ready-made application templates and examples for blockchain projects, including token, NFT, and wallet-related experiences. Useful for quickly prototyping dApps with thirdweb's development tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0eaf25c-f698-82b4-8daa-8112ac0e8e7c",
+      "col_1": "Scaffold-ETH 2",
+      "col_2": "https://scaffoldeth.io/",
+      "col_3": "Open-source Ethereum dApp starter with a frontend, sample smart contracts, wallet integration, and contract interaction components. Excellent for beginners building their first EVM application.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

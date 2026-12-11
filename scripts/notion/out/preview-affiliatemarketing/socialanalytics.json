@@ -1,0 +1,148 @@
+{
+  "slug": "socialanalytics",
+  "notionId": "41faf25c-f698-8052-bfce-e69431629029",
+  "dbId": "58faf25c-f698-8280-a9c7-816d143f1d85",
+  "pageId": "e747e7ca-95a4-474c-9fb3-ec47250a00fd",
+  "pageTitle": "Social Media Analytics Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "285af25c-f698-832d-8f53-01100250616d",
+      "col_1": "Hootsuite",
+      "col_2": "https://www.hootsuite.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Hootsuite offers a comprehensive suite of social media management tools, including analytics features that allow users to track metrics such as engagement, follower growth, and post performance across multiple social media platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1daf25c-f698-82d6-96da-01cdf3ee1a30",
+      "col_1": "Facebook Insights",
+      "col_2": "https://www.facebook.com/business/insights/tools/audience-insights",
+      "col_3": "Available For Free",
+      "col_4": "Facebook Analytics is a built-in tool that collects and analyzes data about your Facebook page and audience, and then turns it into reports with actionable information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "312af25c-f698-82e3-911a-81bea9d15064",
+      "col_1": "Twitter Analytics",
+      "col_2": "https://x.com/i/account_analytics",
+      "col_3": "Available For Free",
+      "col_4": "Twitter has its own native analytics tool that provides a monthly summary of information such as the number of tweets, tweet impressions, profile visits, mentions, and followers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88eaf25c-f698-8248-8f01-81143e20bbec",
+      "col_1": "Sprout Social",
+      "col_2": "https://sproutsocial.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Sprout Social is a comprehensive social media management and monitoring tool that provides various enterprise-level options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ffaf25c-f698-8356-8665-018d65a515f6",
+      "col_1": "Keyhole",
+      "col_2": "https://keyhole.co/",
+      "col_3": "Free Trial Available",
+      "col_4": "Keyhole offers real-time social media analytics and monitoring features that help users track hashtags, keywords, and mentions across various social media platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba2af25c-f698-8338-9036-010baf7db5bd",
+      "col_1": "Tailwind",
+      "col_2": "https://www.tailwindapp.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Tailwind is a social media scheduling and analytics tool specifically designed for Pinterest and Instagram.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "438af25c-f698-8213-8541-819379e58537",
+      "col_1": "Instagram insights",
+      "col_2": "https://help.instagram.com/",
+      "col_3": "Available For Free",
+      "col_4": "Instagram Insights is a free feature that gives users with business or creator accounts analytics about their content and profile.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb2af25c-f698-82b9-8652-81028c71be58",
+      "col_1": "Brandwatch",
+      "col_2": "https://www.brandwatch.com/",
+      "col_3": "Only Paid Plans",
+      "col_4": "Brandwatch is a social listening and analytics platform that helps users monitor brand mentions, analyze competitor activity, and track industry trends on social media.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "distribution",
+  "notionId": "eb8af25c-f698-835c-a16a-81968dded003",
+  "dbId": "2c6af25c-f698-8298-9ea3-813443bfcbc4",
+  "pageId": "caf0acd3-1d34-4587-9c4d-46c7a568b3c1",
+  "pageTitle": "App Distribution & Alternative Marketplaces",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0f1af25c-f698-8298-ab1c-01b00315e5a0",
+      "col_1": "AltStore",
+      "col_2": "https://altstore.io/",
+      "col_3": "Alternative app installation ecosystem with platform- and region-dependent workflows; verify current iOS compatibility and installation requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e4af25c-f698-8261-b689-8128eb68959c",
+      "col_1": "Apple App Store",
+      "col_2": "https://developer.apple.com/app-store/",
+      "col_3": "Apple's primary public marketplace for publishing iOS apps to customers worldwide, subject to App Review and applicable requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "542af25c-f698-828d-9b30-81e76ce3205c",
+      "col_1": "Apple Enterprise Distribution",
+      "col_2": "https://developer.apple.com/programs/enterprise/",
+      "col_3": "Enables eligible organizations to distribute proprietary internal apps to employees under Apple's enterprise program requirements. It is not intended for public consumer distribution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c6af25c-f698-839a-a7fc-81e822f10eec",
+      "col_1": "Apple Ad Hoc Distribution",
+      "col_2": "https://developer.apple.com/help/account/provisioning-profiles/create-an-ad-hoc-provisioning-profile/",
+      "col_3": "Distributes signed development or test builds to registered devices, subject to Apple's device registration and provisioning requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7eaf25c-f698-828b-b41f-013b033f1cab",
+      "col_1": "Epic Games Store on iOS",
+      "col_2": "https://store.epicgames.com/",
+      "col_3": "Alternative iOS app marketplace available in supported regions and under applicable Apple and regional requirements. Availability and eligible apps vary.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7daaf25c-f698-837c-8ab4-81b41d95f010",
+      "col_1": "TestFlight",
+      "col_2": "https://developer.apple.com/testflight/",
+      "col_3": "Apple's official beta distribution service for sharing pre-release builds with internal and external testers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d5af25c-f698-8232-95f1-8171b4b4259f",
+      "col_1": "Apple Business Manager",
+      "col_2": "https://business.apple.com/",
+      "col_3": "Helps organizations acquire and distribute apps privately or publicly to managed Apple devices through supported device-management solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e88af25c-f698-834c-ab18-812bf621c87f",
+      "col_1": "Setapp Mobile",
+      "col_2": "https://setapp.com/mobile",
+      "col_3": "Subscription-based alternative iOS app marketplace for eligible regions and supported devices, subject to current availability and distribution rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70daf25c-f698-8362-bf01-816b39d3e59f",
+      "col_1": "Apple Custom Apps",
+      "col_2": "https://developer.apple.com/custom-apps/",
+      "col_3": "Supports private distribution of custom apps to specified organizations through Apple Business Manager.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

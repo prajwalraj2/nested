@@ -1,0 +1,140 @@
+{
+  "slug": "replayviewers",
+  "notionId": "920af25c-f698-824a-b74c-01b994ca60d7",
+  "dbId": "1a2af25c-f698-82ff-b3cf-8128d8eeb939",
+  "pageId": "f37bb493-1b66-4b58-acc7-0760fc905548",
+  "pageTitle": "Match Demo & Replay Viewers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Game / focus",
+      "notionName": "Game / focus",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "n",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c8caf25c-f698-83de-8917-81e995ff806a",
+      "col_1": "ReDota",
+      "col_2": "https://timkurvers.github.io/redota/",
+      "col_3": "Dota 2",
+      "col_4": "Visualizes past matches as an interactive map using replay data. timkurvers.github.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b5af25c-f698-8312-9a48-8145a1a3394e",
+      "col_1": "VALORANT Replay System",
+      "col_2": "https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/",
+      "col_3": "VALORANT",
+      "col_4": "Official replay feature for reviewing supported recent matches from player perspectives or a free observer camera, with playback controls and round navigation. Valorant",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9daf25c-f698-82f4-9aa1-01ef85196261",
+      "col_1": "Overwatch 2 Replay System",
+      "col_2": "https://overwatch.blizzard.com/",
+      "col_3": "Overwatch 2",
+      "col_4": "Review supported matches from different camera perspectives and playback speeds; replay availability and retention are tied to game and patch rules. Blizzard News+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50eaf25c-f698-8217-947f-011b229c9c18",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2",
+      "col_4": "Provides match data and replay parsing where available, supporting more detailed investigation than a basic scoreboard. opendota.net+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f8af25c-f698-8238-979d-0157022422ee",
+      "col_1": "Counter-Strike 2 Demo Viewer",
+      "col_2": "https://www.counter-strike.net/",
+      "col_3": "CS2",
+      "col_4": "Use the game's demo and match-watching functionality to review rounds, player movement, utility, and positioning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c6af25c-f698-82f8-93db-010d5ce05ad6",
+      "col_1": "CS2 Demo Viewer",
+      "col_2": "https://www.cs2.app/demo-viewer",
+      "col_3": "CS2",
+      "col_4": "Offers browser-based 2D and 3D demo playback, round navigation, view cones, utility tracking, and match summaries. CS2.APP",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a1af25c-f698-8383-86c6-8166997301f5",
+      "col_1": "Refrag Restrat",
+      "col_2": "https://refrag.gg/",
+      "col_3": "CS2",
+      "col_4": "Replays supported demos in an in-game environment, allowing players and teammates to pause and revisit key moments together. Refrag",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

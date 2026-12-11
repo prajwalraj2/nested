@@ -1,0 +1,208 @@
+{
+  "slug": "researchdatabases",
+  "notionId": "7f4af25c-f698-838c-94a9-81e041b6eece",
+  "dbId": "538af25c-f698-82ba-ab9f-815b971afd34",
+  "pageId": "e199e927-42c3-437b-9132-356e405216e7",
+  "pageTitle": "Online research databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0abaf25c-f698-83dd-bbbe-811a8af10f65",
+      "col_1": "RBI Database on Indian Economy",
+      "col_2": "https://data.rbi.org.in/",
+      "col_3": "Indian economic, banking, financial, and monetary statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97eaf25c-f698-8334-9ed7-819bab57693c",
+      "col_1": "Census of India",
+      "col_2": "https://censusindia.gov.in/",
+      "col_3": "Official census publications, demographic tables, and population resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "362af25c-f698-8309-a008-816e0f1676b9",
+      "col_1": "data.gov.in",
+      "col_2": "https://www.data.gov.in/",
+      "col_3": "India's open government data platform with datasets from government departments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74caf25c-f698-83b7-817c-018e0ae3f37c",
+      "col_1": "Kaggle Datasets",
+      "col_2": "https://www.kaggle.com/datasets",
+      "col_3": "Public datasets useful for analysis, research, and practice projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "905af25c-f698-825c-be5b-019aa1f2cde4",
+      "col_1": "OpenCorporates",
+      "col_2": "https://opencorporates.com/",
+      "col_3": "Search company records aggregated from corporate registries around the world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f6af25c-f698-8289-baba-81c44f486dc1",
+      "col_1": "Crunchbase",
+      "col_2": "https://www.crunchbase.com/",
+      "col_3": "Startup, company, investor, funding, and business ecosystem research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "595af25c-f698-83cf-9f41-81ad7f1d8886",
+      "col_1": "IBISWorld",
+      "col_2": "https://www.ibisworld.com/",
+      "col_3": "Industry reports, market structure, and business research; access is generally subscription-based.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e42af25c-f698-824e-b4b2-81e06be1eade",
+      "col_1": "Statista",
+      "col_2": "https://www.statista.com/",
+      "col_3": "Market statistics, surveys, and industry reports; much of the content requires a subscription.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32eaf25c-f698-820c-ade7-81388a3f96ae",
+      "col_1": "Our World in Data",
+      "col_2": "https://ourworldindata.org/",
+      "col_3": "Charts, datasets, and research on global development and societal trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "568af25c-f698-83e4-8ff9-018b24faedbe",
+      "col_1": "UN Data",
+      "col_2": "https://data.un.org/",
+      "col_3": "Statistical datasets from United Nations sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7faf25c-f698-82a1-812b-011c6f1f2809",
+      "col_1": "OECD Data Explorer",
+      "col_2": "https://data-explorer.oecd.org/",
+      "col_3": "Statistics and indicators covering economies, policy, society, and industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c51af25c-f698-825b-8d3a-01e5a1039e17",
+      "col_1": "IMF Data",
+      "col_2": "https://www.imf.org/en/Data",
+      "col_3": "Macroeconomic and financial datasets from the International Monetary Fund.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11daf25c-f698-8274-afc1-010a2f860c33",
+      "col_1": "World Bank Open Data",
+      "col_2": "https://data.worldbank.org/",
+      "col_3": "International development, economic, demographic, and country-level indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15caf25c-f698-824a-8418-01d3210272c0",
+      "col_1": "CORE",
+      "col_2": "https://core.ac.uk/",
+      "col_3": "Discovery of open-access research papers and repository content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07baf25c-f698-8320-858c-01a6b4cbc206",
+      "col_1": "JSTOR",
+      "col_2": "https://www.jstor.org/",
+      "col_3": "Academic journals, books, and primary sources across multiple disciplines; access varies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6baf25c-f698-8253-80b1-012cd92958f7",
+      "col_1": "Semantic Scholar",
+      "col_2": "https://www.semanticscholar.org/",
+      "col_3": "AI-assisted discovery of scientific literature and related papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-82f5-bd63-8122110f252b",
+      "col_1": "Crossref",
+      "col_2": "https://search.crossref.org/",
+      "col_3": "Search scholarly publication metadata, including DOIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14faf25c-f698-837d-9af9-813b30067c1f",
+      "col_1": "Directory of Open Access Journals (DOAJ)",
+      "col_2": "https://doaj.org/",
+      "col_3": "Directory of open-access scholarly journals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b9af25c-f698-82a6-8973-014d1725fcf7",
+      "col_1": "PubMed",
+      "col_2": "https://pubmed.ncbi.nlm.nih.gov/",
+      "col_3": "Biomedical and life-sciences research literature.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b89af25c-f698-8223-9fee-015bf8c984d4",
+      "col_1": "Google Scholar",
+      "col_2": "https://scholar.google.com/",
+      "col_3": "Academic publications and citation discovery.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

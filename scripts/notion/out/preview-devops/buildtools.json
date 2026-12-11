@@ -1,0 +1,152 @@
+{
+  "slug": "buildtools",
+  "notionId": "83eaf25c-f698-8376-8443-81f0f2d49e8a",
+  "dbId": "2c8af25c-f698-8262-9449-018d6543a228",
+  "pageId": "c22c1d25-3a53-4530-8704-17f2d9699dad",
+  "pageTitle": "Build Tools /Automation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dcfaf25c-f698-82a0-9293-81ff04d8e93b",
+      "col_1": "Please",
+      "col_2": "https://please.build/",
+      "col_3": "High-performance build system designed for reproducible builds and large multi-language repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-824e-bc37-81b06cf83280",
+      "col_1": "Earthly",
+      "col_2": "https://earthly.dev/",
+      "col_3": "Container-based build automation tool that creates reproducible builds using a declarative syntax and Docker-compatible environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fabaf25c-f698-82b9-8bb0-01b27c1c6c25",
+      "col_1": "SCons",
+      "col_2": "https://scons.org/",
+      "col_3": "Python-based build automation tool that uses Python scripts to define and control software build processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14caf25c-f698-820a-a6fd-81e7c0fab3f9",
+      "col_1": "MSBuild",
+      "col_2": "https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild",
+      "col_3": "Microsoft build platform used to compile, package, and automate builds for .NET and other Visual Studio projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd8af25c-f698-837b-b8db-810594576fc4",
+      "col_1": "CMake",
+      "col_2": "https://cmake.org/",
+      "col_3": "Cross-platform build-system generator that configures projects and generates native build files for different platforms and toolchains",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-836c-99aa-0162646ffe5b",
+      "col_1": "Ninja",
+      "col_2": "https://ninja-build.org/",
+      "col_3": "Small and fast build system focused on executing generated build files efficiently, particularly for large software projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "297af25c-f698-8334-9263-0127aabd3f1f",
+      "col_1": "Pants",
+      "col_2": "https://www.pantsbuild.org/",
+      "col_3": "Build system designed for large codebases and monorepos, with support for Python, Go, Java, and other languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4baf25c-f698-83db-a8b2-013fdbb37d8a",
+      "col_1": "Buck2",
+      "col_2": "https://buck2.build/",
+      "col_3": "High-performance build system developed by Meta for large-scale software projects and monorepos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b0af25c-f698-82c1-b3e5-818c865a237b",
+      "col_1": "Bazel",
+      "col_2": "https://bazel.build/",
+      "col_3": "Fast, scalable build system from Google designed for large multi-language repositories and reproducible builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa2af25c-f698-839f-ac30-813e93212622",
+      "col_1": "Apache Ant",
+      "col_2": "https://ant.apache.org/",
+      "col_3": "Java-based build automation tool that uses XML build files to automate compilation, packaging, testing, and other development tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b7af25c-f698-830e-903c-013d24719685",
+      "col_1": "Gradle",
+      "col_2": "https://gradle.org/",
+      "col_3": "Flexible build automation system supporting Java, Kotlin, Android, C++, and other software projects with fast incremental builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2caf25c-f698-832c-b364-81f5d25ff31e",
+      "col_1": "Apache Maven",
+      "col_2": "https://maven.apache.org/",
+      "col_3": "Build automation and dependency management tool widely used for Java projects with standardized project and lifecycle conventions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

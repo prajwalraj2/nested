@@ -1,0 +1,138 @@
+{
+  "slug": "lutmanagement",
+  "notionId": "1b1af25c-f698-83c1-b548-016153e414b8",
+  "dbId": "24eaf25c-f698-82ab-a6d9-81572751db29",
+  "pageId": "38e237de-f0ba-4c23-8b2b-2666e2a317ac",
+  "pageTitle": "LUTs (Look-Up Tables) & LUT Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c6eaf25c-f698-82fc-a536-815067c5742a",
+      "col_1": "LUTCalc",
+      "col_2": "https://lutcalc.net/",
+      "col_3": "Free tool for generating, analyzing, and previewing 1D and 3D LUTs for log-video cameras, including exposure adjustments and creative looks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71caf25c-f698-820b-a6a6-01cd71a29d57",
+      "col_1": "Colourlab AI",
+      "col_2": "https://colourlab.ai/",
+      "col_3": "Color-matching and look-development tool with LUT-related capabilities and color-managed workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55daf25c-f698-8255-832e-81d59dd61357",
+      "col_1": "Sony LUT resources",
+      "col_2": "https://pro.sony/",
+      "col_3": "Professional camera resources and documentation for compatible Sony log workflows and technical or creative LUTs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "071af25c-f698-825b-8107-81038132ddb9",
+      "col_1": "Blackmagic Design LUT resources",
+      "col_2": "https://www.blackmagicdesign.com/",
+      "col_3": "Official camera and post-production resources, including technical LUTs and documentation for supported Blackmagic workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-83d9-821a-01db5c2d595c",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Professional application for applying, organizing, creating, and using LUTs within a structured grading workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a7af25c-f698-82b2-94c6-01b1fd1bc783",
+      "col_1": "ARRI Look Builder",
+      "col_2": "https://www.arri.com/en/learn/camera-systems/tools/arri-look-builder",
+      "col_3": "ARRI tool for creating and adjusting looks for supported camera and post-production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c8af25c-f698-826f-9ae9-819ec9f8343b",
+      "col_1": "Canon LUT resources",
+      "col_2": "https://www.usa.canon.com/video-cameras",
+      "col_3": "Professional video-camera resources and documentation for compatible Canon Log workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2aaf25c-f698-822a-bc9c-01ce0b615350",
+      "col_1": "ARRI Look Library",
+      "col_2": "https://www.arri.com/en/camera-systems/cameras/arri-look-library",
+      "col_3": "Collection of camera looks for supported ARRI workflows, useful for on-set previews and creative consistency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "847af25c-f698-8298-bc60-0121a9a06543",
+      "col_1": "Panasonic Professional Video",
+      "col_2": "https://pro-av.panasonic.net/",
+      "col_3": "Camera documentation and technical resources for compatible V-Log workflows and LUT use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d0af25c-f698-83c1-8908-8182f4df6b11",
+      "col_1": "FilmConvert Nitrate",
+      "col_2": "https://www.filmconvert.com/nitrate",
+      "col_3": "Film-stock emulation plugin with camera-specific profiles and customizable looks; also supports LUT export.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

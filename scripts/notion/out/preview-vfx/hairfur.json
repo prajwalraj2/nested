@@ -1,0 +1,110 @@
+{
+  "slug": "hairfur",
+  "notionId": "ef2af25c-f698-83ed-bdf2-0168973a0bb3",
+  "dbId": "7cfaf25c-f698-83b5-b067-015514dabf29",
+  "pageId": "bbeb6cac-30d0-40ea-92bb-1d3bf03719a1",
+  "pageTitle": "Hair, Fur, Motion Blur & Fine-Edge Extraction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "36eaf25c-f698-83f9-b9e0-815e28dad5cb",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Keying and Magic Mask workflows for isolating subjects, with controls for matte cleanup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1faf25c-f698-833e-9a22-0122cd94e748",
+      "col_1": "Adobe After Effects",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Roto Brush and Refine Edge tools help preserve hair and soft edges across moving footage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbfaf25c-f698-82f3-b190-81ca462e7e63",
+      "col_1": "Mocha Pro",
+      "col_2": "https://borisfx.com/products/mocha-pro/",
+      "col_3": "AI-assisted matte refinement and tracking for difficult contours and moving subjects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88baf25c-f698-8345-b2c3-81a80030f418",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Computer-vision library for custom image segmentation, edge processing, and mask refinement pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daeaf25c-f698-8226-bf19-818a60eb1c90",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Advanced keying, edge processing, despill, and matte-combination workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4edaf25c-f698-8357-abf2-0109e197d234",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Matte tools designed for challenging details, including fine hair, reflections, and semi-transparent edges.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

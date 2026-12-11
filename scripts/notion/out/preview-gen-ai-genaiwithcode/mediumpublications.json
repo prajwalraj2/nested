@@ -1,0 +1,117 @@
+{
+  "slug": "mediumpublications",
+  "notionId": "976af25c-f698-8341-b9e9-019a7a488264",
+  "dbId": "34baf25c-f698-82b7-b5c4-81b01838aaf2",
+  "pageId": "15fbdec0-e234-4adf-90f9-97cea86e6afd",
+  "pageTitle": "Medium Accounts & Publications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4ccaf25c-f698-83d0-a27a-0119c3f91ad8",
+      "col_1": "Towards Data Science",
+      "col_2": "https://towardsdatascience.com/",
+      "col_3": "Major Medium publication covering machine learning, AI, data science, LLMs, and practical AI engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee1af25c-f698-838c-aaf7-8140625f5cb5",
+      "col_1": "Towards AI",
+      "col_2": "https://pub.towardsai.net/",
+      "col_3": "AI publication covering generative AI, LLMs, agents, machine learning, research, and AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "738af25c-f698-8209-8a07-8101abcb153b",
+      "col_1": "AI Advances",
+      "col_2": "https://medium.com/ai-advances",
+      "col_3": "Publication focused on artificial intelligence developments, machine learning, generative AI, and emerging AI technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cdaf25c-f698-824b-9c3b-812be6427a79",
+      "col_1": "Artificial Intelligence in Plain English",
+      "col_2": "https://medium.com/ai-in-plain-english",
+      "col_3": "AI publication explaining artificial intelligence, machine learning, LLMs, and technical concepts in accessible language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-8383-a76a-819410ec3b2f",
+      "col_1": "Better Programming",
+      "col_2": "https://betterprogramming.pub/",
+      "col_3": "Software engineering publication with substantial coverage of AI development, LLMs, programming, and developer tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-8372-a26c-8131c7d68ee0",
+      "col_1": "Level Up Coding",
+      "col_2": "https://levelup.gitconnected.com/",
+      "col_3": "Developer publication covering programming, software engineering, AI/ML, LLM applications, and technical tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c54af25c-f698-83e5-8158-81a2c8987c82",
+      "col_1": "Python in Plain English",
+      "col_2": "https://python.plainenglish.io/",
+      "col_3": "Python in Plain English is a publication featuring easy-to-understand tutorials, coding guides, practical examples, and insights on Python programming, libraries, and development best practices.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

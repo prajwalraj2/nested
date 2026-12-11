@@ -1,0 +1,131 @@
+{
+  "slug": "crossplatformframeworks",
+  "notionId": "352af25c-f698-82e7-beeb-019e35aa3d91",
+  "dbId": "3e2af25c-f698-83b8-9483-019281f36884",
+  "pageId": "6b583e97-e359-47ee-9d07-b84f42403012",
+  "pageTitle": "Cross-Platform App Development Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d16af25c-f698-8338-81d6-0166953a0c93",
+      "col_1": "Apache Cordova",
+      "col_2": "https://cordova.apache.org/",
+      "col_3": "Framework for packaging web applications as mobile apps and accessing native device capabilities through plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbdaf25c-f698-835f-b7e5-01f0ce79bf64",
+      "col_1": "Ionic Framework",
+      "col_2": "https://ionicframework.com/",
+      "col_3": "Cross-platform UI framework for building mobile and web applications using web technologies and popular frontend frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28faf25c-f698-835e-a45c-810756ab7adb",
+      "col_1": "NativeScript",
+      "col_2": "https://nativescript.org/",
+      "col_3": "Framework for building native mobile applications using JavaScript or TypeScript and web-development skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "127af25c-f698-829c-825b-8130f86968f2",
+      "col_1": "Tabris.js",
+      "col_2": "https://tabris.com/",
+      "col_3": "JavaScript and TypeScript framework for developing native mobile applications with a shared codebase.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "071af25c-f698-82fc-89fb-012be9c511d8",
+      "col_1": "Framework7",
+      "col_2": "https://framework7.io/",
+      "col_3": "HTML, CSS, and JavaScript framework for building mobile-style applications and hybrid apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94daf25c-f698-8333-ac9e-81c087c6e4b2",
+      "col_1": "Flutter",
+      "col_2": "https://flutter.dev/",
+      "col_3": "Google's UI toolkit for building Android and iOS apps, plus web and desktop applications, from a shared Dart codebase.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "162af25c-f698-8236-b53a-014856417302",
+      "col_1": ".NET MAUI",
+      "col_2": "https://dotnet.microsoft.com/en-us/apps/maui",
+      "col_3": "Microsoft's framework for building Android, iOS, macOS, and Windows apps using C# and .NET.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c5af25c-f698-8227-9a86-01b432f3471d",
+      "col_1": "Quasar Framework",
+      "col_2": "https://quasar.dev/",
+      "col_3": "Vue-based framework for building mobile, web, and desktop applications from a shared codebase, including mobile deployment through Capacitor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "113af25c-f698-8294-901c-011dea22d11d",
+      "col_1": "React Native",
+      "col_2": "https://reactnative.dev/",
+      "col_3": "Framework for building native Android and iOS apps using React and JavaScript or TypeScript.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

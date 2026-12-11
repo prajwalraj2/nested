@@ -1,0 +1,117 @@
+{
+  "slug": "whatsappsupport",
+  "notionId": "b77af25c-f698-828e-9df3-0191b0bbe5ed",
+  "dbId": "142af25c-f698-8338-ad90-813cbd56f01b",
+  "pageId": "5fb3a8c0-390b-4fe9-9db1-e2a5db903026",
+  "pageTitle": "WhatsApp customer support and shared inboxes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "60aaf25c-f698-83b9-99fd-8171d89a9ee5",
+      "col_1": "AiSensy",
+      "col_2": "https://aisensy.com/",
+      "col_3": "WhatsApp messaging platform with team collaboration and automated communication options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db0af25c-f698-8383-8d80-811cba992429",
+      "col_1": "Gupshup",
+      "col_2": "https://www.gupshup.io/",
+      "col_3": "Business messaging platform offering WhatsApp and other messaging capabilities through supported products and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "197af25c-f698-83b5-b042-81977aec476e",
+      "col_1": "WATI",
+      "col_2": "https://www.wati.io/",
+      "col_3": "WhatsApp Business platform with shared team inbox, automation and customer communication features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a46af25c-f698-83ae-86b2-018796452db6",
+      "col_1": "Zoko",
+      "col_2": "https://www.zoko.io/",
+      "col_3": "WhatsApp commerce and customer communication platform, particularly relevant to Shopify-oriented businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2aaf25c-f698-83b0-890f-01045d66e162",
+      "col_1": "Gallabox",
+      "col_2": "https://gallabox.com/",
+      "col_3": "WhatsApp Business platform offering a shared inbox, workflows and chatbot capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9eaf25c-f698-83f0-a425-81e8d83eca06",
+      "col_1": "DelightChat",
+      "col_2": "https://www.delightchat.io/",
+      "col_3": "Ecommerce-oriented support inbox that brings WhatsApp and other customer conversations together.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e09af25c-f698-83d3-bc7e-81508a740425",
+      "col_1": "Interakt",
+      "col_2": "https://www.interakt.shop/",
+      "col_3": "WhatsApp Business platform with team-inbox and customer messaging capabilities for businesses.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

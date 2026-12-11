@@ -1,0 +1,320 @@
+{
+  "slug": "importdocs",
+  "notionId": "c5caf25c-f698-8361-a8a3-013685149fdc",
+  "dbId": "f22af25c-f698-826d-bccc-015814865c99",
+  "pageId": "8e12f723-5f45-4c53-bbc1-93fbca7a672a",
+  "pageTitle": "Import Document Required",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 36,
+      "total": 36,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "8a4af25c-f698-8340-928a-01035c4bfa1a",
+      "col_1": "Employer Identification Number (EIN)",
+      "col_2": "https://www.irs.gov/businesses/small-businesses-self-employed/employer-id-numbers",
+      "col_3": "Federal tax identification number commonly used by US business importers as their Importer of Record identification number.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "293af25c-f698-830a-aace-81db3d365841",
+      "col_1": "Commercial Invoice",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export/importer-exporter-tips",
+      "col_3": "Issued by the overseas seller. Describes the goods, seller, buyer, quantities, prices, currency, country of origin and transaction details.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7fcaf25c-f698-828d-8d17-01b438851976",
+      "col_1": "CBP Form 3461 – Entry / Immediate Delivery",
+      "col_2": "https://www.cbp.gov/trade/programs-administration/entry-summary",
+      "col_3": "Entry documentation used in applicable release procedures. Much of the filing is now handled electronically through ACE.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "714af25c-f698-8291-819f-81d118693a03",
+      "col_1": "CBP Form 5106 – Create/Update Importer Identity Form",
+      "col_2": "https://www.cbp.gov/document/forms/form-5106-createupdate-importer-identity-form",
+      "col_3": "Used to establish or update importer identity information with CBP and request an importer number where applicable.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "108af25c-f698-827e-8bbf-018003b148e5",
+      "col_1": "Arrival Notice",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export",
+      "col_3": "Notification from the carrier or its agent that a shipment has arrived or is approaching arrival; used to coordinate customs clearance and cargo release.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a63af25c-f698-8364-8ad2-01e34ea6ca0a",
+      "col_1": "Customs Bond – Continuous Bond",
+      "col_2": "https://www.cbp.gov/trade/priority-issues/revenue/bonds",
+      "col_3": "Bond covering multiple customs transactions over its validity period.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c1eaf25c-f698-8312-92a7-01f6b2fd65ed",
+      "col_1": "Customs Broker Power of Attorney (POA)",
+      "col_2": "https://www.cbp.gov/trade/programs-administration/customs-brokers",
+      "col_3": "Written authorisation allowing a licensed customs broker to conduct customs business on behalf of an importer.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bceaf25c-f698-8233-99aa-01ee3fcd8f06",
+      "col_1": "Delivery Order",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export",
+      "col_3": "Carrier or agent instruction authorising release of cargo to the consignee or its nominated party, after applicable release conditions are met.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2c7af25c-f698-835f-97c6-8120bbc16589",
+      "col_1": "Packing List",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export/importer-exporter-tips",
+      "col_3": "Lists package contents, carton numbers, weights, dimensions and packing details. Used by customs brokers and inspection authorities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "103af25c-f698-833d-b58d-81c933600b34",
+      "col_1": "Customs Entry / Entry Summary (CBP Form 7501)",
+      "col_2": "https://www.cbp.gov/trade/programs-administration/entry-summary",
+      "col_3": "Customs entry summary used to report classification, value, origin, duties and other import information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c82af25c-f698-82d7-8fe0-01d3d7adeeaf",
+      "col_1": "Importer of Record Number (IOR)",
+      "col_2": "https://www.help.cbp.gov/s/article/Article-1066?language=en_US",
+      "col_3": "Identifier used by CBP to identify the party responsible for imported merchandise. Typically an EIN, SSN or CBP-assigned number, depending on the importer.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ddaaf25c-f698-822b-aec5-01a11f1250dd",
+      "col_1": "Bill of Lading (B/L)",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export",
+      "col_3": "Transport document for ocean freight, serving as a cargo receipt and evidence of the contract of carriage.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "59aaf25c-f698-83b1-b960-01e3da3c5dee",
+      "col_1": "ACE Importer Account",
+      "col_2": "https://ace.cbp.gov/",
+      "col_3": "Portal for eligible importers and trade users to access customs information, statements and electronic trade services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fd8af25c-f698-82d5-9be4-817e1acbcdce",
+      "col_1": "Importer Security Filing (ISF 10+2)",
+      "col_2": "https://www.cbp.gov/border-security/ports-entry/cargo-security/importer-security-filing-102",
+      "col_3": "Advance cargo information required for most ocean shipments arriving in the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1eaaf25c-f698-83c2-9175-813735e46c34",
+      "col_1": "Air Waybill (AWB)",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export",
+      "col_3": "Transport document for air freight, containing shipment and carrier details.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c92af25c-f698-8389-a041-017c6cdcda83",
+      "col_1": "Customs Bond – Single Transaction Bond",
+      "col_2": "https://www.cbp.gov/trade/priority-issues/revenue/bonds",
+      "col_3": "Bond covering a specific import transaction and applicable customs obligations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "286af25c-f698-8345-abc0-81255bb9cb9b",
+      "col_1": "ACE Portal Account",
+      "col_2": "https://www.cbp.gov/trade/automated",
+      "col_3": "Access to the Automated Commercial Environment (ACE), CBP's electronic platform for trade processing and account services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c90af25c-f698-83ca-9f67-016d43552021",
+      "col_1": "Truck / Road Transport Document",
+      "col_2": "https://www.cbp.gov/trade/basic-import-export",
+      "col_3": "Transport receipt or manifest details for goods entering by road, including applicable cross-border shipments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "af7af25c-f698-82f9-be19-0133b8f94210",
+      "col_1": "Importer Exporter Code (IEC)",
+      "col_2": "https://www.dgft.gov.in/",
+      "col_3": "Importer identification code issued by DGFT. Generally required for commercial imports, subject to specified exemptions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "997af25c-f698-835c-a220-016b7d4e22e5",
+      "col_1": "Customs Bond",
+      "col_2": "https://www.cbp.gov/trade/priority-issues/revenue/bonds",
+      "col_3": "Financial security guaranteeing payment of applicable duties, taxes and fees and compliance with customs requirements.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "705af25c-f698-8349-9dd5-014c8f9ee37c",
+      "col_1": "CBP Form 5106 – Importer Identity Updates",
+      "col_2": "https://www.cbp.gov/document/forms/form-5106-createupdate-importer-identity-form",
+      "col_3": "Used when importer identity or business information needs to be established or updated.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "637af25c-f698-826c-8117-01ce9613f9ba",
+      "col_1": "Bill of Entry (BoE)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Main customs import declaration filed by the importer or customs broker to declare goods, classification, value, duties and other import particulars.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c55af25c-f698-822b-b85e-815cbd10d8c6",
+      "col_1": "e-SANCHIT Document Upload",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Electronic facility for uploading supporting documents against customs declarations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "349af25c-f698-839c-bd85-01d07f8ab8b0",
+      "col_1": "Packing List",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Details the packages, carton numbers, product quantities, gross and net weight, dimensions and packing information.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fbcaf25c-f698-82e2-8c9b-8147079d42a7",
+      "col_1": "Customs Broker Authorisation Letter",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Authorisation allowing a Customs Broker (CHA) to represent the importer for customs clearance activities, where applicable.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dbcaf25c-f698-83f4-8753-01c06f128659",
+      "col_1": "Commercial Invoice",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Issued by the overseas seller. Shows seller and buyer details, product description, quantity, unit price, total value, currency and agreed trade terms.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "638af25c-f698-8335-a5d4-81d632badb1b",
+      "col_1": "Importer KYC Documents",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Identity, address and business constitution documents requested for customs or carrier KYC verification.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b5eaf25c-f698-83aa-abd9-0182c33d6e95",
+      "col_1": "Postal Receipt / CN22 / CN23",
+      "col_2": "https://www.indiapost.gov.in/",
+      "col_3": "Postal transport and customs declaration documents for applicable international postal consignments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9b7af25c-f698-8318-8420-8151fc4d0aaa",
+      "col_1": "Digital Signature Certificate (DSC)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Used for applicable electronic customs filings and authentication requirements.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "443af25c-f698-83fe-9e5b-01b70770ea6c",
+      "col_1": "Railway Receipt (RR)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Transport document for goods carried by rail.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "affaf25c-f698-83d2-89f7-012c06c0b079",
+      "col_1": "ICEGATE Registration",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Registration for accessing Indian Customs' electronic services and filing or managing customs-related transactions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "747af25c-f698-82dc-873d-0114fa97f6f4",
+      "col_1": "Lorry Receipt (LR) / Truck Receipt",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Transport receipt for goods carried by road, where applicable.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0e6af25c-f698-827d-95f4-01828900ab67",
+      "col_1": "GST Registration Certificate",
+      "col_2": "https://www.gst.gov.in/",
+      "col_3": "GST registration details used for applicable tax and business compliance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0dcaf25c-f698-828b-8206-818778daced9",
+      "col_1": "Airway Bill (AWB)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Transport document issued for air cargo, containing shipment, shipper, consignee and carrier details.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "20faf25c-f698-836f-9889-01efb8f62238",
+      "col_1": "PAN Card",
+      "col_2": "https://www.incometax.gov.in/",
+      "col_3": "Permanent Account Number used for importer identification and related tax and customs processes.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a29af25c-f698-8249-bff8-01786dbc21fe",
+      "col_1": "Bill of Lading (B/L)",
+      "col_2": "https://www.icegate.gov.in/",
+      "col_3": "Transport document for sea freight. Acts as a receipt for cargo and evidence of the contract of carriage; an original negotiable B/L may also serve as a document of title.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

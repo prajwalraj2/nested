@@ -1,0 +1,145 @@
+{
+  "slug": "globalsuppliers",
+  "notionId": "401af25c-f698-8349-a6d0-81947e3247e0",
+  "dbId": "8baaf25c-f698-83f2-b843-018f2f376236",
+  "pageId": "6a642b15-de3b-4e92-b740-1c73d92d32bb",
+  "pageTitle": "Global Supplier & Manufacturer Directories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7f4af25c-f698-8371-aade-01db387a1797",
+      "col_1": "Thomasnet",
+      "col_2": "https://www.thomasnet.com/suppliers",
+      "col_3": "North American industrial supplier directory. Search manufacturers, OEMs, custom manufacturers and distributors by product, capability, location and certifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "291af25c-f698-8378-b0c8-81f3352a7ee1",
+      "col_1": "Made-in-China.com",
+      "col_2": "https://www.made-in-china.com/",
+      "col_3": "China-focused supplier directory covering industrial machinery, electronics, apparel, raw materials, and consumer products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "beeaf25c-f698-8211-8c83-012266def54c",
+      "col_1": "Kompass — International Supplier Directory",
+      "col_2": "https://us.kompass.com/z/ww/",
+      "col_3": "Search international suppliers and manufacturers by country and industry. Useful for finding overseas sourcing options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5daf25c-f698-8302-bb75-8142bd3ae5f8",
+      "col_1": "Kompass",
+      "col_2": "https://www.kompass.com/",
+      "col_3": "Global B2B company directory covering manufacturers, suppliers, distributors and service providers across countries and industries. Search by product, activity, company and location.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcbaf25c-f698-8302-9793-812c734a99ec",
+      "col_1": "IndustryStock",
+      "col_2": "https://www.industrystock.com/",
+      "col_3": "International industrial supplier directory, particularly useful for machinery, automation, engineering, metals and technical products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ebaf25c-f698-83c6-aa7a-01768a18d206",
+      "col_1": "HKTDC Sourcing",
+      "col_2": "https://sourcing.hktdc.com/",
+      "col_3": "Supplier and product directory from the Hong Kong Trade Development Council, useful for sourcing across Asian markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6baf25c-f698-82f2-850c-8165be77dd81",
+      "col_1": "go4WorldBusiness",
+      "col_2": "https://www.go4worldbusiness.com/",
+      "col_3": "Global trade directory where buyers and sellers can discover suppliers and review sourcing or buying requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48faf25c-f698-830b-a694-0113d3c92638",
+      "col_1": "Global Sources",
+      "col_2": "https://www.globalsources.com/",
+      "col_3": "International sourcing directory and trade-show platform, particularly useful for electronics, consumer goods, and Asian manufacturers. Supplier verification indicators are available on the platform. Global Sources",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "453af25c-f698-83ac-8e6f-817adea0e499",
+      "col_1": "Europages",
+      "col_2": "https://www.europages.com/",
+      "col_3": "European B2B company directory for finding manufacturers, suppliers, wholesalers and service providers across European markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "362af25c-f698-833e-b478-81105fb92c36",
+      "col_1": "Alibaba.com",
+      "col_2": "https://www.alibaba.com/",
+      "col_3": "Major global B2B sourcing platform for finding manufacturers, wholesalers, OEM/ODM suppliers, and bulk products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f25af25c-f698-82af-ba24-81f34f7b1c00",
+      "col_1": "TradeKey",
+      "col_2": "https://www.tradekey.com/",
+      "col_3": "International B2B directory for discovering suppliers, exporters, importers, and wholesale products.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

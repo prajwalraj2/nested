@@ -1,0 +1,173 @@
+{
+  "slug": "urlshorteners",
+  "notionId": "851af25c-f698-83a3-9355-8119473860ea",
+  "dbId": "15baf25c-f698-82cd-84d2-814c8be7a065",
+  "pageId": "33e15fe4-6b22-4582-939b-10f8a88c7220",
+  "pageTitle": "Link Shortening & Branded Redirects",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c0baf25c-f698-82f7-81ca-0158215643f2",
+      "col_1": "T2M",
+      "col_2": "https://t2mio.com/",
+      "col_3": "URL shortening platform with branded links, analytics, and QR code features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-8334-890f-81fb4a8c0d51",
+      "col_1": "Linkly",
+      "col_2": "https://linklyhq.com/",
+      "col_3": "Marketing link management with branded short URLs, click tracking, retargeting features, and campaign analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "138af25c-f698-821e-bd13-812e340dd9ef",
+      "col_1": "T.LY",
+      "col_2": "https://t.ly/",
+      "col_3": "URL shortener offering link analytics, custom domains, and QR code functionality on supported plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "534af25c-f698-829a-ae5e-813e4dab6660",
+      "col_1": "Cuttly",
+      "col_2": "https://cutt.ly/",
+      "col_3": "Link shortener with custom domains, click statistics, QR codes, and link management features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cadaf25c-f698-8358-812c-813418ca6ed6",
+      "col_1": "BL.INK",
+      "col_2": "https://www.bl.ink/",
+      "col_3": "Business-oriented link management platform with branded links, analytics, and centralized link administration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67aaf25c-f698-83b7-b808-01da62e7e456",
+      "col_1": "TinyURL",
+      "col_2": "https://tinyurl.com/",
+      "col_3": "Simple URL shortener for creating compact links; paid plans offer additional management and branding features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "885af25c-f698-8352-bed5-81bb0eeddf4a",
+      "col_1": "Kutt",
+      "col_2": "https://kutt.it/",
+      "col_3": "Open-source URL shortener that can be self-hosted for greater control over link infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c3af25c-f698-8313-8b53-81a491e0c290",
+      "col_1": "Dub",
+      "col_2": "https://dub.co/",
+      "col_3": "Modern link management platform with branded URLs, analytics, conversion tracking, and developer APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f7af25c-f698-8232-b0d4-01a596d2d588",
+      "col_1": "Shlink",
+      "col_2": "https://shlink.io/",
+      "col_3": "Self-hosted URL shortener with custom domains, analytics, and API-based link management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7faf25c-f698-8291-9a62-01a4bdecba1f",
+      "col_1": "Short.io",
+      "col_2": "https://short.io/",
+      "col_3": "Custom-domain link shortener with click analytics, redirect management, and API integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf5af25c-f698-8257-be42-811d1bc5a40b",
+      "col_1": "YOURLS",
+      "col_2": "https://yourls.org/",
+      "col_3": "Open-source, self-hosted URL shortener that lets you operate short links on your own domain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6eaf25c-f698-83bc-a391-010d3254e334",
+      "col_1": "Rebrandly",
+      "col_2": "https://www.rebrandly.com/",
+      "col_3": "Branded URL management platform for creating custom short links using your own domain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "308af25c-f698-83d0-8f85-81764aedb7b2",
+      "col_1": "Sniply",
+      "col_2": "https://sniply.io/",
+      "col_3": "Campaign link tool historically known for adding calls to action to shared content; verify current product availability before adopting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "050af25c-f698-8385-9ec2-0100589576e5",
+      "col_1": "Bitly",
+      "col_2": "https://bitly.com/",
+      "col_3": "Popular link shortener with branded links, click analytics, QR codes, and campaign tracking features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7eaf25c-f698-83ea-91f4-01657f0cee7d",
+      "col_1": "Replug",
+      "col_2": "https://replug.io/",
+      "col_3": "Branded link management and marketing platform with campaign tracking and retargeting-oriented features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 15
+}

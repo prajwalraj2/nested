@@ -1,0 +1,138 @@
+{
+  "slug": "imageembeddings",
+  "notionId": "a48af25c-f698-826b-b58c-811c3ded1609",
+  "dbId": "e25af25c-f698-8205-b520-8106e5306d84",
+  "pageId": "f7e9a469-480e-47ac-bacd-da4e8a1238ac",
+  "pageTitle": "Image Similarity & Embeddings",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7a9af25c-f698-82a5-ba89-816ec86903ec",
+      "col_1": "FAISS",
+      "col_2": "https://github.com/facebookresearch/faiss",
+      "col_3": "Efficient similarity search and clustering over dense vectors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecaaf25c-f698-828b-9af2-81aec77c330c",
+      "col_1": "CLIP",
+      "col_2": "https://github.com/openai/CLIP",
+      "col_3": "Joint image-text representations for similarity scoring and zero-shot classification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afaaf25c-f698-8247-9f1c-811d183643f5",
+      "col_1": "FiftyOne",
+      "col_2": "https://voxel51.com/fiftyone/",
+      "col_3": "Explores visual datasets, embeddings, nearest neighbors, and model errors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5caaf25c-f698-83dd-8d35-81babf92fe13",
+      "col_1": "Milvus",
+      "col_2": "https://milvus.io/",
+      "col_3": "Vector database designed for large-scale embedding search.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dedaf25c-f698-83f1-934c-815fef23bb4d",
+      "col_1": "SigLIP",
+      "col_2": "https://huggingface.co/docs/transformers/model_doc/siglip",
+      "col_3": "Image-text embedding models for semantic comparison and retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "687af25c-f698-831b-b592-01109abeee40",
+      "col_1": "OpenCLIP",
+      "col_2": "https://github.com/mlfoundations/open_clip",
+      "col_3": "Open implementations of CLIP-style image and text embeddings for retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f50af25c-f698-8223-874f-81ad912fe1d8",
+      "col_1": "ImageHash",
+      "col_2": "https://github.com/JohannesBuchner/imagehash",
+      "col_3": "Perceptual hashing for finding visually similar or duplicate images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6caf25c-f698-83bc-911b-812a436e7abc",
+      "col_1": "DINOv2",
+      "col_2": "https://github.com/facebookresearch/dinov2",
+      "col_3": "Visual feature representations useful for similarity and downstream vision tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a75af25c-f698-835a-b469-01318f74ca37",
+      "col_1": "Qdrant",
+      "col_2": "https://qdrant.tech/",
+      "col_3": "Vector database for similarity search and multimodal retrieval applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "526af25c-f698-82a3-a8d6-810c87f65b7b",
+      "col_1": "Weaviate",
+      "col_2": "https://weaviate.io/",
+      "col_3": "Vector search platform for semantic and multimodal retrieval.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,172 @@
+{
+  "slug": "podcasts",
+  "notionId": "41faf25c-f698-8013-ae41-da55decc98ab",
+  "dbId": "9c5af25c-f698-831d-9875-015050d6d18c",
+  "pageId": "937d0664-675a-4bcb-8cf2-bea45ff36ed0",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "df6af25c-f698-8243-9b92-019117a551ce",
+      "col_1": "Humans of Email",
+      "col_2": "https://humansofemail.com/",
+      "col_3": "English",
+      "col_4": "Interviews and conversations with email professionals covering strategy, creativity, careers, technology, and the people behind the email industry. (The CMO)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "968af25c-f698-82a0-9806-81244ed7c565",
+      "col_1": "Email Marketing Secrets",
+      "col_2": "https://emailkong.com/podcast",
+      "col_3": "English",
+      "col_4": "DTC and ecommerce-focused podcast covering Klaviyo, CRM, retention, customer data, lifecycle marketing, and email-driven revenue. (Email Kong)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "627af25c-f698-82e0-9f26-01d56613edea",
+      "col_1": "Send Better Emails",
+      "col_2": "https://sendbetteremails.buzzsprout.com/",
+      "col_3": "English",
+      "col_4": "Ecommerce email marketing podcast covering newsletters, CRM, retention, customer communication, and practical email strategies for ecommerce brands. (Buzzsprout)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-83a0-b5f2-01f85c79dfa2",
+      "col_1": "Email Geeks Show",
+      "col_2": "https://emailgeeks.show/",
+      "col_3": "English",
+      "col_4": "Interviews with email marketing and deliverability professionals covering email strategy, deliverability, technology, and industry developments. (emailgeeks.show)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af0af25c-f698-8304-991b-818cfdd7ac4a",
+      "col_1": "Email’s Not Dead",
+      "col_2": "https://www.mailgun.com/resources/podcasts/",
+      "col_3": "English",
+      "col_4": "Focuses on email deliverability, inbox placement, sender reputation, authentication, spam, and the technical side of sending email. (The CMO)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f6af25c-f698-8264-b2d6-01e0357ac94e",
+      "col_1": "The Email Marketing Show",
+      "col_2": "https://www.emailmarketingheroes.com/podcast/",
+      "col_3": "English",
+      "col_4": "Email marketing podcast covering list building, campaigns, automation, conversion, email strategy, and growing revenue from an email list.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "274af25c-f698-836d-abcf-01b8383e8387",
+      "col_1": "Conversations with an Email Guru",
+      "col_2": "https://podcasts.apple.com/gb/podcast/conversations-with-an-email-guru/id1561708143",
+      "col_3": "English",
+      "col_4": "Conversations with an Email Guru covers everything customer lifecycle - from email and communication best practices, the latest and greatest on email service provider tech, some learnings from the client trenches or hearing case studies on email success",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "859af25c-f698-8340-bb2b-013f5c221211",
+      "col_1": "The Email Marketing Show",
+      "col_2": "https://podcasts.apple.com/gb/podcast/the-email-marketing-show/id1482265289",
+      "col_3": "English",
+      "col_4": "The fun email marketing podcast. |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "518af25c-f698-8216-a9a9-011d4df0f2ba",
+      "col_1": "Email Einstein",
+      "col_2": "https://podcasts.apple.com/us/podcast/email-einstein-ingenious-ecommerce-email-marketing/id1522075892",
+      "col_3": "English",
+      "col_4": "The show where top notch ecom geniuses, entrepreneurial brains, seasoned marketing masterminds and email prodigies from all walks of life.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e7af25c-f698-831b-88b8-81b1e1c51e04",
+      "col_1": "Golden Rules of Email Marketing",
+      "col_2": "https://www.youtube.com/watch?v=SH10bBh09RU",
+      "col_3": "English",
+      "col_4": "In this Podcast, Joshua Chin, the co-founder of Chronos Agency.  Joshua shares his story about how he gained his knowledge and how you can change your email game.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-835a-ba78-81c426b736ad",
+      "col_1": "Email Marketing Secrets",
+      "col_2": "https://www.youtube.com/watch?v=8RYmIxggjDQ",
+      "col_3": "English",
+      "col_4": "Podcast about Broadcast  Campaign, Drip Campaign, Email Optimization, tools to use.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 6
+}

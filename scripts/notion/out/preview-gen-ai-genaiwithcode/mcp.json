@@ -1,0 +1,166 @@
+{
+  "slug": "mcp",
+  "notionId": "6d4af25c-f698-8293-85d9-81e6ba1db940",
+  "dbId": "887af25c-f698-83b4-b6df-0184124d57a6",
+  "pageId": "51b45db5-ee95-4101-908b-bbdf45a247ad",
+  "pageTitle": "Model Context Protocol (MCP) servers and clients",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "375af25c-f698-820e-80f8-01a50d5c1743",
+      "col_1": "Google Developer Knowledge MCP",
+      "col_2": "https://developers.google.com/knowledge/mcp-sdk",
+      "col_3": "Practical example of connecting to a real documentation-search MCP server using Python or TypeScript SDKs. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df0af25c-f698-8231-901a-013eef34fc24",
+      "col_1": "MCP Python Client Guide",
+      "col_2": "https://py.sdk.modelcontextprotocol.io/client/",
+      "col_3": "Learn how a Python application connects to an MCP server, discovers tools, calls them, and reads resources. MCP Python SDK",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07faf25c-f698-8248-bcdd-016067ffb613",
+      "col_1": "MCP TypeScript Client API",
+      "col_2": "https://ts.sdk.modelcontextprotocol.io/v2/api/%40modelcontextprotocol/client/",
+      "col_3": "Client-specific documentation covering connections to MCP servers and related client APIs. Useful when implementing a custom MCP-enabled application. MCP TypeScript SDK",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a0af25c-f698-83b3-a949-01c12d6b45ac",
+      "col_1": "MCP Registry Repository",
+      "col_2": "https://github.com/modelcontextprotocol/registry",
+      "col_3": "Explore the implementation of the registry and learn how MCP server publishing and discovery work. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccfaf25c-f698-8374-84d4-812a4574ceec",
+      "col_1": "MCP Inspector",
+      "col_2": "https://github.com/modelcontextprotocol/inspector",
+      "col_3": "Interactive developer tool for connecting to MCP servers, inspecting capabilities, listing tools, and testing requests during development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "447af25c-f698-82e9-8502-01e280de0489",
+      "col_1": "MCP Java SDK",
+      "col_2": "https://github.com/modelcontextprotocol/java-sdk",
+      "col_3": "Official Java SDK for integrating MCP into JVM applications and enterprise backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f6af25c-f698-831f-b98f-01340fc404e2",
+      "col_1": "MCP Go SDK",
+      "col_2": "https://github.com/modelcontextprotocol/go-sdk",
+      "col_3": "Official Go implementation for building MCP integrations and services in Go.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "258af25c-f698-83c7-bd6c-01d020d09956",
+      "col_1": "MCP C# SDK",
+      "col_2": "https://github.com/modelcontextprotocol/csharp-sdk",
+      "col_3": "Official SDK for implementing MCP clients and servers in .NET applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8baf25c-f698-8234-b18a-8174d08e9c16",
+      "col_1": "MCP TypeScript SDK",
+      "col_2": "https://ts.sdk.modelcontextprotocol.io/v2/",
+      "col_3": "Official TypeScript SDK for creating MCP clients and servers in JavaScript/TypeScript applications. The v2 documentation covers the newer SDK line. ts.sdk.modelcontextprotocol.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d9af25c-f698-825c-b90b-812beda7a726",
+      "col_1": "MCP Python SDK",
+      "col_2": "https://py.sdk.modelcontextprotocol.io/",
+      "col_3": "Official Python SDK for building MCP clients and servers. A strong starting point for Python-based agent backends. MCP Python SDK",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b50af25c-f698-822d-a2be-018e556f833a",
+      "col_1": "Official MCP Servers Repository",
+      "col_2": "https://github.com/modelcontextprotocol/servers",
+      "col_3": "Reference server implementations, including filesystem, Git, fetch, memory, and other examples. Treat these as learning references and review security before production use. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "619af25c-f698-83eb-8e22-015eec26692b",
+      "col_1": "Official MCP Registry",
+      "col_2": "https://registry.modelcontextprotocol.io/",
+      "col_3": "Discover published MCP servers by name and explore server metadata and versions. prod.registry.modelcontextprotocol.io+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8eaf25c-f698-8256-837e-019e05c50c57",
+      "col_1": "MCP Specification",
+      "col_2": "https://modelcontextprotocol.io/specification/2025-11-25",
+      "col_3": "A versioned specification useful for understanding protocol behavior. Check the current specification selector for the latest version.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe7af25c-f698-83d2-b9cb-0135aa1453bc",
+      "col_1": "Model Context Protocol — Official Documentation",
+      "col_2": "https://modelcontextprotocol.io/",
+      "col_3": "The primary reference for learning the protocol, its architecture, capabilities, transports, and implementation patterns.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

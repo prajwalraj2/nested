@@ -1,0 +1,117 @@
+{
+  "slug": "digitalpainting",
+  "notionId": "b50af25c-f698-8370-bfe6-812c19b60a0b",
+  "dbId": "8d7af25c-f698-823e-9613-01ce914273aa",
+  "pageId": "bfa0b5e0-3978-40e4-9f53-f0ffea7eed32",
+  "pageTitle": "2D Drawing & Digital Painting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a51af25c-f698-8279-ae4b-01d68ffbdd69",
+      "col_1": "Procreate",
+      "col_2": "https://procreate.com/",
+      "col_3": "iPad-based concept art and digital painting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "551af25c-f698-8288-a0ce-016eacc02192",
+      "col_1": "Krita",
+      "col_2": "https://krita.org/",
+      "col_3": "Best free, open-source painting option",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "368af25c-f698-82dd-a560-01f87f9b5b42",
+      "col_1": "Clip Studio Paint",
+      "col_2": "https://www.clipstudio.net/",
+      "col_3": "Character illustration and detailed linework",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5aaf25c-f698-8259-9883-819a68ee8508",
+      "col_1": "Rebelle",
+      "col_2": "https://www.escapemotions.com/products/rebelle/about",
+      "col_3": "Traditional-media painting simulation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f55af25c-f698-8250-9862-81826f02ed2a",
+      "col_1": "GIMP",
+      "col_2": "https://www.gimp.org/",
+      "col_3": "Free image editing and asset preparation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d74af25c-f698-831c-9ce3-819c08cc2ae0",
+      "col_1": "MediBang Paint",
+      "col_2": "https://medibangpaint.com/en/",
+      "col_3": "Lightweight illustration and painting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c2af25c-f698-823b-9087-818688a1b4c5",
+      "col_1": "Adobe Photoshop",
+      "col_2": "https://www.adobe.com/products/photoshop.html",
+      "col_3": "Professional concept art and texture workflows",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

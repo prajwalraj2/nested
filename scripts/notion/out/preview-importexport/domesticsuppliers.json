@@ -1,0 +1,152 @@
+{
+  "slug": "domesticsuppliers",
+  "notionId": "a6daf25c-f698-836c-817c-8189cb157754",
+  "dbId": "9a1af25c-f698-83ff-ae6b-017be306b48a",
+  "pageId": "a2e48f9c-4ac0-4d27-9dd3-a4da1666fcfb",
+  "pageTitle": "Domestic Manufacturers & Supplier Directories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "298af25c-f698-83e9-9b36-818edea2907d",
+      "col_1": "MacRAE’s Blue Book",
+      "col_2": "https://www.macraesbluebook.com/",
+      "col_3": "Search North American industrial suppliers, manufacturers, distributors, and business service providers.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3dcaf25c-f698-83c9-996e-8145975e1d36",
+      "col_1": "IQS Directory",
+      "col_2": "https://www.iqsdirectory.com/",
+      "col_3": "Find U.S. industrial manufacturers and suppliers by product, equipment, and technical service category.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b23af25c-f698-839b-8272-81c1a612d080",
+      "col_1": "Made in America Directory",
+      "col_2": "https://www.madeinamerica.com/",
+      "col_3": "Explore American-made products and companies when evaluating domestic sourcing options. Verify manufacturing claims directly with each business.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "56daf25c-f698-827d-9fca-81da1e68733c",
+      "col_1": "Thomasnet",
+      "col_2": "https://www.thomasnet.com/suppliers",
+      "col_3": "Search U.S. manufacturers, industrial suppliers, contract manufacturers, distributors, and specialized service providers. Filter by capabilities and certifications. Thomasnet",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d79af25c-f698-82fa-8892-01b14838de02",
+      "col_1": "MSME Global Mart",
+      "col_2": "https://www.msmemart.com/",
+      "col_3": "NSIC-supported B2B platform with searchable Indian MSME supplier and manufacturer listings, product catalogues and business profiles. Membership-based services are available.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a82af25c-f698-83fc-8c53-0193219eca93",
+      "col_1": "NSIC — Marketing Intelligence",
+      "col_2": "https://www.nsic.co.in/Schemes/MarketingIntelligence",
+      "col_3": "NSIC's marketing intelligence services include databases of Indian exporters, MSMEs, international buyers, technology suppliers and industrial associations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d8caf25c-f698-83a1-83ed-8170bce28585",
+      "col_1": "NSIC — Registered MSE Suppliers",
+      "col_2": "https://www.msmemart.com/Suppliers/",
+      "col_3": "Search suppliers registered under NSIC's Single Point Registration Scheme (SPRS). Particularly useful for discovering eligible micro and small enterprises registered for government procurement.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f53af25c-f698-83af-a355-011cc802b7c7",
+      "col_1": "MNI — Manufacturers’ News",
+      "col_2": "https://www.mni.net/products/",
+      "col_3": "Access U.S. manufacturing directories and databases organized by state, region, industry, and specialty.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6d5af25c-f698-8304-b5bf-01ac59a1d847",
+      "col_1": "Open Government Data — Udyam Registered Units",
+      "col_2": "https://www.data.gov.in/resource/list-msme-registered-units-under-udyam",
+      "col_3": "Government dataset of MSME-registered units. Useful for analysing and discovering businesses by state and district; dataset access and update frequency should be checked.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "756af25c-f698-83f8-a035-01e9b61c20c0",
+      "col_1": "National Association of Manufacturers (NAM)",
+      "col_2": "https://nam.org/",
+      "col_3": "Find manufacturing-industry information and member-network resources that can help with U.S. manufacturing research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "86eaf25c-f698-8388-b1b4-81c435f3d529",
+      "col_1": "Udyam — Search MSME Units",
+      "col_2": "https://udyamregistration.gov.in/SearchRegistration.aspx",
+      "col_3": "Official Ministry of MSME search facility. Find registered MSME units using state, district and product/activity keywords. Only businesses registered under Udyam or the earlier Udyog Aadhaar system appear.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "002af25c-f698-82ce-a8f6-013a02a0a8a0",
+      "col_1": "IndustryNet",
+      "col_2": "https://www.industrynet.com/",
+      "col_3": "Discover U.S. industrial companies, manufacturers, suppliers, and service providers across manufacturing sectors.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

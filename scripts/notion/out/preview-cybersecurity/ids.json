@@ -1,0 +1,103 @@
+{
+  "slug": "ids",
+  "notionId": "396af25c-f698-8317-9acb-01a8bbc293e5",
+  "dbId": "68eaf25c-f698-8235-ae92-8186d7d1852e",
+  "pageId": "46b54ccf-89c9-4dc7-b995-da22db63a05f",
+  "pageTitle": "Network Intrusion Detection & Prevention",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "183af25c-f698-829c-9c7d-01bf4ec633db",
+      "col_1": "Zeek",
+      "col_2": "https://zeek.org/",
+      "col_3": "Network security monitoring platform that generates detailed connection and protocol logs for investigating unusual network behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1abaf25c-f698-8276-98cd-819b6d609c42",
+      "col_1": "SELKS",
+      "col_2": "https://www.stamus-networks.com/selks",
+      "col_3": "Security monitoring distribution built around Suricata, offering network threat detection and tools for reviewing security alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ceeaf25c-f698-82f3-9280-8198fd447515",
+      "col_1": "Suricata",
+      "col_2": "https://suricata.io/",
+      "col_3": "Open-source network security engine that detects suspicious traffic using rules and supports intrusion detection, inline prevention, and network security monitoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fcaf25c-f698-82b8-b625-017284e92d0b",
+      "col_1": "Security Onion",
+      "col_2": "https://securityonion.net/",
+      "col_3": "Free, open platform combining network intrusion detection, traffic visibility, log management, alerts, and investigation tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b1af25c-f698-83e5-b81a-81b5ef7852c6",
+      "col_1": "Snort",
+      "col_2": "https://www.snort.org/",
+      "col_3": "Rule-based intrusion detection and prevention system that identifies suspicious packets and can block matching traffic when deployed inline.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

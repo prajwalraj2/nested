@@ -1,0 +1,131 @@
+{
+  "slug": "timeseriesdb",
+  "notionId": "553af25c-f698-82a9-9f62-81c874348100",
+  "dbId": "c4aaf25c-f698-826d-a550-817f4804a81a",
+  "pageId": "0973a1e1-1f82-4fcf-adce-9b6a6e1c6534",
+  "pageTitle": "Time-Series Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c36af25c-f698-83bb-89a2-016ac402be87",
+      "col_1": "Apache IoTDB",
+      "col_2": "https://iotdb.apache.org/",
+      "col_3": "Database designed for collecting, storing, and querying time-series data from industrial equipment and IoT devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c81af25c-f698-8365-96b3-81a1670767eb",
+      "col_1": "kdb+",
+      "col_2": "https://kx.com/",
+      "col_3": "High-performance time-series database and analytics platform widely used for financial market data and tick analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-82de-a9ea-81f14e67191b",
+      "col_1": "TimescaleDB",
+      "col_2": "https://www.timescale.com/",
+      "col_3": "PostgreSQL-based time-series database supporting SQL queries, time-based partitioning, and continuous aggregates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd4af25c-f698-8365-92c0-0133ba337308",
+      "col_1": "VictoriaMetrics",
+      "col_2": "https://victoriametrics.com/",
+      "col_3": "Time-series database and monitoring solution designed for efficient metrics ingestion, storage, and querying.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1daf25c-f698-832d-925e-012dc22ff881",
+      "col_1": "ClickHouse",
+      "col_2": "https://clickhouse.com/",
+      "col_3": "Column-oriented analytical database frequently used for high-volume event, log, and time-series analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "666af25c-f698-830f-8413-01b386dd4467",
+      "col_1": "InfluxDB",
+      "col_2": "https://www.influxdata.com/",
+      "col_3": "Time-series database for timestamped measurements, telemetry, IoT data, and monitoring workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03faf25c-f698-823c-9a6d-0161efa66c68",
+      "col_1": "TDengine",
+      "col_2": "https://www.tdengine.com/",
+      "col_3": "Time-series data platform designed for industrial IoT, sensor telemetry, and large-scale device data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eaaf25c-f698-82e7-a99d-01adaa33f23a",
+      "col_1": "QuestDB",
+      "col_2": "https://questdb.com/",
+      "col_3": "High-performance time-series database designed for fast ingestion and low-latency SQL queries over timestamped data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0baf25c-f698-8324-af72-015bcf21aad7",
+      "col_1": "Prometheus",
+      "col_2": "https://prometheus.io/",
+      "col_3": "Monitoring-oriented time-series database with a dimensional data model, PromQL queries, and metric collection capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

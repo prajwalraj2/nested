@@ -1,0 +1,152 @@
+{
+  "slug": "apidocs",
+  "notionId": "d1baf25c-f698-83e0-b793-816b025ae5b9",
+  "dbId": "d4baf25c-f698-821a-ab05-01a4f5dd616f",
+  "pageId": "f14b3fda-72a8-4510-be85-5c29d784bc4d",
+  "pageTitle": "API Documentation & Code Reference",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "073af25c-f698-83d3-9c63-015085e378b2",
+      "col_1": "Vulkan Documentation",
+      "col_2": "https://docs.vulkan.org/",
+      "col_3": "Specialized reference for low-level graphics programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9baf25c-f698-82a3-b774-0111a4c3e25f",
+      "col_1": "Three.js Documentation",
+      "col_2": "https://threejs.org/docs/",
+      "col_3": "Core reference for web-based 3D development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a23af25c-f698-8398-b560-01b2a443f490",
+      "col_1": "Phaser API Documentation",
+      "col_2": "https://docs.phaser.io/api-documentation/api-documentation",
+      "col_3": "Core reference for 2D browser games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8baf25c-f698-82ff-aa6c-0195b3abdab4",
+      "col_1": "raylib Cheatsheet",
+      "col_2": "https://www.raylib.com/cheatsheet/cheatsheet.html",
+      "col_3": "Quick lookup for raylib functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f9af25c-f698-8281-904f-01c02063c793",
+      "col_1": "SDL3 API Reference",
+      "col_2": "https://wiki.libsdl.org/SDL3/",
+      "col_3": "Practical reference for native, cross-platform game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c0af25c-f698-83ce-b7df-8145a916a310",
+      "col_1": "MDN Web Docs",
+      "col_2": "https://developer.mozilla.org/",
+      "col_3": "Core reference for browser-based games and web technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-8331-9a78-0197e68bbdf9",
+      "col_1": "docs.rs",
+      "col_2": "https://docs.rs/",
+      "col_3": "Main discovery point for Rust crate documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c1af25c-f698-8260-a65b-8161edb2453b",
+      "col_1": "cppreference",
+      "col_2": "https://en.cppreference.com/",
+      "col_3": "Broad C and C++ language and library reference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "210af25c-f698-8222-a02f-0167a09dde32",
+      "col_1": "Microsoft .NET API Browser",
+      "col_2": "https://learn.microsoft.com/en-us/dotnet/api/",
+      "col_3": "Useful for C# and .NET APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32caf25c-f698-83b1-a7e0-818e4e3b0b82",
+      "col_1": "Godot Class Reference",
+      "col_2": "https://docs.godotengine.org/en/stable/classes/",
+      "col_3": "Core reference for Godot's built-in classes and engine APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfbaf25c-f698-82e2-9f3f-8185c463d77b",
+      "col_1": "Unreal Engine C++ API Reference",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/API",
+      "col_3": "Essential reference for Unreal Engine C++ development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "696af25c-f698-83d5-a100-017b509e6940",
+      "col_1": "Unity Scripting API",
+      "col_2": "https://docs.unity3d.com/ScriptReference/",
+      "col_3": "Essential reference for Unity scripting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

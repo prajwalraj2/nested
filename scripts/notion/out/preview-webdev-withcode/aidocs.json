@@ -1,0 +1,145 @@
+{
+  "slug": "aidocs",
+  "notionId": "5b5af25c-f698-8317-9453-81da9f794677",
+  "dbId": "246af25c-f698-834d-ae1d-0189a4dba7c6",
+  "pageId": "3815185d-34af-40a3-ad33-73f905291905",
+  "pageTitle": "AI Documentation & Code Explanation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4feaf25c-f698-83f3-857a-810755de19a5",
+      "col_1": "ReadMe",
+      "col_2": "https://readme.com/",
+      "col_3": "Developer documentation platform with AI-assisted documentation experiences and interactive API references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca3af25c-f698-831e-8253-811158a27635",
+      "col_1": "Swimm",
+      "col_2": "https://swimm.io/",
+      "col_3": "Helps teams create and maintain code-coupled documentation that explains how codebases work and keeps technical explanations aligned with code changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa1af25c-f698-83f5-b9d8-01db6b12229d",
+      "col_1": "Kapa.ai",
+      "col_2": "https://www.kapa.ai/",
+      "col_3": "Adds AI-powered question answering over technical documentation, knowledge bases, and other developer resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "255af25c-f698-83ef-b700-8153d15cf9bd",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Documentation platform with AI-assisted content workflows and an assistant that helps readers find answers from technical documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "814af25c-f698-837a-9977-01144128d97f",
+      "col_1": "Mintlify",
+      "col_2": "https://mintlify.com/",
+      "col_3": "Developer documentation platform with AI-assisted authoring and maintenance workflows for creating and updating technical documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b8af25c-f698-8275-b33e-0154ee1829c0",
+      "col_1": "Gemini Code Assist",
+      "col_2": "https://codeassist.google/",
+      "col_3": "Provides code explanations, contextual coding assistance, and documentation support within compatible development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24aaf25c-f698-835b-81bd-01d9c6e852a0",
+      "col_1": "Claude",
+      "col_2": "https://claude.ai/",
+      "col_3": "Helps developers analyze pasted code and project files, explain complex logic, summarize architecture, and draft technical documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6eaf25c-f698-8272-bd84-81e698967f26",
+      "col_1": "GitHub Copilot",
+      "col_2": "https://github.com/features/copilot",
+      "col_3": "Explains code, answers questions about programming concepts and project logic, and assists with generating documentation in the development workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc0af25c-f698-8262-a25c-81ba1bc6f9cf",
+      "col_1": "Sourcegraph",
+      "col_2": "https://sourcegraph.com/",
+      "col_3": "Code intelligence platform for searching large codebases and understanding relationships between functions, symbols, and repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "749af25c-f698-8234-929c-010038585a03",
+      "col_1": "DeepWiki",
+      "col_2": "https://deepwiki.com/",
+      "col_3": "Generates interactive, AI-powered documentation for public repositories, helping developers explore architecture, understand components, and trace how code works.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6faf25c-f698-832f-9b37-8145d715752f",
+      "col_1": "DocuWriter.ai",
+      "col_2": "https://docuwriter.ai/",
+      "col_3": "Generates technical documentation, API documentation, and other developer-facing materials from source code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

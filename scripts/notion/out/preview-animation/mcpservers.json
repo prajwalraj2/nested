@@ -1,0 +1,138 @@
+{
+  "slug": "mcpservers",
+  "notionId": "520af25c-f698-83b3-983a-81357bb06dfe",
+  "dbId": "38faf25c-f698-836d-b31d-01e6e8c38cbb",
+  "pageId": "b2447b66-ef56-45b8-977e-a0483695cd38",
+  "pageTitle": "MCP Servers for Video Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "453af25c-f698-835a-a391-018a71e9dc4f",
+      "col_1": "After Effects MCP",
+      "col_2": "https://www.shyft.ai/blog/mcp-servers-creative-tools",
+      "col_3": "This is a guide page that describes the After Effects MCP, not the repo itself. It creates comps, adds layers, applies effects and triggers renders through ExtendScript. After Effects must be open, and you install it with npx -y after-effects-mcp.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53aaf25c-f698-82a7-bcf8-01882ef88850",
+      "col_1": "DaVinci Resolve MCP",
+      "col_2": "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "col_3": "MCP integration for DaVinci Resolve Studio. It handles editing, color and final compositing of rendered animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28baf25c-f698-82e4-b324-01fd671138d5",
+      "col_1": "better-godot-mcp",
+      "col_2": "https://github.com/n24q02m/better-godot-mcp",
+      "col_3": "Godot 4.x server with 17 tools to create and edit scenes, scripts and shaders directly in a Godot project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a0af25c-f698-82eb-84b6-8197e04ba714",
+      "col_1": "godot-mcp (Coding-Solo)",
+      "col_2": "https://github.com/Coding-Solo/godot-mcp",
+      "col_3": "Interfaces with the Godot engine. It launches the editor, runs projects and captures debug output. It is useful for 2D and 3D game animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "919af25c-f698-8332-af27-0122c8fc60cf",
+      "col_1": "unreal-ai-connection",
+      "col_2": "https://github.com/NAJEMWEHBE/unreal-ai-connection",
+      "col_3": "Drives Unreal Engine 5.7 from any MCP client. It has 143 editor-automation tools (inspect, author, render) over a local TCP socket. It is a small project with few stars.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e86af25c-f698-83c8-8f41-01056824c28f",
+      "col_1": "Unity-MCP (IvanMurzak)",
+      "col_2": "https://github.com/IvanMurzak/Unity-MCP",
+      "col_3": "MCP tools and CLI for Unity. It supports a full AI develop-and-test loop, and any C# method can be exposed as a tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb5af25c-f698-82e9-ac82-0141547bbe8a",
+      "col_1": "mcp-unity",
+      "col_2": "https://github.com/CoderGamester/mcp-unity",
+      "col_3": "Plugin that connects the Unity Editor to MCP clients such as Cursor, Claude Code and Windsurf. It controls scenes, scripts and play mode with natural language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42eaf25c-f698-8323-9c44-01b55c967200",
+      "col_1": "MayaMCP",
+      "col_2": "https://github.com/PatrickPalmer/MayaMCP",
+      "col_3": "MCP server for Autodesk Maya. A plugin script is loaded in Maya's Plug-in Manager. Needs Maya 2020+ and Python 3.10+. The repo was last updated about a year ago.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-82e4-adb7-01847aed8ffe",
+      "col_1": "Blender Lab MCP (official)",
+      "col_2": "https://projects.blender.org/lab/blender_mcp",
+      "col_3": "Made by Blender Lab. A Blender add-on opens a local socket and the MCP process relays requests to it. It is aimed at analysis, debugging and scripting rather than generating art. It runs LLM-generated code without guards, so back up your files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bfaf25c-f698-83a2-92dc-814b82da233a",
+      "col_1": "Blender MCP (community, by ahujasid)",
+      "col_2": "https://github.com/ahujasid/blender-mcp",
+      "col_3": "The most widely used Blender MCP. It lets Claude, Cursor or VS Code drive a live Blender session for prompt-based modelling, scene inspection and Python execution. Needs Blender 3.0+ and Python 3.10+.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

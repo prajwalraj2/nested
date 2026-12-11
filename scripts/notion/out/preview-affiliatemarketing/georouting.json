@@ -1,0 +1,110 @@
+{
+  "slug": "georouting",
+  "notionId": "792af25c-f698-82a7-9bed-0121bf01a3c7",
+  "dbId": "bd3af25c-f698-83fd-a461-01438de4fff4",
+  "pageId": "1edef0c1-96ad-4303-8946-60b1dc72f6f6",
+  "pageTitle": "Affiliate Link Localization & Geo-Routing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "86faf25c-f698-8329-80d5-01f864a1dfc2",
+      "col_1": "Short.io",
+      "col_2": "https://short.io/",
+      "col_3": "Branded link shortener with link-routing options; useful for directing visitors to different destinations based on supported targeting rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-8315-a73d-81d3e507cddd",
+      "col_1": "GeoTargetingWP",
+      "col_2": "https://geotargetingwp.com/",
+      "col_3": "WordPress geolocation tools for showing location-specific content and redirecting visitors based on geographic rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "410af25c-f698-8315-a27b-014ab3cfca90",
+      "col_1": "Amazon OneLink",
+      "col_2": "https://affiliate-program.amazon.com/",
+      "col_3": "Amazon Associates feature that redirects eligible international visitors to supported local Amazon stores when configured with the appropriate regional tracking IDs. Help+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "889af25c-f698-82f7-96e2-0150fa594e28",
+      "col_1": "Linkly",
+      "col_2": "https://linklyhq.com/",
+      "col_3": "Marketing link management platform with geographic targeting and destination controls for campaign links.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e04af25c-f698-835c-b1cd-01e065973e25",
+      "col_1": "GeoTargetly",
+      "col_2": "https://geotargetly.com/",
+      "col_3": "Website geotargeting and URL redirection tools for routing visitors by country, region, or other location criteria.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a6af25c-f698-8348-ad83-01e2bf354b70",
+      "col_1": "Geniuslink",
+      "col_2": "https://geniuslink.com/",
+      "col_3": "Localizes affiliate links by detecting visitor location and routing shoppers to matching retailer storefronts, with regional affiliate IDs configured in the platform. Geniuslink+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

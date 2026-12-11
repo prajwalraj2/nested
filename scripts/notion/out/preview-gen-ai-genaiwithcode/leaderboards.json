@@ -1,0 +1,168 @@
+{
+  "slug": "leaderboards",
+  "notionId": "286af25c-f698-8267-aba9-010359e71b45",
+  "dbId": "a3baf25c-f698-828e-a51d-81560e182a92",
+  "pageId": "994f0d4f-0dbe-4efc-bcd7-3b125aa207da",
+  "pageTitle": "Model leaderboards and capability comparisons",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e81af25c-f698-8355-a695-012226faf4f2",
+      "col_1": "RULER",
+      "col_2": "https://github.com/NVIDIA/RULER",
+      "col_3": "Evaluates long-context language models on tasks involving information retrieval and reasoning over extended inputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd9af25c-f698-8285-b1db-811e7ed3360f",
+      "col_1": "OpenCompass",
+      "col_2": "https://opencompass.org.cn/",
+      "col_3": "Open-source evaluation platform and benchmark resources for comparing LLMs and multimodal models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abaaf25c-f698-836b-be2e-01faaee8416f",
+      "col_1": "GPQA",
+      "col_2": "https://github.com/idavidrein/gpqa",
+      "col_3": "Graduate-level science question benchmark used to evaluate difficult scientific reasoning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b4af25c-f698-83a9-858c-812d5ec0e5f4",
+      "col_1": "ARC Prize",
+      "col_2": "https://arcprize.org/",
+      "col_3": "Tracks evaluations and competitions focused on abstract reasoning and generalization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a06af25c-f698-83ba-b816-0176c66d6fe4",
+      "col_1": "Chatbot Arena Research",
+      "col_2": "https://lmsys.org/blog/",
+      "col_3": "Research and methodology behind human-preference-based LLM evaluation and model comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4faf25c-f698-82e3-b4a1-81230704df61",
+      "col_1": "Berkeley Function-Calling Leaderboard",
+      "col_2": "https://gorilla.cs.berkeley.edu/leaderboard.html",
+      "col_3": "Evaluates LLMs on function calling, tool selection, and structured tool-argument generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d4af25c-f698-8339-872e-01df8d82a8fb",
+      "col_1": "MTEB Leaderboard",
+      "col_2": "https://huggingface.co/spaces/mteb/leaderboard",
+      "col_3": "Compares text embedding models across retrieval, semantic similarity, clustering, and related tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3caf25c-f698-83f7-b9ea-81af8145b065",
+      "col_1": "Hugging Face Leaderboards",
+      "col_2": "https://huggingface.co/spaces",
+      "col_3": "Discover community-built leaderboards for particular model families, tasks, and evaluation methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "141af25c-f698-8283-9062-01f636403cc6",
+      "col_1": "Hugging Face Open LLM Leaderboard",
+      "col_2": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "col_3": "Leaderboard for comparing open language models on standardized evaluations; check its current activity and coverage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a6af25c-f698-82a1-8468-01b72fbc0618",
+      "col_1": "Stanford HELM",
+      "col_2": "https://crfm.stanford.edu/helm/",
+      "col_3": "Research-oriented framework for evaluating language models across scenarios and multiple metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50eaf25c-f698-8335-9f9d-8195c0584de6",
+      "col_1": "LiveCodeBench",
+      "col_2": "https://livecodebench.github.io/",
+      "col_3": "Evaluates coding models on programming problems designed to reduce data contamination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74faf25c-f698-8251-9149-811aaa649663",
+      "col_1": "SWE-bench",
+      "col_2": "https://www.swebench.com/",
+      "col_3": "Benchmarks AI systems on resolving real-world software issues from GitHub repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f26af25c-f698-8271-b2f5-818be956b59c",
+      "col_1": "LiveBench",
+      "col_2": "https://livebench.ai/",
+      "col_3": "Evaluates LLMs using challenging questions and tasks across reasoning, coding, mathematics, language, and other areas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-83ef-81d6-814e85be8bd5",
+      "col_1": "Artificial Analysis",
+      "col_2": "https://artificialanalysis.ai/",
+      "col_3": "Compares models across intelligence, output speed, latency, pricing, and other performance metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "219af25c-f698-823d-9d71-814a2c980103",
+      "col_1": "Arena Leaderboard (LMArena)",
+      "col_2": "https://arena.ai/leaderboard",
+      "col_3": "Compares models using human preferences, with rankings for text, coding, vision, and agent-related tasks. Arena AI",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

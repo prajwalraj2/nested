@@ -1,0 +1,138 @@
+{
+  "slug": "dailies",
+  "notionId": "17daf25c-f698-82bb-bf54-012afa172484",
+  "dbId": "4c1af25c-f698-82b3-802b-018cfeb9a574",
+  "pageId": "62a020e1-d05e-4948-a313-96d10d4888a5",
+  "pageTitle": "Editorial Proxies, Dailies & Media Preparation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "57faf25c-f698-82c6-bf4d-01de843488e7",
+      "col_1": "Adobe Premiere Pro",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Proxy workflows for editing high-resolution footage efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4baf25c-f698-82dc-b94c-81975c713ccb",
+      "col_1": "EditReady",
+      "col_2": "https://hedge.video/editready",
+      "col_3": "Transcoding and media preparation for editorial workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d5af25c-f698-835e-8b8c-81071a6e34e1",
+      "col_1": "Pomfort Silverstack",
+      "col_2": "https://pomfort.com/silverstack/",
+      "col_3": "On-set media management, checksum copying, metadata handling, and dailies workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d67af25c-f698-82f5-8795-01e0641badb1",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Media ingest, proxy generation, clip organization, and dailies preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c83af25c-f698-83f9-b9fe-015cb24a9ba6",
+      "col_1": "Pomfort Offload Manager",
+      "col_2": "https://pomfort.com/offload-manager/",
+      "col_3": "Camera-card offloading and verification for production media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96baf25c-f698-82dd-9d12-810d6d6f78e8",
+      "col_1": "FFmpeg",
+      "col_2": "https://ffmpeg.org/",
+      "col_3": "Command-line transcoding, proxy generation, and batch media processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a31af25c-f698-8271-b8b9-81cbba35e2ed",
+      "col_1": "Hedge",
+      "col_2": "https://hedge.video/",
+      "col_3": "Media offloading, verification, and data-management tools for production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-82cf-9cde-01bd1ced01c4",
+      "col_1": "Avid Media Composer",
+      "col_2": "https://www.avid.com/media-composer",
+      "col_3": "Proxy and offline editing workflows for large productions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6aaf25c-f698-83ef-b208-01356a8af101",
+      "col_1": "Shutter Encoder",
+      "col_2": "https://www.shutterencoder.com/",
+      "col_3": "GUI-based media conversion and processing built around FFmpeg.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1caf25c-f698-824d-8528-81d71b054604",
+      "col_1": "Assimilate SCRATCH",
+      "col_2": "https://www.assimilateinc.com/products/scratch/",
+      "col_3": "Dailies, transcoding, color, and finishing workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

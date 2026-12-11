@@ -1,0 +1,152 @@
+{
+  "slug": "vectorsearch",
+  "notionId": "3e7af25c-f698-8270-ada1-01d71e51b495",
+  "dbId": "56faf25c-f698-8292-8d6b-013721b8bf0f",
+  "pageId": "ac52dfcb-5f03-468a-9eeb-ec5341f3cb50",
+  "pageTitle": "Vector Search & Retrieval",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "114af25c-f698-8246-9690-81893cfaa9b5",
+      "col_1": "OpenSearch",
+      "col_2": "https://opensearch.org/",
+      "col_3": "Open-source search and analytics suite with vector search capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-83ce-8f8f-0189e0027cf1",
+      "col_1": "Elasticsearch",
+      "col_2": "https://www.elastic.co/elasticsearch",
+      "col_3": "Search engine supporting full-text, vector, and hybrid retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "738af25c-f698-8361-9203-01858712b70d",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Search and serving engine for large-scale hybrid retrieval and ranking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0eaf25c-f698-827b-b253-81e27238b78b",
+      "col_1": "Annoy",
+      "col_2": "https://github.com/spotify/annoy",
+      "col_3": "Approximate nearest-neighbor search library designed for read-heavy workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d85af25c-f698-8205-b17f-81b4a64c4232",
+      "col_1": "FAISS",
+      "col_2": "https://github.com/facebookresearch/faiss",
+      "col_3": "Library for efficient similarity search and clustering of dense vectors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "639af25c-f698-8258-9c5f-81a3f8e3c18e",
+      "col_1": "LanceDB",
+      "col_2": "https://lancedb.com/",
+      "col_3": "Vector-search infrastructure built around the Lance columnar data format.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7afaf25c-f698-8377-9294-011a7ff86c17",
+      "col_1": "pgvector",
+      "col_2": "https://github.com/pgvector/pgvector",
+      "col_3": "PostgreSQL extension for storing embeddings and performing vector similarity search.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11baf25c-f698-8351-90c4-810e9b2c516f",
+      "col_1": "Chroma",
+      "col_2": "https://www.trychroma.com/",
+      "col_3": "Developer-friendly vector database for AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31aaf25c-f698-8354-815b-01ee5b3e7a70",
+      "col_1": "Pinecone",
+      "col_2": "https://www.pinecone.io/",
+      "col_3": "Managed vector database for production semantic-search and RAG workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ceaf25c-f698-8324-ab9b-81f625eebf7c",
+      "col_1": "Milvus",
+      "col_2": "https://milvus.io/",
+      "col_3": "Scalable vector database for similarity search over large embedding collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "843af25c-f698-830d-ae24-81e1c1c3964a",
+      "col_1": "Weaviate",
+      "col_2": "https://weaviate.io/",
+      "col_3": "Vector database supporting semantic search and AI application retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4feaf25c-f698-82c5-b95e-010dfb8c07c7",
+      "col_1": "Qdrant",
+      "col_2": "https://qdrant.tech/",
+      "col_3": "Vector search engine with filtering and hybrid retrieval capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

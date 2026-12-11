@@ -1,0 +1,110 @@
+{
+  "slug": "pcg",
+  "notionId": "d18af25c-f698-8278-a0cb-818716142cda",
+  "dbId": "e78af25c-f698-838f-a793-01bdbbb44f7c",
+  "pageId": "eca1288d-1d6b-4995-8e20-0822bbd9f258",
+  "pageTitle": "Procedural Content Generation (PCG)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9f9af25c-f698-83c3-9125-010f32c6a02c",
+      "col_1": "Houdini Engine for Unreal",
+      "col_2": "https://www.sidefx.com/docs/houdini/unreal/",
+      "col_3": "Bringing reusable procedural tools into Unreal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "058af25c-f698-8371-ae3f-813d2b9caf42",
+      "col_1": "Blender Geometry Nodes",
+      "col_2": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html",
+      "col_3": "Procedural geometry and asset generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adcaf25c-f698-82c0-ba73-0181c2b0d4d3",
+      "col_1": "Unreal Engine PCG Framework",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-framework-in-unreal-engine",
+      "col_3": "Rule-based environment and world generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "405af25c-f698-82a2-a39d-01e352578ab5",
+      "col_1": "Wave Function Collapse — Reference Implementation",
+      "col_2": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "col_3": "Learning and implementing constraint-based generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "042af25c-f698-82bf-8941-817bae5c0471",
+      "col_1": "Unity Wave Function Collapse",
+      "col_2": "https://github.com/dfaruqi/WaveFunctionCollapse",
+      "col_3": "Rule-based 2D tilemap generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "806af25c-f698-8277-b0a5-81b862a4a2a3",
+      "col_1": "Houdini",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Advanced procedural assets and environments",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

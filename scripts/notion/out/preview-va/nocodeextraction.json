@@ -1,0 +1,152 @@
+{
+  "slug": "nocodeextraction",
+  "notionId": "ff7af25c-f698-8216-a9ec-81071d8e809c",
+  "dbId": "c0daf25c-f698-838b-a5c4-81db9da6baa7",
+  "pageId": "ae6d43ae-e33b-4a86-b416-8a841e582803",
+  "pageTitle": "No-code data extraction tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d8baf25c-f698-8382-bf1b-01db903cda69",
+      "col_1": "Power Query Web Connector",
+      "col_2": "https://support.microsoft.com/excel",
+      "col_3": "Import and transform data from supported web sources in Excel.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e98af25c-f698-8236-8ad0-016dc0ebe153",
+      "col_1": "Google Sheets IMPORTXML",
+      "col_2": "https://support.google.com/docs/",
+      "col_3": "Spreadsheet function for importing supported structured data from accessible web pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44baf25c-f698-82d6-b22a-8170c0a71324",
+      "col_1": "Browse AI integrations",
+      "col_2": "https://www.browse.ai/integrations",
+      "col_3": "Connect extracted data with supported applications, spreadsheets, and automation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "239af25c-f698-820f-b69b-016ff1d1f29b",
+      "col_1": "Diffbot",
+      "col_2": "https://www.diffbot.com/",
+      "col_3": "Automated extraction and knowledge graph products for web and company information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "539af25c-f698-821e-a925-01de70082d77",
+      "col_1": "Import.io",
+      "col_2": "https://www.import.io/",
+      "col_3": "Web data extraction and integration platform; check current product offerings and availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "559af25c-f698-839a-a35b-01cec9db2d8f",
+      "col_1": "Bardeen",
+      "col_2": "https://www.bardeen.ai/",
+      "col_3": "Browser-based workflow automation that can assist with repetitive web research and data collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0faf25c-f698-82ee-a2d0-01d2cd67810e",
+      "col_1": "Firecrawl",
+      "col_2": "https://www.firecrawl.dev/",
+      "col_3": "Converts website content into clean text or structured data for research and downstream workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "690af25c-f698-8231-a571-012280a816f2",
+      "col_1": "Thunderbit",
+      "col_2": "https://thunderbit.com/",
+      "col_3": "AI-assisted web scraping and data extraction for turning web content into structured records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c95af25c-f698-8266-990c-017a4661658b",
+      "col_1": "Apify Store",
+      "col_2": "https://apify.com/store",
+      "col_3": "Marketplace of ready-made data extraction tools, known as Actors, for supported websites and use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49aaf25c-f698-82eb-a1ad-8105b113f0e7",
+      "col_1": "ParseHub",
+      "col_2": "https://www.parsehub.com/",
+      "col_3": "Visual extraction workflows for interactive and dynamic websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2edaf25c-f698-83c2-9d44-013083901cd9",
+      "col_1": "Octoparse",
+      "col_2": "https://www.octoparse.com/",
+      "col_3": "Point-and-click extraction of structured data from websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-8267-8d67-8166ed414395",
+      "col_1": "Browse AI",
+      "col_2": "https://www.browse.ai/",
+      "col_3": "Build no-code extraction robots and monitor websites for changes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

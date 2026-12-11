@@ -1,0 +1,152 @@
+{
+  "slug": "agentcollaboration",
+  "notionId": "f33af25c-f698-8232-b4fe-01a523892a97",
+  "dbId": "971af25c-f698-8274-a37e-016118033af6",
+  "pageId": "baa01b4c-0d0a-4048-8bac-ffd3fc056baa",
+  "pageTitle": "Agent collaboration and delegation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ca3af25c-f698-8324-9011-81bf016f6333",
+      "col_1": "Google ADK — Agent Transfers",
+      "col_2": "https://adk.dev/",
+      "col_3": "ADK's agent-transfer capabilities let a coordinator route execution to a suitable subagent. Useful for dynamic delegation when the appropriate specialist depends on the incoming request. Agent Development Kit (ADK)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58aaf25c-f698-8258-a734-815f97d7d136",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "col_3": "Integrate model calls and application functions into existing software. Worth evaluating when collaboration capabilities must fit into a Microsoft-oriented application architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cedaf25c-f698-8213-b6f8-0194ab4fbeb8",
+      "col_1": "A2A Protocol",
+      "col_2": "https://a2a-protocol.org/latest/",
+      "col_3": "Open protocol for communication between independently built AI agents. Useful when agents run as separate services or use different frameworks and need a standardized way to exchange tasks and results. Google Codelabs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98caf25c-f698-8343-b0ff-01c885d58d3a",
+      "col_1": "LlamaIndex Workflows",
+      "col_2": "https://developers.llamaindex.ai/python/workflows/",
+      "col_3": "Coordinate event-driven application steps and agent interactions. Particularly relevant when collaborators work with documents, retrieval, and knowledge-intensive tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fecaf25c-f698-8348-aea3-811d901642bb",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for agent applications, with workflow and agent abstractions suitable for coordinating specialized capabilities in JavaScript and TypeScript projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-83bd-8bdc-81f6f1b27eaf",
+      "col_1": "Agno Teams",
+      "col_2": "https://docs.agno.com/teams/overview",
+      "col_3": "Build teams in which a leader can route requests to specialist agents and combine their results. Useful for applications that benefit from explicit team structures and reusable agent roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "374af25c-f698-82d7-973f-81154e1fe2a7",
+      "col_1": "AutoGen AgentChat",
+      "col_2": "https://microsoft.github.io/autogen/dev/user-guide/agentchat-user-guide/tutorial/teams.html",
+      "col_3": "Provides conversational team patterns for agents that exchange messages, collaborate on tasks, and coordinate responses. Useful for experimenting with discussion-driven collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "649af25c-f698-8379-9707-81ac20b69f5c",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "col_3": "Build coordinated agent applications and workflows in Python and .NET. Relevant for enterprise systems requiring structured agent interactions and integration with existing services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9eaf25c-f698-8368-8e71-01e619bcb126",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Build custom handoffs, supervisor patterns, specialist routing, and shared-state collaboration using explicit graph control. Best when you need fine-grained control over the collaboration process.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a0af25c-f698-83ec-9698-8129323777a4",
+      "col_1": "CrewAI",
+      "col_2": "https://docs.crewai.com/",
+      "col_3": "Supports role-based agents, task assignments, and delegation-oriented collaboration. Useful when specialists need to execute distinct responsibilities within a coordinated team.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53daf25c-f698-8248-9473-81d1f502b2a0",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/workflows/collaboration/",
+      "col_3": "Supports coordinator agents that delegate to subagents, including isolated task execution and parallel single-turn work. Useful for collaborative agent systems with clear specialist responsibilities. Agent Development Kit (ADK)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "181af25c-f698-8279-bc81-01c826b2e3c3",
+      "col_1": "OpenAI Agents SDK — Handoffs & Agents as Tools",
+      "col_2": "https://developers.openai.com/api/docs/guides/agents/orchestration",
+      "col_3": "Supports two important patterns: handoffs that transfer control to a specialist, and agents-as-tools where a manager retains responsibility for the final response. An excellent place to learn delegation patterns. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

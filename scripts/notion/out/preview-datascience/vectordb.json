@@ -1,0 +1,133 @@
+{
+  "slug": "vectordb",
+  "notionId": "610af25c-f698-8372-9451-014fa1c5b00a",
+  "dbId": "8a9af25c-f698-8230-9964-011c3455ac0e",
+  "pageId": "4e2fc6fc-582b-4889-93ee-61159490f1cd",
+  "pageTitle": "Vector Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "950af25c-f698-8256-be40-01bcd24b38c0",
+      "col_1": "FAISS",
+      "col_2": "https://github.com/facebookresearch/faiss",
+      "col_3": "Library for efficient similarity search and clustering of dense vectors; primarily a search library rather than a full database service.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-828e-a5af-81bbadd15198",
+      "col_1": "Pinecone",
+      "col_2": "https://www.pinecone.io/",
+      "col_3": "Managed vector database for production similarity search, retrieval-augmented generation, and AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7caaf25c-f698-83e4-9bf8-01d8e7964426",
+      "col_1": "Qdrant",
+      "col_2": "https://qdrant.tech/",
+      "col_3": "Open-source vector database with similarity search, metadata filtering, and hybrid retrieval capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e72af25c-f698-83b2-84f7-0152caba7a08",
+      "col_1": "Chroma",
+      "col_2": "https://www.trychroma.com/",
+      "col_3": "Developer-friendly vector database for storing embeddings and building semantic search and RAG applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3caf25c-f698-8366-9ed5-81a1cbebe51e",
+      "col_1": "pgvector",
+      "col_2": "https://github.com/pgvector/pgvector",
+      "col_3": "PostgreSQL extension that stores vectors and supports similarity search using SQL and vector indexes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "563af25c-f698-8200-bd2e-01419c693849",
+      "col_1": "Elasticsearch",
+      "col_2": "https://www.elastic.co/elasticsearch",
+      "col_3": "Search engine supporting vector search alongside full-text search, filtering, and hybrid retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb3af25c-f698-832e-bb5e-81252f050351",
+      "col_1": "Milvus",
+      "col_2": "https://milvus.io/",
+      "col_3": "Open-source, distributed vector database designed for large-scale similarity search across high-dimensional data.\n\nMilvus",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a63af25c-f698-82b0-9a86-01c1c92c4521",
+      "col_1": "LanceDB",
+      "col_2": "https://lancedb.com/",
+      "col_3": "Vector search platform built around Lance columnar storage, suited to multimodal data and AI retrieval workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78caf25c-f698-836a-879d-01d9fdf3a5a6",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Search and serving engine combining vector retrieval, keyword search, ranking, and structured data at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58eaf25c-f698-82c2-a947-815c988e4cbe",
+      "col_1": "Weaviate",
+      "col_2": "https://weaviate.io/",
+      "col_3": "Open-source vector database supporting semantic search, metadata filtering, and hybrid keyword-plus-vector retrieval.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

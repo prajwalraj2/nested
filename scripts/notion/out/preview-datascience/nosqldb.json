@@ -1,0 +1,131 @@
+{
+  "slug": "nosqldb",
+  "notionId": "5b8af25c-f698-83a4-9260-01f6385c460f",
+  "dbId": "e47af25c-f698-8237-a017-819d668ed069",
+  "pageId": "1531d7f1-a58b-4edc-8c59-5c474df3a72c",
+  "pageTitle": "NoSQL Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bccaf25c-f698-837d-b6fa-0134f96f9fea",
+      "col_1": "Redis",
+      "col_2": "https://redis.io/",
+      "col_3": "In-memory data store supporting key-value structures, caching, streams, and real-time data access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "400af25c-f698-837b-bb73-811b30ab2391",
+      "col_1": "ScyllaDB",
+      "col_2": "https://www.scylladb.com/",
+      "col_3": "High-performance distributed database compatible with Cassandra and designed for demanding workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aeaf25c-f698-826f-ae78-81fc77bc6fd0",
+      "col_1": "MongoDB",
+      "col_2": "https://www.mongodb.com/",
+      "col_3": "Document database that stores flexible, JSON-like records and supports aggregation pipelines for data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d7af25c-f698-82ee-a474-016328ef7214",
+      "col_1": "HBase",
+      "col_2": "https://hbase.apache.org/",
+      "col_3": "Distributed wide-column database built for large tables and integrated with the Hadoop ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d7af25c-f698-8296-b052-01d4137dc3c9",
+      "col_1": "Apache Cassandra",
+      "col_2": "https://cassandra.apache.org/",
+      "col_3": "Distributed wide-column database designed for high availability and large-scale data workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "003af25c-f698-82e3-8e68-815dadba358a",
+      "col_1": "Couchbase",
+      "col_2": "https://www.couchbase.com/",
+      "col_3": "Distributed document and key-value database with SQL-like querying and application data services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97caf25c-f698-8309-9948-016ce05fbd09",
+      "col_1": "Amazon DynamoDB",
+      "col_2": "https://aws.amazon.com/dynamodb/",
+      "col_3": "Fully managed key-value and document database designed for low-latency applications at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-830a-8b5f-01c49e5a7a0d",
+      "col_1": "Google Cloud Firestore",
+      "col_2": "https://firebase.google.com/docs/firestore",
+      "col_3": "Managed document database for application data with real-time synchronization and client SDKs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d87af25c-f698-83a3-89d0-81db2c02e9f7",
+      "col_1": "Azure Cosmos DB",
+      "col_2": "https://azure.microsoft.com/en-us/products/cosmos-db",
+      "col_3": "Globally distributed database service supporting multiple data models and APIs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

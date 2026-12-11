@@ -1,0 +1,212 @@
+{
+  "slug": "podcasts",
+  "notionId": "4ffaf25c-f698-82a1-beb9-8102b18fe3e7",
+  "dbId": "6a9af25c-f698-8375-9d3a-8138ac3e9060",
+  "pageId": "021eafcd-e10c-4e2a-ab2e-742048c4ecd5",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Text",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 15,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 9,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Podcast Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "c2daf25c-f698-82c8-91dc-010a049ddcd8",
+      "col_1": "Kotlin Podcast",
+      "col_2": "https://talkingkotlin.com/",
+      "col_3": "",
+      "col_4": "Kotlin-focused podcast covering the Kotlin language, Android, multiplatform development, libraries, and the Kotlin ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe5af25c-f698-825c-b35d-81663ce8b499",
+      "col_1": "ReActivity",
+      "col_2": "https://open.spotify.com/show/5QjTQPRcYxmrt1O39jowI9",
+      "col_3": "English",
+      "col_4": "ReActivity is an Android Developer Podcast where we share and discuss all things Android. From new releases to tips and experiences that can help you become a better developer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "570af25c-f698-83c4-b7bc-817832ad25b8",
+      "col_1": "All About Android",
+      "col_2": "https://twit.tv/shows/all-about-android",
+      "col_3": "English",
+      "col_4": "All About Android delivers everything you want to know about Android each week--the biggest news, freshest hardware, best apps and geekiest how-tos--with Android enthusiasts Jason Howell, Ron Richards, Huyen Tue Dao, and a variety of special guests along the way.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "270af25c-f698-8383-ab3f-810673b2ebb5",
+      "col_1": "Fragmented",
+      "col_2": "https://fragmentedpodcast.com/",
+      "col_3": "English",
+      "col_4": "An Android Developer Podcast hosted by Donn Felker and Kaushik Gopal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "014af25c-f698-82fa-9752-01f43d398781",
+      "col_1": "Apps, Games, & Insights Podcast",
+      "col_2": "https://developer.android.com/podcasts/apps-games-insights",
+      "col_3": "English",
+      "col_4": "For developers, business decision makers, and enthusiasts in the apps and games industry the Apps, Games, & Insights podcast series brings the latest insights, stories, and discussion from industry experts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f4af25c-f698-82df-999c-8147204d5e72",
+      "col_1": "",
+      "col_2": "https://coffeeandcodingpod.com/",
+      "col_3": "",
+      "col_4": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9daaf25c-f698-82d9-aeb5-81fccc9756b5",
+      "col_1": "Now In Android",
+      "col_2": "https://nowinandroid.libsyn.com/",
+      "col_3": "English",
+      "col_4": "This show gives listeners a quick run-down on things that the Android team has done recently that developers may want to check out. It covers library and platform releases, articles, videos, podcasts, samples, codelabs - whatever seems relevant and interesting for Android developers. A",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "317af25c-f698-8331-accb-81a477c2f80e",
+      "col_1": "Developer Tea",
+      "col_2": "https://developertea.com/",
+      "col_3": "",
+      "col_4": "Short-form software engineering podcast focused on developer careers, productivity, communication, and technical growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8aaf25c-f698-83ac-beb8-013a491e6b1e",
+      "col_1": "Android Developers Backstage",
+      "col_2": "https://adbackstage.libsyn.com/",
+      "col_3": "English",
+      "col_4": "This is a podcast by and for Android developers. This show covers topics of interest to Android programmers, with in-depth discussions and interviews with engineers on the Android team at Google.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa3af25c-f698-839b-a966-0173af340573",
+      "col_1": "CodeNewbie",
+      "col_2": "https://www.codenewbie.org/podcast",
+      "col_3": "",
+      "col_4": "Programming and software-development podcast covering developer careers, learning, engineering, and technology topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1daf25c-f698-829d-9c74-01d405fb51b2",
+      "col_1": "Making Money as an Android Freelancer",
+      "col_2": "https://www.youtube.com/live/xfkIHGN8DbA?si=th7MWTcnx1ZO64BA",
+      "col_3": "English",
+      "col_4": "In this podcast Mitch Tabian interview Rob Joseph. Rob has been a freelance android developer for 8 years.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0eaf25c-f698-82d9-b3ca-81465a1b77b7",
+      "col_1": "The Changelog",
+      "col_2": "https://changelog.com/podcast",
+      "col_3": "",
+      "col_4": "Software development podcast covering open source, programming, developer tools, and technologies relevant to Android engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d2af25c-f698-821c-8034-811231c928b7",
+      "col_1": "Android & Kotlin Podcast with Himanshu Singh",
+      "col_2": "https://youtu.be/S5mQcgBeQ-s?si=8f7wtqAFNNSWf5Os",
+      "col_3": "Hindi",
+      "col_4": "In this Podcast, CheezyCode interviews Himanshu Singh,\nwho is an Android Engineer in Clue from Berlin. He is also a Google Development Expert for both Android and Kotlin. He is quite active on Twitter. He has contributed a lot to the Android Community",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0a1af25c-f698-8213-ae38-01f961b2c92c",
+      "col_1": "Android Developer Podscast",
+      "col_2": "https://developer.android.com/podcasts",
+      "col_3": "",
+      "col_4": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00aaf25c-f698-83b9-89fc-812d99cda405",
+      "col_1": "Android & Kotlin Podcast with Shreyas Patil",
+      "col_2": "https://youtu.be/R80XChNQSVQ?si=0d1VybocqFcHuif7",
+      "col_3": "Hindi",
+      "col_4": "In this Podcast, CheezyCode interviews Shreyas Patil, who is Engineer at PaytmInsider and a Google Developer Expert for Android. The discussion revolves around Shreyas's incredible journey, Mobile App Development, Android, Kotlin.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "35aaf25c-f698-83f2-bce1-818b04fedeff",
+      "col_1": "Android Authority Podcast",
+      "col_2": "https://www.androidauthority.com/podcast/",
+      "col_3": "",
+      "col_4": "Android-focused podcast discussing Android software, apps, devices, ecosystem developments, and mobile technology.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

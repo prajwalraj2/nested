@@ -1,0 +1,117 @@
+{
+  "slug": "contentextraction",
+  "notionId": "536af25c-f698-8256-892d-0179a92fa3f4",
+  "dbId": "4c5af25c-f698-82c2-bf68-81f01f79f3b3",
+  "pageId": "f76b2c24-ab9c-46f1-b1d8-ba380a509700",
+  "pageTitle": "PDF, office document, and web content extraction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e13af25c-f698-837c-a32c-8115622a80b0",
+      "col_1": "PyMuPDF",
+      "col_2": "https://pymupdf.readthedocs.io/",
+      "col_3": "Fast Python library for extracting PDF text, images, metadata, and page-level content. Supports OCR workflows and page rendering. PyMuPDF+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d2af25c-f698-8384-91a7-812450a16875",
+      "col_1": "OCRmyPDF",
+      "col_2": "https://ocrmypdf.readthedocs.io/",
+      "col_3": "Adds searchable OCR text layers to scanned PDFs, making them easier to search and process downstream.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a51af25c-f698-8223-a07e-81bc8ab4a4a4",
+      "col_1": "pdfminer.six",
+      "col_2": "https://pdfminersix.readthedocs.io/",
+      "col_3": "Lower-level PDF text-extraction and layout-analysis library. Useful when you need control over text positions and document structure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d2af25c-f698-834c-afb3-817f0d33fa9c",
+      "col_1": "pypdfium2",
+      "col_2": "https://github.com/pypdfium2-team/pypdfium2",
+      "col_3": "Python bindings for PDFium that support PDF rendering and text extraction. Useful when page images are needed for OCR or visual processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8faf25c-f698-83cf-8031-81884cbd969e",
+      "col_1": "pdfplumber",
+      "col_2": "https://github.com/jsvine/pdfplumber",
+      "col_3": "Extracts text, character positions, lines, and tables from PDFs. Especially useful when you need to inspect layout or debug table extraction. Works best with machine-generated PDFs. PyPI+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ceaf25c-f698-837e-895f-8168143bdfe0",
+      "col_1": "Camelot",
+      "col_2": "https://camelot-py.readthedocs.io/",
+      "col_3": "Extracts tables from text-based PDFs into structured data such as pandas DataFrames. Useful for reports and tabular datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b4af25c-f698-8305-b1b7-014dec1e867f",
+      "col_1": "pypdf",
+      "col_2": "https://pypdf.readthedocs.io/",
+      "col_3": "Python library for reading, extracting text and metadata, splitting, merging, and manipulating PDF files. Good for straightforward PDF-processing tasks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

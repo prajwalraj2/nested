@@ -1,0 +1,138 @@
+{
+  "slug": "meetingagenda",
+  "notionId": "33eaf25c-f698-8310-a285-819491edf903",
+  "dbId": "14baf25c-f698-833f-aedd-01b262f8fbe4",
+  "pageId": "ee0fe19f-f55f-47e9-957d-31d23d6688bd",
+  "pageTitle": "Meeting agenda and preparation tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fb8af25c-f698-8310-94e7-81e05b800bc4",
+      "col_1": "Microsoft Loop",
+      "col_2": "https://loop.cloud.microsoft/",
+      "col_3": "Supports collaborative workspaces and shared meeting preparation content in Microsoft 365 workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-823f-8e69-01448b48bc9f",
+      "col_1": "Google Docs",
+      "col_2": "https://docs.google.com/",
+      "col_3": "Creates shareable agendas, briefing notes, and meeting preparation documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11faf25c-f698-82ba-a937-81b12ead8d51",
+      "col_1": "Doodle",
+      "col_2": "https://doodle.com/",
+      "col_3": "Helps organize group meeting times before preparing the agenda.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed8af25c-f698-82e2-b98c-81b159c11650",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Converts meeting outcomes into assigned tasks and follow-up work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6daaf25c-f698-8288-ae27-01110946e57a",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Maintains reusable agenda templates, client notes, and meeting action items.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46aaf25c-f698-82cd-ae2f-81c04fb658cc",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Connects meeting preparation with tasks, action items, and project tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acaaf25c-f698-82fe-8862-016dff1ed09a",
+      "col_1": "Fellow",
+      "col_2": "https://fellow.ai/",
+      "col_3": "Collaborative meeting agendas, templates, notes, and action-item tracking. Fellow Help Center+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c38af25c-f698-8212-b1f8-812ff1a48f85",
+      "col_1": "Otter.ai",
+      "col_2": "https://otter.ai/",
+      "col_3": "Provides meeting transcription and AI-assisted notes for supported meetings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "587af25c-f698-83c0-a62c-01c6bbd87313",
+      "col_1": "Microsoft OneNote",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/onenote/digital-note-taking-app",
+      "col_3": "Organizes meeting notes, reference material, and preparation checklists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "438af25c-f698-830f-a975-017450de3e3e",
+      "col_1": "Read AI",
+      "col_2": "https://www.read.ai/",
+      "col_3": "Provides meeting summaries and engagement insights for supported meeting platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

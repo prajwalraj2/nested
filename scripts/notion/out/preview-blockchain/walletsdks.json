@@ -1,0 +1,110 @@
+{
+  "slug": "walletsdks",
+  "notionId": "29aaf25c-f698-83c5-b35a-01e8dfecb595",
+  "dbId": "ac5af25c-f698-83b1-8f92-0128dc8f90a4",
+  "pageId": "3e4bd3cf-840d-4317-9ccb-ef998926db10",
+  "pageTitle": "Wallet Integration SDKs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "850af25c-f698-825d-bb76-0194286fe282",
+      "col_1": "Aptos Wallet Adapter",
+      "col_2": "https://aptos.guide/build/sdks/wallet-adapter",
+      "col_3": "Standard interface for connecting Aptos dApps to compatible wallets, including Petra. Helps applications avoid implementing a separate integration for every wallet.\n\nAptos Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5feaf25c-f698-83cc-9163-81b5a1b66b1e",
+      "col_1": "wagmi",
+      "col_2": "https://wagmi.sh/",
+      "col_3": "React hooks and utilities for connecting EVM wallets, reading blockchain data, signing messages, and sending transactions. Commonly used with viem in React and Next.js applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-8357-a7da-810d68598b13",
+      "col_1": "Wallet Standard",
+      "col_2": "https://wallet-standard.github.io/wallet-standard/",
+      "col_3": "Open standard for discovering and interacting with compatible wallets. Useful for developers who want wallet interoperability rather than building integrations around individual wallet brands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0daf25c-f698-8230-a0f3-81fade34a690",
+      "col_1": "Solana Wallet Adapter",
+      "col_2": "https://solana.com/developers/cookbook/wallets/connect-wallet-react",
+      "col_3": "Solana wallet integration libraries and examples for React applications. Help developers connect compatible wallets and request signatures and transactions. For new projects, review current Wallet Standard support and the recommended Solana Kit examples.\n\nSolana",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "269af25c-f698-8252-b0ce-013af6827f60",
+      "col_1": "Dynamic",
+      "col_2": "https://www.dynamic.xyz/docs",
+      "col_3": "Wallet integration SDK focused on onboarding users and connecting embedded and external wallets. Useful for applications that need flexible wallet authentication and onboarding experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-82cb-ad59-0170c3616092",
+      "col_1": "Reown AppKit",
+      "col_2": "https://docs.reown.com/appkit/overview",
+      "col_3": "Multi-chain SDK for integrating wallet connections into web and mobile apps. Supports EVM networks, Solana, Bitcoin, and multiple frontend frameworks. A strong starting point for applications supporting several wallet ecosystems.\n\nReown Docs\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

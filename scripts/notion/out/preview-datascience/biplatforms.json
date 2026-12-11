@@ -1,0 +1,110 @@
+{
+  "slug": "biplatforms",
+  "notionId": "dc1af25c-f698-8304-bb51-0124bd7f3d94",
+  "dbId": "de4af25c-f698-83a2-8be4-01aafe75fa6e",
+  "pageId": "7be84e4d-0030-4e82-ae5a-093750b3cd35",
+  "pageTitle": "BI Platforms & Dashboard Builders",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "068af25c-f698-82cd-b557-8119f92392ff",
+      "col_1": "Apache Superset",
+      "col_2": "https://superset.apache.org/",
+      "col_3": "Open-source dashboards and SQL-driven data exploration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc0af25c-f698-837b-b475-81ea618f5a44",
+      "col_1": "Microsoft Power BI",
+      "col_2": "https://powerbi.microsoft.com/",
+      "col_3": "Business intelligence, interactive dashboards, data modeling, and reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5aaf25c-f698-828e-bd14-81b1d3477cd8",
+      "col_1": "Tableau",
+      "col_2": "https://www.tableau.com/",
+      "col_3": "Visual analytics and dashboard development for business users and analysts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c14af25c-f698-8296-9b94-01c247c72089",
+      "col_1": "Amazon QuickSight",
+      "col_2": "https://aws.amazon.com/quicksight/",
+      "col_3": "Cloud BI and embedded analytics integrated with AWS services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb3af25c-f698-824e-ac91-01d788bbb4ab",
+      "col_1": "Metabase",
+      "col_2": "https://www.metabase.com/",
+      "col_3": "Accessible dashboards and question-based analytics for teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "638af25c-f698-831c-aeaa-8197511fbd04",
+      "col_1": "Looker",
+      "col_2": "https://cloud.google.com/looker",
+      "col_3": "Governed BI with a reusable semantic modeling layer.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "contactbooks",
+  "notionId": "e4eaf25c-f698-8254-a75d-814c3b9915a1",
+  "dbId": "253af25c-f698-83a8-888e-8144c14ee291",
+  "pageId": "829f8194-5a4d-4653-aaff-145cce1933c6",
+  "pageTitle": "Contact and address book management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "89baf25c-f698-8221-bb94-016cb2fa70ff",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Builds custom contact directories with fields for roles, organizations, preferences, and follow-up dates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed4af25c-f698-828d-8291-010b893f9efd",
+      "col_1": "Zoho CRM",
+      "col_2": "https://www.zoho.com/crm/",
+      "col_3": "Manages contacts, accounts, activities, and follow-up workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d4af25c-f698-8270-9d2d-017aa6df002f",
+      "col_1": "Covve",
+      "col_2": "https://covve.com/",
+      "col_3": "Contact management and relationship tools, including business card scanning features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cdaf25c-f698-82f9-ab77-01fd97932cab",
+      "col_1": "Microsoft Outlook People",
+      "col_2": "https://outlook.office.com/people/",
+      "col_3": "Stores and manages business contacts within Outlook and Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3daf25c-f698-83a8-85bc-011518b9afba",
+      "col_1": "Dex",
+      "col_2": "https://getdex.com/",
+      "col_3": "Personal relationship manager for organizing contacts and keeping track of relationships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ceaf25c-f698-828b-aec5-81b83a5db710",
+      "col_1": "Google Contacts",
+      "col_2": "https://contacts.google.com/",
+      "col_3": "Manages contact details and groups within Google accounts and supported applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "094af25c-f698-83d0-b65f-011bf96ab097",
+      "col_1": "Contacts+",
+      "col_2": "https://www.contactsplus.com/",
+      "col_3": "Contact management and address book organization across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b4af25c-f698-83e9-8085-815646dd6a17",
+      "col_1": "Apple Contacts",
+      "col_2": "https://www.icloud.com/contacts/",
+      "col_3": "Manages address books and synchronizes contacts across supported Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "216af25c-f698-83ce-9c34-813dfe332d78",
+      "col_1": "HubSpot CRM",
+      "col_2": "https://www.hubspot.com/products/crm",
+      "col_3": "Organizes contacts, companies, interactions, and relationship history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b8af25c-f698-829c-bb26-016643e72f6e",
+      "col_1": "Monica",
+      "col_2": "https://www.monicahq.com/",
+      "col_3": "Personal relationship management for recording people, interactions, and important details.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "forums",
+  "notionId": "61daf25c-f698-8349-ba2c-01e49cab3840",
+  "dbId": "cdfaf25c-f698-82fe-8094-815a731fa1aa",
+  "pageId": "95c45ec7-d9d7-4f3e-b713-dd81bf330735",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2d1af25c-f698-83c7-8e1a-010d4b68d0e9",
+      "col_1": "Godot XR Community",
+      "col_2": "https://godotforums.org/",
+      "col_3": "Community discussions around Godot XR development, OpenXR, VR hardware, controllers, tracking, and immersive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fbaf25c-f698-82e6-b9b5-8145f4f24d37",
+      "col_1": "Godot Forum",
+      "col_2": "https://forum.godotengine.org/",
+      "col_3": "Godot developer community covering game development, 3D, OpenXR, VR, AR, and experimental XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "535af25c-f698-82e5-b863-81bae2eada6d",
+      "col_1": "Babylon.js Forum",
+      "col_2": "https://forum.babylonjs.com/",
+      "col_3": "Developer forum for Babylon.js covering WebGL, WebGPU, WebXR, 3D engines, AR/VR experiences, and interactive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15faf25c-f698-82d5-bfc3-01e861645b1c",
+      "col_1": "A-Frame Community",
+      "col_2": "https://aframe.io/community/",
+      "col_3": "Community for A-Frame, WebXR, browser-based VR/AR, 3D scenes, components, and immersive web development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38daf25c-f698-83f3-9189-81d448ca5cf3",
+      "col_1": "Three.js Discourse",
+      "col_2": "https://discourse.threejs.org/",
+      "col_3": "Technical discussion forum for Three.js, WebGL, 3D graphics, WebXR, shaders, rendering, and browser-based immersive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f04af25c-f698-82a3-8946-013e110e2087",
+      "col_1": "NVIDIA Developer Forums - XR / VR / AR / MR",
+      "col_2": "https://forums.developer.nvidia.com/c/gaming-and-visualization-technologies/xr-vr-ar-mr/xr-vr-ar-mr/204",
+      "col_3": "Technical NVIDIA community covering XR, VR, AR, MR, rendering, CloudXR, Isaac Sim, stereoscopic graphics, and GPU-related XR development. (NVIDIA Developer Forums)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa3af25c-f698-833c-970e-8161e4766ea9",
+      "col_1": "Stack Overflow - OpenXR",
+      "col_2": "https://stackoverflow.com/questions/tagged/openxr",
+      "col_3": "Technical programming questions specifically involving OpenXR APIs, runtimes, and implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3daf25c-f698-825f-a62c-81db329bd7b4",
+      "col_1": "Meta Developer Forum - OpenXR",
+      "col_2": "https://communityforums.atmeta.com/category/horizon-developer-forum",
+      "col_3": "Meta developer discussions focused on OpenXR implementation, integration, troubleshooting, hand tracking, runtimes, and Quest development. (Meta Community Forums)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "893af25c-f698-82ce-88ef-012cd1ddcadd",
+      "col_1": "Stack Overflow - Augmented Reality",
+      "col_2": "https://stackoverflow.com/questions/tagged/augmented-reality",
+      "col_3": "Programming Q&A for AR development, tracking, computer vision, SDKs, frameworks, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e1af25c-f698-8208-ab4b-01593f2ba8bf",
+      "col_1": "Unity Discussions",
+      "col_2": "https://discussions.unity.com/",
+      "col_3": "Unity's discussion community for XR development, AR Foundation, VR, Meta Quest, OpenXR, and related Unity XR packages. The XR section is moderated by Unity's XR team. (Unity Discussions)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41aaf25c-f698-8382-9a17-812d7e3f9181",
+      "col_1": "Stack Overflow - Virtual Reality",
+      "col_2": "https://stackoverflow.com/questions/tagged/virtual-reality",
+      "col_3": "Q&A community for programming problems related to VR applications, engines, SDKs, APIs, and hardware integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8caf25c-f698-8258-adcf-01278c90814c",
+      "col_1": "Epic Developer Community - XR Development",
+      "col_2": "https://forums.unrealengine.com/c/development-discussion/platforms/xr-development/32",
+      "col_3": "Unreal Engine's dedicated XR development forum covering VR, AR, OpenXR, Quest, rendering, interaction, and XR development problems. (Epic Developer Community Forums)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a8af25c-f698-8351-bf2f-0196e7881f7a",
+      "col_1": "Khronos Forums",
+      "col_2": "https://community.khronos.org/",
+      "col_3": "Broader Khronos developer community covering OpenXR alongside OpenGL, Vulkan, glTF, WebGL, and other standards relevant to XR development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "541af25c-f698-8253-9a7c-81a2efdd0583",
+      "col_1": "Khronos OpenXR Forum",
+      "col_2": "https://community.khronos.org/c/openxr/",
+      "col_3": "Official Khronos community for OpenXR discussions, implementation questions, standards, runtimes, and cross-platform XR development. (The Khronos Group)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "207af25c-f698-82d6-8102-818e4e514ddb",
+      "col_1": "Niantic Spatial / Lightship Community",
+      "col_2": "https://community.lightship.dev/",
+      "col_3": "Developer community for Lightship and spatial-computing technologies, including AR mapping, shared experiences, location-based AR, and geospatial applications. Unity itself points Lightship questions toward this developer community. (Unity Discussions)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

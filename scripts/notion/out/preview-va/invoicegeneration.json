@@ -1,0 +1,152 @@
+{
+  "slug": "invoicegeneration",
+  "notionId": "054af25c-f698-8279-b3cb-817dcd5057ee",
+  "dbId": "b83af25c-f698-8356-9ad7-0134bfe2926a",
+  "pageId": "ce83948e-a3ba-444d-a534-18998d7eba68",
+  "pageTitle": "Invoice generation tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "617af25c-f698-8233-80cf-810bb0084858",
+      "col_1": "PayPal Invoicing",
+      "col_2": "https://www.paypal.com/",
+      "col_3": "Create and send payment requests or invoices to eligible clients through PayPal.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "687af25c-f698-83f5-a48e-01baa52ef5fe",
+      "col_1": "Square Invoices",
+      "col_2": "https://squareup.com/us/en/invoices",
+      "col_3": "Invoice and payment management for businesses in supported markets; verify country availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e98af25c-f698-83f3-b991-8119a6e6b957",
+      "col_1": "Invoice Simple",
+      "col_2": "https://www.invoicesimple.com/",
+      "col_3": "Straightforward invoice creation for freelancers and service providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-83da-9686-814ac4eab0b5",
+      "col_1": "Wave",
+      "col_2": "https://www.waveapps.com/",
+      "col_3": "Invoicing and bookkeeping for eligible small businesses; check country eligibility and payment availability before choosing it from India.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e3af25c-f698-8255-a5f1-019aec427f0b",
+      "col_1": "Invoice Ninja",
+      "col_2": "https://invoiceninja.com/",
+      "col_3": "Invoicing platform with estimates, client portals, recurring invoices, and payment integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a96af25c-f698-8393-a2ee-01e5c200dc67",
+      "col_1": "FreshBooks",
+      "col_2": "https://www.freshbooks.com/",
+      "col_3": "Cloud accounting and invoicing with estimates, time-based billing, and expense management; check suitability for Indian tax requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "187af25c-f698-839e-89b4-0132407d5a03",
+      "col_1": "ProfitBooks",
+      "col_2": "https://www.profitbooks.net/",
+      "col_3": "Accounting and invoicing software for freelancers and small businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05eaf25c-f698-83cf-8f1a-81ba0573962d",
+      "col_1": "myBillBook",
+      "col_2": "https://mybillbook.in/",
+      "col_3": "Billing and business management tool with invoice creation, payment reminders, and business reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "290af25c-f698-8316-a04e-81acc5cfcc4d",
+      "col_1": "Vyapar",
+      "col_2": "https://vyaparapp.in/",
+      "col_3": "Billing and accounting software with GST invoicing, useful for India-based small businesses and service providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e08af25c-f698-839a-a60b-012f761f170a",
+      "col_1": "Refrens",
+      "col_2": "https://www.refrens.com/",
+      "col_3": "Invoicing and business management tool for freelancers, consultants, and service businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-8226-be3d-818c6f8fb9dc",
+      "col_1": "Zoho Books",
+      "col_2": "https://www.zoho.com/in/books/",
+      "col_3": "Full accounting platform with invoicing, bank reconciliation, GST workflows, and financial reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d8af25c-f698-82a3-bb49-81ed5c533d17",
+      "col_1": "Zoho Invoice",
+      "col_2": "https://www.zoho.com/in/invoice/",
+      "col_3": "Free invoicing tool with GST invoice templates, recurring invoices, payment reminders, expense tracking, and customer portals.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

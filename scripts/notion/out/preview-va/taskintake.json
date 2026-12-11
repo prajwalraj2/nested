@@ -1,0 +1,152 @@
+{
+  "slug": "taskintake",
+  "notionId": "308af25c-f698-82a2-ac60-810c18464b4e",
+  "dbId": "f40af25c-f698-82f8-8655-815fec7f983e",
+  "pageId": "54d9d0b5-7d10-4bbe-927b-1f4af575d58b",
+  "pageTitle": "Work request and task intake tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "de5af25c-f698-82a1-aafc-01f727028658",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Can organize submitted work requests as cards through configured forms and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62caf25c-f698-8314-aee7-81135308209a",
+      "col_1": "Process Street",
+      "col_2": "https://www.process.st/",
+      "col_3": "Structures repeatable processes, checklists, and request workflows for business operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3faf25c-f698-8317-81ea-81e521218e8d",
+      "col_1": "Airtable Forms",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Collects submissions directly into a database for tracking and assigning incoming work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2caaf25c-f698-82c2-a4ea-0175545c715b",
+      "col_1": "Google Forms",
+      "col_2": "https://forms.google.com/",
+      "col_3": "Simple forms for collecting task instructions, requests, feedback, and supporting information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f8af25c-f698-8387-be24-0142c67a8e6d",
+      "col_1": "Typeform",
+      "col_2": "https://www.typeform.com/",
+      "col_3": "Creates interactive forms and questionnaires for collecting project requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-83fb-9e62-0194fda02a7e",
+      "col_1": "Tally",
+      "col_2": "https://tally.so/",
+      "col_3": "Provides a form builder for client requests, briefs, and internal task intake.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-82d3-8f86-812fc122ca21",
+      "col_1": "Fillout",
+      "col_2": "https://www.fillout.com/",
+      "col_3": "Creates forms with conditional logic and integrations for routing submitted information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-8326-9376-01e0c8c50de8",
+      "col_1": "Jotform",
+      "col_2": "https://www.jotform.com/",
+      "col_3": "Builds customizable client request, project brief, and task submission forms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c96af25c-f698-82aa-b4b6-01428e1496c9",
+      "col_1": "Jira Service Management",
+      "col_2": "https://www.atlassian.com/software/jira/service-management",
+      "col_3": "Provides request portals and queues for structured service and support requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b03af25c-f698-8271-b018-0100fc944cc3",
+      "col_1": "monday.com WorkForms",
+      "col_2": "https://monday.com/features/workforms",
+      "col_3": "Collects requests through forms and connects responses to work boards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c56af25c-f698-8253-bf7d-012b8f15f474",
+      "col_1": "ClickUp Forms",
+      "col_2": "https://clickup.com/features/forms",
+      "col_3": "Captures client requests and routes submissions into task workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-8228-b774-818218ce7521",
+      "col_1": "Asana Forms",
+      "col_2": "https://asana.com/features/forms",
+      "col_3": "Collects structured work requests and converts submissions into trackable tasks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

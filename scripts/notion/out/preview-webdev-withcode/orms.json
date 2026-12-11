@@ -1,0 +1,222 @@
+{
+  "slug": "orms",
+  "notionId": "793af25c-f698-82b5-ad67-011db9c3acd7",
+  "dbId": "d0daf25c-f698-82be-9b53-0147e612283a",
+  "pageId": "9e7d5797-6e20-4724-bca4-69ae5740da13",
+  "pageTitle": "ORMs & Database Abstraction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 22 values are URLs",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7c5af25c-f698-8275-930f-0123d713b28a",
+      "col_1": "Ent",
+      "col_2": "https://entgo.io/",
+      "col_3": "Go entity framework that generates typed APIs from schema definitions and supports relationships, graph traversal, and database queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32faf25c-f698-82fb-ac0f-81707337bf5d",
+      "col_1": "SeaORM",
+      "col_2": "https://www.sea-ql.org/SeaORM/",
+      "col_3": "Async-oriented Rust ORM offering entity modeling, relationships, and database access for asynchronous applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-83b3-ab70-8110c9bd1d69",
+      "col_1": "Diesel",
+      "col_2": "https://diesel.rs/",
+      "col_3": "Rust ORM and query builder with compile-time query checking and strong typing for supported SQL databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b0af25c-f698-830d-b595-8139f8d68af0",
+      "col_1": "GORM",
+      "col_2": "https://gorm.io/",
+      "col_3": "Popular Go ORM supporting associations, migrations, transactions, and CRUD operations through a developer-friendly API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83caf25c-f698-82d6-b183-811fe94d1803",
+      "col_1": "Doctrine ORM",
+      "col_2": "https://www.doctrine-project.org/",
+      "col_3": "PHP ORM using the Data Mapper pattern, with entity mapping, repositories, and database abstraction for structured applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a51af25c-f698-832e-9031-81ef18bfe68f",
+      "col_1": "Eloquent ORM",
+      "col_2": "https://laravel.com/docs/eloquent",
+      "col_3": "Laravel's built-in PHP ORM, with expressive models, relationships, query scopes, and database operations integrated into the framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f0af25c-f698-8222-b764-019369505993",
+      "col_1": "jOOQ",
+      "col_2": "https://www.jooq.org/",
+      "col_3": "Java database library that generates a type-safe SQL-building API, making it useful for developers who want control over SQL rather than a traditional ORM abstraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19aaf25c-f698-82ed-861d-818514302e39",
+      "col_1": "Django ORM",
+      "col_2": "https://docs.djangoproject.com/en/stable/topics/db/",
+      "col_3": "Built-in Python ORM for Django, providing model definitions, relationships, querysets, and database operations integrated with the web framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58aaf25c-f698-82fc-8166-81640e83351c",
+      "col_1": "SQLAlchemy",
+      "col_2": "https://www.sqlalchemy.org/",
+      "col_3": "Python SQL toolkit and ORM supporting expressive SQL construction, object mapping, transactions, and complex relational data models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10daf25c-f698-827e-84f2-8130f00ed6fb",
+      "col_1": "Kysely",
+      "col_2": "https://kysely.dev/",
+      "col_3": "Type-safe TypeScript SQL query builder that offers precise control over SQL while checking query structures against database types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06faf25c-f698-82de-8355-013cb414f5a5",
+      "col_1": "Hibernate ORM",
+      "col_2": "https://hibernate.org/orm/",
+      "col_3": "Widely used Java ORM that maps objects to relational tables and supports entity relationships, caching, and database-independent persistence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cfaf25c-f698-83c6-be01-817b01fc15ae",
+      "col_1": "Knex.js",
+      "col_2": "https://knexjs.org/",
+      "col_3": "SQL query builder for JavaScript and TypeScript that provides programmatic query construction without requiring a full ORM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "409af25c-f698-831d-9be2-01c5bb705818",
+      "col_1": "NHibernate",
+      "col_2": "https://nhibernate.info/",
+      "col_3": "Established .NET ORM providing object-relational mapping, advanced querying, caching, and transaction support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1aaf25c-f698-834e-8a9e-811234315245",
+      "col_1": "Objection.js",
+      "col_2": "https://github.com/Vincit/objection.js",
+      "col_3": "SQL-friendly Node.js ORM built on Knex, offering model relationships and query construction while keeping SQL visible and accessible.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c9af25c-f698-8223-9913-81d029e0d2c8",
+      "col_1": "Entity Framework Core",
+      "col_2": "https://learn.microsoft.com/en-us/ef/core/",
+      "col_3": "Microsoft's cross-platform ORM for .NET, supporting LINQ queries, change tracking, relationships, and database migrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38faf25c-f698-831d-a08d-810a7529b6ee",
+      "col_1": "MikroORM",
+      "col_2": "https://mikro-orm.io/",
+      "col_3": "TypeScript ORM featuring the Data Mapper and Unit of Work patterns, identity maps, entity relationships, and support for several database engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-8284-8ea3-0130dff0c10a",
+      "col_1": "Sequelize",
+      "col_2": "https://sequelize.org/",
+      "col_3": "Mature Node.js ORM supporting model definitions, associations, transactions, and SQL databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edcaf25c-f698-82d2-afe7-8191d7ba8d9a",
+      "col_1": "Peewee",
+      "col_2": "https://docs.peewee-orm.com/",
+      "col_3": "Compact Python ORM with a straightforward model and query API, suitable for smaller applications and projects that prefer simplicity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "926af25c-f698-82a8-857f-01c63083e71f",
+      "col_1": "TypeORM",
+      "col_2": "https://typeorm.io/",
+      "col_3": "TypeScript and JavaScript ORM supporting entity-based modeling, repositories, relations, and multiple relational database systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "968af25c-f698-8292-86c8-8193db6004c2",
+      "col_1": "SQLModel",
+      "col_2": "https://sqlmodel.tiangolo.com/",
+      "col_3": "Python library combining Pydantic models and SQLAlchemy to simplify typed database models and integration with FastAPI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c88af25c-f698-8288-8d47-01f21879e5ab",
+      "col_1": "Drizzle ORM",
+      "col_2": "https://orm.drizzle.team/",
+      "col_3": "Lightweight TypeScript ORM with SQL-like queries, strong type inference, and a schema definition approach suited to modern web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "116af25c-f698-8223-8b6b-013ee3d9f880",
+      "col_1": "Prisma ORM",
+      "col_2": "https://www.prisma.io/",
+      "col_3": "TypeScript-focused ORM with a schema-driven data model, generated type-safe client, relational queries, and migration tooling.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

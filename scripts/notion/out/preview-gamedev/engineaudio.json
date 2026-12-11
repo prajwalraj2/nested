@@ -1,0 +1,117 @@
+{
+  "slug": "engineaudio",
+  "notionId": "6e0af25c-f698-8383-b3c9-013adf415b96",
+  "dbId": "669af25c-f698-834a-a9b3-01beab13751b",
+  "pageId": "17737136-ffc9-4983-80c5-5233afc0d0f8",
+  "pageTitle": "In-Engine Audio Implementation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fffaf25c-f698-82a8-b308-014819e8d22b",
+      "col_1": "miniaudio",
+      "col_2": "https://miniaud.io/",
+      "col_3": "Lightweight audio playback in custom engines",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71faf25c-f698-8200-bf40-813b036e9204",
+      "col_1": "Unity Audio",
+      "col_2": "https://docs.unity3d.com/Manual/Audio.html",
+      "col_3": "Sound playback and spatial audio in Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d24af25c-f698-83ad-aaba-01780b81b1fa",
+      "col_1": "Unity Audio Mixer",
+      "col_2": "https://docs.unity3d.com/Manual/AudioMixer.html",
+      "col_3": "Audio routing and runtime mixing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e46af25c-f698-821f-8af8-01051dec42c0",
+      "col_1": "OpenAL Soft",
+      "col_2": "https://openal-soft.org/",
+      "col_3": "3D audio in custom engines",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a8af25c-f698-8297-b58d-01c226b7800c",
+      "col_1": "Unreal MetaSounds",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/metasounds-in-unreal-engine",
+      "col_3": "Procedural and node-based sound design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e84af25c-f698-8344-9096-8162bbc7d9b2",
+      "col_1": "Godot Audio System",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/audio/index.html",
+      "col_3": "Native audio implementation in Godot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-821d-89cd-0103961fcced",
+      "col_1": "Unreal Engine Audio System",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/audio-in-unreal-engine",
+      "col_3": "Native audio implementation in Unreal",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "factchecking",
+  "notionId": "420af25c-f698-80d3-9fdd-f94055b42188",
+  "dbId": "ffbaf25c-f698-8375-abcc-019ac7612c52",
+  "pageId": "ac886f1a-5a72-4b4b-8a09-4ea30ba3006f",
+  "pageTitle": "Research, Fact-Checking & Source Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2eaaf25c-f698-83bf-9d0b-0139fe574fc4",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Stores research documents, interview notes, transcripts, PDFs, and shared source folders for individual creators and production teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "867af25c-f698-8248-aa84-81a490ace213",
+      "col_1": "Obsidian",
+      "col_2": "https://obsidian.md/",
+      "col_3": "Knowledge-management app for connecting notes, research findings, source references, and ideas into a personal knowledge base for ongoing video projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12aaf25c-f698-83f6-bc21-81cd626fc8c8",
+      "col_1": "Raindrop.io",
+      "col_2": "https://raindrop.io/",
+      "col_3": "Bookmark manager for saving and organizing articles, videos, web pages, and other research references into searchable collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d14af25c-f698-8227-9b0b-811f9cee4a08",
+      "col_1": "Feedly",
+      "col_2": "https://feedly.com/",
+      "col_3": "Collects articles, publications, and selected sources into research feeds, helping creators maintain a structured reading list for ongoing projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "858af25c-f698-8362-995d-8197a713aac6",
+      "col_1": "Ground News",
+      "col_2": "https://ground.news/",
+      "col_3": "Compares coverage of the same news story across different outlets and provides media-bias and source-coverage context. Useful for researching current affairs without relying on a single perspective. Newsreel",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5baf25c-f698-8331-9c5d-81ec6cdcfd56",
+      "col_1": "Google Lens",
+      "col_2": "https://lens.google/",
+      "col_3": "Visual search tool for identifying objects and finding visually similar images or related web pages when researching photographs, locations, products, and visual references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-8268-8dd7-01b1267f556a",
+      "col_1": "TinEye",
+      "col_2": "https://tineye.com/",
+      "col_3": "Reverse image search tool for tracing where an image appears online and finding older or alternate versions of visual material. Useful when checking images for documentaries or commentary.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d9af25c-f698-832f-96a9-811614d38f0d",
+      "col_1": "Internet Archive — Wayback Machine",
+      "col_2": "https://web.archive.org/",
+      "col_3": "Retrieves archived versions of web pages, helping creators check historical claims, examine changed pages, and preserve references that may later disappear.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eaaf25c-f698-8246-8926-014cb472e0cd",
+      "col_1": "AP Fact Check",
+      "col_2": "https://apnews.com/hub/ap-fact-check",
+      "col_3": "Fact-checking reports from the Associated Press that help creators investigate disputed claims and misleading viral content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76baf25c-f698-83e7-9337-016d4b7f0b73",
+      "col_1": "Reuters Fact Check",
+      "col_2": "https://www.reuters.com/fact-check/",
+      "col_3": "Fact-checking coverage examining misleading claims, viral media, manipulated images, and misinformation relevant to current affairs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0aaf25c-f698-82c9-b86b-01ab61d6c7ed",
+      "col_1": "FactCheck.org",
+      "col_2": "https://www.factcheck.org/",
+      "col_3": "Nonpartisan fact-checking resource focused particularly on U.S. political claims, public statements, and misleading information. Research Guides at UCLA Library",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-8305-b041-81b49302c955",
+      "col_1": "Snopes",
+      "col_2": "https://www.snopes.com/",
+      "col_3": "Fact-checking publication investigating viral claims, rumors, internet myths, and misleading content. Useful when researching claims circulating online. Newsreel",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c00af25c-f698-83b5-952b-819ed7644dc0",
+      "col_1": "Google Fact Check Explorer",
+      "col_2": "https://toolbox.google.com/factcheck/explorer",
+      "col_3": "Searches published fact-checks to help determine whether a claim has already been investigated by fact-checking organizations. Media Hacker |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "122af25c-f698-8363-b434-014ab597e684",
+      "col_1": "Consensus",
+      "col_2": "https://consensus.app/",
+      "col_3": "Research search engine that uses scientific literature to help answer questions based on published studies. Useful for exploring evidence behind scientific and health-related claims.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0aaf25c-f698-83b1-b23f-0128b404d280",
+      "col_1": "Elicit",
+      "col_2": "https://elicit.com/",
+      "col_3": "AI-powered research tool for finding and synthesizing academic papers, extracting findings, and comparing evidence for research-intensive video topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cdaf25c-f698-83ba-9686-01e8156e8de9",
+      "col_1": "Zotero",
+      "col_2": "https://www.zotero.org/",
+      "col_3": "Reference manager for saving research papers, web pages, PDFs, notes, and citations in an organized library. Particularly useful for documentary, educational, and long-form creators. Storyflow",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf7af25c-f698-8363-9ba6-813ee815267d",
+      "col_1": "Google Scholar",
+      "col_2": "https://scholar.google.com/",
+      "col_3": "Search engine for scholarly articles, academic papers, and research studies. Useful for science, education, health, technology, and evidence-based explainer videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92faf25c-f698-8288-9a41-811546720d42",
+      "col_1": "Google NotebookLM",
+      "col_2": "https://notebooklm.google.com/",
+      "col_3": "Research assistant that works with supplied sources such as PDFs, documents, websites, and transcripts, helping creators summarize material and explore questions grounded in their source collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60eaf25c-f698-82d9-88c3-81c71e6523d3",
+      "col_1": "Perplexity",
+      "col_2": "https://www.perplexity.ai/",
+      "col_3": "Web research assistant that provides answers with linked sources, helping creators investigate unfamiliar subjects, find supporting evidence, and build an initial research bibliography. Verify the cited sources directly. Otio Blog",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

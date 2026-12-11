@@ -1,0 +1,252 @@
+{
+  "slug": "ytube",
+  "notionId": "41faf25c-f698-80f5-8245-f4744bd278d7",
+  "dbId": "597af25c-f698-83d1-b1e8-011ae68ffb77",
+  "pageId": "263accea-e7ed-4b30-8418-1f4ba6540093",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "8e3af25c-f698-8355-89a5-010da7331715",
+      "col_1": "HubSpot",
+      "col_2": "https://www.youtube.com/@HubSpot",
+      "col_3": "English",
+      "col_4": "Marketing education covering email marketing, lead nurturing, CRM, automation, inbound marketing, sales funnels, and customer engagement. (FeedSpot for YouTubers)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68eaf25c-f698-831f-8df0-81079e1b446a",
+      "col_1": "Marketing Fundas",
+      "col_2": "https://www.youtube.com/@MarketingFundas",
+      "col_3": "Hindi",
+      "col_4": "Marketing education covering digital marketing, advertising, branding, marketing concepts, business strategy, and practical examples.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "12caf25c-f698-8219-91f5-01ff66675dc4",
+      "col_1": "Sorav Jain",
+      "col_2": "https://www.youtube.com/@SoravJain",
+      "col_3": "English",
+      "col_4": "Digital marketing, social media marketing, content strategy, personal branding, Instagram marketing, and marketing trends.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f5caf25c-f698-8359-84ab-8130ff92e84a",
+      "col_1": "Loves Data",
+      "col_2": "https://www.youtube.com/@LovesData",
+      "col_3": "English",
+      "col_4": "Digital analytics tutorials covering GA4, Google Tag Manager, Looker Studio, measurement, reporting, and data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "959af25c-f698-8391-95ab-81b5cf17c5fc",
+      "col_1": "Analytics Mania",
+      "col_2": "https://www.youtube.com/@AnalyticsMania",
+      "col_3": "English",
+      "col_4": "Google Analytics and Google Tag Manager tutorials covering GA4, tracking, events, measurement, and analytics implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2aeaf25c-f698-8354-8be2-8184532ab73b",
+      "col_1": "MeasureSchool",
+      "col_2": "https://www.youtube.com/@MeasureSchool",
+      "col_3": "English",
+      "col_4": "Marketing analytics tutorials covering Google Analytics, Google Tag Manager, tracking, conversion measurement, and data collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4acaf25c-f698-83d2-8521-81f7b5b2fe9e",
+      "col_1": "Moz",
+      "col_2": "https://www.youtube.com/@Moz",
+      "col_3": "English",
+      "col_4": "SEO education covering search strategy, technical SEO, keyword research, link building, content, and search industry insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c37af25c-f698-82e7-bb19-8136a2c79605",
+      "col_1": "Web Trainings Academy",
+      "col_2": "https://www.youtube.com/@webtrainings",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing, SEO, Google Ads, social media marketing, online business, entrepreneurship, and practical marketing training.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f1aaf25c-f698-836d-8efd-01c4aa1e2cf6",
+      "col_1": "Umar Tazkeer",
+      "col_2": "https://www.youtube.com/@UmarTazkeer",
+      "col_3": "Hindi",
+      "col_4": "Digital marketing tutorials covering Google Ads, Facebook Ads, SEO, funnels, marketing fundamentals, and performance marketing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eafaf25c-f698-8303-a41e-81bb5e3d7c10",
+      "col_1": "Semrush",
+      "col_2": "https://www.youtube.com/@semrush",
+      "col_3": "English",
+      "col_4": "Digital marketing education featuring SEO tutorials, case studies, keyword research, content marketing, competitive research, and Semrush tool guides.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b21af25c-f698-825b-97f6-81b57c2b5159",
+      "col_1": "Neil Patel",
+      "col_2": "https://www.youtube.com/@neilpatel",
+      "col_3": "English",
+      "col_4": "Digital marketing tutorials covering SEO, online marketing, content marketing, email marketing, traffic generation, and business growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e9af25c-f698-822a-8c6e-810639d78005",
+      "col_1": "Magnetic Marketing",
+      "col_2": "https://www.youtube.com/@Magnetic_Marketing",
+      "col_3": "English",
+      "col_4": "Marketing psychology, advertising, copywriting, direct response marketing, and marketing-focused discussions and podcasts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bceaf25c-f698-8202-9706-01c13c1c6761",
+      "col_1": "Income School",
+      "col_2": "https://www.youtube.com/@IncomeSchool",
+      "col_3": "English",
+      "col_4": "Internet marketing, blogging, SEO, website growth, content creation, and YouTube strategies for building online businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49faf25c-f698-83e5-9f02-018d6596c696",
+      "col_1": "Digital Scholar",
+      "col_2": "https://www.youtube.com/@DigitalScholarInstitute",
+      "col_3": "English",
+      "col_4": "Digital marketing education covering SEO, performance marketing, social media, content, analytics, and other digital skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "149af25c-f698-83ed-9884-0101481aafe8",
+      "col_1": "Brian Dean",
+      "col_2": "https://www.youtube.com/@BrianDean",
+      "col_3": "English",
+      "col_4": "SEO and link-building strategies, Google ranking techniques, content marketing, and YouTube SEO.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb8af25c-f698-824e-8eb4-8136f068abbf",
+      "col_1": "Ahrefs",
+      "col_2": "https://www.youtube.com/@AhrefsCom",
+      "col_3": "English",
+      "col_4": "Actionable tutorials covering SEO, keyword research, link building, content marketing, technical SEO, YouTube SEO, and digital marketing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "856af25c-f698-825d-98eb-81cbf767fe9a",
+      "col_1": "Adam Erhart",
+      "col_2": "https://www.youtube.com/@Adamerhartvideo",
+      "col_3": "English",
+      "col_4": "Practical marketing education covering customer acquisition, conversion, funnels, email marketing, positioning, and broader marketing strategy. (Adam Erhart)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-82b1-b84e-01dbe9fe96ee",
+      "col_1": "Flowium",
+      "col_2": "https://www.youtube.com/@Flowium",
+      "col_3": "English",
+      "col_4": "Ecommerce email marketing channel focused heavily on Klaviyo, email campaigns, automation, retention, and owned marketing channels. (FeedSpot for YouTubers)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f99af25c-f698-836f-b1c3-01eaed4c4b0b",
+      "col_1": "kit",
+      "col_2": "https://www.youtube.com/@Kit",
+      "col_3": "English",
+      "col_4": "Email marketing and automation education for creators, bloggers, authors, and online businesses, including newsletters, audience growth, and automated sequences. (FeedSpot for YouTubers)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e9af25c-f698-824e-96c3-01bd98f46857",
+      "col_1": "Mailchimp",
+      "col_2": "https://www.youtube.com/@mailchimp",
+      "col_3": "English",
+      "col_4": "Tutorials and educational content covering email campaigns, automation, newsletters, audience management, and marketing workflows. (FeedSpot for YouTubers)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa2af25c-f698-82cc-b886-81620e3fc6b3",
+      "col_1": "Chase Dimond",
+      "col_2": "https://www.youtube.com/@ChaseDimond",
+      "col_3": "English",
+      "col_4": "Ecommerce email marketing focused on campaigns, automated flows, retention, segmentation, copywriting, subject lines, and lifecycle strategy. (Chase Dimond)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

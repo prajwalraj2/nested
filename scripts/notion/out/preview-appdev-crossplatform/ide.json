@@ -1,0 +1,159 @@
+{
+  "slug": "ide",
+  "notionId": "b0eaf25c-f698-83e8-bfa3-01a3973c0cb5",
+  "dbId": "1a8af25c-f698-8396-a7b6-011a12df7468",
+  "pageId": "080bae3f-9e67-4697-bb5d-ba912c754d4c",
+  "pageTitle": "Code Editors & IDEs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "be6af25c-f698-83e1-bfd1-812a139b9680",
+      "col_1": "Cursorless",
+      "col_2": "https://www.cursorless.org/",
+      "col_3": "Voice-driven coding extension for VS Code that enables hands-free code navigation and editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb4af25c-f698-8303-aed8-013d8709ee95",
+      "col_1": "Eclipse IDE",
+      "col_2": "https://eclipseide.org/",
+      "col_3": "Extensible IDE with support for Java and other languages through plugins, useful for JVM-oriented development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "790af25c-f698-8340-89ba-0193599bcc85",
+      "col_1": "Emacs",
+      "col_2": "https://www.gnu.org/software/emacs/",
+      "col_3": "Extensible editor that can be configured as a development environment for multiple programming languages and toolchains.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80aaf25c-f698-8243-8050-811262013d97",
+      "col_1": "Neovim",
+      "col_2": "https://neovim.io/",
+      "col_3": "Extensible Vim-based editor with plugin support, language-server integration, and customizable development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c01af25c-f698-8275-b636-81a2332b70b5",
+      "col_1": "Vim",
+      "col_2": "https://www.vim.org/",
+      "col_3": "Highly configurable terminal-based text editor suitable for developers who prefer keyboard-driven coding workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c11af25c-f698-8213-9ef4-81cce3596c95",
+      "col_1": "Zed",
+      "col_2": "https://zed.dev/",
+      "col_3": "Fast, modern code editor with language tooling, collaboration features, and AI-assisted development capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88eaf25c-f698-826a-88a8-01987abe7d1e",
+      "col_1": "Cursor",
+      "col_2": "https://cursor.com/",
+      "col_3": "AI-focused code editor built around codebase understanding, code generation, and AI-assisted editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e0af25c-f698-8255-98ca-013a19f87adf",
+      "col_1": "Fleet",
+      "col_2": "https://www.jetbrains.com/fleet/",
+      "col_3": "JetBrains' lightweight development environment, designed for code editing and collaborative development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b1af25c-f698-82de-8a70-81a65270be0d",
+      "col_1": "Xcode",
+      "col_2": "https://developer.apple.com/xcode/",
+      "col_3": "Apple's IDE for developing, building, debugging, and signing iOS applications and native components used by cross-platform projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c4af25c-f698-8338-b6bd-0157cff0007c",
+      "col_1": "Visual Studio",
+      "col_2": "https://visualstudio.microsoft.com/",
+      "col_3": "Full-featured IDE for .NET MAUI and other C#-based cross-platform application projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a50af25c-f698-82ee-a197-8170ba2e4692",
+      "col_1": "IntelliJ IDEA",
+      "col_2": "https://www.jetbrains.com/idea/",
+      "col_3": "JVM-focused IDE with Kotlin support, useful for Kotlin Multiplatform projects and shared application logic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccdaf25c-f698-8353-bc6c-81168b6fbd59",
+      "col_1": "Android Studio",
+      "col_2": "https://developer.android.com/studio",
+      "col_3": "Android IDE with Kotlin and Java support, Android emulators, profiling tools, and Flutter and React Native development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bbaf25c-f698-830a-abc0-81539f84c456",
+      "col_1": "Visual Studio Code",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Lightweight, extensible editor with language support and extensions for Flutter, React Native, Ionic, and other cross-platform stacks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

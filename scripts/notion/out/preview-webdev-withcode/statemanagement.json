@@ -1,0 +1,189 @@
+{
+  "slug": "statemanagement",
+  "notionId": "b7faf25c-f698-82b4-9bbf-01fe2adf9bad",
+  "dbId": "6e2af25c-f698-83bd-84c7-814650f02b72",
+  "pageId": "069b3422-ea06-4a30-bac1-4fdc292bf26c",
+  "pageTitle": "State Management & Data Fetching",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3a3af25c-f698-8281-8e6e-81af13ac7654",
+      "col_1": "Apollo Client",
+      "col_2": "https://www.apollographql.com/docs/react/",
+      "col_3": "GraphQL client for React with normalized caching, query and mutation management, and reactive updates from server data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-8331-850f-01d393596d84",
+      "col_1": "RTK Query",
+      "col_2": "https://redux-toolkit.js.org/rtk-query/overview",
+      "col_3": "Redux Toolkit's data-fetching and caching solution, with endpoint definitions, generated React hooks, cache invalidation, and request lifecycle management.\n\nRedux\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7cbaf25c-f698-83c6-8a4b-0145eda57087",
+      "col_1": "SWR",
+      "col_2": "https://swr.vercel.app/",
+      "col_3": "React data-fetching library with caching, request deduplication, revalidation, and automatic refresh patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c1af25c-f698-8240-9b01-016f20bbc3b4",
+      "col_1": "TanStack Store",
+      "col_2": "https://tanstack.com/store/",
+      "col_3": "Framework-agnostic reactive state management for building shared state logic across JavaScript applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1adaf25c-f698-8329-9d29-81675e2487c8",
+      "col_1": "TanStack Query",
+      "col_2": "https://tanstack.com/query/",
+      "col_3": "Server-state library that handles API requests, caching, background refetching, mutations, and synchronization of remote data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-8315-8cbc-017a3d721c76",
+      "col_1": "RxJS",
+      "col_2": "https://rxjs.dev/",
+      "col_3": "Reactive programming library for composing asynchronous data streams and events; commonly used in Angular and other event-driven applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "549af25c-f698-82ac-aaa0-018e1add1f46",
+      "col_1": "Valtio",
+      "col_2": "https://valtio.dev/",
+      "col_3": "Proxy-based state management for JavaScript and React, allowing reactive updates through mutable-style state objects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-8342-b2d0-81f755e720df",
+      "col_1": "Elf",
+      "col_2": "https://ngneat.github.io/elf/",
+      "col_3": "Reactive state management library for Angular and RxJS applications, with modular stores and query utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cffaf25c-f698-821d-9240-812a70973562",
+      "col_1": "XState",
+      "col_2": "https://stately.ai/docs/xstate",
+      "col_3": "State machines and statecharts for modeling complex workflows, application states, and event-driven interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "225af25c-f698-83a0-b0bc-816be7622e0d",
+      "col_1": "NgRx",
+      "col_2": "https://ngrx.io/",
+      "col_3": "Angular state management ecosystem based on reactive patterns, including global stores, effects, entity management, and signals-based state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b96af25c-f698-820a-99bf-81f0e875e3cd",
+      "col_1": "MobX",
+      "col_2": "https://mobx.js.org/",
+      "col_3": "Reactive state management library that tracks observable data and updates dependent UI when state changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "770af25c-f698-824f-a242-01e885e98ab6",
+      "col_1": "Vuex",
+      "col_2": "https://vuex.vuejs.org/",
+      "col_3": "Centralized state management library for Vue, primarily relevant to existing projects; Pinia is generally the preferred choice for new Vue applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "033af25c-f698-83c8-8ee7-010725737d6e",
+      "col_1": "Jotai",
+      "col_2": "https://jotai.org/",
+      "col_3": "Atomic state management for React, allowing applications to compose state from small, independently reusable units.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "877af25c-f698-8221-b778-011e745df316",
+      "col_1": "Pinia",
+      "col_2": "https://pinia.vuejs.org/",
+      "col_3": "Recommended state management library for Vue applications, with reactive stores, TypeScript support, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "807af25c-f698-826a-ae57-817f8ca5c683",
+      "col_1": "Zustand",
+      "col_2": "https://zustand.docs.pmnd.rs/",
+      "col_3": "Lightweight state management library with a simple store API, suitable for shared UI and application state in React projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1eaf25c-f698-83b1-87c0-01ee92aede47",
+      "col_1": "Relay",
+      "col_2": "https://relay.dev/",
+      "col_3": "GraphQL client framework for React applications, featuring compiler-driven data dependencies, normalized caching, and scalable data loading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e07af25c-f698-8319-8b6e-8196a3788435",
+      "col_1": "Redux Toolkit",
+      "col_2": "https://redux-toolkit.js.org/",
+      "col_3": "Standard toolset for Redux applications, simplifying global state, reducers, asynchronous logic, and predictable state updates. Includes RTK Query for server-data fetching and caching.\n\nRedux\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "258af25c-f698-826e-b87f-81b3b3a5fff9",
+      "col_1": "urql",
+      "col_2": "https://urql.dev/",
+      "col_3": "Extensible GraphQL client with configurable exchanges, query caching, and support for React and other UI integrations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

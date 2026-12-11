@@ -1,0 +1,117 @@
+{
+  "slug": "vodreview",
+  "notionId": "d03af25c-f698-8358-9270-818a31dfb4db",
+  "dbId": "a02af25c-f698-82b7-bc7b-815515c5fc5c",
+  "pageId": "62e85a3a-cea1-4eea-bf2e-e85f2ba368fc",
+  "pageTitle": "VOD Review & Annotation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "n",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "057af25c-f698-830e-8f7e-0155658b5576",
+      "col_1": "VOD Marker",
+      "col_2": "https://chromewebstore.google.com/detail/vod-marker/dapmfnbajbjagaodjkbhpkfkfneiipib",
+      "col_3": "Browser extension described as supporting timestamped notes, bookmarks, and drawings over video for review and coaching. Chrome Web Store",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-83f9-b942-816416d47f39",
+      "col_1": "VLC Media Player",
+      "col_2": "https://www.videolan.org/vlc/",
+      "col_3": "Free media player useful for replaying recorded matches, adjusting playback speed, and inspecting mistakes frame by frame.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "931af25c-f698-832b-8a64-81199480ec02",
+      "col_1": "RankedGG VOD Review",
+      "col_2": "https://www.rankedgg.gg/vod-review",
+      "col_3": "Team-oriented review workspace with timestamped coaching notes, categories, player-specific feedback, and review history. RankedGG",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f77af25c-f698-8207-bc61-81ffed8fc3bd",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Record gameplay and team review sessions, then revisit specific moments in a video editor or review tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e72af25c-f698-82a6-aa3e-0156dac06eb0",
+      "col_1": "YouTube",
+      "col_2": "https://www.youtube.com/",
+      "col_3": "Host unlisted gameplay recordings for coach feedback, shared review sessions, and timestamped comments. Check privacy settings before sharing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46faf25c-f698-82a0-83e5-810904abf395",
+      "col_1": "VODsense",
+      "col_2": "https://vodsense.com/",
+      "col_3": "Dedicated review workspace for local gameplay videos, timestamped moments, notes, and visual annotations. Designed for coaches and Windows users. VOD Review Software for Coaches+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f68af25c-f698-83f2-860c-81627f5f08c1",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Store and share recorded matches, scrim footage, and team review files with coaches or teammates.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

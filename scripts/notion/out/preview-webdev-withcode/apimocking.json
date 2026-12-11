@@ -1,0 +1,166 @@
+{
+  "slug": "apimocking",
+  "notionId": "73caf25c-f698-838e-9e64-015050b38d50",
+  "dbId": "d39af25c-f698-8325-bfa2-01de0f08d944",
+  "pageId": "707d67ca-901b-42ff-aded-fd5f900cd865",
+  "pageTitle": "API Mocking & Simulation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "40baf25c-f698-8344-8300-81ead32d5acb",
+      "col_1": "Faker.js",
+      "col_2": "https://fakerjs.dev/",
+      "col_3": "JavaScript library for generating realistic fake names, addresses, dates, identifiers, and other test data for mock API responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56faf25c-f698-83b7-9d1b-81c236c3cfcd",
+      "col_1": "JSON Server",
+      "col_2": "https://github.com/typicode/json-server",
+      "col_3": "Lightweight tool that turns a JSON file into a mock REST API with common resource operations, useful for prototypes and local frontend development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8faf25c-f698-8200-89e5-81e3f590245d",
+      "col_1": "MockAPI",
+      "col_2": "https://mockapi.io/",
+      "col_3": "Hosted mock REST API service that creates resource endpoints and sample data for prototyping applications and testing CRUD workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f99af25c-f698-823a-8833-81f55029fbd2",
+      "col_1": "Mocky",
+      "col_2": "https://designer.mocky.io/",
+      "col_3": "Simple hosted service for generating HTTP endpoints that return predefined responses, useful for quick frontend prototypes and demonstrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7edaf25c-f698-8324-b7b9-818c84f3efc9",
+      "col_1": "Beeceptor",
+      "col_2": "https://beeceptor.com/",
+      "col_3": "Hosted API mocking platform for creating mock endpoints, inspecting incoming requests, and simulating responses without deploying a backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0aaf25c-f698-8381-933e-81446b0fdfcb",
+      "col_1": "Mountebank",
+      "col_2": "https://www.mbtest.org/",
+      "col_3": "Open-source service virtualization tool for simulating HTTP services and other protocols when dependencies are unavailable or difficult to control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddfaf25c-f698-82c1-bc7b-018b53aa962d",
+      "col_1": "Prism",
+      "col_2": "https://github.com/stoplightio/prism",
+      "col_3": "OpenAPI-based mock server that generates simulated responses from API specifications and can validate requests against the defined contract.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "955af25c-f698-821b-b3b6-812df270d846",
+      "col_1": "Mock Service Worker (MSW)",
+      "col_2": "https://mswjs.io/",
+      "col_3": "API mocking library that intercepts network requests at the service-worker or supported server level, enabling reusable mocks for development and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "031af25c-f698-825e-b852-014280d1d990",
+      "col_1": "Mockoon",
+      "col_2": "https://mockoon.com/",
+      "col_3": "Open-source tool for creating and running mock REST APIs locally, with a graphical interface for configuring routes, responses, and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6aaf25c-f698-8396-84d5-011b36f9b802",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "API simulation tool for creating HTTP stubs, matching requests, returning configured responses, and simulating delays or failures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "173af25c-f698-830c-8be3-81ccb421583b",
+      "col_1": "** mountebank API Simulator**",
+      "col_2": "https://www.mbtest.org/",
+      "col_3": "Mountebank provides configurable service doubles for simulating dependencies across multiple protocols. This is the same project as Mountebank above, so it should not be listed separately in the final directory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4dbaf25c-f698-8343-ac88-817e5ba92c37",
+      "col_1": "Betamax",
+      "col_2": "https://github.com/betamaxteam/betamax",
+      "col_3": "Historical HTTP interaction recording and playback library for JVM applications; verify maintenance and compatibility before using it in new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f3af25c-f698-82d7-bbe5-01f418530cff",
+      "col_1": "Hoverfly",
+      "col_2": "https://hoverfly.io/",
+      "col_3": "API simulation tool that captures and replays HTTP interactions, helping developers test applications with controlled service responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-824f-80be-818ff2ab5eec",
+      "col_1": "MockServer",
+      "col_2": "https://www.mock-server.com/",
+      "col_3": "HTTP and HTTPS mock server for defining request expectations, controlling responses, and testing applications against simulated services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "selfhostedruntimes",
+  "notionId": "c70af25c-f698-82f0-ad59-0117f77c74dc",
+  "dbId": "e65af25c-f698-829e-ab8d-01e427abe0a5",
+  "pageId": "b3ddaa24-49d9-4ace-9e74-dbbc75ccc1fb",
+  "pageTitle": "Self-hosted inference runtimes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "11eaf25c-f698-827e-ad21-012874e8fd0e",
+      "col_1": "SGLang",
+      "col_2": "https://docs.sglang.ai/",
+      "col_3": "LLM serving framework designed for fast inference, efficient scheduling, and advanced serving workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56aaf25c-f698-82d8-b6af-01d774ea6087",
+      "col_1": "NVIDIA Triton Inference Server",
+      "col_2": "https://github.com/triton-inference-server/server",
+      "col_3": "Production inference server for deploying and serving models, including LLMs through compatible backends. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed2af25c-f698-8326-8214-81a701e633aa",
+      "col_1": "NVIDIA TensorRT-LLM",
+      "col_2": "https://nvidia.github.io/TensorRT-LLM/",
+      "col_3": "NVIDIA’s inference optimization and serving toolkit for deploying LLMs efficiently on NVIDIA GPUs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "230af25c-f698-8282-80e8-810ac576fcda",
+      "col_1": "LMDeploy",
+      "col_2": "https://github.com/InternLM/lmdeploy",
+      "col_3": "LLM deployment and inference toolkit with optimized serving options and support for quantized models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27caf25c-f698-83d3-81a9-8111474701e9",
+      "col_1": "Ray Serve LLM",
+      "col_2": "https://docs.ray.io/en/latest/serve/llm/index.html",
+      "col_3": "Distributed LLM serving for multi-GPU and multi-node deployments, autoscaling, load balancing, and OpenAI-compatible APIs. Ray 2.59.0+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d2af25c-f698-82bb-9f37-81bcf6b6fcdc",
+      "col_1": "Aphrodite Engine",
+      "col_2": "https://github.com/PygmalionAI/aphrodite-engine",
+      "col_3": "High-throughput inference engine focused on serving open-source LLMs, including models and features popular with the community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "851af25c-f698-8347-ab9d-814fd30b8705",
+      "col_1": "vLLM",
+      "col_2": "https://docs.vllm.ai/",
+      "col_3": "High-throughput LLM inference and serving engine with an OpenAI-compatible API and support for multi-GPU deployment. vLLM+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

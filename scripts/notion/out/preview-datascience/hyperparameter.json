@@ -1,0 +1,117 @@
+{
+  "slug": "hyperparameter",
+  "notionId": "a9caf25c-f698-83c5-a19a-016c03654cff",
+  "dbId": "681af25c-f698-83d4-9cde-814df0d2cb66",
+  "pageId": "24eaffc3-4726-4f76-9960-29ac32dee89f",
+  "pageTitle": "Model Selection & Hyperparameter Tuning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ee2af25c-f698-8337-a6e4-01158834c71e",
+      "col_1": "FLAML",
+      "col_2": "https://microsoft.github.io/FLAML/",
+      "col_3": "Cost-effective automated model selection and hyperparameter tuning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a4af25c-f698-83a8-ac0e-8196bfbd6486",
+      "col_1": "Optuna Dashboard",
+      "col_2": "https://github.com/optuna/optuna-dashboard",
+      "col_3": "Visual interface for inspecting and comparing Optuna studies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d67af25c-f698-835a-8003-01580ea6a029",
+      "col_1": "Hyperopt",
+      "col_2": "https://hyperopt.github.io/hyperopt/",
+      "col_3": "Search-space optimization using algorithms such as Tree-structured Parzen Estimators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "583af25c-f698-83e8-9e77-81d9ed02bbeb",
+      "col_1": "Optuna",
+      "col_2": "https://optuna.org/",
+      "col_3": "Flexible hyperparameter optimization with pruning and distributed studies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee5af25c-f698-822b-935e-81f28ae78113",
+      "col_1": "Ray Tune",
+      "col_2": "https://docs.ray.io/en/latest/tune/",
+      "col_3": "Distributed hyperparameter tuning across machines and accelerators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ceaf25c-f698-83d1-adb1-0140a5f8a37e",
+      "col_1": "scikit-learn Model Selection",
+      "col_2": "https://scikit-learn.org/stable/model_selection.html",
+      "col_3": "Cross-validation, grid search, randomized search, and evaluation utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f7af25c-f698-824c-8d13-8158e17c9574",
+      "col_1": "scikit-optimize",
+      "col_2": "https://scikit-optimize.github.io/",
+      "col_3": "Bayesian optimization utilities for expensive black-box objectives; check project maintenance before adopting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

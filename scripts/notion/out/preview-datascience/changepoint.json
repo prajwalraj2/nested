@@ -1,0 +1,138 @@
+{
+  "slug": "changepoint",
+  "notionId": "ce9af25c-f698-8235-ae79-816e749e4039",
+  "dbId": "c41af25c-f698-83bf-bcb6-814eae99784a",
+  "pageId": "8d516906-78fa-441a-b6dc-b05c9161059b",
+  "pageTitle": "Change-Point Detection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d7baf25c-f698-8303-82ba-81561fd183ae",
+      "col_1": "changepoint (R)",
+      "col_2": "https://cran.r-project.org/package=changepoint",
+      "col_3": "Detects changes in statistical properties such as mean and variance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e62af25c-f698-83a3-b158-815e28332066",
+      "col_1": "River",
+      "col_2": "https://riverml.xyz/",
+      "col_3": "Online machine learning framework with streaming analysis capabilities useful in evolving data streams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66daf25c-f698-82d9-8b73-0151712dd607",
+      "col_1": "Kats",
+      "col_2": "https://github.com/facebookresearch/Kats",
+      "col_3": "Time-series analysis toolkit with change-point detection methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a09af25c-f698-8216-97a0-81c75477e088",
+      "col_1": "strucchange (R)",
+      "col_2": "https://cran.r-project.org/package=strucchange",
+      "col_3": "Structural-change tests and regression-breakpoint analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8daaf25c-f698-82db-9db9-018e2f6a5fd1",
+      "col_1": "cpm (R)",
+      "col_2": "https://cran.r-project.org/package=cpm",
+      "col_3": "Sequential monitoring for changes in data distributions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8aaf25c-f698-83e3-a2dc-81853b60b445",
+      "col_1": "ecp (R)",
+      "col_2": "https://cran.r-project.org/package=ecp",
+      "col_3": "Change-point detection for univariate and multivariate data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee7af25c-f698-83d9-a368-817cd594e419",
+      "col_1": "wbs (R)",
+      "col_2": "https://cran.r-project.org/package=wbs",
+      "col_3": "Wild binary segmentation for detecting multiple change points.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85baf25c-f698-82b1-af54-01b021280744",
+      "col_1": "Ruptures",
+      "col_2": "https://github.com/deepcharles/ruptures",
+      "col_3": "Python library for detecting structural changes in signals and time series.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b52af25c-f698-83a3-a6a6-819654927422",
+      "col_1": "bayesian_changepoint_detection",
+      "col_2": "https://github.com/hildensia/bayesian_changepoint_detection",
+      "col_3": "Bayesian methods for identifying probable change points.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbdaf25c-f698-82f4-8db3-0169cdd5b8eb",
+      "col_1": "Merlion",
+      "col_2": "https://opensource.salesforce.com/Merlion/latest/",
+      "col_3": "Includes change-point detection alongside anomaly detection and forecasting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

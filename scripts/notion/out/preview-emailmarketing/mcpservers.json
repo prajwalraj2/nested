@@ -1,0 +1,131 @@
+{
+  "slug": "mcpservers",
+  "notionId": "41faf25c-f698-80fa-8358-e808d0a3a786",
+  "dbId": "ce2af25c-f698-8388-892f-819b446ec39d",
+  "pageId": "efbd1897-c94f-411a-be8e-af3d3e323a90",
+  "pageTitle": "MCP Servers for Email Marketing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-8033-8dfc-d36d60061502",
+      "col_1": "Notion MCP",
+      "col_2": "https://developers.notion.com/docs/get-started-with-mcp",
+      "col_3": "Remote server for searching, reading, creating and updating pages, databases and comments, such as briefs and content calendars.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4daf25c-f698-8329-bca5-818db7793804",
+      "col_1": "Brevo MCP Server",
+      "col_2": "https://developers.brevo.com/docs/mcp-protocol?utm_source=chatgpt.com",
+      "col_3": "*Lets AI assistants connect to a Brevo account to work with contacts, email campaigns, and transactional email.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51aaf25c-f698-8384-a29f-81d25ad95091",
+      "col_1": "HubSpot MCP (Remote)",
+      "col_2": "https://developers.hubspot.com/mcp",
+      "col_3": "Remote server that lets authorized AI tools connect to a HubSpot account's CRM data. It is separate from HubSpot's developer MCP server, which is for building apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15baf25c-f698-837e-b65c-81ad66f7b9c4",
+      "col_1": "MailerLite MCP Server",
+      "col_2": "https://developers.mailerlite.com/mcp",
+      "col_3": "*Lets AI tools access a MailerLite account to manage subscribers, groups, campaigns, and automations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a3af25c-f698-823d-a6de-01eafb104c3e",
+      "col_1": "Kit (formerly ConvertKit) MCP Server",
+      "col_2": "https://kit.com/ai/mcp",
+      "col_3": "*Connects AI tools to a Kit account to work with subscribers, tags, broadcasts, and sequences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a38af25c-f698-8326-a9b5-81f32761549d",
+      "col_1": "ActiveCampaign MCP Server",
+      "col_2": "https://www.activecampaign.com/platform/ai-mcp",
+      "col_3": "*Connects AI tools to an ActiveCampaign account to work with contacts, campaigns, and automations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1beaf25c-f698-825f-9cfb-818bc133148e",
+      "col_1": "Semrush MCP",
+      "col_2": "https://developer.semrush.com/api/basics/semrush-mcp/",
+      "col_3": "Official server giving AI agents access to Semrush's public APIs, metered with the same unit system as the Semrush API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2eaf25c-f698-825b-8127-0106b10300ab",
+      "col_1": "Klaviyo MCP",
+      "col_2": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+      "col_3": "Remote server at mcp.klaviyo.com/mcp, with query parameters such as a read-only mode. It supports tasks from campaign creation to flow performance reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "030af25c-f698-8327-9a08-810cffe3b8af",
+      "col_1": "Canva MCP",
+      "col_2": "https://www.canva.dev/docs/apps/mcp/",
+      "col_3": "Remote server for design generation, editing, search, brand assets, export and comments. The separate Canva Dev MCP is only for developers building Canva apps.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

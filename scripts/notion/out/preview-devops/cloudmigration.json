@@ -1,0 +1,110 @@
+{
+  "slug": "cloudmigration",
+  "notionId": "60daf25c-f698-838f-a144-81a49d60ef0b",
+  "dbId": "999af25c-f698-83f3-9e7e-8166cb621242",
+  "pageId": "4e6d3192-13ad-4b73-af3b-6843e79a7cad",
+  "pageTitle": "Cloud Migration Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "891af25c-f698-82ae-9323-01f3017e98cf",
+      "col_1": "VMware HCX",
+      "col_2": "https://www.vmware.com/products/cloud-infrastructure/hcx",
+      "col_3": "Provides workload mobility and migration capabilities across VMware environments and clouds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c3af25c-f698-823b-b735-01ce8cb40715",
+      "col_1": "Azure Migrate",
+      "col_2": "https://azure.microsoft.com/products/azure-migrate",
+      "col_3": "Microsoft platform for discovering, assessing, and migrating workloads to Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-8339-afe9-813b4c2d36e3",
+      "col_1": "Google Cloud Migration Center",
+      "col_2": "https://cloud.google.com/migration-center",
+      "col_3": "Centralized platform for discovering, assessing, and planning workload migrations to Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a12af25c-f698-82d7-a487-01878d5fe096",
+      "col_1": "CAST Highlight",
+      "col_2": "https://www.castsoftware.com/products/highlight",
+      "col_3": "Assesses application portfolios to identify cloud readiness and migration opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8efaf25c-f698-8234-b0eb-015a3490cdc1",
+      "col_1": "AWS Application Migration Service",
+      "col_2": "https://aws.amazon.com/application-migration-service/",
+      "col_3": "Migrates servers and applications to AWS with minimal interruption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "865af25c-f698-83b4-ba57-01ec980341f5",
+      "col_1": "IBM Turbonomic",
+      "col_2": "https://www.ibm.com/products/turbonomic",
+      "col_3": "Analyzes workloads and infrastructure to support application placement and migration decisions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "buildautomation",
+  "notionId": "b16af25c-f698-827b-a2a3-017921fb2137",
+  "dbId": "139af25c-f698-821b-8ef9-81072328eb50",
+  "pageId": "4b75a1ff-c179-44f1-8e88-f2bf26ea41ea",
+  "pageTitle": "Build Automation & Build Systems",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6f2af25c-f698-82ae-bc80-814ae3d81554",
+      "col_1": "Rake",
+      "col_2": "https://ruby.github.io/rake/",
+      "col_3": "Ruby-based task runner useful for defining custom automation tasks around Swift projects, scripts, and development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c36af25c-f698-83e5-acc2-81888b9f0a5a",
+      "col_1": "Xcode Build System",
+      "col_2": "https://developer.apple.com/documentation/xcode/building-your-app-to-launch-on-a-device",
+      "col_3": "Apple's native build system for compiling Swift and Objective-C code, resolving dependencies, processing assets, and producing iOS app builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac3af25c-f698-8237-8d72-01f0dfc9b9c5",
+      "col_1": "Fastlane",
+      "col_2": "https://fastlane.tools/",
+      "col_3": "Automates common iOS development tasks, including building apps, running tests, managing screenshots, signing, and preparing releases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a9af25c-f698-82da-b9f5-818b4b068247",
+      "col_1": "Buck2",
+      "col_2": "https://buck2.build/",
+      "col_3": "Extensible build system for large codebases, offering incremental builds and caching for projects with suitable Apple-platform integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d69af25c-f698-8279-8524-019e5df731da",
+      "col_1": "Make",
+      "col_2": "https://www.gnu.org/software/make/",
+      "col_3": "Automates repeatable development tasks through Makefiles, such as running scripts, generating files, and coordinating build-related commands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "869af25c-f698-820f-ae6c-81864a13417f",
+      "col_1": "Bazel",
+      "col_2": "https://bazel.build/",
+      "col_3": "Build system designed for reproducible, scalable builds with caching and dependency management; supports Apple-platform development through its ecosystem.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

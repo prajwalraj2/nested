@@ -1,0 +1,110 @@
+{
+  "slug": "hololens",
+  "notionId": "420af25c-f698-807a-90d3-da7b02b8e1b3",
+  "dbId": "c15af25c-f698-8338-b802-01038a1cc7c6",
+  "pageId": "14a09435-6fb7-4b68-a0ca-bee747b5551c",
+  "pageTitle": "Windows / HoloLens Mixed Reality SDKs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 33 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a2daf25c-f698-837b-87f8-81ae5a384c25",
+      "col_1": "Microsoft Mixed Reality Samples",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/features-and-samples",
+      "col_3": "Official collection of mixed-reality examples, including Unity/OpenXR projects for hand tracking, spatial anchors, and other interaction features. Microsoft Learn+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8acaf25c-f698-8231-81da-8169aaa33fad",
+      "col_1": "MRTK3 for Unreal — UX Tools",
+      "col_2": "https://github.com/microsoft/MixedRealityToolkit-Unreal",
+      "col_3": "Unreal Engine mixed-reality interaction and UX components. Check repository maintenance status and compatibility carefully before choosing it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b9af25c-f698-82d2-80a0-0113f0f99752",
+      "col_1": "Mixed Reality Toolkit 3 (MRTK3)",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/mrtk-unity/mrtk3-overview/",
+      "col_3": "Open-source Unity toolkit with reusable spatial UI, input handling, hand interactions, and mixed-reality UX components. Verify package versions and target-device compatibility before adopting it. Microsoft Learn+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f2af25c-f698-836a-832e-81f522e5549c",
+      "col_1": "OpenXR Samples for Mixed Reality Developers",
+      "col_2": "https://github.com/microsoft/OpenXR-MixedReality",
+      "col_3": "Native C++17 and Direct3D 11 examples demonstrating OpenXR application setup, rendering, hand tracking, and eye-gaze interaction for HoloLens 2 and compatible Windows desktop headsets. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ebaf25c-f698-8272-a84c-8165f7ed870f",
+      "col_1": "Mixed Reality Feature Tool",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/welcome-to-mr-feature-tool",
+      "col_3": "Helps Unity developers discover, download, validate, and import Microsoft mixed-reality packages, including the OpenXR plugin and MRTK components. Microsoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f94af25c-f698-8339-a5ad-81580596de10",
+      "col_1": "Microsoft Mixed Reality OpenXR Plugin",
+      "col_2": "https://learn.microsoft.com/en-us/windows/mixed-reality/develop/unity/mixed-reality-openxr-plugin",
+      "col_3": "Connects Unity applications to OpenXR runtimes and Microsoft-specific extensions for supported mixed-reality devices, including HoloLens 2. Provides access to features such as hand tracking and spatial anchors. Microsoft Learn+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

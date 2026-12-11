@@ -1,0 +1,166 @@
+{
+  "slug": "toolregistries",
+  "notionId": "f49af25c-f698-83f6-a364-01367ef74a1d",
+  "dbId": "c54af25c-f698-82f6-84e9-81b1b381cc82",
+  "pageId": "14f9d031-4679-43b0-bd35-a09af3a704ec",
+  "pageTitle": "Agent tool registries and marketplaces",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e3caf25c-f698-82c7-bbad-01386a60e24a",
+      "col_1": "A2A Protocol",
+      "col_2": "https://a2a-protocol.org/",
+      "col_3": "Explore the Agent2Agent protocol for discovering and communicating with other agents. This is for agent-to-agent interoperability, rather than a conventional tool marketplace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-82e9-b75f-0146c4bb8b30",
+      "col_1": "n8n Integrations",
+      "col_2": "https://n8n.io/integrations/",
+      "col_3": "Browse integrations that can connect AI workflows with APIs, business applications, and data sources. Particularly useful when an agent needs to trigger an existing automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "272af25c-f698-8354-b03d-814be6255a1e",
+      "col_1": "Zapier Platform",
+      "col_2": "https://platform.zapier.com/",
+      "col_3": "Explore integrations and build connections to a large ecosystem of applications. Useful for exposing business workflows and SaaS actions to AI-enabled systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81eaf25c-f698-836f-9d92-012c9a9b83ea",
+      "col_1": "Composio",
+      "col_2": "https://composio.dev/",
+      "col_3": "Integration platform providing tools and connectors for agents to interact with third-party applications. Useful when you need application actions rather than just a list of servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "889af25c-f698-827e-bef9-81641e5ffe81",
+      "col_1": "Glama MCP Directory API",
+      "col_2": "https://glama.ai/mcp/reference",
+      "col_3": "API access to directory metadata, useful for developers building their own MCP discovery or catalog applications. Check its attribution and API licensing requirements before redistributing data. Glama",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92caf25c-f698-82f3-8023-818575da5a03",
+      "col_1": "MCP Registry Browser",
+      "col_2": "https://registry.mcpservers.org/",
+      "col_3": "A browser interface for exploring entries from the official MCP Registry. Helpful when you prefer visual discovery over working with registry APIs. registry.mcpservers.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2faaf25c-f698-83b7-bb94-81a8841fd433",
+      "col_1": "Awesome MCP Servers",
+      "col_2": "https://github.com/punkpeye/awesome-mcp-servers",
+      "col_3": "Community-maintained collection of MCP servers organized across many use cases, including development, databases, productivity, and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a18af25c-f698-82e4-ba36-0105b11bcdc5",
+      "col_1": "GitHub MCP Server Repository Collection",
+      "col_2": "https://github.com/modelcontextprotocol/servers",
+      "col_3": "Official reference implementations and examples for common integrations. A useful starting point for understanding how tools are implemented.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-82dc-90a3-815045e4efe8",
+      "col_1": "Docker MCP Catalog",
+      "col_2": "https://hub.docker.com/mcp",
+      "col_3": "Catalog of containerized MCP servers, useful when exploring container-based installation and deployment. Review the provenance and security of individual images. MyMCPTools",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afdaf25c-f698-831e-a54c-81e389953b3a",
+      "col_1": "mcp.so",
+      "col_2": "https://mcp.so/",
+      "col_3": "Community directory for browsing MCP servers and integrations. Useful for discovering projects beyond the most prominent implementations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "383af25c-f698-829e-8a9d-01541cf6c729",
+      "col_1": "PulseMCP",
+      "col_2": "https://www.pulsemcp.com/",
+      "col_3": "Community-oriented MCP server directory for discovering integrations across different categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-8280-8e32-013b699fe4ed",
+      "col_1": "Smithery",
+      "col_2": "https://smithery.ai/",
+      "col_3": "MCP server discovery and deployment platform. Useful for finding integrations and exploring hosted server options. PopMCP+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "156af25c-f698-839a-b7eb-81f93794263b",
+      "col_1": "Glama MCP Directory",
+      "col_2": "https://glama.ai/mcp/servers",
+      "col_3": "Broad searchable directory of MCP servers and remote connectors, with additional metadata and discovery features. Glama+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb1af25c-f698-839f-b552-0181c1056e02",
+      "col_1": "Official MCP Registry",
+      "col_2": "https://registry.modelcontextprotocol.io/",
+      "col_3": "Canonical registry for discovering published MCP server metadata. Start here to identify a server's publisher and canonical listing. OpenHelm+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

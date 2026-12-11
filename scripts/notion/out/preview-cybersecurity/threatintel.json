@@ -1,0 +1,98 @@
+{
+  "slug": "threatintel",
+  "notionId": "532af25c-f698-82a6-b8aa-81826551d1f3",
+  "dbId": "8ddaf25c-f698-8331-9e2d-0121d432bbde",
+  "pageId": "1742c547-3722-409f-9267-ec2142d26b70",
+  "pageTitle": "Threat Intelligence Platforms & Feeds",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a4faf25c-f698-83da-b24d-81ffda483ecf",
+      "col_1": "URLhaus",
+      "col_2": "https://urlhaus.abuse.ch/",
+      "col_3": "Community resource tracking URLs used to distribute malware, providing searchable intelligence and data feeds for security analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-8282-971d-01880ab25be6",
+      "col_1": "OpenCTI",
+      "col_2": "https://github.com/OpenCTI-Platform/opencti",
+      "col_3": "Open-source platform for organizing threat intelligence, linking threat actors, campaigns, malware, indicators, and attack techniques into a connected knowledge base.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-83a4-ac46-01a5849b16fd",
+      "col_1": "MISP",
+      "col_2": "https://www.misp-project.org/",
+      "col_3": "Open-source threat intelligence platform for collecting, correlating, analyzing, and sharing structured indicators and threat information. Suitable for learning practical threat intelligence workflows.\n\nmisp-project.org\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "102af25c-f698-8245-9321-01017a25e2e6",
+      "col_1": "AlienVault Open Threat Exchange (OTX)",
+      "col_2": "https://otx.alienvault.com/",
+      "col_3": "Community threat intelligence platform where analysts share and explore threat indicators, reputation data, and intelligence collections called pulses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13baf25c-f698-827f-8804-81fe93a7dad5",
+      "col_1": "ThreatFox",
+      "col_2": "https://threatfox.abuse.ch/",
+      "col_3": "Community-driven source of indicators of compromise associated with malware and command-and-control infrastructure, with API access for integrations.\n\nShare Indicators Of Compromise (IOCs)\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "mobilestreaming",
+  "notionId": "17aaf25c-f698-8320-9223-01b1d1f5a25a",
+  "dbId": "958af25c-f698-823c-b477-0145a067abb1",
+  "pageId": "16ea6866-337d-4186-8b5e-1d5601576e96",
+  "pageTitle": "Mobile game streaming platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "645af25c-f698-82d3-bc96-01da1db55e55",
+      "col_1": "Streamlabs Mobile",
+      "col_2": "https://streamlabs.com/mobile-app",
+      "col_3": "Android and iOS streaming app for mobile gameplay and camera streams. Supports destinations including YouTube, Twitch, Kick, and Facebook; multistreaming requires the relevant paid plan. Streamlabs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-8336-8ac7-814403306a67",
+      "col_1": "PRISM Live Studio Desktop",
+      "col_2": "https://prismlive.com/en_us/desktop.html",
+      "col_3": "Alternative when you play on a PC but want to add mobile sources or use desktop production controls; it supports multistreaming and customizable broadcast layouts. PRISM Live Studio Desktop+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0baf25c-f698-8282-b0d4-812900e007cd",
+      "col_1": "YouTube Live",
+      "col_2": "https://www.youtube.com/live",
+      "col_3": "Destination for mobile-game broadcasts and streams produced from a phone or an external encoder. Mobile livestreaming has additional eligibility requirements beyond general live-stream access. YouTube Help+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c3af25c-f698-837c-9ad8-01acdb9091ee",
+      "col_1": "Loco",
+      "col_2": "https://loco.gg/",
+      "col_3": "India-oriented platform for gaming livestreams and creator content. Useful to investigate for a mobile-first Indian audience. Apps on Google Play",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f67af25c-f698-837a-995d-818d4ffa23fd",
+      "col_1": "PRISM Live Studio Mobile",
+      "col_2": "https://prismlive.com/en_us/mobile.html",
+      "col_3": "Mobile streaming app with screen broadcasting, overlays, vertical and horizontal layouts, and support for multiple destinations. Useful for gaming creators who stream from a phone. PRISM Live Studio Mobile+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7caf25c-f698-83a2-baad-01512a32ac7b",
+      "col_1": "Twitch Mobile",
+      "col_2": "https://www.twitch.tv/",
+      "col_3": "Twitch's mobile app supports mobile viewing and creator workflows; consult its current guidance and compatible broadcasting apps for the particular screen-capture setup you need. Twitch Help",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66baf25c-f698-83ce-9bf2-8196592e441d",
+      "col_1": "Rooter",
+      "col_2": "https://www.rooter.gg/",
+      "col_3": "India-focused destination for mobile gaming content and live gameplay. Investigate its current creator tools and publishing options if you mainly stream BGMI, Free Fire MAX, or other mobile games. Rooter+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

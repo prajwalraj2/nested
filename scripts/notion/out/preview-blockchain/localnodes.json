@@ -1,0 +1,110 @@
+{
+  "slug": "localnodes",
+  "notionId": "441af25c-f698-82f8-9e30-81b7fff3c586",
+  "dbId": "c0caf25c-f698-8341-9fe5-812945b62e94",
+  "pageId": "458af041-5aaa-4492-a934-80995ac24cfc",
+  "pageTitle": "Local Blockchain Simulators & Nodes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "680af25c-f698-8333-b009-8185281bd67c",
+      "col_1": "Ganache",
+      "col_2": "https://archive.trufflesuite.com/ganache/",
+      "col_3": "Previously popular local Ethereum blockchain with a visual interface and test accounts. Treat it as a legacy option; prefer Anvil or Hardhat for new projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-8244-96fc-81073bde8d04",
+      "col_1": "Kurtosis Ethereum Package",
+      "col_2": "https://github.com/ethpandaops/ethereum-package",
+      "col_3": "Spins up configurable local Ethereum test networks with execution and consensus clients. More suitable for intermediate developers exploring validator setups, client combinations, and network-level behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d6af25c-f698-8267-8c31-8133a05a738c",
+      "col_1": "Anvil",
+      "col_2": "https://getfoundry.sh/anvil/overview",
+      "col_3": "Fast local Ethereum-compatible node included with Foundry. Lets developers run a local blockchain, use test accounts, deploy contracts, and interact with them through JSON-RPC.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f21af25c-f698-8261-8dae-81ce7ef525cd",
+      "col_1": "Solana Test Validator",
+      "col_2": "https://solana.com/docs/programs/deploying",
+      "col_3": "Local Solana validator for running a development blockchain, deploying programs, testing transactions, and experimenting without using the public network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa8af25c-f698-82ab-b9b3-012f00f037bb",
+      "col_1": "Aptos Localnet",
+      "col_2": "https://aptos.guide/network/nodes/localnet",
+      "col_3": "Runs an isolated Aptos blockchain locally for Move development, transaction testing, and experimenting with node behavior. The Aptos CLI provides a straightforward setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65faf25c-f698-831f-91c8-01c7233a0c4e",
+      "col_1": "Hardhat Network",
+      "col_2": "https://hardhat.org/docs/reference/edr-simulated-networks",
+      "col_3": "Local blockchain simulator built into Hardhat, with configurable accounts, rapid block production, debugging support, and EVM-compatible network simulation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

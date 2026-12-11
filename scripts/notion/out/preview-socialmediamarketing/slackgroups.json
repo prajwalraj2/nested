@@ -1,0 +1,103 @@
+{
+  "slug": "slackgroups",
+  "notionId": "74daf25c-f698-82fe-a564-01c10cb03d3d",
+  "dbId": "789af25c-f698-83e6-ace9-81d50145b76d",
+  "pageId": "6b4e173b-6844-4341-aad4-ce63a3873fc9",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-803b-bc60-e721a741d7a9",
+      "col_1": "Backlink Slack Group",
+      "col_2": "https://www.brainspin.com/backlinks-slack-group",
+      "col_3": "Link builders and SEO practitioners swap outreach tips, guest post leads, and link exchange opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "043af25c-f698-8293-9afc-013f0f892295",
+      "col_1": "Traffic Think Tank",
+      "col_2": "https://trafficthinktank.com/",
+      "col_3": "Paid traffic and ecommerce marketers compare ad strategies, test results, and ways to scale campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23aaf25c-f698-8278-914c-01f238a42721",
+      "col_1": "Online Geniuses",
+      "col_2": "https://onlinegeniuses.com",
+      "col_3": "Digital marketers and SEOs share tactics, tool recommendations, and advice on growing traffic and client work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d0af25c-f698-8225-bc83-01a26e52380f",
+      "col_1": "Product Marketing Alliance",
+      "col_2": "https://www.productmarketingalliance.com/",
+      "col_3": "Product marketers trade go-to-market playbooks, positioning ideas, and career guidance, with events and learning resources alongside.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5aaf25c-f698-8321-8340-81fefda534f3",
+      "col_1": "Growmance",
+      "col_2": "https://audienti.com/growmance/",
+      "col_3": "Community for growth marketers discussing marketing strategy, growth hacking, CRO, SEO, tools, feedback, and opportunities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

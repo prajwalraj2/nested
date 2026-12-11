@@ -1,0 +1,110 @@
+{
+  "slug": "betatesting",
+  "notionId": "12eaf25c-f698-8240-a6b8-0154f2f7280f",
+  "dbId": "790af25c-f698-8364-bf9a-019f729542a2",
+  "pageId": "68340d55-af96-47f7-a741-6ee785632c8a",
+  "pageTitle": "Beta Testing & Tester Distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7f2af25c-f698-8332-8ea9-01cadd502cab",
+      "col_1": "Diawi",
+      "col_2": "https://www.diawi.com/",
+      "col_3": "Provides a link-based workflow for distributing mobile app builds to testers. Check current Android upload, installation, and access restrictions before relying on it for a team workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb7af25c-f698-8325-b30a-013bcebb77a2",
+      "col_1": "Firebase App Distribution",
+      "col_2": "https://firebase.google.com/docs/app-distribution",
+      "col_3": "Distributes APKs and supported app bundles to invited testers, manages tester groups, sends build notifications, and supports release notes and CI-based distribution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb5af25c-f698-83e4-a471-81e0433fab1d",
+      "col_1": "InstallOnAir",
+      "col_2": "https://www.installonair.com/",
+      "col_3": "Provides link-based app distribution for testing. Confirm the current Android support and upload limits for your intended use before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "418af25c-f698-8246-81f0-81061e188362",
+      "col_1": "Google Play Internal App Sharing",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9844679",
+      "col_3": "Lets developers quickly share app builds through Google Play using upload links. Useful for rapid installation checks without setting up a full testing track.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c2af25c-f698-8328-aa5d-8161d3f9f317",
+      "col_1": "Appcircle",
+      "col_2": "https://appcircle.io/",
+      "col_3": "Mobile CI/CD platform with build distribution capabilities for sharing development and testing builds. Useful when teams want distribution integrated with mobile build automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "871af25c-f698-83e3-aea7-01c9f38d0f0f",
+      "col_1": "Google Play Console — Internal, Closed & Open Testing",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9845334",
+      "col_3": "Distributes Android pre-release builds through Google Play testing tracks. Internal testing suits small teams, closed testing targets selected testers, and open testing allows broader participation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

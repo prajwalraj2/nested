@@ -1,0 +1,103 @@
+{
+  "slug": "fuzztesting",
+  "notionId": "9e8af25c-f698-825f-bd62-015d1b5704fe",
+  "dbId": "663af25c-f698-83d5-997c-018cefc09b98",
+  "pageId": "98ae011c-61dc-4747-98a8-191e61de080c",
+  "pageTitle": "Property-Based & Fuzz Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothimg",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "687af25c-f698-8326-895b-813abfc1755e",
+      "col_1": "Foundry Fuzz Testing",
+      "col_2": "https://www.getfoundry.sh/forge/testing",
+      "col_3": "Generates many test inputs for Solidity functions to find unexpected behavior and edge cases. A practical starting point for developers already using Foundry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d4af25c-f698-8241-bd74-815d2478ad71",
+      "col_1": "Echidna",
+      "col_2": "https://secure-contracts.com/program-analysis/echidna/index.html",
+      "col_3": "Smart contract fuzzer that generates transaction sequences to search for violations of properties written as Solidity assertions or other supported predicates. Useful for deeper security testing.\n\nethereum.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f6af25c-f698-8201-884a-01f8552b0d6d",
+      "col_1": "Medusa",
+      "col_2": "https://secure-contracts.com/program-analysis/medusa/docs/src/",
+      "col_3": "Coverage-guided, stateful fuzzer for EVM smart contracts. Generates sequences of transactions to explore contract behavior and uncover bugs that simple input tests may miss.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "120af25c-f698-8245-a80b-819726825e06",
+      "col_1": "Wake",
+      "col_2": "https://ackee.xyz/",
+      "col_3": "Python-based development and security framework with fuzz testing capabilities for Solidity contracts. Useful for developers who want testing and analysis within a Python-oriented workflow.\n\nethereum.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9baf25c-f698-83e2-9164-017f22c61bc6",
+      "col_1": "Hypothesis",
+      "col_2": "https://hypothesis.readthedocs.io/en/latest/",
+      "col_3": "Python property-based testing library that generates inputs and searches for edge cases. Best suited to testing blockchain backend logic, transaction-processing code, and supporting application components rather than fuzzing Solidity bytecode directly.\n\nhypothesis.readthedocs.io\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

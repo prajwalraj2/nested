@@ -1,0 +1,117 @@
+{
+  "slug": "lookdev",
+  "notionId": "8deaf25c-f698-82ea-bf14-81d04ec1c4dc",
+  "dbId": "bbaaf25c-f698-83c7-9745-014c1802d06b",
+  "pageId": "09df7a18-e6c1-47f7-8f7a-b3b1f5567632",
+  "pageTitle": "Lighting & Look Development",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c82af25c-f698-8293-9120-011078e974f0",
+      "col_1": "Marmoset Toolbag",
+      "col_2": "https://marmoset.co/toolbag/",
+      "col_3": "Real-time look development, lighting, and presentation rendering for 3D assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d8af25c-f698-83be-b2b0-01d41975d057",
+      "col_1": "Autodesk Maya",
+      "col_2": "https://www.autodesk.com/products/maya/overview",
+      "col_3": "Lighting, shading, material assignment, and render-layer workflows for animation and VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80faf25c-f698-83d9-accb-01175fcbaf98",
+      "col_1": "Adobe Substance 3D Painter",
+      "col_2": "https://www.adobe.com/products/substance3d/apps/painter.html",
+      "col_3": "Material authoring and texture look development for assets used in rendering pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07eaf25c-f698-8210-9f80-011859de268c",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Lighting and material look development using shader nodes, world lighting, and render passes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6daf25c-f698-83fc-95d0-013a11dc073b",
+      "col_1": "Houdini",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Procedural lighting, material development, and rendering workflows for FX-heavy production scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "167af25c-f698-82da-b1f1-81169eb6b68a",
+      "col_1": "MaterialX",
+      "col_2": "https://materialx.org/",
+      "col_3": "Open standard for describing materials and look-development networks across compatible tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd6af25c-f698-8201-9a57-01dfe730ae4d",
+      "col_1": "Katana",
+      "col_2": "https://www.foundry.com/products/katana",
+      "col_3": "Shot-based lighting and look-development application designed for complex production scenes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

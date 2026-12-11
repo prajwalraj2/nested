@@ -1,0 +1,103 @@
+{
+  "slug": "controllers",
+  "notionId": "b5caf25c-f698-8217-bdd5-01022d8075cd",
+  "dbId": "c19af25c-f698-8281-84d4-81d114db0134",
+  "pageId": "9c62bb87-a19f-41e0-8e3c-4dd8c936bd45",
+  "pageTitle": "Keyboards, Mice & Editing Controllers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "26caf25c-f698-82f9-80bb-0121b7e6c781",
+      "col_1": "TourBox",
+      "col_2": "https://www.tourboxtech.com",
+      "col_3": "Programmable controller for shortcuts and creative application controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "701af25c-f698-8205-b496-8187a59d1e76",
+      "col_1": "DaVinci Resolve Editor Keyboard",
+      "col_2": "https://www.blackmagicdesign.com/in/products",
+      "col_3": "Dedicated editing keyboard with a search dial and editing controls for Resolve workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b3af25c-f698-83e4-89af-81dfa64c726e",
+      "col_1": "Loupedeck",
+      "col_2": "https://loupedeck.com",
+      "col_3": "Dedicated control surfaces for supported creative applications; check current availability and compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0caf25c-f698-83e9-97e7-81f79631ce05",
+      "col_1": "Logitech MX Creative Console",
+      "col_2": "https://www.logitech.com/en-in/products/keyboards.html",
+      "col_3": "Shortcut-oriented creative controls for supported applications and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9aaf25c-f698-8301-b80b-81b4def6c4e3",
+      "col_1": "Logitech Keyboards & Mice",
+      "col_2": "https://www.logitech.com",
+      "col_3": "Standard and ergonomic peripherals for everyday editing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

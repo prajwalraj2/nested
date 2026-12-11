@@ -1,0 +1,103 @@
+{
+  "slug": "webscanners",
+  "notionId": "ab0af25c-f698-8295-b8ca-81e74cb3abc3",
+  "dbId": "02caf25c-f698-82b1-ac37-81b20adc83c6",
+  "pageId": "8cb863f5-ab46-4937-b057-bb8a7ac9c9b6",
+  "pageTitle": "Web Vulnerability Scanners",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8f2af25c-f698-831e-b887-0138e8ff685d",
+      "col_1": "Nikto",
+      "col_2": "https://cirt.net/Nikto2",
+      "col_3": "Open-source web server scanner that checks for outdated server software, dangerous files, and common server misconfigurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b13af25c-f698-8322-9e25-011fac284d2c",
+      "col_1": "w3af",
+      "col_2": "https://github.com/andresriancho/w3af",
+      "col_3": "Web application attack and audit framework with crawling, auditing, and vulnerability assessment capabilities. Check project maintenance status before adopting it for new workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b1af25c-f698-8365-bdd5-0115fa20a8db",
+      "col_1": "Wapiti",
+      "col_2": "https://wapiti.sourceforge.io/",
+      "col_3": "Black-box web application scanner that crawls pages and tests for common vulnerabilities, including injection flaws and cross-site scripting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acbaf25c-f698-8378-afd0-816551eb785e",
+      "col_1": "Invicti",
+      "col_2": "https://www.invicti.com/",
+      "col_3": "Commercial dynamic web application security testing platform that automates vulnerability discovery and helps validate findings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "697af25c-f698-8330-b714-017a13b73117",
+      "col_1": "Nuclei",
+      "col_2": "https://github.com/projectdiscovery/nuclei",
+      "col_3": "Template-based scanner for detecting known web vulnerabilities, exposed files, and security misconfigurations across supported targets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "freeassets",
+  "notionId": "421af25c-f698-80da-8945-cba2d5835762",
+  "dbId": "1f1af25c-f698-83e1-81e7-0111e19f4354",
+  "pageId": "7d510e90-b478-4574-a56e-fbbb535e5ba4",
+  "pageTitle": "Free & Open-Source Game Assets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c09af25c-f698-8379-b3f9-0118a294c6a9",
+      "col_1": "ambientCG",
+      "col_2": "https://ambientcg.com/",
+      "col_3": "PBR textures and materials",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-836f-99aa-819a84b16bc0",
+      "col_1": "Kenney",
+      "col_2": "https://kenney.nl/assets",
+      "col_3": "General-purpose free game assets and prototyping",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4aaf25c-f698-8339-8678-01e08cc20e0e",
+      "col_1": "itch.io — Free Game Assets",
+      "col_2": "https://itch.io/game-assets/free",
+      "col_3": "Broad discovery of free indie assets",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d91af25c-f698-83ee-8e9b-010c5a33b3ca",
+      "col_1": "Quaternius",
+      "col_2": "https://quaternius.com/",
+      "col_3": "Free low-poly 3D models and animation assets",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad2af25c-f698-82d2-94a4-01d40662d72e",
+      "col_1": "Poly Haven",
+      "col_2": "https://polyhaven.com/",
+      "col_3": "High-quality 3D models, textures, and HDRIs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e08af25c-f698-82c4-8e68-81bde09e6615",
+      "col_1": "Freesound",
+      "col_2": "https://freesound.org/",
+      "col_3": "Sound effects and ambient recordings",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3faf25c-f698-838c-8082-812c43e6ecb3",
+      "col_1": "OpenGameArt",
+      "col_2": "https://opengameart.org/",
+      "col_3": "Community-created 2D art, audio, and game resources",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-8258-8d25-01b091975d24",
+      "col_1": "Game-icons.net",
+      "col_2": "https://game-icons.net/",
+      "col_3": "Icons for gameplay systems and interfaces",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

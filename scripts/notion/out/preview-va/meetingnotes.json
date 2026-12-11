@@ -1,0 +1,187 @@
+{
+  "slug": "meetingnotes",
+  "notionId": "dcfaf25c-f698-8391-a519-81f3d604eb4c",
+  "dbId": "885af25c-f698-8358-bc10-8165a7d11739",
+  "pageId": "70a3f35e-e58b-4655-995b-4a44bcb80182",
+  "pageTitle": "Meeting notes and action item management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 17 values are URLs",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c8eaf25c-f698-8334-bf41-0167cba2f876",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Manage personal follow-up tasks, reminders, and recurring action items.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "271af25c-f698-836c-888d-016ac5de8da1",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Turn meeting follow-ups into assigned tasks and track their completion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "076af25c-f698-8347-a22a-0185e84913c2",
+      "col_1": "ClickUp Docs",
+      "col_2": "https://clickup.com/",
+      "col_3": "Connect meeting notes and decisions to project tasks, assignees, and deadlines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b06af25c-f698-828a-812c-81f4ffabebbc",
+      "col_1": "Zoom",
+      "col_2": "https://zoom.us/",
+      "col_3": "Video meetings with supported recording, transcription, and AI meeting-summary features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eecaf25c-f698-8322-b2c9-81ab101d08b2",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com/",
+      "col_3": "Video meetings with recording, transcripts, and AI note-taking features where supported by the account and plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b7af25c-f698-832d-87f2-813c6eb44067",
+      "col_1": "Microsoft Teams",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "col_3": "Meetings, collaboration, and supported recording, transcription, and recap features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "074af25c-f698-83c4-ba88-01543f2d31f0",
+      "col_1": "Microsoft OneNote",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/onenote",
+      "col_3": "Meeting notebooks with handwritten or typed notes, checklists, and reference material.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d5af25c-f698-837a-abfc-01e2474055df",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Meeting templates, decisions, follow-up tasks, and linked project documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "554af25c-f698-820a-b634-81507124b867",
+      "col_1": "Granola",
+      "col_2": "https://www.granola.ai/",
+      "col_3": "AI-assisted meeting notes designed to help users produce organized notes from conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bbaf25c-f698-83b9-bfdd-81f1739c08e3",
+      "col_1": "Avoma",
+      "col_2": "https://www.avoma.com/",
+      "col_3": "Meeting recording, conversation intelligence, notes, and follow-up workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "159af25c-f698-82ce-b090-811d22e290d1",
+      "col_1": "Grain",
+      "col_2": "https://grain.com/",
+      "col_3": "Captures meeting highlights and creates shareable video clips and notes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da8af25c-f698-8206-8b02-0195ae4349d8",
+      "col_1": "tl;dv",
+      "col_2": "https://tldv.io/",
+      "col_3": "Meeting recording, transcripts, summaries, and shareable clips for supported video meetings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0aaf25c-f698-8318-bf3b-81e8604aab38",
+      "col_1": "Read AI",
+      "col_2": "https://www.read.ai/",
+      "col_3": "Meeting summaries, transcripts, and productivity insights for supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06faf25c-f698-8291-a158-011f330dadcf",
+      "col_1": "Fathom",
+      "col_2": "https://fathom.video/",
+      "col_3": "Records and summarizes supported online meetings, with searchable highlights and notes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87faf25c-f698-83f3-9f6d-01e75b398d12",
+      "col_1": "Otter.ai",
+      "col_2": "https://otter.ai/",
+      "col_3": "Meeting transcription, summaries, and action-item support for supported meetings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f7af25c-f698-8387-bba0-01e264a903c6",
+      "col_1": "Fireflies.ai",
+      "col_2": "https://fireflies.ai/",
+      "col_3": "AI meeting assistant with transcription, summaries, and searchable meeting records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-8231-96fa-01471d4b534c",
+      "col_1": "Fellow",
+      "col_2": "https://fellow.app/",
+      "col_3": "Meeting agendas, shared notes, decisions, and action items for teams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

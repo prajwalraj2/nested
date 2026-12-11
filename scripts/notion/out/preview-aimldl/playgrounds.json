@@ -1,0 +1,159 @@
+{
+  "slug": "playgrounds",
+  "notionId": "070af25c-f698-839c-89c7-0158bfade138",
+  "dbId": "94baf25c-f698-8291-b5c6-015bf3c96bd1",
+  "pageId": "ce514a82-6dca-40b4-a6d1-0d26eb9ca4cf",
+  "pageTitle": "Online Coding Playgrounds",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "edfaf25c-f698-83d3-89bb-81fce860564a",
+      "col_1": "Python Tutor",
+      "col_2": "https://pythontutor.com/",
+      "col_3": "Visualizes program execution step by step, helping learners understand variables, data structures, and control flow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d12af25c-f698-82cf-b62c-81b8021499de",
+      "col_1": "Compiler Explorer",
+      "col_2": "https://godbolt.org/",
+      "col_3": "Interactive environment for examining compiler output and generated assembly, especially useful for C/C++ performance work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a6af25c-f698-83db-89db-813cd8cc6056",
+      "col_1": "Ideone",
+      "col_2": "https://ideone.com/",
+      "col_3": "Online code execution service for testing and sharing short programs in supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4abaf25c-f698-835d-aa38-012f88a2e2b3",
+      "col_1": "OnlineGDB",
+      "col_2": "https://www.onlinegdb.com/",
+      "col_3": "Browser-based compiler and debugger useful for experimenting with Python, C/C++, and other languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed9af25c-f698-83d1-a728-81473408d5fd",
+      "col_1": "JDoodle",
+      "col_2": "https://www.jdoodle.com/",
+      "col_3": "Online compiler and execution environment for testing snippets across many programming languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82eaf25c-f698-8265-b69d-8185f0d9b213",
+      "col_1": "OneCompiler",
+      "col_2": "https://onecompiler.com/",
+      "col_3": "Online compiler supporting Python, R, Java, C++, SQL, and numerous other languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "369af25c-f698-832a-a131-01de9291d208",
+      "col_1": "Replit",
+      "col_2": "https://replit.com/",
+      "col_3": "Browser-based coding environment for writing, running, and sharing programs in multiple languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7feaf25c-f698-82bf-801f-014939a8d980",
+      "col_1": "Programiz Online Compiler",
+      "col_2": "https://www.programiz.com/python-programming/online-compiler/",
+      "col_3": "Simple browser-based Python editor for learning syntax and testing short programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b4af25c-f698-825c-af56-81d36b20c117",
+      "col_1": "CodeChef Online IDE",
+      "col_2": "https://www.codechef.com/ide",
+      "col_3": "Browser-based compiler for testing algorithms and short programs in supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "444af25c-f698-8298-b16a-81a784b78662",
+      "col_1": "Google Colab",
+      "col_2": "https://colab.research.google.com/",
+      "col_3": "Run Python snippets and small ML experiments in a browser; larger notebook workflows are covered in 1.3.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07baf25c-f698-83c2-89b2-810c5f1861b2",
+      "col_1": "Paiza.IO",
+      "col_2": "https://paiza.io/",
+      "col_3": "Online execution environment for testing code in a range of programming languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0faf25c-f698-83d1-bd79-81d7dd874fd4",
+      "col_1": "Python Playground",
+      "col_2": "https://www.python.org/shell/",
+      "col_3": "Official Python interactive shell for testing basic Python expressions and small snippets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b91af25c-f698-8287-8e24-010b6daf87b8",
+      "col_1": "Trinket",
+      "col_2": "https://trinket.io/",
+      "col_3": "Browser-based coding playground for creating and sharing small programs and educational examples.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

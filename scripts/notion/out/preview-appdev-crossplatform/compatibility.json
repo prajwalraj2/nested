@@ -1,0 +1,208 @@
+{
+  "slug": "compatibility",
+  "notionId": "58caf25c-f698-83b8-8668-013e91d9111a",
+  "dbId": "d1baf25c-f698-83eb-b278-81c64c40bdec",
+  "pageId": "951c4eea-9a86-4854-ae2b-db661ddd0e2e",
+  "pageTitle": "Device & OS Compatibility Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "177af25c-f698-8353-ac62-81756ae9b7fc",
+      "col_1": "Apple Developer Downloads",
+      "col_2": "https://developer.apple.com/download/",
+      "col_3": "Access to Apple development tools and supported software releases for testing against platform versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdeaf25c-f698-82db-be07-8130dfbbe8f0",
+      "col_1": "Android Studio Device Manager",
+      "col_2": "https://developer.android.com/studio/run/managing-avds",
+      "col_3": "Creates and manages Android Virtual Devices for testing different Android versions, screen sizes, and hardware profiles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e76af25c-f698-8369-a795-01256c2a0232",
+      "col_1": "Android Compatibility Definition Document",
+      "col_2": "https://source.android.com/docs/compatibility/cdd",
+      "col_3": "Official Android compatibility requirements for device implementations and platform behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a61af25c-f698-8288-a029-8135a2c917ab",
+      "col_1": "Browserling",
+      "col_2": "https://www.browserling.com/",
+      "col_3": "Browser compatibility testing service for checking web interfaces across different browser environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34daf25c-f698-8317-918e-81520cd4f725",
+      "col_1": "MDN Browser Compatibility Data",
+      "col_2": "https://github.com/mdn/browser-compat-data",
+      "col_3": "Structured browser support data for web APIs, CSS features, and JavaScript capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92faf25c-f698-8329-bf9b-01d5af691790",
+      "col_1": "HeadSpin",
+      "col_2": "https://www.headspin.io/",
+      "col_3": "Mobile testing and performance platform for evaluating application behavior across real devices and network conditions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "642af25c-f698-83e2-b404-0154ff4dc9c6",
+      "col_1": "Can I Use",
+      "col_2": "https://caniuse.com/",
+      "col_3": "Reference database for checking browser support for web platform features used by hybrid and web-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08daf25c-f698-83d1-82e5-81edfe846950",
+      "col_1": "Perfecto",
+      "col_2": "https://www.perfecto.io/",
+      "col_3": "Enterprise testing platform for validating mobile and web applications across device and browser combinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "463af25c-f698-827f-b942-81d459c27efc",
+      "col_1": "Sizzy",
+      "col_2": "https://sizzy.co/",
+      "col_3": "Multi-device browser for inspecting responsive web interfaces; check current availability and maintenance before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "120af25c-f698-83e5-b8b4-01037931d5a1",
+      "col_1": "Kobiton",
+      "col_2": "https://kobiton.com/",
+      "col_3": "Real-device testing platform for validating mobile application behavior across device configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "632af25c-f698-8238-aaa1-01f82405f3b4",
+      "col_1": "Polypane",
+      "col_2": "https://polypane.app/",
+      "col_3": "Developer browser for responsive layouts, accessibility checks, and testing web experiences across multiple viewports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fbaf25c-f698-8284-b24d-8136a6207c8d",
+      "col_1": "LambdaTest",
+      "col_2": "https://www.lambdatest.com/",
+      "col_3": "Cloud testing platform for web and mobile applications across browsers, operating systems, and devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "baaaf25c-f698-833e-abc2-815e02830851",
+      "col_1": "Responsively App",
+      "col_2": "https://responsively.app/",
+      "col_3": "Open-source browser for previewing a web interface across multiple screen sizes simultaneously.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89faf25c-f698-83e6-89fb-019ee176fc52",
+      "col_1": "Firebase Test Lab",
+      "col_2": "https://firebase.google.com/docs/test-lab",
+      "col_3": "Test Android and iOS apps against hosted devices and supported virtual environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33faf25c-f698-83b3-86bf-018b01556030",
+      "col_1": "TestMu AI (formerly LambdaTest)",
+      "col_2": "https://www.testmu.ai/",
+      "col_3": "Cloud testing platform for browser and mobile compatibility checks; verify current product naming and available features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f05af25c-f698-82e8-b067-01b2d01625ea",
+      "col_1": "AWS Device Farm",
+      "col_2": "https://aws.amazon.com/device-farm/",
+      "col_3": "Run automated tests and interact with Android and iOS apps on a range of physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da2af25c-f698-831a-952d-811fe0aedbe3",
+      "col_1": "Xcode Simulator",
+      "col_2": "https://developer.apple.com/documentation/xcode/testing-in-simulator-versus-testing-on-hardware-devices",
+      "col_3": "Simulates supported Apple devices and operating-system versions for testing app behavior without a physical device.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdeaf25c-f698-831c-ab4c-01ff532ae7ee",
+      "col_1": "Sauce Labs",
+      "col_2": "https://saucelabs.com/",
+      "col_3": "Cloud testing platform for checking application compatibility across mobile devices, browsers, and operating-system versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85daf25c-f698-8368-9d86-81b1fa4f5e39",
+      "col_1": "Android Emulator",
+      "col_2": "https://developer.android.com/studio/run/emulator",
+      "col_3": "Simulates Android devices and system configurations for development and compatibility testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbeaf25c-f698-83f4-8f28-8175dc06ad6f",
+      "col_1": "BrowserStack",
+      "col_2": "https://www.browserstack.com/",
+      "col_3": "Test mobile and web applications across a broad range of real devices, operating systems, and browsers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

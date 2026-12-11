@@ -1,0 +1,180 @@
+{
+  "slug": "singleagent",
+  "notionId": "bbbaf25c-f698-8332-9660-015a2e53d5ac",
+  "dbId": "e4caf25c-f698-8396-a6e3-01c23ca0e876",
+  "pageId": "1271f09d-1d47-4872-bdec-2f0352ca0dde",
+  "pageTitle": "Single-agent development frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "67aaf25c-f698-8364-a2a5-0139b7f421ee",
+      "col_1": "Pipecat",
+      "col_2": "https://docs.pipecat.ai/",
+      "col_3": "Open-source framework for real-time conversational AI, including voice agents that combine speech, LLM processing, and audio services. Best suited to developers building interactive voice applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b48af25c-f698-8286-aa91-81222f4fbd3f",
+      "col_1": "Haystack Agents",
+      "col_2": "https://docs.haystack.deepset.ai/docs/agents",
+      "col_3": "Agent capabilities within Haystack, suitable for applications that combine tool use with retrieval, document processing, and existing Haystack pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bfaf25c-f698-82c9-882e-0199535794bd",
+      "col_1": "LlamaIndex FunctionAgent",
+      "col_2": "https://developers.llamaindex.ai/python/examples/agent/function_agent/",
+      "col_3": "A focused agent implementation within LlamaIndex that uses callable tools to answer questions and perform actions. Particularly useful for retrieval-centric and data-connected applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0daf25c-f698-838b-a537-01b37b592ee5",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "col_3": "Framework for developing AI agents and workflows in Microsoft's development ecosystem. Consider it when integrating agent capabilities into .NET or Python applications and Microsoft-oriented infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5beaf25c-f698-839d-86e4-014307aa5bc9",
+      "col_1": "LlamaIndex",
+      "col_2": "https://developers.llamaindex.ai/python/framework/",
+      "col_3": "Framework for agents that work with documents, indexes, retrieval, and external data. A useful choice for knowledge-intensive agents grounded in private or domain-specific information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3eaf25c-f698-8384-9cbc-0181f966d36a",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Graph-based framework for agents with explicit state and execution control. Although especially useful for stateful workflows, it can also power a single agent with controlled tool execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1baf25c-f698-82ce-8a49-014421a97361",
+      "col_1": "Vercel AI SDK - Agents",
+      "col_2": "https://ai-sdk.dev/docs/agents/overview",
+      "col_3": "TypeScript toolkit for implementing agent loops and tool use alongside model calls and streaming. Particularly convenient when building AI features in Next.js or other JavaScript applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e20af25c-f698-8255-b92a-01206422ee89",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for AI applications and agents, with model integrations, tool calling, memory, and workflow capabilities. Worth considering for full-stack JavaScript and TypeScript teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "220af25c-f698-82ca-a154-013e2d55c2f7",
+      "col_1": "Agno",
+      "col_2": "https://docs.agno.com/",
+      "col_3": "Python-first framework for building agents with tools, knowledge, memory, and model integrations. Its broader platform can also expose agents as services. Agno",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4deaf25c-f698-836d-bed1-01d946a6fc08",
+      "col_1": "smolagents",
+      "col_2": "https://github.com/huggingface/smolagents",
+      "col_3": "Lightweight open-source Python framework from Hugging Face. Useful for learning agent fundamentals and creating compact agents that use tools or execute code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66daf25c-f698-8333-9e37-811dfd6eb820",
+      "col_1": "Strands Agents",
+      "col_2": "https://strandsagents.com/",
+      "col_3": "Model-driven agent SDK with a relatively simple programming model for defining agents and tools. Useful for building agents in Python and TypeScript, including applications targeting AWS environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fcaf25c-f698-836e-9385-81abf6665525",
+      "col_1": "Claude Agent SDK",
+      "col_2": "https://platform.claude.com/docs/en/agent-sdk/overview",
+      "col_3": "Build agents using Claude Code's agent capabilities, including tool use and computer or filesystem interaction. Particularly relevant for coding, research, and tasks involving real workspaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "376af25c-f698-82e8-b1b2-010b29b6426d",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/",
+      "col_3": "Open-source agent framework supporting Python, TypeScript, Go, Java, and Kotlin. Build individual agents with model access and tools, then extend them into more complex systems when needed. Agent Development Kit (ADK)+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "491af25c-f698-8372-96bb-81b2ec08f777",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework for type-safe agents, structured outputs, dependency injection, and support for multiple model providers. Well suited to developers who value validation and maintainable application code. Pydantic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9caf25c-f698-8399-85de-010b0ac23e0f",
+      "col_1": "OpenAI Agents SDK - TypeScript",
+      "col_2": "https://openai.github.io/openai-agents-js/",
+      "col_3": "TypeScript SDK for building agents directly into JavaScript and TypeScript applications, including web backends and Node.js services. OpenAI Agents SDK",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdeaf25c-f698-827c-8955-81eab9d62e1b",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Lightweight Python framework for building agents with instructions, tools, guardrails, execution loops, and tracing. A strong starting point for code-first agent development. openai.github.io",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "newsletters",
+  "notionId": "eceaf25c-f698-8341-8203-01d1f2615d57",
+  "dbId": "214af25c-f698-82ba-a262-81d366cbfac2",
+  "pageId": "d0a184d9-e46f-4d33-bf73-305c47527320",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Website name",
+      "notionName": "Website name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Url",
+      "notionName": "Url",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a6eaf25c-f698-83c6-a958-01ad6b25d1b5",
+      "col_1": "Sounds Profitable",
+      "col_2": "https://soundsprofitable.com/",
+      "col_3": "Newsletter focused on podcast advertising, monetization, audience measurement, podcast business, and the economics of podcasting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d98af25c-f698-821b-b63d-01f4f13326d4",
+      "col_1": "Riverside Blog & Newsletter",
+      "col_2": "https://riverside.com/newsletter",
+      "col_3": "Resources for podcast and video creators covering remote recording, video podcasting, editing, content repurposing, and audience growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "172af25c-f698-834b-8ce1-81fdd9eb9a9d",
+      "col_1": "Podnews Daily",
+      "col_2": "https://podnews.net/",
+      "col_3": "Daily podcast industry news covering podcast platforms, technology, advertising, audience trends, companies, and the wider podcast ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9caf25c-f698-8230-8bff-818f3e869c21",
+      "col_1": "The Podcast Host Newsletter",
+      "col_2": "https://www.thepodcasthost.com/",
+      "col_3": "Educational newsletter for podcasters covering podcast creation, equipment, production, publishing, marketing, and audience growth.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

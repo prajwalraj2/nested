@@ -1,0 +1,117 @@
+{
+  "slug": "openxr",
+  "notionId": "420af25c-f698-80a6-af3e-f189377e31ef",
+  "dbId": "432af25c-f698-83fa-9054-011b7eee548e",
+  "pageId": "dab06fa6-eb2a-4f4b-b36e-ab3030c567c4",
+  "pageTitle": "OpenXR SDKs & Development Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e31af25c-f698-82ab-8fb6-810e26c5e473",
+      "col_1": "OpenXR Samples (hello_xr)",
+      "col_2": "https://github.com/KhronosGroup/OpenXR-SDK-Source/tree/main/src/tests/hello_xr",
+      "col_3": "Sample application demonstrating core OpenXR concepts, including instance creation, session setup, and rendering. Useful for learning native XR API integration. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "996af25c-f698-8314-a245-8135748ef8ac",
+      "col_1": "OpenXR SDK Source",
+      "col_2": "https://github.com/KhronosGroup/OpenXR-SDK-Source",
+      "col_3": "Source repository containing the OpenXR loader, API layers, build scripts, and sample code. Useful for understanding OpenXR architecture and debugging application integrations. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-8370-877e-816b46b2ed66",
+      "col_1": "OpenXR SDK",
+      "col_2": "https://github.com/KhronosGroup/OpenXR-SDK",
+      "col_3": "Core development package containing OpenXR headers and loader source for building native XR applications. A good starting point for developers working directly with the OpenXR API. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c76af25c-f698-82f7-9a24-010d2408d4e5",
+      "col_1": "Monado",
+      "col_2": "https://monado.freedesktop.org/",
+      "col_3": "Open-source OpenXR runtime focused on Linux and supported XR hardware. Useful for exploring runtime implementation, device integration, and open XR infrastructure. About Runtimes",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0baf25c-f698-82cc-ba49-012292a4d4f9",
+      "col_1": "Khronos OpenXR Registry",
+      "col_2": "https://registry.khronos.org/OpenXR/",
+      "col_3": "Official reference for OpenXR specifications, API definitions, headers, extensions, and conformance testing resources. The Khronos Group Inc",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-8217-b6ee-814e3b3f5c8e",
+      "col_1": "OpenXR Explorer",
+      "col_2": "https://github.com/maluoi/openxr-explorer",
+      "col_3": "Utility for inspecting OpenXR runtime capabilities and supported extensions to understand which features are exposed by the active runtime.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "630af25c-f698-82ad-a48e-0139d0bfc6d4",
+      "col_1": "OpenXR-CTS",
+      "col_2": "https://github.com/KhronosGroup/OpenXR-CTS",
+      "col_3": "Conformance Test Suite for checking whether OpenXR runtimes and implementations meet specification requirements. Particularly useful for runtime developers and platform testing. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

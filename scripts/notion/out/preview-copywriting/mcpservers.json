@@ -1,0 +1,110 @@
+{
+  "slug": "mcpservers",
+  "notionId": "598af25c-f698-8240-91e4-81876132c125",
+  "dbId": "416af25c-f698-8338-b0f7-8156c9efc362",
+  "pageId": "fc9abd32-d41c-47b1-a752-45bb6c3aedd7",
+  "pageTitle": "MCP Servers for Writers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b8caf25c-f698-8380-b18d-01cb6fb8071b",
+      "col_1": "Gumroad MCP Server",
+      "col_2": "https://mcpservers.org/servers/rmarescu/gumroad-mcp",
+      "col_3": "Connects AI assistants to Gumroad, enabling access to product and sales-related information. Useful for writers creating or managing digital products, ebooks, writing templates, and other content-based offerings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4deaf25c-f698-82e3-b4ce-019221d4483b",
+      "col_1": "Notion MCP Server",
+      "col_2": "https://developers.notion.com/guides/mcp/overview",
+      "col_3": "Connects AI assistants with Notion so writers can search, read, create, and update documents, notes, databases, and content workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ceaf25c-f698-8217-ba44-015498621624",
+      "col_1": "Slack MCP Server",
+      "col_2": "https://slack.com/intl/en-in/help/articles/48855576908307-Guide-to-Model-Context-Protocol-in-Slack",
+      "col_3": "Connects AI assistants to Slack conversations and workspace information, helping writers search discussions, retrieve content ideas, gather feedback, and access information shared across teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae1af25c-f698-8218-9b3e-813b7304ecc7",
+      "col_1": "Google Drive MCP Server",
+      "col_2": "https://developers.google.com/workspace/drive/api/guides/configure-mcp-server",
+      "col_3": "Provides MCP-based access to files and documents, useful for retrieving research material and working with writing resources stored in Google Drive.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e1af25c-f698-831f-b838-81cf14626336",
+      "col_1": "Obsidian MCP Server",
+      "col_2": "https://mcpservers.org/servers/dbmcco/obsidian-mcp",
+      "col_3": "Obsidian MCP Server connects Obsidian with AI assistants through the Model Context Protocol (MCP), allowing AI tools to securely access, search, and work with notes in your Obsidian vault. This helps content writers retrieve research, organize ideas, and create or update content more efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f0af25c-f698-83b9-88f0-0122e8b6af2c",
+      "col_1": "Substack MCP Server",
+      "col_2": "https://support.substack.com/hc/en-us/articles/50834026608916-How-to-connect-Substack-to-your-AI-Assistant",
+      "col_3": "Allows AI assistants to connect with Substack, helping writers work with their publication content and newsletter workflows, manage writing-related tasks, and streamline content publishing activities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

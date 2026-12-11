@@ -1,0 +1,173 @@
+{
+  "slug": "documentingestion",
+  "notionId": "0f9af25c-f698-82fd-a21c-815285d62959",
+  "dbId": "a15af25c-f698-8395-bc08-815523c9d238",
+  "pageId": "6955a5f3-6973-4d4d-b1cd-a01a4c06e865",
+  "pageTitle": "Document ingestion and parsing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "374af25c-f698-8352-b5c6-011f24012e6b",
+      "col_1": "Amazon Textract",
+      "col_2": "https://docs.aws.amazon.com/textract/",
+      "col_3": "AWS service for extracting text, tables, key-value pairs, and selection elements from scanned documents and images. Particularly useful for forms, invoices, receipts, and AWS-based document workflows. Amazon Textract+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "293af25c-f698-8343-89a9-811d30c8a8cb",
+      "col_1": "Reducto",
+      "col_2": "https://reducto.ai/",
+      "col_3": "Managed document-parsing API for extracting structured information from complex files, including tables, forms, and visually rich documents. Consider it when a hosted solution fits your accuracy and compliance needs. AgentsCamp+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a0af25c-f698-830f-a062-0161c7f551cb",
+      "col_1": "MinerU",
+      "col_2": "https://github.com/opendatalab/MinerU",
+      "col_3": "Document-parsing toolkit focused on extracting structured content from PDFs, including academic and complex-layout documents. Useful for experiments involving equations, tables, and reading order. Docling.org — Independent Resource Hub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a1af25c-f698-827d-a3a0-015bcfd501d4",
+      "col_1": "Marker",
+      "col_2": "https://github.com/datalab-to/marker",
+      "col_3": "Converts PDFs and other supported documents into Markdown and structured formats. Worth testing on research papers and layout-heavy documents; review the code and model-weight licenses separately. AgentsCamp+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a3af25c-f698-836e-84ff-01d94f1c0396",
+      "col_1": "Microsoft MarkItDown",
+      "col_2": "https://github.com/microsoft/markitdown",
+      "col_3": "Lightweight Python utility for converting supported files into Markdown. Useful for quick document preparation when complex layout reconstruction is not the primary requirement. faun.dev+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "803af25c-f698-83cc-9d20-81406f89a7d7",
+      "col_1": "PyMuPDF",
+      "col_2": "https://pymupdf.readthedocs.io/",
+      "col_3": "Python library for reading and manipulating PDFs, extracting text and images, and accessing page-level information. A practical choice when you need programmatic control over PDF processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f40af25c-f698-833f-9e53-816a91e4d568",
+      "col_1": "Apache Tika",
+      "col_2": "https://tika.apache.org/",
+      "col_3": "Mature content-detection and extraction toolkit with support for many file formats. Useful for extracting text and metadata from documents in Java applications or through a service interface. tika.apache.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7cfaf25c-f698-83d0-80c5-810581f63091",
+      "col_1": "Mathpix",
+      "col_2": "https://mathpix.com/",
+      "col_3": "Document conversion and OCR tools with a focus on scientific papers, equations, and mathematical notation. Useful for technical knowledge bases where preserving equations matters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "839af25c-f698-82b2-9790-8173be550153",
+      "col_1": "PyMuPDF4LLM",
+      "col_2": "https://github.com/pymupdf/RAG",
+      "col_3": "Python toolkit for extracting PDF content into Markdown-oriented output suited to LLM workflows. Useful for layout-aware PDF extraction and local processing. Review its licensing requirements before commercial adoption. Docling.org — Independent Resource Hub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e6af25c-f698-82cd-971c-01d43c846094",
+      "col_1": "Mistral OCR",
+      "col_2": "https://docs.mistral.ai/capabilities/document/",
+      "col_3": "OCR and document-understanding API for extracting content from PDFs and images into structured text. Useful when evaluating managed OCR for RAG ingestion and visual document processing. AgentsCamp+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7faf25c-f698-8367-9e41-019794b14aef",
+      "col_1": "LlamaParse",
+      "col_2": "https://www.llamaindex.ai/llamaparse",
+      "col_3": "Managed document-parsing service designed for LLM applications, with capabilities for complex PDFs, tables, and structured extraction. Useful when you prefer a hosted parser over managing parsing infrastructure. AgentsCamp+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "effaf25c-f698-83db-a3b7-8133f703c32a",
+      "col_1": "Azure AI Document Intelligence",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/document-intelligence/",
+      "col_3": "Microsoft service for OCR, layout analysis, and structured field extraction from documents. Worth evaluating for forms, invoices, receipts, and Azure-based AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b6af25c-f698-83d6-853f-01c4bf22f97f",
+      "col_1": "Unstructured",
+      "col_2": "https://github.com/Unstructured-IO/unstructured",
+      "col_3": "Document ingestion library that partitions files into structured elements such as titles, paragraphs, and tables. Useful for preparing varied document collections for downstream RAG pipelines. faun.dev+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24baf25c-f698-83e2-8771-817a3632fba0",
+      "col_1": "Google Document AI",
+      "col_2": "https://cloud.google.com/document-ai/docs",
+      "col_3": "Google Cloud document-processing platform with OCR and specialized processors for extracting structured data from business documents. Useful for managed enterprise document workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-833a-b1ee-01822f1ffd73",
+      "col_1": "Docling",
+      "col_2": "https://github.com/docling-project/docling",
+      "col_3": "Open-source document conversion toolkit for PDFs, Office files, HTML, images, and more. Preserves document structure, reading order, and tables; supports OCR and local processing. Docling+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

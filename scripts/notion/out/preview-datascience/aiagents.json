@@ -1,0 +1,152 @@
+{
+  "slug": "aiagents",
+  "notionId": "d16af25c-f698-834f-8fab-810da0eb1d7c",
+  "dbId": "fbeaf25c-f698-820a-a743-817bbecd1455",
+  "pageId": "4fe59bef-5b22-4f98-8cd2-985f081ac4a1",
+  "pageTitle": "AI Agent Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "03daf25c-f698-82fc-b13f-8167b5f96ceb",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/",
+      "col_3": "Integrate AI agents, plugins, and orchestration into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92baf25c-f698-8237-98df-01812f2b2237",
+      "col_1": "Agno",
+      "col_2": "https://www.agno.com/",
+      "col_3": "Framework and platform for building AI agents and multi-agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a5af25c-f698-8303-9b49-81337b1bcec1",
+      "col_1": "smolagents",
+      "col_2": "https://huggingface.co/docs/smolagents/",
+      "col_3": "Lightweight framework for creating agents that use tools and execute actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-8240-961c-817f0b4e6b60",
+      "col_1": "PydanticAI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Build typed agents with structured outputs, dependency injection, and validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e7af25c-f698-8316-8f55-01978b8dbc79",
+      "col_1": "AutoGen",
+      "col_2": "https://microsoft.github.io/autogen/",
+      "col_3": "Framework for experimenting with conversational and multi-agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "625af25c-f698-8293-924a-811df3530b1b",
+      "col_1": "CrewAI",
+      "col_2": "https://www.crewai.com/",
+      "col_3": "Create teams of role-based agents that collaborate on tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f2af25c-f698-82e0-8d7b-812738cf8d57",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/",
+      "col_3": "Build and orchestrate agents and multi-agent workflows within Microsoft's ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "834af25c-f698-8353-a972-01ead9c04e19",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://google.github.io/adk-docs/",
+      "col_3": "Develop and orchestrate AI agents using Google's open-source agent framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34eaf25c-f698-831e-8c35-01048253b6a7",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Build agents with tools, handoffs, guardrails, and tracing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61aaf25c-f698-829d-a3ca-0164139bd699",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for building agents, workflows, and AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bccaf25c-f698-83cb-9d81-8180d55f5a66",
+      "col_1": "LangGraph",
+      "col_2": "https://www.langchain.com/langgraph",
+      "col_3": "Build stateful, controllable agents and multi-step workflows using graph-based orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49daf25c-f698-8246-b608-81dfbc08c067",
+      "col_1": "LlamaIndex Workflows",
+      "col_2": "https://docs.llamaindex.ai/",
+      "col_3": "Create event-driven workflows for AI applications and agentic processes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

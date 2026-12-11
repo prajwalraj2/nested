@@ -1,0 +1,124 @@
+{
+  "slug": "automatededa",
+  "notionId": "81baf25c-f698-83e6-a247-0101b4ce9e5d",
+  "dbId": "4cbaf25c-f698-8256-bb49-81ae7db363ae",
+  "pageId": "b1f5abdc-165e-4c97-b241-b5bfa8b9d9d8",
+  "pageTitle": "Automated EDA",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "05caf25c-f698-83bd-80f0-01057592b2d0",
+      "col_1": "ydata-profiling",
+      "col_2": "https://github.com/ydataai/ydata-profiling",
+      "col_3": "Generates comprehensive profiling reports covering variable types, distributions, missing values, correlations, and potential data-quality issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "641af25c-f698-832d-996d-81039ec17759",
+      "col_1": "SmartEDA",
+      "col_2": "https://github.com/daya6489/SmartEDA",
+      "col_3": "R package for generating automated summaries and visualizations for structured datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e22af25c-f698-82a1-963c-017e378895ac",
+      "col_1": "Sweetviz",
+      "col_2": "https://github.com/fbdesignpro/sweetviz",
+      "col_3": "Creates visual EDA reports with feature analysis, associations, and comparisons between datasets or target groups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2eaf25c-f698-8350-ae6e-0107dc79c910",
+      "col_1": "DataPrep.EDA",
+      "col_2": "https://github.com/sfu-db/dataprep",
+      "col_3": "Automates dataset profiling, missing-value analysis, distributions, and correlation visualizations through Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "261af25c-f698-8280-a932-81859a99ff80",
+      "col_1": "DataExplorer",
+      "col_2": "https://github.com/boxuancui/DataExplorer",
+      "col_3": "R package that automates data profiling, visualization, missingness summaries, and feature exploration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7aaf25c-f698-8201-8add-01ab2a839bf2",
+      "col_1": "DataProfiler",
+      "col_2": "https://github.com/capitalone/DataProfiler",
+      "col_3": "Profiles structured and unstructured data to identify schemas, data types, statistical characteristics, and potential quality issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73faf25c-f698-820e-b64b-813448728565",
+      "col_1": "AutoViz",
+      "col_2": "https://github.com/AutoViML/AutoViz",
+      "col_3": "Automatically produces charts to reveal distributions, relationships, and patterns in tabular data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3eaf25c-f698-82d7-bcfa-81770c85144a",
+      "col_1": "skimr",
+      "col_2": "https://github.com/ropensci/skimr",
+      "col_3": "Produces compact, type-aware statistical summaries of R data frames and tibbles.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

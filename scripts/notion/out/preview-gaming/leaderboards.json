@@ -1,0 +1,159 @@
+{
+  "slug": "leaderboards",
+  "notionId": "c8daf25c-f698-829e-9b16-014860115b5a",
+  "dbId": "3bbaf25c-f698-82d2-9c7c-019f8fd9ea5e",
+  "pageId": "9b9695b5-ba4a-4eeb-81f4-2eef243134c0",
+  "pageTitle": "Global & Regional Leaderboards",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ea1af25c-f698-82a5-9776-0159e754c9b2",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Tournament histories, team records, and competitive information across many esports titles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23daf25c-f698-820f-b7aa-818838732767",
+      "col_1": "VLR.gg",
+      "col_2": "https://www.vlr.gg/rankings",
+      "col_3": "VALORANT competitive rankings and professional-scene information, including teams and tournament performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "982af25c-f698-8233-8fdc-013418bd0748",
+      "col_1": "HLTV",
+      "col_2": "https://www.hltv.org/ranking/teams",
+      "col_3": "Counter-Strike professional team rankings and competitive-scene information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "193af25c-f698-839a-accb-816363cbcf9d",
+      "col_1": "Esports Charts",
+      "col_2": "https://escharts.com/",
+      "col_3": "Tournament and event rankings based on viewership and audience metrics, useful for comparing esports events rather than individual ranked players.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3faaf25c-f698-8380-9ce7-01c01b09e35d",
+      "col_1": "FACEIT",
+      "col_2": "https://www.faceit.com/",
+      "col_3": "Competitive ladders, player ratings, and rankings for supported games, especially Counter-Strike.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51caf25c-f698-82ca-aebb-816090a2bc5f",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 rankings and player data, including public match statistics and player-performance information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-8387-a555-010d28acd015",
+      "col_1": "Dota 2 Leaderboards",
+      "col_2": "https://www.dota2.com/leaderboards",
+      "col_3": "Official Dota 2 ranked leaderboards for supported regions and competitive rankings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "684af25c-f698-82be-a069-814090b5a9a4",
+      "col_1": "OP.GG Leaderboards",
+      "col_2": "https://op.gg/",
+      "col_3": "League of Legends ranked leaderboards and player profiles for supported regions and ranked queues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "888af25c-f698-8286-a419-01115de4b99b",
+      "col_1": "Rainbow Six Siege Tracker",
+      "col_2": "https://r6.tracker.network/",
+      "col_3": "Explore player rankings and competitive statistics across supported platforms and regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d6af25c-f698-833e-883b-01ad7f0ea78f",
+      "col_1": "Apex Legends Tracker",
+      "col_2": "https://apex.tracker.gg/",
+      "col_3": "Compare Apex Legends players on tracked seasonal and lifetime metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-83d2-a93d-813ae5d9eebd",
+      "col_1": "Rocket League Tracker Leaderboards",
+      "col_2": "https://rocketleague.tracker.network/rocket-league/leaderboards/stats",
+      "col_3": "Rocket League leaderboards with regional filters and player rankings by supported performance metrics. Rocket League Tracker",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "461af25c-f698-830b-89b3-813513ce36ca",
+      "col_1": "VALORANT Tracker Leaderboards",
+      "col_2": "https://tracker.gg/valorant/leaderboards",
+      "col_3": "Explore VALORANT rankings and player statistics across supported regions and categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2eaf25c-f698-82ac-8ddb-813730ff80e0",
+      "col_1": "Tracker Network Leaderboards",
+      "col_2": "https://tracker.gg/",
+      "col_3": "Global and regional leaderboards for supported games, including rankings based on tracked player statistics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

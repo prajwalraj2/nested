@@ -1,0 +1,103 @@
+{
+  "slug": "packetcapture",
+  "notionId": "3d3af25c-f698-8299-9798-011c12a0fb7e",
+  "dbId": "465af25c-f698-82e6-882e-0133ad4e05c2",
+  "pageId": "b8009205-adab-4f03-8aed-a6cbbe68bec8",
+  "pageTitle": "Packet Capture & Protocol Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4bfaf25c-f698-8341-854d-814d4208a81c",
+      "col_1": "NetworkMiner",
+      "col_2": "https://www.netresec.com/?page=NetworkMiner",
+      "col_3": "Network forensic analysis tool that extracts information about hosts, sessions, and transferred files from packet captures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f1af25c-f698-8396-8da7-0163773dab25",
+      "col_1": "tcpdump",
+      "col_2": "https://www.tcpdump.org/",
+      "col_3": "Lightweight command-line utility for capturing packets and filtering network traffic, especially on Linux and Unix-like systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-832b-a78b-8184ca958ef3",
+      "col_1": "Termshark",
+      "col_2": "https://github.com/gcla/termshark",
+      "col_3": "Terminal-based interface for inspecting packet captures with Wireshark-style filtering and protocol details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c34af25c-f698-82f4-8079-01bd6f893998",
+      "col_1": "TShark",
+      "col_2": "https://www.wireshark.org/docs/man-pages/tshark.html",
+      "col_3": "Command-line companion to Wireshark for capturing, filtering, decoding, and analyzing packets in scripts or remote environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "800af25c-f698-8351-bb12-81e13f6f2ad7",
+      "col_1": "Wireshark",
+      "col_2": "https://www.wireshark.org/",
+      "col_3": "Widely used graphical packet analyzer for inspecting network traffic, decoding protocols, applying filters, and investigating suspicious communications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

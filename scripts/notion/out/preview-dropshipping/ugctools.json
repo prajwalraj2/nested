@@ -1,0 +1,173 @@
+{
+  "slug": "ugctools",
+  "notionId": "fcbaf25c-f698-822b-9b4d-819ad256c8ef",
+  "dbId": "76caf25c-f698-824d-b4db-013843ce0eeb",
+  "pageId": "f1834285-da9d-4beb-a4c2-51e62da43fdd",
+  "pageTitle": "UGC (User-Generated Content) Collection & Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3cbaf25c-f698-8318-8712-81d74e282aa1",
+      "col_1": "Walls.io",
+      "col_2": "https://walls.io/",
+      "col_3": "Aggregate and moderate user-generated social posts for websites, campaigns, and events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96eaf25c-f698-8282-9dd2-019bda21ce79",
+      "col_1": "Taggbox",
+      "col_2": "https://taggbox.com/",
+      "col_3": "Collect, curate, and display user-generated social content on websites and digital displays.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "676af25c-f698-8359-85cb-019c39754a3e",
+      "col_1": "Archive",
+      "col_2": "https://archive.com/",
+      "col_3": "Discover, collect, and organize brand-related creator and customer content from social platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "036af25c-f698-83bc-8d85-81bc62c6e828",
+      "col_1": "Social Native",
+      "col_2": "https://www.socialnative.com/",
+      "col_3": "Source creator content and manage scalable user-generated content campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "336af25c-f698-82e0-b9c6-01a814511efc",
+      "col_1": "minisocial",
+      "col_2": "https://minisocial.com/",
+      "col_3": "Coordinate micro-influencer and UGC campaigns to generate authentic-style brand content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a51af25c-f698-8372-a888-01b63f3558cd",
+      "col_1": "Pixlee TurnTo",
+      "col_2": "https://www.pixlee.com/",
+      "col_3": "Collect, curate, and activate customer and creator content for ecommerce and brand campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-8361-bb05-81817f0274f3",
+      "col_1": "Cohley",
+      "col_2": "https://www.cohley.com/",
+      "col_3": "Source creator-generated photos, videos, reviews, and other branded content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e88af25c-f698-82a9-96be-01b2f34ceecd",
+      "col_1": "Foursixty",
+      "col_2": "https://foursixty.com/",
+      "col_3": "Curate shoppable Instagram and user-generated content for ecommerce storefronts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc6af25c-f698-82f6-a2d2-017c1126f56c",
+      "col_1": "Trend.io",
+      "col_2": "https://trend.io/",
+      "col_3": "Order creator-produced photos and videos for marketing campaigns and product promotion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "394af25c-f698-822e-a02d-8154331d8232",
+      "col_1": "Emplifi",
+      "col_2": "https://emplifi.io/",
+      "col_3": "Manage user-generated content and social content workflows for brand marketing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "338af25c-f698-823f-b9f6-812a77056ca1",
+      "col_1": "JoinBrands",
+      "col_2": "https://joinbrands.com/",
+      "col_3": "Connect brands with UGC creators for product videos, photos, and social content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "197af25c-f698-8241-b303-016dd7f43427",
+      "col_1": "Bazaarvoice",
+      "col_2": "https://www.bazaarvoice.com/",
+      "col_3": "Collect and distribute customer reviews, ratings, photos, and other shopper-generated content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b50af25c-f698-8373-9286-012ed62fd528",
+      "col_1": "Insense",
+      "col_2": "https://insense.pro/",
+      "col_3": "Find UGC creators, manage content collaborations, and obtain creator-made advertising assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9eaaf25c-f698-82c4-835b-816df0699ed9",
+      "col_1": "Yotpo",
+      "col_2": "https://www.yotpo.com/",
+      "col_3": "Collect and manage customer reviews, photos, and other user-generated content for ecommerce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69caf25c-f698-839c-aedb-01e9da9b10b8",
+      "col_1": "Billo",
+      "col_2": "https://billo.app/",
+      "col_3": "Source user-generated-style videos from creators for paid advertising and brand campaigns.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

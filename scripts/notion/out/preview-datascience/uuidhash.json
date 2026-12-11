@@ -1,0 +1,138 @@
+{
+  "slug": "uuidhash",
+  "notionId": "e13af25c-f698-8342-bfe3-8198fe235525",
+  "dbId": "468af25c-f698-8265-a382-01ed96cba332",
+  "pageId": "1d1e376d-9a68-4dfe-8bc7-12e66b7b6cde",
+  "pageTitle": "UUID, Hash & Identifier Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "829af25c-f698-8295-ba3f-0136991f4b31",
+      "col_1": "GNU Coreutils cksum",
+      "col_2": "https://www.gnu.org/software/coreutils/manual/html_node/cksum-invocation.html",
+      "col_3": "Command-line checksum and hash utilities for file-integrity workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b92af25c-f698-82a4-ab18-81affb2a0ba4",
+      "col_1": "Hashify",
+      "col_2": "https://hashify.net/",
+      "col_3": "Hash-generation API and tools for supported algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfcaf25c-f698-8393-8e18-015c6aaf4db6",
+      "col_1": "OpenSSL",
+      "col_2": "https://www.openssl.org/",
+      "col_3": "Command-line cryptographic toolkit with digest and checksum capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de4af25c-f698-8280-bb68-81af0a0496e3",
+      "col_1": "UUIDTools",
+      "col_2": "https://www.uuidtools.com/",
+      "col_3": "Generates and inspects UUIDs across supported versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfaaf25c-f698-83bc-a8c4-01bb81e32168",
+      "col_1": "CyberChef",
+      "col_2": "https://gchq.github.io/CyberChef/",
+      "col_3": "Generates and calculates supported hashes, encodings, and data transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fbaf25c-f698-8268-8745-01228cb89b21",
+      "col_1": "QuickHash",
+      "col_2": "https://www.quickhash-gui.org/",
+      "col_3": "GUI utility for hashing files and data using supported algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af4af25c-f698-8356-9712-01a92f5f3333",
+      "col_1": "OnlineMD5",
+      "col_2": "https://www.onlinemd5.com/",
+      "col_3": "Calculates common file and text hashes in the browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "668af25c-f698-822c-9b7c-01eb64193c9f",
+      "col_1": "Python uuid",
+      "col_2": "https://docs.python.org/3/library/uuid.html",
+      "col_3": "Standard-library UUID generation and parsing for Python applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b40af25c-f698-82b5-9559-81c72dc6916f",
+      "col_1": "nanoid",
+      "col_2": "https://github.com/ai/nanoid",
+      "col_3": "Generates compact, URL-friendly unique identifiers for applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63aaf25c-f698-8308-9ad1-811c0f9fd4f8",
+      "col_1": "UUID Generator",
+      "col_2": "https://www.uuidgenerator.net/",
+      "col_3": "Generates UUIDs, including commonly used UUID v4 identifiers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

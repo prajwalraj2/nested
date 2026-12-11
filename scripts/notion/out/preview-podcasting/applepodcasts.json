@@ -1,0 +1,124 @@
+{
+  "slug": "applepodcasts",
+  "notionId": "0b0af25c-f698-839e-8319-8174470f488f",
+  "dbId": "e3daf25c-f698-8353-8aec-01a6bbabb2f0",
+  "pageId": "801f128c-306a-4678-8c66-17eb18f44a0d",
+  "pageTitle": "Apple Podcasts distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d45af25c-f698-82d1-8a2d-0159b1d0265f",
+      "col_1": "Test Your Podcast RSS Feed",
+      "col_2": "https://podcasters.apple.com/support/828-test-your-podcast",
+      "col_3": "Instructions for previewing a feed in Apple Podcasts before submitting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b96af25c-f698-8270-bb7c-81d74f5b7728",
+      "col_1": "Apple Podcasts Subscriptions",
+      "col_2": "https://podcasters.apple.com/support/899-subscriptions",
+      "col_3": "Information about offering paid subscriptions and subscriber benefits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32faf25c-f698-8342-bd58-813282ee061a",
+      "col_1": "Apple Podcasts Connect",
+      "col_2": "https://podcastsconnect.apple.com/",
+      "col_3": "Official portal for submitting, claiming, managing, and monitoring podcast listings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aabaf25c-f698-8351-909a-019337a3effa",
+      "col_1": "Apple Podcasts",
+      "col_2": "https://podcasts.apple.com/",
+      "col_3": "Public directory where listeners can search for and follow shows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecaaf25c-f698-83a8-984e-812513f2f065",
+      "col_1": "Apple Podcasts for Creators",
+      "col_2": "https://podcasters.apple.com/",
+      "col_3": "Official documentation and resources for podcast publishers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4faf25c-f698-836a-a75b-81fd429cab0d",
+      "col_1": "Manage Your Podcast",
+      "col_2": "https://podcasters.apple.com/support/833-manage-your-podcast",
+      "col_3": "Guide to show settings, availability, feed changes, ownership, and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90eaf25c-f698-825e-bb9c-81caa1512735",
+      "col_1": "Submit a New Show",
+      "col_2": "https://podcasters.apple.com/support/897-submit-a-show",
+      "col_3": "Apple's guide to submitting a show using an RSS feed or supported hosting provider.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84baf25c-f698-8385-b647-81805c27f447",
+      "col_1": "Validate Your Podcast",
+      "col_2": "https://podcasters.apple.com/support/829-validate-your-podcast",
+      "col_3": "Official RSS validation and troubleshooting guidance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,334 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "962af25c-f698-82a2-be79-81cf16fdee6a",
+  "dbId": "39eaf25c-f698-829f-8bf6-01750539a193",
+  "pageId": "4bd34e50-9623-4c32-8386-a6695e5a6063",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 54 chars",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "427af25c-f698-8082-ae7e-e1ebe2185369",
+      "col_1": "Termux Full Course | From Basics to Advance | in 1 Hours",
+      "col_2": "https://youtu.be/GX2dI8zXM5k?si=JUPEp2ljO26TnP_t",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Hindi course on Termux, the Android terminal app, from basic commands to more advanced use.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "41baf25c-f698-8355-88eb-01b11233a07a",
+      "col_1": "Learn Ethical Hacking (CEH Journey)",
+      "col_2": "https://youtube.com/playlist?list=PLIhvC56v63IIJZRa3lzK6IeBQOH_VFjUQ&si=CHD1NhpPzSWZUTEe",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist following a learning path in ethical hacking, with topics tied to the CEH certification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1feaf25c-f698-83a3-b391-8176335addbb",
+      "col_1": "Full-Length Hacking Courses",
+      "col_2": "https://youtube.com/playlist?list=PLLKT__MCUeixqHJ1TRqrHsEd6_EdEvo47&si=lnAOtEq-RdVgTDKM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full-length hacking courses for getting started with ethical hacking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-82da-8e08-815adb2c6e05",
+      "col_1": "Kali Linux Install: Ethical hacking getting started guide",
+      "col_2": "https://youtube.com/playlist?list=PLhfrWIlLOoKMe1Ue0IdeULQvEgCgQ3a1B&si=pUod1YSTcZ1ObBW8",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist on installing and setting up Kali Linux as a starting point for ethical hacking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa7af25c-f698-83bc-b2aa-01fff87252e8",
+      "col_1": "Ethical Hacking Tutorial For Beginners",
+      "col_2": "https://youtube.com/playlist?list=PL9ooVrP1hQOFNILGSLOiflM9kKnEM16Ox&si=5BufJ-VekDPUKsGd",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full Playlist on Ethical Hacking in for Beginners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f91af25c-f698-82ba-96cf-011aa8f0a4b1",
+      "col_1": "Cyber Security Full Course for Beginners in 11 Hours - 2025 Edition",
+      "col_2": "https://youtu.be/v3iUx2SNspY?si=UTS2ajg5_UUFdViZ",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "11-hour Hindi cybersecurity course for beginners, covering the fundamentals and common security topics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "114af25c-f698-834d-84f1-81ec52f539bb",
+      "col_1": "Cyber Security Course",
+      "col_2": "https://www.youtube.com/live/dwbBad5FtAA?si=hJQtMSpiKlwqdcN5",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Cyber Security Training | Cyber Security Full Course | Making career in the cybersecurity space",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0daf25c-f698-82ec-8443-8119651e8a4f",
+      "col_1": "FreeCodeCamp Ethical Hacking",
+      "col_2": "https://youtube.com/playlist?list=PLWKjhJtqVAbnklGh3FNRLECx_2D_vK3mu&si=e4mDoNecEge4111s",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "FreeCodeCamp playlist on ethical hacking, covering penetration testing, Linux, and related security topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc7af25c-f698-830b-b244-01ee71ff1e31",
+      "col_1": "Introduction to Ethical Hacking and Cyber Security: Free Comprehensive Course 2023",
+      "col_2": "https://youtu.be/r4rxjAQ2WbE?si=cLyIzyJAKDP3WxEH",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this free course, you will gain a comprehensive understanding of the concepts and techniques used by ethical hackers to secure systems and networks. You will learn how to identify and prevent cyber threats, and become familiar with the latest tools and technologies used in the field.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "997af25c-f698-8278-8d30-01dbca0b7fe2",
+      "col_1": "Learn Ethical Hacking from ZERO to ADVANCED | 35+ Hours Practical Course | Part 1",
+      "col_2": "https://youtu.be/u46mjbyzhvw?si=0sO9ewEOK_ccfhzM",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "First part of a long Hindi practical course on ethical hacking, from beginner to advanced topics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "458af25c-f698-8365-88bc-81d86db818f7",
+      "col_1": "Certifications in Cybersecurity",
+      "col_2": "https://youtube.com/playlist?list=PLdI5VHN89i7WyVaY_5unaPOPxYaY5UJmO&si=pogKIq9qoA3RuEZP",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This playlist basically covers, reviews and recommends all the best certifications that is present in the Cybersecurity field.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a0af25c-f698-8253-8d20-814f7e285c30",
+      "col_1": "Ethical Hacking in 12 Hours - Full Course - Learn to Hack!",
+      "col_2": "https://youtu.be/fNzpcB7ODxQ?si=-x9pX6DfkBTp6qB7",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "12-hour ethical hacking course covering the main tools and techniques for beginners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42eaf25c-f698-8261-87dc-8133f4377eba",
+      "col_1": "Bug Bounty",
+      "col_2": "https://youtube.com/playlist?list=PLtZtNPs3fJyDUJttw2sJVU69IKfqY7XPn&si=zKwM440rpOhzas8x",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist on bug bounty hunting, covering how to find, test, and report security vulnerabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "917af25c-f698-8256-a41d-8161179a0a7a",
+      "col_1": "Wi-Fi Networking 💀: Penetration and Security of Wireless Networks - Full Tutorial",
+      "col_2": "https://youtu.be/kYcFXYVZiBQ?si=8RAFkAepGvc_8Mld",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Penetration and Security of Wireless Networks - Full Tutorial",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f3eaf25c-f698-82a3-b7fd-81863c26b99a",
+      "col_1": "Cybersecurity Mastery: Complete Course in a Single Video | Cybersecurity For Beginners",
+      "col_2": "https://www.youtube.com/watch?v=s19BxFpoSd0",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Single-video beginner course covering the core concepts of cybersecurity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e17af25c-f698-835c-b5eb-814098954cad",
+      "col_1": "Wiz Bug Bounty Masterclass | Complete Ethical Hacking Course (Free)",
+      "col_2": "https://youtu.be/G3t1JkCqfVg?si=mh_TcGHCpt1250mG",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Free bug bounty masterclass covering the ethical hacking skills needed to find and report vulnerabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b4af25c-f698-828e-99d2-015fca949b06",
+      "col_1": "Full-Length Hacking Courses",
+      "col_2": "https://youtube.com/playlist?list=PLLKT__MCUeixqHJ1TRqrHsEd6_EdEvo47&si=FyIvjSTtSRhKtbuZ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This Playlist is a full course on get started with hacking and becoming a ethical hacker.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "194af25c-f698-835c-b4d3-81e77e9a8b04",
+      "col_1": "Ethical Hacking Full Course | No Zero-to-Hero Fakeness, Just Intermediate Skills",
+      "col_2": "https://youtube.com/playlist?list=PL0noHo4NRrkIy5ZfL6-B6SHO1hfC6fd0l&si=uRY96TldNDVRpYc1",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Hindi ethical hacking playlist aimed at building solid intermediate-level skills.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "144af25c-f698-833e-a800-01a72178ba85",
+      "col_1": "CyberSecurity Roadmap 2024: Fastest Way to Become a Cyber Security Expert & Get JOB",
+      "col_2": "https://www.youtube.com/live/G7kCEVzrdfI?si=TX4sn6Xj1zLcbB_z",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Cybersecurity roadmap by wscubetech | How to make a career in Cybersecurity in 2024 ?",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f47af25c-f698-82bf-813e-0105a12c11a3",
+      "col_1": "Ultimate Bug Bounty Full Course 2026 in Hindi | Web Hacking | Zero to Hero",
+      "col_2": "https://www.youtube.com/watch?v=SRdqo-DdIjA",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Hindi bug bounty course covering web application hacking, from the basics to finding and reporting vulnerabilities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "598af25c-f698-83dc-b2d1-81e4e5a3d330",
+      "col_1": "Ethical Hacking & Penetration Testing - Complete Course",
+      "col_2": "https://youtube.com/playlist?list=PLBf0hzazHTGOEuhPQSnq-Ej8jRyXxfYvl&si=4NMUepWQjX_nxbSb",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Ethical Hacking & Penetration Testing Course | hackersploit, hacking, kali linux",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1baf25c-f698-83c3-83b5-01cce8192580",
+      "col_1": "CISSP Certification Course",
+      "col_2": "https://youtu.be/M1_v5HBVHWo?si=ARshdcAjm8iuF07N",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "CISSP is one of the most valuable Cyber Security Certificates in the market today. This course will qualify you to pass the CISSP Exam.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-8314-84c1-81f8f2c3c98c",
+      "col_1": "Ultimate Ethical Hacking Full Course 2026 in Hindi | Kali Linux",
+      "col_2": "https://youtu.be/2eLJNBroFrg?si=j_GYd_AsMwY7Fx_p",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Hindi ethical hacking full course using Kali Linux, covering tools and techniques for beginners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "145af25c-f698-834d-8787-812d5785f80c",
+      "col_1": "Ethical Hacking Full Course for Beginners to Pro",
+      "col_2": "https://youtu.be/Rgvzt0D8bR4?si=krK07dK-bDgQDwaE",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "In this ethical hacking full course or ethical hacking tutorial, you will learn complete ethical hacking and cyber security tricks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ca2af25c-f698-833b-9426-815079588c46",
+      "col_1": "Ethical Hacking",
+      "col_2": "https://youtube.com/playlist?list=PLWKjhJtqVAbnklGh3FNRLECx_2D_vK3mu&si=70XzKsCGdlAoMiQx",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A playlist on Ethical Hacking by FreeCodeCamp covering a range of topics like Penetration testing, linnux, etc.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4aaf25c-f698-8208-8675-81d08d518207",
+      "col_1": "Complete Hands-On Cyber Security Course for Beginners (2026): Ethical Hacking & Cybersecurity From 0",
+      "col_2": "https://youtu.be/xKaQHBbtaX0?si=6MT5Ot8bwldCgZx3",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Hands-on beginner course covering cybersecurity and ethical hacking from scratch.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

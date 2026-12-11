@@ -1,0 +1,145 @@
+{
+  "slug": "mcpservers",
+  "notionId": "28faf25c-f698-828f-b099-818930c30e80",
+  "dbId": "ce8af25c-f698-8362-84e9-0120e3d20a49",
+  "pageId": "24fb3e9f-d27b-4e3f-b77f-b619f44a2498",
+  "pageTitle": "MCP Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5b3af25c-f698-823c-b840-81d1d048bdda",
+      "col_1": "Saleor MCP",
+      "col_2": "https://github.com/saleor",
+      "col_3": "Saleor's read-only MCP implementation for retrieving store information such as products, orders, and inventory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73daf25c-f698-8331-b8c2-81a948723512",
+      "col_1": "commercetools Commerce MCP",
+      "col_2": "https://docs.commercetools.com/",
+      "col_3": "Commerce MCP for accessing products, categories, carts, orders, and other commercetools resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9baf25c-f698-82f1-8c2d-815da285b24e",
+      "col_1": "Wix MCP",
+      "col_2": "https://dev.wix.com/",
+      "col_3": "Wix-hosted MCP capabilities for working with website and business data, including ecommerce functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "555af25c-f698-82a3-a805-8175e648fc3f",
+      "col_1": "Shopware MCP",
+      "col_2": "https://developer.shopware.com/",
+      "col_3": "Shopware's built-in MCP functionality for connecting AI clients to store and administration APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b78af25c-f698-834a-a079-811d26f659f2",
+      "col_1": "PrestaShop MCP",
+      "col_2": "https://github.com/PrestaShop/ps_mcp_server",
+      "col_3": "Official PrestaShop MCP module for exposing store functionality and custom module capabilities to AI clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34caf25c-f698-83c2-ba70-81c3af4712ef",
+      "col_1": "Adobe Commerce / Magento MCP",
+      "col_2": "https://github.com/",
+      "col_3": "Community MCP implementations for managing Magento and Adobe Commerce products, orders, customers, and inventory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77daf25c-f698-825e-a07d-81f932005d65",
+      "col_1": "BigCommerce MCP",
+      "col_2": "https://developer.bigcommerce.com/",
+      "col_3": "BigCommerce developer resources for storefront and commerce API integrations; check current MCP availability and access requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01daf25c-f698-8342-a145-81c985ded0f5",
+      "col_1": "WooCommerce MCP",
+      "col_2": "https://developer.woocommerce.com/docs/features/mcp/",
+      "col_3": "Official WooCommerce MCP integration using the WordPress Abilities API to expose store operations to AI clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "129af25c-f698-83f7-a54b-815d61caa587",
+      "col_1": "Shopify Dev MCP",
+      "col_2": "https://shopify.dev/docs/apps/build/devmcp",
+      "col_3": "Official developer MCP for Shopify documentation, API schemas, and app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbeaf25c-f698-827d-a08d-019609649d3a",
+      "col_1": "Medusa MCP",
+      "col_2": "https://github.com/medusajs",
+      "col_3": "Explore Medusa's open-source commerce ecosystem and community MCP integrations for custom commerce workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "420af25c-f698-82dc-a061-0140b98ae950",
+      "col_1": "Shopify MCP",
+      "col_2": "https://shopify.dev/docs/apps/build/storefront-mcp",
+      "col_3": "Official Shopify Storefront MCP for product discovery, storefront interactions, cart operations, and shopping experiences.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

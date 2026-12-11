@@ -1,0 +1,152 @@
+{
+  "slug": "ecosystemdirectories",
+  "notionId": "89faf25c-f698-8251-bb41-01d2e06b96c0",
+  "dbId": "e9baf25c-f698-82bc-b53a-814bea80c02e",
+  "pageId": "163e2e78-0cf3-4cc8-a4b1-56767a652175",
+  "pageTitle": "Game-Specific Competitive Ecosystem Directories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "24aaf25c-f698-8346-b031-010368aa5227",
+      "col_1": "Liquipedia Fighting Games",
+      "col_2": "https://liquipedia.net/fighters/",
+      "col_3": "Competitive fighting-game reference covering players, tournaments, events, and selected game communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68baf25c-f698-832b-a971-01471c125fd1",
+      "col_1": "Liquipedia Rainbow Six",
+      "col_2": "https://liquipedia.net/rainbowsix/",
+      "col_3": "Rainbow Six Siege competitive ecosystem, including professional leagues, teams, tournaments, and match results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b3af25c-f698-8332-8c16-0149d97455d2",
+      "col_1": "Liquipedia Free Fire",
+      "col_2": "https://liquipedia.net/freefire/",
+      "col_3": "Free Fire esports reference for teams, tournaments, competitive regions, and championship histories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce9af25c-f698-82f0-9d08-812fd2855de2",
+      "col_1": "Liquipedia PUBG Mobile",
+      "col_2": "https://liquipedia.net/pubgmobile/",
+      "col_3": "PUBG Mobile competitive-scene directory covering teams, tournaments, regional leagues, and international events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a2af25c-f698-83b8-82e4-011bafb16107",
+      "col_1": "Liquipedia Rocket League",
+      "col_2": "https://liquipedia.net/rocketleague/",
+      "col_3": "Rocket League esports reference for tournaments, teams, players, rankings, and competition history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5faf25c-f698-8205-8897-81a10c324732",
+      "col_1": "Liquipedia VALORANT",
+      "col_2": "https://liquipedia.net/valorant/",
+      "col_3": "VALORANT tournament, team, player, roster, and competitive-scene reference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12baf25c-f698-8371-81a3-01862a3914c9",
+      "col_1": "Liquipedia Dota 2",
+      "col_2": "https://liquipedia.net/dota2/",
+      "col_3": "Dota 2 esports encyclopedia covering professional teams, players, tournaments, results, and competitive formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3edaf25c-f698-82bb-83b7-01cdd38f9e22",
+      "col_1": "Liquipedia Counter-Strike",
+      "col_2": "https://liquipedia.net/counterstrike/",
+      "col_3": "Counter-Strike tournament, team, roster, player, and competitive-history directory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84faf25c-f698-8285-bb3c-0155ad24a1f9",
+      "col_1": "Leaguepedia",
+      "col_2": "https://lol.fandom.com/wiki/Leaguepedia",
+      "col_3": "Community-maintained League of Legends esports reference covering teams, players, leagues, tournament results, and competitive history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-83af-b2f8-81560da02434",
+      "col_1": "Tracker Network",
+      "col_2": "https://tracker.gg/",
+      "col_3": "Game-statistics and player-tracking network supporting multiple competitive games; availability and features vary by title.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58faf25c-f698-83b1-879e-814e8fe06bd2",
+      "col_1": "VLR.gg",
+      "col_2": "https://www.vlr.gg/",
+      "col_3": "VALORANT competitive database with match results, team and player profiles, event information, and regional competition coverage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac2af25c-f698-839b-b79a-8162da34ac2d",
+      "col_1": "HLTV",
+      "col_2": "https://www.hltv.org/",
+      "col_3": "Counter-Strike ecosystem resource covering professional teams, players, rankings, tournaments, match results, and competitive news.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

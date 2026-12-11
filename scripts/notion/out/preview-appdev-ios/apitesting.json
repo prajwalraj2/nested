@@ -1,0 +1,138 @@
+{
+  "slug": "apitesting",
+  "notionId": "91aaf25c-f698-8274-9079-01782510cf2f",
+  "dbId": "066af25c-f698-8379-b4a6-0199d2d28d9b",
+  "pageId": "5dc6bdb5-12b9-4df7-8de8-b2e9b8282bf9",
+  "pageTitle": "API Development & Testing Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "55eaf25c-f698-834a-8d13-015fa979f8dc",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "Design, document, and review APIs using OpenAPI specifications and collaborative API design tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f7af25c-f698-8209-89b9-811a4f1d4eac",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for testing REST and GraphQL endpoints, managing request environments, and organizing API workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b4af25c-f698-8319-b055-81c429f12b57",
+      "col_1": "GraphQL Playground",
+      "col_2": "https://github.com/graphql/graphql-playground",
+      "col_3": "Interactive GraphQL IDE for exploring schemas and executing queries and mutations; check project maintenance before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-829a-9ea5-01cd9ba24f0b",
+      "col_1": "Pact",
+      "col_2": "https://pact.io/",
+      "col_3": "Contract-testing framework for checking that an API provider and its clients agree on expected request and response behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cfaf25c-f698-8299-9a6f-01bb91c29f83",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "Mock HTTP APIs so iOS developers can test success responses, failures, delays, and edge cases without relying on a live backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "628af25c-f698-822d-964c-01a8ab622e92",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Web-based API development tool for testing REST, GraphQL, WebSocket, and other API protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "466af25c-f698-833d-b5ce-012859914a57",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Git-friendly API client that stores request collections as files alongside a project's source code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4acaf25c-f698-8338-8e77-811aa396c591",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Interactive interface for exploring and trying endpoints described by an OpenAPI specification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-83d9-bad0-81ff4def6e82",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "Create and send API requests, organize collections, manage environments, and automate API tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e7af25c-f698-83e2-babc-818f6c67e690",
+      "col_1": "Schemathesis",
+      "col_2": "https://schemathesis.readthedocs.io/",
+      "col_3": "Automatically generates API tests from OpenAPI or GraphQL schemas to discover unexpected responses and edge cases.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

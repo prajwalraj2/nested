@@ -1,0 +1,98 @@
+{
+  "slug": "threathunting",
+  "notionId": "bf0af25c-f698-83ab-b1fd-01c867e7fd41",
+  "dbId": "c19af25c-f698-8354-bc39-815856de31da",
+  "pageId": "5661c412-0bba-4cd0-a62f-dc8766f35ab5",
+  "pageTitle": "Threat Hunting Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "724af25c-f698-8226-96ac-01f9ffe7915d",
+      "col_1": "osquery",
+      "col_2": "https://www.osquery.io/",
+      "col_3": "Open-source endpoint visibility tool that lets analysts query Windows, macOS, and Linux system data using SQL-like statements to investigate processes, connections, services, and other activity.\n\nosquery.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c4af25c-f698-837a-a45a-01c5ca530b8d",
+      "col_1": "Velociraptor",
+      "col_2": "https://docs.velociraptor.app/",
+      "col_3": "Endpoint visibility and investigation platform that supports targeted queries and large-scale hunts for suspicious activity across systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "475af25c-f698-83cd-be9c-8146c1612936",
+      "col_1": "Security Onion",
+      "col_2": "https://securityonion.net/",
+      "col_3": "Security monitoring platform with a dedicated hunting interface for searching network metadata, alerts, endpoint telemetry, and collected logs.\n\nSecurity Onion Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33daf25c-f698-83f8-96ef-8179ce6c7b63",
+      "col_1": "LimaCharlie",
+      "col_2": "https://limacharlie.io/",
+      "col_3": "Security operations platform that supports querying endpoint telemetry, investigating historical events, and turning confirmed findings into detection and response rules.\n\nLimaCharlie\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f02af25c-f698-8374-9608-019a5c18ea54",
+      "col_1": "AC-Hunter",
+      "col_2": "https://www.activecountermeasures.com/",
+      "col_3": "Network threat-hunting solution designed to help analysts investigate suspicious communications and identify potential command-and-control activity.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

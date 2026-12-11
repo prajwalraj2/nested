@@ -1,0 +1,103 @@
+{
+  "slug": "slackcommunities",
+  "notionId": "3a5af25c-f698-82c3-8698-01f89205262e",
+  "dbId": "c33af25c-f698-83c5-a8eb-81a29bfbaa89",
+  "pageId": "1c801c93-ca49-4a36-942b-aef5b1b8a2ba",
+  "pageTitle": "Slack Communities | Groups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f2baf25c-f698-8239-b6c8-0102910d7181",
+      "col_1": "Swift India",
+      "col_2": "https://swiftindia.in/community/",
+      "col_3": "Indian Swift and Apple-platform developer community with a dedicated Slack group and local Swift meetups across India. (Swift India)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d67af25c-f698-837c-9d11-01fa6ddf0ace",
+      "col_1": "iOS Developers",
+      "col_2": "https://ios-developers.io/",
+      "col_3": "Large Slack community focused on iOS and Apple-platform development, with discussions, help, and knowledge sharing. (iOS Developers)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e37af25c-f698-825c-b66f-8181e0442441",
+      "col_1": "Mobile Dev Memo",
+      "col_2": "https://mobile-dev-memo.slack.com/",
+      "col_3": "Mobile Dev Memo is a Slack workspace used by a team to communicate, share updates, collaborate, and discuss mobile app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03aaf25c-f698-8275-b37c-81b7ef714f71",
+      "col_1": "Swift Open Source Slack",
+      "col_2": "https://swift-open-source.slack.com/",
+      "col_3": "Community Slack for people interested in Swift open-source development and the wider Swift ecosystem. (Swift Forums)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c96af25c-f698-83d7-b9c0-0165e9f97af8",
+      "col_1": "Diversity in Swift",
+      "col_2": "https://www.swift.org/community/",
+      "col_3": "Swift community initiative focused on participation, learning, and contribution within the Swift ecosystem. (GitHub)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

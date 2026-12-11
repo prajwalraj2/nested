@@ -1,0 +1,180 @@
+{
+  "slug": "newsletters",
+  "notionId": "aa7af25c-f698-82ad-9b60-01fb2fca042b",
+  "dbId": "e31af25c-f698-83ed-a64d-0113e08e2ebe",
+  "pageId": "aa64b797-94d6-4503-af1f-a16c3a4a9194",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5c1af25c-f698-8244-8e8b-81a8bf7a33b8",
+      "col_1": "Data For Science",
+      "col_2": "https://data4sci.com/newsletter",
+      "col_3": "Weekly briefing featuring curated resources across data science, machine learning, and LLM engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f64af25c-f698-8381-93ec-81c87ab9035c",
+      "col_1": "TLDR Data",
+      "col_2": "https://tldr.tech/data",
+      "col_3": "Short digest of important developments, tools, articles, and trends across data science and data engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d69af25c-f698-8205-bdb9-8196a6dc8d08",
+      "col_1": "Data Engineering Central",
+      "col_2": "https://dataengineeringcentral.substack.com/",
+      "col_3": "Substack on data engineering, with practical posts on pipelines, tools, and the data engineering craft.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-83db-8803-01ec85380e61",
+      "col_1": "TheSequence",
+      "col_2": "https://thesequence.substack.com/",
+      "col_3": "Newsletter on machine learning and AI, covering research papers, models, tools, and industry trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef6af25c-f698-830d-89b4-810395fba901",
+      "col_1": "Open Data Science's AI Weekly Newsletter",
+      "col_2": "https://odsc.substack.com/",
+      "col_3": "Newsletter from Open Data Science (ODSC) with news, tutorials, and events on data science, machine learning, and AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eabaf25c-f698-82c0-8fd2-8183e5486617",
+      "col_1": "ML@Berkeley",
+      "col_2": "https://mlberkeley.substack.com/",
+      "col_3": "Substack from the Machine Learning at Berkeley student organization, with posts on machine learning research, projects, and education.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ccaf25c-f698-83b5-9bba-01827efc1abd",
+      "col_1": "Data in Plural",
+      "col_2": "https://www.data-is-plural.com/",
+      "col_3": "Data in Pural is a weekly newsletter of useful/curious datasets, published by Jeremy Singer-Vine. There have been 359 editions, dating from October 21, 2015 to January 31, 2024.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc1af25c-f698-8370-853a-814045ea1a63",
+      "col_1": "O'Reilly Newsletter",
+      "col_2": "https://www.oreilly.com/emails/newsletters",
+      "col_3": "Technology-focused newsletter with expert content spanning AI, data, software, cloud, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c6af25c-f698-8233-8487-01796f0ace06",
+      "col_1": "Data Engineering Weekly",
+      "col_2": "https://www.dataengineeringweekly.com/",
+      "col_3": "The Weekly Data Engineering Newsletter",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14faf25c-f698-83cc-a7d4-81c62bfcc661",
+      "col_1": "DataTalks.Club Newsletter",
+      "col_2": "https://datatalks.club/",
+      "col_3": "Community newsletter covering data engineering, ML engineering, MLOps, and practical data careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1caf25c-f698-8235-a4b5-816f37f086ca",
+      "col_1": "Data Elixir",
+      "col_2": "https://dataelixir.com/",
+      "col_3": "Get the Data Elixir newsletter for a weekly dose of the top data science picks from around the web. Covering machine learning, data visualization, analytics, and strategy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "272af25c-f698-8298-8193-812822b5e342",
+      "col_1": "Daily Dose of Data Science",
+      "col_2": "https://www.dailydoseofds.com/?utm_source=chatgpt.com",
+      "col_3": "Practical explainers covering Python, machine learning, LLMs, RAG, agents, and MLOps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1eaf25c-f698-82d6-866f-011910e9edf0",
+      "col_1": "The Analytics Engineering",
+      "col_2": "https://roundup.getdbt.com/",
+      "col_3": "The internet's most useful articles on analytics engineering and its adjacent ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d40af25c-f698-83ce-a2fa-8153b49b214e",
+      "col_1": "Ahead of AI",
+      "col_2": "https://magazine.sebastianraschka.com/?utm_source=chatgpt.com",
+      "col_3": "Deep technical writing on machine learning, deep learning, LLMs, and modern AI research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c1af25c-f698-83a1-88e6-01621979349b",
+      "col_1": "Data Science Weekly",
+      "col_2": "https://www.datascienceweekly.org/",
+      "col_3": "A free weekly newsletter of Data Science articles, news, tools, libraries, and cool projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e7af25c-f698-83a0-b280-0168c167ec08",
+      "col_1": "The Batch - DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/the-batch/?utm_source=chatgpt.com",
+      "col_3": "Weekly AI newsletter explaining important research, models, industry developments, and trends.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

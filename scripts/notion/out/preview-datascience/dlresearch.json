@@ -1,0 +1,152 @@
+{
+  "slug": "dlresearch",
+  "notionId": "770af25c-f698-82a9-b9e0-8161a59e1e0e",
+  "dbId": "b0eaf25c-f698-8316-81dc-012a82835d74",
+  "pageId": "f9c118c5-e0f3-42ef-94d6-f7b756590332",
+  "pageTitle": "Deep Learning Research Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6c1af25c-f698-82c9-a4bf-8182536bb91c",
+      "col_1": "Optuna",
+      "col_2": "https://optuna.org/",
+      "col_3": "Hyperparameter optimization and automated search over model training configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "123af25c-f698-82eb-87fe-0130eefb8345",
+      "col_1": "Hydra",
+      "col_2": "https://hydra.cc/",
+      "col_3": "Manage complex configurations and experiment variants for research code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a66af25c-f698-82c0-be35-81629293863d",
+      "col_1": "Sacred",
+      "col_2": "https://sacred.readthedocs.io/",
+      "col_3": "Configure, track, and reproduce computational experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0caaf25c-f698-828c-bf8b-014966f5eb3c",
+      "col_1": "Aim",
+      "col_2": "https://aimstack.io/",
+      "col_3": "Experiment tracking and comparison for machine learning and deep learning runs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "276af25c-f698-82be-a92f-0120b7766700",
+      "col_1": "TensorBoard",
+      "col_2": "https://www.tensorflow.org/tensorboard",
+      "col_3": "Visualize training metrics, model graphs, embeddings, and profiling data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f1af25c-f698-83bf-8108-817551918add",
+      "col_1": "MLflow",
+      "col_2": "https://mlflow.org/",
+      "col_3": "Track experiments, parameters, metrics, and model artifacts across deep learning projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32baf25c-f698-822e-877a-8109afa8a078",
+      "col_1": "Weights & Biases",
+      "col_2": "https://wandb.ai/",
+      "col_3": "Track training runs, metrics, hyperparameters, artifacts, and experiment comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "654af25c-f698-8256-a70a-81016dc509b9",
+      "col_1": "OpenReview",
+      "col_2": "https://openreview.net/",
+      "col_3": "Research paper submission, peer review, and discussion platform used by major AI conferences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee6af25c-f698-831f-b464-81b5a36341d5",
+      "col_1": "Netron",
+      "col_2": "https://netron.app/",
+      "col_3": "Visualize neural network architectures and inspect supported model files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52baf25c-f698-83cf-80b9-0166c09471f3",
+      "col_1": "arXiv",
+      "col_2": "https://arxiv.org/",
+      "col_3": "Preprint repository for current deep learning and machine learning research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6eeaf25c-f698-8377-9aa2-016d42370a59",
+      "col_1": "Captum",
+      "col_2": "https://captum.ai/",
+      "col_3": "Interpret PyTorch model predictions using attribution and explainability methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "960af25c-f698-8253-bbe5-016c001ae691",
+      "col_1": "Papers with Code",
+      "col_2": "https://paperswithcode.com/",
+      "col_3": "Discover deep learning papers, benchmarks, datasets, and linked implementations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

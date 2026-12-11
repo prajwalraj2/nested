@@ -1,0 +1,194 @@
+{
+  "slug": "aivoiceovers",
+  "notionId": "420af25c-f698-801c-aebe-def26f30d227",
+  "dbId": "913af25c-f698-829a-b769-01f45469b685",
+  "pageId": "cb654534-d38a-42ac-a4b5-f463eadf2668",
+  "pageTitle": "AI Voiceovers & Text-to-Speech",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2c5af25c-f698-82ec-b24a-018af996a0a7",
+      "col_1": "Canva AI Voice Generator",
+      "col_2": "https://www.canva.com/",
+      "col_3": "Canva's creator ecosystem includes voice-generation integrations and apps, depending on availability. Check the specific app, usage limits, and licensing before production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e2af25c-f698-8352-9194-81325d12ac09",
+      "col_1": "VEED AI Voice Generator",
+      "col_2": "https://www.veed.io/tools/ai-voice-generator",
+      "col_3": "Browser-based AI voice generation integrated with video editing, useful for adding narration to explainers and social videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "779af25c-f698-83b2-8dbc-817850b558c3",
+      "col_1": "OpenAI Text-to-Speech",
+      "col_2": "https://platform.openai.com/docs/guides/text-to-speech",
+      "col_3": "API-based speech generation for applications that need generated narration, with voice options and controls depending on the available models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "275af25c-f698-8318-98d0-01656a9a6925",
+      "col_1": "Azure AI Speech",
+      "col_2": "https://azure.microsoft.com/en-us/products/ai-services/ai-speech",
+      "col_3": "Microsoft's speech platform offering text-to-speech voices and developer APIs for multilingual narration and automated audio production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe7af25c-f698-8228-a055-01f5daa91e2b",
+      "col_1": "Amazon Polly",
+      "col_2": "https://aws.amazon.com/polly/",
+      "col_3": "Cloud text-to-speech service for generating speech from text through AWS, useful for scalable or automated content workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c78af25c-f698-822e-a18f-012ffebfde0d",
+      "col_1": "Google Cloud Text-to-Speech",
+      "col_2": "https://cloud.google.com/text-to-speech",
+      "col_3": "Developer-oriented speech synthesis with multiple voices and language options, suitable for automated narration pipelines and custom creator tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b62af25c-f698-8365-80df-0188ae0a5ba9",
+      "col_1": "TTSMaker",
+      "col_2": "https://ttsmaker.com/",
+      "col_3": "Browser-based text-to-speech generator for turning scripts into audio. Review its current usage limits and commercial-use conditions before using the output in monetized videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "318af25c-f698-834c-a236-810e97148801",
+      "col_1": "Listnr",
+      "col_2": "https://listnr.ai/",
+      "col_3": "AI voice generation and publishing-oriented tools for narration, podcasts, and audio content. Check current language support and export limits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59daf25c-f698-82e4-8223-81f6de8145a1",
+      "col_1": "Resemble AI",
+      "col_2": "https://www.resemble.ai/",
+      "col_3": "AI voice generation and custom voice technology for creators and businesses, including cloning and speech-generation workflows subject to consent and licensing requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-83e0-95e4-81ca01d5930e",
+      "col_1": "Typecast",
+      "col_2": "https://typecast.ai/",
+      "col_3": "AI voice and character-driven speech generation with expressive delivery controls for storytelling, educational content, and animated videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c1af25c-f698-8336-bbb5-817dee47d2c4",
+      "col_1": "NaturalReader",
+      "col_2": "https://www.naturalreaders.com/",
+      "col_3": "Text-to-speech platform for converting scripts and documents into spoken audio, with products for personal listening and commercial voice generation. Choose the appropriate license for publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c3af25c-f698-824f-884d-81f811535bdc",
+      "col_1": "Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Combines AI-generated speech and voice features with transcript-based audio and video editing, useful for creators who want one integrated workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b7af25c-f698-8375-b4fd-812e1ad0352f",
+      "col_1": "Speechify Studio",
+      "col_2": "https://speechify.com/studio/",
+      "col_3": "AI voiceover and dubbing tools for creators producing narrated videos and other spoken content. Distinct from its text-reading product.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71caf25c-f698-822c-92b5-01419b661190",
+      "col_1": "WellSaid Labs",
+      "col_2": "https://wellsaid.io/",
+      "col_3": "Studio for polished, consistent AI narration, especially suited to branded videos, corporate explainers, and educational content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "051af25c-f698-83c1-ae82-81d496b45e74",
+      "col_1": "PlayAI / PlayHT",
+      "col_2": "https://play.ai/",
+      "col_3": "AI speech generation and voice technology for narration and developer integrations. Verify current product availability, plans, and commercial terms before committing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-83e3-b179-01bc0554eba6",
+      "col_1": "LOVO AI (Genny)",
+      "col_2": "https://lovo.ai/",
+      "col_3": "AI voiceover and content creation platform combining text-to-speech with video and subtitle workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "125af25c-f698-829e-ae69-01111eb55996",
+      "col_1": "Murf AI",
+      "col_2": "https://murf.ai/",
+      "col_3": "Voiceover studio with script editing, pronunciation controls, voice selection, and timing features for explainer videos, presentations, and training content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "062af25c-f698-8355-8aa8-81878507cc31",
+      "col_1": "ElevenLabs",
+      "col_2": "https://elevenlabs.io/",
+      "col_3": "AI voice generation platform known for expressive narration, multilingual voices, voice design, and voice cloning with applicable consent and plan restrictions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

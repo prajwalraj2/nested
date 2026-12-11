@@ -1,0 +1,124 @@
+{
+  "slug": "semanticsearch",
+  "notionId": "c6daf25c-f698-82db-a02c-019f7cb60efa",
+  "dbId": "a08af25c-f698-82fe-8209-01af3eab76e8",
+  "pageId": "cc345bc3-ec32-4afe-8be5-ac6d773334dc",
+  "pageTitle": "Semantic & Hybrid Search",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fd7af25c-f698-839a-af8e-81ae1fa90ed2",
+      "col_1": "Qdrant Hybrid Search",
+      "col_2": "https://qdrant.tech/documentation/search/text-search/hybrid-search/",
+      "col_3": "Combines dense semantic vectors and sparse lexical vectors, supporting queries that need both conceptual and exact-term matching. Qdrant",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fbaf25c-f698-82aa-abd2-81446c05bca3",
+      "col_1": "Weaviate Hybrid Search",
+      "col_2": "https://docs.weaviate.io/weaviate/concepts/search/hybrid-search",
+      "col_3": "Combines vector similarity and BM25 keyword search, with configurable fusion methods and weighting. Weaviate Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90caf25c-f698-83bc-9dfd-814c007f1c49",
+      "col_1": "Pinecone Hybrid Search",
+      "col_2": "https://docs.pinecone.io/guides/search/hybrid-search",
+      "col_3": "Supports hybrid retrieval by combining dense semantic representations with sparse lexical signals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b61af25c-f698-8255-8b4f-013b9f123ede",
+      "col_1": "Vespa",
+      "col_2": "https://vespa.ai/",
+      "col_3": "Search and serving platform for combining lexical retrieval, vector search, structured features, and advanced ranking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99baf25c-f698-8243-a458-81c48ef1a5b8",
+      "col_1": "Elasticsearch Hybrid Search",
+      "col_2": "https://www.elastic.co/docs/solutions/search/hybrid-search",
+      "col_3": "Combines full-text and vector retrieval in a single search workflow, with reciprocal rank fusion (RRF) recommended for merging results. Elastic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94baf25c-f698-8376-9032-8170b12c8cbf",
+      "col_1": "Azure AI Search",
+      "col_2": "https://learn.microsoft.com/en-us/azure/search/hybrid-search-overview",
+      "col_3": "Combines full-text and vector queries, then merges results with RRF. Useful for enterprise search and RAG on Azure. Microsoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "810af25c-f698-82a7-974a-8113f571b7e5",
+      "col_1": "MongoDB Atlas Vector Search",
+      "col_2": "https://www.mongodb.com/products/platform/atlas-vector-search",
+      "col_3": "Combines vector retrieval with MongoDB's document database and search ecosystem for applications that already store data in MongoDB.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec1af25c-f698-83b1-ab51-81a10187a28d",
+      "col_1": "OpenSearch AI Search",
+      "col_2": "https://docs.opensearch.org/latest/vector-search/ai-search/",
+      "col_3": "Supports semantic, hybrid, neural sparse, and vector search workflows, with configurable pipelines for combining search results. OpenSearch Documentation+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "eventmonitoring",
+  "notionId": "420af25c-f698-809e-a632-db191f717918",
+  "dbId": "88baf25c-f698-8383-a83d-815b75519f61",
+  "pageId": "7e8ff9a5-589d-45cc-a356-a913a498104d",
+  "pageTitle": "Blockchain Event Monitoring & Webhook Automation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1aeaf25c-f698-835d-923d-8167a940216c",
+      "col_1": "QuickNode Webhooks",
+      "col_2": "https://www.quicknode.com/docs/webhooks",
+      "col_3": "Sends filtered on-chain events, such as wallet transfers and smart contract activity, to your HTTP endpoint. Supports configurable filters, automatic delivery retries, and multiple blockchain networks. Quicknode Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e2af25c-f698-826b-828f-81114e4d4806",
+      "col_1": "Alchemy Webhooks",
+      "col_2": "https://www.alchemy.com/docs/reference/webhooks-overview",
+      "col_3": "Delivers real-time notifications for monitored wallet activity, token and NFT transfers, and custom smart contract events. Useful for triggering backend workflows and updating application data without continuous polling. Alchemy Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b06af25c-f698-82de-915f-015bceed0389",
+      "col_1": "Moralis Streams",
+      "col_2": "https://api-help.moralis.io/en/articles/19141-streams-api",
+      "col_3": "Streams real-time blockchain activity to backend endpoints through webhooks, with address monitoring and configurable event filters. Supports EVM chains, Bitcoin, and Solana, with capabilities varying by chain. Moralis Developers Help Center+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb5af25c-f698-82e8-a26a-810fc94719e9",
+      "col_1": "Helius Webhooks",
+      "col_2": "https://www.helius.dev/docs/webhooks",
+      "col_3": "Provides real-time Solana transaction and account activity notifications, including parsed transaction data for supported event types. Useful for trading bots, analytics, wallet tracking, and event-driven workflows. Helius Docs",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

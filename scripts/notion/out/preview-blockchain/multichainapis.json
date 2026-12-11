@@ -1,0 +1,103 @@
+{
+  "slug": "multichainapis",
+  "notionId": "150af25c-f698-8309-b9ae-012ad08123fb",
+  "dbId": "de6af25c-f698-8217-92af-815ca5a190dc",
+  "pageId": "60676319-4110-4c38-9b0a-eb4d24c865fa",
+  "pageTitle": "Multi-Chain APIs, RPC Access & Network Discovery",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8a9af25c-f698-83b4-a3c6-81288ef9c7cd",
+      "col_1": "Chainlist",
+      "col_2": "https://chainlist.org/",
+      "col_3": "Community-maintained directory of EVM networks and their RPC endpoints, with chain IDs and network configuration details. Helpful for discovering and adding networks to development tools; verify endpoint reliability before production use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-82ca-8783-819a7739178c",
+      "col_1": "Ankr Advanced API",
+      "col_2": "https://www.ankr.com/docs/advanced-api/overview/",
+      "col_3": "Provides a unified API for querying indexed blockchain data across supported networks. Useful for retrieving token balances, NFTs, transactions, and other multi-chain information without building a separate indexer for each chain.\n\nAnkr\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "026af25c-f698-8387-a758-0126f66895c6",
+      "col_1": "Alchemy Chain APIs",
+      "col_2": "https://www.alchemy.com/docs/chains",
+      "col_3": "Offers a consistent developer platform for accessing supported EVM and non-EVM networks through chain-specific RPC endpoints and APIs. Useful for managing multiple network connections under one provider account.\n\nAlchemy Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "114af25c-f698-83a5-9ad2-819600e11fcd",
+      "col_1": "Chainstack",
+      "col_2": "https://chainstack.com/",
+      "col_3": "Provides managed endpoints across supported blockchain networks through one infrastructure platform. Useful for organizing node access across chains without operating each node independently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec0af25c-f698-8207-96b0-8199d9010d23",
+      "col_1": "thirdweb Chains API",
+      "col_2": "https://docs.chain.thirdweb.com/",
+      "col_3": "Provides information about supported chains and their RPC endpoints through a common API, helping applications discover networks and configure chain connections.\n\ndocs.chain.thirdweb.com",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "layercompositing",
+  "notionId": "94daf25c-f698-83d2-8bb3-8138f3e942c4",
+  "dbId": "d66af25c-f698-8228-833d-8185fda59cf0",
+  "pageId": "9f5e011b-cbcf-4f4f-826b-dfab2f50b921",
+  "pageTitle": "Layer-Based Compositing & Motion Graphics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8d6af25c-f698-824c-b566-01008182639a",
+      "col_1": "Cavalry",
+      "col_2": "https://cavalry.scenegroup.co/",
+      "col_3": "Procedural 2D animation and motion graphics tool useful for graphic-led compositing work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "552af25c-f698-839e-89fc-016ca860b816",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Editing, color grading, and visual effects in one application, with Fusion for node-based compositing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74caf25c-f698-82f2-bc5f-8179dce02886",
+      "col_1": "Adobe Photoshop",
+      "col_2": "https://www.adobe.com/products/photoshop.html",
+      "col_3": "Pixel-level image editing, layered compositing, matte painting, and still-image integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "790af25c-f698-821b-a97f-81b63d6510e9",
+      "col_1": "Apple Motion",
+      "col_2": "https://www.apple.com/final-cut-pro/motion/",
+      "col_3": "Motion graphics and compositing application for titles, effects, and animated visual elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6caf25c-f698-8345-a171-812634766aaa",
+      "col_1": "Adobe After Effects",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Layer-based compositing, motion graphics, keying, tracking, and visual effects for video.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

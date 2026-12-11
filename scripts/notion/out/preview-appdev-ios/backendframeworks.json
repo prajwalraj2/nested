@@ -1,0 +1,152 @@
+{
+  "slug": "backendframeworks",
+  "notionId": "bf5af25c-f698-828d-9c1b-818b80c77696",
+  "dbId": "561af25c-f698-82db-8dda-01698e5b7691",
+  "pageId": "5900a377-6839-407d-8df1-9d721438b494",
+  "pageTitle": "Backend Frameworks & Server Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d53af25c-f698-8314-9877-814af4ba382d",
+      "col_1": "Fly.io",
+      "col_2": "https://fly.io/",
+      "col_3": "Platform for deploying backend applications and APIs in lightweight virtual machines across multiple geographic regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bfaf25c-f698-83d6-a36b-81451d3c72f1",
+      "col_1": "AWS Lambda",
+      "col_2": "https://aws.amazon.com/lambda/",
+      "col_3": "Serverless compute service for running backend functions in response to API requests, events, and other triggers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84baf25c-f698-82d0-a72d-011919cd6658",
+      "col_1": "Google Cloud Run",
+      "col_2": "https://cloud.google.com/run",
+      "col_3": "Managed platform for deploying containerized backend services and APIs without managing the underlying server infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fbaf25c-f698-825a-8382-01dc3581f7bf",
+      "col_1": "Cloudflare Workers",
+      "col_2": "https://workers.cloudflare.com/",
+      "col_3": "Serverless execution platform for deploying APIs and backend logic close to users across Cloudflare's global network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24daf25c-f698-83d7-b47b-81f4d851199c",
+      "col_1": "ASP.NET Core",
+      "col_2": "https://dotnet.microsoft.com/en-us/apps/aspnet",
+      "col_3": "Microsoft's framework for building high-performance web APIs and backend services with C#.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "febaf25c-f698-8286-ba15-8128e494e182",
+      "col_1": "Spring Boot",
+      "col_2": "https://spring.io/projects/spring-boot",
+      "col_3": "Java framework for developing production-ready backend services and REST APIs for mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60faf25c-f698-832b-9188-814697f1b40c",
+      "col_1": "Django",
+      "col_2": "https://www.djangoproject.com/",
+      "col_3": "Full-featured Python web framework with an ORM, authentication, administration, and backend capabilities suitable for mobile app services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ffaf25c-f698-834d-95e6-814fa2f1ce36",
+      "col_1": "FastAPI",
+      "col_2": "https://fastapi.tiangolo.com/",
+      "col_3": "Python framework for building high-performance APIs with automatic OpenAPI documentation and request validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49baf25c-f698-82da-a481-0124ebf3264a",
+      "col_1": "Express.js",
+      "col_2": "https://expressjs.com/",
+      "col_3": "Minimal Node.js web framework for creating REST APIs and backend services consumed by iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "417af25c-f698-83ed-a514-814504e82e9a",
+      "col_1": "NestJS",
+      "col_2": "https://nestjs.com/",
+      "col_3": "TypeScript backend framework for building structured, modular APIs and server applications with dependency injection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3baaf25c-f698-82f5-a42e-818dc7642eb3",
+      "col_1": "Hummingbird",
+      "col_2": "https://hummingbird.codes/",
+      "col_3": "Lightweight Swift server framework for building performant HTTP services and APIs using Swift concurrency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4daaf25c-f698-8342-94d0-01c0dfcbb4d3",
+      "col_1": "Vapor",
+      "col_2": "https://vapor.codes/",
+      "col_3": "Server-side Swift framework for building REST APIs, web applications, authentication systems, and database-backed services using Swift.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

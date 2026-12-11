@@ -1,0 +1,103 @@
+{
+  "slug": "web3backend",
+  "notionId": "420af25c-f698-80b7-8e41-c989dd11a260",
+  "dbId": "d2baf25c-f698-83da-8a39-81776e303cfc",
+  "pageId": "e3c3eccd-1ddb-41f2-bb5c-bcfb4bbb2beb",
+  "pageTitle": "Web3 Backend SDKs & Client Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "463af25c-f698-8363-95c4-01d86d3217f8",
+      "col_1": "Solana Kit",
+      "col_2": "https://solanakit.com/",
+      "col_3": "Modern TypeScript toolkit for Solana applications and backend services, supporting RPC requests, transaction construction, account data, and program interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e86af25c-f698-8296-8f60-81d3dab0c601",
+      "col_1": "Ethers.js",
+      "col_2": "https://docs.ethers.org/",
+      "col_3": "JavaScript and TypeScript library for connecting to EVM networks, reading blockchain data, interacting with smart contracts, and sending transactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c14af25c-f698-8385-ae11-013b6665af16",
+      "col_1": "Viem",
+      "col_2": "https://viem.sh/",
+      "col_3": "TypeScript library for interacting with Ethereum and EVM-compatible chains, including RPC requests, smart contract calls, account management, and transaction signing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76faf25c-f698-822c-90a9-0180ad992790",
+      "col_1": "web3.py",
+      "col_2": "https://web3py.readthedocs.io/en/stable/",
+      "col_3": "Python library for interacting with Ethereum and EVM-compatible networks. Useful for backend APIs, blockchain data processing, event monitoring, and transaction automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "232af25c-f698-820c-b6e9-01488807dd69",
+      "col_1": "go-ethereum (Geth) — Go APIs",
+      "col_2": "https://geth.ethereum.org/docs/developers/dapp-developer/native",
+      "col_3": "Go libraries for interacting with Ethereum nodes, managing accounts, accessing blockchain data, and working with smart contracts through Go bindings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

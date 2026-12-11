@@ -1,0 +1,103 @@
+{
+  "slug": "monitors",
+  "notionId": "7d3af25c-f698-8211-9b5a-81a05b8eccf0",
+  "dbId": "ab2af25c-f698-83ab-a51d-812c36ecc491",
+  "pageId": "4257743e-a803-4d78-b2a0-0dce79da57e1",
+  "pageTitle": "Editing Monitors & Displays",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c9faf25c-f698-835a-a3b0-812bd7855887",
+      "col_1": "Dell Monitors",
+      "col_2": "https://www.dell.com/en-in/shop/monitors-monitor-accessories/ar/8605",
+      "col_3": "External displays for timeline space and multi-monitor editing setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99daf25c-f698-832d-8e82-81f032a21fdd",
+      "col_1": "BenQ Professional Monitors",
+      "col_2": "https://www.benq.com/en-in/monitor.html",
+      "col_3": "Monitors for creative workflows, including color-focused display options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e3af25c-f698-8218-9df6-81789f5d73f7",
+      "col_1": "HP Monitors",
+      "col_2": "https://www.hp.com/in-en/monitors-accessories/computer-monitors.html",
+      "col_3": "General-purpose and professional displays, including creator-oriented models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "147af25c-f698-8328-b90e-011630fe5ff1",
+      "col_1": "LG Monitors",
+      "col_2": "https://www.lg.com/in/monitors",
+      "col_3": "Displays for editing, multitasking, and high-resolution viewing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e8af25c-f698-82d1-9aef-0163aa0b1eb3",
+      "col_1": "ASUS ProArt Monitors",
+      "col_2": "https://www.asus.com/in/displays-desktops/monitors/proart",
+      "col_3": "Creator monitors with options for color-accurate editing and grading.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

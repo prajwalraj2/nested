@@ -1,0 +1,236 @@
+{
+  "slug": "uicomponents",
+  "notionId": "644af25c-f698-8310-8706-81711956f85a",
+  "dbId": "6c3af25c-f698-839d-9f5c-81387206ae21",
+  "pageId": "a33fcfb8-6adc-412a-b1a7-f9540f2c4a7e",
+  "pageTitle": "UI Component Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 24 values are URLs",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0cbaf25c-f698-836f-96ae-818898a4df25",
+      "col_1": "DaisyUI",
+      "col_2": "https://daisyui.com/",
+      "col_3": "Tailwind CSS component library that provides semantic class names and pre-styled components for rapidly building consistent interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b2af25c-f698-82ec-935b-01994ab22001",
+      "col_1": "React Spectrum",
+      "col_2": "https://react-spectrum.adobe.com/",
+      "col_3": "Adobe's accessible React component collection, with adaptive interaction patterns and components designed for sophisticated application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d5af25c-f698-8308-af3f-81ef491c6ec5",
+      "col_1": "NG-ZORRO",
+      "col_2": "https://ng.ant.design/",
+      "col_3": "Angular UI component library based on Ant Design, suited to business applications and data-rich interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d46af25c-f698-8350-b75c-01e1a6106785",
+      "col_1": "Fluent UI",
+      "col_2": "https://fluent2.microsoft.design/",
+      "col_3": "Microsoft's design system and component ecosystem for building interfaces consistent with Fluent Design across web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11aaf25c-f698-8300-a775-01b3a316a51e",
+      "col_1": "PrimeNG",
+      "col_2": "https://primeng.org/",
+      "col_3": "Angular component suite with a broad range of controls, data tables, overlays, charts, and enterprise-oriented interface elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "693af25c-f698-83d6-ba1a-814d520f5ecf",
+      "col_1": "PrimeReact",
+      "col_2": "https://primereact.org/",
+      "col_3": "React component suite featuring data tables, menus, form controls, overlays, and other components for business applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b31af25c-f698-83be-8c43-013da3c51316",
+      "col_1": "Angular Material",
+      "col_2": "https://material.angular.dev/",
+      "col_3": "Angular's Material Design component library, providing integrated controls, navigation elements, dialogs, and layout utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2daf25c-f698-8266-94a5-013ae903c535",
+      "col_1": "NextUI",
+      "col_2": "https://nextui.org/",
+      "col_3": "Legacy project name associated with HeroUI. Use the current HeroUI site for the maintained product rather than treating these as separate libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2aaf25c-f698-83c0-addc-01480ccbf6e7",
+      "col_1": "Quasar",
+      "col_2": "https://quasar.dev/",
+      "col_3": "Vue-based UI framework with components and utilities for building responsive web applications, PWAs, and cross-platform projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "534af25c-f698-8216-933b-8152741a5edd",
+      "col_1": "shadcn/ui",
+      "col_2": "https://ui.shadcn.com/",
+      "col_3": "Collection of customizable React components that developers add directly to their codebase, commonly using Tailwind CSS and Radix-based primitives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "769af25c-f698-82ee-8320-816f1806192e",
+      "col_1": "Element Plus",
+      "col_2": "https://element-plus.org/",
+      "col_3": "Vue 3 component library with a broad set of polished components for admin panels, dashboards, and business applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c10af25c-f698-83ee-ae38-01dd0dcc203b",
+      "col_1": "HeroUI",
+      "col_2": "https://www.heroui.com/",
+      "col_3": "React component library built around Tailwind CSS, with polished components for modern application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "696af25c-f698-8216-aff3-01d0efb2422f",
+      "col_1": "PrimeVue",
+      "col_2": "https://primevue.org/",
+      "col_3": "Vue component suite for building application interfaces, including advanced tables, form controls, overlays, and dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-8335-8a1c-01fd6ebc7c8e",
+      "col_1": "Ionic Framework",
+      "col_2": "https://ionicframework.com/",
+      "col_3": "Cross-platform UI toolkit with web components for building responsive web and mobile applications using popular frontend frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-8259-9c27-819943bf361b",
+      "col_1": "Chakra UI",
+      "col_2": "https://chakra-ui.com/",
+      "col_3": "React component system focused on accessible interfaces, composable components, and a consistent styling workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9daf25c-f698-8224-9510-8187e56ca742",
+      "col_1": "Vuetify",
+      "col_2": "https://vuetifyjs.com/",
+      "col_3": "Vue component framework implementing Material Design with a wide selection of layout, navigation, form, and data-display components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66eaf25c-f698-837a-a939-01bec90d03e1",
+      "col_1": "shadcn-svelte",
+      "col_2": "https://www.shadcn-svelte.com/",
+      "col_3": "Copy-and-customize component collection for Svelte projects, following the source-code ownership approach popularized by shadcn/ui.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e58af25c-f698-820b-9336-816f8ee894ac",
+      "col_1": "Mantine",
+      "col_2": "https://mantine.dev/",
+      "col_3": "React component library offering customizable interface components, hooks, form utilities, and theming features for modern web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b78af25c-f698-8208-9d70-81e7b2b20344",
+      "col_1": "Blueprint",
+      "col_2": "https://blueprintjs.com/",
+      "col_3": "React UI toolkit designed for desktop-style, data-dense interfaces such as developer tools, administrative systems, and complex applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5baaf25c-f698-8359-93ad-01c189c10a1e",
+      "col_1": "Skeleton",
+      "col_2": "https://www.skeleton.dev/",
+      "col_3": "UI toolkit for Svelte and Tailwind CSS, with reusable components and theming features for modern web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "505af25c-f698-826d-b8e8-8198bba04a74",
+      "col_1": "Ant Design",
+      "col_2": "https://ant.design/",
+      "col_3": "React UI library with a broad component set, especially suited to enterprise applications, admin panels, and data-heavy dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d22af25c-f698-8287-a85c-014292cb8c8a",
+      "col_1": "Carbon Design System",
+      "col_2": "https://carbondesignsystem.com/",
+      "col_3": "IBM's open-source design system, including React components, design guidelines, and reusable patterns for enterprise products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ffaf25c-f698-83f1-b3de-812fa4cd0597",
+      "col_1": "Material UI (MUI)",
+      "col_2": "https://mui.com/",
+      "col_3": "Comprehensive React component library implementing Material Design, with components for forms, navigation, dialogs, tables, and enterprise interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "468af25c-f698-835d-b934-819a5d8d584e",
+      "col_1": "Flowbite",
+      "col_2": "https://flowbite.com/",
+      "col_3": "Tailwind CSS component library offering prebuilt interface elements, interactive components, and page-building blocks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

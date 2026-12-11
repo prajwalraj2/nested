@@ -1,0 +1,173 @@
+{
+  "slug": "apitools",
+  "notionId": "f5eaf25c-f698-831c-aa81-810bd09c53e6",
+  "dbId": "421af25c-f698-80c9-b82d-ef4991486594",
+  "pageId": "0a66dce0-4b7c-4d9a-ae6a-95150237de67",
+  "pageTitle": "API Development Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "421af25c-f698-80c6-b4ad-e37b7257b368",
+      "col_1": "Strawberry",
+      "col_2": "https://strawberry.rocks/",
+      "col_3": "Python library for building GraphQL APIs using type annotations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80f6-8ca3-e0b5fec5a2da",
+      "col_1": "GraphQL",
+      "col_2": "https://graphql.org/",
+      "col_3": "API query language and runtime that lets clients request precisely the data they need.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8020-bb5c-ec2ffe8f4fe1",
+      "col_1": "Schemathesis",
+      "col_2": "https://schemathesis.readthedocs.io/",
+      "col_3": "Tool for automatically testing APIs against their OpenAPI or GraphQL schemas to discover unexpected behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8020-9d2c-fe115d9578d0",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "API design and documentation platform supporting OpenAPI-based workflows and collaborative API development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80dc-bc95-c985dd1e2e4c",
+      "col_1": "OpenAPI Specification",
+      "col_2": "https://www.openapis.org/",
+      "col_3": "Standard format for describing HTTP APIs so they can be documented, validated, and integrated with development tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8063-bf0c-dad2765dd528",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Interactive interface for exploring and testing APIs described using OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-807e-ab1b-e0bdd01a4f92",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for designing, debugging, and testing HTTP and other API requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8065-8050-cf7ed7b0738e",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "API development platform for creating requests, testing endpoints, organizing collections, and collaborating on API workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80f6-acd2-c93874048cdf",
+      "col_1": "Ray Serve",
+      "col_2": "https://docs.ray.io/en/latest/serve/index.html",
+      "col_3": "Scalable model-serving framework for deploying Python applications and machine learning inference APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8069-acfe-f072af20ae2e",
+      "col_1": "BentoML",
+      "col_2": "https://bentoml.com/",
+      "col_3": "Framework for packaging and deploying machine learning models as production-ready services and APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8031-8324-e43565d8a748",
+      "col_1": "Falcon",
+      "col_2": "https://falconframework.org/",
+      "col_3": "Lightweight Python framework designed for high-performance APIs and application backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-805c-8bfc-daa18eb72067",
+      "col_1": "Litestar",
+      "col_2": "https://litestar.dev/",
+      "col_3": "Python ASGI framework for building typed, high-performance APIs and backend applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80f4-bf0a-e8a6362805c8",
+      "col_1": "Django REST Framework",
+      "col_2": "https://www.django-rest-framework.org/",
+      "col_3": "Toolkit for building REST APIs with Django, including serialization, authentication, permissions, and browsable API interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8007-bcf2-f10a1f7551e2",
+      "col_1": "Flask",
+      "col_2": "https://flask.palletsprojects.com/",
+      "col_3": "Lightweight Python web framework often used to expose machine learning models and data science functionality through APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8058-9791-fded37bd645a",
+      "col_1": "FastAPI",
+      "col_2": "https://fastapi.tiangolo.com/",
+      "col_3": "Modern Python framework for building high-performance APIs with type hints, validation, and automatic OpenAPI documentation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

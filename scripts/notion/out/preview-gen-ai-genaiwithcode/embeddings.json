@@ -1,0 +1,117 @@
+{
+  "slug": "embeddings",
+  "notionId": "30eaf25c-f698-82ad-b06a-81480feeeb1e",
+  "dbId": "e19af25c-f698-82ff-9ca3-81987cd4e3d3",
+  "pageId": "9fcc793f-a33f-437a-b588-3c0758818651",
+  "pageTitle": "Embedding Models & Embedding APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8c6af25c-f698-836a-bde9-81ad6bb41b8d",
+      "col_1": "OpenAI Embeddings API",
+      "col_2": "https://developers.openai.com/api/docs/guides/embeddings",
+      "col_3": "Provides text-embedding-3-small and text-embedding-3-large for semantic search, clustering, classification, and recommendations. Supports configurable dimensions for these model families. OpenAI API+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3beaf25c-f698-8239-bfd4-017e9ff271e0",
+      "col_1": "Mistral Embeddings",
+      "col_2": "https://docs.mistral.ai/api/endpoint/embeddings",
+      "col_3": "Embedding API for text and code retrieval, clustering, classification, and other semantic search applications. Mistral AI Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08faf25c-f698-822a-8605-01e95041c6d8",
+      "col_1": "Cohere Embed",
+      "col_2": "https://docs.cohere.com/docs/cohere-embed",
+      "col_3": "Hosted embedding API for text and supported multimodal inputs, with model options for different quality and latency requirements. Cohere+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5feaf25c-f698-83c6-a9de-81fb1ac3fc5b",
+      "col_1": "Voyage AI",
+      "col_2": "https://docs.voyageai.com/",
+      "col_3": "Embedding models and APIs for retrieval applications, including specialized options for domains such as code and other technical content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36eaf25c-f698-820a-9b9e-81a8413b923c",
+      "col_1": "Azure OpenAI Embeddings",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/understand-embeddings",
+      "col_3": "Provides embedding models through Azure's managed AI infrastructure for applications that need Azure integration and enterprise controls. Microsoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d01af25c-f698-8339-9b89-811b6abc9c6a",
+      "col_1": "Amazon Titan Text Embeddings",
+      "col_2": "https://docs.aws.amazon.com/bedrock/latest/userguide/titan-embedding-models.html",
+      "col_3": "Managed embedding models through Amazon Bedrock, useful for AWS-based knowledge bases and retrieval applications. Amazon Bedrock",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c42af25c-f698-82eb-b85e-0168f2e1f3e3",
+      "col_1": "Google Gemini Embeddings",
+      "col_2": "https://ai.google.dev/gemini-api/docs/embeddings",
+      "col_3": "Embedding API for semantic similarity, retrieval, classification, and other text representation tasks. Google AI for Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

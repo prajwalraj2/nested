@@ -1,0 +1,257 @@
+{
+  "slug": "paymentgateways",
+  "notionId": "41faf25c-f698-8073-aa1a-e77d8c197765",
+  "dbId": "44faf25c-f698-8311-b8a7-812f150c493f",
+  "pageId": "c8cbb283-4de1-4b47-a9b0-4eafc4cc8e8a",
+  "pageTitle": "Payment Gateway Integration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 27 values are URLs",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Title",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "52faf25c-f698-83e2-b6a0-814ba2fb0828",
+      "col_1": "CCAvenue",
+      "col_2": "https://www.ccavenue.com/",
+      "col_3": "Established payment gateway offering multiple payment methods, multi-currency processing, and international payment capabilities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dddaf25c-f698-82be-8f97-815a9f2c89a1",
+      "col_1": "BlueSnap",
+      "col_2": "https://www.bluesnap.com/",
+      "col_3": "Payment orchestration and processing platform for ecommerce, SaaS, and businesses selling internationally.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ccdaf25c-f698-83fc-9856-013430faff36",
+      "col_1": "Paytm Payment Gateway",
+      "col_2": "https://business.paytm.com/payment-gateway",
+      "col_3": "Online payment solution supporting UPI, cards, net banking, wallets, and other payment methods.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ba1af25c-f698-83a4-90e3-8148cdb8cdc8",
+      "col_1": "Cybersource",
+      "col_2": "https://www.cybersource.com/",
+      "col_3": "Visa-owned payment management platform offering payment processing, fraud management, and global commerce capabilities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "402af25c-f698-82d2-8e13-01fbf0b6d2c6",
+      "col_1": "PhonePe Payment Gateway",
+      "col_2": "https://www.phonepe.com/business-solutions/payment-gateway/",
+      "col_3": "Payment gateway with UPI, card, and other supported payment options for websites and applications.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "399af25c-f698-831e-926d-01259c4a9b37",
+      "col_1": "PayGlocal",
+      "col_2": "https://payglocal.in/",
+      "col_3": "Payment platform focused on helping Indian businesses accept international payments from customers worldwide.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "99baf25c-f698-82b3-a440-01a5cdcd64b7",
+      "col_1": "Worldpay",
+      "col_2": "https://www.worldpay.com/us",
+      "col_3": "Payment processing solutions for ecommerce, retail, and enterprise merchants.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "163af25c-f698-83b2-bf66-81686b375560",
+      "col_1": "Airpay",
+      "col_2": "https://www.airpay.co.in/",
+      "col_3": "Payment solutions provider offering online payment gateway, payment processing, and omnichannel merchant services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f40af25c-f698-835e-9c94-0166f66f6a76",
+      "col_1": "PayU India",
+      "col_2": "https://payu.in/",
+      "col_3": "Payment gateway offering online payment acceptance through UPI, cards, net banking, wallets, EMI, and international payment options.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4b7af25c-f698-82f4-9ea2-8122d6a1dec6",
+      "col_1": "Checkout.com",
+      "col_2": "https://www.checkout.com/",
+      "col_3": "Payment processing infrastructure for digital businesses and larger merchants with international payment needs.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3b3af25c-f698-83ad-acd1-0125fc91e852",
+      "col_1": "Zaakpay",
+      "col_2": "https://www.zaakpay.com/",
+      "col_3": "Indian payment gateway providing online payment acceptance and merchant checkout solutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "093af25c-f698-8240-9c72-011921cbd185",
+      "col_1": "Cashfree Payments",
+      "col_2": "https://www.cashfree.com/",
+      "col_3": "Payment platform supporting UPI, cards, net banking, wallets, EMI, international payments, payouts, and marketplace collections.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e91af25c-f698-8300-a0a7-01e6541ac285",
+      "col_1": "Adyen",
+      "col_2": "https://www.adyen.com/",
+      "col_3": "Global payment platform suited to established businesses handling large transaction volumes and multiple markets.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b05af25c-f698-8310-8602-01122bc7dee7",
+      "col_1": "Atom Payment Gateway",
+      "col_2": "https://www.atomtech.in/",
+      "col_3": "Payment gateway offering online payment acceptance through cards, net banking, UPI, and other supported methods.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "445af25c-f698-8293-8c95-819ceeb1ebf2",
+      "col_1": "Razorpay",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Popular payment gateway supporting UPI, credit/debit cards, net banking, wallets, EMI, Pay Later, payment links, and subscriptions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4b0af25c-f698-82e2-bfd8-81851066a202",
+      "col_1": "Authorize.Net",
+      "col_2": "https://www.authorize.net/",
+      "col_3": "Established payment gateway that can work with a merchant account to process online card and electronic check payments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e67af25c-f698-83ea-84e6-817a00b6dffa",
+      "col_1": "NTT DATA Payment Services India",
+      "col_2": "https://www.nttdatapay.com/",
+      "col_3": "Payment processing solutions for businesses accepting payments through websites, apps, and other channels.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "753af25c-f698-8240-87cb-01a2282b1be6",
+      "col_1": "Braintree",
+      "col_2": "https://www.braintreepayments.com/",
+      "col_3": "PayPal-owned payment platform supporting cards, PayPal, Venmo, Apple Pay, Google Pay, and recurring payments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "beeaf25c-f698-8356-b4d9-0133a1db9961",
+      "col_1": "Worldline India",
+      "col_2": "https://worldline.com/en-in/home/main",
+      "col_3": "Payment technology provider offering online payment acceptance and merchant payment solutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "919af25c-f698-8366-9ae0-01e7c7a5a171",
+      "col_1": "Square Payments",
+      "col_2": "https://squareup.com/us/en/payments",
+      "col_3": "Payment processing for online stores and businesses selling both online and in physical locations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f60af25c-f698-8237-92c0-0171335ade13",
+      "col_1": "Pine Labs Plural",
+      "col_2": "https://www.pluralonline.com/",
+      "col_3": "Online payment platform offering payment gateway, checkout, payment links, and omnichannel payment solutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7b4af25c-f698-8225-8082-0129c5ba9ca4",
+      "col_1": "NMI",
+      "col_2": "https://www.nmi.com/",
+      "col_3": "Payment gateway and processing technology used by merchants, payment facilitators, and independent sales organizations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f63af25c-f698-83eb-b9d0-0164a20220ff",
+      "col_1": "PayPal",
+      "col_2": "https://www.paypal.com/us/business",
+      "col_3": "Widely recognized payment solution supporting PayPal checkout, card payments, Venmo, and Pay Later options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ac2af25c-f698-838f-ac2f-017734014f62",
+      "col_1": "Easebuzz",
+      "col_2": "https://easebuzz.in/",
+      "col_3": "Payment solutions for ecommerce, SMEs, marketplaces, and service businesses, including UPI, cards, net banking, and payment links.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "254af25c-f698-8228-93df-81d55021ef81",
+      "col_1": "2Checkout (Verifone)",
+      "col_2": "https://www.2checkout.com/",
+      "col_3": "Global payment platform supporting online payments and international selling.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fd5af25c-f698-831d-a801-01c4d2931056",
+      "col_1": "Stripe",
+      "col_2": "https://stripe.com/",
+      "col_3": "Developer-friendly payment platform for accepting credit cards, debit cards, digital wallets, subscriptions, and international payments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e2baf25c-f698-823c-8e0d-0130c2579ca9",
+      "col_1": "BillDesk",
+      "col_2": "https://www.billdesk.com/",
+      "col_3": "Digital payment platform providing payment gateway and collection solutions for businesses and enterprises.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

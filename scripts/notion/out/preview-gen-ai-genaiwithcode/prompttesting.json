@@ -1,0 +1,166 @@
+{
+  "slug": "prompttesting",
+  "notionId": "d94af25c-f698-8271-9234-81c70fef1d5f",
+  "dbId": "489af25c-f698-8304-b8b3-015742cca59e",
+  "pageId": "9aa3819f-564e-422f-ae97-c72cf27e94a4",
+  "pageTitle": "Prompt testing and comparison",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "80baf25c-f698-82cd-8b6b-81db8e76efdc",
+      "col_1": "Weights & Biases Weave",
+      "col_2": "https://weave-docs.wandb.ai/",
+      "col_3": "Track LLM calls and evaluate application outputs, enabling developers to compare experiments and monitor changes in quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e48af25c-f698-83d8-8614-81cb5b22ec04",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Programmatic framework for optimizing LM pipelines and prompt instructions against defined metrics and examples, rather than relying entirely on manual prompt editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eabaf25c-f698-8200-85c7-819ad8dd5b54",
+      "col_1": "MLflow GenAI Evaluation",
+      "col_2": "https://mlflow.org/docs/latest/genai/eval-monitor/",
+      "col_3": "Evaluate GenAI applications with datasets, scorers, and experiment tracking to compare changes and identify quality regressions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-8320-bca1-81eaf5e6a52a",
+      "col_1": "Ragas",
+      "col_2": "https://docs.ragas.io/",
+      "col_3": "Evaluation framework particularly useful for RAG applications, with metrics for answer quality, context relevance, and faithfulness when comparing prompt or pipeline changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "501af25c-f698-8322-a7b3-010b9ad505a8",
+      "col_1": "Google Vertex AI Evaluation",
+      "col_2": "https://cloud.google.com/vertex-ai/generative-ai/docs/models/evaluation-overview",
+      "col_3": "Evaluate generative AI outputs with supported metrics and evaluation workflows in Google Cloud; useful for teams already using Vertex AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6aaf25c-f698-8257-9d3e-810defcad301",
+      "col_1": "OpenAI Evals",
+      "col_2": "https://platform.openai.com/docs/guides/evals",
+      "col_3": "OpenAI's evaluation tools for measuring model and application behavior against defined criteria and datasets. Useful for systematic testing rather than relying only on manual inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "778af25c-f698-83d2-bb24-019121d64465",
+      "col_1": "Langfuse",
+      "col_2": "https://langfuse.com/",
+      "col_3": "LLM engineering platform combining prompt management, traces, datasets, and evaluation to help teams measure the effects of prompt changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adfaf25c-f698-826e-b889-812288f886a0",
+      "col_1": "Giskard",
+      "col_2": "https://www.giskard.ai/",
+      "col_3": "AI testing platform for identifying quality, reliability, and security weaknesses in LLM applications. Useful when prompt comparisons should include robustness testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57caf25c-f698-82e2-8476-81e201afd7e3",
+      "col_1": "PromptLayer",
+      "col_2": "https://www.promptlayer.com/",
+      "col_3": "Prompt management platform for organizing prompt versions and supporting prompt experimentation and evaluation workflows. Useful for teams managing prompts outside application code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcaaf25c-f698-83d3-bf34-01d14ff50473",
+      "col_1": "DeepEval",
+      "col_2": "https://deepeval.com/",
+      "col_3": "Open-source LLM evaluation framework for testing prompts against test cases, comparing versions, scoring outputs with metrics, and integrating checks into automated tests. DeepEval - The LLM Evaluation Framework",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdbaf25c-f698-829f-9526-010fe7c6aca2",
+      "col_1": "Arize Phoenix",
+      "col_2": "https://phoenix.arize.com/",
+      "col_3": "Open-source-oriented evaluation and experimentation platform for comparing prompts and models, scoring results against datasets, and investigating failures. Phoenix+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "969af25c-f698-82ed-9048-01220e26573f",
+      "col_1": "Braintrust",
+      "col_2": "https://www.braintrust.dev/",
+      "col_3": "Compare prompt variants, models, and parameters using datasets and quality scores, with visibility into cost and latency. Braintrust",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd2af25c-f698-83a1-b646-01d2a9717b0a",
+      "col_1": "LangSmith",
+      "col_2": "https://docs.langchain.com/langsmith/evaluation",
+      "col_3": "Run experiments on datasets, compare application or prompt versions, and evaluate outputs with code-based and LLM-based evaluators. Useful for LangChain and broader LLM applications. Docs by LangChain+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-8219-a2e8-81d7935b389d",
+      "col_1": "Promptfoo",
+      "col_2": "https://www.promptfoo.dev/",
+      "col_3": "Open-source, developer-focused tool for comparing prompts and models across test cases, reviewing outputs side by side, validating assertions, and running repeatable evaluations in CI/CD. Promptfoo+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}
