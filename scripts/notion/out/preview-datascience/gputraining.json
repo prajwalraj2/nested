@@ -1,0 +1,138 @@
+{
+  "slug": "gputraining",
+  "notionId": "7c1af25c-f698-8362-94fc-817aa1d8052c",
+  "dbId": "186af25c-f698-82d2-9394-81008b4949ca",
+  "pageId": "48ff16b3-b209-4a1c-a070-10b0bcf2bef0",
+  "pageTitle": "GPU-Accelerated Training",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9d6af25c-f698-82fc-b5bc-0175eaa7e54b",
+      "col_1": "NVIDIA CUDA",
+      "col_2": "https://developer.nvidia.com/cuda-toolkit",
+      "col_3": "GPU programming platform and toolkit used to accelerate deep learning computation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4deaf25c-f698-823c-9ddf-81c15e2c5469",
+      "col_1": "NVIDIA Nsight Systems",
+      "col_2": "https://developer.nvidia.com/nsight-systems",
+      "col_3": "Profiles CPU/GPU activity to identify training bottlenecks and synchronization overhead.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e60af25c-f698-8371-81e7-810ddfc8b399",
+      "col_1": "PyTorch AMP",
+      "col_2": "https://pytorch.org/docs/stable/amp.html",
+      "col_3": "PyTorch automatic mixed precision to improve training performance and memory efficiency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49eaf25c-f698-8274-bc7e-0102228dd237",
+      "col_1": "NVIDIA cuDNN",
+      "col_2": "https://developer.nvidia.com/cudnn",
+      "col_3": "Optimized GPU operations for neural networks, including convolutions, attention, and normalization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c9af25c-f698-8201-9a61-014c12fc19fb",
+      "col_1": "RAPIDS",
+      "col_2": "https://rapids.ai/",
+      "col_3": "GPU-accelerated data science libraries that can help prepare data for neural network training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "491af25c-f698-82e4-957b-01d49676d1d4",
+      "col_1": "TensorFlow XLA",
+      "col_2": "https://openxla.org/xla",
+      "col_3": "Compiler technology that optimizes tensor computations across supported hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-833d-b130-81cbf295896b",
+      "col_1": "ThunderKittens",
+      "col_2": "https://github.com/HazyResearch/ThunderKittens",
+      "col_3": "Framework for writing efficient GPU kernels, especially for transformer workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "384af25c-f698-825a-85e5-81cea98979d2",
+      "col_1": "NVIDIA DALI",
+      "col_2": "https://developer.nvidia.com/dali",
+      "col_3": "Accelerates data loading and preprocessing for deep learning pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b28af25c-f698-8378-9083-011f8fae074a",
+      "col_1": "Triton Language",
+      "col_2": "https://triton-lang.org/",
+      "col_3": "Python-based language for writing high-performance GPU kernels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1eaf25c-f698-827e-a4ee-810f357f41fd",
+      "col_1": "NVIDIA NCCL",
+      "col_2": "https://developer.nvidia.com/nccl",
+      "col_3": "GPU communication library for collective operations across GPUs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

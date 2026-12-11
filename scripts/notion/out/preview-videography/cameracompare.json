@@ -1,0 +1,131 @@
+{
+  "slug": "cameracompare",
+  "notionId": "566af25c-f698-8277-9b2c-01d294c299d8",
+  "dbId": "d1faf25c-f698-8351-a5ff-0106a3f677e8",
+  "pageId": "fd330643-8b7e-4ac2-ac4f-4714c5dcdbe6",
+  "pageTitle": "Camera Comparison & Specification Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b35af25c-f698-83e9-886b-01dc5cdb4236",
+      "col_1": "The Digital Picture",
+      "col_2": "https://www.the-digital-picture.com/",
+      "col_3": "Camera and lens reviews, sample images and compatibility information, particularly useful for Canon-oriented systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96daf25c-f698-832f-9fc3-8176bcadf884",
+      "col_1": "B&H Photo Video",
+      "col_2": "https://www.bhphotovideo.com/",
+      "col_3": "Product specifications, camera listings, accessories and customer reviews for evaluating gear.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf6af25c-f698-8280-8a45-81591c981a16",
+      "col_1": "Imaging Resource",
+      "col_2": "https://www.imaging-resource.com/",
+      "col_3": "Camera reviews, technical information and image-quality testing across camera categories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f3af25c-f698-8261-8a1d-81959949be64",
+      "col_1": "DPReview Camera Comparison",
+      "col_2": "https://www.dpreview.com/compare-cameras/",
+      "col_3": "Side-by-side comparison of camera specifications, useful for comparing mirrorless and hybrid video cameras.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-8287-8f86-81f701ddd2f6",
+      "col_1": "Camera Decision",
+      "col_2": "https://cameradecision.com/",
+      "col_3": "Compare camera specifications, sensor dimensions, body size and feature differences. Check video-specific capabilities against official manufacturer information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "676af25c-f698-82ef-b58f-015f120d06e9",
+      "col_1": "CineD Databases",
+      "col_2": "https://www.cined.com/databases/",
+      "col_3": "Central access to camera, lens and lens-coverage databases designed to support production equipment research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2eaf25c-f698-83c7-9c2f-01af5e5a9145",
+      "col_1": "RTINGS Camera Reviews",
+      "col_2": "https://www.rtings.com/camera",
+      "col_3": "Independent camera testing and reviews, including relevant video-performance comparisons where available.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-82d7-b048-813dfaf34bea",
+      "col_1": "Manufacturer Product Pages",
+      "col_2": "https://www.arri.com/en/cine-systems/cine-cameras",
+      "col_3": "Verify important details such as recording limits, supported codecs, sensor modes, connectors and firmware-specific features at the source.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b03af25c-f698-82da-99d9-01ffb24ff93c",
+      "col_1": "CineD Camera Database",
+      "col_2": "https://www.cined.com/camera-database/",
+      "col_3": "Compare camera features and recording modes; selected models include laboratory-tested dynamic-range and rolling-shutter results.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

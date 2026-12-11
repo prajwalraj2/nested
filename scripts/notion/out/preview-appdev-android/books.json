@@ -1,0 +1,148 @@
+{
+  "slug": "books",
+  "notionId": "3d8af25c-f698-8247-bc29-01e22bcf4681",
+  "dbId": "479af25c-f698-820a-bb71-815935e8f9ff",
+  "pageId": "71642d65-7fdf-4aca-9e06-41b4c409f6ed",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 33 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "324af25c-f698-826d-b20c-81e06fe127ab",
+      "col_1": "Kotlin in Action",
+      "col_2": "https://amzn.in/d/0b6W4PFu",
+      "col_3": "Dmitry Jemerov, Svetlana Isakova",
+      "col_4": "Guide to Kotlin for experienced Java developers, from the language basics through building applications for the JVM and Android devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "113af25c-f698-8384-a54e-8166aaf04e02",
+      "col_1": "Kotlin for Android App Development",
+      "col_2": "https://amzn.in/d/0dGN5WP7",
+      "col_3": "Peter Sommerhoff",
+      "col_4": "Practical guide to building Android apps with Kotlin, using hands-on examples to teach both the language and the platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "843af25c-f698-8206-83d6-819aaa976ada",
+      "col_1": "Head First Android Development",
+      "col_2": "https://amzn.in/d/0chP6scY",
+      "col_3": "Dawn Griffiths, David Griffiths",
+      "col_4": "Visual, hands-on introduction to building Android apps, written in the Head First style with exercises and puzzles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad0af25c-f698-83bd-8748-01a22cef3613",
+      "col_1": "Atomic Kotlin",
+      "col_2": "https://amzn.in/d/0eKd6QDF",
+      "col_3": "Bruce Eckel, Svetlana Isakova",
+      "col_4": "Introduction to Kotlin through short, focused lessons with exercises, suited to beginners and to developers new to the language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb9af25c-f698-837e-ac8f-012f83772711",
+      "col_1": "Androids: The Team That Built the Android Operating System",
+      "col_2": "https://amzn.in/d/02gCmjbr",
+      "col_3": "Chet Haase",
+      "col_4": "Insider story of how Android was created, told by a member of the team, so it is a history book and not a coding guide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "652af25c-f698-82cf-a5c1-0114c3934bf2",
+      "col_1": "Android Programming: The Big Nerd Ranch Guide",
+      "col_2": "https://amzn.in/d/0hl8QfcG",
+      "col_3": "Bill Phillips, Chris Stewart, Kristin Marsicano, Brian Gardner",
+      "col_4": "Hands-on tutorial that teaches Android development by building real apps, with exercises and clear explanations of key concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e35af25c-f698-826e-b0a2-01b2fcb9ed14",
+      "col_1": "Android Cookbook",
+      "col_2": "https://amzn.in/d/0f6XrZSx",
+      "col_3": "Ian Darwin",
+      "col_4": "Recipe-style collection of solutions to common Android development problems, from user interfaces to data storage and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da9af25c-f698-8373-b92f-816fd30a3028",
+      "col_1": "Android Application Development All-in-One for Dummies",
+      "col_2": "https://amzn.in/d/07mdLlRw",
+      "col_3": "Barry Burd",
+      "col_4": "Beginner-friendly, multi-part guide to building Android apps, covering Android Studio, user interfaces, and core app components.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

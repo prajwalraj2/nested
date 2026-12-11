@@ -1,0 +1,103 @@
+{
+  "slug": "eventstreaming",
+  "notionId": "8c4af25c-f698-825d-a558-819abe7ecb88",
+  "dbId": "014af25c-f698-83b8-b86a-01bbe2aa037b",
+  "pageId": "1df9e02e-4603-4e82-9a87-82cd8427be2b",
+  "pageTitle": "Real-Time Event Streaming & Webhooks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "157af25c-f698-8252-8560-019dc2f628d5",
+      "col_1": "Goldsky Mirror",
+      "col_2": "https://docs.goldsky.com/mirror/introduction",
+      "col_3": "Synchronizes indexed on-chain data into external databases and data systems, including supported SQL databases and streaming destinations. Useful for keeping application databases updated without building and maintaining a custom indexing pipeline. Goldsky+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "235af25c-f698-8207-8cb4-019c5ef38be2",
+      "col_1": "QuickNode Streams",
+      "col_2": "https://www.quicknode.com/docs/streams",
+      "col_3": "Streams historical and real-time blockchain data through configurable pipelines, with filtering, backfills, and destinations such as webhooks, PostgreSQL, Kafka, and cloud storage. Best for continuous data ingestion rather than simple notifications. Quicknode Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80baf25c-f698-82c5-b9ac-81897e33a909",
+      "col_1": "Alchemy Webhooks",
+      "col_2": "https://www.alchemy.com/docs/reference/webhooks-overview",
+      "col_3": "Sends real-time HTTP notifications for supported on-chain activity, including wallet transfers, NFT transfers, and custom smart-contract events. Useful for deposit alerts, wallet trackers, and event-driven dApp backends. Alchemy Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ecaf25c-f698-82a1-82cb-813b4153cd40",
+      "col_1": "QuickNode Webhooks",
+      "col_2": "https://www.quicknode.com/docs/webhooks",
+      "col_3": "Delivers filtered blockchain events to your HTTP endpoint using configurable templates for wallet activity and contract events across supported networks. Suitable for notifications and event-triggered backend workflows. Quicknode Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5acaf25c-f698-835b-b893-016807694ea8",
+      "col_1": "Helius Webhooks",
+      "col_2": "https://www.helius.dev/docs/webhooks",
+      "col_3": "Delivers Solana transaction and account notifications, including parsed transaction data for supported event types. Useful for tracking wallet activity, token transfers, NFT events, and program interactions. Helius+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

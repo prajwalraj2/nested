@@ -1,0 +1,220 @@
+{
+  "slug": "books",
+  "notionId": "cd7af25c-f698-83c4-93ab-81257b56700a",
+  "dbId": "ef9af25c-f698-8303-b7ef-0114327a5b36",
+  "pageId": "78b8cc46-0acc-464b-ae89-4fae2453b141",
+  "pageTitle": "Books | E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 31 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cf4af25c-f698-82fa-9bb8-81756de478f8",
+      "col_1": "Serious Cryptography",
+      "col_2": "https://amzn.in/d/04uEo0vm",
+      "col_3": "Jean-Philippe Aumasson",
+      "col_4": "Practical introduction to modern cryptography, explaining how encryption, hashing, and key exchange work and where they fail.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b0af25c-f698-82be-8c39-811cc13debc1",
+      "col_1": "Black Hat Python",
+      "col_2": "https://amzn.in/d/02C8pmhu",
+      "col_3": "Justin Seitz, Tim Arnold",
+      "col_4": "Book on using Python for offensive security tasks, such as networking, scanning, and building security tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "595af25c-f698-8331-bfa3-81fb54125727",
+      "col_1": "Bug Bounty Bootcamp",
+      "col_2": "https://amzn.in/d/08ukOPXs",
+      "col_3": "Vickie Li",
+      "col_4": "Beginner-friendly guide to bug bounty hunting, covering how to find, exploit, and report vulnerabilities on bug bounty programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6faf25c-f698-8288-bfe3-01656c8049a5",
+      "col_1": "Ethical Hacking: A Hands-on Introduction to Breaking In",
+      "col_2": "https://amzn.in/d/04CTqNen",
+      "col_3": "Daniel G. Graham",
+      "col_4": "Hands-on introduction to ethical hacking, covering how to set up a lab and carry out attacks such as exploitation and post-exploitation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "655af25c-f698-82fd-add0-01c88efc24bb",
+      "col_1": "Real-World Bug Hunting",
+      "col_2": "https://amzn.in/d/0ethUjpc",
+      "col_3": "Peter Yaworski",
+      "col_4": "Field guide to web hacking that explains common vulnerability types through real, publicly disclosed bug bounty reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f6af25c-f698-8364-bfb1-810f7907d9bd",
+      "col_1": "The Web Application Hacker's Handbook",
+      "col_2": "https://amzn.in/d/02gI0cvp",
+      "col_3": "Dafydd Stuttard, Marcus Pinto",
+      "col_4": "In-depth guide to finding and exploiting security flaws in web applications, covering common vulnerability classes and testing techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "412af25c-f698-8263-9d74-81269f60266a",
+      "col_1": "Metasploit: The Penetration Tester's Guide",
+      "col_2": "https://amzn.in/d/09Z66oxs",
+      "col_3": "David Kennedy, Jim O'Gorman, Devon Kearns, Mati Aharoni",
+      "col_4": "Guide to using Metasploit for vulnerability discovery, exploitation and penetration testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8321-9df4-0118f4cfd3c5",
+      "col_1": "Penetration Testing",
+      "col_2": "https://amzn.in/d/0fp9m5C7",
+      "col_3": "Georgia Weidman",
+      "col_4": "Beginner-to-intermediate introduction to penetration testing, including labs and practical attack techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "342af25c-f698-82ba-9c6e-8152e0542368",
+      "col_1": "Security Engineering",
+      "col_2": "https://amzn.in/d/05smexS6",
+      "col_3": "Ross Anderson",
+      "col_4": "Comprehensive security-engineering reference covering systems, authentication, economics, human factors and real-world security failures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d01af25c-f698-82b3-8943-81be3ea07961",
+      "col_1": "The Art Of Invisibility",
+      "col_2": "https://amzn.in/d/5Ev1EQY",
+      "col_3": "Kevin Mitnick",
+      "col_4": "The World's Most Famous Hacker Teaches You How to Be Safe in the Age of Big Brother and Big Data",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f2af25c-f698-83e5-8bd7-81f216cbce1e",
+      "col_1": "Rtfm: Red Team Field Manual",
+      "col_2": "https://amzn.in/d/0mUhgL1",
+      "col_3": "Ben Clark",
+      "col_4": "The Red Team Field Manual (RTFM) is a no fluff, but thorough reference guide for serious Red Team members who routinely find themselves on a mission without Google or the time to scan through a man page. The RTFM contains the basic syntax for commonly used Linux and Windows command line tools, but it also encapsulates unique use cases for powerful tools such as Python and Windows PowerShell.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "593af25c-f698-8309-ba62-01637095254c",
+      "col_1": "Computer Hacking Beginners Guide",
+      "col_2": "https://amzn.in/d/hG5KzEx",
+      "col_3": "Alan T. Norman",
+      "col_4": "This book will teach you how you can protect yourself from most common hacking attacks -- by knowing how hacking actually works.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "303af25c-f698-83c7-9adb-01121b13f88a",
+      "col_1": "The Hacker Playbook 3: Practical Guide to Penetration Testing",
+      "col_2": "https://amzn.in/d/15fKt2m",
+      "col_3": "Peter Kim",
+      "col_4": "The main purpose of this book is to answer questions as to why things are still broken. For instance, with all the different security products, secure code reviews, defense in depth, and penetration testing requirements, how are we still seeing massive security breaches happening to major corporations and governments?",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29caf25c-f698-8294-9c74-81d9cf582288",
+      "col_1": "Linux Basics For Hackers",
+      "col_2": "https://amzn.in/d/9HKHYES",
+      "col_3": "OccupyTheWeb",
+      "col_4": "A practical, tutorial-style book uses the Kali Linux distribution to teach Linux basics with a focus on how hackers would use them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ddaf25c-f698-82a3-a0fb-817952f62255",
+      "col_1": "Hacking: The Art of Exploitation",
+      "col_2": "https://amzn.in/d/cuX8sXL",
+      "col_3": "Jon Erickson",
+      "col_4": "This book start its level from noob in the starting to a pro hacker till you reach its end. Dont skip any content as the level of the book rises topic by topic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d82af25c-f698-8272-a814-813339cb6318",
+      "col_1": "The Basics of Hacking and Penetration Testing",
+      "col_2": "https://amzn.in/d/92vFLIC",
+      "col_3": "Patrick Engebretson",
+      "col_4": "Ethical Hacking and Penetration Testing Made Easy",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e20af25c-f698-8246-a5f7-0152bcf132b1",
+      "col_1": "Advanced Penetration Testing",
+      "col_2": "https://amzn.in/d/006DHYeb",
+      "col_3": "Wil Allsopp",
+      "col_4": "Advanced penetration-testing concepts for assessing complex networks and applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

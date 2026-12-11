@@ -1,0 +1,124 @@
+{
+  "slug": "subreddits",
+  "notionId": "f8baf25c-f698-82f1-8ad9-01c432ad503d",
+  "dbId": "afdaf25c-f698-8396-b5b4-81a5a10e1fab",
+  "pageId": "b7a1cb30-b17c-4ad1-b86b-134ff3a364e3",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothig",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "70caf25c-f698-8257-9eb5-014d979e98eb",
+      "col_1": "r/androiddev",
+      "col_2": "https://www.reddit.com/r/androiddev/",
+      "col_3": "Primary community for Android developers covering Kotlin, Java, Android Studio, Jetpack, architecture, testing, APIs, and app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e51af25c-f698-8396-a0f4-0119afa71e50",
+      "col_1": "r/android_devs",
+      "col_2": "https://www.reddit.com/r/android_devs/",
+      "col_3": "Android development community for development questions, Kotlin, Jetpack, Google Play, and app development practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea9af25c-f698-838f-b4d5-0131b54467ed",
+      "col_1": "r/Kotlin",
+      "col_2": "https://www.reddit.com/r/Kotlin/",
+      "col_3": "Kotlin programming community covering the language, libraries, tooling, and Kotlin Multiplatform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddbaf25c-f698-8230-89f3-01bb0eb48955",
+      "col_1": "r/programming",
+      "col_2": "https://www.reddit.com/r/programming/",
+      "col_3": "Broad programming community covering software development topics relevant to Android developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "393af25c-f698-8388-8a05-01dfe9682054",
+      "col_1": "r/java",
+      "col_2": "https://www.reddit.com/r/java/",
+      "col_3": "Java programming community useful for Android developers working with Java-based Android applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b64af25c-f698-83f2-b8ec-81c48ebcfc21",
+      "col_1": "r/AppDevelopers",
+      "col_2": "https://www.reddit.com/r/AppDevelopers/",
+      "col_3": "Broader app development community covering mobile development, publishing, monetization, and developer topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c5af25c-f698-8326-9366-8123ee5d96f0",
+      "col_1": "r/learnprogramming",
+      "col_2": "https://www.reddit.com/r/learnprogramming/",
+      "col_3": "Programming-learning community useful for beginners developing the programming foundations needed for Android development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b22af25c-f698-832f-88f7-011a750e81db",
+      "col_1": "r/mAndroidDev",
+      "col_2": "https://www.reddit.com/r/mAndroidDev/",
+      "col_3": "Android and mobile development community covering apps, development questions, and related technologies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

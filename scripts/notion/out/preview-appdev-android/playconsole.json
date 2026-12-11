@@ -1,0 +1,117 @@
+{
+  "slug": "playconsole",
+  "notionId": "019af25c-f698-8288-9566-819bb4833583",
+  "dbId": "cecaf25c-f698-835c-8a37-81a721483e47",
+  "pageId": "257b08a8-c62b-444d-b5d7-48b76473d345",
+  "pageTitle": "Google Play Console & Publishing Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "23daf25c-f698-8283-a3ba-0138a61fa577",
+      "col_1": "Google Play Android Developer Verification",
+      "col_2": "https://developer.android.com/developer-verification",
+      "col_3": "Official information and guidance on Android developer verification requirements. Relevant to developers preparing for distribution and compliance requirements across Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "086af25c-f698-83c0-9fbe-019936a2c2b5",
+      "col_1": "Play App Signing",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9842756",
+      "col_3": "Google Play's app-signing service, which manages the app-signing key and signs APKs delivered to users. Developers upload app bundles signed with their upload key.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "591af25c-f698-83ac-a301-011830df902f",
+      "col_1": "Google Play Developer API",
+      "col_2": "https://developers.google.com/android-publisher",
+      "col_3": "API for automating app edits, uploading releases, managing release tracks, and integrating Google Play publishing into custom workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-82d5-be68-81bd70169051",
+      "col_1": "Google Play Console Help Center",
+      "col_2": "https://support.google.com/googleplay/android-developer/",
+      "col_3": "Guidance on app setup, policy compliance, store listings, testing tracks, publishing, payments, and account management. Useful for resolving submission and release issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "527af25c-f698-8392-8495-01bbcc0cdf6f",
+      "col_1": "Android App Bundle (AAB)",
+      "col_2": "https://developer.android.com/guide/app-bundle",
+      "col_3": "Official publishing format that lets Google Play generate optimized APKs for different device configurations. The standard format for new Google Play apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "260af25c-f698-830f-94ff-81233814e45e",
+      "col_1": "Internal App Sharing",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9844679",
+      "col_3": "Lets developers share APKs and app bundles with testers through Google Play without setting up a full testing release.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "154af25c-f698-832d-9977-010c67acb9c7",
+      "col_1": "Google Play Console",
+      "col_2": "https://play.google.com/console/",
+      "col_3": "Main dashboard for creating app listings, uploading AAB files, managing testing and production releases, configuring app access, and reviewing publishing status.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

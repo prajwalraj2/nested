@@ -1,0 +1,110 @@
+{
+  "slug": "interactiveprototypes",
+  "notionId": "7e0af25c-f698-8344-b252-812538b2d504",
+  "dbId": "74eaf25c-f698-8218-8f99-01b73c28b498",
+  "pageId": "00e02b68-f8f5-4112-98ee-61c9d4640baf",
+  "pageTitle": "Interactive Prototypes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d03af25c-f698-83a7-b9b7-8176a9b3fa41",
+      "col_1": "Axure RP",
+      "col_2": "https://www.axure.com/",
+      "col_3": "Complex interface flows and conditional interactions",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17faf25c-f698-83ef-b245-819e26a9d456",
+      "col_1": "ProtoPie",
+      "col_2": "https://www.protopie.io/",
+      "col_3": "Logic-driven interactive UI prototypes",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df0af25c-f698-8261-b2f5-8160aab40e16",
+      "col_1": "Penpot",
+      "col_2": "https://penpot.app/",
+      "col_3": "Open-source UI design and prototyping",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c1af25c-f698-827d-8117-01e303f9d68e",
+      "col_1": "Figma Prototyping",
+      "col_2": "https://www.figma.com/prototyping/",
+      "col_3": "Clickable menus and screen flows",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74caf25c-f698-8367-8539-01a89e9445c0",
+      "col_1": "LottieFiles",
+      "col_2": "https://lottiefiles.com/",
+      "col_3": "UI animation previews and motion assets",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff0af25c-f698-82f8-9e6e-81a95aa2bdf2",
+      "col_1": "Rive",
+      "col_2": "https://rive.app/",
+      "col_3": "Interactive animations and state machines",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

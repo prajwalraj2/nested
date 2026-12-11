@@ -1,0 +1,103 @@
+{
+  "slug": "hybridframeworks",
+  "notionId": "8b4af25c-f698-83c0-a2f9-01e2f4dca9fd",
+  "dbId": "3c1af25c-f698-8246-83b0-812c45fb620d",
+  "pageId": "ae689b4a-7901-4c28-9ed8-f9a7e74cae8d",
+  "pageTitle": "Hybrid App Development Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ec7af25c-f698-82f3-9ddf-81bedcfc233b",
+      "col_1": "NSB/AppStudio",
+      "col_2": "https://www.nsbasic.com/",
+      "col_3": "Development environment for creating web and mobile applications using JavaScript or BASIC, with visual design tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c2af25c-f698-8352-8b97-01cec8e02bf2",
+      "col_1": "Capacitor",
+      "col_2": "https://capacitorjs.com/",
+      "col_3": "Native runtime for turning web applications into mobile apps with access to device features through plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "092af25c-f698-8272-bb7a-811bf531661d",
+      "col_1": "Onsen UI",
+      "col_2": "https://onsen.io/",
+      "col_3": "UI framework for building hybrid mobile and web apps with HTML, CSS, and JavaScript, with components styled for iOS and Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fdaf25c-f698-8244-b165-819d1cd239be",
+      "col_1": "Monaca",
+      "col_2": "https://monaca.io/",
+      "col_3": "Hybrid mobile app development platform offering a cloud IDE, debugging tools, and cloud builds using Apache Cordova.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "826af25c-f698-821b-b476-8105a4e2219f",
+      "col_1": "VoltBuilder",
+      "col_2": "https://volt.build/",
+      "col_3": "Cloud-based build service for packaging Cordova and Capacitor projects into mobile app binaries.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

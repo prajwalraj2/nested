@@ -1,0 +1,110 @@
+{
+  "slug": "shotplanning",
+  "notionId": "361af25c-f698-8304-bf4c-81d977dcc45d",
+  "dbId": "a61af25c-f698-8265-b976-81a7a4602290",
+  "pageId": "9cb90165-cf52-4dba-bca0-39bbe7f7d097",
+  "pageTitle": "Shot Lists & Production Planning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9a1af25c-f698-82e4-95fe-81b3559b6a96",
+      "col_1": "ftrack",
+      "col_2": "https://www.ftrack.com/",
+      "col_3": "Production tracking and collaboration platform for animation and VFX teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0aaf25c-f698-8259-8cdf-015015a95d2e",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/",
+      "col_3": "Supports shot planning, script-based scheduling, and production coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "211af25c-f698-8208-915b-8159ed91886c",
+      "col_1": "ShotGrid",
+      "col_2": "https://www.autodesk.com/products/flow-production-tracking/overview",
+      "col_3": "Production-tracking platform for managing VFX shots, tasks, reviews, and project progress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "111af25c-f698-83fc-beed-01421a51a2a1",
+      "col_1": "StudioBinder",
+      "col_2": "https://www.studiobinder.com/",
+      "col_3": "Creates shot lists, call sheets, schedules, and production documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e32af25c-f698-8343-9123-019f7d5d22ad",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Coordinates production schedules, departments, tasks, and project information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84faf25c-f698-82c7-b548-012d25334f60",
+      "col_1": "Kitsu",
+      "col_2": "https://www.cg-wire.com/kitsu",
+      "col_3": "Production-tracking platform for managing shots, assets, tasks, and reviews in animation and VFX projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

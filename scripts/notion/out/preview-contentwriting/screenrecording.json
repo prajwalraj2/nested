@@ -1,0 +1,156 @@
+{
+  "slug": "screenrecording",
+  "notionId": "420af25c-f698-802f-8b34-ddaf6627ce50",
+  "dbId": "9c7af25c-f698-8304-ad7e-010ab7638895",
+  "pageId": "36ae1f1e-abf3-476e-bfc2-af1d8a01c045",
+  "pageTitle": "Screen Recording Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing Models",
+      "notionName": "Pricing Models",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "667af25c-f698-8319-96b0-81ce7a24bdbd",
+      "col_1": "Loom",
+      "col_2": "https://www.loom.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Screen and camera recording tool for creating quick video messages, tutorials, product demos, and team updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "250af25c-f698-82a1-8afe-011b2619ec5a",
+      "col_1": "FocuSee",
+      "col_2": "https://focusee.imobie.com/",
+      "col_3": "Only Paid Plans ",
+      "col_4": "AI-powered screen recorder for creating polished product demos, tutorials, presentations, and walkthrough videos with automatic zooms and effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "473af25c-f698-8255-9f38-0194b6ea4cf3",
+      "col_1": "Clueso",
+      "col_2": "https://www.clueso.io/features/screen-recorder",
+      "col_3": "Free Plan Available",
+      "col_4": "AI-powered screen recorder that turns screen recordings into polished product videos and documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71aaf25c-f698-8291-bb3f-81765d7482c1",
+      "col_1": "Pane",
+      "col_2": "https://pane.studio/",
+      "col_3": "Free Plan Available",
+      "col_4": "Screen recording tool focused on creating clean, polished product demos and visual walkthroughs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-83ac-86fd-0195a70236c1",
+      "col_1": "Motion",
+      "col_2": "https://www.motion.software/",
+      "col_3": "Free Plan Available",
+      "col_4": "Screen recording and video creation tool designed for capturing, editing, and enhancing professional screen recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a61af25c-f698-8330-8f41-818ce3c3a1c5",
+      "col_1": "DreamCut",
+      "col_2": "https://dreamcut.ai/",
+      "col_3": "Free Trial Available",
+      "col_4": "AI-powered video recording and editing platform for creating screen recordings, tutorials, presentations, and other videos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d33af25c-f698-827c-8330-81b84e834174",
+      "col_1": "Boom",
+      "col_2": "https://www.boomvideo.app/",
+      "col_3": "Free Plan Available",
+      "col_4": "Screen recording tool for quickly creating and sharing video walkthroughs, tutorials, and visual explanations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "383af25c-f698-83e5-9988-8126b02a2a4e",
+      "col_1": "OBS Studio",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Available For Free",
+      "col_4": "Free, open-source recording and live-streaming software for capturing screens, windows, cameras, and audio with advanced controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9eaf25c-f698-83c3-a5b2-816cb4f07eb9",
+      "col_1": "Screen Studio",
+      "col_2": "https://screen.studio/",
+      "col_3": "Only Paid Plans ",
+      "col_4": "Screen recording tool for creating polished tutorials and demos with automatic zooms, cursor effects, and smooth animations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

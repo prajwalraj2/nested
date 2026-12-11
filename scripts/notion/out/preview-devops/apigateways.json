@@ -1,0 +1,166 @@
+{
+  "slug": "apigateways",
+  "notionId": "f9eaf25c-f698-83a8-93d0-016aba256de9",
+  "dbId": "c58af25c-f698-82ef-b5d0-811db4bf0780",
+  "pageId": "e8355252-63ff-493c-9cc7-b62bfacba9a0",
+  "pageTitle": "API Gateways",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d28af25c-f698-83c5-95cf-0153ddbce898",
+      "col_1": "MuleSoft Anypoint API Manager",
+      "col_2": "https://www.mulesoft.com/platform/api",
+      "col_3": "API management platform for securing, governing, and managing APIs across environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2feaf25c-f698-83a3-be0b-81e0189e9779",
+      "col_1": "WSO2 API Manager",
+      "col_2": "https://wso2.com/api-manager/",
+      "col_3": "Enterprise API management platform for publishing, securing, governing, and monitoring APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6caaf25c-f698-82e4-b888-81f83bb739ce",
+      "col_1": "Gloo Gateway",
+      "col_2": "https://www.solo.io/products/gloo-gateway",
+      "col_3": "Kubernetes-native API gateway and ingress solution built around Envoy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "370af25c-f698-83ec-be2a-81dad10eb26d",
+      "col_1": "HAProxy Enterprise",
+      "col_2": "https://www.haproxy.com/products/haproxy-enterprise",
+      "col_3": "Enterprise traffic management platform with API gateway capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcaaf25c-f698-82ed-9e62-81d42f4e399b",
+      "col_1": "Envoy Gateway",
+      "col_2": "https://gateway.envoyproxy.io/",
+      "col_3": "Kubernetes-native API gateway built on the Envoy Proxy data plane.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "179af25c-f698-8215-ae17-01b67bdf3d47",
+      "col_1": "KrakenD",
+      "col_2": "https://www.krakend.io/",
+      "col_3": "High-performance API gateway and backend-for-frontend platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f4af25c-f698-834e-bd8d-01cedf533364",
+      "col_1": "Apache APISIX",
+      "col_2": "https://apisix.apache.org/",
+      "col_3": "Open-source, high-performance cloud-native API gateway built on NGINX and etcd.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce4af25c-f698-82c4-aa24-01d3427c305d",
+      "col_1": "Gravitee",
+      "col_2": "https://www.gravitee.io/",
+      "col_3": "API management platform covering gateways, policies, security, and developer portals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b73af25c-f698-835e-b4c5-8124f128bb22",
+      "col_1": "Tyk",
+      "col_2": "https://tyk.io/",
+      "col_3": "Open-source and enterprise API gateway with API management and security features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-8218-a182-81e43f6d80ff",
+      "col_1": "Google Apigee",
+      "col_2": "https://cloud.google.com/apigee",
+      "col_3": "Enterprise API management platform for designing, securing, deploying, and analyzing APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0baf25c-f698-8355-8de4-01a073d3a819",
+      "col_1": "Azure API Management",
+      "col_2": "https://azure.microsoft.com/products/api-management",
+      "col_3": "Managed API gateway and API lifecycle management platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d4af25c-f698-82fa-be21-81988c2b272f",
+      "col_1": "AWS API Gateway",
+      "col_2": "https://aws.amazon.com/api-gateway/",
+      "col_3": "Fully managed service for creating, publishing, securing, and monitoring APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "341af25c-f698-83f3-ac83-01b900b46a27",
+      "col_1": "Traefik Hub",
+      "col_2": "https://traefik.io/traefik-hub/",
+      "col_3": "Cloud-native API gateway and application networking platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "151af25c-f698-834e-bbec-811a2fe316d5",
+      "col_1": "Kong Gateway",
+      "col_2": "https://konghq.com/products/kong-gateway",
+      "col_3": "Cloud-native API gateway for traffic management, authentication, security, and observability.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

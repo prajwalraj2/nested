@@ -1,0 +1,138 @@
+{
+  "slug": "gamesdks",
+  "notionId": "cfbaf25c-f698-8374-900f-01975bb91bf8",
+  "dbId": "fd8af25c-f698-83ff-97ce-8156e03ddafe",
+  "pageId": "c518324d-530e-44d0-b0c8-fa2d93a20e62",
+  "pageTitle": "Game Development SDKs & Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best suited for",
+      "notionName": "Best suited for",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "55faf25c-f698-834f-80a2-817e8e5093fc",
+      "col_1": "Flecs",
+      "col_2": "https://www.flecs.dev/",
+      "col_3": "ECS architecture for custom engines",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25baf25c-f698-82ac-bcdb-81be259f899f",
+      "col_1": "SDL",
+      "col_2": "https://www.libsdl.org/",
+      "col_3": "Low-level cross-platform game foundations",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "892af25c-f698-83de-b3bf-813cb7b8272f",
+      "col_1": "Box2D",
+      "col_2": "https://box2d.org/",
+      "col_3": "2D physics simulation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2faf25c-f698-83c3-b3d3-01ad54fc84b1",
+      "col_1": "Phaser",
+      "col_2": "https://phaser.io/",
+      "col_3": "2D browser games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c00af25c-f698-83bc-90c9-810545ec17b3",
+      "col_1": "Three.js",
+      "col_2": "https://threejs.org/",
+      "col_3": "Browser-based 3D graphics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c2af25c-f698-8308-864c-81fbfa9a9e02",
+      "col_1": "MonoGame",
+      "col_2": "https://monogame.net/",
+      "col_3": "C# cross-platform game development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c8af25c-f698-82fd-a072-016001e28af7",
+      "col_1": "raylib",
+      "col_2": "https://www.raylib.com/",
+      "col_3": "Beginner-friendly C game programming",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "503af25c-f698-838e-97cb-81e0fc891e1c",
+      "col_1": "SFML",
+      "col_2": "https://www.sfml-dev.org/",
+      "col_3": "C++ multimedia and 2D games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc2af25c-f698-82b0-b924-0147c7895d9b",
+      "col_1": "libGDX",
+      "col_2": "https://libgdx.com/",
+      "col_3": "Java-based cross-platform games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49faf25c-f698-83a1-b65a-0155b3954a14",
+      "col_1": "PixiJS",
+      "col_2": "https://pixijs.com/",
+      "col_3": "Browser-based 2D rendering",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

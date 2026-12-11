@@ -1,0 +1,110 @@
+{
+  "slug": "mcpservers",
+  "notionId": "ea4af25c-f698-82fd-8798-016b65110ee0",
+  "dbId": "418af25c-f698-83c1-936d-01db8f19c288",
+  "pageId": "f186cc7d-bfa2-4332-ade2-944adb6cb8ef",
+  "pageTitle": "MCP Servers for Writers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-802a-a1f3-e7dc0f8b3180",
+      "col_1": "Substack MCP Server",
+      "col_2": "https://support.substack.com/hc/en-us/articles/50834026608916-How-to-connect-Substack-to-your-AI-Assistant",
+      "col_3": "Allows AI assistants to connect with Substack, helping writers work with their publication content and newsletter workflows, manage writing-related tasks, and streamline content publishing activities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d6af25c-f698-8367-af60-0191714780e9",
+      "col_1": "Google Drive MCP Server",
+      "col_2": "https://developers.google.com/workspace/drive/api/guides/configure-mcp-server",
+      "col_3": "Provides MCP-based access to files and documents, useful for retrieving research material and working with writing resources stored in Google Drive.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7beaf25c-f698-8281-ac4c-016860ae955d",
+      "col_1": "Notion MCP Server",
+      "col_2": "https://developers.notion.com/guides/mcp/overview",
+      "col_3": "Connects AI assistants with Notion so writers can search, read, create, and update documents, notes, databases, and content workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-82a2-8468-01886ca4ab5b",
+      "col_1": "Obsidian MCP Server",
+      "col_2": "https://mcpservers.org/servers/dbmcco/obsidian-mcp",
+      "col_3": "Obsidian MCP Server connects Obsidian with AI assistants through the Model Context Protocol (MCP), allowing AI tools to securely access, search, and work with notes in your Obsidian vault. This helps content writers retrieve research, organize ideas, and create or update content more efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78caf25c-f698-83f9-a38c-015e8f1ad392",
+      "col_1": "Slack MCP Server",
+      "col_2": "https://slack.com/intl/en-in/help/articles/48855576908307-Guide-to-Model-Context-Protocol-in-Slack",
+      "col_3": "Connects AI assistants to Slack conversations and workspace information, helping writers search discussions, retrieve content ideas, gather feedback, and access information shared across teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb2af25c-f698-834d-a56e-8159a67ee194",
+      "col_1": "Gumroad MCP Server",
+      "col_2": "https://mcpservers.org/servers/rmarescu/gumroad-mcp",
+      "col_3": "Connects AI assistants to Gumroad, enabling access to product and sales-related information. Useful for writers creating or managing digital products, ebooks, writing templates, and other content-based offerings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

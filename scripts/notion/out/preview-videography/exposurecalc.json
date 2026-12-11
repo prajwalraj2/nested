@@ -1,0 +1,124 @@
+{
+  "slug": "exposurecalc",
+  "notionId": "224af25c-f698-82c4-a311-01b6d179f064",
+  "dbId": "7e1af25c-f698-83e3-80c4-018a4812d517",
+  "pageId": "fa8c9d72-1269-45a9-87a7-638493a0b7c2",
+  "pageTitle": "Exposure, Shutter Speed, ISO & Frame Rate Calculators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ab9af25c-f698-8362-b88a-81c69f1240d4",
+      "col_1": "TNAADO Shutter Angle Calculator",
+      "col_2": "https://tools.tnaado.ca/video/shutter-angle-180-degree-rule-calculator/",
+      "col_3": "Converts frame rate and shutter angle to exposure time and helps compare shutter-speed settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96eaf25c-f698-82e1-b412-0116bd3a1c4a",
+      "col_1": "Tools for Film — Exposure / Shutter / Focal Length",
+      "col_2": "https://www.toolsforfilm.com/tools/exposure",
+      "col_3": "Converts shutter angle to shutter speed and provides exposure-related calculations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "430af25c-f698-83d7-ad4b-0111ab354b58",
+      "col_1": "AuraFocusStudio Calculators",
+      "col_2": "https://aurafocusstudio.com/tools/",
+      "col_3": "Simple shutter-angle, ND-filter, aspect-ratio and video-storage calculators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d93af25c-f698-82c4-994f-8121871c1717",
+      "col_1": "Cinematography.tools",
+      "col_2": "https://www.cinematography.tools/",
+      "col_3": "Exposure calculator using light level, ISO, aperture, shutter angle, frame rate and ND filtration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d54af25c-f698-82e4-8c06-011ba38fcd7f",
+      "col_1": "CineMath Calculators",
+      "col_2": "https://www.cinemath.app/calculators",
+      "col_3": "Exposure and ND-filter calculations, plus other filmmaking math tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eadaf25c-f698-82e9-b7e4-815282c79bd6",
+      "col_1": "ARRI",
+      "col_2": "https://www.arri.com/",
+      "col_3": "Professional camera and lighting technical resources for production crews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e17af25c-f698-8310-a67f-0116e40bc211",
+      "col_1": "Aputure",
+      "col_2": "https://www.aputure.com/",
+      "col_3": "Lighting equipment and technical resources that can help with exposure and lighting workflow planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20caf25c-f698-827d-bf02-01de93fdc390",
+      "col_1": "CinePrecise",
+      "col_2": "https://apps.apple.com/us/app/cineprecise/id6762513575",
+      "col_3": "iPhone filmmaking toolkit with exposure, ND, shutter-angle, focus, frame-rate and other on-set calculations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

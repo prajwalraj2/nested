@@ -1,0 +1,103 @@
+{
+  "slug": "apisecurity",
+  "notionId": "d63af25c-f698-82b6-b375-811f2e648df0",
+  "dbId": "667af25c-f698-838a-952c-8138d87a4f70",
+  "pageId": "d76faa22-7d7e-40d5-bbcc-056fef0838a3",
+  "pageTitle": "API Security Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3a4af25c-f698-83b4-8b51-81f75a54889c",
+      "col_1": "Schemathesis",
+      "col_2": "https://schemathesis.github.io/",
+      "col_3": "Generates API test cases from OpenAPI and GraphQL schemas to uncover unexpected behavior, edge cases, and contract violations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c1af25c-f698-82ba-a21b-819ca6cb4ec2",
+      "col_1": "OWASP API Security Testing Framework (ASTF)",
+      "col_2": "https://owasp.github.io/www-project-api-security-testing-framework/",
+      "col_3": "Open-source framework for automated API security tests covering common API risks, including authorization weaknesses and injection issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "390af25c-f698-837a-859a-018330344ebf",
+      "col_1": "42Crunch API Security Platform",
+      "col_2": "https://42crunch.com/api-security-testing.html",
+      "col_3": "Audits API definitions and dynamically tests running APIs for security weaknesses, with integrations for development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98baf25c-f698-8370-b501-01da02205aed",
+      "col_1": "OWASP crAPI",
+      "col_2": "https://github.com/OWASP/crAPI",
+      "col_3": "Intentionally vulnerable API training application for practicing API security testing against realistic examples in a controlled lab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57eaf25c-f698-83e9-9bb6-817b4bbedc99",
+      "col_1": "Postman Security Workspace",
+      "col_2": "https://www.postman.com/postman/postman-security-workspace/overview",
+      "col_3": "Provides security-focused API testing collections, including checks for common API vulnerabilities and TLS configurations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

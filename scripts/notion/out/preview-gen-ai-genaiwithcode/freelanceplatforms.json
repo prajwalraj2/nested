@@ -1,0 +1,188 @@
+{
+  "slug": "freelanceplatforms",
+  "notionId": "72eaf25c-f698-832b-9a68-81b1a21cfadb",
+  "dbId": "5aaaf25c-f698-82bb-b671-01dc01e14fc0",
+  "pageId": "86f408a1-86f7-4f9c-8963-e2e363eb1ddc",
+  "pageTitle": "Freelance Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Platform Name",
+      "notionName": "Platform Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "49daf25c-f698-835b-b566-01895ca4cbef",
+      "col_1": "Truelancer",
+      "col_2": "https://www.truelancer.com/",
+      "col_3": "IN",
+      "col_4": "Freelance marketplace for AI development, machine learning projects, AI chatbots, Generative AI applications, and intelligent automation solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b15af25c-f698-823a-8add-017dbdab8019",
+      "col_1": "Toptal",
+      "col_2": "https://www.toptal.com/",
+      "col_3": "ALL",
+      "col_4": "Premium freelance network connecting experienced AI engineers, machine learning specialists, and Generative AI developers with clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bdaf25c-f698-837c-acfa-012cc301eb1f",
+      "col_1": "PeoplePerHour",
+      "col_2": "https://www.peopleperhour.com/",
+      "col_3": "ALL",
+      "col_4": "Freelance marketplace for AI chatbot development, LLM integrations, AI automation, machine learning applications, and Generative AI solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfcaf25c-f698-839c-81fc-818425f41565",
+      "col_1": "Malt",
+      "col_2": "https://www.malt.com/freelancer",
+      "col_3": "GB",
+      "col_4": "Freelance network connecting AI developers, machine learning engineers, Generative AI specialists, and AI consultants with clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd8af25c-f698-8299-8d26-01eab93f6cec",
+      "col_1": "LaborX",
+      "col_2": "https://laborx.com/gigs/blockchain-and-crypto",
+      "col_3": "ALL",
+      "col_4": "Freelance marketplace for AI development, machine learning, AI automation, and Generative AI services, with cryptocurrency payment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-8259-b2e6-0150be3019b8",
+      "col_1": "Guru",
+      "col_2": "https://www.guru.com/",
+      "col_3": "ALL",
+      "col_4": "Platform for contract work in AI programming, machine learning, Generative AI applications, data science, and AI engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d29af25c-f698-830a-8071-0185eb4b7c7e",
+      "col_1": "Freelancer.com",
+      "col_2": "https://www.freelancer.com/",
+      "col_3": "ALL",
+      "col_4": "Marketplace for AI applications, LLM integrations, AI agents, machine learning solutions, and Generative AI development projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "711af25c-f698-8257-997c-01b99b482c37",
+      "col_1": "Freelancer",
+      "col_2": "https://www.freelancer.com/",
+      "col_3": "ALL",
+      "col_4": "Global marketplace for AI development, machine learning applications, AI-powered software, Generative AI, and intelligent automation projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "970af25c-f698-837d-9a9e-016b4be7e502",
+      "col_1": "Workana",
+      "col_2": "https://www.workana.com/",
+      "col_3": "ALL",
+      "col_4": "Freelance platform for AI development, machine learning, Generative AI applications, AI chatbots, and intelligent software projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b76af25c-f698-8211-b327-01cb6f58df4a",
+      "col_1": "Fiverr",
+      "col_2": "https://www.fiverr.com/",
+      "col_3": "ALL",
+      "col_4": "Freelance marketplace for AI chatbot development, Generative AI solutions, prompt engineering, AI automation, and machine learning services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "837af25c-f698-8382-9eea-014fbc7f7855",
+      "col_1": "Upwork",
+      "col_2": "https://www.upwork.com/",
+      "col_3": "ALL",
+      "col_4": "Freelance marketplace for AI agents, LLM applications, RAG systems, machine learning models, AI automation, and Generative AI engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1eaf25c-f698-83be-9f30-01c5b70e5349",
+      "col_1": "Contra",
+      "col_2": "https://contra.com/",
+      "col_3": "ALL",
+      "col_4": "Freelance platform for AI development, Generative AI applications, LLM integrations, AI agents, and machine learning projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f3af25c-f698-83e1-91c6-8152784bb18c",
+      "col_1": "Twine.net",
+      "col_2": "https://www.twine.net/",
+      "col_3": "ALL",
+      "col_4": "Freelance platform where developers can find AI engineering, machine learning, Generative AI, and AI-powered software development projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

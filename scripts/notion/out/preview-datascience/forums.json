@@ -1,0 +1,152 @@
+{
+  "slug": "forums",
+  "notionId": "b33af25c-f698-835c-aa51-81f196e58fbb",
+  "dbId": "5daaf25c-f698-8346-8b55-81d139e0bdd2",
+  "pageId": "14462b93-35de-467c-b2bd-f0db4218cbed",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "609af25c-f698-8238-997a-01a7664d273d",
+      "col_1": "Python Discussions",
+      "col_2": "https://discuss.python.org/",
+      "col_3": "Official Python discussion community covering Python development, ecosystem topics, libraries, and programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8aaf25c-f698-8259-ba52-819895820ae1",
+      "col_1": "Power BI Forum",
+      "col_2": "https://community.fabric.microsoft.com/t5/Power-BI-Community/ct-p/powerbi",
+      "col_3": "Official Power BI discussion community covering reports, dashboards, DAX, modeling, visualization, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81aaf25c-f698-8382-89f9-81b0237fdbd9",
+      "col_1": "Tableau Community",
+      "col_2": "https://community.tableau.com/",
+      "col_3": "Official Tableau community for visualization, dashboards, analytics, Tableau development, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f7af25c-f698-83be-8647-018afc2aca6a",
+      "col_1": "dbt Community",
+      "col_2": "https://discourse.getdbt.com/",
+      "col_3": "Discussion community around dbt, analytics engineering, data transformation, data modeling, and modern data stacks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec8af25c-f698-833d-a517-81aa696b9389",
+      "col_1": "Databricks Community",
+      "col_2": "https://community.databricks.com/t5/discussions/ct-p/Discussions",
+      "col_3": "Official community for data engineers, data scientists, AI practitioners, and Databricks users to ask questions and share best practices. (Databricks Community)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "410af25c-f698-829f-9d33-01aefb7968d4",
+      "col_1": "Data Community",
+      "col_2": "https://forum.data-community.org/latest",
+      "col_3": "Professional community for data engineers, architects, analytics engineers, BI professionals, and data leaders, with forums, webinars, and events. (Data Community)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f43af25c-f698-825c-9876-81d1b8e36601",
+      "col_1": "Cross Validated",
+      "col_2": "https://stats.stackexchange.com/",
+      "col_3": "Stack Exchange community focused on statistics, probability, statistical modeling, and quantitative methodology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d7af25c-f698-82cb-b3c6-816b1df527e1",
+      "col_1": "Nvidia Data Science & AI Forum",
+      "col_2": "https://forums.developer.nvidia.com/c/ai-data-science/data-science-of-the-day/323/none",
+      "col_3": "NVIDIA Developer Forums – Data Science of the Day is a community space for discussing data science trends, sharing insights, exploring AI/ML applications, and exchanging technical knowledge with developers and researchers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "049af25c-f698-827f-b4b6-0110c3752279",
+      "col_1": "Kaggle Discussions",
+      "col_2": "https://www.kaggle.com/discussions?sort=hotness",
+      "col_3": "Kaggle Discussions is a community forum where data science and machine learning enthusiasts share ideas, ask questions, discuss competitions, exchange knowledge, and collaborate on projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f1af25c-f698-829f-baf4-01a1e8f6e0da",
+      "col_1": "Data Science Stack Exchange",
+      "col_2": "https://datascience.stackexchange.com/",
+      "col_3": "Data Science Stack Exchange is a community-driven Q&A platform where data science professionals and learners ask questions, share knowledge, and find solutions related to statistics, machine learning, data analysis, and AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2faf25c-f698-8204-88df-819db5ec5beb",
+      "col_1": "RStudio Community",
+      "col_2": "https://forum.posit.co/",
+      "col_3": "Official Posit community for R, RStudio, Shiny, Quarto, Python interoperability, statistics, and data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a7af25c-f698-82b1-83f5-01a8ac558f56",
+      "col_1": "Python Forum",
+      "col_2": "https://python-forum.io/",
+      "col_3": "Community for Python programming questions, projects, troubleshooting, and learning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "events",
+  "notionId": "c94af25c-f698-82c1-885d-81369f96a3f5",
+  "dbId": "548af25c-f698-826a-a2e8-81898c38b850",
+  "pageId": "d2b33e0f-0c9b-403d-9ef1-43675e0a6539",
+  "pageTitle": "Events | Meetups | Conferences |Summits | Expo",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fc5af25c-f698-83e1-9625-0137efa085bf",
+      "col_1": "WeAreDevelopers",
+      "col_2": "https://www.wearedevelopers.com/",
+      "col_3": "WeAreDevelopers is a global technology platform connecting software developers, engineers, and tech professionals through industry insights, technical articles, learning resources, career opportunities, expert talks, and developer conferences. WeAreDevelopers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a7af25c-f698-8275-adc6-81f84f3b55c5",
+      "col_1": "JSConf",
+      "col_2": "https://jsconf.com/",
+      "col_3": "JavaScript conference ecosystem featuring events focused on JavaScript, web development, frontend, Node.js, and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07caf25c-f698-8313-9496-01880e5f6a33",
+      "col_1": "Devoxx",
+      "col_2": "https://devoxx.com/",
+      "col_3": "Major developer conference series covering Java, web technologies, cloud, architecture, programming, and modern software engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed0af25c-f698-829d-bda4-81a46f12be2e",
+      "col_1": "Open Source Summit",
+      "col_2": "https://events.linuxfoundation.org/open-source-summit-north-america/",
+      "col_3": "Large open-source technology event covering software development, cloud, containers, Linux, DevOps, and developer ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d86af25c-f698-8392-94df-01fabc6c945b",
+      "col_1": "All Things Open",
+      "col_2": "https://allthingsopen.org/",
+      "col_3": "Open-source and developer conference covering web development, cloud, DevOps, programming, open source, and modern software technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fbaf25c-f698-83a5-a5f2-81d0386d6f02",
+      "col_1": "API World",
+      "col_2": "https://apiworld.co/",
+      "col_3": "Conference and expo focused on APIs, microservices, backend development, integrations, API management, and application architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d40af25c-f698-826c-8a38-01ea1e9cc7ec",
+      "col_1": "DeveloperWeek",
+      "col_2": "https://www.developerweek.com/",
+      "col_3": "Large developer conference and expo covering web development, APIs, cloud, DevOps, AI, JavaScript, and software engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-83ec-9c62-81bbbd8c78fc",
+      "col_1": "NDC Conferences",
+      "col_2": "https://ndcconferences.com/",
+      "col_3": "Developer conference series covering web development, .NET, frontend, backend, cloud, architecture, DevOps, and software engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "537af25c-f698-8267-b02b-015ce6625430",
+      "col_1": "QCon",
+      "col_2": "https://qconferences.com/",
+      "col_3": "Software engineering conference series covering architecture, cloud, backend systems, frontend engineering, DevOps, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80aaf25c-f698-8399-9b29-8172a84b639b",
+      "col_1": "GOTO Conference",
+      "col_2": "https://gotopia.eu/",
+      "col_3": "Software development conference covering engineering, architecture, programming languages, DevOps, cloud, and modern software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe1af25c-f698-823d-8408-017cfcb387d4",
+      "col_1": "Collision",
+      "col_2": "https://collisionconf.com/",
+      "col_3": "Large technology conference covering startups, software, technology companies, AI, developer products, and digital innovation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a8af25c-f698-82ba-9b51-01b6ca03bdca",
+      "col_1": "Angular.dev Events",
+      "col_2": "https://angular.dev/events/v22",
+      "col_3": "Angular-focused events and conferences covering Angular development, ecosystem tools, architecture, and web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c66af25c-f698-83b3-93e3-01ca03e37a35",
+      "col_1": "Web Summit",
+      "col_2": "https://websummit.com/",
+      "col_3": "Large technology conference bringing together startups, developers, technology companies, entrepreneurs, and the wider technology ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4eaf25c-f698-835f-bc40-0142af9fd792",
+      "col_1": "Vue.js Amsterdam",
+      "col_2": "https://vuejs.amsterdam/",
+      "col_3": "Vue.js conference focused on Vue, Nuxt, frontend engineering, JavaScript, and modern web development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d27af25c-f698-825e-8d37-018dbe4d9b85",
+      "col_1": "Rails World",
+      "col_2": "https://rubyonrails.org/world",
+      "col_3": "Ruby on Rails conference focused on Rails development, web applications, framework evolution, and the Rails community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f06af25c-f698-82b0-aadd-81d85c7bd287",
+      "col_1": "React Summit",
+      "col_2": "https://reactsummit.com/",
+      "col_3": "Large React-focused conference covering React development, frontend engineering, architecture, and the broader React ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e42af25c-f698-828c-9138-018f3456da9d",
+      "col_1": "RubyConf",
+      "col_2": "https://rubyconf.org/",
+      "col_3": "Ruby developer conference covering Ruby, Rails, web application development, software engineering, and the Ruby ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68baf25c-f698-8323-8e74-8130790cfc22",
+      "col_1": "JSNation",
+      "col_2": "https://jsnation.com/",
+      "col_3": "JavaScript conference covering frontend development, Node.js, frameworks, tooling, and the modern JavaScript ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-838d-80ca-0114122fb4d6",
+      "col_1": "PyCon US",
+      "col_2": "https://us.pycon.org/",
+      "col_3": "Major Python conference with substantial coverage of Django, Flask, APIs, backend development, automation, and web technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "499af25c-f698-8246-b057-01ee9b1bce75",
+      "col_1": "React Conf",
+      "col_2": "https://conf.react.dev/",
+      "col_3": "Conference dedicated to React and the React ecosystem, with talks on modern frontend application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "184af25c-f698-82c1-b55d-0130e1a6148f",
+      "col_1": "DjangoCon US",
+      "col_2": "https://2026.djangocon.us/",
+      "col_3": "Django and Python web development conference covering Django applications, APIs, databases, architecture, and the Python ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "232af25c-f698-839e-9fc8-01e16818de12",
+      "col_1": "AWS re:Invent",
+      "col_2": "https://aws.amazon.com/events/reinvent/",
+      "col_3": "Major cloud conference covering AWS infrastructure, serverless applications, databases, deployment, APIs, and modern web application architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1eaf25c-f698-8209-bd77-012e4ac22740",
+      "col_1": "Laravel Live",
+      "col_2": "https://laracon.us/",
+      "col_3": "Laravel ecosystem event for PHP and Laravel developers covering application development, framework features, tooling, and ecosystem practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-82c5-af4b-017e6bc2dac5",
+      "col_1": "GitHub Universe",
+      "col_2": "https://githubuniverse.com/",
+      "col_3": "GitHub’s developer-focused event covering software development, open source, DevOps, AI, developer tools, and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27faf25c-f698-83b2-bca1-015d3581144a",
+      "col_1": "PHP Conference",
+      "col_2": "https://phpconference.com/",
+      "col_3": "PHP-focused conference covering PHP development, Laravel, Symfony, backend engineering, APIs, and web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "353af25c-f698-823a-910b-01abfb2aa95a",
+      "col_1": "Apple WWDC",
+      "col_2": "https://developer.apple.com/wwdc/",
+      "col_3": "Apple developer conference with sessions relevant to web developers through Safari, WebKit, browser technologies, and web standards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "488af25c-f698-836a-9df3-81a520051854",
+      "col_1": "Node.js + JS Interactive",
+      "col_2": "https://events.linuxfoundation.org/",
+      "col_3": "Developer events covering Node.js, JavaScript, backend development, APIs, tooling, and the JavaScript ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-82a4-a627-81e308002c11",
+      "col_1": "Microsoft Build",
+      "col_2": "https://build.microsoft.com/",
+      "col_3": "Microsoft’s major developer conference covering web development, .NET, Azure, JavaScript, AI, developer tools, and cloud technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d9af25c-f698-83ef-b007-813d3351210d",
+      "col_1": "Google I/O",
+      "col_2": "https://io.google/",
+      "col_3": "Major Google developer event covering web technologies, Chrome, JavaScript, AI, cloud, Android, and modern developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "029af25c-f698-82cb-a4e9-01237bf67eff",
+      "col_1": "Next.js Conf",
+      "col_2": "https://nextjs.org/conf",
+      "col_3": "Next.js-focused conference covering React, full-stack web development, rendering, performance, deployment, and modern application architecture.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

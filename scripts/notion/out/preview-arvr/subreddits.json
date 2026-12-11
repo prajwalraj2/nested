@@ -1,0 +1,285 @@
+{
+  "slug": "subreddits",
+  "notionId": "e51af25c-f698-8230-b298-01b33244a971",
+  "dbId": "6c7af25c-f698-8253-9543-01f692bbf038",
+  "pageId": "5c4d1d31-4382-4f52-995b-4f387779bf1b",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 31,
+      "total": 31,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 31,
+      "total": 31,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 31,
+      "total": 31,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c5caf25c-f698-83b3-a4e3-01aba3139a32",
+      "col_1": "r/OpenXR",
+      "col_2": "https://www.reddit.com/r/OpenXR/",
+      "col_3": "Discussions around OpenXR standards, runtimes, APIs, compatibility, and cross-platform XR development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4beaf25c-f698-8231-ad74-01c5d4aa3f32",
+      "col_1": "r/ComputerGraphics",
+      "col_2": "https://www.reddit.com/r/ComputerGraphics/",
+      "col_3": "Computer graphics community covering rendering, visualization, geometry, and research relevant to XR development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8baf25c-f698-82d0-bf36-81e66fada482",
+      "col_1": "r/SideQuest",
+      "col_2": "https://www.reddit.com/r/SideQuest/",
+      "col_3": "Community around SideQuest and standalone VR applications, useful for independent VR developers and creators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-827c-b907-01d0e0380618",
+      "col_1": "r/UnrealEngine5",
+      "col_2": "https://www.reddit.com/r/UnrealEngine5/",
+      "col_3": "Community focused on Unreal Engine 5 development, including real-time 3D and immersive XR projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f7af25c-f698-83e7-b215-81fd6d4f9ce4",
+      "col_1": "r/GraphicsProgramming",
+      "col_2": "https://www.reddit.com/r/GraphicsProgramming/",
+      "col_3": "Technical community focused on rendering, shaders, GPU programming, and graphics technologies relevant to XR.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f6af25c-f698-837a-be3a-814727ee9a24",
+      "col_1": "r/SteamVR",
+      "col_2": "https://www.reddit.com/r/SteamVR/",
+      "col_3": "SteamVR community covering PC VR, headsets, applications, troubleshooting, and VR development topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-83c5-ad77-8163d9dd85e9",
+      "col_1": "r/unrealengine",
+      "col_2": "https://www.reddit.com/r/unrealengine/",
+      "col_3": "Unreal Engine community covering real-time 3D, VR, AR, simulation, graphics, and interactive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "282af25c-f698-8211-a6f1-814db9ac509b",
+      "col_1": "r/indiegamedev",
+      "col_2": "https://www.reddit.com/r/indiegamedev/",
+      "col_3": "Independent game-development community useful for solo and small-team XR developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ddaf25c-f698-826d-a454-81bcd5844ad2",
+      "col_1": "r/hololens",
+      "col_2": "https://www.reddit.com/r/hololens/",
+      "col_3": "Microsoft HoloLens community covering mixed reality, enterprise applications, hardware, and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "573af25c-f698-83b0-8fe9-014128efed33",
+      "col_1": "r/UnityXR",
+      "col_2": "https://www.reddit.com/r/UnityXR/",
+      "col_3": "Community for Unity XR development, including VR, AR, OpenXR, spatial experiences, and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91daf25c-f698-822f-b492-0142e731ebdc",
+      "col_1": "r/gamedev",
+      "col_2": "https://www.reddit.com/r/gamedev/",
+      "col_3": "Broad game-development community with extensive discussions relevant to VR/AR game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0efaf25c-f698-8378-96c5-0103335aee79",
+      "col_1": "r/visionOSDev",
+      "col_2": "https://www.reddit.com/r/visionOSDev/",
+      "col_3": "Community for developers building applications and experiences for Apple's visionOS platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcdaf25c-f698-8261-a062-8155508c16f3",
+      "col_1": "r/Unity3D",
+      "col_2": "https://www.reddit.com/r/Unity3D/",
+      "col_3": "Large Unity development community covering game development, XR, AR/VR, graphics, scripting, and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "069af25c-f698-8308-9169-01a62d7c6ad0",
+      "col_1": "r/learnprogramming",
+      "col_2": "https://www.reddit.com/r/learnprogramming/",
+      "col_3": "Programming-learning community useful for developers building the coding foundations required for XR development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc6af25c-f698-82d7-93be-8103dd917929",
+      "col_1": "r/VisionPro",
+      "col_2": "https://www.reddit.com/r/VisionPro/",
+      "col_3": "Vision Pro and spatial-computing discussions covering applications, development, hardware, and experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90baf25c-f698-82db-8c6b-815904981d65",
+      "col_1": "r/ARKit",
+      "col_2": "https://www.reddit.com/r/ARKit/",
+      "col_3": "Apple ARKit community for iOS and visionOS augmented-reality development and experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "069af25c-f698-831e-8d5c-8105e00fe9f6",
+      "col_1": "r/ComputerVision",
+      "col_2": "https://www.reddit.com/r/computervision/",
+      "col_3": "Computer vision community covering tracking, perception, image processing, and technologies important to AR/MR systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-83ef-904b-819da21ad73a",
+      "col_1": "r/AppleVisionPro",
+      "col_2": "https://www.reddit.com/r/AppleVisionPro/",
+      "col_3": "Community focused on Apple Vision Pro, spatial computing, visionOS applications, and immersive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff7af25c-f698-8223-986a-8160e138b9d3",
+      "col_1": "r/augmentedreality",
+      "col_2": "https://www.reddit.com/r/augmentedreality/",
+      "col_3": "Discussions around augmented reality technology, applications, development, devices, and industry developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77faf25c-f698-82ef-bd91-8147de6002fd",
+      "col_1": "r/webxr",
+      "col_2": "https://www.reddit.com/r/webxr/",
+      "col_3": "Community focused on WebXR and browser-based immersive AR and VR experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "818af25c-f698-83bd-9178-01ccd3b5e2b1",
+      "col_1": "r/oculus",
+      "col_2": "https://www.reddit.com/r/oculus/",
+      "col_3": "Oculus/Meta VR community covering devices, applications, experiences, and VR ecosystem discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a6af25c-f698-83f1-b955-01a531a42ccf",
+      "col_1": "r/AR_MR_XR",
+      "col_2": "https://www.reddit.com/r/AR_MR_XR/",
+      "col_3": "Community focused specifically on augmented, mixed, and extended reality technologies and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "166af25c-f698-8309-97fc-01843dee9019",
+      "col_1": "r/threejs",
+      "col_2": "https://www.reddit.com/r/threejs/",
+      "col_3": "JavaScript 3D-development community useful for WebXR, browser-based AR/VR, and interactive 3D experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e05af25c-f698-822c-9721-01581f39ba67",
+      "col_1": "r/VRGaming",
+      "col_2": "https://www.reddit.com/r/VRGaming/",
+      "col_3": "VR gaming community useful for developers researching VR games, user experiences, mechanics, and trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6baf25c-f698-8236-a2b0-8136c7c6e5c0",
+      "col_1": "r/VRdev",
+      "col_2": "https://www.reddit.com/r/VRdev/",
+      "col_3": "Dedicated community for VR developers discussing development, tools, programming, projects, and technical problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "216af25c-f698-8304-8ecc-81ac7407c6ce",
+      "col_1": "r/blender",
+      "col_2": "https://www.reddit.com/r/blender/",
+      "col_3": "Blender community covering 3D modeling, animation, rendering, and asset creation for XR projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b2af25c-f698-822d-9a06-01b0fcf6efb7",
+      "col_1": "r/MetaQuestVR",
+      "col_2": "https://www.reddit.com/r/MetaQuestVR/",
+      "col_3": "Meta Quest-focused community covering VR experiences, applications, hardware, and development-related topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e3af25c-f698-8219-af2a-0109b125da8d",
+      "col_1": "r/virtualreality",
+      "col_2": "https://www.reddit.com/r/virtualreality/",
+      "col_3": "General virtual reality community covering VR development, hardware, applications, games, and industry news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8eaf25c-f698-832a-89d9-8160ed4f4cdb",
+      "col_1": "r/OculusQuest",
+      "col_2": "https://www.reddit.com/r/OculusQuest/",
+      "col_3": "Meta Quest community with discussions relevant to VR applications, development, hardware, and immersive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30daf25c-f698-8321-8a6c-0185edee5ac8",
+      "col_1": "r/3Dmodeling",
+      "col_2": "https://www.reddit.com/r/3Dmodeling/",
+      "col_3": "3D modeling community useful for XR developers creating assets, environments, characters, and interactive content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "232af25c-f698-8375-952a-81495e1f6572",
+      "col_1": "r/3Dprinting",
+      "col_2": "https://www.reddit.com/r/3Dprinting/",
+      "col_3": "Useful for XR hardware prototyping, physical interfaces, custom mounts, accessories, and spatial-computing projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 12
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "linearalgebra",
+  "notionId": "5a5af25c-f698-8239-8401-01f7f1d92392",
+  "dbId": "3b4af25c-f698-8386-a4c2-01e48db94598",
+  "pageId": "8d3cd4f8-24e0-48eb-aa05-35c6129c1c13",
+  "pageTitle": "Linear Algebra Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "876af25c-f698-82c4-8544-81351c610414",
+      "col_1": "NVIDIA cuBLAS",
+      "col_2": "https://developer.nvidia.com/cublas",
+      "col_3": "GPU-accelerated BLAS implementation for high-performance vector and matrix operations on NVIDIA GPUs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "845af25c-f698-82fb-adb4-81e23a3135f8",
+      "col_1": "AMD AOCL",
+      "col_2": "https://www.amd.com/en/developer/aocl.html",
+      "col_3": "AMD Optimizing CPU Libraries provide optimized numerical routines, including BLAS and LAPACK, for supported AMD processors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b7af25c-f698-827a-898b-019ad93ea874",
+      "col_1": "BLIS",
+      "col_2": "https://github.com/flame/blis",
+      "col_3": "Framework for implementing high-performance BLAS-like operations with configurable kernels and architecture-specific optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b97af25c-f698-82a6-b4e6-81ebec789af6",
+      "col_1": "Intel oneMKL",
+      "col_2": "https://www.intel.com/content/www/us/en/developer/tools/oneapi/onemkl.html",
+      "col_3": "Optimized math library offering BLAS, LAPACK, and other numerical routines for supported processors and accelerators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee9af25c-f698-820b-844b-01331e088570",
+      "col_1": "OpenBLAS",
+      "col_2": "https://www.openblas.net/",
+      "col_3": "Optimized open-source BLAS implementation for accelerating numerical linear algebra on supported CPU architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "032af25c-f698-8321-8fdc-01aea98b98b7",
+      "col_1": "LAPACK",
+      "col_2": "https://www.netlib.org/lapack/",
+      "col_3": "Established library for solving linear systems, least-squares problems, eigenvalue problems, and matrix factorizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca1af25c-f698-8277-b659-818636c1ee5c",
+      "col_1": "BLAS",
+      "col_2": "https://www.netlib.org/blas/",
+      "col_3": "Standard interface for basic linear algebra operations, including vector updates, dot products, and matrix multiplication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eeaf25c-f698-824b-855b-01fc27fd8346",
+      "col_1": "Armadillo",
+      "col_2": "https://arma.sourceforge.net/",
+      "col_3": "C++ linear algebra library with a MATLAB-like interface for matrices, vectors, decompositions, and scientific computing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "352af25c-f698-8367-8097-01f989e18c5c",
+      "col_1": "Eigen",
+      "col_2": "https://eigen.tuxfamily.org/",
+      "col_3": "C++ template library for dense and sparse linear algebra, matrix decompositions, and numerical solvers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bcaf25c-f698-8299-901c-81a62cec479a",
+      "col_1": "SciPy Sparse",
+      "col_2": "https://docs.scipy.org/doc/scipy/reference/sparse.html",
+      "col_3": "Sparse matrix and array structures with operations and algorithms for large systems containing mostly zero values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16eaf25c-f698-82a3-aa61-81bfcf4f77e1",
+      "col_1": "SciPy linalg",
+      "col_2": "https://docs.scipy.org/doc/scipy/reference/linalg.html",
+      "col_3": "More extensive Python linear algebra routines, including LU and Schur decompositions, generalized eigenvalue problems, and matrix functions. SciPy v1.18.0 Manual",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "774af25c-f698-831e-b9ea-016be3a20a28",
+      "col_1": "NumPy linalg",
+      "col_2": "https://numpy.org/doc/stable/reference/routines.linalg.html",
+      "col_3": "Core Python interface for matrix products, solving linear systems, matrix decompositions, norms, and eigenvalue calculations. NumPy v2.6.dev0 Manual",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

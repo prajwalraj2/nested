@@ -1,0 +1,138 @@
+{
+  "slug": "objectdetection",
+  "notionId": "3afaf25c-f698-83b3-8f1d-011d863fae99",
+  "dbId": "420af25c-f698-83d9-81d2-812e3e3cb7f7",
+  "pageId": "c32cdc22-1b0c-4284-b432-a39788781812",
+  "pageTitle": "Object Detection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "935af25c-f698-8337-885d-0158fcc13bb9",
+      "col_1": "RT-DETR",
+      "col_2": "https://github.com/lyuwenyu/RT-DETR",
+      "col_3": "Real-time detection using a transformer-based architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "742af25c-f698-8392-a578-011ad576b87e",
+      "col_1": "Detectron2",
+      "col_2": "https://github.com/facebookresearch/detectron2",
+      "col_3": "Detection, instance segmentation, and research-oriented model development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6eeaf25c-f698-8371-9bed-813e241e11d0",
+      "col_1": "Torchvision Detection",
+      "col_2": "https://pytorch.org/vision/stable/models.html#object-detection",
+      "col_3": "Pretrained detection models and reference implementations for PyTorch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23baf25c-f698-8267-bb1d-013d59e1e7be",
+      "col_1": "NVIDIA TAO Toolkit",
+      "col_2": "https://developer.nvidia.com/tao-toolkit",
+      "col_3": "Fine-tuning and optimizing vision models for NVIDIA deployment environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea8af25c-f698-82f8-ac41-01a5ebaaf4f5",
+      "col_1": "Hugging Face Object Detection",
+      "col_2": "https://huggingface.co/tasks/object-detection",
+      "col_3": "Discover and use pretrained object detection models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09faf25c-f698-833f-b898-01e5153d914a",
+      "col_1": "OpenVINO",
+      "col_2": "https://www.openvino.ai/",
+      "col_3": "Optimizes and deploys trained detection models on supported Intel hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-83a2-a657-015e7cf52b35",
+      "col_1": "Ultralytics YOLO",
+      "col_2": "https://docs.ultralytics.com/",
+      "col_3": "Accessible workflows for training and running modern object detection models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aebaf25c-f698-83bd-901d-01c2abea195d",
+      "col_1": "PaddleDetection",
+      "col_2": "https://github.com/PaddlePaddle/PaddleDetection",
+      "col_3": "Detection toolkit supporting a range of architectures and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a66af25c-f698-83ce-abf8-8140bb3b6bd7",
+      "col_1": "MMDetection",
+      "col_2": "https://mmdetection.readthedocs.io/",
+      "col_3": "Configurable framework with many detection architectures and benchmarks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5caf25c-f698-821a-956d-01a79d2efa8c",
+      "col_1": "Roboflow",
+      "col_2": "https://roboflow.com/",
+      "col_3": "Visual annotation, dataset preparation, and model training for custom detection tasks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

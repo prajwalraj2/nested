@@ -1,0 +1,98 @@
+{
+  "slug": "osforensics",
+  "notionId": "10faf25c-f698-823d-808a-817532781daa",
+  "dbId": "192af25c-f698-8314-bbd3-01e095f5c8b0",
+  "pageId": "b70622b1-7481-4d59-90e0-d31df7ddc9be",
+  "pageTitle": "Windows, Linux & macOS Forensics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "966af25c-f698-8368-bfac-0165f44a5201",
+      "col_1": "Eric Zimmerman's Tools",
+      "col_2": "https://ericzimmerman.github.io/",
+      "col_3": "Collection of Windows forensic utilities for analyzing Registry hives, Prefetch files, execution traces, Jump Lists, the MFT, and other system artifacts. Includes graphical and command-line tools.\n\nEric Zimmerman's Tools",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7daaf25c-f698-8280-9ae7-016ef35a1813",
+      "col_1": "mac_apt",
+      "col_2": "https://github.com/ydkhatri/mac_apt",
+      "col_3": "Open-source framework for extracting and analyzing macOS artifacts, including browser history, application information, file metadata, and system activity.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff7af25c-f698-8244-a3bc-01ff0e62f7e3",
+      "col_1": "Plaso (log2timeline)",
+      "col_2": "https://github.com/log2timeline/plaso",
+      "col_3": "Parses timestamps and events from system files, logs, and other artifacts to help investigators reconstruct activity across operating systems. Its primary home is 7.11, Timeline Analysis & Evidence Management.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eacaf25c-f698-831b-b3ff-81ce44f38e28",
+      "col_1": "Linux Expl0rer",
+      "col_2": "https://github.com/intezer/linux-explorer",
+      "col_3": "Linux-focused forensic tool for collecting and examining system artifacts, processes, persistence mechanisms, and other evidence during investigations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a19af25c-f698-83dd-8018-01f420deb034",
+      "col_1": "KAPE",
+      "col_2": "https://ericzimmerman.github.io/KapeDocs/",
+      "col_3": "Collects and processes Windows forensic artifacts for rapid host investigations. Useful for triage when investigators need to identify relevant evidence efficiently.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

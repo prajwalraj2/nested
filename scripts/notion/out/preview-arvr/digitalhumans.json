@@ -1,0 +1,110 @@
+{
+  "slug": "digitalhumans",
+  "notionId": "420af25c-f698-80fb-bcdf-ecc5f00df68d",
+  "dbId": "80daf25c-f698-82de-b4b6-010d9c0fd6ce",
+  "pageId": "1906c974-2d2d-456c-8450-2e1b83141905",
+  "pageTitle": "Digital Humans & Character Creation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "45baf25c-f698-8298-80f4-01d42187c9da",
+      "col_1": "Reallusion Character Creator",
+      "col_2": "https://www.reallusion.com/character-creator/",
+      "col_3": "Creates customizable 3D human characters with control over body shape, facial features, clothing, and materials. Supports workflows for Unity and Unreal Engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b77af25c-f698-8205-b62d-81e13e1cc467",
+      "col_1": "VRoid Studio",
+      "col_2": "https://vroid.com/en/studio",
+      "col_3": "Free character-creation software focused on stylized, anime-inspired 3D avatars. Suitable for social VR, virtual presenters, and stylized immersive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b8af25c-f698-82ed-8553-0135f7223cec",
+      "col_1": "MetaHuman Creator",
+      "col_2": "https://www.metahuman.com/",
+      "col_3": "Creates highly realistic digital humans for Unreal Engine projects, including immersive simulations and cinematic XR experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "107af25c-f698-831a-97c0-010ea509a102",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Supports custom character modeling, sculpting, and preparation of human meshes for real-time engines. Offers flexibility for developers who want full control over the character pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f2af25c-f698-828c-ae15-014c04d043b6",
+      "col_1": "Daz 3D",
+      "col_2": "https://www.daz3d.com/",
+      "col_3": "Character creation and posing ecosystem with a large catalog of human figures, clothing, and assets. Useful for creating realistic people and reference models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03daf25c-f698-820b-a995-81c41824d252",
+      "col_1": "Avaturn",
+      "col_2": "https://avaturn.me/",
+      "col_3": "Creates realistic 3D avatars from selfies and provides integration options for interactive applications. Check current plans and supported export formats before adopting it.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

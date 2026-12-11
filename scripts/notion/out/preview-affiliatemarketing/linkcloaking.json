@@ -1,0 +1,152 @@
+{
+  "slug": "linkcloaking",
+  "notionId": "fceaf25c-f698-835f-818c-014586c876b1",
+  "dbId": "bd3af25c-f698-82aa-b6a3-01bd760b9b0a",
+  "pageId": "42d0126f-1f64-474b-86de-76e3411da75f",
+  "pageTitle": "Affiliate Link Management & Cloaking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7fdaf25c-f698-82c6-86f7-813b161cc54d",
+      "col_1": "Short.io",
+      "col_2": "https://short.io/",
+      "col_3": "Branded URL shortener with link analytics, custom domains, and redirect management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88faf25c-f698-83d7-80a9-01e4fd1aff2a",
+      "col_1": "Rebrandly",
+      "col_2": "https://www.rebrandly.com/",
+      "col_3": "Branded link management platform for creating custom short URLs and tracking engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da1af25c-f698-8261-b53b-01170401f4ba",
+      "col_1": "Bitly",
+      "col_2": "https://bitly.com/",
+      "col_3": "Branded and shortened links with click analytics for sharing affiliate links across permitted channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b67af25c-f698-82d3-81a2-0110d39b2140",
+      "col_1": "URL Shortener by Zapier",
+      "col_2": "https://zapier.com/apps/categories/url-shortener",
+      "col_3": "Automation-based approach for creating and managing short URLs through supported integrations and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a8af25c-f698-839e-952c-81603578e53c",
+      "col_1": "Geniuslink",
+      "col_2": "https://geniuslink.com/",
+      "col_3": "Smart link platform for affiliate marketers, particularly useful for managing international shopping destinations and affiliate attribution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35aaf25c-f698-839b-a2a2-81cb2b694183",
+      "col_1": "EasyAzon",
+      "col_2": "https://www.easyazon.com/",
+      "col_3": "WordPress affiliate plugin focused on Amazon Associates link creation and management. Check current compatibility and availability before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5beaf25c-f698-825c-883f-8118ef1c5db6",
+      "col_1": "Easy Affiliate Links",
+      "col_2": "https://wordpress.org/plugins/easy-affiliate-links/",
+      "col_3": "WordPress plugin for organizing affiliate links, creating cloaked links, and inserting them into website content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cddaf25c-f698-834f-807c-01613650ed31",
+      "col_1": "Lasso",
+      "col_2": "https://getlasso.co/",
+      "col_3": "Affiliate link management platform with branded links, link organization, product displays, and monetization tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6faaf25c-f698-835b-aef3-013c590084a5",
+      "col_1": "Switchy",
+      "col_2": "https://switchy.io/",
+      "col_3": "Link management and retargeting platform for creating trackable links and campaign-specific destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a3af25c-f698-83e7-aebf-012574fb5c8d",
+      "col_1": "ThirstyAffiliates",
+      "col_2": "https://thirstyaffiliates.com/",
+      "col_3": "WordPress affiliate link manager with link categorization, cloaking, click reporting, and additional automation features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06caf25c-f698-82dd-814d-8122104cf688",
+      "col_1": "Dub",
+      "col_2": "https://dub.co/",
+      "col_3": "Link management platform with branded short links, click analytics, and campaign tracking features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "332af25c-f698-8276-99e2-01ca12e8fdc0",
+      "col_1": "Pretty Links",
+      "col_2": "https://prettylinks.com/",
+      "col_3": "WordPress plugin for creating branded affiliate URLs, managing redirects, cloaking links, and tracking clicks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 12
+}

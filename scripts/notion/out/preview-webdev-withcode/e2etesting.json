@@ -1,0 +1,159 @@
+{
+  "slug": "e2etesting",
+  "notionId": "dd2af25c-f698-8392-89b8-01da25c3c817",
+  "dbId": "ea8af25c-f698-8301-855d-01ea76828d13",
+  "pageId": "67cd6132-f535-4525-814e-0c4f9b8bcb82",
+  "pageTitle": "End-to-End Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eabaf25c-f698-833e-8621-815985a65261",
+      "col_1": "Robot Framework",
+      "col_2": "https://robotframework.org/",
+      "col_3": "Keyword-driven automation framework that supports acceptance testing and can automate web applications through browser libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f26af25c-f698-8259-9212-01ce4bb0bb75",
+      "col_1": "Gauge",
+      "col_2": "https://gauge.org/",
+      "col_3": "Open-source test automation framework for writing readable acceptance tests; assess its current ecosystem and maintenance before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-833b-a2c6-010a78a9d9ba",
+      "col_1": "CodeceptJS",
+      "col_2": "https://codecept.io/",
+      "col_3": "Acceptance-testing framework that expresses user workflows through a high-level API and integrates with browser automation engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eccaf25c-f698-8355-b545-014c687c26a6",
+      "col_1": "TestCafe",
+      "col_2": "https://testcafe.io/",
+      "col_3": "JavaScript and TypeScript framework for automating browser tests with built-in assertions and asynchronous test execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e97af25c-f698-833f-8fc7-8162ac52c09b",
+      "col_1": "Nightwatch.js",
+      "col_2": "https://nightwatchjs.org/",
+      "col_3": "JavaScript-based end-to-end testing framework for browser automation, assertions, and automated web application workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e53af25c-f698-82c8-a9ef-811af549fa19",
+      "col_1": "Puppeteer",
+      "col_2": "https://pptr.dev/",
+      "col_3": "JavaScript library for automating supported browsers, useful for browser-driven tests, form submissions, navigation, and page interaction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ccaf25c-f698-82f0-a768-016cf159ea39",
+      "col_1": "WebdriverIO",
+      "col_2": "https://webdriver.io/",
+      "col_3": "Extensible browser automation framework for E2E testing, with integrations for WebDriver-compatible services and testing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f7af25c-f698-83a1-9e9e-810cd5adbfb5",
+      "col_1": "Selenium",
+      "col_2": "https://www.selenium.dev/",
+      "col_3": "Browser automation framework supporting multiple programming languages and browser vendors for automated web application testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3daf25c-f698-8279-9eb0-016c0e8016f6",
+      "col_1": "Cypress",
+      "col_2": "https://www.cypress.io/",
+      "col_3": "E2E testing framework with interactive test debugging, automatic waiting, screenshots, and video support in configured workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "287af25c-f698-83d5-a648-81db4e045540",
+      "col_1": "LambdaTest Automation",
+      "col_2": "https://www.lambdatest.com/automation",
+      "col_3": "Cloud browser testing service for executing automated tests across browser and operating-system combinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49caf25c-f698-83de-b789-81c6f32a18a8",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Modern browser automation framework for reliable E2E tests across Chromium, Firefox, and WebKit, with auto-waiting, tracing, and parallel execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "941af25c-f698-822e-b1af-01de307c7cee",
+      "col_1": "BrowserStack Automate",
+      "col_2": "https://www.browserstack.com/automate",
+      "col_3": "Cloud platform for running automated browser tests across real browsers, operating systems, and device environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e93af25c-f698-8331-9a1f-811d177485e3",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.dev/",
+      "col_3": "Primarily a mobile UI testing framework; useful when a web development team also tests companion mobile applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

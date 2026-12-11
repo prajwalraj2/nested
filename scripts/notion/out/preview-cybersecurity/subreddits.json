@@ -1,0 +1,306 @@
+{
+  "slug": "subreddits",
+  "notionId": "b02af25c-f698-82ef-8f05-01dbad37c7d1",
+  "dbId": "e87af25c-f698-8312-ba37-0181647ae0ec",
+  "pageId": "b120af94-9dc6-4a8b-bd8a-6267be484b39",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ca3af25c-f698-83f2-a42c-01f75559b0a8",
+      "col_1": "r/CompTIA",
+      "col_2": "https://www.reddit.com/r/CompTIA/",
+      "col_3": "CompTIA certification preparation and IT/security career discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30aaf25c-f698-8309-bf1e-012fba945c97",
+      "col_1": "r/cissp",
+      "col_2": "https://www.reddit.com/r/cissp/",
+      "col_3": "CISSP certification preparation, information security management, and professional discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "504af25c-f698-830d-a7f6-01214d4bb5f2",
+      "col_1": "r/cybersecurity_help",
+      "col_2": "https://www.reddit.com/r/cybersecurity_help/",
+      "col_3": "Community for cybersecurity questions, troubleshooting, and practical security guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d30af25c-f698-829a-8ab1-019b841ffe54",
+      "col_1": "r/hackthebox",
+      "col_2": "https://www.reddit.com/r/hackthebox/",
+      "col_3": "Hack The Box community covering labs, machines, challenges, and offensive-security learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "494af25c-f698-83c2-b357-814fc09f54b4",
+      "col_1": "r/RedTeamSec",
+      "col_2": "https://www.reddit.com/r/RedTeamSec/",
+      "col_3": "Red-team operations, adversary simulation, offensive security, and penetration testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c06af25c-f698-83ec-83ee-01d232b16913",
+      "col_1": "r/blueteamsec",
+      "col_2": "https://www.reddit.com/r/blueteamsec/",
+      "col_3": "Defensive security, blue-team operations, detection, monitoring, and security engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3daf25c-f698-8233-81ae-012a56703a4c",
+      "col_1": "r/tryhackme",
+      "col_2": "https://www.reddit.com/r/tryhackme/",
+      "col_3": "Community around TryHackMe labs, cybersecurity learning paths, challenges, and practice environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81faf25c-f698-8362-a9d6-01a8455170ab",
+      "col_1": "r/computerforensics",
+      "col_2": "https://www.reddit.com/r/computerforensics/",
+      "col_3": "Community focused on computer and digital forensics, investigation tools, and forensic analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "187af25c-f698-83ec-8753-81e0087ca598",
+      "col_1": "r/aws",
+      "col_2": "https://www.reddit.com/r/aws/",
+      "col_3": "AWS discussions with significant coverage of cloud infrastructure and security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "659af25c-f698-83d2-828a-811eef23fea6",
+      "col_1": "r/securityCTF",
+      "col_2": "https://www.reddit.com/r/securityCTF/",
+      "col_3": "Capture-the-Flag competitions, challenges, writeups, and cybersecurity learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76caf25c-f698-829e-9eec-0161e1b5cd9e",
+      "col_1": "r/Pentesting",
+      "col_2": "https://www.reddit.com/r/Pentesting/",
+      "col_3": "Penetration testing methodologies, tools, reports, careers, and professional experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f2af25c-f698-8241-8e3a-018fa044085f",
+      "col_1": "r/cloudsecurity",
+      "col_2": "https://www.reddit.com/r/cloudsecurity/",
+      "col_3": "Cloud security architecture, identity, infrastructure security, and cloud-native security practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79caf25c-f698-8357-8df7-012d81854d0a",
+      "col_1": "r/devsecops",
+      "col_2": "https://www.reddit.com/r/devsecops/",
+      "col_3": "DevSecOps practices integrating security into software development and CI/CD workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e76af25c-f698-838d-bc2a-815487feb762",
+      "col_1": "r/cybersecurityjobs",
+      "col_2": "https://www.reddit.com/r/cybersecurityjobs/",
+      "col_3": "Cybersecurity job opportunities, career discussions, hiring, and professional development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6baf25c-f698-829b-baaf-015435ad127a",
+      "col_1": "r/HowToHack",
+      "col_2": "https://www.reddit.com/r/HowToHack/",
+      "col_3": "Learning-oriented discussions about ethical hacking, penetration testing, and security techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b8af25c-f698-83ce-80a7-81cc67db910f",
+      "col_1": "r/AskProgramming",
+      "col_2": "https://www.reddit.com/r/AskProgramming/",
+      "col_3": "Programming questions that can be useful for security engineers and application-security practitioners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a9af25c-f698-832f-b5e1-8112d2e6fec4",
+      "col_1": "r/netsecstudents",
+      "col_2": "https://www.reddit.com/r/netsecstudents/",
+      "col_3": "Learning community for students and aspiring cybersecurity professionals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50eaf25c-f698-820a-a353-017cada8be83",
+      "col_1": "r/bugbounty",
+      "col_2": "https://www.reddit.com/r/bugbounty/",
+      "col_3": "Bug bounty hunting, vulnerability disclosure, programs, methodologies, and researcher experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a10af25c-f698-830e-ac5e-0162127d8e72",
+      "col_1": "r/hacking",
+      "col_2": "https://www.reddit.com/r/hacking/",
+      "col_3": "Discussions around hacking, security research, penetration testing, vulnerabilities, and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09daf25c-f698-832e-9f95-810f816c9ce6",
+      "col_1": "r/ExploitDev",
+      "col_2": "https://www.reddit.com/r/ExploitDev/",
+      "col_3": "Exploit development, vulnerability research, memory corruption, and offensive security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c17af25c-f698-83bb-a6fc-015f035bab1e",
+      "col_1": "r/ComputerSecurity",
+      "col_2": "https://www.reddit.com/r/ComputerSecurity/",
+      "col_3": "Computer security concepts, research, vulnerabilities, and security technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e1af25c-f698-82b1-bbf8-81efe899f40b",
+      "col_1": "r/ReverseEngineering",
+      "col_2": "https://www.reddit.com/r/ReverseEngineering/",
+      "col_3": "Reverse engineering, binary analysis, software internals, debugging, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "341af25c-f698-83a5-a8cd-01ec3c1306fe",
+      "col_1": "r/AskNetsec",
+      "col_2": "https://www.reddit.com/r/AskNetsec/",
+      "col_3": "Questions and answers about information security, cybersecurity careers, technologies, and practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbfaf25c-f698-8350-ab65-01db7f7fc874",
+      "col_1": "r/PrivacyGuides",
+      "col_2": "https://www.reddit.com/r/PrivacyGuides/",
+      "col_3": "Privacy tools, recommendations, threat models, and protecting personal data online.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0caf25c-f698-8385-9fda-8157334e467a",
+      "col_1": "r/MalwareAnalysis",
+      "col_2": "https://www.reddit.com/r/MalwareAnalysis/",
+      "col_3": "Technical discussions focused on analyzing malicious software and understanding malware behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96caf25c-f698-83ef-9c3d-81f6bb98baf6",
+      "col_1": "r/privacy",
+      "col_2": "https://www.reddit.com/r/privacy/",
+      "col_3": "Privacy technology, digital privacy, surveillance, data protection, and privacy practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bcaf25c-f698-8374-8704-819005bf6711",
+      "col_1": "r/Malware",
+      "col_2": "https://www.reddit.com/r/Malware/",
+      "col_3": "Malware analysis, research, reverse engineering, samples, and security research discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "256af25c-f698-821d-8d52-8183e1812ce3",
+      "col_1": "r/netsec",
+      "col_2": "https://www.reddit.com/r/netsec/",
+      "col_3": "Technical information security community focused on research, vulnerabilities, tools, and security engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd4af25c-f698-8228-9ef6-814a972a6699",
+      "col_1": "r/IdentityManagement",
+      "col_2": "https://www.reddit.com/r/IdentityManagement/",
+      "col_3": "Identity and access management, authentication, authorization, and enterprise identity security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fcaf25c-f698-83c1-989a-81a1796bada9",
+      "col_1": "r/OSINT",
+      "col_2": "https://www.reddit.com/r/OSINT/",
+      "col_3": "Open-source intelligence techniques, investigations, tools, research, and information gathering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ddaf25c-f698-8354-a058-8175fc91d54c",
+      "col_1": "r/cybersecurity101",
+      "col_2": "https://www.reddit.com/r/cybersecurity101/",
+      "col_3": "Beginner-friendly cybersecurity discussions, concepts, questions, and learning resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a0af25c-f698-82c7-bc69-81a7b4cf24e4",
+      "col_1": "r/googlecloud",
+      "col_2": "https://www.reddit.com/r/googlecloud/",
+      "col_3": "Google Cloud discussions covering infrastructure, security, IAM, and cloud operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-83af-8a3e-815cf3eeb963",
+      "col_1": "r/AZURE",
+      "col_2": "https://www.reddit.com/r/AZURE/",
+      "col_3": "Microsoft Azure discussions including identity, cloud infrastructure, governance, and security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b02af25c-f698-83c5-bf68-812fcdca1644",
+      "col_1": "r/cybersecurity",
+      "col_2": "https://www.reddit.com/r/cybersecurity/",
+      "col_3": "Broad cybersecurity community covering security news, careers, technologies, incidents, and professional discussions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

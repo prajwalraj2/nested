@@ -1,0 +1,126 @@
+{
+  "slug": "graphdb",
+  "notionId": "2a8af25c-f698-820d-a4e0-81ed021cfd20",
+  "dbId": "374af25c-f698-828c-a1b9-810f6cc0b6e9",
+  "pageId": "b96f7957-cb93-4884-b7ef-88292c377244",
+  "pageTitle": "Graph Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "73caf25c-f698-8222-a190-813e7c2a9ff9",
+      "col_1": "JanusGraph",
+      "col_2": "https://janusgraph.org/",
+      "col_3": "Distributed graph database designed for large graphs across clusters, with pluggable storage backends.\n\nJanusGraph",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "723af25c-f698-8304-b3b0-01229ed20485",
+      "col_1": "Amazon Neptune",
+      "col_2": "https://aws.amazon.com/neptune/",
+      "col_3": "Managed graph database service supporting property graphs and RDF graphs for applications such as fraud detection and knowledge graphs.\n\nAWS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f48af25c-f698-8250-927d-8105620317c9",
+      "col_1": "TigerGraph",
+      "col_2": "https://www.tigergraph.com/",
+      "col_3": "Graph database platform designed for large-scale relationship analytics, fraud detection, and real-time graph processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e3af25c-f698-8230-bc20-819f5c52c7c3",
+      "col_1": "NebulaGraph",
+      "col_2": "https://nebula-graph.io/",
+      "col_3": "Distributed graph database built for storing and querying large-scale connected data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c1af25c-f698-821a-b2ce-013256773870",
+      "col_1": "Neo4j",
+      "col_2": "https://neo4j.com/",
+      "col_3": "Popular graph database using nodes, relationships, and the Cypher query language for knowledge graphs, recommendations, and connected-data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b2af25c-f698-836c-9fc1-019d756a1616",
+      "col_1": "ArangoDB",
+      "col_2": "https://arangodb.com/",
+      "col_3": "Multi-model database combining graph, document, and key-value data in one platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d1af25c-f698-838f-bfae-815a3256f5ad",
+      "col_1": "GraphDB",
+      "col_2": "https://graphdb.ontotext.com/",
+      "col_3": "RDF graph database and semantic knowledge-graph platform supporting SPARQL queries and linked data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba1af25c-f698-83e8-becb-81176efd738d",
+      "col_1": "Memgraph",
+      "col_2": "https://memgraph.com/",
+      "col_3": "In-memory graph database for real-time graph analytics, streaming data, and connected-data applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "834af25c-f698-83c0-8a88-81efe1875813",
+      "col_1": "Apache AGE",
+      "col_2": "https://age.apache.org/",
+      "col_3": "PostgreSQL extension that adds graph database capabilities and graph queries alongside relational data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

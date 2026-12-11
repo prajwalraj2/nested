@@ -1,0 +1,138 @@
+{
+  "slug": "sizeguides",
+  "notionId": "0e1af25c-f698-83d4-9940-016f6744c649",
+  "dbId": "584af25c-f698-8310-a578-014f5858b420",
+  "pageId": "0679bca1-ca11-49af-a4a6-8e2835e90d1d",
+  "pageTitle": "Platform specification and image-size guides",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8f9af25c-f698-8335-9f66-8105ff57ebf3",
+      "col_1": "LinkedIn Help",
+      "col_2": "https://www.linkedin.com/help/linkedin",
+      "col_3": "Official guidance for LinkedIn profiles, Pages, posts, and media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be5af25c-f698-8358-8ee9-81375dd7690b",
+      "col_1": "X Help Center",
+      "col_2": "https://help.x.com/",
+      "col_3": "Official documentation for X posts, media, profiles, and account features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "823af25c-f698-83fe-a1e6-01d6b90f9ce7",
+      "col_1": "Buffer - Social Media Image Sizes",
+      "col_2": "https://buffer.com/resources/social-media-image-sizes/",
+      "col_3": "Reference guide to image dimensions and formats across major social platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a2af25c-f698-833a-b3fb-81f4a31c806d",
+      "col_1": "Meta for Developers",
+      "col_2": "https://developers.facebook.com/docs/",
+      "col_3": "Official technical documentation for Meta products and platform integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d6af25c-f698-8373-93aa-0101866dcd06",
+      "col_1": "YouTube Help",
+      "col_2": "https://support.google.com/youtube/",
+      "col_3": "Official guidance on video uploads, thumbnails, channel artwork, and video requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8aaaf25c-f698-82cb-bd61-81b84434b777",
+      "col_1": "Pinterest Help Center",
+      "col_2": "https://help.pinterest.com/",
+      "col_3": "Official help resources for Pins, boards, accounts, and business features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "782af25c-f698-8363-9683-813ad0ea1882",
+      "col_1": "Sprout Social - Image Sizes Guide",
+      "col_2": "https://sproutsocial.com/insights/social-media-image-sizes-guide/",
+      "col_3": "Social image dimension reference for commonly used platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a9af25c-f698-8339-afe7-81f62784a985",
+      "col_1": "Hootsuite - Image Sizes Guide",
+      "col_2": "https://blog.hootsuite.com/social-media-image-sizes-guide/",
+      "col_3": "Platform-by-platform reference for profile images, posts, covers, and video formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "438af25c-f698-83d3-bba9-0191d1d0e9be",
+      "col_1": "Instagram Help Center",
+      "col_2": "https://help.instagram.com/",
+      "col_3": "Official Instagram guidance for supported content, profiles, and publishing features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6faf25c-f698-8398-a2ed-01b3b5277783",
+      "col_1": "TikTok Help Center",
+      "col_2": "https://support.tiktok.com/",
+      "col_3": "Official TikTok guidance for content, account features, and publishing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

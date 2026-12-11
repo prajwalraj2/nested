@@ -1,0 +1,138 @@
+{
+  "slug": "sqlutilities",
+  "notionId": "91caf25c-f698-83dd-9b40-019decef3d3c",
+  "dbId": "a2daf25c-f698-837c-bee2-0169209eaedf",
+  "pageId": "1e01da99-f38d-41b1-b2db-2835f5385c95",
+  "pageTitle": "SQL Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6d6af25c-f698-8339-8ccd-816ecff0ae06",
+      "col_1": "SQLPad",
+      "col_2": "https://github.com/sqlpad/sqlpad",
+      "col_3": "Open-source web application for writing and running SQL queries against supported databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9baf25c-f698-8300-91fb-01ba3ca800c8",
+      "col_1": "SQL Fiddle",
+      "col_2": "http://sqlfiddle.com/",
+      "col_3": "Online environment for experimenting with database schemas and SQL queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-83b4-8672-8122c22f00e8",
+      "col_1": "SQL Formatter",
+      "col_2": "https://www.sql-formatter.com/",
+      "col_3": "Formats SQL queries for improved readability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d9af25c-f698-823f-bcf8-018028029bdd",
+      "col_1": "SQLGlot",
+      "col_2": "https://sqlglot.com/",
+      "col_3": "Parses, transforms, formats, and translates SQL across dialects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "207af25c-f698-83cd-8666-819ce26bbe26",
+      "col_1": "W3Schools SQL Tryit",
+      "col_2": "https://www.w3schools.com/sql/trysql.asp",
+      "col_3": "Browser-based SQL practice environment with sample tables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "411af25c-f698-83a8-b44f-8194151a7b86",
+      "col_1": "SQLFluff",
+      "col_2": "https://www.sqlfluff.com/",
+      "col_3": "SQL linter and formatter supporting multiple SQL dialects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eedaf25c-f698-8281-b792-01b4c676a966",
+      "col_1": "DB Fiddle",
+      "col_2": "https://www.db-fiddle.com/",
+      "col_3": "Runs SQL examples against supported database engines in the browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "119af25c-f698-82b8-889d-01a11977a45d",
+      "col_1": "Explain.Dalibo",
+      "col_2": "https://explain.dalibo.com/",
+      "col_3": "Visualizes PostgreSQL query execution plans to help investigate performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d54af25c-f698-83bd-b970-81aefa1861d8",
+      "col_1": "SQLime",
+      "col_2": "https://sqlime.org/",
+      "col_3": "Runs SQL queries in the browser against SQLite databases and files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4eaf25c-f698-83d4-80d9-81f88525d42a",
+      "col_1": "SQLZoo",
+      "col_2": "https://sqlzoo.net/",
+      "col_3": "Interactive SQL tutorials and exercises for practicing queries.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

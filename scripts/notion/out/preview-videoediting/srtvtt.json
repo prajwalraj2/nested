@@ -1,0 +1,152 @@
+{
+  "slug": "srtvtt",
+  "notionId": "e48af25c-f698-83ff-8bd2-812ef59b7a37",
+  "dbId": "4b4af25c-f698-8260-b523-010a6040ebd3",
+  "pageId": "864290b4-8123-45e2-afaf-06339a11ab65",
+  "pageTitle": "SRT/VTT Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "694af25c-f698-831a-b7d4-812e76d742ea",
+      "col_1": "3Play Media",
+      "col_2": "https://www.3playmedia.com/",
+      "col_3": "Captioning services and workflows that can provide caption files for publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "488af25c-f698-830a-97fa-01b8aa511b02",
+      "col_1": "SubtitleTools",
+      "col_2": "https://subtitletools.com/",
+      "col_3": "Web-based utilities for common subtitle conversions and timing adjustments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-8237-9bf2-01b958dd8d9a",
+      "col_1": "MKVToolNix",
+      "col_2": "https://mkvtoolnix.download/",
+      "col_3": "Adds, removes, and manages subtitle tracks within Matroska (MKV) files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b1af25c-f698-8229-a759-012028a9350b",
+      "col_1": "FFmpeg",
+      "col_2": "https://ffmpeg.org/",
+      "col_3": "Command-line media utility useful for muxing subtitle tracks, converting media, and burning subtitles into video.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "962af25c-f698-8296-b339-81f3d2ef5d15",
+      "col_1": "Maestra",
+      "col_2": "https://maestra.ai/",
+      "col_3": "Exports subtitles in formats including SRT and VTT.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d60af25c-f698-83a6-8d9b-8160c0d8b250",
+      "col_1": "Kapwing",
+      "col_2": "https://www.kapwing.com/subtitles",
+      "col_3": "Creates and exports subtitle files alongside captioned video.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b5af25c-f698-82be-b7c8-814fcd71d206",
+      "col_1": "VEED",
+      "col_2": "https://www.veed.io/",
+      "col_3": "Exports subtitle files and provides a browser-based caption workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "885af25c-f698-8236-80fd-01d8f0f656de",
+      "col_1": "Happy Scribe",
+      "col_2": "https://www.happyscribe.com/",
+      "col_3": "Exports timed subtitles in commonly used formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "307af25c-f698-8206-813b-015aab387342",
+      "col_1": "YouTube Studio",
+      "col_2": "https://studio.youtube.com/",
+      "col_3": "Accepts supported subtitle uploads and provides tools for editing caption tracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ecaf25c-f698-83cf-b115-015f77c88c2a",
+      "col_1": "Jubler",
+      "col_2": "https://jubler.org/",
+      "col_3": "Creates and converts text-based subtitles, including SRT and WebVTT.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "322af25c-f698-833d-ab8c-8129e4dac23c",
+      "col_1": "Aegisub",
+      "col_2": "https://aegisub.org/",
+      "col_3": "Authors and adjusts subtitles, particularly useful for advanced ASS/SSA styling and timing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f9af25c-f698-83af-870b-0177c1b6ab40",
+      "col_1": "Subtitle Edit",
+      "col_2": "https://subtitleedit.github.io/subtitleedit/",
+      "col_3": "Creates, edits, synchronizes, and converts a wide range of subtitle formats.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

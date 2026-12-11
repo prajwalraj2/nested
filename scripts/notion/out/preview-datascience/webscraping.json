@@ -1,0 +1,159 @@
+{
+  "slug": "webscraping",
+  "notionId": "f0daf25c-f698-8369-ba5a-81bc5855fc66",
+  "dbId": "303af25c-f698-83e7-9259-8161a2027ca6",
+  "pageId": "80593cdf-b509-4ff1-9156-1a14815be03e",
+  "pageTitle": "Web Scraping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9e3af25c-f698-82a5-bbd5-814dc23ba902",
+      "col_1": "Common Crawl",
+      "col_2": "https://commoncrawl.org/",
+      "col_3": "Open repository of large-scale web crawl data available for research, analytics, and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c0af25c-f698-829e-b03d-81de35b39bc6",
+      "col_1": "Web Scraper",
+      "col_2": "https://webscraper.io/",
+      "col_3": "Browser-based visual scraping tool for extracting structured website data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d53af25c-f698-83af-b27f-81d9bf21bd23",
+      "col_1": "Octoparse",
+      "col_2": "https://www.octoparse.com/",
+      "col_3": "No-code web scraping platform for extracting structured data from websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c22af25c-f698-822c-946e-018a1cc7876b",
+      "col_1": "ParseHub",
+      "col_2": "https://www.parsehub.com/",
+      "col_3": "Visual scraping application for extracting structured information without extensive programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b68af25c-f698-8253-bc75-819288c3045c",
+      "col_1": "ScraperAPI",
+      "col_2": "https://www.scraperapi.com/",
+      "col_3": "API that handles proxy infrastructure and browser-related challenges for web data extraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae0af25c-f698-8343-b4d0-81a722af4e29",
+      "col_1": "Bright Data Web Scraper API",
+      "col_2": "https://brightdata.com/products/web-scraper",
+      "col_3": "Managed scraping infrastructure for extracting structured data from websites at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7daf25c-f698-82f1-8b9e-015fc777724e",
+      "col_1": "Zyte API",
+      "col_2": "https://www.zyte.com/zyte-api/",
+      "col_3": "Managed web-data extraction API supporting browser rendering and large-scale scraping workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1faf25c-f698-825e-b4af-8144def670ec",
+      "col_1": "Firecrawl",
+      "col_2": "https://www.firecrawl.dev/",
+      "col_3": "Web data extraction API designed to crawl websites and convert pages into structured, AI-ready content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22daf25c-f698-824d-b7b4-814c970912cb",
+      "col_1": "Beautiful Soup",
+      "col_2": "https://www.crummy.com/software/BeautifulSoup/",
+      "col_3": "Python library for parsing HTML and XML and extracting information from web pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39baf25c-f698-82ba-913e-81b84ed3ca6a",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Browser automation framework useful for extracting data from JavaScript-heavy websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e10af25c-f698-825b-84e6-01a744956667",
+      "col_1": "Crawlee",
+      "col_2": "https://crawlee.dev/",
+      "col_3": "Open-source web crawling and scraping library supporting JavaScript/TypeScript and Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b63af25c-f698-839a-8a30-0109b538a460",
+      "col_1": "Apify",
+      "col_2": "https://apify.com/",
+      "col_3": "Cloud platform for running web scrapers, crawlers, and automated data-extraction workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "006af25c-f698-83f4-b706-017d5754bee1",
+      "col_1": "Scrapy",
+      "col_2": "https://www.scrapy.org/",
+      "col_3": "Open-source Python framework for building scalable web crawlers and extracting structured data. (Scrapy)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

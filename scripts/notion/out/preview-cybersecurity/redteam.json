@@ -1,0 +1,103 @@
+{
+  "slug": "redteam",
+  "notionId": "8e6af25c-f698-8270-acfe-815849ff3bf8",
+  "dbId": "da7af25c-f698-831b-8e43-81a00bb42a4e",
+  "pageId": "9d523f41-9af6-4b42-8d41-eb5da6426794",
+  "pageTitle": "Red Team Operations",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e40af25c-f698-82bb-8009-813272d11ced",
+      "col_1": "Red Team Automation (RTA)",
+      "col_2": "https://github.com/endgameinc/RTA",
+      "col_3": "Collection of scripts that simulates adversary techniques to help security teams evaluate detection capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e1af25c-f698-833a-8dd6-81dd56189115",
+      "col_1": "Sliver",
+      "col_2": "https://github.com/BishopFox/sliver",
+      "col_3": "Open-source, cross-platform adversary simulation framework with implant management and command-and-control capabilities for authorized red-team exercises.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4baf25c-f698-8303-8214-014cdebe10d1",
+      "col_1": "Prelude Operator",
+      "col_2": "https://www.preludesecurity.com/",
+      "col_3": "Adversary emulation platform for organizing and running controlled attack simulations to assess security controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea5af25c-f698-8241-be07-81054193dd16",
+      "col_1": "Infection Monkey",
+      "col_2": "https://github.com/guardicore/monkey",
+      "col_3": "Open-source security validation tool that simulates attack propagation to help assess network segmentation and internal defenses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5baaf25c-f698-820d-a46f-81f534528b13",
+      "col_1": "MITRE CALDERA",
+      "col_2": "https://caldera.mitre.org/",
+      "col_3": "Platform for planning and executing automated or manual red-team operations, using the MITRE ATT&CK framework to model adversary behavior.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "formalverification",
+  "notionId": "550af25c-f698-8218-be6f-815d908cc1a1",
+  "dbId": "c0faf25c-f698-82e0-86a1-81b567de8349",
+  "pageId": "23644f20-a5c8-4c45-b676-3c0312ec3fdd",
+  "pageTitle": "Formal Specification & Verification",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "299af25c-f698-8366-8fc0-81e93c689350",
+      "col_1": "KEVM",
+      "col_2": "https://github.com/runtimeverification/evm-semantics",
+      "col_3": "Formal model of Ethereum Virtual Machine behavior that supports rigorous reasoning about EVM execution and smart-contract correctness. More suitable for advanced learners and researchers.\n\nEthereum Smart Contract Best Practices",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb5af25c-f698-8347-87f0-0155c40672c2",
+      "col_1": "Solidity SMTChecker",
+      "col_2": "https://docs.solidity.org/en/latest/smtchecker.html",
+      "col_3": "Built into the Solidity compiler, this tool checks certain contract properties using automated reasoning, including assertion failures, arithmetic issues, and unreachable code. A useful starting point for learning verification.\n\nSolidity 0.8.38-develop documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c80af25c-f698-8288-8136-8137861bacfd",
+      "col_1": "Certora Prover",
+      "col_2": "https://docs.certora.com/en/latest/",
+      "col_3": "Formal verification tool that checks whether smart contracts satisfy explicitly defined rules. Supports Solidity and also provides verification tooling for ecosystems including Solana and Sui. Tutorials help developers learn specification-based verification.\n\nCertora Prover Documentation 0.0 documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4caf25c-f698-827e-a481-01a7c185dadc",
+      "col_1": "Scribble",
+      "col_2": "https://docs.scribble.codes/",
+      "col_3": "Specification language and instrumentation tool for adding verifiable properties to Solidity contracts, allowing those properties to be checked through testing, fuzzing, and other analysis tools. Check its current maintenance status before adopting it in a new project.\n\nScribble",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

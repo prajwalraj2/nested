@@ -1,0 +1,103 @@
+{
+  "slug": "altstores",
+  "notionId": "04daf25c-f698-822c-b275-0166c84a420b",
+  "dbId": "9e6af25c-f698-83af-99d0-81bbbbf96fed",
+  "pageId": "29bd97ab-c836-48dc-904e-b46782acb1f4",
+  "pageTitle": "Alternative Android App Stores",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "777af25c-f698-832e-9a3a-81277112446b",
+      "col_1": "F-Droid",
+      "col_2": "https://f-droid.org/docs/FAQ_-_App_Developers/",
+      "col_3": "Repository focused on free and open-source Android applications. Developers can request inclusion in the official repository or operate their own F-Droid-compatible repository. Apps must meet its inclusion policies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "868af25c-f698-83d6-8903-81872a663fef",
+      "col_1": "Xiaomi GetApps",
+      "col_2": "https://global.developer.mi.com/",
+      "col_3": "Xiaomi's app marketplace, with a developer management center for submitting applications for review and publication. Availability and submission requirements may vary by region.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87faf25c-f698-828a-9bde-01d2bac6c2fd",
+      "col_1": "Samsung Galaxy Store",
+      "col_2": "https://seller.samsungapps.com/",
+      "col_3": "Samsung's app marketplace for Galaxy devices. Developers can submit apps, manage listings, track review status, and access sales and performance information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a8af25c-f698-824c-ac56-81fdec3dce17",
+      "col_1": "Huawei AppGallery",
+      "col_2": "https://developer.huawei.com/consumer/en/appgallery",
+      "col_3": "Huawei's app distribution platform, managed through AppGallery Connect. Useful for reaching supported Huawei devices and markets; check whether your app's Google-dependent services need Huawei alternatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddbaf25c-f698-837f-8d2a-01133a2b6802",
+      "col_1": "Amazon Appstore",
+      "col_2": "https://developer.amazon.com/",
+      "col_3": "Publishing platform for Android-compatible apps targeting supported Amazon devices, including Fire tablets and Fire TV. Review device compatibility and current platform requirements before publishing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

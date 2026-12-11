@@ -1,0 +1,152 @@
+{
+  "slug": "fulfillmentprograms",
+  "notionId": "41faf25c-f698-8032-bd1b-e1f15252f4b1",
+  "dbId": "2ecaf25c-f698-8285-a66a-018611430aaf",
+  "pageId": "407136a6-7992-4ce1-a0bd-5934c119d389",
+  "pageTitle": "Marketplace Fulfillment Programs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "be5af25c-f698-83bc-975d-013e31856778",
+      "col_1": "Amazon Easy Ship",
+      "col_2": "https://sellercentral.amazon.com/help/hub/reference/external/G201379690",
+      "col_3": "Amazon Seller Central is a helpful platform for sellers to manage their online business, access selling guidelines, and learn about Amazon's policies. It makes selling, managing products, and growing a business on Amazon easier and more organized.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "58baf25c-f698-823c-a77f-018a553b7e97",
+      "col_1": "JioMart Fulfillment",
+      "col_2": "https://identity.seller.jiomart.com/jiomartseller",
+      "col_3": "JioMart offers sellers a fulfillment option where it manages inventory storage, packing, delivery and returns.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "94baf25c-f698-82a6-a30e-01331e888314",
+      "col_1": "Amazon Multi-Channel Fulfillment (MCF)",
+      "col_2": "https://sell.amazon.com/fulfillment-by-amazon/fba-multichannel",
+      "col_3": "Uses eligible inventory stored in Amazon's fulfillment network to fulfill orders from other sales channels. It is relevant to multichannel sellers, although independent-store building remains outside this directory's scope. Sell on Amazon+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b20af25c-f698-823a-996d-01537cc767fb",
+      "col_1": "Amazon Seller Central - Send to Amazon",
+      "col_2": "https://sellercentral.amazon.com/fba/sendtoamazon/",
+      "col_3": "",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c3faf25c-f698-827c-b9d2-01b2ac6ef0e8",
+      "col_1": "eBay Seller Center - Shipping",
+      "col_2": "https://www.ebay.com/sellercenter/shipping",
+      "col_3": "Official shipping hub covering shipping options, packaging, carrier selection, shipping costs, and fulfillment guidance for eBay sellers. Seller Center",
+      "targetCountries": "US"
+    },
+    {
+      "id": "951af25c-f698-837d-8e61-8166c2ad19ed",
+      "col_1": "Walmart Fulfillment Services (WFS)",
+      "col_2": "https://marketplace.walmart.com/walmart-fulfillment-services/",
+      "col_3": "Walmart’s core fulfillment service for eligible Marketplace sellers. Walmart stores inventory and fulfills customer orders, including shipping and associated customer-service and returns processes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "615af25c-f698-8369-9137-01ee7394dfbc",
+      "col_1": "Fulfillment by Amazon (FBA)",
+      "col_2": "https://sell.amazon.com/fulfillment-by-amazon",
+      "col_3": "Amazon’s core fulfillment service for marketplace sellers. Amazon stores eligible inventory, picks and packs orders, ships products to customers, and handles customer service and returns for FBA orders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "310af25c-f698-82d9-8fac-0160c38c30bc",
+      "col_1": "Amazon Multi-Channel Fulfillment (MCF)",
+      "col_2": "https://sell.amazon.in/shipping-and-fulfillment/fba-multi-channel",
+      "col_3": "Uses eligible inventory stored in Amazon's fulfillment network to fulfill orders from other sales channels. It is relevant to multichannel sellers, although independent-store building remains outside this directory's scope. Sell on Amazon+1",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "11aaf25c-f698-83c7-97ad-0108d18af246",
+      "col_1": "Meesho Supplier Panel",
+      "col_2": "https://supplier.meesho.com/",
+      "col_3": "Official supplier portal for understanding Meesho's current shipping and order-fulfillment workflow. Confirm the current division of responsibility for storage, packing, and dispatch before listing a service as equivalent to FBA.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "035af25c-f698-828a-95ec-8165734d4fbb",
+      "col_1": "Flipkart Fulfilment",
+      "col_2": "https://seller.flipkart.com/",
+      "col_3": "Start from the official Flipkart Seller Hub to check current fulfillment programs, warehouse eligibility, service coverage, and charges available to your seller account.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f80af25c-f698-834a-bd56-0112916d855e",
+      "col_1": "Amazon Easy Ship",
+      "col_2": "https://sell.amazon.in/shipping-and-fulfillment/easy-ship",
+      "col_3": "Amazon India shipping option in which sellers generally store and pack products themselves while Amazon arranges delivery pickup and shipping. Useful as a comparison with outsourced storage and fulfillment.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0deaf25c-f698-8336-b107-015dfd3afc07",
+      "col_1": "Amazon FBA India (Fulfillment by Amazon)",
+      "col_2": "https://sell.amazon.in/shipping-and-fulfillment/fulfillment-by-amazon",
+      "col_3": "Amazon fulfillment program in which eligible sellers send inventory to Amazon's fulfillment network for storage, picking, packing, shipping, and related customer-service or return processes under program terms.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

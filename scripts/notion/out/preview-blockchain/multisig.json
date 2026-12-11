@@ -1,0 +1,89 @@
+{
+  "slug": "multisig",
+  "notionId": "ac3af25c-f698-8365-bb84-81b45af704bd",
+  "dbId": "8e4af25c-f698-837e-ba40-0166a2afbcfe",
+  "pageId": "cbd4ce9c-bcd1-4ca7-9b56-a49dd2da98d7",
+  "pageTitle": "Multisignature Wallets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 5 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 3 values are URLs",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d37af25c-f698-833e-82fe-01a848829ea5",
+      "col_1": "Zodiac",
+      "col_2": "https://www.zodiac.wiki/",
+      "col_3": "Open-source modular tooling for extending Safe accounts with additional authorization and execution capabilities. Best suited to teams and DAOs that need more advanced treasury controls and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c63af25c-f698-82ec-8bf7-81b559c7e776",
+      "col_1": "Squads",
+      "col_2": "https://squads.so/",
+      "col_3": "Multisig wallet and account-management platform for Solana. Enables teams to coordinate transaction approvals and manage shared on-chain assets and permissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af0af25c-f698-8367-a271-011fa0a08a61",
+      "col_1": "Safe",
+      "col_2": "https://safe.global/",
+      "col_3": "Widely used smart-account platform that supports configurable multisignature thresholds, transaction proposals, and collective approvals. A strong default for EVM teams, DAOs, and protocol treasuries.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

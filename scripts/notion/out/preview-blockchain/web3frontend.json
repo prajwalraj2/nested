@@ -1,0 +1,110 @@
+{
+  "slug": "web3frontend",
+  "notionId": "08aaf25c-f698-82c9-acaf-81b52140eab7",
+  "dbId": "b15af25c-f698-8326-9b12-013403f65e47",
+  "pageId": "9266cb2a-f9bf-48fa-83ac-1e0d05aef46a",
+  "pageTitle": "Web3 Frontend SDKs & Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5c0af25c-f698-82ce-841f-01cb2e30a1a9",
+      "col_1": "Ethers.js",
+      "col_2": "https://docs.ethers.org/",
+      "col_3": "JavaScript and TypeScript library for connecting to Ethereum, interacting with smart contracts, handling addresses, and working with transactions and signers. A popular alternative to viem, with extensive learning resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56caf25c-f698-8389-bb5d-013c8f08ae2a",
+      "col_1": "Aptos TypeScript SDK",
+      "col_2": "https://aptos.dev/build/sdks/ts-sdk/",
+      "col_3": "TypeScript SDK for interacting with the Aptos blockchain, including account operations, transaction submission, and Move smart-contract interactions. Useful for frontend applications built on Aptos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f85af25c-f698-8211-8445-01cb655b9665",
+      "col_1": "Sui dApp Kit",
+      "col_2": "https://sdk.mystenlabs.com/dapp-kit",
+      "col_3": "Frontend tooling for building Sui applications, including React integration and blockchain interaction utilities. Check the current documentation for the recommended package and APIs, as the Sui frontend SDK ecosystem has evolved.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34aaf25c-f698-83e9-ac0f-012901c2d083",
+      "col_1": "Solana Kit",
+      "col_2": "https://www.solanakit.com/",
+      "col_3": "Modern TypeScript client library for Solana applications. Provides tools for RPC requests, transaction construction, signing workflows, and other common blockchain operations. Prefer it for new projects over the older @solana/web3.js v1.x API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f97af25c-f698-8298-8870-8124d8f0496e",
+      "col_1": "wagmi",
+      "col_2": "https://wagmi.sh/",
+      "col_3": "React hooks and utilities for building Ethereum-based interfaces, including account state, contract interactions, and transaction handling. Commonly paired with viem in React and Next.js applications.\n\nWagmi\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd2af25c-f698-82ce-baf1-8191ee010e2f",
+      "col_1": "viem",
+      "col_2": "https://viem.sh/",
+      "col_3": "Lightweight, TypeScript-first library for interacting with Ethereum and EVM-compatible chains. Supports contract reads and writes, transaction signing, ABI encoding, and typed data. A strong default for modern EVM frontend development.\n\nViem\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

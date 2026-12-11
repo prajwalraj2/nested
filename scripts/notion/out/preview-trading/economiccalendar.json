@@ -1,0 +1,208 @@
+{
+  "slug": "economiccalendar",
+  "notionId": "bd0af25c-f698-8202-8273-011065c2cb13",
+  "dbId": "e6aaf25c-f698-83b9-b263-01221e6ed330",
+  "pageId": "7dd701bb-23d9-4a7f-ae0c-da95b23779fd",
+  "pageTitle": "Economic Calendar",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 27 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ddbaf25c-f698-82dc-996f-0137c711a32d",
+      "col_1": "Trading Economics Calendar",
+      "col_2": "https://tradingeconomics.com/calendar",
+      "col_3": "Global economic calendar covering 196 countries with actual values, consensus forecasts, historical data, release times and event importance ratings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fa9af25c-f698-83dc-8c43-814b3428283a",
+      "col_1": "FXStreet Economic Calendar",
+      "col_2": "https://www.fxstreet.com/economic-calendar",
+      "col_3": "Economic calendar with US and international releases, event importance, actual figures, consensus forecasts and previous values.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e82af25c-f698-8212-8954-018be25268b8",
+      "col_1": "IndiaInflation Release Calendar",
+      "col_2": "https://indiainflation.com/release-calendar",
+      "col_3": "India-specific release calendar focused on CPI, WPI, CPI-IW and RBI policy dates, with upcoming release schedules and latest reported values.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fcdaf25c-f698-82a5-b0b5-01ed6c79782d",
+      "col_1": "Econoday Economic Calendar",
+      "col_2": "https://www.econoday.com/retail-investor-solutions/calendar/",
+      "col_3": "US and global economic calendar designed for investors, featuring release schedules, forecasts, historical data and economist commentary.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c38af25c-f698-8337-a0db-819f4eec0940",
+      "col_1": "Finostat Economic Calendar",
+      "col_2": "https://www.finostat.com/calendar",
+      "col_3": "India-focused and global economic calendar displaying CPI, WPI, IIP, GDP, RBI policy decisions, US inflation, jobs data and central-bank events in IST.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c13af25c-f698-824f-8a50-81ff70aa0233",
+      "col_1": "Myfxbook Economic Calendar",
+      "col_2": "https://www.myfxbook.com/forex-economic-calendar",
+      "col_3": "Calendar covering major economic announcements with country filters, impact levels, forecast comparisons and historical readings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "284af25c-f698-836c-9e84-0199a470e581",
+      "col_1": "MarketWatch Economic Calendar",
+      "col_2": "https://www.marketwatch.com/economy-politics/calendar",
+      "col_3": "Calendar of major economic releases, central-bank events and economic indicators relevant to global financial markets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0bdaf25c-f698-825c-ba7f-81841453e993",
+      "col_1": "MarketWatch Economic Calendar",
+      "col_2": "https://www.marketwatch.com/economy-politics/calendar",
+      "col_3": "Economic events calendar covering US economic indicators, Federal Reserve announcements, inflation, employment and other market-moving releases.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "098af25c-f698-82b6-a572-011bed412d1d",
+      "col_1": "DailyFX Economic Calendar",
+      "col_2": "https://www.dailyfx.com/economic-calendar",
+      "col_3": "Economic events calendar with country filters, expected impact, actual results and forecasts. Particularly useful for monitoring global macroeconomic developments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "300af25c-f698-82af-9aef-81a553014486",
+      "col_1": "TradingView Economic Calendar",
+      "col_2": "https://www.tradingview.com/economic-calendar/",
+      "col_3": "Integrated economic calendar with country and event filters, actual and forecast figures, and charting integration for market research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "93aaf25c-f698-8329-9d6a-81bdf58c871a",
+      "col_1": "FXStreet Economic Calendar",
+      "col_2": "https://www.fxstreet.com/economic-calendar",
+      "col_3": "Economic calendar covering Indian and international releases, central-bank decisions, inflation, employment and growth indicators.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "62baf25c-f698-8352-9ceb-0100ba6de925",
+      "col_1": "Koyfin Economic Calendar",
+      "col_2": "https://www.koyfin.com/",
+      "col_3": "Financial research platform with macroeconomic data and event-monitoring capabilities, useful for investors tracking economic indicators and market developments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3fdaf25c-f698-8307-9751-019dae866174",
+      "col_1": "Myfxbook Economic Calendar",
+      "col_2": "https://www.myfxbook.com/forex-economic-calendar",
+      "col_3": "Global economic calendar with event importance, country filters, forecasts, previous readings and actual results.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "efcaf25c-f698-823f-b009-01580974f1a7",
+      "col_1": "Investing.com Economic Calendar",
+      "col_2": "https://www.investing.com/economic-calendar/",
+      "col_3": "Comprehensive economic calendar covering US and global economic events, including CPI, PPI, GDP, PCE, employment reports, retail sales, FOMC meetings and interest-rate decisions. Includes actual, forecast and previous readings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "59caf25c-f698-8211-8f08-816557e49d20",
+      "col_1": "Forex Factory Calendar",
+      "col_2": "https://www.forexfactory.com/calendar",
+      "col_3": "Popular economic calendar showing scheduled macroeconomic releases, impact levels, actual figures, forecasts and previous readings. Useful for Indian traders tracking global market-moving events.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f70af25c-f698-8385-9840-0109a795d4ff",
+      "col_1": "Nasdaq Economic Calendar",
+      "col_2": "https://www.nasdaq.com/market-activity/economic-calendar",
+      "col_3": "Calendar of important US economic releases and market events for investors monitoring macroeconomic conditions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a88af25c-f698-8362-96af-81c2453bb67e",
+      "col_1": "Trading Economics Calendar",
+      "col_2": "https://tradingeconomics.com/calendar",
+      "col_3": "Economic calendar covering India and global economies, with indicators, release dates, forecasts, previous values and historical economic data.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d97af25c-f698-82c6-866a-01bfd133354e",
+      "col_1": "Forex Factory Calendar",
+      "col_2": "https://www.forexfactory.com/calendar",
+      "col_3": "Popular economic calendar featuring US macroeconomic announcements, impact ratings, actual results, forecasts and previous readings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2c1af25c-f698-8209-adc5-013a7b51f147",
+      "col_1": "Investing.com Economic Calendar",
+      "col_2": "https://www.investing.com/economic-calendar/",
+      "col_3": "Global economic calendar with India-specific events, including CPI, WPI, GDP, RBI decisions, industrial production and other macroeconomic releases. Includes actual, forecast and previous readings.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ac4af25c-f698-83a0-bc68-810ece66f2ed",
+      "col_1": "DailyFX Economic Calendar",
+      "col_2": "https://www.dailyfx.com/economic-calendar",
+      "col_3": "Economic calendar for monitoring US and global macroeconomic events, particularly useful for forex and macro-focused traders.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

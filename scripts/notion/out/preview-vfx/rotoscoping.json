@@ -1,0 +1,117 @@
+{
+  "slug": "rotoscoping",
+  "notionId": "b25af25c-f698-8231-a37c-81bf2c8119a9",
+  "dbId": "644af25c-f698-824b-8f0e-818d189b08df",
+  "pageId": "4f38bcca-c174-4bd9-82ec-8e9f637f64ba",
+  "pageTitle": "Rotoscoping & Animated Masking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "33baf25c-f698-8304-941d-81da1cbb3da0",
+      "col_1": "Adobe After Effects",
+      "col_2": "https://www.adobe.com/products/aftereffects.html",
+      "col_3": "Provides mask animation, Roto Brush, and subject-isolation workflows for motion graphics and VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "632af25c-f698-8344-8d6e-8139959d999c",
+      "col_1": "Natron",
+      "col_2": "https://natrongithub.github.io/",
+      "col_3": "Free, open-source node-based compositor with rotoscoping and mask tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0aaf25c-f698-8367-afc6-81da43c72a97",
+      "col_1": "Mocha Pro",
+      "col_2": "https://borisfx.com/products/mocha-pro/",
+      "col_3": "Planar tracking and masking tools for rotoscoping, object isolation, and difficult moving shots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "819af25c-f698-826e-9153-0122834c66f4",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Node-based compositing software with roto, spline, tracking, and matte-control workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e7af25c-f698-83c7-b808-01d7a5bb48db",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Supports masking and rotoscoping workflows in its Movie Clip Editor and compositing environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d08af25c-f698-828b-9976-81d40165d18f",
+      "col_1": "Blackmagic Fusion",
+      "col_2": "https://www.blackmagicdesign.com/products/fusion",
+      "col_3": "Node-based compositing application with polygon masks, tracking, and matte extraction tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-8215-83c6-01b28a7cc53b",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "Professional rotoscoping, paint, tracking, and compositing application for detailed matte creation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

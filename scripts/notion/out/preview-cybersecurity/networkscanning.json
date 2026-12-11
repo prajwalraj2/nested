@@ -1,0 +1,103 @@
+{
+  "slug": "networkscanning",
+  "notionId": "487af25c-f698-8343-bc08-013efd904fc4",
+  "dbId": "34eaf25c-f698-831e-bc13-815d2c90f20d",
+  "pageId": "918ebec4-fc91-4b6b-88de-4bea10987835",
+  "pageTitle": "Network Scanning & Discovery",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e21af25c-f698-828b-b0c6-813e7fadee4a",
+      "col_1": "RustScan",
+      "col_2": "https://github.com/bee-san/RustScan",
+      "col_3": "Fast port scanner that can pass discovered ports to Nmap for further service inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "101af25c-f698-8320-83c3-810aaa05450f",
+      "col_1": "Netdiscover",
+      "col_2": "https://github.com/netdiscover-scanner/netdiscover",
+      "col_3": "Uses ARP requests and replies to discover devices on local networks, particularly useful for IPv4 LAN discovery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dccaf25c-f698-8264-ab80-81a6ce54bc89",
+      "col_1": "Angry IP Scanner",
+      "col_2": "https://angryip.org/",
+      "col_3": "Beginner-friendly graphical scanner for discovering active IP addresses and checking ports across local networks or specified address ranges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a02af25c-f698-83b9-aace-8193d79cafd0",
+      "col_1": "Masscan",
+      "col_2": "https://github.com/robertdavidgraham/masscan",
+      "col_3": "High-speed TCP port scanner designed for scanning large, explicitly authorized IP ranges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2beaf25c-f698-8317-a713-01ecb7c46804",
+      "col_1": "Nmap",
+      "col_2": "https://nmap.org/",
+      "col_3": "Widely used network discovery and port-scanning tool that identifies reachable hosts, open ports, and running services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

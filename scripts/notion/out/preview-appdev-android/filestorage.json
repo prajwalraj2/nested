@@ -1,0 +1,124 @@
+{
+  "slug": "filestorage",
+  "notionId": "28eaf25c-f698-8361-8997-01d6e5655a66",
+  "dbId": "e17af25c-f698-8331-8d8a-81ab232c1352",
+  "pageId": "a6053e20-0c3d-4c86-9be7-ee733adc2f23",
+  "pageTitle": "File Systems, Documents & Media Storage",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "54faf25c-f698-830e-828c-0102451c9266",
+      "col_1": "Android app-specific storage",
+      "col_2": "https://developer.android.com/training/data-storage/app-specific",
+      "col_3": "Covers internal and external app-specific directories for files that belong to your application. Internal storage is generally preferred for private app data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "905af25c-f698-836b-aa3a-01dcc5ffc959",
+      "col_1": "AndroidX ExifInterface",
+      "col_2": "https://developer.android.com/reference/androidx/exifinterface/media/ExifInterface",
+      "col_3": "Reads and writes image metadata such as orientation, timestamps, and location tags. Useful for applications that organize or manage image files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc0af25c-f698-8274-a591-81dcc76606c4",
+      "col_1": "Android Photo Picker",
+      "col_2": "https://developer.android.com/training/data-storage/shared/photopicker",
+      "col_3": "Provides a system interface for users to select photos and videos while granting access only to selected media. Useful when an app needs media selection without broad photo-library permissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c63af25c-f698-8280-9bb0-01d5c5ce5575",
+      "col_1": "Android ContentResolver",
+      "col_2": "https://developer.android.com/reference/android/content/ContentResolver",
+      "col_3": "Provides APIs for opening, querying, and accessing content exposed by content providers, including documents, media, and shared files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e16af25c-f698-831d-ae8e-81ee4049c414",
+      "col_1": "AndroidX DocumentFile",
+      "col_2": "https://developer.android.com/reference/androidx/documentfile/provider/DocumentFile",
+      "col_3": "A document-oriented abstraction over DocumentsProvider and content URIs. Simplifies working with files and directories selected through the Storage Access Framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3baf25c-f698-83b1-848c-813a7c9a61e1",
+      "col_1": "Android MediaStore",
+      "col_2": "https://developer.android.com/training/data-storage/shared/media",
+      "col_3": "Provides structured access to shared images, videos, audio, and other media indexed by Android. Useful for apps that create, browse, or manage user-visible media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "496af25c-f698-82ff-b9c1-01e8a05f0c67",
+      "col_1": "Android Storage Access Framework (SAF)",
+      "col_2": "https://developer.android.com/guide/topics/providers/document-provider",
+      "col_3": "Lets users browse and select documents or directories through system interfaces. Supports document creation, opening, and access through content URIs without requiring broad filesystem access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8deaf25c-f698-82b5-82bb-81832a32bc45",
+      "col_1": "AndroidX FileProvider",
+      "col_2": "https://developer.android.com/reference/androidx/core/content/FileProvider",
+      "col_3": "Securely shares app-owned files with other apps using temporary content URI permissions instead of exposing raw filesystem paths.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,278 @@
+{
+  "slug": "assetmanagement",
+  "notionId": "06caf25c-f698-83a3-8b9e-01b8c9aad4d9",
+  "dbId": "f3baf25c-f698-82b0-9e9e-013799a33c7b",
+  "pageId": "7c81e475-4eb4-4762-ab94-1800088c4a15",
+  "pageTitle": "Digital Asset & Content Library Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 30 values are URLs",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "60aaf25c-f698-8216-be59-016ae94eb3f5",
+      "col_1": "Picsart",
+      "col_2": "https://picsart.com/",
+      "col_3": "Creative platform for producing and editing marketing visuals, with asset organization capabilities for creative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee7af25c-f698-821c-a06f-01044fd86b29",
+      "col_1": "Eagle",
+      "col_2": "https://eagle.cool/",
+      "col_3": "Desktop library for collecting, tagging, categorizing, and searching images, videos, design references, and other creative files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57daf25c-f698-838e-9312-81048428776b",
+      "col_1": "Air",
+      "col_2": "https://air.inc/",
+      "col_3": "Visual workspace for creative teams to collect, organize, review, and share marketing assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "592af25c-f698-8238-aee2-01a302de3b0b",
+      "col_1": "Brandkit",
+      "col_2": "https://brandkit.io/",
+      "col_3": "Brand asset management and sharing for teams that need a central library of approved visual materials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4caf25c-f698-8341-b83f-81726341a75c",
+      "col_1": "Phraseanet",
+      "col_2": "https://www.phraseanet.com/",
+      "col_3": "Media asset management system for cataloging, indexing, searching, and sharing digital media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a3af25c-f698-82fa-8a53-01ff45527755",
+      "col_1": "Cloudinary",
+      "col_2": "https://cloudinary.com/",
+      "col_3": "Manages, transforms, optimizes, and delivers images and videos through a media library and developer APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adfaf25c-f698-83eb-8c6b-816ecbf659e5",
+      "col_1": "Marq",
+      "col_2": "https://www.marq.com/",
+      "col_3": "Centralizes brand templates and enables teams to create consistent, reusable marketing collateral.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40daf25c-f698-83f5-86cd-0140796cf6b1",
+      "col_1": "Pimcore",
+      "col_2": "https://pimcore.com/",
+      "col_3": "Open-source platform offering digital asset management alongside product information and content management capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "006af25c-f698-82fb-83c6-01d56d8adcc4",
+      "col_1": "MediaValet",
+      "col_2": "https://www.mediavalet.com/",
+      "col_3": "Cloud-based DAM for managing and sharing large image, video, and creative asset libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c6af25c-f698-83b2-80b7-01a6da259536",
+      "col_1": "Canva",
+      "col_2": "https://www.canva.com/",
+      "col_3": "Stores brand assets, reusable design templates, and creative files in a shared workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64daf25c-f698-828f-be7d-81bde6a56eeb",
+      "col_1": "ResourceSpace",
+      "col_2": "https://www.resourcespace.com/",
+      "col_3": "Open-source DAM for organizing, tagging, searching, and sharing digital files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c0af25c-f698-82d7-9709-014f74ff327f",
+      "col_1": "Acquia DAM",
+      "col_2": "https://www.acquia.com/products/digital-asset-management",
+      "col_3": "Organizes, governs, and distributes digital assets across marketing teams and channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d9af25c-f698-8367-8f55-01c808879d87",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Organizes content links, editorial references, reusable copy, brand documentation, and lightweight resource libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "935af25c-f698-835a-bda8-01418e6be48b",
+      "col_1": "Pics.io",
+      "col_2": "https://pics.io/",
+      "col_3": "DAM with visual search, metadata management, version control, and creative review workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a2af25c-f698-8329-9f32-811382a4e0ab",
+      "col_1": "Aprimo",
+      "col_2": "https://www.aprimo.com/",
+      "col_3": "Manages marketing assets, metadata, governance, and content operations at enterprise scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47eaf25c-f698-831d-b5a6-01bcd37543fe",
+      "col_1": "Box",
+      "col_2": "https://www.box.com/",
+      "col_3": "Secure cloud content management with permissions, governance, and integrations for marketing teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13faf25c-f698-8393-b585-81b5905674d4",
+      "col_1": "Adobe Experience Manager Assets",
+      "col_2": "https://business.adobe.com/products/experience-manager/assets/aem-assets.html",
+      "col_3": "Enterprise DAM for managing large media libraries and delivering assets across digital experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "969af25c-f698-8306-a8e5-8191300d8136",
+      "col_1": "Extensis Portfolio",
+      "col_2": "https://www.extensis.com/portfolio",
+      "col_3": "Digital asset management for cataloging, searching, and organizing large creative media collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f67af25c-f698-82f5-997c-01377dee4210",
+      "col_1": "Microsoft OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Stores and shares marketing files with access controls and Microsoft 365 collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "beaaf25c-f698-83ef-9446-81e46cf90aa7",
+      "col_1": "Frontify",
+      "col_2": "https://www.frontify.com/",
+      "col_3": "Combines digital asset management with brand guidelines, templates, and brand consistency controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48baf25c-f698-8277-b9cb-81535a4d6d7b",
+      "col_1": "Photoshelter",
+      "col_2": "https://www.photoshelter.com/",
+      "col_3": "Photo-focused asset management and distribution for photographers, publishers, and media organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e19af25c-f698-8309-934d-814da674475a",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Cloud storage and file-sharing workspace for creative assets, campaign files, and team libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9daf25c-f698-82a3-8560-81872744695e",
+      "col_1": "Canto",
+      "col_2": "https://www.canto.com/",
+      "col_3": "Visual asset library for organizing, finding, sharing, and managing marketing media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eecaf25c-f698-83b4-a699-01c290e47279",
+      "col_1": "Brandworkz",
+      "col_2": "https://www.brandworkz.com/",
+      "col_3": "Brand management platform for storing assets, sharing approved content, and maintaining brand consistency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "126af25c-f698-82b6-ab63-01a23dcd7c81",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Cloud file library for storing, organizing, searching, and sharing marketing documents and creative assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d28af25c-f698-8379-b85b-81a9a51c7212",
+      "col_1": "Brandfolder",
+      "col_2": "https://brandfolder.com/",
+      "col_3": "Centralizes brand assets with intelligent search, organized collections, sharing portals, and usage insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4eaf25c-f698-8214-98b3-018a4aa34e17",
+      "col_1": "Asset Bank",
+      "col_2": "https://www.assetbank.co.uk/",
+      "col_3": "DAM for organizing brand assets, managing permissions, and distributing approved marketing materials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b0af25c-f698-826e-842c-8182ae5ede70",
+      "col_1": "Mylio Photos",
+      "col_2": "https://mylio.com/",
+      "col_3": "Organizes and searches personal photo and video libraries across devices; useful for smaller visual collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f5af25c-f698-830a-917e-812908d5fc3e",
+      "col_1": "Bynder",
+      "col_2": "https://www.bynder.com/",
+      "col_3": "Enterprise digital asset management (DAM) with AI-powered search, metadata, permissions, and brand asset governance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b2af25c-f698-82ac-a521-81741c653358",
+      "col_1": "Filecamp",
+      "col_2": "https://www.filecamp.com/",
+      "col_3": "Online asset library with searchable files, metadata, branded portals, and controlled sharing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

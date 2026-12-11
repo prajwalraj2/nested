@@ -1,0 +1,124 @@
+{
+  "slug": "gddtools",
+  "notionId": "91caf25c-f698-83ce-a997-8116e14f4d00",
+  "dbId": "526af25c-f698-82d9-956a-81c2c06c9840",
+  "pageId": "c19d9559-48b7-4b36-8d9d-73ce15cb6c7f",
+  "pageTitle": "Game Design Document (GDD) Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-83f9-9e75-01b284190394",
+      "col_1": "Obsidian",
+      "col_2": "https://obsidian.md/",
+      "col_3": "Interconnected, locally stored Markdown documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8eaf25c-f698-830c-9a18-0132ee27181d",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Structured GDD templates, databases, mechanics catalogs, and team documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bedaf25c-f698-83bc-845d-01300b585af6",
+      "col_1": "Milanote",
+      "col_2": "https://milanote.com/",
+      "col_3": "Visual design briefs, references, and concept organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e0af25c-f698-83a9-9f75-81030001971f",
+      "col_1": "Google Docs",
+      "col_2": "https://docs.google.com/",
+      "col_3": "Collaborative GDD writing and review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "570af25c-f698-8289-bae6-811fae3afcd6",
+      "col_1": "Confluence",
+      "col_2": "https://www.atlassian.com/software/confluence",
+      "col_3": "Detailed documentation and design decisions across larger teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f2af25c-f698-820f-8668-0130ca1cf55c",
+      "col_1": "HacknPlan",
+      "col_2": "https://hacknplan.com/",
+      "col_3": "Connecting design planning with game-development production tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e4af25c-f698-820a-b5f8-019b1ce28e2a",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Structured, searchable documentation for distributed teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1baf25c-f698-82f3-a6ec-01a9734caaf0",
+      "col_1": "Nuclino",
+      "col_2": "https://www.nuclino.com/",
+      "col_3": "Lightweight, linked design documentation for small teams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

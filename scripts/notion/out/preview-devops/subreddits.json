@@ -1,0 +1,152 @@
+{
+  "slug": "subreddits",
+  "notionId": "e93af25c-f698-823c-9e90-8189dda38d40",
+  "dbId": "86eaf25c-f698-8269-93ae-81b0a595d133",
+  "pageId": "6d6f0d55-0105-4c11-aea0-251460cc028c",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "02daf25c-f698-8332-ac5e-81bbda41827d",
+      "col_1": "r/PlatformEngineering",
+      "col_2": "https://www.reddit.com/r/platformengineering/",
+      "col_3": "A newer community focused on building Internal Developer Platforms (IDPs). It deals with how to scale DevOps by providing self-service tools to developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "533af25c-f698-834f-922e-010f0f37b96e",
+      "col_1": "r/ansible",
+      "col_2": "https://www.reddit.com/r/ansible/",
+      "col_3": "The home for configuration management. Vital for learning how to automate OS-level setup and manage thousands of servers using simple YAML playbooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-82ba-b868-012de7486b86",
+      "col_1": "r/Terraform",
+      "col_2": "https://www.reddit.com/r/Terraform/",
+      "col_3": "Specifically for Infrastructure as Code (IaC) users. Best for seeing modular patterns, HCL tips, and managing state across multi-cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a50af25c-f698-820a-a6f1-016154f837a5",
+      "col_1": "r/sre",
+      "col_2": "https://www.reddit.com/r/sre/",
+      "col_3": "Focused on Site Reliability Engineering. Expect discussions on SLOs/SLIs, incident response, error budgets, and how to automate away toil.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8aaf25c-f698-8388-9ed7-01df55f63d01",
+      "col_1": "r/docker",
+      "col_2": "https://www.reddit.com/r/docker/",
+      "col_3": "Dedicated to containerization basics and advanced Docker Engine features. Excellent for beginners asking why won't my image build? and pros discussing multi-stage builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-8270-a083-813a3334242c",
+      "col_1": "r/aws",
+      "col_2": "https://www.reddit.com/r/aws/",
+      "col_3": "The go-to spot for Amazon Web Services news. Great for keeping up with the rapid release cycle of new features and getting help with specific AWS service limits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "011af25c-f698-82b1-9300-81a767d0e0fc",
+      "col_1": "r/linuxadmin",
+      "col_2": "https://www.reddit.com/r/linuxadmin/",
+      "col_3": "Deeply technical community focused on Linux internals. Essential for DevOps engineers who need to understand kernel tuning, shell scripting, and security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b66af25c-f698-820e-a68e-0175f081814d",
+      "col_1": "r/sysadmin",
+      "col_2": "https://www.reddit.com/r/sysadmin/",
+      "col_3": "Focused on the Operations side. While broader than just DevOps, it’s the best place to learn about server hardware, networking, and the reality of on-call life.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f3af25c-f698-835c-b0a4-81b1608acca9",
+      "col_1": "r/AWSCertifications",
+      "col_2": "https://www.reddit.com/r/AWSCertifications/",
+      "col_3": "This subreddit focuses solely on AWS Certifications. Bring in your discussions, questions , opinions, news and comments around AWS certifications areas like prep tips, clarifications, lessons learned.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93eaf25c-f698-8249-8511-8185f1277bd5",
+      "col_1": "r/devopsjobs",
+      "col_2": "https://www.reddit.com/r/devopsjobs/",
+      "col_3": "A Reddit community focused specifically on DevOps, SRE, Cloud, Platform Engineering, and related job opportunities. Members share job openings, hiring posts, referrals, and career-related questions, including opportunities for junior, senior, remote, and location-specific roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-82a3-86a4-01a56671870a",
+      "col_1": "r/kubernetes",
+      "col_2": "https://www.reddit.com/r/kubernetes/",
+      "col_3": "A technical deep-dive forum for K8s enthusiasts. Ideal for troubleshooting complex YAML, learning about the latest CNCF projects, and cluster optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "259af25c-f698-82e3-800b-8176d86f8f36",
+      "col_1": "r/devops",
+      "col_2": "https://www.reddit.com/r/devops/",
+      "col_3": "The main hub for the DevOps community. Best for high-level discussions on culture, CI/CD patterns, career advice, and state of the industry debates.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

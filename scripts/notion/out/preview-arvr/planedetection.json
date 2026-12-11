@@ -1,0 +1,110 @@
+{
+  "slug": "planedetection",
+  "notionId": "420af25c-f698-8009-a6d9-dc8ed4e47366",
+  "dbId": "e1aaf25c-f698-8395-96f6-8191bbec0e41",
+  "pageId": "5bbd875e-51ff-45bb-b2db-e2484329580c",
+  "pageTitle": "Plane Detection & Surface Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fd9af25c-f698-820c-a83a-81b962060265",
+      "col_1": "ARCore Depth API",
+      "col_2": "https://developers.google.com/ar/develop/depth",
+      "col_3": "Generates depth information about the environment to support occlusion, improved hit testing, and interactions between virtual content and real-world objects. Complements plane detection rather than replacing it. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54eaf25c-f698-83b3-8963-010b00398ea4",
+      "col_1": "ARKit Plane Detection",
+      "col_2": "https://developer.apple.com/documentation/arkit/arplaneanchor",
+      "col_3": "Apple's native plane-detection system. Provides anchors with estimated surface dimensions, alignment, position, and geometry for detected real-world planes. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a7af25c-f698-8362-9f1f-0118f98887a2",
+      "col_1": "Unity AR Foundation — AR Plane Manager",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.xr.arfoundation@latest/manual/features/plane-detection.html",
+      "col_3": "Cross-platform Unity component for detecting, updating, and removing planes through compatible AR provider packages. Supports horizontal and vertical detection where the provider and platform allow it. 5.0.6+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aaaf25c-f698-83ed-9d71-018dda630b06",
+      "col_1": "EasyAR Plane Detection",
+      "col_2": "https://www.easyar.com/doc/en/develop/plane-detection/intro.html",
+      "col_3": "Detects and tracks horizontal planes using camera imagery and motion-sensor data to support virtual object placement, hit testing, and alignment. Requires supported hardware and EasyAR Motion Tracker. EasyAR Document+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4eaf25c-f698-83c7-a09f-0142bba6b048",
+      "col_1": "Vuforia Ground Plane",
+      "col_2": "https://developer.vuforia.com/library/vuforia-engine/environments/ground-plane/ground-plane/",
+      "col_3": "Enables markerless placement of digital content on horizontal surfaces such as floors and tabletops, with anchor-based placement and support for compatible devices and environments. Vuforia Engine Library+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b9af25c-f698-82ca-b1a4-8110a771e040",
+      "col_1": "ARCore Plane Detection",
+      "col_2": "https://developers.google.com/ar/develop/plane-finding",
+      "col_3": "Google's AR capability for detecting horizontal and vertical surfaces, enabling developers to place virtual objects on floors, walls, tables, and other supported planes. Google for Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

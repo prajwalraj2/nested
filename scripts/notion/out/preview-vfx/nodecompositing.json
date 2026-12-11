@@ -1,0 +1,110 @@
+{
+  "slug": "nodecompositing",
+  "notionId": "74caf25c-f698-82f5-b41d-81bb97b448a5",
+  "dbId": "ba8af25c-f698-82b1-9a6c-01f6617d5f9e",
+  "pageId": "45914415-2c02-429e-b2d6-416e962a32af",
+  "pageTitle": "Node-Based Compositing Software",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4b8af25c-f698-8351-8d4b-814cebfd88ad",
+      "col_1": "Blackmagic Fusion",
+      "col_2": "https://www.blackmagicdesign.com/products/fusion",
+      "col_3": "Node-based compositing and motion graphics software available in DaVinci Resolve and as Fusion Studio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b8af25c-f698-822f-b90c-819b949fe9d4",
+      "col_1": "Autodesk Flame",
+      "col_2": "https://www.autodesk.com/products/flame/overview",
+      "col_3": "High-end finishing and compositing software for commercials, episodic work, and film post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad9af25c-f698-82b9-82ce-013ade3b51ec",
+      "col_1": "Natron",
+      "col_2": "https://natrongithub.github.io/",
+      "col_3": "Free, open-source node-based compositor with keying, tracking, rotoscoping, and image-processing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62eaf25c-f698-82d8-989f-810959b0dc7c",
+      "col_1": "Silhouette",
+      "col_2": "https://borisfx.com/products/silhouette/",
+      "col_3": "VFX application focused on rotoscoping, paint, tracking, keying, and compositing-related workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a06af25c-f698-8263-a02e-0140e3ae64b0",
+      "col_1": "Foundry Nuke",
+      "col_2": "https://www.foundry.com/products/nuke",
+      "col_3": "Industry-standard node-based compositor for film and high-end VFX, with deep compositing and extensive pipeline integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-83d7-9037-81ca3217291b",
+      "col_1": "Blender Compositor",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Node-based compositing system integrated with Blender's rendering and 3D scene workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

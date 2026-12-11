@@ -1,0 +1,117 @@
+{
+  "slug": "courier",
+  "notionId": "64baf25c-f698-831c-9f22-019cf3f2a35d",
+  "dbId": "238af25c-f698-8287-9a3c-015b65e7ccea",
+  "pageId": "75e65363-b7bb-4a36-9e83-479a52a665b6",
+  "pageTitle": "International Courier & Express Shipping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "544af25c-f698-8243-9148-81edfaa31ab2",
+      "col_1": "Pirate Ship",
+      "col_2": "https://www.pirateship.com/",
+      "col_3": "Shipping-label platform with international shipping options for eligible businesses and senders; check available services and shipment limits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4eaf25c-f698-83c4-b9cb-81fd2906c541",
+      "col_1": "Easyship",
+      "col_2": "https://www.easyship.com/",
+      "col_3": "Shipping platform for comparing eligible courier services, managing labels, and coordinating international e-commerce deliveries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89faf25c-f698-826e-a466-017f951d3c28",
+      "col_1": "DHL eCommerce",
+      "col_2": "https://www.dhl.com/us-en/home/ecommerce/shipping-services/international-shipping-services.html",
+      "col_3": "Cross-border parcel solutions for e-commerce businesses shipping to international customers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-833b-9997-018dcc872463",
+      "col_1": "USPS International",
+      "col_2": "https://www.usps.com/international/",
+      "col_3": "U.S. Postal Service international mailing and shipping services, including eligible merchandise shipments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "840af25c-f698-8218-94a6-01de00ee7087",
+      "col_1": "UPS International",
+      "col_2": "https://www.ups.com/us/en/shipping/international-shipping",
+      "col_3": "International package shipping with service options based on destination, transit time, and package details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2deaf25c-f698-8204-9816-81c797036dc4",
+      "col_1": "FedEx International",
+      "col_2": "https://www.fedex.com/en-us/shipping/international.html",
+      "col_3": "International parcel and express shipping services for businesses sending goods from the United States.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff0af25c-f698-825d-9580-818742204ffd",
+      "col_1": "DHL Express",
+      "col_2": "https://www.dhl.com/us-en/home/express.html",
+      "col_3": "International express shipping with online quotes, shipment creation, pickup options, and tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "composecomponents",
+  "notionId": "023af25c-f698-8200-ab90-812d23c3d5ac",
+  "dbId": "41faf25c-f698-832a-aa54-818480a7ceac",
+  "pageId": "8e4bdaf0-edc6-4729-9ead-962d99243578",
+  "pageTitle": "Jetpack Compose UI Component Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6f6af25c-f698-8238-996d-01053b26a554",
+      "col_1": "Jetpack Compose Material 3",
+      "col_2": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "col_3": "Google's Material Design 3 components for Compose, including buttons, cards, app bars, navigation elements, dialogs, and other standard interface components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25faf25c-f698-8264-a4e8-8119e034d271",
+      "col_1": "KoalaPlot",
+      "col_2": "https://github.com/KoalaPlot/koalaplot",
+      "col_3": "Compose-native plotting library for creating charts and graphs. Included here as a reusable Compose UI component option; specialized chart comparisons belong in category 4.5.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e3af25c-f698-8284-9da0-81c880adbc03",
+      "col_1": "Compose Rich Editor",
+      "col_2": "https://github.com/MohamedRejeb/Compose-Rich-Editor",
+      "col_3": "Rich-text editor component for Compose-based interfaces, useful for editing formatted text. Detailed text-rendering alternatives will be covered in category 4.8.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab7af25c-f698-82f9-8f97-017593dfc4c9",
+      "col_1": "Circuit",
+      "col_2": "https://github.com/slackhq/circuit",
+      "col_3": "Compose-oriented UI framework from Slack with components and architecture for building modular, state-driven application screens.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b21af25c-f698-822c-af63-81fbcabd5260",
+      "col_1": "Compose Material 3 Adaptive",
+      "col_2": "https://developer.android.com/develop/ui/compose/layouts/adaptive",
+      "col_3": "Official Compose libraries and guidance for building responsive interfaces that adapt to phones, tablets, foldables, and different window sizes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c5af25c-f698-8291-9104-01b0a76466d7",
+      "col_1": "Calf",
+      "col_2": "https://github.com/Calf-IO/Calf",
+      "col_3": "Compose Multiplatform component library with utilities and UI components for building shared interfaces across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b0af25c-f698-8367-9165-817964814b81",
+      "col_1": "Compose Unstyled",
+      "col_2": "https://composeunstyled.com/",
+      "col_3": "Unstyled Compose components that provide interaction and accessibility behavior without imposing a fixed visual design, allowing teams to create custom design systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-82eb-9716-81c85a61b3cc",
+      "col_1": "Compose Cupertino",
+      "col_2": "https://github.com/Chaintech-Network/Compose-Cupertino",
+      "col_3": "Compose Multiplatform library providing Cupertino-inspired interface components for projects that want an iOS-style visual language alongside Compose.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

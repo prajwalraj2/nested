@@ -1,0 +1,152 @@
+{
+  "slug": "datasetplatforms",
+  "notionId": "ae2af25c-f698-8258-b81e-01eed331f884",
+  "dbId": "314af25c-f698-837b-9db6-01dcfe5c6295",
+  "pageId": "489782db-9c1a-4be6-a549-059749cab8fd",
+  "pageTitle": "Dataset Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "59daf25c-f698-8337-b569-01219b1a25f2",
+      "col_1": "Data Commons",
+      "col_2": "https://datacommons.org/",
+      "col_3": "Open data platform integrating datasets from government and public sources into a common data model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e48af25c-f698-83c4-8016-01fc0d49d5b4",
+      "col_1": "Harvard Dataverse",
+      "col_2": "https://dataverse.harvard.edu/",
+      "col_3": "Research dataset repository supporting data publication, discovery, preservation, and citation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b2af25c-f698-82e6-8a56-81bfce351a0c",
+      "col_1": "Figshare",
+      "col_2": "https://figshare.com/",
+      "col_3": "Research data repository for publishing, discovering, and sharing datasets and scholarly outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "983af25c-f698-82f2-a9a3-81858b80a174",
+      "col_1": "Zenodo",
+      "col_2": "https://zenodo.org/",
+      "col_3": "Research repository for publishing and discovering datasets and research outputs with persistent identifiers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81eaf25c-f698-83d9-b4a1-81d9c8271070",
+      "col_1": "data.world",
+      "col_2": "https://data.world/",
+      "col_3": "Collaborative data platform for discovering, sharing, managing, and working with datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "703af25c-f698-82df-bb6c-81b5dcf08a1b",
+      "col_1": "Google Dataset Search",
+      "col_2": "https://datasetsearch.research.google.com/",
+      "col_3": "Dataset search engine for discovering datasets hosted across repositories and websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f6af25c-f698-82e3-87c1-016c5ae7b221",
+      "col_1": "UCI Machine Learning Repository",
+      "col_2": "https://archive.ics.uci.edu/",
+      "col_3": "Classic repository of datasets widely used for machine-learning experimentation, education, and benchmarking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f2af25c-f698-82c4-8a1d-01279cdd9468",
+      "col_1": "OpenML",
+      "col_2": "https://www.openml.org/",
+      "col_3": "Machine-learning platform offering searchable datasets with standardized metadata, APIs, benchmarks, and integrations. (OpenML)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ebaf25c-f698-82ff-be6d-816422837c50",
+      "col_1": "Hugging Face Datasets",
+      "col_2": "https://huggingface.co/datasets",
+      "col_3": "Large dataset hub covering text, image, audio, video, tabular, and multimodal AI datasets. (Hugging Face)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bdaf25c-f698-828c-8b54-81bbc97c0817",
+      "col_1": "Kaggle Datasets",
+      "col_2": "https://www.kaggle.com/datasets",
+      "col_3": "Community platform for discovering, exploring, downloading, and sharing datasets for data science and machine learning. (Kaggle)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "745af25c-f698-8299-a097-814fb689f6d8",
+      "col_1": "AWS Open Data Registry",
+      "col_2": "https://registry.opendata.aws/",
+      "col_3": "Catalog of large public datasets hosted on AWS for research, analytics, and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e30af25c-f698-8399-b091-01e67cc81dfd",
+      "col_1": "Dataverse",
+      "col_2": "https://dataverse.org/",
+      "col_3": "Open-source research data platform used to publish, share, discover, and preserve datasets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

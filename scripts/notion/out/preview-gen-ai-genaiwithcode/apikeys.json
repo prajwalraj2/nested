@@ -1,0 +1,131 @@
+{
+  "slug": "apikeys",
+  "notionId": "b12af25c-f698-83a7-8442-0121ed3d535a",
+  "dbId": "55eaf25c-f698-8356-baeb-014d0b7c9656",
+  "pageId": "2ef7e9b3-2bcc-4a3e-ba12-ff1b348acabe",
+  "pageTitle": "API key and credential management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3b3af25c-f698-8398-b371-0122afe4299d",
+      "col_1": "Google Cloud Secret Manager",
+      "col_2": "https://cloud.google.com/security/products/secret-manager",
+      "col_3": "Stores and versions secrets such as LLM provider API keys, with IAM-based access controls and audit capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "141af25c-f698-8375-8c8b-01662729a45b",
+      "col_1": "AWS Secrets Manager",
+      "col_2": "https://aws.amazon.com/secrets-manager/",
+      "col_3": "Stores, retrieves, and rotates API keys and other secrets, with integrations for AWS workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d8af25c-f698-829c-b739-01a94001bc95",
+      "col_1": "Infisical Secrets Operator",
+      "col_2": "https://infisical.com/docs/integrations/platforms/kubernetes",
+      "col_3": "Integrates Infisical-managed secrets with Kubernetes workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7baf25c-f698-827c-97aa-017b8a876156",
+      "col_1": "Doppler",
+      "col_2": "https://www.doppler.com/",
+      "col_3": "Centralized secrets management for storing and syncing API keys and environment variables across development, staging, and production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d5af25c-f698-8234-b179-01be8c6035fd",
+      "col_1": "1Password Secrets Automation",
+      "col_2": "https://developer.1password.com/docs/cli/",
+      "col_3": "Supplies secrets to developer workflows and applications using 1Password's CLI and service-account capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "694af25c-f698-82ae-b1e5-019138cdd46b",
+      "col_1": "SOPS",
+      "col_2": "https://github.com/getsops/sops",
+      "col_3": "Encrypts configuration files containing secrets, allowing encrypted values to be stored in version control with suitable key management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75eaf25c-f698-8281-af83-814921b79f8b",
+      "col_1": "Azure Key Vault",
+      "col_2": "https://learn.microsoft.com/en-us/azure/key-vault/",
+      "col_3": "Securely manages API keys, secrets, certificates, and encryption keys for applications running on Azure or integrated environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54caf25c-f698-827a-a623-017d64d8e9de",
+      "col_1": "HashiCorp Vault",
+      "col_2": "https://developer.hashicorp.com/vault",
+      "col_3": "Secrets management platform for protecting credentials, controlling access, and supporting dynamic secrets and credential rotation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74baf25c-f698-8331-8a89-01e85583c71b",
+      "col_1": "GitHub Actions Secrets",
+      "col_2": "https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions",
+      "col_3": "Stores credentials for CI/CD workflows so API keys can be used without hardcoding them in source code.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

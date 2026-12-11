@@ -1,0 +1,110 @@
+{
+  "slug": "nocodexr",
+  "notionId": "420af25c-f698-80a7-9b4f-c36448f04c82",
+  "dbId": "642af25c-f698-82c1-b3c6-0163645c77e6",
+  "pageId": "79c1a200-7261-44e9-b06d-7e9a5fec172b",
+  "pageTitle": "Visual Scripting & No-Code XR Builders",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8fdaf25c-f698-8311-afcf-0176c2d5cea5",
+      "col_1": "https://unity.com/features/unity-visual-scripting",
+      "col_2": "Unity Visual Scripting",
+      "col_3": "Node-based visual scripting for creating application logic and interactions in Unity without writing C# for every behavior. Can be used alongside supported Unity XR packages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57aaf25c-f698-83b1-8145-81bae852fe62",
+      "col_1": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine",
+      "col_2": "Unreal Engine Blueprints",
+      "col_3": "Visual programming system for building gameplay logic, interactive objects, and application behaviors in Unreal Engine. Useful for VR and MR prototypes as well as full XR projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "160af25c-f698-83f5-9df0-014ea43296b3",
+      "col_1": "https://www.shapesxr.com/",
+      "col_2": "ShapesXR",
+      "col_3": "No-code spatial design and prototyping platform for creating interactive AR/VR/MR experiences, testing spatial interactions, collaborating with teams, and exporting into development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44caf25c-f698-8389-b1f7-018a3d7d0716",
+      "col_1": "https://playcanvas.com/",
+      "col_2": "PlayCanvas",
+      "col_3": "Browser-based real-time 3D engine with a visual editor for building interactive 3D experiences. Useful for web-delivered immersive content and WebXR projects, although advanced features may require JavaScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adaaf25c-f698-8287-9600-819fc6384c37",
+      "col_1": "https://ar.snap.com/lens-studio",
+      "col_2": "Snap Lens Studio",
+      "col_3": "AR creation tool for building interactive camera lenses and effects with visual authoring features, scripting, face tracking, and other AR capabilities. Best suited to camera-based AR experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c39af25c-f698-82ae-a7ba-814bf5a1ccfd",
+      "col_1": "https://effecthouse.tiktok.com/",
+      "col_2": "Effect House",
+      "col_3": "TikTok's AR effect creation platform for designing interactive camera effects using visual workflows and available scripting capabilities. Suitable for social AR creators and developers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

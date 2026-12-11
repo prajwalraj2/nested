@@ -1,0 +1,173 @@
+{
+  "slug": "relationaldb",
+  "notionId": "081af25c-f698-830b-9050-81cd348cfe65",
+  "dbId": "058af25c-f698-8362-9cea-01d28751680b",
+  "pageId": "5c58f226-6c05-48b1-a36d-b885857380da",
+  "pageTitle": "Relational Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e1aaf25c-f698-82eb-b485-011ccdfae494",
+      "col_1": "TiDB",
+      "col_2": "https://www.pingcap.com/tidb/",
+      "col_3": "Distributed SQL database with MySQL compatibility, supporting horizontally scalable transactional and analytical workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62baf25c-f698-83e5-91e3-810f5c622d81",
+      "col_1": "YugabyteDB",
+      "col_2": "https://www.yugabyte.com/",
+      "col_3": "Distributed SQL database with PostgreSQL compatibility, designed for resilient applications that need horizontal scaling and geographically distributed deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "885af25c-f698-835a-bbf6-015f97cb1a22",
+      "col_1": "CockroachDB",
+      "col_2": "https://www.cockroachlabs.com/",
+      "col_3": "Distributed SQL database designed for horizontal scaling, resilient operation, and data consistency across multiple nodes and regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c62af25c-f698-83e3-b61c-016a4d262b98",
+      "col_1": "IBM Db2",
+      "col_2": "https://www.ibm.com/products/db2",
+      "col_3": "Enterprise relational database for transactional and analytical workloads, including applications operating in large business environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a53af25c-f698-828f-b284-010d51690158",
+      "col_1": "Oracle Database",
+      "col_2": "https://www.oracle.com/database/",
+      "col_3": "Enterprise database platform supporting mission-critical applications, complex transactions, high availability, and advanced data management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c52af25c-f698-8358-8625-01b21c61d5de",
+      "col_1": "Microsoft SQL Server",
+      "col_2": "https://www.microsoft.com/en-us/sql-server",
+      "col_3": "Relational database platform with enterprise security, transactions, analytics, administration tooling, and strong integration with the Microsoft ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "098af25c-f698-8291-9507-81d854504a8e",
+      "col_1": "Google Cloud Spanner",
+      "col_2": "https://cloud.google.com/spanner",
+      "col_3": "Managed relational database offering SQL, transactions, and horizontal scaling across distributed infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "881af25c-f698-82d4-a905-0100bb5213b3",
+      "col_1": "SQLite",
+      "col_2": "https://sqlite.org/",
+      "col_3": "Lightweight, serverless relational database stored in a local file, ideal for embedded applications, prototypes, local development, and smaller deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "815af25c-f698-8359-807b-81f790627e96",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "Embedded SQL database optimized for analytical queries and local data processing, especially when working with large files and structured datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "084af25c-f698-838a-88c6-01c866872115",
+      "col_1": "MariaDB",
+      "col_2": "https://mariadb.org/",
+      "col_3": "Open-source relational database developed as a community-driven fork of MySQL, with broad compatibility for many MySQL applications and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b29af25c-f698-820c-ad80-8166964b1521",
+      "col_1": "HSQLDB",
+      "col_2": "https://hsqldb.org/",
+      "col_3": "Java relational database engine with embedded and server deployment options, useful for Java applications and testing environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86faf25c-f698-82e1-be6a-81bc988884cc",
+      "col_1": "MySQL",
+      "col_2": "https://www.mysql.com/",
+      "col_3": "Widely used relational database for websites, web applications, and content-driven platforms, with a large hosting and development ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "295af25c-f698-827c-b115-81411501d8ac",
+      "col_1": "H2 Database",
+      "col_2": "https://www.h2database.com/",
+      "col_3": "Java-based relational database that supports embedded and server modes, commonly used for development, testing, and lightweight applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efeaf25c-f698-833d-9dd8-01ac0a81b073",
+      "col_1": "PostgreSQL",
+      "col_2": "https://www.postgresql.org/",
+      "col_3": "Powerful open-source relational database known for SQL standards, transactions, complex queries, extensibility, JSON support, and advanced indexing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d94af25c-f698-83d6-80fe-011d42fcbdcb",
+      "col_1": "Firebird",
+      "col_2": "https://firebirdsql.org/",
+      "col_3": "Open-source relational database with a compact deployment model, suitable for embedded, desktop, and server-based applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

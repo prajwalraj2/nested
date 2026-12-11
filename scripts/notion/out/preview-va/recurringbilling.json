@@ -1,0 +1,152 @@
+{
+  "slug": "recurringbilling",
+  "notionId": "dceaf25c-f698-8371-aaf8-811b54573fb0",
+  "dbId": "6afaf25c-f698-82cf-92bd-815b21c717bb",
+  "pageId": "bc1fdc9d-e45a-481f-a4ca-54b5db2e613c",
+  "pageTitle": "Recurring billing and retainer payment tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "637af25c-f698-82ab-87cb-81de65c7bd8d",
+      "col_1": "Refrens",
+      "col_2": "https://www.refrens.com/",
+      "col_3": "Useful for recurring service billing and managing client invoices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75eaf25c-f698-8326-b6f7-81990f897f02",
+      "col_1": "Invoice Ninja",
+      "col_2": "https://invoiceninja.com/",
+      "col_3": "Recurring invoices and client billing tools for freelancers and small businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2caf25c-f698-8396-b66f-012b58edd51a",
+      "col_1": "FreshBooks",
+      "col_2": "https://www.freshbooks.com/",
+      "col_3": "Supports recurring invoice workflows for service businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "942af25c-f698-8321-8db6-010ccebc7111",
+      "col_1": "Square Invoices",
+      "col_2": "https://squareup.com/us/en/invoices",
+      "col_3": "Supports recurring invoices in eligible markets and plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ddaf25c-f698-8396-b5f9-01341c652339",
+      "col_1": "GoCardless",
+      "col_2": "https://gocardless.com/",
+      "col_3": "Recurring bank debit collections in supported markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2caf25c-f698-83b0-ad43-81ccb3ad6d7d",
+      "col_1": "Recurly",
+      "col_2": "https://recurly.com/",
+      "col_3": "Subscription billing and revenue management for eligible businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd9af25c-f698-8382-9353-01ade6cc90fb",
+      "col_1": "Chargebee",
+      "col_2": "https://www.chargebee.com/",
+      "col_3": "Subscription management and billing infrastructure for businesses with recurring revenue models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c5af25c-f698-83f2-a347-8139837d9a42",
+      "col_1": "PayPal Subscriptions",
+      "col_2": "https://www.paypal.com/",
+      "col_3": "Recurring payment functionality for eligible accounts and markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acfaf25c-f698-833f-a45c-810f57388f5f",
+      "col_1": "Stripe Billing",
+      "col_2": "https://stripe.com/billing",
+      "col_3": "Subscription and recurring billing tools; verify Indian account eligibility and supported features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-823e-885b-019f21eba00c",
+      "col_1": "Razorpay Subscriptions",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Subscription billing infrastructure for eligible businesses offering recurring payment plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "771af25c-f698-82a5-abad-81c417a36d8f",
+      "col_1": "Zoho Books",
+      "col_2": "https://www.zoho.com/in/books/",
+      "col_3": "Manages recurring billing within a broader accounting and invoicing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e3af25c-f698-83e6-9915-01b87dfbb92a",
+      "col_1": "Zoho Invoice",
+      "col_2": "https://www.zoho.com/in/invoice/",
+      "col_3": "Creates recurring invoices on a schedule and supports payment reminders.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

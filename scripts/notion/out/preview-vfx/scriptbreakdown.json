@@ -1,0 +1,103 @@
+{
+  "slug": "scriptbreakdown",
+  "notionId": "2acaf25c-f698-8221-9d62-81e070ca64b2",
+  "dbId": "e20af25c-f698-82d6-8700-81c52aa3e14e",
+  "pageId": "8470f065-093d-4adb-9e9b-e4e4ed0a5254",
+  "pageTitle": "Script Breakdown & VFX Planning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d64af25c-f698-82eb-a2e8-01d6f2e5c2c4",
+      "col_1": "Saturation.io",
+      "col_2": "https://saturation.io/",
+      "col_3": "Film production platform for script breakdowns, budgeting, and production planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29daf25c-f698-82dc-ae74-013e2e5f6665",
+      "col_1": "Movie Magic Scheduling",
+      "col_2": "https://www.ep.com/movie-magic-scheduling/",
+      "col_3": "Industry production-scheduling software used to break down scripts and plan shooting requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af9af25c-f698-8363-a77d-019d53ac9b9b",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Production management platform for scripts, breakdowns, scheduling, and coordinating departments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "010af25c-f698-8229-869f-01893abc7b9a",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/",
+      "col_3": "Screenwriting and pre-production software with script breakdown and production-planning features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9faf25c-f698-82a7-826d-81c5388a5bbf",
+      "col_1": "StudioBinder",
+      "col_2": "https://www.studiobinder.com/",
+      "col_3": "Production-planning platform with script breakdown, scheduling, shot lists, and related workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

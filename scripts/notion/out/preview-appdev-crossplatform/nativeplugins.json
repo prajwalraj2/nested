@@ -1,0 +1,222 @@
+{
+  "slug": "nativeplugins",
+  "notionId": "2faaf25c-f698-8330-a270-013f2d993605",
+  "dbId": "4c3af25c-f698-8310-9d07-817834a75678",
+  "pageId": "5900dff0-0f6d-412f-883d-6f4c372075ea",
+  "pageTitle": "Native Plugin & Module Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 22 values are URLs",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2c0af25c-f698-83c8-acac-017e756229a7",
+      "col_1": ".NET MAUI Essentials",
+      "col_2": "https://learn.microsoft.com/en-us/dotnet/maui/platform-integration/",
+      "col_3": "Documentation for APIs that access native device features such as sensors, connectivity, storage, and application information in .NET MAUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f06af25c-f698-8397-8f22-01d9d9096e67",
+      "col_1": ".NET MAUI Community Toolkit",
+      "col_2": "https://github.com/CommunityToolkit/Maui",
+      "col_3": "Provides reusable controls, behaviors, converters, and helpers for .NET MAUI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d0af25c-f698-8247-9af4-0116210109bb",
+      "col_1": "NativeScript Plugins",
+      "col_2": "https://market.nativescript.org/",
+      "col_3": "Marketplace for NativeScript plugins that expose native device APIs and reusable functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d9af25c-f698-8263-bebe-0109d9c0da77",
+      "col_1": "Capacitor Push Notifications",
+      "col_2": "https://capacitorjs.com/docs/apis/push-notifications",
+      "col_3": "Integrates native push notification registration and event handling for supported mobile platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-838b-927e-81d59252db60",
+      "col_1": "Capacitor Geolocation",
+      "col_2": "https://capacitorjs.com/docs/apis/geolocation",
+      "col_3": "Provides access to device location services for hybrid mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb0af25c-f698-822d-af75-8109dbe81d5e",
+      "col_1": "Capacitor Camera",
+      "col_2": "https://capacitorjs.com/docs/apis/camera",
+      "col_3": "Enables photo capture, gallery selection, and image retrieval on supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6faaf25c-f698-8280-98e1-8179c609bb44",
+      "col_1": "Capacitor Preferences",
+      "col_2": "https://capacitorjs.com/docs/apis/preferences",
+      "col_3": "Provides lightweight key-value storage backed by native platform storage mechanisms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-83ca-b938-81e206887dde",
+      "col_1": "Capacitor Community Plugins",
+      "col_2": "https://github.com/capacitor-community",
+      "col_3": "Community-maintained native plugins that extend Capacitor apps with additional device and platform capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ccaf25c-f698-837b-b08b-01da87a01db5",
+      "col_1": "Flutter Local Auth",
+      "col_2": "https://pub.dev/packages/local_auth",
+      "col_3": "Integrates device authentication methods such as biometrics and supported device credentials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1caf25c-f698-8203-96bc-81411ff97720",
+      "col_1": "Flutter Camera",
+      "col_2": "https://pub.dev/packages/camera",
+      "col_3": "Provides camera preview, image capture, and video recording functionality in Flutter applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "addaf25c-f698-83d4-98b7-8163227541b9",
+      "col_1": "Flutter Geolocator",
+      "col_2": "https://pub.dev/packages/geolocator",
+      "col_3": "Accesses device location and location-related services across supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9eaf25c-f698-82a5-8d50-01cf56a0a35a",
+      "col_1": "Flutter Blue Plus",
+      "col_2": "https://pub.dev/packages/flutter_blue_plus",
+      "col_3": "Provides Bluetooth Low Energy functionality for communicating with compatible devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e6af25c-f698-8344-ae4d-0186313f4966",
+      "col_1": "Flutter Secure Storage",
+      "col_2": "https://pub.dev/packages/flutter_secure_storage",
+      "col_3": "Stores sensitive values using platform-specific secure storage mechanisms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fdaf25c-f698-8367-be6f-81a861ed00bc",
+      "col_1": "Flutter Local Notifications",
+      "col_2": "https://pub.dev/packages/flutter_local_notifications",
+      "col_3": "Schedules and displays local notifications using native Android and iOS notification systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f51af25c-f698-822f-9865-81149fcec9e3",
+      "col_1": "Flutter Community Plus Plugins",
+      "col_2": "https://github.com/fluttercommunity/plus_plugins",
+      "col_3": "Collection of Flutter plugins for native capabilities such as device information, connectivity, preferences, and package details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "529af25c-f698-83dd-96e4-8127d50b08fd",
+      "col_1": "React Native Share",
+      "col_2": "https://github.com/react-native-share/react-native-share",
+      "col_3": "Integrates native sharing interfaces and supports sharing text, files, and other content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04daf25c-f698-82af-bdb8-019103fffd72",
+      "col_1": "React Native Permissions",
+      "col_2": "https://github.com/zoontek/react-native-permissions",
+      "col_3": "Handles native permission checks and requests for features such as camera, location, notifications, and microphone access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d8af25c-f698-82fa-a6d4-01416117878d",
+      "col_1": "React Native Biometrics",
+      "col_2": "https://github.com/SelfLender/react-native-biometrics",
+      "col_3": "Provides native biometric authentication features such as fingerprint and Face ID prompts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "212af25c-f698-825b-956a-015674602fe0",
+      "col_1": "React Native MMKV",
+      "col_2": "https://github.com/mrousavy/react-native-mmkv",
+      "col_3": "Fast native key-value storage for React Native applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f7af25c-f698-828b-833b-81702c1168a5",
+      "col_1": "React Native Vision Camera",
+      "col_2": "https://react-native-vision-camera.com/",
+      "col_3": "High-performance native camera library supporting camera access, frame processors, and advanced camera features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "357af25c-f698-82d1-901e-81338482670f",
+      "col_1": "React Native Device Info",
+      "col_2": "https://github.com/react-native-device-info/react-native-device-info",
+      "col_3": "Provides device, operating system, application, and hardware information for React Native apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "484af25c-f698-8264-9ba1-019c7d08dbe4",
+      "col_1": "React Native Directory",
+      "col_2": "https://reactnative.directory/",
+      "col_3": "Searchable directory of React Native libraries, native modules, and packages with platform compatibility information.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

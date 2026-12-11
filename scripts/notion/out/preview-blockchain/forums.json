@@ -1,0 +1,187 @@
+{
+  "slug": "forums",
+  "notionId": "371af25c-f698-8250-8d3c-818d485ebe19",
+  "dbId": "307af25c-f698-832d-ae51-018385ab3b53",
+  "pageId": "944f6d00-9260-42e4-a2f8-4703e1db641e",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "733af25c-f698-826b-8ac3-81abc2f2b20b",
+      "col_1": "Cardano Forum",
+      "col_2": "https://forum.cardano.org/",
+      "col_3": "Cardano community forum covering blockchain development, Plutus, smart contracts, tooling, protocol development, and ecosystem projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "697af25c-f698-8379-a0fc-81e2cca6cb48",
+      "col_1": "Polkadot Forum",
+      "col_2": "https://forum.polkadot.network/",
+      "col_3": "Technical and ecosystem discussion forum covering Polkadot, Substrate, parachains, SDK development, governance, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce6af25c-f698-82b3-81a7-01f3dae88fe3",
+      "col_1": "Cosmos Forum",
+      "col_2": "https://forum.cosmos.network/",
+      "col_3": "Community forum for Cosmos and Interchain development, Cosmos SDK, IBC, application-specific chains, protocol upgrades, and ecosystem projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-837d-bba9-01c6819ccadc",
+      "col_1": "NEAR Forum",
+      "col_2": "https://gov.near.org/",
+      "col_3": "NEAR community forum covering protocol development, governance, ecosystem projects, developer initiatives, and technical discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4acaf25c-f698-834e-ab3f-818b508217a6",
+      "col_1": "Arbitrum Forum",
+      "col_2": "https://forum.arbitrum.foundation/",
+      "col_3": "Governance and ecosystem discussion forum around Arbitrum, Ethereum Layer 2 technology, ecosystem development, and protocol initiatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbcaf25c-f698-8289-87af-0154e96569c2",
+      "col_1": "Uniswap Governance Forum",
+      "col_2": "https://gov.uniswap.org/",
+      "col_3": "Technical and governance discussions around Uniswap protocol development, integrations, deployments, and DeFi infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16faf25c-f698-83b9-b224-819ef1541e80",
+      "col_1": "Aave Governance Forum",
+      "col_2": "https://governance.aave.com/",
+      "col_3": "Community discussion around Aave protocol development, governance, risk, integrations, deployments, and DeFi infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "236af25c-f698-83cf-ac9a-0152bd3c9dbb",
+      "col_1": "OpenZeppelin Forum",
+      "col_2": "https://forum.openzeppelin.com/",
+      "col_3": "Highly useful technical forum for Solidity and smart-contract developers covering OpenZeppelin Contracts, upgrades, access control, security, and development issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70eaf25c-f698-83d1-a6e7-8114a82194b0",
+      "col_1": "Stack Overflow – Blockchain",
+      "col_2": "https://stackoverflow.com/questions/tagged/blockchain",
+      "col_3": "General programming Q&A containing blockchain-development questions across languages, APIs, smart contracts, and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab8af25c-f698-831b-9a22-010d399f5e32",
+      "col_1": "IPFS Forums",
+      "col_2": "https://discuss.ipfs.tech/",
+      "col_3": "Technical community for IPFS and decentralized storage developers covering protocols, implementations, APIs, tooling, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bdaf25c-f698-8301-92bb-0143f3507950",
+      "col_1": "Solana Developer Forums",
+      "col_2": "https://forum.solana.com/",
+      "col_3": "Developer and ecosystem discussions around Solana development, protocol technology, infrastructure, tooling, and technical proposals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "acdaf25c-f698-836b-9cac-813b1076edb6",
+      "col_1": "Solana Stack Exchange",
+      "col_2": "https://solana.stackexchange.com/",
+      "col_3": "Technical Q&A community for Solana developers covering Rust, programs, Anchor, transactions, accounts, RPC, clients, and Solana tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc9af25c-f698-8371-ab4b-81f6e73acd5f",
+      "col_1": "Bitcoin Development Mailing List",
+      "col_2": "https://groups.google.com/g/bitcoindev",
+      "col_3": "Technical discussion group for Bitcoin developers covering Bitcoin Core development, protocol changes, BIPs, security, and engineering topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a49af25c-f698-82a4-ba07-0191ba031160",
+      "col_1": "Bitcoin Stack Exchange",
+      "col_2": "https://bitcoin.stackexchange.com/",
+      "col_3": "Technical Q&A community for Bitcoin developers covering Bitcoin Core, protocols, transactions, scripting, wallets, Lightning, and blockchain internals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84eaf25c-f698-83c1-a507-81e8a6a6691e",
+      "col_1": "Ethereum Research",
+      "col_2": "https://ethresear.ch/",
+      "col_3": "Research-focused discussion forum covering Ethereum protocol design, cryptography, consensus, scalability, MEV, cryptoeconomics, and Layer 2 research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7aaaf25c-f698-8399-8347-0149c2c931af",
+      "col_1": "Ethereum Magicians",
+      "col_2": "https://ethereum-magicians.org/",
+      "col_3": "Technical discussion forum for Ethereum protocol design, EIPs, standards, research, developer tooling, and ecosystem proposals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a41af25c-f698-821a-baf2-81d6679b9352",
+      "col_1": "Ethereum Stack Exchange",
+      "col_2": "https://ethereum.stackexchange.com/",
+      "col_3": "One of the strongest technical Q&A communities for Ethereum developers, covering Solidity, smart contracts, EVM, transactions, wallets, gas, tooling, and dApp development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

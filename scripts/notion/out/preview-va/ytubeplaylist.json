@@ -1,0 +1,190 @@
+{
+  "slug": "ytubeplaylist",
+  "notionId": "450af25c-f698-82ee-81dd-018421298401",
+  "dbId": "82caf25c-f698-82a9-ad58-81e995bb8297",
+  "pageId": "753780f5-5e0e-414f-8427-790c29422281",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 53 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "752af25c-f698-8265-a917-0154f6d67983",
+      "col_1": "Virtual Assistant Training (Free Virtual Assistance Course!)",
+      "col_2": "https://www.youtube.com/watch?v=xpBMMerJQlQ",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "A structured beginner training led by Abby Ashley (The Virtual Savvy) covering essential VA skills, working as an independent contractor, workload management, pricing and monthly retainer packages, and beginner marketing methods to land clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f25af25c-f698-8238-bdab-013bdf6c1973",
+      "col_1": "Amazon Virtual Assistant Complete Training Course Tutorial in One Video | VA Free Course",
+      "col_2": "https://www.youtube.com/watch?v=D6ST7WEJFkw",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "A comprehensive single-video training course on Amazon Virtual Assistant operations, covering product research, Best Sellers Rank (BSR), ASINs, Fulfillment by Amazon (FBA) basics, sourcing/prep workflows, and calling tools used to work with international clients.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d41af25c-f698-82b4-90e6-815c6d88e034",
+      "col_1": "How To Start As A Virtual Assistant in 2026 (A Beginners Guide)",
+      "col_2": "https://www.youtube.com/playlist?list=PLkJvfFcQ4x_EhuKu01YlvkyXEsxz-nKIJ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "An English beginner's playlist outlining how to start a virtual assistant career in 2026, including foundational skills, setup, and client acquisition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57aaf25c-f698-830e-b030-0189a898e253",
+      "col_1": "Amazon Virtual Assistant full course",
+      "col_2": "https://www.youtube.com/playlist?list=PLDw6EfhqQyp7PsYJuB_gSUtFu7BOD7LbW",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "A Hindi-language YouTube playlist focused on Amazon Virtual Assistant training, covering core e-commerce operations and client store management skills.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8a2af25c-f698-825e-ae27-01be6b0ebb29",
+      "col_1": "FULL VIRTUAL ASSISTANT COURSE | All you need to start as a VA",
+      "col_2": "https://www.youtube.com/watch?v=7vSVTr3eRck",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A beginner-friendly step-by-step Virtual Assistant guide by Virtual Ms Mariam covering VA roles, in-demand skills (email/inbox management, customer service, research, social media), daily tools, job boards, and how to position yourself to land remote clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b96af25c-f698-82f8-aac3-01dbb27b94bf",
+      "col_1": "Free Virtual Assistant Skills Training",
+      "col_2": "https://youtube.com/playlist?list=PLXZn0LsGhvKrC3_400OctdDkUuTVEZQ4g&si=warmGeYlCn448AZ2",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Virtual Assistant Training from beginner to advance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "463af25c-f698-83ab-be7b-81952ed2c059",
+      "col_1": "How to Set Virtual Assistant Rates",
+      "col_2": "https://youtube.com/playlist?list=PLXZn0LsGhvKq8EFGN11zQ9JM2t63NR9F_&si=g3trq0LP2aVl3f8N",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Pricing serves, raising rates, negotiating income, and taxes.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cb8af25c-f698-833d-9e9e-810113467c71",
+      "col_1": "Virtual Assistant Skills Training",
+      "col_2": "https://youtube.com/playlist?list=PLXZn0LsGhvKrC3_400OctdDkUuTVEZQ4g&si=STxckgVr0DSN0r6F",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This Playlist cover some core skills for the most frequently requested client tasks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2aaaf25c-f698-835c-b348-01df838d5744",
+      "col_1": "Virtual Assistant Training for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLiUwgkQ3e3GHDSZw_Ls4UxBUNBmJ1lTI5&si=1z-DT8VYyQG3jGU2",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Various topics on Virtual Assistant like Getting Clients, Pricing your services | building business",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "558af25c-f698-8246-a1f8-81908cdcaf69",
+      "col_1": "Medical VA Masterclass | Tutorials & Training [Recorded Zoom Sessions for 2026]",
+      "col_2": "https://www.youtube.com/playlist?list=PL4a3tlNgi6813vft-3meWGTwV2d6hVk8P",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A recorded training playlist focused on Medical Virtual Assistant skills, workflows, and healthcare-oriented remote support sessions for 2026.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

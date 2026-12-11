@@ -1,0 +1,110 @@
+{
+  "slug": "testing",
+  "notionId": "961af25c-f698-828a-89af-81b4ccbb9334",
+  "dbId": "a09af25c-f698-822b-af43-01d7d315f5b4",
+  "pageId": "dbf9bc7d-e3b0-425a-b9fc-2b30abb089ce",
+  "pageTitle": "Testing & Debugging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e3eaf25c-f698-82bc-baff-01fbfa3f7a61",
+      "col_1": "R testthat",
+      "col_2": "https://testthat.r-lib.org/",
+      "col_3": "R package for writing and running automated tests for R code and packages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f93af25c-f698-824d-b899-01ee3163a238",
+      "col_1": "unittest",
+      "col_2": "https://docs.python.org/3/library/unittest.html",
+      "col_3": "Python's built-in unit testing framework for organizing and running automated tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "820af25c-f698-83e1-8817-817006ac1b48",
+      "col_1": "Hypothesis",
+      "col_2": "https://hypothesis.readthedocs.io/",
+      "col_3": "Property-based testing library that automatically generates test cases to uncover edge cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "085af25c-f698-83fe-b42f-81bd6ec0c41b",
+      "col_1": "pytest",
+      "col_2": "https://pytest.org/",
+      "col_3": "Popular Python testing framework supporting unit, functional, parameterized, and integration testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-82eb-bb75-01ba6e625b3f",
+      "col_1": "unittest.mock",
+      "col_2": "https://docs.python.org/3/library/unittest.mock.html",
+      "col_3": "Python's standard mocking framework for isolating components and testing code interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "490af25c-f698-831c-998f-012d753c2702",
+      "col_1": "pdb",
+      "col_2": "https://docs.python.org/3/library/pdb.html",
+      "col_3": "Python's built-in interactive debugger for stepping through code and inspecting program state.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

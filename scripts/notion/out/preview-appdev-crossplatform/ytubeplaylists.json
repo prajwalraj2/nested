@@ -1,0 +1,280 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "c97af25c-f698-82b1-9792-01d956aac0a5",
+  "dbId": "0b9af25c-f698-824f-ab0d-8117d6940b57",
+  "pageId": "c9e0e309-56fa-4e37-8a6b-a203162c7dc5",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 61 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-80e0-b57a-f22d736f64a2",
+      "col_1": "Full Stack React Native Tutorial for Beginners in 2026",
+      "col_2": "https://youtu.be/TuwcMlYAJlA?si=JXOykadqVS0aj7bw",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "2026 React Native full-stack beginner tutorial covering app structure, data flow, and end-to-end development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67baf25c-f698-83be-aec1-81e2eebd05a1",
+      "col_1": "FULL Flutter Beginner Course • Programming Basics / Widgets / Navigation / User Input / UI",
+      "col_2": "https://youtu.be/HQ_ytw58tC4?si=q9WJYy7KhsUC1MXm",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner course by Mitch Koko starting with Dart basics before covering layout widgets, navigation, user input, to-do lists, and e-commerce UI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a87af25c-f698-830a-a633-01676bdd6007",
+      "col_1": "Build and Deploy 3 Full-Stack React Native Apps That'll Get You Hired | Full 10-Hour Course",
+      "col_2": "https://youtu.be/BTfcnxXevm0?si=JXpHvCaqnnMT7iOC",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "10-hour course walking through building and deploying three full-stack React Native apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9aaf25c-f698-823f-8342-01e2f0743583",
+      "col_1": "Flutter Course for Beginners – 37-hour Cross Platform App Development Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=VPvVD8t02U8",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Complete beginner tutorial on building cross-platform apps across iOS, Android, and desktop using Flutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f09af25c-f698-83a4-8e19-816efced0a48",
+      "col_1": "The Best Flutter Course in 3 Hours",
+      "col_2": "https://youtu.be/MQ1_wPyVLVc?si=tajf1AlspmPZpPeH",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "3-hour project tutorial by Romain Girou building a pizza ordering app with Clean Architecture, Firebase Authentication, and BLoC.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12aaf25c-f698-8332-b787-0192d797876b",
+      "col_1": "React Native Tutorial for Beginners",
+      "col_2": "https://youtu.be/0-S5a0eXPoc?si=FrocGt59dsBHXWIq",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Introductory tutorial on building cross-platform iOS and Android mobile apps with React Native.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67faf25c-f698-8304-9acd-017c2cc89fbb",
+      "col_1": "Ionic & Capacitor for Building Native Mobile Apps – Full Course for Beginners",
+      "col_2": "https://youtu.be/K7ghUiXLef8?si=9RpiHoyhbT9KmTzR",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner full course from freeCodeCamp on using Ionic and Capacitor to package web technologies into native mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a64af25c-f698-83f4-a242-81d687720cf2",
+      "col_1": "Flutter Tutorial for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PL4cUxeGkcC9jLYyp2Aoh6hcWuxFDX6PBJ&si=4JJQDL8yC62xgFbW",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Step-by-step playlist teaching Flutter and Dart from scratch, covering widgets, packages, assets, and asynchronous programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ecaf25c-f698-8206-b6b9-013134f6e823",
+      "col_1": "React Native Course – Android and iOS App Development",
+      "col_2": "https://youtu.be/obH0Po_RdWk?si=MT9mB7LC3PPVOoSD",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Comprehensive React Native walkthrough covering setup, UI components, navigation, and API integration for iOS and Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95aaf25c-f698-8251-924e-81e84e15ab61",
+      "col_1": "React Native Tutorial for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PL4cUxeGkcC9ixPU-QkScoRBVxtPPzVjrQ&si=jm1YHqTOMThzDNgp",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Beginner tutorial playlist covering React Native fundamentals and hands-on mobile app projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d1af25c-f698-8214-bbdc-810e63e02c26",
+      "col_1": "React Native Full Course for Beginners | Build Your First Mobile App in 4 Hours!",
+      "col_2": "https://youtu.be/JKccS9k56_I?si=r04GtWr9bzU1krRq",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "4-hour Hindi course by Sheryians Coding School covering Expo vs. CLI setup, components, styling, FlatList, user input, and stack navigation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-835f-89a3-01667eb6f855",
+      "col_1": "Flutter & Firebase App Build",
+      "col_2": "https://youtube.com/playlist?list=PL4cUxeGkcC9j--TKIdkb3ISfRbJeJYQwC&si=sR-I9JeQROskJvKY",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Tutorial playlist walking through building a Flutter application integrated with Firebase backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "766af25c-f698-82f9-a438-01b76139b039",
+      "col_1": "Full Stack React Native Tutorial for Beginners in 2026",
+      "col_2": "https://youtu.be/TuwcMlYAJlA?si=wl3dnYcMp1mSgqX3",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "2026 beginner guide by Codesistency covering full-stack React Native development workflows and modern mobile patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "708af25c-f698-82a4-ab32-01ac0cd783fa",
+      "col_1": "React Native Course – Android and iOS App Development",
+      "col_2": "https://youtu.be/obH0Po_RdWk?si=veqZCw6TBrzbxWvt",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full React Native course covering environment setup, core components, navigation, and fetching API data for mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cfaf25c-f698-83ca-ae95-81da12bfd87a",
+      "col_1": "FULL Flutter Masterclass: Beginner to Pro",
+      "col_2": "https://youtu.be/TclK5gNM_PM?si=10H4ApSfV4UZnSgu",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "~9.5-hour Flutter masterclass by Mitch Koko progressing from Dart basics and widgets to theming, Provider state management, and an e-commerce app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca2af25c-f698-828a-ba45-810d961a8e88",
+      "col_1": "Flutter Course for Beginners – 37-hour Cross Platform App Development Tutorial",
+      "col_2": "https://youtu.be/VPvVD8t02U8?si=itMTg2oTfQ6CIxNq",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Comprehensive beginner course on using Flutter's cross-platform SDK to build applications for iOS, Android, Windows, macOS, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea8af25c-f698-82d0-b451-81d532fe3f6f",
+      "col_1": "Build and Deploy 3 Full-Stack React Native Apps That'll Get You Hired | Full 10-Hour Course",
+      "col_2": "https://youtu.be/BTfcnxXevm0?si=1Bq_p7M_gxEXlErN",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "10-hour project-based course focused on building and deploying three full-stack React Native applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02faf25c-f698-8288-b9b0-8139a5cd23ae",
+      "col_1": "Flutter Riverpod State Management",
+      "col_2": "https://youtube.com/playlist?list=PL3nPgdhXQtHf7DvwUdnqx-FPxt4_KQjJI&si=YDqMtLoR1UnrBIGR",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist for Flutter covering newer Riverpod features including Notifier, NotifierProvider, AsyncNotifierProvider, Riverpod generator, annotations, and auto-dispose providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "423af25c-f698-834b-a445-8138e5c2a572",
+      "col_1": "Flutter Full Course For Beginners with Projects (22 Hours) | Learn Flutter App Development Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=1bQwDO88Gyw",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "22-hour Hindi course covering Flutter setup, SDK/IDE configuration, project structure, and full beginner build projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb3af25c-f698-8310-aeae-81bd11dac71c",
+      "col_1": "The Complete Dart & Flutter Developer Course | Full Tutorial For Beginners to Advanced",
+      "col_2": "https://youtu.be/CzRQ9mnmh44?si=JmLizOarI0jDD88J",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "~20-hour course by Rivaan Ranawat covering Dart OOP, futures/streams, Flutter widgets, Provider state management, and API-backed apps.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

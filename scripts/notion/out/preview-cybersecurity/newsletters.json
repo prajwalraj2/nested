@@ -1,0 +1,110 @@
+{
+  "slug": "newsletters",
+  "notionId": "d4daf25c-f698-82b2-b427-8120ba0313a9",
+  "dbId": "0e2af25c-f698-82e3-944a-8154989e2aa5",
+  "pageId": "a1186150-e0f9-4fb8-9294-dea5767cdcba",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "86daf25c-f698-82ec-8e72-01869ce12dc7",
+      "col_1": "API Security",
+      "col_2": "https://apisecurity.io/",
+      "col_3": "The latest API security news, vulnerabilities & best practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e57af25c-f698-8216-885b-01db20a5ca03",
+      "col_1": "TL;DR Sec",
+      "col_2": "https://tldr.tech/security",
+      "col_3": "Short daily roundup of important cybersecurity news, vulnerabilities, tools and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50eaf25c-f698-8260-bfc2-81d6db9ed13d",
+      "col_1": "CTO at NCSC",
+      "col_2": "https://ctoatncsc.substack.com/",
+      "col_3": "A weekly newsletter by the CTO of the UK's National Cyber Security Centre. Summarised cyber defence technical content to help operational blue and purple teams be informed and protect their estates and have awareness of wider going on.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1dbaf25c-f698-82ff-8895-0111f64b8df7",
+      "col_1": "The Kolidescope Newsletter",
+      "col_2": "https://lp.kolide.co/kolidescope",
+      "col_3": "Kolidescope delivers Security & IT the latest news, editorial, and comics to help make your week a little easier.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f67af25c-f698-8233-8ee8-81fd6565e23f",
+      "col_1": "Cloud Security Newsletter",
+      "col_2": "https://www.cloudsecuritynewsletter.com/",
+      "col_3": "Bringing you relevant Cloud Security News, Interviews & Expert Knowledge so you don’t have to spend hours looking for it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "273af25c-f698-8304-b7e3-01303d5cce16",
+      "col_1": "CramHacks",
+      "col_2": "https://www.cramhacks.com/",
+      "col_3": "Whether shaping strategy or crafting code, CramHacks keeps you informed.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

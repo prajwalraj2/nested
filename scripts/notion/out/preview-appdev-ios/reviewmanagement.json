@@ -1,0 +1,117 @@
+{
+  "slug": "reviewmanagement",
+  "notionId": "58aaf25c-f698-8285-a1e8-81c0bcce661d",
+  "dbId": "7b4af25c-f698-834e-ad7f-812d32c61392",
+  "pageId": "52d33eb4-6876-4eeb-b4bb-4b0ba99a0f43",
+  "pageTitle": "App Review & Rating Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3eaaf25c-f698-83f1-b29c-81939802c1fa",
+      "col_1": "Appfigures",
+      "col_2": "https://appfigures.com/",
+      "col_3": "Tracks app ratings, reviews, rankings, downloads, and revenue to help teams monitor store performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "537af25c-f698-83d8-a5fd-013ae45b0245",
+      "col_1": "AppFollow API",
+      "col_2": "https://appfollow.io/",
+      "col_3": "Provides integration options for review monitoring and workflows, helping teams connect app feedback with support and collaboration systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48baf25c-f698-83ca-b4fe-8161cced162c",
+      "col_1": "App Store Connect",
+      "col_2": "https://appstoreconnect.apple.com/",
+      "col_3": "Apple's official interface for reading and responding to customer reviews, monitoring ratings, and reviewing feedback by app version and territory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "010af25c-f698-8224-b269-8187ff21c0ab",
+      "col_1": "AppFollow",
+      "col_2": "https://appfollow.io/",
+      "col_3": "Aggregates app store reviews and ratings, supports team response workflows, and provides review analytics and sentiment insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2faf25c-f698-8371-b547-019a4202b5f5",
+      "col_1": "AppTweak",
+      "col_2": "https://www.apptweak.com/",
+      "col_3": "Provides app review monitoring and sentiment analysis alongside ASO and competitor intelligence features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86caf25c-f698-82cb-93ec-81d52e843a43",
+      "col_1": "Sensor Tower",
+      "col_2": "https://sensortower.com/",
+      "col_3": "Offers app market intelligence, ratings and review insights, and competitor research for supported apps and markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4aaf25c-f698-8344-8e29-81db5bc09606",
+      "col_1": "Appbot",
+      "col_2": "https://appbot.co/",
+      "col_3": "Monitors app reviews across supported stores, analyzes sentiment and recurring topics, and helps teams manage responses.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

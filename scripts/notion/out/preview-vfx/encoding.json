@@ -1,0 +1,138 @@
+{
+  "slug": "encoding",
+  "notionId": "0c9af25c-f698-83e8-a799-01e4642e35a3",
+  "dbId": "1b4af25c-f698-8329-b6b7-01a4b6c69235",
+  "pageId": "3da5af6d-2e29-434c-b735-f843362ee53e",
+  "pageTitle": "Video Encoding, Transcoding & Format Conversion",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "298af25c-f698-82a8-8511-81a220a96d77",
+      "col_1": "MediaInfo",
+      "col_2": "https://mediaarea.net/en/MediaInfo",
+      "col_3": "Inspects codecs, bitrates, frame rates, containers, and other media properties.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "056af25c-f698-83b9-835a-01951dc56e22",
+      "col_1": "HandBrake",
+      "col_2": "https://handbrake.fr/",
+      "col_3": "Open-source video transcoding for common distribution formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "743af25c-f698-82c8-bd8e-81b838ec72ea",
+      "col_1": "Adobe Media Encoder",
+      "col_2": "https://www.adobe.com/products/media-encoder.html",
+      "col_3": "Batch encoding and export workflows integrated with Adobe applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f71af25c-f698-836b-a2f8-8109c134cb8b",
+      "col_1": "GStreamer",
+      "col_2": "https://gstreamer.freedesktop.org/",
+      "col_3": "Open-source multimedia framework for building custom media-processing pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77eaf25c-f698-839e-9d6b-813cf4b2e214",
+      "col_1": "EditReady",
+      "col_2": "https://hedge.video/editready",
+      "col_3": "Camera media transcoding and preparation for post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "197af25c-f698-82b7-ae83-81ffe7904e95",
+      "col_1": "FFmpeg",
+      "col_2": "https://ffmpeg.org/",
+      "col_3": "Powerful command-line toolkit for encoding, transcoding, remuxing, and media filtering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a99af25c-f698-83ab-aaf4-815dcd36c995",
+      "col_1": "Apple Compressor",
+      "col_2": "https://www.apple.com/final-cut-pro/compressor/",
+      "col_3": "Encoding, batch exports, and custom output settings for Apple workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ccaf25c-f698-82c1-8a63-0132313b73c6",
+      "col_1": "Shutter Encoder",
+      "col_2": "https://www.shutterencoder.com/",
+      "col_3": "Accessible GUI for transcoding, rewrapping, trimming, and batch processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d3af25c-f698-82f0-bc7f-811ab22359c6",
+      "col_1": "Telestream Vantage",
+      "col_2": "https://www.telestream.com/vantage/",
+      "col_3": "Automated media processing, transcoding, and delivery workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc3af25c-f698-8226-9f1c-81617c3910ab",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Render queue and delivery controls for professional media exports.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "txsimulation",
+  "notionId": "480af25c-f698-837b-a973-81ca797fa8fb",
+  "dbId": "c1eaf25c-f698-8220-b6d2-0129739d0c11",
+  "pageId": "a1397404-29b9-42ed-a6c4-4dfe63b56340",
+  "pageTitle": "Transaction Simulation & Debugging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "947af25c-f698-8242-8ced-816e1913ca6b",
+      "col_1": "Remix Debugger",
+      "col_2": "https://remix-ide.readthedocs.io/en/latest/debugger.html",
+      "col_3": "Step-by-step debugger for EVM transactions, allowing developers to inspect execution, variables, and source-code behavior through the Remix IDE.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88eaf25c-f698-8299-b4ac-018d95f8f1a4",
+      "col_1": "Foundry Cast & Debugger",
+      "col_2": "https://getfoundry.sh/cast/reference/run",
+      "col_3": "Replays published EVM transactions locally, displays execution traces, and can open an interactive debugger. Particularly useful for developers working with Foundry.\n\nEthereum Development Framework\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "984af25c-f698-83d7-89ee-8123aff4e773",
+      "col_1": "Solana Explorer",
+      "col_2": "https://explorer.solana.com/",
+      "col_3": "Lets developers inspect Solana transactions, instructions, account activity, and transaction errors. Useful for investigating on-chain behavior; detailed debugging may require additional logs or local tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eeaf25c-f698-8254-b2f7-81015b4af2a2",
+      "col_1": "Tenderly Simulator & Debugger",
+      "col_2": "https://tenderly.co/products/simulator",
+      "col_3": "Simulates transactions against supported blockchain states and provides execution traces, decoded errors, and state-change details. Useful for investigating failed transactions and previewing outcomes before execution.\n\nTenderly\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b4af25c-f698-82a1-9663-017929ee2b93",
+      "col_1": "Tenderly SDK",
+      "col_2": "https://docs.tenderly.co/tenderly-sdk",
+      "col_3": "TypeScript SDK for integrating transaction and transaction-bundle simulations into scripts, backend services, and development workflows.\n\nGitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

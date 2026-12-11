@@ -1,0 +1,124 @@
+{
+  "slug": "proceduralmodeling",
+  "notionId": "420af25c-f698-80c1-8760-f107cb83d8ff",
+  "dbId": "4f3af25c-f698-8290-a5aa-01e245c5a764",
+  "pageId": "d450eb64-59e9-479f-afde-5e4da5e441bc",
+  "pageTitle": "Procedural 3D Modeling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c62af25c-f698-8284-ba50-0115d77d4974",
+      "col_1": "Houdini Engine for Unity",
+      "col_2": "https://www.sidefx.com/products/houdini-engine/plug-ins/unity/",
+      "col_3": "Integrates Houdini's procedural assets into Unity, allowing developers to generate and customize geometry using exposed parameters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13caf25c-f698-82a9-b05b-0182c87d8776",
+      "col_1": "Houdini Engine for Unreal",
+      "col_2": "https://www.sidefx.com/products/houdini-engine/plug-ins/unreal-plug-in/",
+      "col_3": "Brings procedural Houdini assets into Unreal Engine for generating and adjusting environments, structures, and other real-time content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3adaf25c-f698-8264-88c8-8136f27ee793",
+      "col_1": "Blender Geometry Nodes",
+      "col_2": "https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/",
+      "col_3": "Node-based system for procedurally generating and modifying geometry, scattering objects, and creating reusable asset-generation systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41eaf25c-f698-82db-a2ae-01ea26d126f9",
+      "col_1": "Grasshopper for Rhino",
+      "col_2": "https://www.rhino3d.com/6/grasshopper/",
+      "col_3": "Visual programming environment for generating complex parametric geometry, architectural structures, and design variations. Useful for spatial computing and architectural XR projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "403af25c-f698-821b-b403-819982739718",
+      "col_1": "Unreal Engine PCG Framework",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/procedural-content-generation-overview",
+      "col_3": "Generates and distributes environment content using procedural rules inside Unreal Engine. Useful for creating large or varied real-time XR environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f9af25c-f698-8247-8b11-0195eefeed14",
+      "col_1": "OpenSCAD",
+      "col_2": "https://openscad.org/",
+      "col_3": "Free, open-source, code-driven 3D modeling software. Particularly useful for parametric mechanical parts, dimension-controlled objects, and technical prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d13af25c-f698-83ac-9394-8143994ee346",
+      "col_1": "SideFX Labs",
+      "col_2": "https://www.sidefx.com/products/sidefx-labs/",
+      "col_3": "Collection of Houdini tools and workflows that simplify procedural modeling, asset preparation, and game-environment production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51daf25c-f698-82a8-a62e-01552d05bc68",
+      "col_1": "Houdini",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Powerful procedural 3D software for generating geometry, environments, modular structures, and complex asset variations. Supports workflows that export assets for real-time engines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

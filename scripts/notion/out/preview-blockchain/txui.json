@@ -1,0 +1,96 @@
+{
+  "slug": "txui",
+  "notionId": "b7eaf25c-f698-825e-a789-8104bf7fbe37",
+  "dbId": "1a7af25c-f698-83cb-9c36-0102f9bf120a",
+  "pageId": "00291e60-6e6b-4d5e-a22d-69fd278026c2",
+  "pageTitle": "Transaction & Contract Interaction UI",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "19baf25c-f698-82fd-ad96-018ad4aa3338",
+      "col_1": "Solana Actions & Blinks",
+      "col_2": "https://solana.com/docs/advanced/actions",
+      "col_3": "Standardized ways to describe and trigger Solana transactions from compatible applications and interfaces. Useful for developers creating shareable transaction experiences, such as token transfers or on-chain actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bcaf25c-f698-82c3-8b00-81d310dc2e37",
+      "col_1": "thirdweb React SDK",
+      "col_2": "https://portal.thirdweb.com/react/v5",
+      "col_3": "React components and hooks for reading contract data, preparing and sending transactions, and handling blockchain interactions. Useful for building dApps without wiring every interaction from scratch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89faf25c-f698-8280-ac3e-01888be24185",
+      "col_1": "Dynamic Transaction Components",
+      "col_2": "https://www.dynamic.xyz/docs",
+      "col_3": "Wallet and transaction integration tools for applications that need to connect users and support blockchain actions. Check the current SDK capabilities and framework support before selecting it specifically for transaction UI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "321af25c-f698-82bb-9e83-819f0cec65e8",
+      "col_1": "Scaffold-ETH 2",
+      "col_2": "https://scaffoldeth.io/",
+      "col_3": "Starter kit for building Ethereum dApps with reusable contract interaction components, transaction utilities, and a local development workflow. Useful for beginners learning how frontend interfaces communicate with smart contracts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "featureselection",
+  "notionId": "27aaf25c-f698-82ff-b18d-81f371341cfa",
+  "dbId": "487af25c-f698-83ff-86a3-0107b68c52ec",
+  "pageId": "1ed17579-be7a-4c8f-8c9a-a2539f42318d",
+  "pageTitle": "Feature Selection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ff9af25c-f698-83e1-bbb6-01ef7c3e06af",
+      "col_1": "XGBoost",
+      "col_2": "https://xgboost.ai/",
+      "col_3": "Provides model-based feature importance measures for tree ensembles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-8375-8228-81acc909ea9d",
+      "col_1": "Boruta",
+      "col_2": "https://github.com/scikit-learn-contrib/boruta_py",
+      "col_3": "All-relevant feature selection using random-forest-based comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ecaf25c-f698-835f-9671-01cad55e7957",
+      "col_1": "BorutaShap",
+      "col_2": "https://github.com/Ekeany/Boruta-Shap",
+      "col_3": "Feature selection combining Boruta-style testing and SHAP importance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-839d-9150-81ff8cd64076",
+      "col_1": "mRMR",
+      "col_2": "https://github.com/smazzanti/mrmr",
+      "col_3": "Selects features using minimum redundancy and maximum relevance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6aaaf25c-f698-8366-8e60-0108ff49cba9",
+      "col_1": "scikit-learn Feature Selection",
+      "col_2": "https://scikit-learn.org/stable/modules/feature_selection.html",
+      "col_3": "Filter, wrapper, and embedded feature-selection techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb6af25c-f698-829c-a32f-01e66f260b01",
+      "col_1": "Feature-engine",
+      "col_2": "https://feature-engine.trainindata.com/",
+      "col_3": "Feature-selection transformers that integrate with scikit-learn pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa3af25c-f698-83c5-a146-015e691f20a7",
+      "col_1": "MLxtend",
+      "col_2": "https://rasbt.github.io/mlxtend/",
+      "col_3": "Sequential forward and backward selection and other ML utilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

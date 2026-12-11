@@ -1,0 +1,166 @@
+{
+  "slug": "listingmanagement",
+  "notionId": "88baf25c-f698-8387-a9c3-01e5326ddd19",
+  "dbId": "77aaf25c-f698-826d-bd50-81dcc190d791",
+  "pageId": "15d3647b-e377-4e1d-9214-876e05b0f9e7",
+  "pageTitle": "Podcast availability and listing management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cceaf25c-f698-82ec-9a1a-813efcf2f2f5",
+      "col_1": "Podcast Addict",
+      "col_2": "https://podcastaddict.com/",
+      "col_3": "Podcast app with feed discovery and support resources for listing issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "268af25c-f698-82d9-9f6f-817f2ced5c78",
+      "col_1": "Castbox",
+      "col_2": "https://castbox.fm/",
+      "col_3": "Podcast listening and discovery platform with creator and listing support resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "319af25c-f698-826c-bccb-017c5b65cac4",
+      "col_1": "Goodpods",
+      "col_2": "https://goodpods.com/",
+      "col_3": "Podcast discovery and social listening platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "736af25c-f698-8304-8549-01d3258633ec",
+      "col_1": "Player FM",
+      "col_2": "https://player.fm/",
+      "col_3": "Podcast directory and listening service for finding public shows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05caf25c-f698-83ae-8546-01112a9e66b1",
+      "col_1": "Pocket Casts",
+      "col_2": "https://pocketcasts.com/",
+      "col_3": "Podcast app with a submission process for public feeds and searchable listings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0eaf25c-f698-822b-89c9-01d2966b3406",
+      "col_1": "TuneIn",
+      "col_2": "https://tunein.com/",
+      "col_3": "Directory for podcasts and other audio content; use its submission and support workflows for listing corrections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b7af25c-f698-835b-b4aa-81b6adc25a81",
+      "col_1": "Deezer",
+      "col_2": "https://www.deezer.com/",
+      "col_3": "Public listening service where you can search for a podcast listing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-827f-9c04-011391110d59",
+      "col_1": "Podcast Index",
+      "col_2": "https://podcastindex.org/",
+      "col_3": "Open podcast index for discovering feeds and checking whether a show is indexed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccdaf25c-f698-83ae-b210-01627be45f54",
+      "col_1": "Listen Notes",
+      "col_2": "https://www.listennotes.com/",
+      "col_3": "Podcast search engine and database for finding a show's public listing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "509af25c-f698-82ed-bea2-8118f9b0d289",
+      "col_1": "Podchaser",
+      "col_2": "https://www.podchaser.com/",
+      "col_3": "Podcast database where creators can find and claim show listings and manage associated information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aeaf25c-f698-8239-8789-016d9582e915",
+      "col_1": "Amazon Music for Podcasters",
+      "col_2": "https://podcasters.amazon.com/",
+      "col_3": "Submit or claim a podcast and troubleshoot Amazon Music listing issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ecaf25c-f698-82ba-aa7d-8184f59a2455",
+      "col_1": "YouTube Studio",
+      "col_2": "https://studio.youtube.com/",
+      "col_3": "Manage podcast playlists, episodes, publishing visibility, and channel content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e92af25c-f698-835d-be82-8175b3d32852",
+      "col_1": "Spotify for Creators",
+      "col_2": "https://creators.spotify.com/",
+      "col_3": "Manage the Spotify listing and review supported publishing and analytics features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d6af25c-f698-8306-803d-81f4c2d35a0e",
+      "col_1": "Apple Podcasts Connect",
+      "col_2": "https://podcastsconnect.apple.com/",
+      "col_3": "Check listing status, update feed settings, manage availability, and view show analytics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

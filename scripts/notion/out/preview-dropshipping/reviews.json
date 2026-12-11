@@ -1,0 +1,138 @@
+{
+  "slug": "reviews",
+  "notionId": "ccfaf25c-f698-8292-9432-01e34dc8de17",
+  "dbId": "710af25c-f698-8239-81cf-813d1bb41fe4",
+  "pageId": "53651de5-294d-4a4b-b539-5770e62934c8",
+  "pageTitle": "Review monitoring and reputation management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e5aaf25c-f698-8291-b009-81eca628704b",
+      "col_1": "Trustpilot Business",
+      "col_2": "https://business.trustpilot.com/",
+      "col_3": "Business tools for managing a Trustpilot profile, inviting reviews and engaging with customer feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84baf25c-f698-830a-a7a3-01094efdd4f0",
+      "col_1": "Google Business Profile",
+      "col_2": "https://www.google.com/business/",
+      "col_3": "Manage a business's Google Search and Maps presence and eligible customer reviews. Most useful when your business has a qualifying local presence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-82b6-a667-011db59d282d",
+      "col_1": "Judge.me",
+      "col_2": "https://judge.me/",
+      "col_3": "Ecommerce product review and ratings tools, including options for collecting and displaying customer reviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cceaf25c-f698-82ef-970b-81cf37eed99a",
+      "col_1": "Semrush Brand Monitoring",
+      "col_2": "https://www.semrush.com/",
+      "col_3": "Brand and web-mention monitoring capabilities within Semrush's broader SEO and marketing toolkit. Useful for businesses that want reputation monitoring alongside search visibility analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "439af25c-f698-83d3-86b5-810fce7a5986",
+      "col_1": "Birdeye",
+      "col_2": "https://birdeye.com/",
+      "col_3": "Review and reputation management platform for businesses that need broader review monitoring and customer experience workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a50af25c-f698-836e-8476-01476cf7a0bd",
+      "col_1": "REVIEWS.io",
+      "col_2": "https://www.reviews.io/",
+      "col_3": "Ecommerce-focused review platform for collecting and managing company and product reviews, with integrations for online stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48baf25c-f698-83b9-bdcf-813d0daf37b5",
+      "col_1": "ReviewTrackers",
+      "col_2": "https://www.reviewtrackers.com/",
+      "col_3": "Review monitoring and reputation management tools for businesses tracking customer feedback across platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b6af25c-f698-83ce-b239-8100961a9439",
+      "col_1": "Yotpo Reviews",
+      "col_2": "https://www.yotpo.com/platform/reviews/",
+      "col_3": "Product review and user-generated content tools for ecommerce brands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11daf25c-f698-83d0-bb8f-818ea48cc1c1",
+      "col_1": "Brand24",
+      "col_2": "https://brand24.com/",
+      "col_3": "Monitors brand and product mentions across supported social media, websites, forums, blogs, and other online sources. Useful for detecting public complaints and discussions beyond review sites. Brand24",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d7af25c-f698-8217-af4b-0135b65e6bc1",
+      "col_1": "Loox",
+      "col_2": "https://loox.io/",
+      "col_3": "Shopify-oriented product reviews with photo and video review features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

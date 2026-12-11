@@ -1,0 +1,204 @@
+{
+  "slug": "courses",
+  "notionId": "aadaf25c-f698-8271-8868-81a43215901a",
+  "dbId": "800af25c-f698-83d3-b36e-810a00b98069",
+  "pageId": "ea73b3dd-0516-4eb9-ad56-be20603bf27f",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 33 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 126 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "940af25c-f698-82f1-a104-0108452ba8ba",
+      "col_1": "Augmented Reality Courses",
+      "col_2": "https://www.classcentral.com/subject/augmented-reality",
+      "col_3": "Free to Audit",
+      "col_4": "Course aggregator directory listing augmented reality courses across providers with free audit, free, and paid options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e15af25c-f698-8231-a689-01311009a9d3",
+      "col_1": "Holistic3D",
+      "col_2": "https://www.holistic3d.com/",
+      "col_3": "Free to Audit",
+      "col_4": "Online learning platform offering courses and tutorials on computer vision, 3D geometry, XR, and real-time development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c6af25c-f698-8271-b5f0-81a93891d637",
+      "col_1": "XR Bootcamp",
+      "col_2": "https://xrbootcamp.com/",
+      "col_3": "Paid Course",
+      "col_4": "Cohort-based XR training programs, workshops, and courses focused on AR/VR development and spatial computing careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "462af25c-f698-836f-9d7e-814e3843c398",
+      "col_1": "Develop for visionOS",
+      "col_2": "https://developer.apple.com/visionos/",
+      "col_3": "Free Course",
+      "col_4": "Official Apple developer resources, design guidance, and documentation for building spatial computing apps for visionOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "122af25c-f698-83b0-98dd-01658ffb1c27",
+      "col_1": "Meta VR Learning Center",
+      "col_2": "https://developers.meta.com/vr/",
+      "col_3": "Free Course",
+      "col_4": "Official Meta Horizon OS and VR developer documentation, tutorials, and guides for building mixed and virtual reality apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2caf25c-f698-82df-9401-0151d51c49e8",
+      "col_1": "Create with VR",
+      "col_2": "https://learn.unity.com/course/create-with-vr",
+      "col_3": "Free Course",
+      "col_4": "Hands-on Unity Learn course walking through building and customizing virtual reality projects step by step.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b30af25c-f698-83ea-8f69-81450ef3a6dc",
+      "col_1": "VR Development Pathway",
+      "col_2": "https://learn.unity.com/pathway/vr-development",
+      "col_3": "Free Course",
+      "col_4": "Guided Unity Learn pathway teaching core VR development workflows, interaction, and deployment in Unity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9aaf25c-f698-82de-8f7e-01ebf10b0aaf",
+      "col_1": "VR Development Fundamentals With Meta Quest 2 And Unity",
+      "col_2": "https://www.udemy.com/course/oculus-quest-development-with-unity",
+      "col_3": "Paid Course",
+      "col_4": "Learn the basics of Virtual Reality Development with the mighty Quest 2, All-in-one VR headset from Meta.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-83c3-bebb-816ca258b315",
+      "col_1": "Learn to create WebXR, VR and AR, experiences using Three.JS",
+      "col_2": "https://www.udemy.com/course/learn-webxr",
+      "col_3": "Paid Course",
+      "col_4": "Harness the WebXR API and Three.JS to bring immersive experiences, VR and AR, to the browser, including Oculus Quest",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b18af25c-f698-824b-9e23-0126379dadeb",
+      "col_1": "Build 15 Augmented Reality (AR) apps with Unity & Vuforia",
+      "col_2": "https://www.udemy.com/course/develop-augmented-reality-book-ar-business-card-with-unity",
+      "col_3": "Paid Course",
+      "col_4": "Augmented reality (AR) tutorials on Markerless tracking, Cloud AR, 3D Object detection, + more with Unity & Vuforia",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "773af25c-f698-83cc-aa2c-8175d54ef721",
+      "col_1": "Introducing the VR Developer Nanodegree program",
+      "col_2": "https://www.udacity.com/course/introduction-to-virtual-reality--ud1012",
+      "col_3": "Free to Audit",
+      "col_4": "This course will teach you the principles of VR technology and help you understand what you can build in VR.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e99af25c-f698-8269-b566-81fddc7f52ea",
+      "col_1": "Introduction to Augmented Reality and ARCore",
+      "col_2": "https://www.coursera.org/learn/ar",
+      "col_3": "Free to Audit",
+      "col_4": "This class will teach you the fundamentals of augmented reality (AR), and how to build an AR experience using ARCore.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd9af25c-f698-8386-81ea-81c6f9436637",
+      "col_1": "Extended Reality for Everybody Specialization",
+      "col_2": "https://www.coursera.org/specializations/extended-reality-for-everybody",
+      "col_3": "Free to Audit",
+      "col_4": "This is a specialization course on AR/VR/MR/XR comprises of 3 courses. | The 3 courses cover the fundamental concepts of XR, how to design and develop XR applications, how to discuss the emerging key issues in the landscape of XR, and how to bring XR into instructional settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e03af25c-f698-837c-8348-01cca8cb6c9c",
+      "col_1": "VR and 360 Video Production",
+      "col_2": "https://www.coursera.org/learn/360-vr-video-production",
+      "col_3": "Free to Audit",
+      "col_4": "This course will introduce you to Virtual Reality and 360 video production, guiding you through a step-by-step process to create VR content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-8348-8abe-01d23c9dbdd1",
+      "col_1": "Virtual Reality Specialization",
+      "col_2": "https://www.coursera.org/specializations/virtual-reality",
+      "col_3": "Free to Audit",
+      "col_4": "Start your journey in Virtual Reality. Develop your knowledge and create your own VR application.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "docking",
+  "notionId": "107af25c-f698-82de-939f-81d3859a3c41",
+  "dbId": "afaaf25c-f698-82bb-9ca5-01e0e9edb231",
+  "pageId": "425e7c5a-d24c-4993-b13b-3786fb1bf70b",
+  "pageTitle": "USB Hubs, Docking Stations & Connectivity",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8ebaf25c-f698-8330-b54c-011e85145629",
+      "col_1": "CalDigit",
+      "col_2": "https://www.caldigit.com",
+      "col_3": "Thunderbolt docks for connecting displays, storage, and peripherals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1abaf25c-f698-8279-94de-0161ba51b64d",
+      "col_1": "Anker",
+      "col_2": "https://www.anker.com",
+      "col_3": "USB hubs, docks, and connectivity accessories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdcaf25c-f698-8309-8ac5-81a24bedd594",
+      "col_1": "Belkin",
+      "col_2": "https://www.ugreen.com",
+      "col_3": "Connectivity accessories and docking solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c58af25c-f698-83f1-bfdb-014c86051c5b",
+      "col_1": "UGREEN",
+      "col_2": "https://www.ugreen.com",
+      "col_3": "USB-C hubs, card readers, adapters, and docking stations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

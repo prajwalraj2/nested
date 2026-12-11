@@ -1,0 +1,124 @@
+{
+  "slug": "labimages",
+  "notionId": "421af25c-f698-80fe-b54b-d180d92c2c27",
+  "dbId": "0abaf25c-f698-836c-a2bd-01e583582782",
+  "pageId": "c2b64d6b-da6f-49d0-97af-0392ffd4340e",
+  "pageTitle": "Virtual Machines & Security Lab Images",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0a7af25c-f698-82d2-9116-013106134bc6",
+      "col_1": "Metasploitable 2",
+      "col_2": "https://docs.rapid7.com/metasploit/metasploitable-2/",
+      "col_3": "Intentionally vulnerable Linux virtual machine for practicing vulnerability assessment and penetration testing in an isolated lab.\n\nMetasploit Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "026af25c-f698-8361-bd98-81f4f2c98280",
+      "col_1": "Kali Purple",
+      "col_2": "https://www.kali.org/get-kali/#kali-purple",
+      "col_3": "Security distribution oriented toward defensive security operations, detection, monitoring, and incident response practice. Useful for building a blue-team lab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "357af25c-f698-8223-ac10-01ae1b0475fa",
+      "col_1": "Kali Linux Virtual Machines",
+      "col_2": "https://www.kali.org/get-kali/#kali-virtual-machines",
+      "col_3": "Official prebuilt Kali images for virtual machines, with a broad collection of penetration-testing and security assessment tools. Supports common hypervisors including VMware and VirtualBox.\n\nKali Linux Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b60af25c-f698-820d-96b9-8154af2e1fb1",
+      "col_1": "Security Onion",
+      "col_2": "https://securityonion.net/",
+      "col_3": "Linux distribution for network security monitoring, threat hunting, and log analysis. Suitable for building a defensive monitoring lab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d22af25c-f698-82f0-89f0-81677843507b",
+      "col_1": "Commando VM",
+      "col_2": "https://github.com/mandiant/commando-vm",
+      "col_3": "Windows-based security distribution that installs a collection of penetration-testing and assessment tools into a Windows virtual machine. Best for users comfortable maintaining a Windows lab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "821af25c-f698-83f5-82a9-01deb54df2e2",
+      "col_1": "REMnux",
+      "col_2": "https://docs.remnux.org/install-distro/get-virtual-appliance",
+      "col_3": "Prebuilt Linux virtual appliance containing tools for malware analysis, reverse engineering, and investigating suspicious files and network behavior.\n\nREMnux Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6edaf25c-f698-83cc-9628-819a630e0e71",
+      "col_1": "SIFT Workstation",
+      "col_2": "https://github.com/teamdfir/sift",
+      "col_3": "Digital forensics and incident response workstation maintained by the SANS community, providing a collection of tools for examining forensic evidence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "829af25c-f698-82ba-8d5d-01284d8163bc",
+      "col_1": "Parrot Security",
+      "col_2": "https://parrotsec.org/download/",
+      "col_3": "Security-focused Linux distribution for penetration testing, digital forensics, privacy, and security research. Check the official downloads page for current VM image options.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

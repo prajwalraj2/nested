@@ -1,0 +1,208 @@
+{
+  "slug": "texttoimage",
+  "notionId": "41eaf25c-f698-83e5-9faf-81978c19a2f7",
+  "dbId": "c73af25c-f698-834c-9c01-8141e86ce03f",
+  "pageId": "3e607979-56cf-4fec-9f62-28d40050372c",
+  "pageTitle": "Text-to-image and image-generation models",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1dbaf25c-f698-83a4-a8b0-019f69896365",
+      "col_1": "Hugging Face Diffusers",
+      "col_2": "https://huggingface.co/docs/diffusers/",
+      "col_3": "Python library for running and customizing diffusion models, including text-to-image generation, model pipelines, and training workflows. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-831c-8723-81aae6efe044",
+      "col_1": "Together AI",
+      "col_2": "https://www.together.ai/",
+      "col_3": "AI inference platform with model APIs; check its current image-generation model catalog for supported options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "425af25c-f698-8229-b08f-01db177ac61d",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Platform for running published image-generation models through APIs, useful for prototyping and application integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "923af25c-f698-83d1-97de-81f6163e1e39",
+      "col_1": "fal",
+      "col_2": "https://fal.ai/",
+      "col_3": "Hosted inference platform with APIs for image-generation models and creative AI workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca5af25c-f698-83ba-834c-016449368bda",
+      "col_1": "Hugging Face Inference Providers",
+      "col_2": "https://huggingface.co/docs/inference-providers/tasks/text-to-image",
+      "col_3": "Access supported text-to-image models through hosted inference providers without managing all inference infrastructure yourself. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "831af25c-f698-83a1-95c5-818f214739c7",
+      "col_1": "Hugging Face Model Hub",
+      "col_2": "https://huggingface.co/models?pipeline_tag=text-to-image",
+      "col_3": "Search and compare text-to-image models, model cards, supported pipelines, licenses, and community releases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93baf25c-f698-8238-9b27-01923ccabaec",
+      "col_1": "PixArt",
+      "col_2": "https://github.com/PixArt-alpha/PixArt-alpha",
+      "col_3": "Open-source research project for efficient diffusion-transformer image generation. Review the specific checkpoint and repository status before production use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "151af25c-f698-8399-8b63-81a19e5aa71d",
+      "col_1": "Qwen-Image",
+      "col_2": "https://huggingface.co/Qwen",
+      "col_3": "Explore Qwen's open-weight image-generation models and related model releases. Check each model card for capabilities and licensing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1abaf25c-f698-82a2-a19d-81fb8a3b41d8",
+      "col_1": "Stable Diffusion 3.5",
+      "col_2": "https://huggingface.co/stabilityai",
+      "col_3": "Model collection and checkpoints for Stable Diffusion 3.5 and related image-generation workflows. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8caf25c-f698-839a-8993-011abda4d228",
+      "col_1": "Stable Diffusion",
+      "col_2": "https://stability.ai/",
+      "col_3": "Model family for customizable image generation, with an ecosystem of community checkpoints and fine-tuning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a7af25c-f698-83b0-99b4-015fc72b3619",
+      "col_1": "FLUX on Hugging Face",
+      "col_2": "https://huggingface.co/black-forest-labs",
+      "col_3": "Model collection for exploring available FLUX checkpoints and variants. Access and licensing conditions differ by model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "454af25c-f698-83f2-8f6c-8193a58a3c32",
+      "col_1": "FLUX — Black Forest Labs",
+      "col_2": "https://bfl.ai/",
+      "col_3": "Family of text-to-image models with variants for different generation and editing workflows. Check individual model licenses and commercial-use conditions. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e0af25c-f698-8298-a5a4-01db9c2e85f5",
+      "col_1": "Leonardo AI",
+      "col_2": "https://leonardo.ai/",
+      "col_3": "Creative image-generation platform for concept art, game assets, product visuals, and other visual content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d29af25c-f698-826c-89bd-819442e916fb",
+      "col_1": "Recraft",
+      "col_2": "https://www.recraft.ai/",
+      "col_3": "Visual-generation platform for illustrations, brand assets, vector-style graphics, and design-oriented image workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a72af25c-f698-82ed-90b8-815a68e0c37a",
+      "col_1": "Ideogram",
+      "col_2": "https://ideogram.ai/",
+      "col_3": "Image-generation platform particularly useful for designs that incorporate typography, posters, logos, and text within images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ccaf25c-f698-82a2-b5a2-01ea47bd2d8a",
+      "col_1": "Adobe Firefly",
+      "col_2": "https://firefly.adobe.com/",
+      "col_3": "Image-generation and creative AI tools integrated into Adobe's creative ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a26af25c-f698-826f-9da6-01397aaa8fd0",
+      "col_1": "Midjourney",
+      "col_2": "https://www.midjourney.com/",
+      "col_3": "Hosted image-generation service known for artistic, stylized, and visually polished results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58aaf25c-f698-82b6-89aa-0169574a9b16",
+      "col_1": "Stability AI",
+      "col_2": "https://platform.stability.ai/docs/getting-started/stable-image",
+      "col_3": "Image-generation APIs for developers building creative applications, including text-to-image generation and related image services. Developer Platform",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "953af25c-f698-838b-b2cc-8132d13bd819",
+      "col_1": "Google Imagen",
+      "col_2": "https://cloud.google.com/vertex-ai/generative-ai/docs/image/overview",
+      "col_3": "Google's image-generation models available through Vertex AI for applications requiring hosted image-generation capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2feaf25c-f698-8202-a623-8124a5822d37",
+      "col_1": "OpenAI Image Generation",
+      "col_2": "https://developers.openai.com/api/docs/guides/tools-image-generation",
+      "col_3": "API for generating images from text and creating conversational image-generation workflows. Supports image inputs and iterative editing through supported APIs and models. OpenAI API+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

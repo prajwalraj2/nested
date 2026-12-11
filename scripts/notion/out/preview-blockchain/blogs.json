@@ -1,0 +1,187 @@
+{
+  "slug": "blogs",
+  "notionId": "a85af25c-f698-8296-8de2-811b2e2e7451",
+  "dbId": "49caf25c-f698-8214-9941-81ea451d50a1",
+  "pageId": "1f1a74db-fbd6-4c81-bf60-5f90445b6c60",
+  "pageTitle": "Blogs | Magazines | Publications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "NBothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "386af25c-f698-8361-ab94-8141ef4e010b",
+      "col_1": "Chainlink Blog",
+      "col_2": "https://blog.chain.link/",
+      "col_3": "Technical and ecosystem publication covering oracle infrastructure, smart contracts, CCIP, DeFi, tokenization, and blockchain infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b59af25c-f698-82f9-8a52-815ced459be5",
+      "col_1": "Alchemy Blog",
+      "col_2": "https://www.alchemy.com/blog",
+      "col_3": "Developer-focused articles covering blockchain APIs, nodes, wallets, smart contracts, dApps, infrastructure, and Web3 development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f0af25c-f698-82c3-948b-0144f7fc179c",
+      "col_1": "Tenderly Blog",
+      "col_2": "https://blog.tenderly.co/",
+      "col_3": "Developer tooling and infrastructure articles covering debugging, simulations, smart-contract development, monitoring, and EVM development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "353af25c-f698-8293-b599-8168304f8062",
+      "col_1": "Solana Blog",
+      "col_2": "https://solana.com/news",
+      "col_3": "Official Solana publication covering protocol development, ecosystem infrastructure, engineering, and network updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78baf25c-f698-82e9-b1b9-01712fd13276",
+      "col_1": "OpenZeppelin News & Research",
+      "col_2": "https://www.openzeppelin.com/news",
+      "col_3": "Major smart-contract security publication covering vulnerabilities, audits, Solidity, onchain security, protocol security, and developer practices. (OpenZeppelin)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "169af25c-f698-8316-b319-8163ade89394",
+      "col_1": "Polygon Blog",
+      "col_2": "https://polygon.technology/blog",
+      "col_3": "Blockchain engineering and ecosystem publication covering Polygon infrastructure, scaling, ZK technology, developer tooling, and protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e72af25c-f698-8315-8f97-013ea6d25e02",
+      "col_1": "Bitcoin Magazine",
+      "col_2": "https://bitcoinmagazine.com/",
+      "col_3": "Long-running Bitcoin publication covering Bitcoin technology, development, protocol changes, research, and the broader ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd4af25c-f698-8202-b697-810075baa98c",
+      "col_1": "Arbitrum Blog",
+      "col_2": "https://blog.arbitrum.io/",
+      "col_3": "Technical and ecosystem publication covering Arbitrum L2 technology, scaling, Stylus, Orbit, interoperability, and developer infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f73af25c-f698-82f1-8e4c-0168504f93d8",
+      "col_1": "Paradigm Research",
+      "col_2": "https://www.paradigm.xyz/research",
+      "col_3": "Technical research from Paradigm covering cryptography, consensus, MEV, DeFi, mechanism design, blockchain infrastructure, and protocol engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "168af25c-f698-83f5-87bb-01b1f9d11b39",
+      "col_1": "Optimism Blog",
+      "col_2": "https://www.optimism.io/blog",
+      "col_3": "Publication covering the OP Stack, Ethereum scaling, Superchain infrastructure, interoperability, governance, and developer ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4baf25c-f698-83f3-88b0-01e86f6fd2fc",
+      "col_1": "a16z crypto Research",
+      "col_2": "https://a16zcrypto.com/research/",
+      "col_3": "Research and technical writing covering blockchain protocols, cryptography, infrastructure, Web3 applications, developer ecosystems, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "008af25c-f698-82c3-b63b-010ecdada0b0",
+      "col_1": "Ethereum Cryptography Research",
+      "col_2": "https://crypto.ethereum.org/posts-research",
+      "col_3": "Ethereum Foundation cryptography research covering ZK proofs, zkVMs, cryptographic protocols, security analysis, and related research. (Ethereum Foundation)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "579af25c-f698-8382-ad68-8167b1dd5b17",
+      "col_1": "Trail of Bits Blog",
+      "col_2": "https://blog.trailofbits.com/",
+      "col_3": "Security research covering smart contracts, blockchain protocols, cryptography, software security, formal verification, and vulnerability research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01caf25c-f698-82c6-b132-81ec9a9c106b",
+      "col_1": "Ethereum.org",
+      "col_2": "https://ethereum.org/latest/",
+      "col_3": "Curated feed of Ethereum developer articles, protocol updates, research, tooling, clients, and builder resources from across the ecosystem. (ethereum.org)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d5af25c-f698-8271-85d5-0168fc76ac6e",
+      "col_1": "Cyfrin Blog",
+      "col_2": "https://www.cyfrin.io/blog",
+      "col_3": "Smart-contract development and security articles covering Solidity, Foundry, auditing, vulnerabilities, testing, and Web3 security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dffaf25c-f698-83f2-910b-0176be4255ec",
+      "col_1": "Ethereum Foundation Blog",
+      "col_2": "https://blog.ethereum.org/",
+      "col_3": "Official Ethereum Foundation publication covering protocol development, research, scaling, security, ecosystem development, and Ethereum upgrades. It is actively publishing in 2026. (Ethereum Foundation Blog)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f96af25c-f698-8349-9a72-81095d72a518",
+      "col_1": "RareSkills Blog",
+      "col_2": "https://rareskills.io/blog",
+      "col_3": "Technical tutorials and educational articles on Solidity, EVM internals, zero knowledge, DeFi, smart contracts, and blockchain development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

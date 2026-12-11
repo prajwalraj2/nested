@@ -1,0 +1,166 @@
+{
+  "slug": "papertrading",
+  "notionId": "3b2af25c-f698-8332-baa1-018bfbffce0c",
+  "dbId": "125af25c-f698-826d-b352-01a312e40906",
+  "pageId": "dca4db67-377d-4b33-b403-929e9b1ba08e",
+  "pageTitle": "Paper Trading Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "c71af25c-f698-8206-9e45-01cd300984e7",
+      "col_1": "thinkorswim paperMoney (Charles Schwab)",
+      "col_2": "https://www.schwab.com/trading/thinkorswim/paper-trading",
+      "col_3": "Professional-grade simulator for practising stocks, ETFs, options, futures and forex with virtual buying power and real-time market data.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "226af25c-f698-82f6-80d6-81cb21475fa6",
+      "col_1": "ZeroStake",
+      "col_2": "https://zerostake.app/",
+      "col_3": "Paper trading app covering NSE/BSE stocks, F&O and MCX commodities. Includes chart-based trading, option chains, Greeks, historical replay, trade journals and performance analytics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4e5af25c-f698-82d9-91f1-81b1943d91ad",
+      "col_1": "PaperTrade",
+      "col_2": "https://paper-trade.tech/",
+      "col_3": "Indian stock and options simulator offering virtual capital, NSE market-price-based practice, stop-loss orders, screeners and historical replay.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ea6af25c-f698-834a-92ae-0190777d942f",
+      "col_1": "Tradora",
+      "col_2": "https://tradora.in/",
+      "col_3": "Educational paper trading simulator for Indian equities and options, with virtual funds, NSE price-based simulation, charts and technical indicators.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "235af25c-f698-8259-a170-81d2e77c4f9a",
+      "col_1": "TradeLab",
+      "col_2": "https://thetradelab.in/",
+      "col_3": "Browser-based simulator for practising NIFTY, BANK NIFTY and SENSEX options using virtual funds, option-chain tools and available market replay.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "edcaf25c-f698-82c4-bdec-010e93209cea",
+      "col_1": "Market Engine",
+      "col_2": "https://www.marketengine.in/paper-trading",
+      "col_3": "NSE options paper trading simulator with virtual capital, simulated orders, margin calculations and brokerage, STT and other charge estimates.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e97af25c-f698-8323-aac6-81412bd2ad0b",
+      "col_1": "TradeStation Simulator",
+      "col_2": "https://www.tradestation.com/",
+      "col_3": "Trading platform with simulated trading capabilities, strategy development and testing tools for stocks, options and futures.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "145af25c-f698-83b5-9fca-01f5ed460a9b",
+      "col_1": "PaperBull",
+      "col_2": "https://paperbull.in/",
+      "col_3": "Indian index-options simulator for practising NIFTY 50 and SENSEX options with virtual capital, simulated option chains, order types, P&L tracking and strategy tools.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dabaf25c-f698-82d7-a72f-81127e92472a",
+      "col_1": "Fidelity",
+      "col_2": "https://www.fidelity.com/",
+      "col_3": "Brokerage and investment platform with advanced trading tools and educational resources. Not a general-purpose, full paper-trading account equivalent to thinkorswim paperMoney.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f1aaf25c-f698-8333-a140-012e7ba47dbe",
+      "col_1": "NeoStox",
+      "col_2": "https://neostox.com/",
+      "col_3": "Advanced simulator with real-time NSE/BSE/F&O data, historical backtesting, strategy builder, and detailed performance reports; supports equities, derivatives, currency & commodities — ideal for serious traders refining systems.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ad2af25c-f698-82fe-8cca-01caf7013256",
+      "col_1": "Webull Paper Trading",
+      "col_2": "https://www.webull.com/paper-trading",
+      "col_3": "Free paper trading simulator supporting US stocks, ETFs, options, futures and crypto. Offers virtual funds, charting, technical indicators and simulated multi-leg options strategies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "599af25c-f698-83be-ab91-012df6cb87b0",
+      "col_1": "StockMock",
+      "col_2": "https://www.stockmock.in/",
+      "col_3": "Specialized tool for Indian options traders; backtest & paper-trade multi-leg strategies with historical OI, IV, and PCR data; visual payoff charts and probability analysis — best for validating F&O strategies pre-launch.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "066af25c-f698-8316-9d42-8124715ea73b",
+      "col_1": "moomoo Paper Trading",
+      "col_2": "https://www.moomoo.com/us/papertrading",
+      "col_3": "Free simulator with virtual money for practising stocks, ETFs, options and futures. Includes real-time quotes and extensive charting and analytical tools.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "84caf25c-f698-82e1-9b35-816229510560",
+      "col_1": "TradingView Paper Trading",
+      "col_2": "https://in.tradingview.com/support/solutions/43000516466-paper-trading-main-functionality/",
+      "col_3": "Built-in simulator on TradingView charts; practice technical strategies with virtual $100K capital, real-time NSE/BSE data, advanced order types, and performance analytics — ideal for testing chart-based ideas risk-free.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

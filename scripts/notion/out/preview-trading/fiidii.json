@@ -1,0 +1,152 @@
+{
+  "slug": "fiidii",
+  "notionId": "705af25c-f698-8203-87a1-017630c8c0b4",
+  "dbId": "005af25c-f698-83e0-9359-01d3d36ec5c0",
+  "pageId": "8d1b474d-e445-4722-8d60-5c3c9c5c6a15",
+  "pageTitle": "FII/DII Data Trackers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "5b1af25c-f698-83d2-b247-8160cad00c9e",
+      "col_1": "SEBI FPI Data Directory",
+      "col_2": "https://www.sebi.gov.in/curation/fpi.html",
+      "col_3": "Central directory linking to NSDL and CDSL FPI reports and historical datasets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d51af25c-f698-834a-9b13-016677f48bf1",
+      "col_1": "NSE FII / DII Activity",
+      "col_2": "https://www.nseindia.com/reports/fii-dii",
+      "col_3": "Official daily FII/FPI and DII cash-market buying, selling and net activity. Includes NSE-only and combined NSE, BSE and MSEI figures.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "75daf25c-f698-82a4-8af7-81b6bedc15d3",
+      "col_1": "NSDL FPI Daily Reports",
+      "col_2": "https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx",
+      "col_3": "Official daily foreign portfolio investor investment data, including equity and debt flows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b02af25c-f698-82c8-95f2-81ee489ed753",
+      "col_1": "CDSL FII / FPI Data",
+      "col_2": "https://www.cdslindia.com/Publications/ForeignPortInvestor.html",
+      "col_3": "Official FPI data covering daily, monthly, annual, quarterly and fortnightly sector-wise investments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "097af25c-f698-836d-8e61-81b23761077e",
+      "col_1": "NSDL FPI Monthly Reports",
+      "col_2": "https://www.fpi.nsdl.co.in/web/Reports/Monthly.aspx",
+      "col_3": "Monthly FPI investment trends and cumulative activity.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a90af25c-f698-830f-8fd8-81112b7996af",
+      "col_1": "NSDL FPI Historical Archive",
+      "col_2": "https://www.fpi.nsdl.co.in/web/Reports/Archive.aspx",
+      "col_3": "Historical FPI investment reports for tracking longer-term foreign flows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d59af25c-f698-8318-8ec9-812d48cd8bd1",
+      "col_1": "Federal Reserve – Financial Accounts",
+      "col_2": "https://www.federalreserve.gov/releases/z1/",
+      "col_3": "Tracks US financial assets and liabilities by sector, including households, mutual funds, pension funds, insurers and foreign investors.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "819af25c-f698-8391-9b5a-81bde281f843",
+      "col_1": "Treasury TIC – Major Foreign Holders",
+      "col_2": "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+      "col_3": "Tracks foreign holdings of US Treasury securities by country.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "289af25c-f698-82ff-80a3-81c50a4c568f",
+      "col_1": "US Treasury – TIC System",
+      "col_2": "https://home.treasury.gov/data/treasury-international-capital-tic-system",
+      "col_3": "Official data on foreign purchases and sales of US securities, including equities and debt securities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "48eaf25c-f698-83ce-a069-010cb73c7ca9",
+      "col_1": "SEC Form 13F FAQ",
+      "col_2": "https://www.sec.gov/divisions/investment/13ffaq",
+      "col_3": "Explains institutional reporting requirements, filing deadlines and what Form 13F does and does not disclose.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bf0af25c-f698-8323-8c74-0129c50525e3",
+      "col_1": "SEC Form 13F Data Sets",
+      "col_2": "https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets",
+      "col_3": "Downloadable institutional holdings data for analyzing quarterly changes in reported positions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "531af25c-f698-83cf-bbe9-010a66743281",
+      "col_1": "SEC EDGAR – Form 13F",
+      "col_2": "https://www.sec.gov/edgar/search/",
+      "col_3": "Official filings by large institutional investment managers, showing reported long holdings in US-listed securities.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

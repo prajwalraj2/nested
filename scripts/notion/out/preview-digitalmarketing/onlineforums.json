@@ -1,0 +1,110 @@
+{
+  "slug": "onlineforums",
+  "notionId": "dedaf25c-f698-8344-9b6c-810395b37254",
+  "dbId": "e11af25c-f698-83b1-8df4-01e0f02cd407",
+  "pageId": "66b04a7f-319e-4c08-ba17-afc7727a9ed7",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-80e8-91bd-d4c88e12d4d0",
+      "col_1": "Melbourne Marketing Forum",
+      "col_2": "https://www.marketingforum.melbourne/",
+      "col_3": "Melbourne-based marketing community hosting professional discussions, industry networking and events focused on marketing trends, strategies and business growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc9af25c-f698-8255-8566-015a0e400b2c",
+      "col_1": "SEO Forum",
+      "col_2": "https://seoforum.com/",
+      "col_3": "Online SEO discussion community covering keyword research, link building, technical SEO, search rankings, website optimization and organic traffic growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "518af25c-f698-82f2-8a0a-810ba60823b5",
+      "col_1": "AI Marketing Forum",
+      "col_2": "https://www.aimarketingforum.com/",
+      "col_3": "Community focused on AI-powered marketing, discussing AI tools, automation, content generation, campaign optimization and emerging marketing technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce8af25c-f698-8204-9989-0131b5606227",
+      "col_1": "DaniWeb – Digital Marketing Forum",
+      "col_2": "https://www.daniweb.com/digital-media/digital-marketing/25",
+      "col_3": "Online discussion forum covering digital marketing topics, including SEO, social media, online advertising, content marketing and marketing strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f28af25c-f698-8284-b7e1-813b19eb4b75",
+      "col_1": "MarketingProfs",
+      "col_2": "https://www.marketingprofs.com/ea/",
+      "col_3": "Marketing education and professional community offering expert discussions, practical resources, webinars and insights on B2B marketing, content, branding and digital strategy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d17af25c-f698-8382-8250-81995a984cc9",
+      "col_1": "Warrior Forum",
+      "col_2": "https://www.warriorforum.com/",
+      "col_3": "Long-running internet marketing forum where marketers discuss SEO, affiliate marketing, traffic generation, copywriting, email marketing and online business strategies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

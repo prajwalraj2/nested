@@ -1,0 +1,173 @@
+{
+  "slug": "toolcalling",
+  "notionId": "ed2af25c-f698-8371-9dd7-811167b11ab5",
+  "dbId": "2adaf25c-f698-82c4-ad99-81e90a9b1f92",
+  "pageId": "21f4fb28-c654-4432-b6fb-0292cf666a4d",
+  "pageTitle": "Tool calling and function execution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5c6af25c-f698-834a-b046-8153088d39a7",
+      "col_1": "OpenAI Programmatic Tool Calling",
+      "col_2": "https://developers.openai.com/api/docs/guides/tools-programmatic-tool-calling",
+      "col_3": "Explore programmatic orchestration of multiple tool calls using generated JavaScript, including loops, conditions, and intermediate-result processing. Best suited to workflows with predictable control flow. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c7af25c-f698-82bd-b33a-01c2b0bbd8b4",
+      "col_1": "Zod",
+      "col_2": "https://zod.dev/",
+      "col_3": "Define and validate runtime schemas in TypeScript applications. Useful alongside JavaScript/TypeScript tool-calling SDKs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c7af25c-f698-8341-87ea-010ceef69617",
+      "col_1": "Pydantic",
+      "col_2": "https://docs.pydantic.dev/latest/",
+      "col_3": "Validate and parse structured Python inputs and outputs. Useful for enforcing application-side validation even when the model returns schema-conforming arguments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dfaf25c-f698-83f8-a501-014cf5cef661",
+      "col_1": "JSON Schema",
+      "col_2": "https://json-schema.org/",
+      "col_3": "Learn the schema standard used to describe valid tool arguments, including field types, required values, and constraints. A foundational resource for reliable tool interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffbaf25c-f698-83fd-8b55-81903198c9ff",
+      "col_1": "Microsoft AutoGen",
+      "col_2": "https://microsoft.github.io/autogen/stable/",
+      "col_3": "Explore tool-enabled conversational agents, function execution, and agent collaboration. Relevant for developers experimenting with multi-agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "429af25c-f698-8269-808c-8148fb85a88c",
+      "col_1": "CrewAI Tools",
+      "col_2": "https://docs.crewai.com/en/concepts/tools",
+      "col_3": "Create custom tools or use existing integrations for agents and collaborative agent teams. Useful when assigning specialized actions to different agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6aeaf25c-f698-83ce-82d3-01479a89d461",
+      "col_1": "Haystack Tools",
+      "col_2": "https://docs.haystack.deepset.ai/docs/tools",
+      "col_3": "Define tools and connect them to Haystack agents and pipelines. Useful for combining search, retrieval, and custom application functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d5af25c-f698-8290-aa50-812568929bbb",
+      "col_1": "LlamaIndex Tools",
+      "col_2": "https://developers.llamaindex.ai/python/framework/module_guides/deploying/agents/tools/",
+      "col_3": "Connect agents to query engines, retrievers, APIs, and custom functions. Especially relevant for agents that work with external knowledge sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38caf25c-f698-827a-a77f-81f6410772f2",
+      "col_1": "Microsoft Semantic Kernel — Function Calling",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/concepts/ai-services/chat-completion/function-calling/",
+      "col_3": "Expose application functions and plugins to models through a framework suited to .NET, Python, and Java-based AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-8326-9c83-8140718b81ce",
+      "col_1": "Vercel AI SDK — Tools and Tool Calling",
+      "col_2": "https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling",
+      "col_3": "Build TypeScript-based AI applications with schema-defined tools, model-directed tool calls, and controlled multi-step execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "279af25c-f698-83e7-812c-819d1b9f4000",
+      "col_1": "Pydantic AI Tools",
+      "col_2": "https://ai.pydantic.dev/tools/",
+      "col_3": "Register tools using Python functions, decorators, and typed arguments. Useful for type-safe agent development and validation of tool inputs. Pydantic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06daf25c-f698-82f6-89e9-01ef005a701c",
+      "col_1": "LangChain Tools",
+      "col_2": "https://docs.langchain.com/oss/python/langchain/tools",
+      "col_3": "Define reusable Python tools, provide descriptions and schemas, and connect functions to LangChain agents. Particularly useful when building framework-based agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b6af25c-f698-8370-a297-01266eff815b",
+      "col_1": "Anthropic Tool Use",
+      "col_2": "https://docs.anthropic.com/en/docs/agents-and-tools/tool-use/overview",
+      "col_3": "Learn how Claude requests tools, how applications execute them, and how tool results are passed back to the model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "002af25c-f698-820f-ae11-01896d24405e",
+      "col_1": "Google Gemini Function Calling",
+      "col_2": "https://ai.google.dev/gemini-api/docs/function-calling",
+      "col_3": "Implement tool calls with Gemini models, including sequential and parallel calls, structured arguments, and returning execution results. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "693af25c-f698-833f-957a-0134051c5a75",
+      "col_1": "OpenAI Function Calling",
+      "col_2": "https://developers.openai.com/api/docs/guides/function-calling",
+      "col_3": "Learn to define functions with JSON Schema, process model-generated calls, execute functions, return results, and control tool selection. A strong starting point for API-based tool calling. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

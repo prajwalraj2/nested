@@ -1,0 +1,117 @@
+{
+  "slug": "contractlanguages",
+  "notionId": "043af25c-f698-8391-893c-01af89ef663a",
+  "dbId": "ed9af25c-f698-824e-ae44-8158494df7e1",
+  "pageId": "2a2a865f-a6cf-415d-aa24-d3347e9543f9",
+  "pageTitle": "Smart Contract Languages & Compilers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ecfaf25c-f698-8255-aaa1-81c490b1caf8",
+      "col_1": "Move - Aptos",
+      "col_2": "https://aptos.dev/network/blockchain/move",
+      "col_3": "Resource-oriented programming language and toolchain for writing smart contracts on Aptos, with emphasis on asset safety and access control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5aaf25c-f698-82ea-99f0-01e3c67d0b9f",
+      "col_1": "Cairo - Starknet",
+      "col_2": "https://www.cairo-lang.org/",
+      "col_3": "Programming language and compiler ecosystem for building Starknet smart contracts and applications using STARK-based proof technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "496af25c-f698-8378-84a6-017507a1f993",
+      "col_1": "Solang",
+      "col_2": "https://solang.readthedocs.io/en/v0.3.4/",
+      "col_3": "Solidity compiler targeting non-EVM environments, including Solana, Polkadot parachains, and Soroban. Useful for developers exploring Solidity across different blockchain architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db9af25c-f698-832e-a74a-8135d3e093bd",
+      "col_1": "Move - Sui",
+      "col_2": "https://docs.sui.io/",
+      "col_3": "Move-based smart-contract development for Sui, including its object-centric programming model, packages, and on-chain asset management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b59af25c-f698-8295-8bb8-81e97d69d6f8",
+      "col_1": "Vyper",
+      "col_2": "https://docs.vyperlang.org/",
+      "col_3": "Python-inspired language and compiler for EVM smart contracts, designed with an emphasis on simplicity, security, and auditability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a4af25c-f698-83f5-b2ad-817af2f6383a",
+      "col_1": "Solidity / solc",
+      "col_2": "https://docs.solidity.org/",
+      "col_3": "The primary smart-contract language and official compiler for Ethereum and EVM-compatible networks. The best starting point for developers building on Ethereum, Base, Arbitrum, and Polygon.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "411af25c-f698-822d-9c96-812b2278e767",
+      "col_1": "Rust - Solana Programs",
+      "col_2": "https://solana.com/docs/programs/rust",
+      "col_3": "Rust is widely used to build on-chain programs on Solana. Useful for developers who want to move beyond EVM-based smart contracts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

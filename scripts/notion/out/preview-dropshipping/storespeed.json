@@ -1,0 +1,187 @@
+{
+  "slug": "storespeed",
+  "notionId": "41faf25c-f698-80ab-9145-f0da16bb082d",
+  "dbId": "bd4af25c-f698-823e-ad52-816ab358bf64",
+  "pageId": "2c804144-5024-41af-97c3-d134fd0de413",
+  "pageTitle": "Store Speed & Performance Optimization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool / Platform",
+      "notionName": "Tool / Platform",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 17 values are URLs",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ecaaf25c-f698-8347-bc69-01d9221612d5",
+      "col_1": "Cloudways",
+      "col_2": "https://www.cloudways.com/",
+      "col_3": "Managed cloud hosting with server-level performance features for supported ecommerce applications, including WooCommerce deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d4af25c-f698-82ef-96b8-813cccd91c92",
+      "col_1": "Perfmatters",
+      "col_2": "https://perfmatters.io/",
+      "col_3": "WordPress performance plugin with options to reduce unnecessary scripts and optimize site behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08baf25c-f698-836f-b780-01c39fe51507",
+      "col_1": "LiteSpeed Cache",
+      "col_2": "https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration",
+      "col_3": "WordPress optimization plugin with caching and other performance features; some functions depend on the hosting environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a0af25c-f698-836b-a938-0111ca3f1ed6",
+      "col_1": "WP Rocket",
+      "col_2": "https://wp-rocket.me/",
+      "col_3": "WordPress performance plugin with caching and optimization features for compatible WooCommerce stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-83c2-8db7-8109f2ea2308",
+      "col_1": "Shopify Theme Check",
+      "col_2": "https://shopify.dev/docs/storefronts/themes/tools/theme-check",
+      "col_3": "Static analysis tool that identifies potential theme issues and coding problems. It complements, but does not replace, performance testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abbaf25c-f698-8358-8edc-01f4b2e2b2f8",
+      "col_1": "Shopify Theme Inspector",
+      "col_2": "https://shopify.dev/docs/storefronts/themes/tools/theme-inspector",
+      "col_3": "Developer tool for profiling Liquid theme rendering and investigating slow theme components in supported Shopify workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03caf25c-f698-839d-b9d2-017762d7ba4d",
+      "col_1": "ImageOptim",
+      "col_2": "https://imageoptim.com/",
+      "col_3": "Desktop image optimization tool for reducing image file sizes; particularly useful for macOS workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41aaf25c-f698-8290-b240-019dcc49938b",
+      "col_1": "Squoosh",
+      "col_2": "https://squoosh.app/",
+      "col_3": "Browser-based image optimization tool for adjusting image dimensions, quality, and formats such as WebP and AVIF.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15caf25c-f698-8354-8ce8-013d50c19e45",
+      "col_1": "TinyPNG",
+      "col_2": "https://tinypng.com/",
+      "col_3": "Compresses supported image formats to reduce file sizes while preserving useful visual quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e67af25c-f698-8236-b9bd-0183c087a130",
+      "col_1": "Cloudflare",
+      "col_2": "https://www.cloudflare.com/",
+      "col_3": "CDN and website performance services that can improve content delivery, caching, and protection for supported store setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b21af25c-f698-8200-bbd3-01cbdcb917ce",
+      "col_1": "SpeedCurve",
+      "col_2": "https://www.speedcurve.com/",
+      "col_3": "Performance monitoring platform for tracking real-user experience, synthetic tests, and changes in website speed over time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01eaf25c-f698-82d1-99c6-811c7cb1c065",
+      "col_1": "DebugBear",
+      "col_2": "https://www.debugbear.com/",
+      "col_3": "Website performance monitoring and diagnostics for tracking loading behavior, Core Web Vitals, and performance regressions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab6af25c-f698-8329-95a0-015615145d21",
+      "col_1": "GTmetrix",
+      "col_2": "https://gtmetrix.com/",
+      "col_3": "Analyzes page loading, resource requests, and performance opportunities using reports and visual timelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "428af25c-f698-8364-98ff-81e1f4df4e28",
+      "col_1": "WebPageTest",
+      "col_2": "https://developer.chrome.com/docs/devtools/performance",
+      "col_3": "Tests page loading under different network and device conditions, with detailed waterfalls and performance diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a3af25c-f698-83a2-80d6-813d2b0f3311",
+      "col_1": "Chrome DevTools Performance",
+      "col_2": "https://developer.chrome.com/docs/devtools/performance",
+      "col_3": "Helps diagnose slow rendering, JavaScript execution, layout shifts, and other browser performance bottlenecks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-822b-9224-81ee0a131fbb",
+      "col_1": "Google Lighthouse",
+      "col_2": "https://developer.chrome.com/docs/lighthouse/overview",
+      "col_3": "Audits website performance, accessibility, SEO, and best practices through Chrome DevTools or the command line.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b42af25c-f698-82fe-90bd-8127401a5f68",
+      "col_1": "Google PageSpeed Insights",
+      "col_2": "https://pagespeed.web.dev/",
+      "col_3": "Free performance analysis using Lighthouse and real-user Chrome data when available. Reports Core Web Vitals and suggests improvements.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

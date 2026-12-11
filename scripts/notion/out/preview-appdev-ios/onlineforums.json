@@ -1,0 +1,131 @@
+{
+  "slug": "onlineforums",
+  "notionId": "1fbaf25c-f698-827b-af71-816a3f1a4ae9",
+  "dbId": "f3faf25c-f698-823a-8ab2-81d47157092d",
+  "pageId": "7f5f0a00-9bc2-4ef7-ae41-f38b4729a129",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "539af25c-f698-8214-8979-8187f3979231",
+      "col_1": "Stack Overflow - SwiftUI",
+      "col_2": "https://stackoverflow.com/questions/tagged/swiftui",
+      "col_3": "Questions and solutions specifically related to SwiftUI development and UI implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dbaf25c-f698-824e-9530-81461b98fa0d",
+      "col_1": "Apple Stack Exchange",
+      "col_2": "https://apple.stackexchange.com/",
+      "col_3": "Q&A site for Apple power users and developers covering macOS/iOS environments, command-line tools, and system-level troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a66af25c-f698-8206-ba3f-816a976f3a25",
+      "col_1": "Stack Overflow - Swift",
+      "col_2": "https://stackoverflow.com/questions/tagged/swift",
+      "col_3": "Q&A focused on Swift programming, including language features, errors, frameworks, and development practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c08af25c-f698-83d0-9c1d-8171f87677fc",
+      "col_1": "Stack Overflow - iOS",
+      "col_2": "https://stackoverflow.com/questions/tagged/ios",
+      "col_3": "Large Q&A community for solving iOS development problems involving Swift, SwiftUI, UIKit, Xcode, APIs, and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f0af25c-f698-83b4-b7e6-8102fdd7c9ed",
+      "col_1": "Apple Developer Forums",
+      "col_2": "https://developer.apple.com/forums/",
+      "col_3": "Official Apple developer community for iOS, Swift, SwiftUI, UIKit, Xcode, App Store, and Apple frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00faf25c-f698-8291-8755-01b9904ba844",
+      "col_1": "iLounge Forums",
+      "col_2": "https://forums.ilounge.com/",
+      "col_3": "Long-running Apple ecosystem forum covering iOS devices, apps, accessories, and general platform discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab4af25c-f698-82ea-8889-017e77bd4a3e",
+      "col_1": "Hacking with Swift Forums",
+      "col_2": "https://www.hackingwithswift.com/forums",
+      "col_3": "Community discussions and questions around Swift, SwiftUI, iOS development, and Apple's development ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6abaf25c-f698-8332-b22c-81c66f7b2723",
+      "col_1": "Swift Forums",
+      "col_2": "https://forums.swift.org/",
+      "col_3": "Official Swift community for language discussions, development, tooling, packages, concurrency, and Swift ecosystem topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1beaf25c-f698-83b0-8454-01b5fc392b26",
+      "col_1": "iOS Developer Forum",
+      "col_2": "https://forum.devtalk.com/c/ios-developer-forum/30",
+      "col_3": "Devtalk community section dedicated to iOS app development discussions, architecture advice, book clubs, and project feedback.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 3
+}

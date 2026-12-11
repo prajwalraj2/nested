@@ -1,0 +1,110 @@
+{
+  "slug": "colormatching",
+  "notionId": "a8daf25c-f698-82f8-8b46-81cc60ab6acc",
+  "dbId": "f1caf25c-f698-83d7-ab02-810231ffeb1f",
+  "pageId": "66e77f53-d3fe-4e4e-9027-db6bd4e4d1ef",
+  "pageTitle": "Color-Matching Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9f3af25c-f698-8302-ae58-012c76591008",
+      "col_1": "Colourlab AI",
+      "col_2": "https://colourlab.ai/",
+      "col_3": "AI-assisted color matching that helps establish visual consistency across shots and scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f90af25c-f698-8251-b7cb-01e126abe86f",
+      "col_1": "CineMatch",
+      "col_2": "https://www.filmconvert.com/cinematch",
+      "col_3": "Matches footage from different camera systems using camera-specific color science and controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b79af25c-f698-82e9-993f-0155438a642b",
+      "col_1": "DaVinci Resolve Color Match",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Uses supported color charts and grading controls to help match footage and normalize camera color.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b91af25c-f698-839b-8aa5-010b2e408dde",
+      "col_1": "Adobe Premiere Pro — Lumetri Color",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Includes comparison-view and color-matching workflows for matching shots within an edit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9aaf25c-f698-834f-8d56-01109773227e",
+      "col_1": "FilmLight Baselight",
+      "col_2": "https://www.filmlight.ltd.uk/products/baselight/",
+      "col_3": "Professional grading environment with tools for shot matching and maintaining color continuity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e69af25c-f698-83e7-9b82-81586e7d744b",
+      "col_1": "Final Cut Pro",
+      "col_2": "https://www.apple.com/final-cut-pro/",
+      "col_3": "Includes a Match Color effect for matching the appearance of clips.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

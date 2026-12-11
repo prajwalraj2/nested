@@ -1,0 +1,138 @@
+{
+  "slug": "metrics",
+  "notionId": "68baf25c-f698-8373-8864-019acf01e9a3",
+  "dbId": "e97af25c-f698-835b-aafd-01795f79852d",
+  "pageId": "74116820-8022-457a-b2a7-c2b0ad00c4dc",
+  "pageTitle": "Metrics & Monitoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8deaf25c-f698-8220-be6e-81a45e8f40f6",
+      "col_1": "Prometheus",
+      "col_2": "https://prometheus.io/",
+      "col_3": "Open-source metrics collection, querying, and alerting system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b27af25c-f698-821b-895c-017548c7dd4c",
+      "col_1": "Thanos",
+      "col_2": "https://thanos.io/",
+      "col_3": "Highly available and long-term Prometheus metrics storage and querying.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "515af25c-f698-8205-8b12-018da77ce8fd",
+      "col_1": "Chronosphere",
+      "col_2": "https://chronosphere.io/",
+      "col_3": "Cloud-native metrics observability and monitoring platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38eaf25c-f698-82ce-8161-01530d2ed000",
+      "col_1": "Mimir",
+      "col_2": "https://grafana.com/oss/mimir/",
+      "col_3": "Horizontally scalable long-term storage for Prometheus metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d58af25c-f698-8348-aca8-010f28339253",
+      "col_1": "InfluxDB",
+      "col_2": "https://www.influxdata.com/",
+      "col_3": "Time-series database and platform for collecting and analyzing metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a45af25c-f698-8349-8ce1-0134e80ac6e4",
+      "col_1": "Grafana",
+      "col_2": "https://grafana.com/",
+      "col_3": "Metrics visualization, dashboards, and monitoring platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46baf25c-f698-8268-990b-014f72f835dd",
+      "col_1": "Netdata",
+      "col_2": "https://www.netdata.cloud/",
+      "col_3": "Real-time metrics monitoring for systems, applications, and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b45af25c-f698-8328-af1d-811697692dbf",
+      "col_1": "Wavefront",
+      "col_2": "https://www.vmware.com/products/cloud-services/wavefront.html",
+      "col_3": "Enterprise metrics and observability platform for large-scale environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e9af25c-f698-8268-83f5-817023994c30",
+      "col_1": "Graphite",
+      "col_2": "https://graphiteapp.org/",
+      "col_3": "Time-series metrics storage, querying, and visualization system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3daf25c-f698-83e9-9512-018192eddffd",
+      "col_1": "VictoriaMetrics",
+      "col_2": "https://victoriametrics.com/",
+      "col_3": "High-performance, scalable time-series monitoring and metrics platform.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

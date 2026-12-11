@@ -1,0 +1,280 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "f10af25c-f698-82a8-ae9d-01acb2f0b5e0",
+  "dbId": "499af25c-f698-83fb-a2ef-81e088599fd8",
+  "pageId": "4c475c2b-3e09-414b-9aad-12c3ca989663",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 48 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video",
+      "notionName": "Playlist / Video",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "425af25c-f698-80c4-b5f3-cac72e0f6ee6",
+      "col_1": "Title",
+      "col_2": "URL",
+      "col_3": "",
+      "col_4": "",
+      "col_5": "Description",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71daf25c-f698-8375-ae90-81c68b2b694c",
+      "col_1": "Affiliate Marketing For Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLK4yyPJtzZqEBR85jUOGPnSfF1qsDnp7o&si=PbNEZu2pQ0lzqNhQ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Various Affiliate Marketing Tips & Tricks to Earn Money",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f9af25c-f698-8289-b9ba-81a426124f5b",
+      "col_1": "FREE Amazon Affiliate Marketing Course: 0 to $1,000/month",
+      "col_2": "https://youtube.com/playlist?list=PLifnQOsGyOSTYxFVLLZQo0MPEP2e5dh1Q&si=1VYne1hYonS_515T",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Profitable Niches | Amazon Affiliate Marketing | Keyword Research | SEO | Backlink",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04daf25c-f698-8330-94fb-015de35c0cbc",
+      "col_1": "How I Built a $2.7M Affiliate Marketing Business (Full Breakdown)",
+      "col_2": "https://www.youtube.com/watch?v=GsTA40wxm2k",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Case study breaking down the strategies, channels, and steps behind building a multi-million-dollar affiliate business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b62af25c-f698-832c-94b4-813eec86f375",
+      "col_1": "Free Affiliate Marketing Course in Hindi",
+      "col_2": "https://youtu.be/EfZ0YCPo73Y?si=ITMDLaad4YoA0hnc",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This affiliate marketing tutorial will get to know what is affiliate marketing and how to start affiliate marketing for beginners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0b1af25c-f698-83de-a41d-014ba88962a3",
+      "col_1": "Affiliate Marketing Course | Make Money With Youtube And AI",
+      "col_2": "https://www.youtube.com/watch?v=yu19IdPvsO8",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Shows how to combine YouTube content and AI tools to create videos that promote affiliate products and earn commissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5eaf25c-f698-8353-a78a-01459513bb56",
+      "col_1": "Affiliate Marketing Complete Tutorial",
+      "col_2": "https://youtube.com/playlist?list=PLjVLYmrlmjGfHz5EOdNzeIgIHUYlB7_Fq&si=kuI2Y-5fFRbt5SF4",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This affiliate marketing tutorial will get to know what is affiliate marketing and how to start affiliate marketing for beginners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "83faf25c-f698-8284-96be-01a43892a409",
+      "col_1": "Full Organic Affiliate Marketing Course (Step by Step)",
+      "col_2": "https://youtu.be/UWKsU4NEeEw?si=kg52-x_e1i6ffuSH",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Step-by-step Hindi course on earning affiliate commissions through organic (free) traffic, without paid ads.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4f1af25c-f698-83e0-812b-813542eb63cc",
+      "col_1": "Affiliate Marketing Course In Hindi | Beginners to Advanced",
+      "col_2": "https://www.youtube.com/watch?v=LE8majACeAM&t=12s",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Ways to do Affiliate Marketing with Organic Traffic | Affiliate Marketing Full Course |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a0baf25c-f698-8320-9588-011fd01102b7",
+      "col_1": "Amazon Affiliate Marketing For Beginners 2026: The Ultimate Amazon Associates Course",
+      "col_2": "https://youtu.be/TF3BhN_dTdo?si=447rpRK9i2WZhZZH",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Complete beginner guide to the Amazon Associates program: signing up, finding products, creating content, and earning commissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-82df-8593-01ead733a972",
+      "col_1": "Affiliate Marketing Course",
+      "col_2": "https://youtu.be/EfZ0YCPo73Y?si=BLAUDJiTNh2kZ0eu",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "This affiliate marketing tutorial will get to know what is affiliate marketing and how to start affiliate marketing for beginners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cb9af25c-f698-83ca-87f6-01b62037924e",
+      "col_1": "Free Pinterest Affiliate Marketing Course",
+      "col_2": "https://youtu.be/CFdGpKXmKqk?si=mWrb3OSEyaqEbhB7",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn how to promote affiliate products on Pinterest, including pin creation, boards, and driving free traffic to offers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bcaf25c-f698-825a-944f-81845ccd174a",
+      "col_1": "Affiliate Marketing Complete Tutorial",
+      "col_2": "https://youtube.com/playlist?list=PLjVLYmrlmjGfHz5EOdNzeIgIHUYlB7_Fq&si=ZURMutDzslfZzvno",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This affiliate marketing tutorial will get to know what is affiliate marketing and how to start affiliate marketing for beginners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e34af25c-f698-83d2-83cf-811acde7c7b6",
+      "col_1": "How To Start Affiliate Marketing for Beginners in 2026 | FULL COURSE",
+      "col_2": "https://youtu.be/a6CQMsBDMP4?si=VpeQxalW0aJxFjZg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full-length beginner course covering the affiliate marketing basics, strategies, and setup needed to start earning in 2026.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "659af25c-f698-8242-84db-018f4db90155",
+      "col_1": "Affiliate Marketing Course for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLvJ_dXFSpd2vBOn-szyf73Z3Ll3tCBTRc&si=rnW7qmULJgRgMgM_",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Ahrefs' Affiliate Marketing course will walk you through the process, tactics, and strategies to create your own revenue-generating affiliate site.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-83ef-bbec-01850fb96306",
+      "col_1": "Affiliate Marketing Tutorial For Beginners 2026 (Step by Step)",
+      "col_2": "https://youtu.be/1o4Kxl3rZXg?si=IBUSiCkG91wkSWx6",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Updated step-by-step guide for beginners covering how to pick a niche and affiliate offers, build an audience, and earn commissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d8af25c-f698-832c-bf75-017bbb94885a",
+      "col_1": "Affiliate Marketing Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLgJeRQxEOJmo1559yp3O7NOtIEK9Fsmu4&si=tyJv3boCeiBetHX2",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "By watching these videos you can start your Affiliate Marketing journey and start to make money online",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc5af25c-f698-834f-8488-81d66a054133",
+      "col_1": "How to Start Affiliate Marketing in 2024 (Beginner Tutorial)",
+      "col_2": "https://www.youtube.com/watch?v=wqMtnX5Zq04",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner-friendly walkthrough of starting affiliate marketing: choosing a niche, joining programs, and driving your first traffic and sales.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc0af25c-f698-8279-a944-0133ebe3c124",
+      "col_1": "Affiliate Marketing Course Video Series",
+      "col_2": "https://youtube.com/playlist?list=PLEN67NEFoELvBq7srL7NRDCt19IGBxPA8&si=OKGYXX66OxCWpMMo",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "In this video series, you'll learn complete affiliate marketing from head to toe. You'll discover the top-secret strategies and tricks to achieve success in this industry.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f64af25c-f698-83df-8289-01a261490f7a",
+      "col_1": "Affiliate Marketing Tutorial For Beginners 2023 | From Zero to $1M",
+      "col_2": "https://youtu.be/iArITz9QI6k?si=BNWPEggrp5Z6sAB-",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Market Research | Keyword Research | Internal Linking | Analyze Data | An Email List",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "campaignmanagement",
+  "notionId": "09caf25c-f698-82e5-ba13-81e6ac2fe224",
+  "dbId": "711af25c-f698-8225-b8b9-01fa5caa8e46",
+  "pageId": "60c3bcb8-ba2f-41ef-b30b-5e2fa23e95a5",
+  "pageTitle": "Campaign Management & Bulk Editing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7ffaf25c-f698-8227-affd-0101f249ab73",
+      "col_1": "Marin Software",
+      "col_2": "https://www.marinsoftware.com/",
+      "col_3": "Manage search advertising campaigns, automate optimization, and coordinate activity across accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b01af25c-f698-827e-9fcc-81ebfdbbff17",
+      "col_1": "Skai",
+      "col_2": "https://skai.io/",
+      "col_3": "Coordinate and optimize search advertising campaigns across multiple accounts and supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae3af25c-f698-8235-81d2-8190043e6312",
+      "col_1": "Search Ads 360",
+      "col_2": "https://marketingplatform.google.com/about/search-ads-360/",
+      "col_3": "Manage search campaigns and workflows across supported search advertising platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "830af25c-f698-8367-acaa-81e8da078cad",
+      "col_1": "Adalysis",
+      "col_2": "https://adalysis.com/",
+      "col_3": "Manage PPC optimization workflows, identify campaign issues, and organize ad testing across accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9daf25c-f698-838a-8475-014e1160e393",
+      "col_1": "Optmyzr",
+      "col_2": "https://www.optmyzr.com/",
+      "col_3": "Streamline bulk campaign changes, keyword management, optimization, and PPC reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "159af25c-f698-8314-b21b-01a2d58854db",
+      "col_1": "Microsoft Advertising API",
+      "col_2": "https://learn.microsoft.com/en-us/advertising/guides/",
+      "col_3": "Automate campaign creation, bulk updates, reporting, and account management through APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "190af25c-f698-832b-b134-0114286ff5b8",
+      "col_1": "Google Ads API",
+      "col_2": "https://developers.google.com/google-ads/api",
+      "col_3": "Programmatically create, update, and manage campaigns, keywords, ads, and budgets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d48af25c-f698-83a4-b8d4-014dbd0d8999",
+      "col_1": "Google Ads Scripts",
+      "col_2": "https://developers.google.com/google-ads/scripts",
+      "col_3": "Automate campaign management, reporting, and account changes using JavaScript-based scripts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf2af25c-f698-8380-a87c-01961164c9eb",
+      "col_1": "Ninjacat",
+      "col_2": "https://www.ninjacat.io/marketing-performance-management-platform/ppc-budget-management",
+      "col_3": "Manage advertising budgets, monitor pacing, and coordinate campaign spend across accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce0af25c-f698-8370-b4e4-81d78671eaee",
+      "col_1": "Microsoft Advertising Editor",
+      "col_2": "https://about.ads.microsoft.com/",
+      "col_3": "Manage and bulk-edit Microsoft Advertising campaigns using a desktop application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "945af25c-f698-82fe-9e4a-8187984ebca1",
+      "col_1": "Channable",
+      "col_2": "https://www.channable.com/",
+      "col_3": "Automate product feeds and campaign creation for supported advertising channels, particularly for ecommerce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65daf25c-f698-8236-add3-81ef9d568c43",
+      "col_1": "Google Ads Editor",
+      "col_2": "https://ads.google.com/home/tools/ads-editor/",
+      "col_3": "Create, edit, copy, and manage Google Ads campaigns, ad groups, keywords, and ads in bulk.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

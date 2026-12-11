@@ -1,0 +1,180 @@
+{
+  "slug": "surveytools",
+  "notionId": "41caf25c-f698-80d8-ad63-c373501fb723",
+  "dbId": "871af25c-f698-82ff-933a-81fa129a06dd",
+  "pageId": "9fa9f9e2-a4d1-4af6-ac59-101525f48a41",
+  "pageTitle": "Form & Market Survey Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "468af25c-f698-8286-af6d-015c864db279",
+      "col_1": "Zoho Survey",
+      "col_2": "https://www.zoho.com/survey",
+      "col_3": "Free Plan Available",
+      "col_4": "Survey platform for customer feedback and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c48af25c-f698-82f2-a99a-81df184e4083",
+      "col_1": "SurveySparrow",
+      "col_2": "https://surveysparrow.com",
+      "col_3": "Free Plan Available",
+      "col_4": "Conversational surveys for research insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a0af25c-f698-8213-8964-810c9e347600",
+      "col_1": "Pollfish",
+      "col_2": "https://www.pollfish.com/platform/survey-maker",
+      "col_3": "Only Paid Plans",
+      "col_4": "Consumer panel targeting and mobile surveys help teams gather market research insights from defined demographics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "299af25c-f698-83dc-8658-01a0e6bd0a9a",
+      "col_1": "Fillout",
+      "col_2": "https://www.fillout.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Multi-step forms combine scheduling, e-signatures, payments, and database syncs in a single builder.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5afaf25c-f698-83aa-958c-018f695eb3a7",
+      "col_1": "Tally",
+      "col_2": "https://tally.so/",
+      "col_3": "Available for Free",
+      "col_4": "Document-style forms come with conditional logic, calculated fields, payment collection, and webhook integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "042af25c-f698-824d-857a-01bc1f290661",
+      "col_1": "Microsoft Forms",
+      "col_2": "https://forms.cloud.microsoft/",
+      "col_3": "Available for Free",
+      "col_4": "Polls, quizzes, and surveys pair with live response summaries and exportable analytics across Microsoft ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-82ca-91b4-81e6017b0ef5",
+      "col_1": "QuestionPro",
+      "col_2": "https://www.questionpro.com",
+      "col_3": "Free Plan Available",
+      "col_4": "Customer and market research surveys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebcaf25c-f698-8270-8ee2-016ce63ad5e4",
+      "col_1": "Jotform",
+      "col_2": "https://www.jotform.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Online forms built on this platform support payments, approval workflows, PDF generation, and third-party automations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0caf25c-f698-8246-bfdb-8141258092af",
+      "col_1": "SurveyMonkey",
+      "col_2": "https://www.surveymonkey.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Question templates, branching logic, audience collection, and built-in reporting streamline feedback gathering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "579af25c-f698-834a-bb28-816cacf1813c",
+      "col_1": "Alchemer",
+      "col_2": "https://www.alchemer.com",
+      "col_3": "Only Paid Plans",
+      "col_4": "Enterprise survey and market research tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c09af25c-f698-8296-a4f7-81f5e421ea89",
+      "col_1": "Typeform",
+      "col_2": "https://www.typeform.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Interactive, conversational forms and surveys are designed here with custom branding, logic jumps, and smooth user flow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c1af25c-f698-8267-a727-81da587bdd04",
+      "col_1": "Google Forms",
+      "col_2": "https://forms.google.com/",
+      "col_3": "Available for Free",
+      "col_4": "Create forms, surveys, and quizzes, collect responses, and analyze results in real time.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

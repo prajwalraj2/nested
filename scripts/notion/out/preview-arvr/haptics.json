@@ -1,0 +1,110 @@
+{
+  "slug": "haptics",
+  "notionId": "420af25c-f698-80a8-aa8c-db7ab28cb9fb",
+  "dbId": "037af25c-f698-83b0-99a2-017470c61381",
+  "pageId": "7ed192ff-7e55-4b5f-8eb1-7eefe5f21596",
+  "pageTitle": "Haptic Feedback & Interaction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d2caf25c-f698-83fd-bdf1-01b0b5228e78",
+      "col_1": "SenseGlove SDK",
+      "col_2": "https://unity.docs.senseglove.com/",
+      "col_3": "Integrates compatible haptic gloves with Unity applications. Supports tactile feedback and finger force feedback for virtual object manipulation and hands-on training.\n\nSenseGlove Docs documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-8299-acc2-81aa0fd3e1c8",
+      "col_1": "bHaptics Designer",
+      "col_2": "https://www.bhaptics.com/support/developers/",
+      "col_3": "Authoring tools for creating and managing haptic patterns and events before integrating them into an application with the bHaptics SDK.\n\nbHaptics\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e98af25c-f698-838a-b013-8151be901e84",
+      "col_1": "Unity OpenXR Haptics",
+      "col_2": "https://docs.unity.cn/Packages/com.unity.xr.openxr%401.17/manual/input.html",
+      "col_3": "Sends haptic impulses to compatible XR controllers through Unity's Input System and OpenXR integration. A good starting point for standard controller vibration.\n\n1.17.0-pre.2",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdcaf25c-f698-8385-acc5-019a201f8329",
+      "col_1": "MANUS Haptics",
+      "col_2": "https://docs.manus-meta.com/2.5.0/Plugins/OpenXR/Haptics/",
+      "col_3": "Adds finger-level haptic feedback for supported MANUS glove configurations through an OpenXR API layer. Check the required hardware and software license before choosing it.\n\nKnowledge Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "824af25c-f698-8274-b1e4-01e1c7d12f54",
+      "col_1": "HaptX SDK",
+      "col_2": "https://haptx.com/sdk/",
+      "col_3": "Developer toolkit for HaptX Gloves, with tactile sensations, force feedback, grasping algorithms, and Unity and Unreal integrations. Particularly suited to industrial training and high-fidelity virtual interactions.\n\nHaptX",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-83ea-8116-8114e228b6e7",
+      "col_1": "bHaptics SDK",
+      "col_2": "https://docs.bhaptics.com/sdk/",
+      "col_3": "Integrates supported haptic vests, arms, and other wearable devices into XR applications. Provides SDKs for Unity, Unreal Engine, Python, and JavaScript, plus tools for authoring haptic events.\n\nbHaptics Developer\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

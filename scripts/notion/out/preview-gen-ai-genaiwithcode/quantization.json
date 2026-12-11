@@ -1,0 +1,145 @@
+{
+  "slug": "quantization",
+  "notionId": "0c7af25c-f698-8376-a49f-01f3d556342d",
+  "dbId": "99eaf25c-f698-82a1-90cc-8128e99e1115",
+  "pageId": "9b05c7b3-8199-4ebd-99a7-1d8537ab712a",
+  "pageTitle": "Model quantization and compressed formats",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "278af25c-f698-829b-88bf-01339ede9614",
+      "col_1": "NVIDIA Model Optimizer",
+      "col_2": "https://github.com/NVIDIA/Model-Optimizer",
+      "col_3": "NVIDIA toolkit for model quantization and compression, including workflows for accelerated inference and deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e82af25c-f698-8229-98af-8136b69b8dd7",
+      "col_1": "HQQ",
+      "col_2": "https://github.com/mobiusml/hqq",
+      "col_3": "Low-bit weight-quantization library designed for efficient model compression across supported model and hardware configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-8288-8e86-01c2d23a3f49",
+      "col_1": "Quanto",
+      "col_2": "https://github.com/huggingface/optimum-quanto",
+      "col_3": "Hugging Face toolkit for quantizing model weights and, in supported workflows, activations to lower precision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b2af25c-f698-820b-9343-011426dcc61a",
+      "col_1": "GGUF-my-repo",
+      "col_2": "https://huggingface.co/spaces/ggml-org/gguf-my-repo",
+      "col_3": "Hugging Face Space for converting compatible models to GGUF and generating quantized versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a0af25c-f698-8309-849c-81475d4ec2b8",
+      "col_1": "GPTQ",
+      "col_2": "https://github.com/IST-DASLab/gptq",
+      "col_3": "Post-training weight-quantization method for reducing LLM weight precision, commonly used for low-bit GPU inference.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8caf25c-f698-83aa-ae19-8147b4071c0c",
+      "col_1": "llm-compressor",
+      "col_2": "https://github.com/vllm-project/llm-compressor",
+      "col_3": "Model compression toolkit supporting quantization and sparsity workflows for efficient LLM serving, including vLLM deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "453af25c-f698-823b-b245-010ecf625ed8",
+      "col_1": "AWQ",
+      "col_2": "https://github.com/mit-han-lab/llm-awq",
+      "col_3": "Activation-aware weight-quantization method designed to reduce memory requirements while retaining model quality at low bit widths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "950af25c-f698-824a-b29c-01c2d59e3dce",
+      "col_1": "TorchAO",
+      "col_2": "https://github.com/pytorch/ao",
+      "col_3": "PyTorch-native optimization toolkit with weight-only and other quantization techniques for supported models and hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da7af25c-f698-823a-b4e4-8110f354a314",
+      "col_1": "llama.cpp Quantization",
+      "col_2": "https://github.com/ggml-org/llama.cpp",
+      "col_3": "Converts supported models to GGUF and quantizes weights using formats such as Q4_K_M, Q5_K_M, and Q8_0.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55aaf25c-f698-829b-a5e3-017fb337e01e",
+      "col_1": "bitsandbytes",
+      "col_2": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "col_3": "Provides 8-bit and 4-bit quantization and memory-efficient loading for supported models and hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de5af25c-f698-82e0-85f9-014e0a48f366",
+      "col_1": "GGUF",
+      "col_2": "https://github.com/ggml-org/ggml/blob/master/docs/gguf.md",
+      "col_3": "Model file format commonly used for local LLM inference, supporting metadata and tensors stored in different numerical formats, including quantized weights.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

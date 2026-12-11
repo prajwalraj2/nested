@@ -1,0 +1,138 @@
+{
+  "slug": "imagesegmentation",
+  "notionId": "90aaf25c-f698-82a9-9024-8166c63b1668",
+  "dbId": "7b8af25c-f698-8331-bb5c-81f4237872c7",
+  "pageId": "49e6c7f8-8c13-40e6-a188-a14a5ab2a08f",
+  "pageTitle": "Image Segmentation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "195af25c-f698-83b0-bdd1-81c2468c63c4",
+      "col_1": "Supervisely",
+      "col_2": "https://supervisely.com/",
+      "col_3": "Annotation and dataset management for segmentation and other vision tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8daf25c-f698-821a-8241-81b71974a351",
+      "col_1": "MMSegmentation",
+      "col_2": "https://mmsegmentation.readthedocs.io/",
+      "col_3": "Training and evaluation framework for semantic segmentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b2af25c-f698-8249-9b97-817fabdcfbb6",
+      "col_1": "nnU-Net",
+      "col_2": "https://github.com/MIC-DKFZ/nnUNet",
+      "col_3": "Self-configuring framework widely used for biomedical image segmentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "415af25c-f698-8232-91e8-8112d70ad2af",
+      "col_1": "Segment Anything 2",
+      "col_2": "https://github.com/facebookresearch/sam2",
+      "col_3": "Segmentation models designed for images and video.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cefaf25c-f698-82f8-9bc4-815afa0e12c1",
+      "col_1": "Ultralytics",
+      "col_2": "https://docs.ultralytics.com/tasks/segment/",
+      "col_3": "Train and run segmentation models alongside detection workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04aaf25c-f698-8237-bb4f-817c9eb8eea5",
+      "col_1": "CVAT",
+      "col_2": "https://www.cvat.ai/",
+      "col_3": "Image and video annotation, including polygon and mask labeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a33af25c-f698-824a-b22b-81a9b6b42418",
+      "col_1": "Meta Segment Anything",
+      "col_2": "https://segment-anything.com/",
+      "col_3": "Promptable image segmentation for interactive masks and object extraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ecaf25c-f698-835b-97e3-01e650a1174e",
+      "col_1": "MONAI",
+      "col_2": "https://monai.io/",
+      "col_3": "Deep learning tools for medical image segmentation and imaging research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3caf25c-f698-83ab-9c15-012cde0ebd8c",
+      "col_1": "Kornia",
+      "col_2": "https://kornia.org/",
+      "col_3": "Differentiable image processing and augmentation components for vision pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e63af25c-f698-82f7-b50d-8117102f623e",
+      "col_1": "Detectron2",
+      "col_2": "https://github.com/facebookresearch/detectron2",
+      "col_3": "Instance segmentation and panoptic segmentation workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

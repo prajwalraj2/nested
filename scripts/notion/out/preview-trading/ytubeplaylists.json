@@ -1,0 +1,271 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "d38af25c-f698-82a5-9c9a-01675206abc5",
+  "dbId": "f8faf25c-f698-820b-b99a-813a8cc4a88e",
+  "pageId": "c8e2a92c-e627-4374-b240-4e5e5dda58ef",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "fc7af25c-f698-82ff-a395-01f63e695589",
+      "col_1": "Investing in Funds and ETFs",
+      "col_2": "https://youtube.com/playlist?list=PLiOs3-llXq5DAQ7zHA9ZiFOMLQ-VPzvYs&si=DKogS-Ck-PBOuw1l",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist explaining how to invest in mutual funds and ETFs, covering how they work and how to choose between them.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ec5af25c-f698-82e6-a33f-812a768e3741",
+      "col_1": "Warren Buffett: Stock Investing Strategy",
+      "col_2": "https://youtube.com/playlist?list=PLoR9krGgHlYg7Phm3Qse9jZ0Trb99l7iZ&si=5RPlwq1h9wRhF_2V",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Videos on Warren Buffett's investing approach and the principles behind how he picks stocks.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6b7af25c-f698-823a-a426-01a0d291d070",
+      "col_1": "The 3 Bar Play",
+      "col_2": "https://youtube.com/playlist?list=PLyflwShPni-ZDU8whllf_gDp65X9zWKeS&si=E1dvH4OAO0VWB56u",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Lessons on the three-candle chart pattern used to find short-term trade entries, covering how to spot it and trade it.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cffaf25c-f698-8306-bf4f-01cf1aaea436",
+      "col_1": "ETFs",
+      "col_2": "https://youtube.com/playlist?list=PLoR9krGgHlYgvCUTLwbW3GmLu2--yxmnv&si=pEmL-qh-3Md80Z1q",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Explainers on exchange-traded funds, including how ETFs work, the main types, and how to use them in a portfolio.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "efeaf25c-f698-82a8-b4c5-01c9bc32b644",
+      "col_1": "DIY Investing 101",
+      "col_2": "https://youtube.com/playlist?list=PLiOs3-llXq5CGQPNHf_3-nYZ4d_w7OP52&si=35gyPMZ1C0novJHF",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Beginner series on managing your own investments, from opening an account to choosing funds.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ebfaf25c-f698-8225-9c8b-818d749284ed",
+      "col_1": "YaleCourses – Financial Markets",
+      "col_2": "https://youtube.com/playlist?list=PL9rFhlygqQzK34bFBAcHL7m1dinNnpP9Q&si=NSqexZ-fpD93Wc9g",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "University-level Financial Markets course covering risk management, behavioral finance, banking, securities, and financial institutions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "469af25c-f698-8331-b834-0162e30adbd5",
+      "col_1": "Investing Building Blocks",
+      "col_2": "https://youtube.com/playlist?list=PL7fralS8vIb4rPVzc6daqAxk_wDfJyo5y&si=-JDZVL6RpB2yo5zG",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Foundational lessons on core investing ideas such as risk, returns, and asset classes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c77af25c-f698-8356-897f-817cdcb99b7a",
+      "col_1": "Valuation Undergraduate Spring 2023",
+      "col_2": "https://youtube.com/playlist?list=PLUkh9m2BorqkHJz49csCvaCXf3diCLRLl&si=BqSE9pJERUrr5l8W",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "University-level lectures covering DCF valuation, multiples, intrinsic value, terminal value, and valuation challenges.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "512af25c-f698-82e7-9103-016966d86187",
+      "col_1": "Complete Guide to Fundamental Analysis of Stocks",
+      "col_2": "https://youtube.com/playlist?list=PLX2SHiKfualFGenPFh2onjzsh8TeprEmU&si=rwaz63qhSsutaDi6",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A series on fundamental analysis of stocks starting from the basics of how to read the financial statements to advance business valuation concepts.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "310af25c-f698-832f-8b5a-0165c4a9ec88",
+      "col_1": "Learn Fundamental Analysis for FREE",
+      "col_2": "https://youtube.com/playlist?list=PLKLPWIpGjI0PnV6ZeRZ-AU33vR0GQVwND&si=n1yq7RiDr5AN_nSJ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Investing | Fundamental Analysis | P&L Statement | Balance Sheet | P/E, P/B Ratio | Cashflow Statement",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "94aaf25c-f698-82ff-9e72-81620b336a1f",
+      "col_1": "Fundamental Analysis Course ( Full Series )",
+      "col_2": "https://youtube.com/playlist?list=PLAjwr2m7xSUC35wurehKfMwRhrwwgmC0I&si=UqRgwzjtbpqCtglW",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This series of Fundamental Analysis will Help you Master the Techniques used by Profession Stock Analysts, and will help you to choose the right stock for Wealth Creation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7a2af25c-f698-8228-bc2f-8116aab466f5",
+      "col_1": "The Ultimate Stock Market Course",
+      "col_2": "https://www.youtube.com/watch?v=Y3kzzE9Elns",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This video is a comprehensive course on Stock Market who want to learn from the very basics of stock market",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5bdaf25c-f698-83b6-8cd2-01ece7c0b83c",
+      "col_1": "The Complete Investment Course",
+      "col_2": "https://youtube.com/playlist?list=PL8rUuVgS_aJTC7HJ9uMhh0XIAx3NkVZXy&si=QZTLb6ZVvCjiH3IV",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Complete Investing course | Share Market | Long-term Investing | Fundamental Analysis | Financial Data",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "59eaf25c-f698-83dd-a2ba-019de2f48ddc",
+      "col_1": "Learn Stock Markets for FREE",
+      "col_2": "https://youtube.com/playlist?list=PLeY0pp5itexNzY62DiKsMLYHU_x2kKC0N&si=F5m1Gee3EZxtkr85",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Basics of stock market content are placed here in a properly structured format.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3b6af25c-f698-820a-9b0c-816325bf450f",
+      "col_1": "Basics of Stock Market | Investinh",
+      "col_2": "https://youtube.com/playlist?list=PLgjDnRQks2UYirpnN9cOwFYEeAcQHloE0&si=DoXWACQLUoDFgvrK",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "In this playlist you will find free video lectures of basics of stock market in hindi. | If you are serious about starting your stock market investment journey watch all the videos of this playlist.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "037af25c-f698-8335-ba6c-010bcbf109d1",
+      "col_1": "The A2Z of Trading",
+      "col_2": "https://youtube.com/playlist?list=PLbLq81ZyYiocOcUD4XQ5FS7JOcfAL5MxF&si=TwKEwHI-DcELb-FR",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Learn2Trade series is for anyone who wants to enter the stock market as a trader, or has recently started trading in the stock market as a beginner.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "345af25c-f698-83c0-827d-0173ce11608d",
+      "col_1": "Master Investor Series",
+      "col_2": "https://youtube.com/playlist?list=PLSiDKpku4U_Wvz5h6sGLRVnXjx42zqqGb&si=b4nqCylnsAzVF9rK",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Equity vs Debt | Book value | Market cap | IPO | Bonus | Stock Split | EBITDA | EBIT | Operating Profit",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "852af25c-f698-824e-80f2-8107c025f8f5",
+      "col_1": "Basics Of Stock Market by CA Rachana Ranade",
+      "col_2": "https://youtube.com/playlist?list=PL8uhW8cclMiNv8UT1NUawB-XpXVeJ8mN8&si=bYaNm4Kn1pWIMAhK",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Basic of Stock Market | Types of orders | Sort Selling | Bonus Shares | Bonus | Pledge Shares | Budget",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dcaaf25c-f698-8247-9911-81560f927fff",
+      "col_1": "Stock Market classes with Pranjal Kamra",
+      "col_2": "https://youtube.com/playlist?list=PLFQ0hRWyH11RS4KUPadj6aoC2KtEHVIfN&si=PvBBO2WPmEnZhcYs",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn the stock market basics such as fundamental analysis, value investing, ratio analysis in simple hindi language for share market beginners",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,194 @@
+{
+  "slug": "teamchat",
+  "notionId": "113af25c-f698-82e3-b128-01fff596aeb7",
+  "dbId": "ea2af25c-f698-8364-b89d-810214e264cb",
+  "pageId": "73aad425-931a-4d87-bc3d-5bed8ce09ea1",
+  "pageTitle": "Team Communication & Collaboration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "606af25c-f698-82f8-aa68-016e131e0a2b",
+      "col_1": "Discourse",
+      "col_2": "https://www.discourse.org/",
+      "col_3": "Forum platform for longer technical discussions, team knowledge sharing, and developer community conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-826d-b462-81027a3e2a70",
+      "col_1": "GitHub Discussions",
+      "col_2": "https://docs.github.com/en/discussions",
+      "col_3": "Hosts repository-level questions, technical conversations, announcements, and community discussions alongside code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe2af25c-f698-83b2-a20c-0132191a56e3",
+      "col_1": "Drovio",
+      "col_2": "https://www.drovio.com/",
+      "col_3": "Remote collaboration tool for sharing screens and working together during pair programming sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b04af25c-f698-83b7-a304-814bb49f3379",
+      "col_1": "Tuple",
+      "col_2": "https://tuple.app/",
+      "col_3": "Remote pair programming tool designed for collaborative coding sessions and screen sharing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e9af25c-f698-83d6-988d-813cdf1a7bb0",
+      "col_1": "Loom",
+      "col_2": "https://www.loom.com/",
+      "col_3": "Records and shares asynchronous video explanations, bug reproductions, walkthroughs, and code demonstrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c21af25c-f698-82a2-bed0-01560734e9b5",
+      "col_1": "Whereby",
+      "col_2": "https://whereby.com/",
+      "col_3": "Browser-based video meetings that are easy to join for team discussions and external collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-82eb-9106-012aaa673a8c",
+      "col_1": "Chanty",
+      "col_2": "https://www.chanty.com/",
+      "col_3": "Team chat tool with searchable messages, task management features, and audio or video communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec1af25c-f698-82fd-a733-81344505f987",
+      "col_1": "Flock",
+      "col_2": "https://www.flock.com/",
+      "col_3": "Team messaging platform with channels, video calls, file sharing, and productivity integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e69af25c-f698-82d2-8194-0148fe072cb7",
+      "col_1": "Element",
+      "col_2": "https://element.io/",
+      "col_3": "Secure messaging and collaboration client built around the Matrix open communication protocol.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b7af25c-f698-8387-a98c-814fb2392bc7",
+      "col_1": "Zulip",
+      "col_2": "https://zulip.com/",
+      "col_3": "Team chat organized by topics within streams, helping technical discussions remain structured and searchable.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45eaf25c-f698-8334-bc71-01249e5ef644",
+      "col_1": "Rocket.Chat",
+      "col_2": "https://www.rocket.chat/",
+      "col_3": "Open-source communication platform offering messaging, collaboration, and self-hosted deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad5af25c-f698-83d3-a179-013788d2a8f9",
+      "col_1": "Mattermost",
+      "col_2": "https://mattermost.com/",
+      "col_3": "Team messaging and collaboration platform with self-hosting options and integrations for technical workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69caf25c-f698-8374-8276-0100ebff2909",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com/",
+      "col_3": "Browser-based video meetings for technical discussions, pair programming, and team check-ins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74eaf25c-f698-833c-b848-019320691816",
+      "col_1": "Zoom Workplace",
+      "col_2": "https://www.zoom.com/en/products/collaboration-tools/",
+      "col_3": "Provides video meetings, team chat, screen sharing, and collaboration features for distributed development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "351af25c-f698-832b-a5e3-81abd96db07b",
+      "col_1": "Google Chat",
+      "col_2": "https://chat.google.com/",
+      "col_3": "Team messaging with spaces, direct conversations, and integrations with Google Workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2aaf25c-f698-82d6-9d87-015500f3ed37",
+      "col_1": "Discord",
+      "col_2": "https://discord.com/",
+      "col_3": "Voice, video, and text communication platform useful for developer communities and informal engineering teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-8392-b7e8-01cb395cdb4f",
+      "col_1": "Microsoft Teams",
+      "col_2": "https://www.microsoft.com/microsoft-teams/",
+      "col_3": "Combines team chat, video meetings, file sharing, and collaboration with Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "159af25c-f698-8200-a926-0177667c6b35",
+      "col_1": "Slack",
+      "col_2": "https://slack.com/",
+      "col_3": "Team messaging platform with channels, direct messages, searchable conversations, and integrations with development tools.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

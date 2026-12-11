@@ -1,0 +1,117 @@
+{
+  "slug": "proglanguages",
+  "notionId": "b68af25c-f698-83e4-b766-815a8f041f37",
+  "dbId": "a8baf25c-f698-8329-a104-012d7de85728",
+  "pageId": "d670caba-360d-4277-946a-17cc0f8aa68b",
+  "pageTitle": "Programming Languages for AI/ML",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "72faf25c-f698-829a-b319-813e5f0b3c78",
+      "col_1": "Julia",
+      "col_2": "https://julialang.org/",
+      "col_3": "High-performance numerical computing, scientific machine learning, mathematical modeling, and optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2daf25c-f698-835c-bee3-811cca205574",
+      "col_1": "JavaScript",
+      "col_2": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+      "col_3": "Browser-based machine learning, interactive AI demonstrations, and web-based model applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51faf25c-f698-826b-a6d3-81ae4d4e311e",
+      "col_1": "TypeScript",
+      "col_2": "https://www.typescriptlang.org/",
+      "col_3": "Type-safe development of web applications and tooling that integrates machine learning capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6faf25c-f698-82a1-a22f-81f2a1555c0a",
+      "col_1": "Rust",
+      "col_2": "https://www.rust-lang.org/",
+      "col_3": "Performance-oriented AI infrastructure, systems programming, and resource-efficient inference components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd1af25c-f698-8279-a3b4-81adf6ca6a22",
+      "col_1": "R",
+      "col_2": "https://www.r-project.org/",
+      "col_3": "Statistical computing, statistical learning, data analysis, and research-oriented modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e48af25c-f698-835f-a84c-01df509d409d",
+      "col_1": "Python",
+      "col_2": "https://www.python.org/",
+      "col_3": "The primary general-purpose language for classical ML, deep learning, data science, and AI research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8caf25c-f698-82c4-878d-01ea57e99b4c",
+      "col_1": "MATLAB",
+      "col_2": "https://www.mathworks.com/products/matlab.html",
+      "col_3": "Numerical computing, signal processing, control systems, statistical modeling, and engineering-focused AI.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

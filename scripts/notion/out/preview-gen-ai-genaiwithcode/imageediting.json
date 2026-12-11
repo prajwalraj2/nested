@@ -1,0 +1,173 @@
+{
+  "slug": "imageediting",
+  "notionId": "d92af25c-f698-830d-9d3e-01fd7c5f03fe",
+  "dbId": "530af25c-f698-834e-971a-81731d3336c0",
+  "pageId": "4e85d176-e609-4a55-a5c5-1c2c43b524c3",
+  "pageTitle": "Image editing and image-to-image generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bf5af25c-f698-8362-8145-81083f9bd1c7",
+      "col_1": "fal",
+      "col_2": "https://fal.ai/",
+      "col_3": "Hosted inference APIs for image models and generative media workflows, useful for integrating editing into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a48af25c-f698-8252-a46c-8122c167bd0b",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Run hosted image-editing models through APIs without maintaining the model-serving infrastructure yourself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "309af25c-f698-8333-ade8-812a4f625517",
+      "col_1": "ControlNet",
+      "col_2": "https://github.com/lllyasviel/ControlNet",
+      "col_3": "Guide diffusion generation using structural conditions such as edges, pose, or depth to preserve aspects of the source composition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bacaf25c-f698-82d6-a633-017adefc5c5b",
+      "col_1": "IP-Adapter",
+      "col_2": "https://huggingface.co/docs/diffusers/en/using-diffusers/ip_adapter",
+      "col_3": "Guide generation with reference images to influence subject appearance or style without fine-tuning the base model. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f02af25c-f698-833c-9832-01304f6c5a08",
+      "col_1": "Diffusers — Outpainting",
+      "col_2": "https://huggingface.co/docs/diffusers/en/using-diffusers/outpaint",
+      "col_3": "Extend an image beyond its original borders using generative pipelines and suitable models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aedaf25c-f698-8215-a6c0-817775b690f9",
+      "col_1": "Diffusers — Inpainting",
+      "col_2": "https://huggingface.co/docs/diffusers/en/using-diffusers/inpaint",
+      "col_3": "Generate replacement content in a masked region while keeping the rest of an image comparatively intact.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-82bb-93d9-81f6752ffc5b",
+      "col_1": "Hugging Face Diffusers - Image-to-Image",
+      "col_2": "https://huggingface.co/docs/diffusers/en/using-diffusers/img2img",
+      "col_3": "Build Python pipelines that transform an input image according to a text prompt and a configurable transformation strength.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cbaf25c-f698-82a1-93c5-814c858b1fd9",
+      "col_1": "FLUX.1 Kontext - Black Forest Labs",
+      "col_2": "https://bfl.ai/",
+      "col_3": "FLUX model family for prompt-based image editing and transformations guided by an existing image. Check the specific model and API terms before commercial deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0baf25c-f698-83d9-b775-01842eefbece",
+      "col_1": "Photoroom",
+      "col_2": "https://www.photoroom.com/",
+      "col_3": "Product-image editing, background removal and replacement, and visual asset preparation for commerce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0baf25c-f698-8379-ae36-01b65c5985ac",
+      "col_1": "Canva Magic Edit",
+      "col_2": "https://www.canva.com/magic-edit/",
+      "col_3": "Replace or alter selected parts of an image using text prompts within Canva's design workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68baf25c-f698-832b-8c4b-81a3fb01c75e",
+      "col_1": "Adobe Firefly",
+      "col_2": "https://firefly.adobe.com/",
+      "col_3": "Browser-based generative editing for modifying images and exploring creative variations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96daf25c-f698-83b3-86e8-81f7e3b88063",
+      "col_1": "Adobe Photoshop - Generative Fill",
+      "col_2": "https://www.adobe.com/products/photoshop/generative-fill.html",
+      "col_3": "Select an area and use a prompt to add, replace, or remove visual content in an image.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "670af25c-f698-82f3-8de6-0163caba988b",
+      "col_1": "Stability AI - Stable Image APIs",
+      "col_2": "https://platform.stability.ai/docs/getting-started/stable-image",
+      "col_3": "Developer APIs for integrating image-generation and image-processing capabilities into applications. Developer Platform",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bdaf25c-f698-83ea-aedd-018d1c18ccc6",
+      "col_1": "Stability AI Image-to-Image",
+      "col_2": "https://platform.stability.ai/docs/features/image-to-image",
+      "col_3": "Use an initial image and a prompt to generate a modified version while retaining elements of the source. Developer Platform",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f86af25c-f698-83fd-8b9c-01ecce13b7e0",
+      "col_1": "OpenAI Image Generation & Editing",
+      "col_2": "https://platform.openai.com/docs/guides/image-generation",
+      "col_3": "Generate and iteratively edit images using text instructions and image inputs in an application workflow. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

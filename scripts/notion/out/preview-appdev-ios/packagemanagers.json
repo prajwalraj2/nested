@@ -1,0 +1,103 @@
+{
+  "slug": "packagemanagers",
+  "notionId": "96caf25c-f698-837a-82b6-8150e30e5bdd",
+  "dbId": "91caf25c-f698-8343-9157-017ec0c73769",
+  "pageId": "d08d0b76-a66f-4a25-92ea-62df431a7eab",
+  "pageTitle": "Package Managers & Dependency Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f3caf25c-f698-834a-bccb-81a91b01f2db",
+      "col_1": "CocoaPods",
+      "col_2": "https://cocoapods.org/",
+      "col_3": "Established dependency manager for integrating third-party libraries into iOS projects through a Podfile.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-82f3-b205-811961d55340",
+      "col_1": "Carthage",
+      "col_2": "https://github.com/Carthage/Carthage",
+      "col_3": "Decentralized dependency manager that builds frameworks from project dependencies without centrally modifying the Xcode project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd1af25c-f698-8336-b429-814ff73c5fed",
+      "col_1": "Mint",
+      "col_2": "https://github.com/yonaskolb/Mint",
+      "col_3": "Installs and runs Swift command-line tools distributed through Git repositories, helping teams manage tool versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aaaf25c-f698-8238-874c-81faa04f1312",
+      "col_1": "Tuist",
+      "col_2": "https://tuist.dev/",
+      "col_3": "Project-generation and automation platform with dependency management capabilities for organizing and scaling Xcode projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "398af25c-f698-832d-b4d0-81d818157974",
+      "col_1": "Swift Package Manager (SwiftPM)",
+      "col_2": "https://www.swift.org/documentation/package-manager/",
+      "col_3": "Apple's official package manager for adding Swift libraries, managing dependencies, and integrating packages into Xcode projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

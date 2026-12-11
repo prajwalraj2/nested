@@ -1,0 +1,152 @@
+{
+  "slug": "commercialapis",
+  "notionId": "c4faf25c-f698-8294-9225-811be68ff5c8",
+  "dbId": "f98af25c-f698-8226-9b56-818898ca100e",
+  "pageId": "09e10eb1-2122-407e-833b-83d1d222f136",
+  "pageTitle": "Commercial LLM APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9c3af25c-f698-82f2-b1fe-010edfef4f64",
+      "col_1": "Alibaba Cloud Model Studio",
+      "col_2": "https://www.alibabacloud.com/help/en/model-studio/",
+      "col_3": "Build applications with hosted Qwen models and other supported models through APIs and developer tools. Alibaba Cloud Model Studio",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efeaf25c-f698-827f-b375-814b213b932b",
+      "col_1": "Z.ai / GLM API",
+      "col_2": "https://docs.z.ai/",
+      "col_3": "Integrate GLM models for language, reasoning, coding, and supported multimodal tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73caf25c-f698-833a-9c79-0164ddc77c22",
+      "col_1": "Moonshot AI / Kimi API",
+      "col_2": "https://platform.kimi.ai/docs/overview",
+      "col_3": "Access Kimi models through Moonshot AI's API platform for text generation, long-context tasks, and agentic applications. Kimi Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32caf25c-f698-835b-af11-814c9fd6e334",
+      "col_1": "DeepSeek API",
+      "col_2": "https://api-docs.deepseek.com/",
+      "col_3": "Integrate DeepSeek models for general-purpose language tasks, coding, and reasoning through an OpenAI-compatible API. DeepSeek API Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-83ee-93c8-81316b5b1c77",
+      "col_1": "Perplexity API",
+      "col_2": "https://docs.perplexity.ai/",
+      "col_3": "Build applications using Perplexity's search-grounded AI and related API services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37aaf25c-f698-8219-b0fe-81edbdcd01a4",
+      "col_1": "Mistral AI API",
+      "col_2": "https://docs.mistral.ai/api",
+      "col_3": "Access hosted Mistral models for language generation, reasoning, embeddings, and agentic applications. Mistral Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d6af25c-f698-8370-b36c-818d2bc8d33e",
+      "col_1": "AI21 Labs API",
+      "col_2": "https://docs.ai21.com/reference/jamba-1-6-api-ref",
+      "col_3": "Integrate AI21 language models and related generative AI capabilities into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf3af25c-f698-82c1-9b93-81f79c2c85cb",
+      "col_1": "Cohere API",
+      "col_2": "https://docs.cohere.com/reference/about",
+      "col_3": "Use Cohere APIs for language generation, embeddings, reranking, classification, and retrieval-augmented generation. Cohere",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc6af25c-f698-8228-a8f9-01e106d7ce5f",
+      "col_1": "xAI API",
+      "col_2": "https://docs.x.ai/developers/rest-api-reference/inference",
+      "col_3": "Access Grok models through APIs for text and image understanding and other supported capabilities. api.x.ai",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1deaf25c-f698-8225-a8fc-01f2546f8bcf",
+      "col_1": "Google Gemini API",
+      "col_2": "https://ai.google.dev/gemini-api/docs",
+      "col_3": "Build applications using Gemini models with multimodal inputs, structured outputs, streaming, and tool integrations. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c2af25c-f698-835b-8fb6-8158e9424d12",
+      "col_1": "Anthropic Claude API",
+      "col_2": "https://platform.claude.com/docs/en/api/overview",
+      "col_3": "Integrate Claude models into applications for reasoning, coding, long-context tasks, and tool use. Claude Platform Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e19af25c-f698-8231-91a0-81911310db16",
+      "col_1": "OpenAI API",
+      "col_2": "https://developers.openai.com/api/docs",
+      "col_3": "API access to OpenAI models for text generation, reasoning, multimodal processing, tool calling, and agent development. OpenAI Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

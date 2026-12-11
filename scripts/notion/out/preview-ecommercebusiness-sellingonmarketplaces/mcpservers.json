@@ -1,0 +1,124 @@
+{
+  "slug": "mcpservers",
+  "notionId": "41faf25c-f698-80d5-9d55-c455da39cf01",
+  "dbId": "bbcaf25c-f698-8259-9a8f-81848ac646ce",
+  "pageId": "ae7549ef-faca-4844-8b1d-be8a3a559bbb",
+  "pageTitle": "MCP Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "41faf25c-f698-80da-908f-f7b80423ec6c",
+      "col_1": "Helium MCP Server",
+      "col_2": "https://www.helium10.com/tools/mcp/",
+      "col_3": "Helium 10 MCP is a powerful AI integration that connects Helium 10 with tools like ChatGPT and Claude. It helps Amazon sellers simplify product research, analyze competitors, discover profitable keywords, and manage advertising through smart AI-powered insights and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb7af25c-f698-8321-9ffa-01d0633b5ccb",
+      "col_1": "Etsy MCP Server — Community",
+      "col_2": "https://github.com/brebuilds/etsy-mcp",
+      "col_3": "Community-built MCP server connecting to Etsy Open API for listing management, inventory, variations, orders, receipts and shop configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bdaf25c-f698-827c-afdc-018718677a01",
+      "col_1": "Etsy Dev MCP Server",
+      "col_2": "https://developer.etsy.com/documentation/mcp_server/devmcpserver/",
+      "col_3": "Official developer MCP server providing Etsy Open API documentation, endpoint schemas, OAuth scopes and integration guidance. It does not directly access shop data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c89af25c-f698-839f-8f32-01f4c0a14c7c",
+      "col_1": "Walmart Developer Docs MCP",
+      "col_2": "https://developer.walmart.com/us-marketplace/docs/using-walmart-marketplace-mcp-to-accelerate-api-integration",
+      "col_3": "Official MCP server for exploring Walmart Marketplace API documentation, operations, schemas and authentication requirements. It does not directly retrieve seller-account data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d8af25c-f698-83df-9091-01d9c3dca3ec",
+      "col_1": "Amazon Ads MCP Server",
+      "col_2": "https://advertising.amazon.com/library/news/amazon-ads-mcp-server-open-beta",
+      "col_3": "Amazon's official MCP server for connecting AI agents to Amazon Ads API functionality and advertising workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a61af25c-f698-8349-b9e9-010364c5abe5",
+      "col_1": "Amazon Seller MCP",
+      "col_2": "https://github.com/bhavykhatri/amazon-seller-mcp",
+      "col_3": "Community-built server for querying and managing Amazon seller catalog data, including listings and seller profiles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "defaf25c-f698-82de-9e18-01105a3ae584",
+      "col_1": "Amazon SP-API MCP — Ailumia",
+      "col_2": "https://github.com/ailumia/amazon-sp-api-mcp",
+      "col_3": "Open-source MCP server for Amazon Selling Partner API, covering product, order, inventory, reporting and other seller API operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "070af25c-f698-83e2-9987-8144030e3f89",
+      "col_1": "Amazon Selling Partner Connector (MCP)",
+      "col_2": "https://sellingpartner-ai.amazon.com/mcp",
+      "col_3": "Amazon's seller-account connector for AI assistants. Supports seller workflows through SP-API, with Seller Central authorization and human approval for write actions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

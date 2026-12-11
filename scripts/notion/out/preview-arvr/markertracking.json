@@ -1,0 +1,117 @@
+{
+  "slug": "markertracking",
+  "notionId": "420af25c-f698-80c3-861f-e1c6dc5fc909",
+  "dbId": "296af25c-f698-82ed-9f37-81f676f7bb05",
+  "pageId": "e7021cae-7ef5-4226-9cf3-201316dcd0f2",
+  "pageTitle": "Image & Marker-Based Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a0faf25c-f698-82be-9a27-818df7bd9975",
+      "col_1": "MindAR",
+      "col_2": "https://hiukim.github.io/mind-ar-js-doc/",
+      "col_3": "Open-source web AR library supporting image-target tracking and face tracking. Useful for interactive AR business cards, posters, packaging, and educational experiences.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "444af25c-f698-8382-a6ba-81c5ee8582a4",
+      "col_1": "Vuforia Engine",
+      "col_2": "https://developer.vuforia.com/",
+      "col_3": "AR development SDK with image-target recognition and tracking for applications built with supported development environments. Suitable for product packaging, instruction manuals, marketing materials, and interactive printed content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8aaf25c-f698-8313-8937-816bdf48ebda",
+      "col_1": "EasyAR Sense",
+      "col_2": "https://easyar.com/",
+      "col_3": "AR engine with image-target tracking and other real-world tracking capabilities, supporting Unity and native development platforms. Check the feature and platform availability for your intended deployment.\n\nEasyAR Document",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35daf25c-f698-822b-8e4e-01b07d62bbb8",
+      "col_1": "AR.js — Image Tracking",
+      "col_2": "https://ar-js-org.github.io/AR.js-Docs/image-tracking/",
+      "col_3": "Recognizes natural images such as illustrations, printed artwork, and promotional graphics without requiring a traditional black-and-white marker.\n\nAR.js Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "495af25c-f698-824b-9326-0198e8c92a6c",
+      "col_1": "AR.js — Marker Tracking",
+      "col_2": "https://ar-js-org.github.io/AR.js-Docs/marker-based/",
+      "col_3": "Lightweight web AR solution for tracking predefined visual markers, including pattern and barcode markers, and anchoring 3D content to them.\n\nAR.js Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "119af25c-f698-83c9-8e5d-81811e8ac4d0",
+      "col_1": "AR.js Studio",
+      "col_2": "https://ar-js-org.github.io/studio/",
+      "col_3": "Browser-based visual tool for creating marker-based AR experiences without building the entire tracking workflow manually.\n\nAR.js GitHub Pages",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1faf25c-f698-837b-9a95-018bcd5ddc17",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Open-source computer-vision library with feature detection, descriptor matching, and homography tools for building custom image-recognition and planar-tracking workflows. More hands-on than a ready-made AR SDK.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "vulndatabases",
+  "notionId": "b62af25c-f698-8210-8fc1-81191807c46c",
+  "dbId": "d4daf25c-f698-8345-b5d4-819f39a907a7",
+  "pageId": "7be67f64-55e1-44a2-aa41-3cd53c88c90e",
+  "pageTitle": "Vulnerability Databases & Lookup",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "912af25c-f698-828a-bbe7-010df4d64c13",
+      "col_1": "OSV.dev",
+      "col_2": "https://osv.dev/",
+      "col_3": "Searches vulnerability records affecting open-source packages and specific software versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47daf25c-f698-82de-b7cf-018c06030a7b",
+      "col_1": "GitHub Advisory Database",
+      "col_2": "https://github.com/advisories",
+      "col_3": "Searches security advisories affecting open-source packages across supported programming languages and ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-835d-9796-81f422465413",
+      "col_1": "CISA Known Exploited Vulnerabilities (KEV) Catalog",
+      "col_2": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "col_3": "Identifies vulnerabilities known to have been exploited in real-world attacks, helping defenders prioritize remediation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-836d-be14-815ccd9ffa3b",
+      "col_1": "National Vulnerability Database (NVD)",
+      "col_2": "https://nvd.nist.gov/vuln/search",
+      "col_3": "Provides vulnerability records, severity metrics, affected software information, and supporting references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "412af25c-f698-82d7-a45d-810b3ce9e67e",
+      "col_1": "FIRST EPSS",
+      "col_2": "https://www.first.org/epss/",
+      "col_3": "Estimates the probability that a published vulnerability will be exploited in the wild over the next 30 days.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "779af25c-f698-839c-bec9-81e0d72f8db3",
+      "col_1": "Vulners",
+      "col_2": "https://vulners.com/",
+      "col_3": "Searches vulnerability information, security advisories, and related technical references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ffaf25c-f698-82ac-b44d-01103156f413",
+      "col_1": "CVE",
+      "col_2": "https://www.cve.org/",
+      "col_3": "Official catalog of publicly disclosed cybersecurity vulnerabilities, searchable by CVE identifier and keyword.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

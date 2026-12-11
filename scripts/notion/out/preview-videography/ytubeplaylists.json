@@ -1,0 +1,289 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "826af25c-f698-8327-ba50-01507d149fb6",
+  "dbId": "fbeaf25c-f698-8357-8e43-8193ea309588",
+  "pageId": "0fdf737b-5382-431c-90c6-12fca0b58380",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 38 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "033af25c-f698-8347-bc17-8118483d7876",
+      "col_1": "The Only Mobile Filmmaking Video You Will Ever Need. (Full Course)",
+      "col_2": "https://youtu.be/qdS-Qutq3zA?si=dmueI1kg4woPr7-0",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Full course on smartphone filmmaking covering lighting, framing, manual camera controls, and mobile editing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "769af25c-f698-8256-a744-81caf1a59ef8",
+      "col_1": "Filmmaking Full Course Hindi",
+      "col_2": "https://youtube.com/playlist?list=PLjN4rqwhz_pksIdemcdBGKIig5D7xoiw6&si=ZbJOsGbSQg658DqV",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Hindi filmmaking course playlist covering screenwriting, directing, camera work, and scene shooting.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "be3af25c-f698-8253-b199-018c26d1041e",
+      "col_1": "Videography Basics for Beginners | Full Course!",
+      "col_2": "https://youtu.be/PxY9SswA5j8?si=DXuaHtkUWlD8V0_q",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full beginner course covering foundational videography settings, composition, and shooting basics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c31af25c-f698-8235-befc-81800851670d",
+      "col_1": "How to Master the Art of Filmmaking",
+      "col_2": "https://youtu.be/XlYWZRf_IKM?si=xuQNUyGMN5XFIQz-",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Long-form filmmaking guide covering creative direction, production, and packaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "405af25c-f698-830b-a86c-01155ebe50f8",
+      "col_1": "The Ultimate Beginner Guide to Videography",
+      "col_2": "https://youtu.be/xKRh4PI-BKg?si=6M52RwFdwXdpUuSa",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "One-hour beginner guide covering camera basics, exposure, frame rates, lenses, and color grading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "840af25c-f698-82cf-abfc-01684c7f1218",
+      "col_1": "Learn Filmmaking and Cinematography",
+      "col_2": "https://youtube.com/playlist?list=PLyeom8XhuDe_-Gkh73OG64gXWtlYcd-nw&si=VQ10RZzMyG7zyJLm",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist of lessons covering cinematography, lighting, exposure, and visual storytelling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef4af25c-f698-83ed-ad80-813bfc4d5c08",
+      "col_1": "The Stages of Filmmaking",
+      "col_2": "https://youtube.com/playlist?list=PLEzQZpmbzckW4OEWEBtMf37a5x03YZkJ8&si=J1hu70eecZ2h1yAi",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Series breaking down film development, pre-production, production, and post-production stages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "962af25c-f698-83d0-9125-81679469a05a",
+      "col_1": "Art of AI Filmmaking Course",
+      "col_2": "https://youtube.com/playlist?list=PLxWynZpsejr5g7X53DQN9_RevtS9-6sKH&si=4zujbrcOrUmzxVNN",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist exploring AI-assisted filmmaking, visual storytelling, and generative video tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19aaf25c-f698-8356-87a0-0179dc82d198",
+      "col_1": "12 SHOTS That Make EVERYTHING CINEMATIC",
+      "col_2": "https://youtu.be/NJks7JfGKxM?si=av86Z8lvESYgciXl",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Breakdown of twelve essential camera shots and framing techniques for cinematic visuals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c42af25c-f698-8268-b450-81c8535e33eb",
+      "col_1": "Film Making Full Course",
+      "col_2": "https://www.youtube.com/watch?v=LRuITXncB5E&list=PL_Rcq_iOrJxfjE3UWFHeBfiaROSl3q0e3",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full filmmaking course playlist covering core shooting, editing, and production fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9caf25c-f698-836b-8048-8108bedda72e",
+      "col_1": "Filmmaking Advice for 30 Minutes Straight…",
+      "col_2": "https://youtu.be/7TeEIBxSed0?si=xJEDuS9tzQrNrnbi",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Thirty-minute compilation of directing and filmmaking advice from film directors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce1af25c-f698-82f7-a597-01746350286c",
+      "col_1": "How to Make a Movie",
+      "col_2": "https://youtube.com/playlist?list=PLq6moZ3I0vLngITC5r22HJc6a9F4Luogi&si=Jw5oax2djmxXrjni",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Different Shooting Styles | Shooting Netflix movies | Cinematic Shotting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-83bf-847a-01d9c69ea278",
+      "col_1": "Intro to VFX for Short Films in Fusion [FULL COURSE - Resolve 19]",
+      "col_2": "https://youtu.be/RiYHHMJBqtE?si=v6TwG0kdG3qMYj6o",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course introducing node-based visual effects for short films using DaVinci Resolve 19 Fusion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1daf25c-f698-8274-9112-81dd391d6707",
+      "col_1": "Filmmaking Gear",
+      "col_2": "https://youtube.com/playlist?list=PLtwB6f4o1HzLp5vBymgTVTId2eT23wfxe&si=I1EHU52c_cxNMXxx",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "All About Filmmaking Gears | Camera Review | Camera Angles |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "158af25c-f698-83af-885d-816120e0fa32",
+      "col_1": "1 Hour of Smartphone Filmmaking Tips for Beginners",
+      "col_2": "https://youtu.be/ZaqAkxHR-DM?si=DfmsJP9J6A2tMi8D",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "One-hour beginner guide to shooting cinematic video, framing, and editing on a smartphone.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74faf25c-f698-826f-be02-019052c33abe",
+      "col_1": "Filmmaking Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLtwB6f4o1HzKXorPXjeR2N35SFEmeXGoZ&si=nfUeGLp91oyNYCzw",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Audio | Cinematic Shooting | Lightening | Different style of Film Shooting | Color Grading",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f6af25c-f698-834e-aab5-8151a626f77a",
+      "col_1": "DaVinci Resolve Full Course (3+ Hours)",
+      "col_2": "https://youtu.be/MheQ2Ww7EMQ?si=wXR4GEp3Zkd2i-ys",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Nearly four-hour masterclass covering DaVinci Resolve editing, motion graphics, animations, and Fusion workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edaaf25c-f698-831a-a5bf-01195485bcad",
+      "col_1": "Sound, Audio and Music Tips for Filmmakers",
+      "col_2": "https://youtube.com/playlist?list=PLV0ZcSTi6tB7PLM4WwmAD3In94xk1RWKZ&si=Ox7Ymqhx9CJISMem",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Improve the audio your capture, learn how to sound design or use music in your film projects. New tips and tricks every week!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cafaf25c-f698-8343-8550-817f69fb3984",
+      "col_1": "Filmmaking 101: Training for Scriptwriting, Camera, Shooting, Lighting and Video Post Production",
+      "col_2": "https://youtu.be/Nz5zQt5QO3Y?si=1jhy5iz3Y9fLZgNv",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Training session covering story development, scriptwriting, camera work, lighting, audio, and post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e2af25c-f698-82b8-b29e-8173142282c4",
+      "col_1": "Filmmaking Course",
+      "col_2": "https://youtube.com/playlist?list=PLFd2_AyUGrZv0fGVe0SJ9-YsjI3eTu6Cf&si=iCUBRfTUfQnQlJWd",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Course playlist covering core filmmaking techniques, visual composition, and production steps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-82e3-bffb-01d63d1e172e",
+      "col_1": "Master Your Filmmaking",
+      "col_2": "https://youtube.com/playlist?list=PLxy1RJqLTkU54xaEaA59Fk3DQp-yqzS8E&si=kODeQvjVGyjTkvbt",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Premier Pro | Davinci Resolve | Drone Shooting | Camera Review | Lenses",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

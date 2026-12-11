@@ -1,0 +1,140 @@
+{
+  "slug": "javalibraries",
+  "notionId": "939af25c-f698-837f-84c6-81fbae031e67",
+  "dbId": "30caf25c-f698-82ee-aa6f-013dade4cfba",
+  "pageId": "b4bc8a5f-cbfd-46f8-bf0f-419e60b5f8fb",
+  "pageTitle": "Java Libraries & Frameworks for Android",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c4faf25c-f698-826a-b279-8134a6c362a0",
+      "col_1": "Google HTTP Client Library for Java",
+      "col_2": "https://github.com/googleapis/google-http-java-client",
+      "col_3": "HTTP transport and JSON/XML integration library, particularly relevant when consuming Google APIs from Java applications. Check its current Android support requirements before adopting it. Google HTTP Client for Java+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3faf25c-f698-827c-95d3-81501c0be4f6",
+      "col_1": "Apache Commons Lang",
+      "col_2": "https://commons.apache.org/proper/commons-lang/",
+      "col_3": "Utility library that extends standard Java functionality with helpers for strings, numbers, object operations, and other common tasks. Apache Commons Lang",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f7af25c-f698-83cd-8cb4-8121aa25d73d",
+      "col_1": "Guava",
+      "col_2": "https://guava.dev/",
+      "col_3": "Google's Java utilities for collections, immutable data structures, caching, hashing, concurrency, and common programming operations. Use the Android-compatible artifact when developing Android apps. guava.dev",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c9af25c-f698-82f7-848e-81680052661f",
+      "col_1": "RxJava",
+      "col_2": "https://github.com/ReactiveX/RxJava",
+      "col_3": "Reactive programming library for composing asynchronous operations and event streams. Useful in existing Java Android projects that use reactive patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "954af25c-f698-8363-b019-812841d011f1",
+      "col_1": "Hilt",
+      "col_2": "https://developer.android.com/training/dependency-injection/hilt-android",
+      "col_3": "Android's recommended dependency-injection solution built on Dagger, reducing boilerplate for managing dependencies across Android components. Supports Java and Kotlin. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbcaf25c-f698-82d3-ba85-81d08318d52c",
+      "col_1": "Dagger",
+      "col_2": "https://dagger.dev/",
+      "col_3": "Compile-time dependency injection framework that generates code to construct and connect application dependencies. Useful for Java-based Android applications. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cdaf25c-f698-8307-b771-81d6702deedf",
+      "col_1": "Jackson",
+      "col_2": "https://github.com/FasterXML/jackson",
+      "col_3": "JSON processing ecosystem for parsing, generating, and binding JSON data to Java objects. Check Android compatibility and app-size implications before choosing it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-8372-91ec-01b93836db2f",
+      "col_1": "Moshi",
+      "col_2": "https://github.com/square/moshi",
+      "col_3": "JSON library designed for Java and Kotlin, with reflection and code-generation options for converting JSON into application models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "793af25c-f698-826f-8bfc-817c027a1456",
+      "col_1": "Gson",
+      "col_2": "https://github.com/google/gson",
+      "col_3": "Converts Java objects to and from JSON. A widely used option for handling API request and response data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19baf25c-f698-8286-9af6-019b5ed3ff6a",
+      "col_1": "OkHttp",
+      "col_2": "https://square.github.io/okhttp/",
+      "col_3": "HTTP client for network requests, connection pooling, caching, and interceptors. Commonly used underneath Retrofit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "725af25c-f698-82fa-b12d-816bf8664753",
+      "col_1": "Retrofit",
+      "col_2": "https://square.github.io/retrofit/",
+      "col_3": "Type-safe HTTP client for defining REST API endpoints through Java interfaces and mapping responses to Java model classes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

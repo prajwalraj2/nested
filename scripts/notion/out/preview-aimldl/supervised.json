@@ -1,0 +1,145 @@
+{
+  "slug": "supervised",
+  "notionId": "b1baf25c-f698-82fe-9af7-81acfec56867",
+  "dbId": "d4eaf25c-f698-822b-a6a6-8139ea95ec76",
+  "pageId": "4edf53d2-22ad-4bce-aaa9-d36c56c43a68",
+  "pageTitle": "Classical Supervised Learning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "377af25c-f698-8279-9ac7-013bbe3e14a6",
+      "col_1": "Shogun",
+      "col_2": "https://www.shogun-toolbox.org/",
+      "col_3": "Machine-learning toolbox featuring kernel methods, support vector machines, and other supervised algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "394af25c-f698-833d-8b78-01b7a2c4e234",
+      "col_1": "Tribuo",
+      "col_2": "https://tribuo.org/",
+      "col_3": "Java library for classification and regression, with model evaluation and provenance support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e9af25c-f698-8287-bb8f-812b65d61055",
+      "col_1": "Smile",
+      "col_2": "https://haifengl.github.io/",
+      "col_3": "Java and Scala library for statistical learning, classification, and regression.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-83d1-9652-815cb082dacd",
+      "col_1": "H2O-3",
+      "col_2": "https://github.com/h2oai/h2o-3",
+      "col_3": "Distributed machine-learning platform for classification, regression, and scalable predictive modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92daf25c-f698-83ce-8f1c-818631fb4266",
+      "col_1": "MATLAB Statistics",
+      "col_2": "https://www.mathworks.com/products/statistics.html",
+      "col_3": "MATLAB tools for supervised learning, including SVMs, decision trees, discriminant analysis, and regression. MATLAB & Simulink",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4caf25c-f698-82b9-8ab8-81b0f406bd5a",
+      "col_1": "caret",
+      "col_2": "https://topepo.github.io/caret/",
+      "col_3": "R interface for training and comparing many classification and regression algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a39af25c-f698-82d4-a7e8-018b09c0be13",
+      "col_1": "tidymodels",
+      "col_2": "https://www.tidymodels.org/",
+      "col_3": "R ecosystem for building reproducible classification and regression workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "116af25c-f698-8275-a0ba-016b45ff6750",
+      "col_1": "mlr3",
+      "col_2": "https://mlr3.mlr-org.com/",
+      "col_3": "R framework for training, tuning, resampling, and benchmarking supervised models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae3af25c-f698-82ea-9a81-8168709c2293",
+      "col_1": "Weka",
+      "col_2": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "col_3": "Java machine-learning toolkit with a broad collection of supervised algorithms and a graphical interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "623af25c-f698-82b1-8b84-010620fe0d99",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Python's go-to library for classical supervised learning, with classification, regression, preprocessing, pipelines, and model evaluation. scikit-learn 1.9.1 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f47af25c-f698-83a6-98b1-0186d98c4f6b",
+      "col_1": "ELKI",
+      "col_2": "https://elki-project.github.io/",
+      "col_3": "Java data-mining framework with selected classification and predictive modeling capabilities, alongside its stronger clustering focus.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

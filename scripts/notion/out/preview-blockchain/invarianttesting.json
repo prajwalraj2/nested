@@ -1,0 +1,96 @@
+{
+  "slug": "invarianttesting",
+  "notionId": "9acaf25c-f698-82af-90e0-016bd647b64c",
+  "dbId": "a3faf25c-f698-8347-9dd4-812478df1c81",
+  "pageId": "676bc8fb-63c1-4ebd-9ff3-6326664653c7",
+  "pageTitle": "Invariant Testing & Property Verification",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "292af25c-f698-826f-a822-81e5ba39532b",
+      "col_1": "Solidity SMTChecker",
+      "col_2": "https://docs.solidity.org/en/latest/smtchecker.html",
+      "col_3": "Built-in Solidity compiler analysis feature that uses SMT-based reasoning to verify assertions and selected contract properties. Some properties may remain unproven when analysis is too complex or exceeds solver limits. Solidity 0.8.38-develop documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-82f2-aa1a-8142813c9452",
+      "col_1": "Certora Prover",
+      "col_2": "https://docs.certora.com/en/latest/",
+      "col_3": "Formal verification tool that checks smart contracts against rules written in Certora Verification Language (CVL). Can produce counterexamples when properties fail; results depend on the quality and completeness of the specifications. Certora Prover Documentation 0.0 documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eeaf25c-f698-8305-b61f-014dbf4e3b8b",
+      "col_1": "Foundry Invariant Testing",
+      "col_2": "https://getfoundry.sh/forge/invariant-testing",
+      "col_3": "Tests whether specified properties remain true across generated sequences of contract calls. Useful for validating accounting rules, access control, token balances, and protocol state consistency. Solidity 0.8.38-develop documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c98af25c-f698-8312-8ab7-8179249c49d1",
+      "col_1": "Halmos",
+      "col_2": "https://github.com/a16z/halmos",
+      "col_3": "Symbolic testing tool for EVM smart contracts with Solidity and Foundry-style tests. Explores symbolic inputs to find assertion violations and extends familiar testing workflows toward formal analysis. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

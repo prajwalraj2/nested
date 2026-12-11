@@ -1,0 +1,110 @@
+{
+  "slug": "proceduralanimation",
+  "notionId": "e9daf25c-f698-836b-9a32-014774343bd5",
+  "dbId": "0cdaf25c-f698-830c-8077-01ba8f54feae",
+  "pageId": "43b7a676-7ce1-4e36-9108-0219559b79a0",
+  "pageTitle": "Procedural Animation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "15caf25c-f698-826d-8930-01caa47c108b",
+      "col_1": "Cascadeur",
+      "col_2": "https://cascadeur.com/",
+      "col_3": "Physics-assisted action animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-829c-82d6-015458482d8a",
+      "col_1": "Unreal Engine Animation Blueprints",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/animation-blueprints-in-unreal-engine",
+      "col_3": "Gameplay-driven animation systems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a70af25c-f698-827d-b779-016d5f883389",
+      "col_1": "Unity Animation Rigging",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.animation.rigging@latest",
+      "col_3": "Runtime IK and rig constraints",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "701af25c-f698-83b3-9679-81b1112b1dd4",
+      "col_1": "Unreal Engine Control Rig",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/control-rig-in-unreal-engine",
+      "col_3": "In-engine procedural character control",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef6af25c-f698-82bc-b796-813d97b66c49",
+      "col_1": "Houdini KineFX",
+      "col_2": "https://www.sidefx.com/docs/houdini/character/kinefx/index.html",
+      "col_3": "Advanced procedural character animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5abaf25c-f698-8351-b9c8-0102c4ff174b",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "General-purpose procedural animation and scripting",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

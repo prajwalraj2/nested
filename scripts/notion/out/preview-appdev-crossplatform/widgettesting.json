@@ -1,0 +1,194 @@
+{
+  "slug": "widgettesting",
+  "notionId": "51faf25c-f698-82bf-be7c-811c43780976",
+  "dbId": "1c2af25c-f698-833f-85e7-819330e47783",
+  "pageId": "7fa618d8-ced0-479d-9197-e637efb78e8c",
+  "pageTitle": "Widget & Component Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "73faf25c-f698-82e3-83cf-819d95a6a339",
+      "col_1": "ViewInspector",
+      "col_2": "https://github.com/nalexn/ViewInspector",
+      "col_3": "SwiftUI inspection library for testing view hierarchies and interactions in SwiftUI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ceaf25c-f698-8376-bd94-017b833de5d2",
+      "col_1": "Robolectric",
+      "col_2": "https://robolectric.org/",
+      "col_3": "Runs many Android framework-dependent tests on the JVM, reducing the need to launch an emulator for every test.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63faf25c-f698-82a7-9ef2-01078c85f847",
+      "col_1": "Compose Multiplatform UI Testing",
+      "col_2": "https://kotlinlang.org/docs/multiplatform/compose-test.html",
+      "col_3": "Documentation for testing Compose Multiplatform UI across supported targets and project configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "869af25c-f698-8218-9246-016da21b930d",
+      "col_1": "Compose UI Testing",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing",
+      "col_3": "Android testing APIs for validating Jetpack Compose UI semantics, interactions, and screen states.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b29af25c-f698-83ec-8b77-01cdfbd498d7",
+      "col_1": "Flutter Widget Testing",
+      "col_2": "https://docs.flutter.dev/cookbook/testing/widget/introduction",
+      "col_3": "Flutter's widget-testing workflow for rendering widgets, simulating interactions, and verifying UI updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b9af25c-f698-83f6-a569-0136b89f13d6",
+      "col_1": "WebdriverIO Component Testing",
+      "col_2": "https://webdriver.io/docs/component-testing",
+      "col_3": "Tests supported web components in a browser using WebdriverIO's automation ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91eaf25c-f698-82df-8c81-81f256b5e25b",
+      "col_1": "Svelte Testing Library",
+      "col_2": "https://testing-library.com/docs/svelte-testing-library/intro/",
+      "col_3": "Tests Svelte components through their rendered output and user-facing behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8deaf25c-f698-82ce-b00c-814485dcaebf",
+      "col_1": "Cypress Component Testing",
+      "col_2": "https://docs.cypress.io/app/component-testing/get-started",
+      "col_3": "Runs supported UI components in a real browser for testing rendering and interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d0af25c-f698-83ac-b23a-81af28d4d593",
+      "col_1": "Angular Testing Utilities",
+      "col_2": "https://angular.dev/guide/testing",
+      "col_3": "Angular's testing guidance and utilities for validating components, templates, and dependency interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "595af25c-f698-83d4-8a2c-01ef1826cf7e",
+      "col_1": "Chromatic",
+      "col_2": "https://www.chromatic.com/",
+      "col_3": "Cloud platform for reviewing UI changes and running visual tests against Storybook component stories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e31af25c-f698-82ef-93b2-01a2dfb567f4",
+      "col_1": "Ladle",
+      "col_2": "https://ladle.dev/",
+      "col_3": "Lightweight environment for developing and previewing React components in isolation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c8af25c-f698-83a7-a211-01c9b226c82a",
+      "col_1": "Vue Test Utils",
+      "col_2": "https://test-utils.vuejs.org/",
+      "col_3": "Official Vue component testing utility for mounting components and inspecting their behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-825e-b269-012fd22348b0",
+      "col_1": "Storybook",
+      "col_2": "https://storybook.js.org/",
+      "col_3": "Develops and documents UI components in isolation, with testing features for component behavior and visual changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0deaf25c-f698-83ef-93f8-81189c098690",
+      "col_1": "DOM Testing Library",
+      "col_2": "https://testing-library.com/docs/dom-testing-library/intro/",
+      "col_3": "Provides utilities for testing DOM elements and UI behavior in browser-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c23af25c-f698-8377-a6eb-81e7be8d49f6",
+      "col_1": "Enzyme",
+      "col_2": "https://enzymejs.github.io/enzyme/",
+      "col_3": "React component testing utility historically used for shallow rendering and component inspection; check compatibility with modern React before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "273af25c-f698-8231-abe9-010a7d3b48bc",
+      "col_1": "React Testing Library",
+      "col_2": "https://testing-library.com/docs/react-testing-library/intro/",
+      "col_3": "Tests React components through accessible queries and simulated user interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6faf25c-f698-83c5-ac80-812fd4bc3d07",
+      "col_1": "SnapshotTesting",
+      "col_2": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "col_3": "Swift library for capturing and comparing rendered output and other values to detect unintended changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-825e-b5d4-81c8d3c5a8b8",
+      "col_1": "React Native Testing Library",
+      "col_2": "https://callstack.github.io/react-native-testing-library/",
+      "col_3": "Tests React Native components through rendered output and user interactions, encouraging tests based on actual behavior.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

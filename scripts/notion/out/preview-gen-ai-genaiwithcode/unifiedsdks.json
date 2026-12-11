@@ -1,0 +1,173 @@
+{
+  "slug": "unifiedsdks",
+  "notionId": "75faf25c-f698-833d-9cba-81953cf8d821",
+  "dbId": "14baf25c-f698-8304-a8b8-8179c290df83",
+  "pageId": "ffad7477-b103-47eb-8fee-93cafbf9ddd4",
+  "pageTitle": "Unified LLM SDKs and provider adapters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d97af25c-f698-82d5-9372-81766f38be01",
+      "col_1": "OpenAI Node.js SDK",
+      "col_2": "https://github.com/openai/openai-node",
+      "col_3": "Official JavaScript and TypeScript client for OpenAI APIs, with configurable endpoints for compatible services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19daf25c-f698-82f9-8174-019522fb3378",
+      "col_1": "OpenAI Python SDK",
+      "col_2": "https://github.com/openai/openai-python",
+      "col_3": "Official Python client for OpenAI APIs; also useful as a client for third-party endpoints that implement compatible API formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "952af25c-f698-827b-a809-81ed4f906436",
+      "col_1": "Cohere SDKs",
+      "col_2": "https://github.com/cohere-ai",
+      "col_3": "Official SDK repositories for integrating Cohere's language models, embeddings, reranking, and related services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-83b3-96f8-014f1ec60692",
+      "col_1": "Mistral AI SDK",
+      "col_2": "https://github.com/mistralai/client-python",
+      "col_3": "Official Python client for integrating applications with Mistral AI APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "968af25c-f698-83c8-b034-817bbef9b347",
+      "col_1": "Google Gen AI SDK",
+      "col_2": "https://github.com/googleapis/python-genai",
+      "col_3": "Official Python SDK for accessing Google's generative AI models and supported API services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6caf25c-f698-8396-b3af-818051106caf",
+      "col_1": "Anthropic SDKs",
+      "col_2": "https://github.com/anthropics",
+      "col_3": "Official SDK repositories and client libraries for integrating Claude APIs into supported programming environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caaaf25c-f698-83f5-ba8a-81cf10139b9c",
+      "col_1": "AI21 Python SDK",
+      "col_2": "https://github.com/AI21Labs/ai21-python",
+      "col_3": "Python client for integrating applications with AI21's language model APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d76af25c-f698-83e6-9471-011347dbdd0a",
+      "col_1": "OpenAI-Compatible SDKs and APIs",
+      "col_2": "https://platform.openai.com/docs/api-reference",
+      "col_3": "The OpenAI API interface is supported by many third-party providers and clients, making it a common integration target for model adapters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59baf25c-f698-833b-9b94-8105a6641ab1",
+      "col_1": "aisuite",
+      "col_2": "https://github.com/andrewyng/aisuite",
+      "col_3": "Lightweight Python library designed to make it easy to call multiple LLM providers through a familiar interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d0af25c-f698-83da-8e7f-018238ff4ce1",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework for building type-safe AI applications and agents, with model-provider abstractions and structured outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d86af25c-f698-8299-b06b-8175ac7b06e8",
+      "col_1": "Instructor",
+      "col_2": "https://python.useinstructor.com/",
+      "col_3": "Python library for producing structured, schema-validated outputs from LLMs using Pydantic and supported provider clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "035af25c-f698-8312-a307-816e88fe03a2",
+      "col_1": "LlamaIndex LLM Integrations",
+      "col_2": "https://developers.llamaindex.ai/python/framework/module_guides/models/llms/",
+      "col_3": "Provider integrations for using different language models within LlamaIndex applications, especially RAG and knowledge assistants.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0abaf25c-f698-830d-8c7b-01e1201e07d9",
+      "col_1": "LangChain Model Integrations",
+      "col_2": "https://docs.langchain.com/oss/python/integrations/chat",
+      "col_3": "Chat model integrations for connecting LangChain applications to different LLM providers through a common interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-83ba-8ca8-817dc60234b1",
+      "col_1": "LiteLLM SDK",
+      "col_2": "https://docs.litellm.ai/docs/python_sdk",
+      "col_3": "Python SDK that standardizes calls to 100+ LLM providers through a consistent interface and response format. liteLLM",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d3af25c-f698-83bb-ae59-81f2b349734b",
+      "col_1": "Vercel AI SDK",
+      "col_2": "https://ai-sdk.dev/",
+      "col_3": "TypeScript toolkit for building AI applications with unified model interfaces, streaming, tool calling, structured outputs, and UI integrations. Vercel",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

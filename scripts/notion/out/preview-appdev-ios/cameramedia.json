@@ -1,0 +1,138 @@
+{
+  "slug": "cameramedia",
+  "notionId": "9b3af25c-f698-8315-be9d-01dcf9e83559",
+  "dbId": "b1aaf25c-f698-83b2-aa9e-819997099806",
+  "pageId": "47f7fd1d-afe8-4a2b-9f8f-355c558b7246",
+  "pageTitle": "Camera, Photos & Media Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bb1af25c-f698-8213-8834-015f7ab31eb2",
+      "col_1": "GPUImage",
+      "col_2": "https://github.com/BradLarson/GPUImage",
+      "col_3": "GPU-accelerated image and video processing framework for applying filters and building real-time visual effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "039af25c-f698-8285-8430-01db3404798b",
+      "col_1": "AVFoundation",
+      "col_2": "https://developer.apple.com/av-foundation/",
+      "col_3": "Apple's framework for camera capture, audio/video recording, playback, media processing, and custom capture pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "615af25c-f698-82e7-9e78-017a0fa3ea76",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Computer-vision library useful for image analysis, feature detection, transformations, and advanced image-processing tasks in iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1afaf25c-f698-82f2-8cfa-0121e460ae80",
+      "col_1": "Photos Framework",
+      "col_2": "https://developer.apple.com/documentation/photokit",
+      "col_3": "Provides access to photo-library assets, albums, and media editing workflows with user permission.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25caf25c-f698-82cb-8e44-81f5d02ecb7c",
+      "col_1": "Core Image",
+      "col_2": "https://developer.apple.com/documentation/coreimage",
+      "col_3": "Image-processing framework for applying filters, correcting images, and building custom image-processing pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "884af25c-f698-82ff-a1b3-818700c76212",
+      "col_1": "HaishinKit.swift",
+      "col_2": "https://github.com/HaishinKit/HaishinKit.swift",
+      "col_3": "Swift library for real-time audio/video streaming and media capture workflows, including RTMP-based streaming support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "307af25c-f698-8315-88a5-01d50cdf1ef7",
+      "col_1": "Kingfisher",
+      "col_2": "https://github.com/onevcat/Kingfisher",
+      "col_3": "Swift library for downloading, caching, and displaying remote images efficiently in UIKit and SwiftUI apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba3af25c-f698-82fc-bcfb-01d5b99b59df",
+      "col_1": "Vision",
+      "col_2": "https://developer.apple.com/documentation/vision",
+      "col_3": "Apple's computer-vision framework for image recognition, text recognition, barcode detection, face analysis, and object tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f62af25c-f698-829c-9bbb-813d6f41a2ed",
+      "col_1": "VisionKit",
+      "col_2": "https://developer.apple.com/documentation/visionkit",
+      "col_3": "Provides ready-made interfaces and APIs for document scanning, live text interactions, and visual information capture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "081af25c-f698-822b-95c6-01337ad3392d",
+      "col_1": "SDWebImage",
+      "col_2": "https://github.com/SDWebImage/SDWebImage",
+      "col_3": "Image-loading and caching library supporting animated formats, multiple image types, and extensible image processing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

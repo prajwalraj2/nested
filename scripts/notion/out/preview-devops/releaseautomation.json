@@ -1,0 +1,138 @@
+{
+  "slug": "releaseautomation",
+  "notionId": "230af25c-f698-836f-8b1e-8103d4f89cc3",
+  "dbId": "f90af25c-f698-83f4-aab0-81b77e41a380",
+  "pageId": "7f9acf6c-19f3-41ad-8709-108e67b17739",
+  "pageTitle": "Release & Deployment Automation | Release Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": " Name",
+      "notionName": " Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b02af25c-f698-83b8-a7f2-01efc4c6e0e5",
+      "col_1": "Google Cloud Deploy",
+      "col_2": "https://cloud.google.com/deploy",
+      "col_3": "Managed continuous delivery service for deploying applications to Google Kubernetes Engine, Cloud Run, and other Google Cloud targets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-8236-9131-0184ded28ac9",
+      "col_1": "Harness Continuous Delivery",
+      "col_2": "https://www.harness.io/products/continuous-delivery",
+      "col_3": "Continuous delivery platform providing automated deployments, approval workflows, rollback, and deployment strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4caf25c-f698-83ba-ae52-01f9c4f078bc",
+      "col_1": "Flux CD",
+      "col_2": "https://fluxcd.io/",
+      "col_3": "Open-source GitOps continuous delivery toolkit for automatically managing Kubernetes deployments from declarative configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d4af25c-f698-826a-8c32-015aaf86f846",
+      "col_1": "Octopus Deploy",
+      "col_2": "https://octopus.com/",
+      "col_3": "Deployment automation platform for releasing applications across cloud, on-premises, and hybrid infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "569af25c-f698-82f4-ab59-81fd7658149e",
+      "col_1": "Codefresh",
+      "col_2": "https://codefresh.io/",
+      "col_3": "Cloud-native delivery platform providing deployment automation, GitOps workflows, and Kubernetes release management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33eaf25c-f698-8342-bee2-011e50a49907",
+      "col_1": "Spinnaker",
+      "col_2": "https://spinnaker.io/",
+      "col_3": "Open-source continuous delivery platform designed for deploying applications across multiple cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "524af25c-f698-83d1-9e27-817b9bbe40c1",
+      "col_1": "AWS CodeDeploy",
+      "col_2": "https://aws.amazon.com/codedeploy/",
+      "col_3": "AWS managed deployment service that automates application deployments to EC2, Lambda, and other supported compute environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1daf25c-f698-8373-b5e4-8184f4439b02",
+      "col_1": "Argo CD",
+      "col_2": "https://argo-cd.readthedocs.io/",
+      "col_3": "Kubernetes-native GitOps continuous delivery tool that automatically synchronizes application deployments from Git repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba4af25c-f698-83f4-bb6e-014d5476fb3a",
+      "col_1": "Jenkins X",
+      "col_2": "https://jenkins-x.io/",
+      "col_3": "Kubernetes-focused CI/CD platform designed around automated cloud-native application delivery and GitOps workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5aaaf25c-f698-83b5-8761-816c30ff395b",
+      "col_1": "DeployBot",
+      "col_2": "https://deploybot.com/",
+      "col_3": "Deployment automation service that connects source repositories with automated application deployment workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

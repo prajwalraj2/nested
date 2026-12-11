@@ -1,0 +1,166 @@
+{
+  "slug": "scaffolding",
+  "notionId": "b55af25c-f698-8233-9f59-81bfc3139b18",
+  "dbId": "5ccaf25c-f698-8237-97b2-014ce66bea1d",
+  "pageId": "9611e294-84ac-42d3-986a-4dc312fe9994",
+  "pageTitle": "CLI & Project Scaffolding Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "747af25c-f698-8260-bb9d-0120f188b8e1",
+      "col_1": "Yeoman",
+      "col_2": "https://yeoman.io/",
+      "col_3": "Provides a generator framework for scaffolding projects from reusable templates, including community-maintained mobile and web generators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11baf25c-f698-8347-9aba-01db56e737f5",
+      "col_1": "Turborepo",
+      "col_2": "https://turborepo.com/",
+      "col_3": "Sets up and manages JavaScript and TypeScript monorepos with shared packages and optimized task execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88baf25c-f698-82f5-a93d-016fb0b6f6f1",
+      "col_1": "Nx",
+      "col_2": "https://nx.dev/",
+      "col_3": "Scaffolds applications and libraries in monorepos, with generators and task orchestration for supported frameworks and languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed4af25c-f698-821b-b262-8199695c3c20",
+      "col_1": "Gradle Init",
+      "col_2": "https://docs.gradle.org/current/userguide/build_init_plugin.html",
+      "col_3": "Generates Gradle project structures and build configuration for JVM and other supported project types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdbaf25c-f698-83bc-ba1e-01086c49b03f",
+      "col_1": "Kotlin Multiplatform Wizard",
+      "col_2": "https://kmp.jetbrains.com/",
+      "col_3": "Generates starter projects for Kotlin Multiplatform development with configurable targets and project options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "311af25c-f698-8235-a945-011b276ecde8",
+      "col_1": ".NET CLI",
+      "col_2": "https://learn.microsoft.com/en-us/dotnet/core/tools/",
+      "col_3": "Creates, builds, runs, tests, and publishes .NET projects, including .NET MAUI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ffaf25c-f698-836b-985d-81057e0430ba",
+      "col_1": "Quasar CLI",
+      "col_2": "https://quasar.dev/start/installation",
+      "col_3": "Creates and manages Quasar projects targeting web, mobile, desktop, and progressive web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66daf25c-f698-8200-ac66-017da4f757b7",
+      "col_1": "Angular CLI",
+      "col_2": "https://angular.dev/tools/cli",
+      "col_3": "Scaffolds Angular applications and generates components, services, and other project elements; useful with Ionic and other Angular-based apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a48af25c-f698-82a8-b6bc-81b97371ac92",
+      "col_1": "NativeScript CLI",
+      "col_2": "https://docs.nativescript.org/cli/",
+      "col_3": "Creates NativeScript projects and runs, builds, and debugs applications on emulators and physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11eaf25c-f698-835f-8b02-81ea57b86a56",
+      "col_1": "Capacitor CLI",
+      "col_2": "https://capacitorjs.com/docs/cli",
+      "col_3": "Adds native Android and iOS projects to web applications, synchronizes plugins, and opens native IDEs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "289af25c-f698-838f-8f49-815601860158",
+      "col_1": "Ionic CLI",
+      "col_2": "https://ionicframework.com/docs/cli",
+      "col_3": "Creates Ionic projects, launches development servers, and supports building and integrating Capacitor-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff2af25c-f698-825c-a530-017811156b69",
+      "col_1": "Expo CLI",
+      "col_2": "https://docs.expo.dev/more/expo-cli/",
+      "col_3": "Runs Expo projects, starts development servers, manages platform workflows, and supports local development and builds.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d4af25c-f698-8301-b13d-816e7a922ca7",
+      "col_1": "React Native Community CLI",
+      "col_2": "https://github.com/react-native-community/cli",
+      "col_3": "Creates and manages React Native projects and provides commands for running, building, and interacting with native projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76eaf25c-f698-8224-a0aa-81f2b44ce546",
+      "col_1": "Flutter CLI",
+      "col_2": "https://docs.flutter.dev/reference/flutter-cli",
+      "col_3": "Creates Flutter projects, runs applications, manages dependencies, and builds targets for supported platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

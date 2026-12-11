@@ -1,0 +1,201 @@
+{
+  "slug": "devextensions",
+  "notionId": "421af25c-f698-80bd-aaf6-d8d46c55803c",
+  "dbId": "503af25c-f698-8335-93ee-814277cf3d7a",
+  "pageId": "83abad25-7cd3-4863-a182-1b1cdffab112",
+  "pageTitle": "Browser Extensions for Developers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 19 values are URLs",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cf7af25c-f698-8368-91dd-0171b2e83603",
+      "col_1": "Visited",
+      "col_2": "https://chromewebstore.google.com/",
+      "col_3": "Official Chrome Web Store, where you can find and verify browser extensions and their permissions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b61af25c-f698-82a6-9826-81ccda85b9d0",
+      "col_1": "Check My Links",
+      "col_2": "https://chromewebstore.google.com/search/check%20my%20links",
+      "col_3": "Checks links on webpages to help identify broken or invalid destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca8af25c-f698-8327-8e66-8180afc399a9",
+      "col_1": "GoFullPage",
+      "col_2": "https://gofullpage.com/",
+      "col_3": "Captures full-page screenshots for reviewing and documenting webpage layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e59af25c-f698-822e-8841-81175242ba1a",
+      "col_1": "Responsive Viewer",
+      "col_2": "https://chromewebstore.google.com/search/responsive%20viewer",
+      "col_3": "Helps preview webpages at multiple screen sizes; check the listing for current publisher and maintenance details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43aaf25c-f698-82ed-a3ba-01a30d0d74b5",
+      "col_1": "Web Developer",
+      "col_2": "https://chrispederick.com/work/web-developer/",
+      "col_3": "Provides browser controls for inspecting and modifying CSS, forms, images, and other page features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b7af25c-f698-83c6-8467-0125bb786bf6",
+      "col_1": "Lighthouse",
+      "col_2": "https://developer.chrome.com/docs/lighthouse/overview/",
+      "col_3": "Audits webpage performance, accessibility, SEO, and best practices; also available directly in Chrome DevTools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a6af25c-f698-8274-beb0-81a77b76cf78",
+      "col_1": "JSON Formatter",
+      "col_2": "https://github.com/callumlocke/json-formatter",
+      "col_3": "Formats JSON responses in the browser for easier inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-831c-9e41-8175fc9e0843",
+      "col_1": "Requestly",
+      "col_2": "https://requestly.com/",
+      "col_3": "Modifies or redirects HTTP requests, mocks API responses, and rewrites headers and URLs for debugging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d19af25c-f698-830a-ada7-01d1ad05339b",
+      "col_1": "ModHeader",
+      "col_2": "https://modheader.com/",
+      "col_3": "Adds or modifies HTTP request headers to test authentication, custom headers, and request behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43faf25c-f698-822c-b744-010212d80915",
+      "col_1": "Cookie-Editor",
+      "col_2": "https://cookie-editor.com/",
+      "col_3": "Views, edits, imports, and exports browser cookies for development and debugging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86faf25c-f698-83ac-9542-01305509bff5",
+      "col_1": "EditThisCookie",
+      "col_2": "https://www.editthiscookie.com/",
+      "col_3": "Historically popular cookie editor; verify current availability and maintenance before choosing it for a new workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e4af25c-f698-826e-8109-01d36b420950",
+      "col_1": "VisBug",
+      "col_2": "https://github.com/GoogleChromeLabs/ProjectVisBug",
+      "col_3": "Allows visual inspection and temporary editing of webpage elements, spacing, typography, and styles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "766af25c-f698-831f-99ad-81c107fc97a9",
+      "col_1": "ColorZilla",
+      "col_2": "https://www.colorzilla.com/chrome/",
+      "col_3": "Samples colors from webpages and provides color-related utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09aaf25c-f698-8382-b903-01582ca24742",
+      "col_1": "WAVE Evaluation Tool",
+      "col_2": "https://wave.webaim.org/extension/",
+      "col_3": "Displays accessibility issues and structural information directly on a webpage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd4af25c-f698-8234-a9c2-81c87a15e276",
+      "col_1": "WhatRuns",
+      "col_2": "https://www.whatruns.com/",
+      "col_3": "Reveals technologies, libraries, fonts, and other detectable components used by websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eaaf25c-f698-820a-a141-01beed741a06",
+      "col_1": "Wappalyzer",
+      "col_2": "https://www.wappalyzer.com/",
+      "col_3": "Identifies technologies used by websites, including frameworks, CMS platforms, analytics, and hosting-related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdbaf25c-f698-8240-9c83-01bad01c7b13",
+      "col_1": "axe DevTools",
+      "col_2": "https://www.deque.com/axe/devtools/",
+      "col_3": "Identifies accessibility issues in rendered web pages and helps developers investigate fixes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a37af25c-f698-8248-b65c-81b000a7b40e",
+      "col_1": "Redux DevTools",
+      "col_2": "https://github.com/reduxjs/redux-devtools",
+      "col_3": "Inspects Redux actions, state changes, and application state history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64caf25c-f698-83f9-94b2-81650bcd62e4",
+      "col_1": "React Developer Tools",
+      "col_2": "https://react.dev/learn/react-developer-tools",
+      "col_3": "Inspects React component trees, props, state, and component performance in supported browsers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

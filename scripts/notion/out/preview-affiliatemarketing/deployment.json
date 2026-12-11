@@ -1,0 +1,166 @@
+{
+  "slug": "deployment",
+  "notionId": "d5faf25c-f698-820b-b5e3-016b60a30fa1",
+  "dbId": "4d5af25c-f698-83c9-ad20-01a713648054",
+  "pageId": "a8e3088e-1d04-4d39-91c1-c6397457fa93",
+  "pageTitle": "Website Deployment & Infrastructure",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "31faf25c-f698-8304-a5d7-0132550d2ccd",
+      "col_1": "Fly.io",
+      "col_2": "https://fly.io/",
+      "col_3": "Deploy containerized applications across multiple geographic regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-83c9-a298-0150bc06a8fd",
+      "col_1": "Google Cloud Run",
+      "col_2": "https://cloud.google.com/run",
+      "col_3": "Run containerized applications and APIs on managed infrastructure that scales with demand.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45daf25c-f698-8330-bae0-816e28f65a86",
+      "col_1": "AWS Amplify",
+      "col_2": "https://aws.amazon.com/amplify/",
+      "col_3": "Build and deploy web applications with hosting, CI/CD, and integration with AWS services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae5af25c-f698-82d4-8c61-81e13ff3705e",
+      "col_1": "DigitalOcean App Platform",
+      "col_2": "https://www.digitalocean.com/products/app-platform",
+      "col_3": "Managed application deployment from code repositories or container images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbfaf25c-f698-83e8-b033-01e24b0de830",
+      "col_1": "Railway",
+      "col_2": "https://railway.com/",
+      "col_3": "Developer-friendly deployment for applications, APIs, workers, and databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "948af25c-f698-82b4-970b-0170377f266a",
+      "col_1": "Render",
+      "col_2": "https://render.com/",
+      "col_3": "Deploy static sites, web applications, background workers, and related services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b0af25c-f698-83f9-9fa2-011b7fa07d18",
+      "col_1": "Cloudflare Pages",
+      "col_2": "https://pages.cloudflare.com/",
+      "col_3": "Git-connected deployment for static websites and supported full-stack use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2baf25c-f698-83b6-a279-81533036e1ed",
+      "col_1": "Amazon Lightsail",
+      "col_2": "https://aws.amazon.com/lightsail/",
+      "col_3": "Simplified cloud infrastructure for websites and applications that need more server control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39faf25c-f698-83b9-973b-81c1ef3740e9",
+      "col_1": "Cloudflare Workers",
+      "col_2": "https://workers.cloudflare.com/",
+      "col_3": "Deploy applications and server-side code across Cloudflare's global network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb1af25c-f698-82a4-b389-81f1c5ec39f2",
+      "col_1": "DigitalOcean Droplets",
+      "col_2": "https://www.digitalocean.com/products/droplets",
+      "col_3": "Virtual private servers for self-managed websites, APIs, databases, and Docker deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "380af25c-f698-8289-82dc-819601f6fff2",
+      "col_1": "Netlify",
+      "col_2": "https://www.netlify.com/",
+      "col_3": "Git-based deployment, preview environments, CDN delivery, and serverless functions for modern websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f8af25c-f698-8261-a84d-01268f76efb5",
+      "col_1": "Coolify",
+      "col_2": "https://coolify.io/",
+      "col_3": "Open-source, self-hostable deployment platform for managing applications on your own servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4baf25c-f698-8281-b667-0190e8a0ad8f",
+      "col_1": "Vercel",
+      "col_2": "https://vercel.com/",
+      "col_3": "Deployment platform with strong Next.js support, Git integration, preview deployments, and serverless capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "622af25c-f698-83d7-a145-8100805c3f8a",
+      "col_1": "GitHub Pages",
+      "col_2": "https://pages.github.com/",
+      "col_3": "Publish static websites directly from a GitHub repository; best for documentation, portfolios, and static resource sites.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 14
+}

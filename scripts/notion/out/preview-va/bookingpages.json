@@ -1,0 +1,138 @@
+{
+  "slug": "bookingpages",
+  "notionId": "964af25c-f698-83d9-86c8-01a70e90e788",
+  "dbId": "2c8af25c-f698-83c9-9608-01299e20df0e",
+  "pageId": "c2debb4d-5555-43b1-9350-1bbed55b234d",
+  "pageTitle": "Meeting booking pages",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8feaf25c-f698-821c-ba8f-01ecf1d2246d",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Creates shareable booking links for different meeting types and durations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d41af25c-f698-82b6-b01f-01903adc56ab",
+      "col_1": "TidyCal",
+      "col_2": "https://tidycal.com/",
+      "col_3": "Straightforward booking pages for meetings, appointments, and paid bookings where supported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce7af25c-f698-8365-a687-018b9b9c1bd2",
+      "col_1": "Appointlet",
+      "col_2": "https://www.appointlet.com/",
+      "col_3": "Shareable meeting scheduling pages with customizable availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ebaf25c-f698-8356-ab3d-0133bdf95f16",
+      "col_1": "Cal.com",
+      "col_2": "https://cal.com/",
+      "col_3": "Customizable booking pages with availability rules and calendar integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee7af25c-f698-83b6-a747-81302b582276",
+      "col_1": "Google Calendar Appointment Schedules",
+      "col_2": "https://workspace.google.com/products/calendar/",
+      "col_3": "Lets eligible Google Calendar users publish appointment booking pages and manage available slots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b69af25c-f698-834d-87c4-01bc7fe319b0",
+      "col_1": "YouCanBookMe",
+      "col_2": "https://youcanbook.me/",
+      "col_3": "Customizable booking pages with confirmation messages and reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd7af25c-f698-83ca-82f8-8100b5e3581e",
+      "col_1": "Zoho Bookings",
+      "col_2": "https://www.zoho.com/bookings/",
+      "col_3": "Creates appointment pages for individuals, teams, and service-based businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "319af25c-f698-82c2-8389-8165cd40d824",
+      "col_1": "Acuity Scheduling",
+      "col_2": "https://acuityscheduling.com/",
+      "col_3": "Booking pages for consultations, service appointments, and paid sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb4af25c-f698-835e-aa59-01dabf253f1e",
+      "col_1": "HubSpot Meetings",
+      "col_2": "https://www.hubspot.com/products/sales/meeting-scheduler",
+      "col_3": "Booking links that can be connected to CRM records and meeting workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b08af25c-f698-8341-8529-81fb9b9e6721",
+      "col_1": "SavvyCal",
+      "col_2": "https://savvycal.com/",
+      "col_3": "Offers scheduling links that can help invitees compare availability with the host's calendar.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,252 @@
+{
+  "slug": "ytube",
+  "notionId": "267af25c-f698-82af-a988-01bfc243ec0b",
+  "dbId": "061af25c-f698-8216-91fb-8164f8bfa440",
+  "pageId": "a9ea7c30-f933-4fb7-93ce-771036082489",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "827af25c-f698-83ee-9b8b-81b232b959db",
+      "col_1": "Sean Allen",
+      "col_2": "https://www.youtube.com/@seanallen",
+      "col_3": "English",
+      "col_4": "Level up your iOS development skills. | iOS Development Courses | Swift Tutorials & Code Snippets",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d3af25c-f698-835f-9a10-816d8a0418db",
+      "col_1": "iOS Conf SG",
+      "col_2": "https://www.youtube.com/@iOSConfSG",
+      "col_3": "English",
+      "col_4": "iOS Conf SG is the annual iOS developer conference in Singapore. Each year we have hundreds of participants from Southeast Asia and beyond.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "424af25c-f698-8348-8b6a-01a097eaa35a",
+      "col_1": "David Tran",
+      "col_2": "https://www.youtube.com/@DucTranFan",
+      "col_3": "English",
+      "col_4": "Swift Tutorial | Swift Development Challenge | iOS Mobile App Development |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64eaf25c-f698-8366-b395-01ecc0784c3c",
+      "col_1": "Paul Hudson",
+      "col_2": "https://www.youtube.com/@twostraws",
+      "col_3": "English",
+      "col_4": "iOS | macOS | watchOS | Swift | iOS Development | Hacking with iOS: SwiftUI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd3af25c-f698-8301-ab08-81a8ffd4fc75",
+      "col_1": "Azam Sharp",
+      "col_2": "https://www.youtube.com/@azamsharp",
+      "col_3": "English",
+      "col_4": "iOS, SwiftUI, architecture, testing, and software-development tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79daf25c-f698-8379-a246-81847d4008b4",
+      "col_1": "iOS Academy",
+      "col_2": "https://www.youtube.com/@iOSAcademy",
+      "col_3": "English",
+      "col_4": "Videos about iOS Development, Algorithms, Swift, Objective-C, Software Engineering, White boarding, Interviewing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "392af25c-f698-839f-b8b9-81727e16cf1a",
+      "col_1": "Apple Developer",
+      "col_2": "https://www.youtube.com/@AppleDeveloper",
+      "col_3": "English",
+      "col_4": "Official Apple developer channel featuring WWDC sessions, Swift, SwiftUI, Xcode, APIs, and Apple-platform development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "197af25c-f698-839d-a3fc-01819a27d37a",
+      "col_1": "AppStuff",
+      "col_2": "https://www.youtube.com/@AppStuff",
+      "col_3": "English",
+      "col_4": "iOS development tutorials and projects covering Swift, SwiftUI, UIKit, and Xcode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cfaf25c-f698-8311-856e-81238ef1a0a9",
+      "col_1": "Lets Build That App",
+      "col_2": "https://www.youtube.com/@LetsBuildThatApp",
+      "col_3": "English",
+      "col_4": "iOS Development, Algorithms, Swift, Objective-C, Project",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "079af25c-f698-8322-9968-015a045a606d",
+      "col_1": "Swiftful Thinking",
+      "col_2": "https://www.youtube.com/@SwiftfulThinking",
+      "col_3": "English",
+      "col_4": "SwiftUI and iOS development tutorials focused on modern app development and practical projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "661af25c-f698-83d9-bb55-81b5a5ae4f49",
+      "col_1": "Brian Advent",
+      "col_2": "https://www.youtube.com/@BrianAdvent",
+      "col_3": "English",
+      "col_4": "This channel has videos that cover a lot of topics like animations, auto layout, design patterns, cloud kit and much more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bfaf25c-f698-8294-92f4-01822296463f",
+      "col_1": "Stewart Lynch",
+      "col_2": "https://www.youtube.com/@StewartLynch",
+      "col_3": "English",
+      "col_4": "Detailed SwiftUI and iOS development tutorials, projects, and programming techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4daf25c-f698-83b3-a15b-01479e700a19",
+      "col_1": "Mark Moeykens",
+      "col_2": "https://www.youtube.com/@bigmtnstudio",
+      "col_3": "English",
+      "col_4": "Swift Tutorials Videos | Swift UI | iOS Animation | iOS App Projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "264af25c-f698-82f2-af37-01c37abe58c6",
+      "col_1": "Jared Davidson",
+      "col_2": "https://www.youtube.com/@Archetapp",
+      "col_3": "English",
+      "col_4": "IOS Developer | How to Make Apps | XCode",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4faf25c-f698-8378-8001-81f87dac1016",
+      "col_1": "Essential Developer",
+      "col_2": "https://www.youtube.com/@EssentialDeveloper",
+      "col_3": "English",
+      "col_4": "iOS Development App Tutorial | iOS Compose | Podcast on iOS Development",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a5eaf25c-f698-83cd-b9e4-819bfe31d6a2",
+      "col_1": "Yogesh Patel",
+      "col_2": "https://www.youtube.com/@YogeshPateliOS",
+      "col_3": "Hindi",
+      "col_4": "Videos on Swift, Objective-C, SwiftUI, UIKit, Core Data, app design and layout, and app development best practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a7af25c-f698-8335-9b12-010ee61d6427",
+      "col_1": "CodeWithChris",
+      "col_2": "https://www.youtube.com/@CodeWithChris",
+      "col_3": "English",
+      "col_4": "Swift | SwiftUI | Xcode | dedicated iOS tutorial",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47baf25c-f698-82c9-afbf-01dc78efa0f0",
+      "col_1": "Rebeloper - Rebel Developer",
+      "col_2": "https://www.youtube.com/@rebeloper",
+      "col_3": "English",
+      "col_4": "This channel is all about teaching you how to make an app in SwiftUI and the Combine Framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38faf25c-f698-836f-91f7-81982ae57753",
+      "col_1": "Kavsoft",
+      "col_2": "https://www.youtube.com/@Kavsoft",
+      "col_3": "English",
+      "col_4": "Learn to design and code SwiftUI apps | tutorials on Swift and SwiftUI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "850af25c-f698-835d-bd16-816d55a3d69c",
+      "col_1": "CodeWithCal",
+      "col_2": "https://www.youtube.com/@CodeWithCal",
+      "col_3": "English",
+      "col_4": "SwiftUI and iOS programming tutorials, projects, and practical development techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c8af25c-f698-835b-bf61-8162a0250f13",
+      "col_1": "Stanford CS193p",
+      "col_2": "https://www.youtube.com/@StanfordCS193p",
+      "col_3": "English",
+      "col_4": "The lectures for the Spring 2023 version of Stanford University's course CS193p (Developing Applications for iOS using SwiftUI) were given in person.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 15
+}

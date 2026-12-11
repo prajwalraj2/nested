@@ -1,0 +1,152 @@
+{
+  "slug": "datacleaning",
+  "notionId": "26daf25c-f698-82d4-8dd7-01126d60c015",
+  "dbId": "e04af25c-f698-8265-9ba4-0155ea17b039",
+  "pageId": "2a729667-baa6-4e82-9fdd-f73937120fc8",
+  "pageTitle": "Spreadsheet data cleaning tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "035af25c-f698-8369-8c48-81cf5da91ee9",
+      "col_1": "Data Wrangler",
+      "col_2": "https://github.com/microsoft/Data-Science-For-Beginners",
+      "col_3": "Microsoft learning resources for data science; useful for exploring data preparation concepts alongside dedicated tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-8216-a6c9-012734e4bec6",
+      "col_1": "Python pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Programming library for repeatable data cleaning, deduplication, reshaping, and validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4eeaf25c-f698-83cb-91a8-81c4314d3a94",
+      "col_1": "Power BI",
+      "col_2": "https://powerbi.microsoft.com/",
+      "col_3": "Uses Power Query to transform data for reporting and analytics workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "792af25c-f698-8351-8de3-819a53370a55",
+      "col_1": "Tableau Prep",
+      "col_2": "https://www.tableau.com/products/prep",
+      "col_3": "Visual data preparation for cleaning, combining, and shaping data for analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e76af25c-f698-830e-9592-01eafde37c8c",
+      "col_1": "KNIME",
+      "col_2": "https://www.knime.com/",
+      "col_3": "Visual, low-code workflows for data preparation, cleaning, analysis, and repeatable transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "602af25c-f698-8396-9ed6-011227a22cb0",
+      "col_1": "DataCleaner",
+      "col_2": "https://datacleaner.org/",
+      "col_3": "Open-source data-quality and profiling project; verify current maintenance and compatibility before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-83f9-ae21-81d3838010b2",
+      "col_1": "Alteryx",
+      "col_2": "https://www.alteryx.com/",
+      "col_3": "Data preparation and workflow tools for repeatable cleaning and transformation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79eaf25c-f698-8371-af0a-01eabf950c80",
+      "col_1": "Trifacta",
+      "col_2": "https://www.alteryx.com/",
+      "col_3": "Data preparation technology associated with Alteryx for transforming and preparing datasets; check current product availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb6af25c-f698-82c6-babc-01c0eaf60952",
+      "col_1": "Microsoft Excel",
+      "col_2": "https://www.microsoft.com/microsoft-365/excel",
+      "col_3": "Clean datasets using filters, text functions, Flash Fill, Power Query, and duplicate removal.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85faf25c-f698-82ca-b3f0-01bc0a95ed40",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Use filters, formulas, data validation, split text, and remove-duplicate features to clean records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f8af25c-f698-83b6-b766-8176033f912d",
+      "col_1": "Microsoft Power Query",
+      "col_2": "https://www.microsoft.com/microsoft-365/excel",
+      "col_3": "Import, transform, combine, and clean data in Excel and supported Microsoft products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f65af25c-f698-8386-8022-01a685863fdf",
+      "col_1": "OpenRefine",
+      "col_2": "https://openrefine.org/",
+      "col_3": "Free, open-source tool for cleaning messy datasets, clustering similar values, and reconciling records.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

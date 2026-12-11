@@ -1,0 +1,201 @@
+{
+  "slug": "containerbooking",
+  "notionId": "696af25c-f698-8357-a570-017a7ffdaceb",
+  "dbId": "5e4af25c-f698-82ea-b067-015a57512052",
+  "pageId": "b732147d-9e2d-43bd-8c94-d2ff0e95028c",
+  "pageTitle": "Container Booking & Shipping Line Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 19 values are URLs",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "2b4af25c-f698-8233-a6fa-81aaea31d09d",
+      "col_1": "ZIM",
+      "col_2": "https://www.zim.com/",
+      "col_3": "Digital booking, rate enquiries, sailing schedules, shipping documents and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "dedaf25c-f698-83e7-b039-0181a5ac7bba",
+      "col_1": "OOCL",
+      "col_2": "https://www.oocl.com/",
+      "col_3": "My OOCL Center for online booking, rate enquiries, shipping instructions and shipment visibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "819af25c-f698-824f-97de-8165a9a30543",
+      "col_1": "Wan Hai Lines",
+      "col_2": "https://www.wanhai.com/",
+      "col_3": "Container shipping services, online booking resources, schedules and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "af8af25c-f698-8399-91c2-0144081a73d5",
+      "col_1": "Hapag-Lloyd",
+      "col_2": "https://www.hapag-lloyd.com/",
+      "col_3": "Online booking, Quick Quotes, sailing schedules, shipping instructions and container tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bc5af25c-f698-8371-b320-0100d295a559",
+      "col_1": "Maersk",
+      "col_2": "https://www.maersk.com/",
+      "col_3": "Online ocean freight quotes, container booking, sailing schedules, shipment management and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6c4af25c-f698-82fb-ad6c-81698097a1fb",
+      "col_1": "CargoFide",
+      "col_2": "https://www.cargofide.com/book",
+      "col_3": "India-based online freight booking service for requesting ocean FCL/LCL quotes, confirming bookings and tracking shipments with an operations team.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9d3af25c-f698-8210-8763-01f59c781225",
+      "col_1": "Yang Ming Marine Transport",
+      "col_2": "https://www.yangming.com/",
+      "col_3": "Online shipping services, booking enquiries, sailing schedules and container tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c67af25c-f698-8397-8fbf-81097dd0f5e2",
+      "col_1": "Freightwalla",
+      "col_2": "https://www.freightwalla.com/",
+      "col_3": "Digital freight-forwarding platform offering ocean freight quotations, booking support and shipment visibility.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e75af25c-f698-8371-a297-81bd49472a94",
+      "col_1": "CMA CGM",
+      "col_2": "https://www.cma-cgm.com/",
+      "col_3": "Online container booking, spot quotes, schedules, shipping documents and shipment tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "825af25c-f698-83e6-a717-017b5f563d41",
+      "col_1": "BookMyVessel",
+      "col_2": "https://www.bookmyvessel.com/",
+      "col_3": "Container shipping booking platform for finding ocean freight options and arranging container shipments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3b8af25c-f698-82f4-93e4-010cce5dffc1",
+      "col_1": "MSC – Mediterranean Shipping Company",
+      "col_2": "https://www.msc.com/",
+      "col_3": "myMSC portal for online booking, instant quotes, shipping instructions, documents and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "904af25c-f698-8253-adee-017388c57835",
+      "col_1": "HMM",
+      "col_2": "https://www.hmm21.com/",
+      "col_3": "e-Service platform for container booking, schedules, documentation and cargo tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eebaf25c-f698-83ff-855b-0149c27e487a",
+      "col_1": "iContainers",
+      "col_2": "https://www.icontainers.com/",
+      "col_3": "Online international freight booking platform offering FCL and LCL quotations and shipment arrangements.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "82faf25c-f698-832a-869a-8118b4eebcc9",
+      "col_1": "COSCO Shipping Lines",
+      "col_2": "https://lines.coscoshipping.com/",
+      "col_3": "eBusiness services for container booking, schedules, documentation and shipment tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "371af25c-f698-8391-8d0d-81750ab66384",
+      "col_1": "SeaRates",
+      "col_2": "https://www.searates.com/",
+      "col_3": "Logistics platform with ocean freight rate search, schedules, route tools and shipment booking services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "472af25c-f698-8382-814d-01574130a2d8",
+      "col_1": "Ocean Network Express (ONE)",
+      "col_2": "https://www.one-line.com/",
+      "col_3": "eCommerce services for rate enquiries, booking, shipping instructions and tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "39caf25c-f698-83e1-9142-816f823dae33",
+      "col_1": "Freightos",
+      "col_2": "https://www.freightos.com/",
+      "col_3": "Digital freight marketplace for comparing and booking international ocean freight, including container shipments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ba5af25c-f698-8205-bcd5-81e43683830d",
+      "col_1": "Evergreen Line",
+      "col_2": "https://www.evergreen-line.com/",
+      "col_3": "Online shipping services, booking enquiries, schedules and container tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e5eaf25c-f698-822f-bf5e-81a9bd750191",
+      "col_1": "Cogoport",
+      "col_2": "https://www.cogoport.com/en-IN",
+      "col_3": "India-facing digital freight platform for comparing ocean freight options, obtaining FCL quotes, booking containers and managing shipments.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

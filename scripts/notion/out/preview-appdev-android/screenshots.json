@@ -1,0 +1,110 @@
+{
+  "slug": "screenshots",
+  "notionId": "f14af25c-f698-8244-a768-8100920e59c9",
+  "dbId": "f84af25c-f698-8215-9594-81371b3de657",
+  "pageId": "a393a251-b42b-43e1-b18a-a9e2629b1a23",
+  "pageTitle": "App Store Screenshot & Promotional Graphic Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a37af25c-f698-8228-b032-81b884bc1a42",
+      "col_1": "Figma",
+      "col_2": "https://www.figma.com/",
+      "col_3": "Flexible design workspace for creating custom screenshot compositions, reusable promotional templates, device mockups, and consistent branding across app releases. Best for developers who want greater layout control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-8280-a6d6-814785fed59d",
+      "col_1": "AppLaunchpad",
+      "col_2": "https://theapplaunchpad.com/",
+      "col_3": "App marketing asset tool intended to help developers create store screenshots and promotional graphics using templates and device mockups. Check current availability and export options before choosing it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5eaf25c-f698-827d-aec2-015c1b5ee2b9",
+      "col_1": "Open Screenshot Generator",
+      "col_2": "https://github.com/ruidoc/screenshot-generator",
+      "col_3": "Open-source screenshot design tool with templates, customizable layouts, localization, and export workflows. Worth considering if you prefer a more customizable, source-available option. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80eaf25c-f698-8282-b345-01fa372c51d1",
+      "col_1": "AppScreens",
+      "col_2": "https://appscreens.com/",
+      "col_3": "Purpose-built screenshot generator with templates, device mockups, editable layouts, localization support, and exports for Google Play and other app stores. AppScreens",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d58af25c-f698-82fa-97e3-81146ae389fb",
+      "col_1": "Canva",
+      "col_2": "https://www.canva.com/apps/AAHAAOE60BI/app-screenshot-gen",
+      "col_3": "Design app screenshots and promotional graphics using templates, device frames, backgrounds, and marketing text. Useful for developers who also need social media and launch graphics. Canva Apps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4daf25c-f698-822e-a92f-016c181964d7",
+      "col_1": "mockscreens",
+      "col_2": "https://mockscreens.com/",
+      "col_3": "Browser-based tool for turning raw app screenshots into polished promotional images with device frames, custom backgrounds, typography, and batch export. mockscreens.com",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

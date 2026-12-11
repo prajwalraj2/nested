@@ -1,0 +1,180 @@
+{
+  "slug": "responsivelayout",
+  "notionId": "8e5af25c-f698-820e-ad58-017a70952cd1",
+  "dbId": "b7aaf25c-f698-8231-80b3-015775ab9c34",
+  "pageId": "5d4208e5-fdaa-4c5f-815a-cedbfd0b56fb",
+  "pageTitle": "Responsive Layout & Screen Preview Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a0baf25c-f698-835a-90fe-8101767008d8",
+      "col_1": "BrowserStack Live",
+      "col_2": "https://www.browserstack.com/live",
+      "col_3": "Tests web applications on real browsers and devices to identify viewport, rendering, and compatibility differences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "689af25c-f698-82d2-82e5-8156b9779c1c",
+      "col_1": "Figma Mirror",
+      "col_2": "https://www.figma.com/",
+      "col_3": "Lets designers preview designs on compatible mobile devices through Figma's mobile workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1afaf25c-f698-834a-abd0-01a691524c7e",
+      "col_1": "Expo Snack",
+      "col_2": "https://snack.expo.dev/",
+      "col_3": "Browser-based environment for experimenting with React Native code and previewing examples on supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-833a-b0a3-81407ecf3077",
+      "col_1": "React Native Device Info",
+      "col_2": "https://github.com/react-native-device-info/react-native-device-info",
+      "col_3": "Provides device and screen-related information that can help diagnose device-specific layout behavior; it is not a visual preview tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca7af25c-f698-834a-b878-01d1a2799337",
+      "col_1": "Flutter Device Preview",
+      "col_2": "https://pub.dev/packages/device_preview",
+      "col_3": "Flutter package for previewing applications across simulated device sizes, orientations, locales, and text scaling settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "361af25c-f698-82f3-8bf8-81afe38b1396",
+      "col_1": "Flutter Widget Preview",
+      "col_2": "https://docs.flutter.dev/tools/widget-preview",
+      "col_3": "Previews supported Flutter widgets during development to help inspect UI changes without repeatedly navigating the entire app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbeaf25c-f698-831e-88a5-81b306c9c8d1",
+      "col_1": "Xcode Simulator",
+      "col_2": "https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device",
+      "col_3": "Previews and tests iOS and other Apple-platform applications in simulated devices and screen configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "918af25c-f698-8308-9144-0133dbec8da1",
+      "col_1": "Android Emulator",
+      "col_2": "https://developer.android.com/studio/run/emulator",
+      "col_3": "Runs virtual Android devices with configurable screen sizes, resolutions, orientations, and Android versions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c5af25c-f698-827a-bce7-811fd3fc70a2",
+      "col_1": "Android Studio Layout Inspector",
+      "col_2": "https://developer.android.com/studio/debug/layout-inspector",
+      "col_3": "Inspects native Android view hierarchies and Compose layouts while an application is running.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "291af25c-f698-8323-bfc0-01398e7bc8e4",
+      "col_1": "Safari Responsive Design Mode",
+      "col_2": "https://developer.apple.com/documentation/safari-developer-tools/responsive-design-mode",
+      "col_3": "Tests responsive web layouts at different viewport dimensions using Safari's developer tools on macOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c0af25c-f698-83ba-8596-810119b8ce6c",
+      "col_1": "Firefox Responsive Design Mode",
+      "col_2": "https://firefox-source-docs.mozilla.org/devtools-user/responsive_design_mode/",
+      "col_3": "Previews websites at custom viewport sizes and simulates selected mobile device characteristics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d2af25c-f698-82b6-bee0-01d64551fab3",
+      "col_1": "Chrome DevTools Device Mode",
+      "col_2": "https://developer.chrome.com/docs/devtools/device-mode",
+      "col_3": "Emulates mobile screen sizes, device pixel ratios, touch interactions, and network conditions for web testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "838af25c-f698-820a-aab8-01e01ed0b0a6",
+      "col_1": "Blisk",
+      "col_2": "https://blisk.io/",
+      "col_3": "Browser designed for web development, with device emulation and tools for inspecting responsive layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0fbaf25c-f698-8356-bce4-8196e3811519",
+      "col_1": "Sizzy",
+      "col_2": "https://sizzy.co/",
+      "col_3": "Browser for inspecting responsive websites across multiple device viewports and testing layouts side by side.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "692af25c-f698-82d6-aecd-81587e359aeb",
+      "col_1": "Polypane",
+      "col_2": "https://polypane.app/",
+      "col_3": "Developer browser for responsive design, synchronized viewports, accessibility checks, and multi-screen inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70daf25c-f698-8204-aa45-01bab631fccc",
+      "col_1": "Responsively App",
+      "col_2": "https://responsively.app/",
+      "col_3": "Open-source browser for previewing a website across multiple device sizes simultaneously, with synchronized interactions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

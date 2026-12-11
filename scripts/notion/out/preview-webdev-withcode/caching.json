@@ -1,0 +1,208 @@
+{
+  "slug": "caching",
+  "notionId": "87daf25c-f698-830a-8eba-81b1323642fb",
+  "dbId": "2edaf25c-f698-8240-8d15-81ce8bb3051f",
+  "pageId": "c0cf13d9-c97a-4932-b1ee-65af254cd720",
+  "pageTitle": "Caching & In-Memory Data Stores",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "290af25c-f698-836a-b36a-811e51b922db",
+      "col_1": "Caffeine",
+      "col_2": "https://github.com/ben-manes/caffeine",
+      "col_3": "High-performance local caching library for Java applications, featuring configurable eviction, expiration, and automatic cache loading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7faaf25c-f698-8274-b84d-8158dbfa2a01",
+      "col_1": "Upstash Redis",
+      "col_2": "https://upstash.com/",
+      "col_3": "Serverless Redis-compatible data store with usage-based pricing and HTTP-based access options for serverless applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "824af25c-f698-8370-b218-81edc1442720",
+      "col_1": "Infinispan",
+      "col_2": "https://infinispan.org/",
+      "col_3": "Distributed in-memory data store supporting caching, clustered data management, and integration with Java-based application systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0caf25c-f698-831f-ada5-018259e4bfc5",
+      "col_1": "Azure Managed Redis",
+      "col_2": "https://azure.microsoft.com/products/managed-redis",
+      "col_3": "Managed Redis service for Azure applications that need low-latency caching and in-memory data access. Check current service availability and migration guidance when selecting a deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba2af25c-f698-821f-82de-01cd40360edd",
+      "col_1": "Apache Ignite",
+      "col_2": "https://ignite.apache.org/",
+      "col_3": "Distributed in-memory computing platform with caching, SQL querying, and data processing capabilities for large-scale applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac2af25c-f698-83c5-8086-818b4ce0d02c",
+      "col_1": "Google Cloud Memorystore",
+      "col_2": "https://cloud.google.com/memorystore",
+      "col_3": "Managed in-memory data services for caching and low-latency application access on Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d4af25c-f698-8295-a76d-813ff64c43ac",
+      "col_1": "Hazelcast",
+      "col_2": "https://hazelcast.com/",
+      "col_3": "Distributed in-memory data platform offering caching, distributed data structures, and computation across application clusters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d20af25c-f698-8307-8d12-01c9b1be406c",
+      "col_1": "Amazon ElastiCache",
+      "col_2": "https://aws.amazon.com/elasticache/",
+      "col_3": "Managed in-memory caching service offering supported Redis OSS/Valkey and Memcached options for AWS workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2acaf25c-f698-826d-b086-81e806f5c2eb",
+      "col_1": "Garnet",
+      "col_2": "https://microsoft.github.io/garnet/",
+      "col_3": "Open-source, Redis-compatible in-memory data store developed by Microsoft Research for high-throughput, low-latency workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "221af25c-f698-8392-bf15-01fded61f888",
+      "col_1": "Cloudflare Cache",
+      "col_2": "https://developers.cloudflare.com/cache/",
+      "col_3": "Edge caching service that stores eligible content across Cloudflare's network, helping reduce latency and origin traffic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1baf25c-f698-83c1-95df-810722685b70",
+      "col_1": "Dragonfly",
+      "col_2": "https://www.dragonflydb.io/",
+      "col_3": "High-performance in-memory data store with Redis and Memcached compatibility, intended for demanding caching and application workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c5af25c-f698-822a-aaba-0174fc1bc194",
+      "col_1": "Apache Traffic Server",
+      "col_2": "https://trafficserver.apache.org/",
+      "col_3": "Scalable caching proxy for HTTP traffic, designed to improve content delivery and reduce origin-server requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edaaf25c-f698-8220-a83c-8181d5b6077c",
+      "col_1": "KeyDB",
+      "col_2": "https://keydb.dev/",
+      "col_3": "Multithreaded in-memory database with Redis protocol compatibility, designed for caching and low-latency data access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23eaf25c-f698-83fb-8aa2-0163ee744bdb",
+      "col_1": "NGINX Caching",
+      "col_2": "https://nginx.org/",
+      "col_3": "HTTP proxy caching capabilities within NGINX, useful for caching upstream responses and serving repeated requests efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-82dc-9021-818e4a248ff3",
+      "col_1": "Memcached",
+      "col_2": "https://memcached.org/",
+      "col_3": "Lightweight distributed memory-caching system designed to reduce repeated database queries and accelerate dynamic web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a14af25c-f698-8393-aae2-01f994988317",
+      "col_1": "Varnish Cache",
+      "col_2": "https://varnish-cache.org/",
+      "col_3": "HTTP reverse-proxy cache that stores reusable web responses to reduce origin-server load and improve delivery speed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcaaf25c-f698-8377-b178-812ae9952ccb",
+      "col_1": "Valkey",
+      "col_2": "https://valkey.io/",
+      "col_3": "Open-source in-memory data store compatible with the Redis OSS protocol, suitable for caching and distributed application data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "527af25c-f698-823f-a4ce-01c640796a62",
+      "col_1": "CacheLib",
+      "col_2": "https://cachelib.org/",
+      "col_3": "Extensible caching engine developed by Meta for building high-performance caching systems in C++.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e64af25c-f698-836b-a873-013b51e735c0",
+      "col_1": "Redis",
+      "col_2": "https://redis.io/",
+      "col_3": "Popular in-memory data store supporting caching, data structures, counters, sessions, and other low-latency application workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c85af25c-f698-837f-aee2-015c7ede4f2f",
+      "col_1": "Ristretto",
+      "col_2": "https://github.com/dgraph-io/ristretto",
+      "col_3": "High-performance concurrent cache library for Go applications, designed to provide efficient memory use and admission policies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

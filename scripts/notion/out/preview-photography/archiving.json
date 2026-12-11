@@ -1,0 +1,152 @@
+{
+  "slug": "archiving",
+  "notionId": "7edaf25c-f698-83ff-81a5-01ea2290ba1d",
+  "dbId": "580af25c-f698-83cc-b4ea-816efef80116",
+  "pageId": "c6f636b7-1cea-4416-8e41-1d999f463084",
+  "pageTitle": "Photo storage and archive management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "793af25c-f698-83d4-98d6-818701f54733",
+      "col_1": "Rclone",
+      "col_2": "https://rclone.org/",
+      "col_3": "Command-line tool for managing and transferring files across local storage and many cloud providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "352af25c-f698-8311-b130-819f1af54f9a",
+      "col_1": "FreeFileSync",
+      "col_2": "https://freefilesync.org/",
+      "col_3": "Copies or synchronizes photo archives across external drives and storage locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09baf25c-f698-824f-a534-8100712c96d8",
+      "col_1": "Western Digital storage",
+      "col_2": "https://www.westerndigital.com/",
+      "col_3": "External drives and storage products for photo workflows and archive storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74caf25c-f698-829e-b5b2-01ab4e7fa47e",
+      "col_1": "Seagate external storage",
+      "col_2": "https://www.seagate.com/",
+      "col_3": "External hard drives and storage products for local photo archives and backup copies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e97af25c-f698-8205-bdb6-0144b83a7e33",
+      "col_1": "Microsoft Azure Blob Storage",
+      "col_2": "https://azure.microsoft.com/en-us/products/storage/blobs",
+      "col_3": "Scalable object storage for studio archives, backups, and large media repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "218af25c-f698-839a-aa39-01d7a36b66c6",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage",
+      "col_3": "Cloud object storage with multiple storage classes for active data and long-term archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "374af25c-f698-82dd-ab0e-01a7b799d372",
+      "col_1": "Amazon S3 Glacier storage classes",
+      "col_2": "https://aws.amazon.com/s3/storage-classes/glacier/",
+      "col_3": "Lower-cost cloud storage options for long-term archives that may not need frequent access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "264af25c-f698-837c-b560-81df676b6d0b",
+      "col_1": "Wasabi Hot Cloud Storage",
+      "col_2": "https://wasabi.com/",
+      "col_3": "Cloud object storage for backup and archive workflows; review current retention and billing terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98eaf25c-f698-8374-8be6-8118ab2dc44c",
+      "col_1": "Backblaze B2",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Cloud object storage for off-site copies of photo archives and large media collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc1af25c-f698-82ae-afed-8180f8c74cb4",
+      "col_1": "TrueNAS",
+      "col_2": "https://www.truenas.com/",
+      "col_3": "Storage platform for building a self-managed server or NAS for large archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b3af25c-f698-8383-b965-01e1fcdbf40e",
+      "col_1": "QNAP NAS",
+      "col_2": "https://www.qnap.com/",
+      "col_3": "NAS hardware and software for large photo archives and multi-user studio storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72aaf25c-f698-83c1-a957-016b660414f2",
+      "col_1": "Synology NAS",
+      "col_2": "https://www.synology.com/",
+      "col_3": "Network-attached storage for centralized photo libraries, RAID configurations, and backup workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

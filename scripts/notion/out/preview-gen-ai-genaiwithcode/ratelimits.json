@@ -1,0 +1,152 @@
+{
+  "slug": "ratelimits",
+  "notionId": "406af25c-f698-8263-a50b-012ae4359af0",
+  "dbId": "655af25c-f698-833d-9fe0-813f5b9222a8",
+  "pageId": "cfe16047-c9e1-49ba-b7ed-e63281defa1a",
+  "pageTitle": "Rate limits, quotas, and usage dashboards",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7a4af25c-f698-82de-9802-813836dca363",
+      "col_1": "Vercel AI Gateway",
+      "col_2": "https://vercel.com/docs/ai-gateway",
+      "col_3": "Monitor usage and costs across supported models and providers through Vercel's AI Gateway tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b2af25c-f698-836c-be7b-01ba90d13897",
+      "col_1": "OpenRouter Activity",
+      "col_2": "https://openrouter.ai/activity",
+      "col_3": "Review activity and usage for requests routed through OpenRouter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f6af25c-f698-82a0-a957-0113e6139d9b",
+      "col_1": "Cloudflare AI Gateway",
+      "col_2": "https://developers.cloudflare.com/ai-gateway/",
+      "col_3": "Inspect request volume, tokens, and costs through analytics, with caching, rate limiting, retries, and request controls. Cloudflare AI Gateway docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32baf25c-f698-83aa-833e-014f2d2c0c36",
+      "col_1": "Portkey",
+      "col_2": "https://portkey.ai/docs/product/model-catalog/integrations#3-budget-%26-rate-limits",
+      "col_3": "Monitor AI request usage and costs while configuring gateway-level rate limits, routing, and reliability controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-83f6-a470-81da48b43f25",
+      "col_1": "Helicone",
+      "col_2": "https://docs.helicone.ai/",
+      "col_3": "Monitor LLM requests, token usage, latency, and costs through an AI observability platform with gateway capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-82d6-86a6-816af6b43dd7",
+      "col_1": "LiteLLM Usage & Spend Tracking",
+      "col_2": "https://docs.litellm.ai/docs/proxy/cost_tracking",
+      "col_3": "Track usage and spending across supported LLM providers, with centralized budgets, per-key limits, and spend reporting. liteLLM+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abcaf25c-f698-8388-bd02-01d8c1e7fa42",
+      "col_1": "Microsoft Foundry Quotas & Limits",
+      "col_2": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/quotas-limits",
+      "col_3": "Review applicable model quotas, requests per minute, tokens per minute, and quota-increase options for Microsoft Foundry models. Microsoft Learn",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "559af25c-f698-8219-9adb-813e0a78a4f4",
+      "col_1": "Amazon Bedrock Quotas",
+      "col_2": "https://docs.aws.amazon.com/bedrock/latest/userguide/quotas.html",
+      "col_3": "Review model-specific inference quotas, token limits, request limits, and quota-increase options. Amazon Bedrock",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-83f1-b762-81daf9ce45b1",
+      "col_1": "Google Cloud Quotas",
+      "col_2": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/quotas",
+      "col_3": "Review quota limits and request increases for supported generative AI services in Vertex AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-8247-96f3-01eac59e7dca",
+      "col_1": "Anthropic Usage & Cost Reporting",
+      "col_2": "https://support.anthropic.com/en/articles/9534590-cost-and-usage-reporting-in-console",
+      "col_3": "Review Claude API usage and costs by model, API key, and time period in the Anthropic Console. Anthropic Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78aaf25c-f698-82df-acfd-0190618c6a5c",
+      "col_1": "OpenAI Rate Limits",
+      "col_2": "https://platform.openai.com/docs/guides/rate-limits",
+      "col_3": "Understand request and token limits, inspect rate-limit behavior, and implement retries for throttled requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-820b-8e93-0189dd919717",
+      "col_1": "OpenAI Usage Dashboard",
+      "col_2": "https://platform.openai.com/usage",
+      "col_3": "Review API usage, token consumption, and historical usage by project and time period.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

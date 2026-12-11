@@ -1,0 +1,156 @@
+{
+  "slug": "sociallistening",
+  "notionId": "41faf25c-f698-8031-9d30-f3f46f2cc2e7",
+  "dbId": "cf9af25c-f698-837b-b5a1-81bfa0eddb2f",
+  "pageId": "38419e7b-4f6f-41a1-bb10-36a02b5bd728",
+  "pageTitle": "Social Listening & Monitoring Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "367af25c-f698-83c0-953f-01670840d69d",
+      "col_1": "Brandwatch",
+      "col_2": "https://www.brandwatch.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Monitor online conversations, brand mentions, consumer sentiment, trends, and social media insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef4af25c-f698-8368-817d-81b6d74645aa",
+      "col_1": "Awario",
+      "col_2": "https://awario.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Monitor brand mentions, keywords, competitors, and relevant conversations across the web and social media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19eaf25c-f698-83f1-bcf0-81d8b74670c6",
+      "col_1": "Mentionlytics",
+      "col_2": "https://www.mentionlytics.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Monitor brand mentions, competitors, sentiment, keywords, and social media conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "416af25c-f698-83f2-bc64-81049c4188f9",
+      "col_1": "Talkwalker",
+      "col_2": "https://www.talkwalker.com/products/social-listening",
+      "col_3": "Free Trial Available",
+      "col_4": "Analyze social conversations, consumer sentiment, trends, brand mentions, and competitive intelligence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "981af25c-f698-83d4-bf96-014d65cacda3",
+      "col_1": "BrandMentions",
+      "col_2": "https://brandmentions.com/brand-monitoring.php",
+      "col_3": "Free Trial Available",
+      "col_4": "Track brand and competitor mentions across websites, social networks, news, and other online sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3baf25c-f698-839e-8a0b-814bc9a52efc",
+      "col_1": "Mention",
+      "col_2": "https://mention.com/en/brand-management/",
+      "col_3": "Free Trial Available",
+      "col_4": "Track brand mentions, keywords, competitors, and conversations across social media and the web.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e6af25c-f698-82bb-a487-81b42eca5fe8",
+      "col_1": "Meltwater",
+      "col_2": "https://www.meltwater.com/en/capabilities/social-listening",
+      "col_3": "Free Trial Available",
+      "col_4": "Monitor social conversations, media coverage, brand perception, trends, and audience insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "314af25c-f698-8302-b953-018b1472efe4",
+      "col_1": "YouScan",
+      "col_2": "https://youscan.io/",
+      "col_3": "Free Trial Available",
+      "col_4": "Analyze social media mentions using text and visual listening to understand brands, audiences, and trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "207af25c-f698-8214-9ba5-01e5a111a5c2",
+      "col_1": "Brand24",
+      "col_2": "https://brand24.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Monitor brand mentions, keywords, sentiment, reach, and online conversations across multiple sources.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

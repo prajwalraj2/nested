@@ -1,0 +1,138 @@
+{
+  "slug": "xmlui",
+  "notionId": "ff3af25c-f698-8213-bac9-01a3fc82d62e",
+  "dbId": "7b7af25c-f698-8397-a4e4-81b0d158c069",
+  "pageId": "a2d786cf-6dfe-4af1-a18b-997de98014e8",
+  "pageTitle": "Android Views & XML UI Development Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6d0af25c-f698-83ba-afc5-0131211b1d30",
+      "col_1": "AndroidX Flexbox Layout",
+      "col_2": "https://github.com/google/flexbox-layout",
+      "col_3": "Provides CSS Flexbox-inspired layout behavior for Android Views, including wrapping and flexible alignment of items within a container.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f71af25c-f698-8370-ae12-016b91904844",
+      "col_1": "Epoxy",
+      "col_2": "https://github.com/airbnb/epoxy",
+      "col_3": "Airbnb's library for building complex, model-driven RecyclerView screens with reusable components and declarative-style view composition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64eaf25c-f698-836a-bd07-019fef083d43",
+      "col_1": "AndroidX CardView",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/cardview",
+      "col_3": "Adds card-style containers with elevation and rounded corners for organizing content in traditional Android interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a26af25c-f698-83af-ab4f-01311ca1055a",
+      "col_1": "Groupie",
+      "col_2": "https://github.com/lisawray/groupie",
+      "col_3": "Simplifies RecyclerView adapter management with reusable item, section, and expandable-group abstractions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "600af25c-f698-82e5-9d6b-015e92a0005d",
+      "col_1": "AndroidX ViewPager2",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/viewpager2",
+      "col_3": "Supports swipeable pages and horizontal or vertical paging, commonly used for onboarding screens, image galleries, and tabbed interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d70af25c-f698-83d6-8d7a-81a3bb2b2785",
+      "col_1": "FlexboxLayoutManager",
+      "col_2": "https://github.com/google/flexbox-layout",
+      "col_3": "A RecyclerView layout manager that arranges items using Flexbox-style wrapping and alignment, useful for tag lists and dynamically sized collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "988af25c-f698-83a9-9426-812b22ee3acc",
+      "col_1": "AndroidX ConstraintLayout",
+      "col_2": "https://developer.android.com/develop/ui/views/layout/constraint-layout",
+      "col_3": "Flexible layout system for positioning and sizing views relative to one another, reducing deeply nested view hierarchies in XML layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e3af25c-f698-83b0-88be-0157fac63f5b",
+      "col_1": "Material Components for Android",
+      "col_2": "https://github.com/material-components/material-components-android",
+      "col_3": "Google's Material Design component library for the traditional Android View system, with XML-compatible buttons, text fields, app bars, dialogs, and other widgets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "089af25c-f698-8260-af76-8151b7dba923",
+      "col_1": "AndroidX AppCompat",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/appcompat",
+      "col_3": "Provides backward-compatible UI components and APIs, including support for older Android versions and consistent application theming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08baf25c-f698-832a-9d82-8190dcf92100",
+      "col_1": "AndroidX RecyclerView",
+      "col_2": "https://developer.android.com/develop/ui/views/layout/recyclerview",
+      "col_3": "Efficient component for displaying large or changing data collections using reusable item views, custom adapters, and layout managers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

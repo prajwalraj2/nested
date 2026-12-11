@@ -1,0 +1,110 @@
+{
+  "slug": "moodboards",
+  "notionId": "232af25c-f698-8211-b0d9-8197dec707bd",
+  "dbId": "46faf25c-f698-8343-ac29-01968e7a6d17",
+  "pageId": "d4b71da5-7379-42b9-8c7b-b02aef7fdc13",
+  "pageTitle": "Moodboards & Reference Organization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "58caf25c-f698-838c-b9a4-817a82611ff6",
+      "col_1": "Eagle",
+      "col_2": "https://eagle.cool/",
+      "col_3": "Digital asset organizer for images, videos, references, and other creative files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e2af25c-f698-8376-9679-01fb28f7935c",
+      "col_1": "Cosmos",
+      "col_2": "https://www.cosmos.so/",
+      "col_3": "Visual discovery and bookmarking platform for collecting creative inspiration and references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-830b-9800-01b79de6b95e",
+      "col_1": "Are.na",
+      "col_2": "https://www.are.na/",
+      "col_3": "Research and visual collection platform for organizing references into connected channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53daf25c-f698-82ee-935e-81c572f2e8a0",
+      "col_1": "Pinterest",
+      "col_2": "https://www.pinterest.com/",
+      "col_3": "Visual discovery and collection platform for references, styles, environments, and design ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c16af25c-f698-8278-a630-81000d48b940",
+      "col_1": "PureRef",
+      "col_2": "https://www.pureref.com/",
+      "col_3": "Lightweight reference-board tool commonly used by concept artists and 3D artists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "887af25c-f698-83e3-b0e4-014b5bb27780",
+      "col_1": "Milanote",
+      "col_2": "https://milanote.com/",
+      "col_3": "Organizes images, notes, links, and visual research into collaborative moodboards.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

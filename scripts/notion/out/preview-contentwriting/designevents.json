@@ -1,0 +1,103 @@
+{
+  "slug": "designevents",
+  "notionId": "28eaf25c-f698-8331-98e5-01e12b8c0610",
+  "dbId": "181af25c-f698-8299-a7c2-81ffbc5bb261",
+  "pageId": "631580f4-42cf-42f9-977c-5ec2233acbf6",
+  "pageTitle": "Events | Meetups | Conferences",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c2baf25c-f698-825f-82d1-0115c45d36a8",
+      "col_1": "Indian Copy Editor",
+      "col_2": "https://www.copyeditors.in/",
+      "col_3": "The Indian Copyeditors Forum (ICF) is India’s foremost professional collective, dedicated to elevating the craft, sharing knowledge, and fostering a strong network among editorial professionals. Since 2015, we have been the central meeting point where freelancers and in-house experts connect to learn, grow, and set the standard for quality editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0eaf25c-f698-83e5-8904-01d39ed0b89b",
+      "col_1": "Write the Docs",
+      "col_2": "https://www.writethedocs.org/conf/",
+      "col_3": "Global conference series focused on technical writing, documentation, information delivery, content systems, and communication. It also has regional conferences and meetups. (Write the Docs)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "449af25c-f698-83c3-afd5-81c9fc979d42",
+      "col_1": "Content Marketing World",
+      "col_2": "https://www.contentmarketingworld.com/",
+      "col_3": "Major content marketing conference covering content strategy, content creation, storytelling, audience building, content operations, AI, and marketing effectiveness. The 2026 event is scheduled for October 5–7 in Denver. (Content Marketing World)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d00af25c-f698-822e-b3b2-0123da7a72f2",
+      "col_1": "Bangalore Literature Festival",
+      "col_2": "https://bangaloreliteraturefestival.org/",
+      "col_3": "Annual literary festival bringing together writers, authors, readers, publishers, and speakers for conversations, panels, and discussions around literature and storytelling. The 2026 edition is scheduled for December 11–13. (Bangalore Literature Festival (BLF))",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3daf25c-f698-82f6-930e-014008c43542",
+      "col_1": "STC India Annual Summit",
+      "col_2": "https://stcindia.org/all-events",
+      "col_3": "Professional technical communication conference in India covering technical writing, content organizations, documentation, communication, and emerging technologies. The 2026 summit is scheduled for December 4–5 in Bengaluru. (STC India)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

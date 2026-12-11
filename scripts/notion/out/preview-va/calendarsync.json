@@ -1,0 +1,138 @@
+{
+  "slug": "calendarsync",
+  "notionId": "f82af25c-f698-8202-8714-817f25bf5702",
+  "dbId": "61eaf25c-f698-82bb-a672-81f9a8ad1f24",
+  "pageId": "9eb40115-cbc4-4904-ad53-4b01032365fb",
+  "pageTitle": "Calendar synchronization tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "25caf25c-f698-83f4-85a3-018f1cfb4838",
+      "col_1": "Morgen",
+      "col_2": "https://www.morgen.so/",
+      "col_3": "Brings supported calendar accounts and tasks into one planning interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54daf25c-f698-8252-84f8-01ad74885da6",
+      "col_1": "Zoho Calendar",
+      "col_2": "https://www.zoho.com/calendar/",
+      "col_3": "Provides calendar sharing and integrations for connected business workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88caf25c-f698-83a7-9ab8-810938083b28",
+      "col_1": "Apple Calendar",
+      "col_2": "https://www.icloud.com/calendar/",
+      "col_3": "Combines supported calendar accounts in the Apple calendar interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed0af25c-f698-82fc-81be-81d4adbba898",
+      "col_1": "Cronofy",
+      "col_2": "https://www.cronofy.com/",
+      "col_3": "Provides calendar connectivity and scheduling infrastructure for business applications and platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "667af25c-f698-83ef-8a19-815da518d558",
+      "col_1": "Fantastical",
+      "col_2": "https://flexibits.com/fantastical",
+      "col_3": "Consolidates supported calendar accounts into a single calendar application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b66af25c-f698-8263-83f1-01cd6781e9a0",
+      "col_1": "CalendarBridge",
+      "col_2": "https://calendarbridge.com/",
+      "col_3": "Helps synchronize and share availability across supported calendar accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "443af25c-f698-828d-8d6b-01527ea027b2",
+      "col_1": "Reclaim.ai",
+      "col_2": "https://reclaim.ai/",
+      "col_3": "Connects supported calendars and uses availability to organize meetings, tasks, and focus time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43baf25c-f698-83d2-9baf-81e8ab060809",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Can display and share calendars and integrate with many scheduling applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfbaf25c-f698-8220-b435-81b5bfb04808",
+      "col_1": "OneCal",
+      "col_2": "https://www.onecal.io/",
+      "col_3": "Synchronizes calendars across supported providers and provides a unified calendar view.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "150af25c-f698-828d-ac99-8160a40a2a79",
+      "col_1": "Microsoft Outlook Calendar",
+      "col_2": "https://outlook.office.com/calendar/",
+      "col_3": "Supports shared calendars and Microsoft 365 calendar collaboration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "crm",
+  "notionId": "158af25c-f698-836a-be7e-81ea5fee0a6c",
+  "dbId": "19baf25c-f698-83df-b387-81aea50c9a49",
+  "pageId": "1da24ed7-19e7-44f1-af04-20a84fdbfca1",
+  "pageTitle": "Customer Relationship Management (CRM)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "aebaf25c-f698-827b-a237-014af5e5145c",
+      "col_1": "Bitrix24",
+      "col_2": "https://www.bitrix24.com/",
+      "col_3": "Manage contacts, deals, customer communication, and sales workflows in one platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb4af25c-f698-82c8-a614-8182efac69e4",
+      "col_1": "EngageBay",
+      "col_2": "https://www.engagebay.com/",
+      "col_3": "Combine CRM, contact management, sales automation, and marketing features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b9af25c-f698-83c3-97db-815559828141",
+      "col_1": "Bigin by Zoho CRM",
+      "col_2": "https://www.bigin.com/",
+      "col_3": "Provide a simpler pipeline-focused CRM for small businesses and growing teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86caf25c-f698-82ae-bded-01fa4ece3d11",
+      "col_1": "monday CRM",
+      "col_2": "https://monday.com/crm",
+      "col_3": "Customize sales pipelines, contact records, deal tracking, and CRM workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d1af25c-f698-82b7-8224-014248b071a2",
+      "col_1": "Microsoft Dynamics 365 Sales",
+      "col_2": "https://www.microsoft.com/en-us/dynamics-365/products/sales",
+      "col_3": "Manage customer accounts, sales opportunities, relationship data, and sales workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4aaf25c-f698-83ce-a65c-818e9d914485",
+      "col_1": "Kylas CRM",
+      "col_2": "https://kylas.io/",
+      "col_3": "Provide sales CRM and pipeline management designed for growing businesses, including Indian teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96faf25c-f698-8309-b325-01b7da00bf98",
+      "col_1": "Freshsales",
+      "col_2": "https://www.freshworks.com/crm/sales/",
+      "col_3": "Manage customer contacts, sales pipelines, lead scoring, and sales engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6faaf25c-f698-8339-9137-014326d6c4d9",
+      "col_1": "Odoo CRM",
+      "col_2": "https://www.odoo.com/app/crm",
+      "col_3": "Track leads, opportunities, customer interactions, and sales pipeline activities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "286af25c-f698-8337-8941-0135ea73fef6",
+      "col_1": "Pipedrive",
+      "col_2": "https://www.pipedrive.com/",
+      "col_3": "Track leads, manage sales pipelines, and organize follow-ups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42eaf25c-f698-82d2-8a81-8165deab1b59",
+      "col_1": "SugarCRM",
+      "col_2": "https://www.sugarcrm.com/",
+      "col_3": "Manage customer data, sales processes, and customer relationship workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "433af25c-f698-8228-8eb0-0133317332c9",
+      "col_1": "Zoho CRM",
+      "col_2": "https://www.zoho.com/crm/",
+      "col_3": "Manage leads, contacts, deals, sales activities, and customer communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb7af25c-f698-828b-8abf-81ac7788cb55",
+      "col_1": "Nimble",
+      "col_2": "https://www.nimble.com/",
+      "col_3": "Organize contact information, relationship histories, and sales follow-ups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3edaf25c-f698-8221-a042-01627083cca4",
+      "col_1": "Salesforce Sales Cloud",
+      "col_2": "https://www.salesforce.com/sales/",
+      "col_3": "Manage customer relationships, sales opportunities, accounts, and sales processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb2af25c-f698-8210-8ed0-01d68e78e296",
+      "col_1": "Insightly",
+      "col_2": "https://www.insightly.com/",
+      "col_3": "Manage customer relationships, sales opportunities, projects, and business processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b88af25c-f698-826f-88d9-810e89473946",
+      "col_1": "HubSpot CRM",
+      "col_2": "https://www.hubspot.com/products/crm",
+      "col_3": "Manage contacts, companies, deals, sales pipelines, and customer interactions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

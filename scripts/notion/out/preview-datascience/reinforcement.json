@@ -1,0 +1,145 @@
+{
+  "slug": "reinforcement",
+  "notionId": "84eaf25c-f698-8295-a9d5-0119a7986b5b",
+  "dbId": "02eaf25c-f698-830d-91d5-010d0ffaed30",
+  "pageId": "87579fcd-c4f8-4814-a753-9c6539288d6d",
+  "pageTitle": "Reinforcement Learning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bdbaf25c-f698-82fc-97ce-8158844ad9e2",
+      "col_1": "PettingZoo",
+      "col_2": "https://pettingzoo.farama.org/",
+      "col_3": "Standardized environments for multi-agent reinforcement learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "101af25c-f698-8326-9647-81f3cd63a103",
+      "col_1": "MiniGrid",
+      "col_2": "https://minigrid.farama.org/",
+      "col_3": "Lightweight grid-world environments for RL experiments and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2eaf25c-f698-8211-8bfb-810e632f7429",
+      "col_1": "DeepMind Acme",
+      "col_2": "https://github.com/google-deepmind/acme",
+      "col_3": "Research framework for building and testing reinforcement learning agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "318af25c-f698-827d-9cc3-0190c283a782",
+      "col_1": "PFRL",
+      "col_2": "https://github.com/pfnet/pfrl",
+      "col_3": "PyTorch-based deep reinforcement learning library; verify maintenance and compatibility before selecting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "815af25c-f698-8381-9772-814ca83b5ad4",
+      "col_1": "Tianshou",
+      "col_2": "https://tianshou.org/",
+      "col_3": "Deep reinforcement learning library built around PyTorch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ebaf25c-f698-832a-ae9b-01dc9e79b561",
+      "col_1": "Ray RLlib",
+      "col_2": "https://docs.ray.io/en/latest/rllib/",
+      "col_3": "Scalable reinforcement learning library for distributed training and varied application environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de0af25c-f698-830e-a0bf-81678fb60086",
+      "col_1": "TorchRL",
+      "col_2": "https://pytorch.org/rl/",
+      "col_3": "PyTorch library for RL environments, policies, data collection, and training components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0faf25c-f698-8258-b67b-01e1207e3fdd",
+      "col_1": "CleanRL",
+      "col_2": "https://cleanrl.dev/",
+      "col_3": "Single-file implementations designed to make RL algorithms easier to inspect and reproduce.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "865af25c-f698-83ea-a429-01cdca0c1e6b",
+      "col_1": "Stable-Baselines3",
+      "col_2": "https://stable-baselines3.readthedocs.io/",
+      "col_3": "Reliable PyTorch implementations of popular reinforcement learning algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ecaf25c-f698-836e-a441-81349f1663b3",
+      "col_1": "Gymnasium",
+      "col_2": "https://gymnasium.farama.org/",
+      "col_3": "Standard API and environments for developing and evaluating reinforcement learning agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-828b-a1c7-0145560bb5db",
+      "col_1": "Brax",
+      "col_2": "https://github.com/google/brax",
+      "col_3": "JAX-based physics simulation and reinforcement learning research framework.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

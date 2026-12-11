@@ -1,0 +1,133 @@
+{
+  "slug": "visualscripting",
+  "notionId": "a4caf25c-f698-83d6-862e-01b49ff632a9",
+  "dbId": "ad0af25c-f698-82de-8951-01011fcfb37b",
+  "pageId": "67c77100-e52c-449d-a6e3-48ba6192c462",
+  "pageTitle": "Visual Scripting Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "71aaf25c-f698-824a-8474-81ae63316a36",
+      "col_1": "GDevelop Events",
+      "col_2": "https://wiki.gdevelop.io/gdevelop5/events/",
+      "col_3": "Event-based visual logic system using conditions and actions to define gameplay behavior. Supports reusable behaviors and optional JavaScript for more advanced functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "394af25c-f698-83bf-9bcd-012b07c879d9",
+      "col_1": "GameMaker Drag and Drop",
+      "col_2": "https://gamemaker.io/",
+      "col_3": "GameMaker's visual Drag and Drop workflow lets developers assemble game logic using actions and events, with the option to use GML for more advanced control. Particularly useful for 2D games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32faf25c-f698-82ed-aaa1-816030a7a6f0",
+      "col_1": "Armory3D Logic Nodes",
+      "col_2": "https://armory3d.org/",
+      "col_3": "Node-based logic workflow for the Blender-integrated Armory3D engine. Useful for connecting gameplay behavior to objects and scenes in a 3D development workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7aaf25c-f698-8365-a535-812e70f8e578",
+      "col_1": "RPG Maker Event System",
+      "col_2": "https://www.rpgmakerweb.com/",
+      "col_3": "Event commands let creators build dialogue, quests, battles, cutscenes, and world interactions without writing code for every event. Best suited to RPG-style games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27eaf25c-f698-8325-ab99-810a5f96428a",
+      "col_1": "Construct 3 Event Sheets",
+      "col_2": "https://www.construct.net/en/make-games/manuals/construct-3",
+      "col_3": "Visual event sheets let developers create gameplay logic through conditions, actions, and event groups, with JavaScript available for custom behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e1af25c-f698-82cc-bfab-01b44152266b",
+      "col_1": "UPBGE Logic Nodes",
+      "col_2": "https://upbge.org/docs/latest/manual/logic_nodes/index.html",
+      "col_3": "Node-based game logic system for UPBGE, a Blender-based game engine. Provides visual nodes for gameplay, input, physics, animation, networking, and UI.\n\nUPBGE Manual\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c91af25c-f698-823d-a5ce-01bfca00f20c",
+      "col_1": "Flax Engine Visual Scripting",
+      "col_2": "https://docs.flaxengine.com/manual/scripting/visual/index.html",
+      "col_3": "Built-in visual scripting environment with API access, debugging, hot reloading, and integration with C# and C++ classes. Useful for rapid prototyping and mixed visual/code workflows.\n\nFlax Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d0af25c-f698-82a7-87e7-0150b68ddc9d",
+      "col_1": "Unreal Engine Blueprints",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/blueprints-visual-scripting-in-unreal-engine",
+      "col_3": "Full visual scripting system for creating gameplay mechanics, object behaviors, interactions, UI logic, and reusable gameplay classes through connected nodes. Can work alongside C++.\n\nEpic Developer Community\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2baaf25c-f698-832e-a9b2-81a257411107",
+      "col_1": "Unity Visual Scripting",
+      "col_2": "https://docs.unity.com/en-us/engine/visual-scripting",
+      "col_3": "Node-based system for building gameplay logic, event flows, and prototypes inside Unity without writing every behavior in C#. Supports custom nodes and integration with code-based projects.\n\nUnity Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1caf25c-f698-8329-a3c3-0190ef9b85d4",
+      "col_1": "Godot Orchestrator",
+      "col_2": "https://github.com/CraterCrash/godot-orchestrator",
+      "col_3": "Community-developed visual scripting solution for Godot, with reusable functions, logic and flow-control nodes, and integration with Godot scenes and scripts.\n\nGodot Asset Library",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

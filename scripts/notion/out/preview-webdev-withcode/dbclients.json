@@ -1,0 +1,208 @@
+{
+  "slug": "dbclients",
+  "notionId": "49eaf25c-f698-8237-9215-8198d0a02aaf",
+  "dbId": "4e7af25c-f698-826a-8c78-81db60ca7d68",
+  "pageId": "e68fb2b3-39b6-4485-b03a-a11cfe59bdc0",
+  "pageTitle": "Database GUIs & Query Clients",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b84af25c-f698-83d1-aeec-01e67f1b0f9c",
+      "col_1": "MongoDB Compass",
+      "col_2": "https://www.mongodb.com/products/tools/compass",
+      "col_3": "Official graphical interface for MongoDB, supporting document browsing, aggregation pipelines, query construction, and schema exploration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "458af25c-f698-8228-b60f-81a25a6cfc1b",
+      "col_1": "MySQL Workbench",
+      "col_2": "https://www.mysql.com/products/workbench/",
+      "col_3": "Official MySQL graphical tool for SQL development, database administration, schema modeling, and database migration workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d95af25c-f698-8291-b20d-81afddde4159",
+      "col_1": "pgAdmin",
+      "col_2": "https://www.pgadmin.org/",
+      "col_3": "Open-source administration and query tool specifically for PostgreSQL, with database object management, SQL execution, and server monitoring features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0aeaf25c-f698-839f-ab73-813ca86aac41",
+      "col_1": "HeidiSQL",
+      "col_2": "https://www.heidisql.com/",
+      "col_3": "Lightweight Windows database client for browsing tables, running queries, editing records, and managing supported database servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99daf25c-f698-83a6-b206-81c0869f50a5",
+      "col_1": "DbGate",
+      "col_2": "https://dbgate.org/",
+      "col_3": "Open-source database client with desktop and web options, supporting SQL databases and several other data stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ddaf25c-f698-8376-9dfa-81a5339f2aee",
+      "col_1": "DbVisualizer",
+      "col_2": "https://www.dbvis.com/",
+      "col_3": "Cross-platform database client for querying, visualizing, and administering many database systems through a unified interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a1af25c-f698-83ef-b3db-01c04db468c4",
+      "col_1": "SQLite Browser (DB Browser for SQLite)",
+      "col_2": "https://sqlitebrowser.org/",
+      "col_3": "Open-source visual tool for creating, inspecting, editing, and querying SQLite database files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a11af25c-f698-825d-8338-81a9dc808390",
+      "col_1": "SQLiteStudio",
+      "col_2": "https://sqlitestudio.pl/",
+      "col_3": "Free graphical management tool for SQLite databases, with table editing, SQL execution, and database structure inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03aaf25c-f698-8220-80a9-01c30ed7a1be",
+      "col_1": "Postico 2",
+      "col_2": "https://eggerapps.at/postico2/",
+      "col_3": "Native macOS PostgreSQL client with a visual table editor and a streamlined interface for browsing and querying data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b5af25c-f698-823e-9766-81c21f14214d",
+      "col_1": "TablePlus",
+      "col_2": "https://tableplus.com/",
+      "col_3": "Desktop database client with a streamlined interface for managing connections, querying data, editing records, and inspecting database structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-8250-a0ab-817b84f55575",
+      "col_1": "Redis Insight",
+      "col_2": "https://redis.io/insight/",
+      "col_3": "Graphical tool for inspecting Redis data, running commands, exploring keys, and analyzing Redis performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d0af25c-f698-83b1-9c31-81dbb591ed69",
+      "col_1": "Navicat",
+      "col_2": "https://www.navicat.com/",
+      "col_3": "Commercial database management suite with visual query tools, data modeling, data transfer, and synchronization features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "956af25c-f698-8231-ab50-01c556255b50",
+      "col_1": "Beekeeper Studio",
+      "col_2": "https://www.beekeeperstudio.io/",
+      "col_3": "Modern database client with a SQL editor, table browsing, query history, and support for common relational databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1aaf25c-f698-8242-9895-81db3d662f07",
+      "col_1": "CloudBeaver",
+      "col_2": "https://dbeaver.com/cloudbeaver/",
+      "col_3": "Web-based database management interface that allows users to connect to and work with databases through a browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fafaf25c-f698-82de-afc8-813343568840",
+      "col_1": "Adminer",
+      "col_2": "https://www.adminer.org/",
+      "col_3": "Lightweight, single-file web-based database management tool supporting multiple database systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "949af25c-f698-8235-ac8a-019d98de1efc",
+      "col_1": "JetBrains DataGrip",
+      "col_2": "https://www.jetbrains.com/datagrip/",
+      "col_3": "Database IDE with intelligent SQL completion, query analysis, schema navigation, and database refactoring tools for developers working with SQL regularly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76faf25c-f698-82b4-b063-016894da5042",
+      "col_1": "phpMyAdmin",
+      "col_2": "https://www.phpmyadmin.net/",
+      "col_3": "Browser-based administration tool for MySQL and MariaDB, commonly used for managing databases on web hosting environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "958af25c-f698-833e-8735-017bd2818266",
+      "col_1": "DBeaver",
+      "col_2": "https://dbeaver.io/",
+      "col_3": "Cross-platform database client supporting a wide range of relational databases, with SQL editing, data browsing, schema inspection, and import/export features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12aaf25c-f698-8256-b4c3-819501994c46",
+      "col_1": "Oracle SQL Developer",
+      "col_2": "https://www.oracle.com/database/sqldeveloper/",
+      "col_3": "Oracle database client for SQL and PL/SQL development, schema browsing, query execution, and database administration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "373af25c-f698-83bd-914b-0151c406df4a",
+      "col_1": "SQL Server Management Studio (SSMS)",
+      "col_2": "https://learn.microsoft.com/en-us/ssms/",
+      "col_3": "Microsoft's administration and query environment for SQL Server, providing database management, T-SQL editing, and execution-plan inspection.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

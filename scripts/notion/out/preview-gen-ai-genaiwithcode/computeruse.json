@@ -1,0 +1,173 @@
+{
+  "slug": "computeruse",
+  "notionId": "43daf25c-f698-821a-929e-813e7d629444",
+  "dbId": "3b3af25c-f698-82ce-8543-018515af7321",
+  "pageId": "9ff0b01f-f134-4bbd-a2b4-585dca9adcf8",
+  "pageTitle": "Browser and computer-use tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "69baf25c-f698-82a7-b65c-81fc13bcdcfb",
+      "col_1": "Anthropic Browser Use SDK",
+      "col_2": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/browser-use-sdk",
+      "col_3": "Integrate browser interaction into Claude-based agents using supported browser toolsets and drivers. Useful when browser tasks are part of a broader agent workflow. Claude Platform Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3daf25c-f698-8209-9e03-01c6a5feea97",
+      "col_1": "Anthropic Computer Use",
+      "col_2": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+      "col_3": "Build Claude-powered workflows that interact with graphical desktop environments through screenshots and computer actions. Requires an execution environment and appropriate controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adfaf25c-f698-8237-83fd-017c78b7edd4",
+      "col_1": "OpenAI Computer Use",
+      "col_2": "https://developers.openai.com/api/docs/guides/tools-computer-use",
+      "col_3": "Learn to build agents that use screenshots and computer interactions to operate graphical interfaces. Useful for tasks that cannot be handled through a straightforward API or DOM-based browser automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "135af25c-f698-83f9-876b-817ca84edb43",
+      "col_1": "Firecrawl",
+      "col_2": "https://www.firecrawl.dev/",
+      "col_3": "Web crawling and content-extraction API that converts webpages into formats suitable for AI applications. Better for retrieving website content at scale than for interacting with complex authenticated interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e0af25c-f698-83c4-9340-81d3fb84d854",
+      "col_1": "Browserless",
+      "col_2": "https://www.browserless.io/",
+      "col_3": "Hosted headless-browser infrastructure with browser automation and browser connectivity options. Useful when you need remote browser sessions without managing browser servers yourself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a6af25c-f698-8272-83c6-01891bfdd7a1",
+      "col_1": "Selenium",
+      "col_2": "https://www.selenium.dev/",
+      "col_3": "Established browser automation framework with broad language and browser support. Useful for integrating browser actions into existing test infrastructure or custom automation systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d8af25c-f698-8201-8638-01facb3711fb",
+      "col_1": "Skyvern",
+      "col_2": "https://www.skyvern.com/",
+      "col_3": "AI-powered browser automation for web workflows such as navigating websites and completing forms. Worth evaluating for workflows where page layouts change or traditional selectors are brittle.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23faf25c-f698-83fd-9a22-0152b485c164",
+      "col_1": "Chrome DevTools MCP",
+      "col_2": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "col_3": "MCP server for browser inspection and interaction using Chrome DevTools capabilities. Useful for coding agents that need to inspect live pages, console output, network activity, and browser state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d6af25c-f698-834b-be21-81f01714178f",
+      "col_1": "Chrome DevTools Protocol",
+      "col_2": "https://developer.chrome.com/docs/devtools/protocol/",
+      "col_3": "Low-level protocol for inspecting and controlling Chromium-based browsers. Useful when building custom browser drivers, debugging agents, or implementing advanced browser integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "713af25c-f698-8290-9825-01c7ab32b4ee",
+      "col_1": "Playwright MCP",
+      "col_2": "https://github.com/microsoft/playwright-mcp",
+      "col_3": "MCP server that exposes browser automation capabilities to compatible AI clients and coding assistants. Useful for agents that need to interact with webpages through browser tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b9af25c-f698-839a-b70b-018501ef050a",
+      "col_1": "Puppeteer",
+      "col_2": "https://pptr.dev/",
+      "col_3": "JavaScript and Node.js library for controlling Chrome or Firefox. Useful for custom browser agents, page inspection, screenshots, and web data extraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "873af25c-f698-83de-916a-01bc31ddb1c1",
+      "col_1": "Browserbase",
+      "col_2": "https://www.browserbase.com/",
+      "col_3": "Hosted browser infrastructure for running browser automation and agents in managed sessions. Pairs with Stagehand for cloud-based execution and operational tooling. Browserbase+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "771af25c-f698-82f1-80fa-81734f72e535",
+      "col_1": "Browser Use",
+      "col_2": "https://browser-use.com/",
+      "col_3": "Open-source Python browser-agent framework that lets an LLM carry out multi-step web tasks from natural-language instructions. Useful for research agents and web workflows. Browser Use+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b97af25c-f698-823d-ab61-8131a7964b79",
+      "col_1": "Stagehand",
+      "col_2": "https://www.stagehand.dev/",
+      "col_3": "Open-source browser-agent SDK built around natural-language actions, observation, and structured extraction, with Playwright-style APIs. Supports TypeScript, Python, and Go. Browserbase+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d4af25c-f698-82a9-8e52-81a8c1eb1a9f",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Cross-browser automation framework for Chromium, Firefox, and WebKit. Excellent for reliable navigation, form filling, structured extraction, and browser-based testing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "mapgenerators",
+  "notionId": "965af25c-f698-82ce-8321-81bc9a055e8d",
+  "dbId": "e9daf25c-f698-83f6-b4cf-81282d4d3cc8",
+  "pageId": "082b5d75-cdef-4d5a-8cc3-0086199707ba",
+  "pageTitle": "Dungeon, Map & Room Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "773af25c-f698-83c2-a586-01a0218f0bdd",
+      "col_1": "Dungeon Template Library",
+      "col_2": "https://store.godotengine.org/asset/jake-cattrall/dtl/",
+      "col_3": "Reusable procedural map-generation algorithms",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "332af25c-f698-83b4-92c8-81769daecc93",
+      "col_1": "Wave Function Collapse",
+      "col_2": "https://github.com/mxgmn/WaveFunctionCollapse",
+      "col_3": "Rule-constrained tile and room layouts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b8af25c-f698-8285-ba74-019cc2704815",
+      "col_1": "Dungeon Forge",
+      "col_2": "https://github.com/Hatsume0202/dungeon-forge",
+      "col_3": "Procedural dungeon generation in TypeScript",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d16af25c-f698-8303-a9cc-816246370cf5",
+      "col_1": "Dungeon-Generator",
+      "col_2": "https://github.com/Adrian104/Dungeon-Generator",
+      "col_3": "Open-source BSP-based dungeon maps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b0af25c-f698-8275-ac79-01e4315ce04a",
+      "col_1": "Dungeon Architect",
+      "col_2": "https://dungeonarchitect.dev/",
+      "col_3": "Production-oriented procedural levels in Unreal and Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a1af25c-f698-83a3-9d08-01dd8c7ef614",
+      "col_1": "Godot ProcGen",
+      "col_2": "https://godotengine.org/asset-library/asset/4672",
+      "col_3": "2D dungeon and cave generation in Godot",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

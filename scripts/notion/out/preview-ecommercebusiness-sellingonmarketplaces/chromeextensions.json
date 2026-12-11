@@ -1,0 +1,201 @@
+{
+  "slug": "chromeextensions",
+  "notionId": "a30af25c-f698-837d-a3e2-81ced24693aa",
+  "dbId": "fcaaf25c-f698-838d-bfd3-816f7d215577",
+  "pageId": "e07eb657-8999-40ba-b77f-c6156a912a7c",
+  "pageTitle": "Chrome Extensions",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Extension Name",
+      "notionName": "Extension Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "1f6af25c-f698-82a7-8ce0-81e0fde1f8bc",
+      "col_1": "AMZ Search Suggestion Expander",
+      "col_2": "https://chromewebstore.google.com/detail/amz-search-suggestion-exp/keceadldkmdcnpbhobknmelonelcognh",
+      "col_3": "Expands Amazon search bar autocomplete results to uncover hidden long-tail keywords before and after your seed search term.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "324af25c-f698-8297-9ff8-0106662b2d7a",
+      "col_1": "SellerApp",
+      "col_2": "https://chromewebstore.google.com/detail/sellerapp-supercharge-you/lofbbfcpljahnhgncgommcbkckdbjdof",
+      "col_3": "Delivers real-time Product Intelligence, Market Opportunity Scores, reverse-ASIN keyword ideas, and review extraction across global Amazon stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20daf25c-f698-8229-a504-81c12378adbf",
+      "col_1": "Seller Lens by Flipkart",
+      "col_2": "https://chromewebstore.google.com/detail/seller-lens-by-flipkart/ojboogfmlehbcggdlbgacckibolpmcdh",
+      "col_3": "Official Flipkart Chrome extension revealing live search demand, category sales rank, top keywords, price history, and net settlement estimates.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d2baf25c-f698-8270-9ad7-01993d6cb1ac",
+      "col_1": "Keepa - Amazon Price Tracker",
+      "col_2": "https://chromewebstore.google.com/detail/keepa-amazon-price-tracke/neebplgakaahbhdphmkckjjcegoiijjo",
+      "col_3": "Embeds interactive historical price, Buy Box, offer count, and sales-rank charts directly onto Amazon product pages across global marketplaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0aaf25c-f698-831b-baa7-014f1b083dc2",
+      "col_1": "Product History Price Tracker for Flipkart & Amazon",
+      "col_2": "https://chromewebstore.google.com/detail/product-history-price-tra/fklpaapbkffbdfnjificoohcofjfbkcf",
+      "col_3": "Displays historical price trends on Amazon India, Flipkart, Myntra, and Ajio product pages to evaluate deal timing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5b1af25c-f698-8264-9966-815a7f55e958",
+      "col_1": "Jungle Scout",
+      "col_2": "https://chromewebstore.google.com/detail/bckjlihkmgolmgkchbpiponapgjenaoa",
+      "col_3": "Product research overlay displaying estimated monthly sales, revenue, BSR, listing quality scores, and Opportunity Scores on Amazon pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e92af25c-f698-8385-ad17-0137a654ce6e",
+      "col_1": "Price History - Price Tracker & Alerts",
+      "col_2": "https://chromewebstore.google.com/detail/price-history-price-track/agccifdcgciljchfofenkoboeehkmjkl",
+      "col_3": "Tracks historical price charts, verifies genuine discounts, and sends price-drop alerts across Amazon India, Flipkart, Croma, and 1,000+ stores.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d6faf25c-f698-8225-8460-814b1c6803ff",
+      "col_1": "Helium 10",
+      "col_2": "https://chromewebstore.google.com/detail/njmehopjdpcckochcggncklnlmikcbnb",
+      "col_3": "Multi-tool Amazon and Walmart seller suite featuring Xray market validation, keyword demand metrics, profitability calculators, and review insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "513af25c-f698-8382-a678-013c8dcb5b1c",
+      "col_1": "Meesho Supplier Analytics",
+      "col_2": "https://chromewebstore.google.com/detail/meesho-supplier-analytics/ahehgokhbchmnncbpdpdkpjgbdmoncil",
+      "col_3": "Browser-based analytics tool for Meesho suppliers that parses order reports, returns, settlements, and SKU-level profit margins locally.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0eeaf25c-f698-82ad-80ec-012a71d61376",
+      "col_1": "AMZScout PRO Extension",
+      "col_2": "https://chromewebstore.google.com/detail/amazon-product-finder-amz/njopapoodmifmcogpingplfphojnfeea",
+      "col_3": "Provides monthly sales estimates, niche scores, competitor stock levels, and FBA fee calculators directly on Amazon search pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5baf25c-f698-82eb-85ff-8165930bf052",
+      "col_1": "Meesho Shipping Cost Optimizer",
+      "col_2": "https://chromewebstore.google.com/detail/meesho-shipping-optimizer/pbffgefemgkeekogogachaajfhccibck",
+      "col_3": "Tests product image variations against Meesho's shipping slab calculator to identify lower shipping fee tiers and autofill catalog listings.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f9caf25c-f698-82d7-9fed-01d6058e18e1",
+      "col_1": "SmartScout - Amazon Product Research",
+      "col_2": "https://chromewebstore.google.com/detail/smartscout-amazon-product/alpflfmdjiahalhohgocfmiioaegknen",
+      "col_3": "Evaluates Amazon brands, subcategories, traffic estimates, and seller competition directly inside Amazon search and product pages.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d35af25c-f698-828a-85bd-81c7ecb184ae",
+      "col_1": "Flipkart Order Analyzer",
+      "col_2": "https://chromewebstore.google.com/detail/flipkart-order-analyzer/mcpflafdobpbfojllbpbciphhgknnjje",
+      "col_3": "Analyzes Flipkart order history and enables fast one-click repurchasing during major sale events like Big Billion Days.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a45af25c-f698-82f7-ae79-01b0ea53c798",
+      "col_1": "SellerSprite - Amazon Research Tool",
+      "col_2": "https://chromewebstore.google.com/detail/sellersprite-amazon-resea/lnbmbgocenenhhhdojdielgnmeflbnfb",
+      "col_3": "On-page Amazon product research extension offering BSR tracking, keyword mining, AI review analysis, and FBA profitability estimates.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "360af25c-f698-82ce-8f82-81ec9efbfc65",
+      "col_1": "Find Your Product on Meesho",
+      "col_2": "https://chromewebstore.google.com/detail/find-your-product-on-mees/bdomjjhommgdcloeakonnkjlggdodald",
+      "col_3": "Adds a quick-launch button inside the Meesho supplier portal to open and verify your live customer-facing product listings.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fa1af25c-f698-820b-8745-8148eb256c40",
+      "col_1": "SellerAmp SAS - Amazon FBA Analysis Tool",
+      "col_2": "https://chromewebstore.google.com/detail/selleramp-sas-amazon-fba/kidmffepbniamfbibhfgdakkggchipjl",
+      "col_3": "All-in-one arbitrage and wholesale sourcing overlay providing ROI/profit calculators, Buy Box analysis, eligibility checks, and IP alerts.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "efeaf25c-f698-8352-af02-8108ef2deea0",
+      "col_1": "BuyFast - Amazon Flipkart Auto Checkout",
+      "col_2": "https://chromewebstore.google.com/detail/buyfast-amazon-flipkart-p/mgfjhemcdajioedmohajjeanpkdeilll",
+      "col_3": "Automates one-click checkout during Amazon India and Flipkart flash sales alongside built-in price history charts and coupon application.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3b4af25c-f698-83a5-98cf-0133341286e4",
+      "col_1": "DS Amazon Quick View",
+      "col_2": "https://chromewebstore.google.com/detail/ds-amazon-quick-view/jkompbllimaoekaogchhkmkdogpkhojg",
+      "col_3": "Displays Best Sellers Rank (BSR), ASIN, FBA seller counts, and \"Sold by Amazon\" flags directly on Amazon search result pages.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "875af25c-f698-8321-beaa-8185011d8724",
+      "col_1": "AliPrice Search by Image for Flipkart",
+      "col_2": "https://chromewebstore.google.com/detail/fjkdkdekdlpijnkcocglmmengdkoklmg",
+      "col_3": "Right-click any Flipkart product image to find similar items across sourcing platforms and view 3- to 6-month price history charts.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

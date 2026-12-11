@@ -1,0 +1,124 @@
+{
+  "slug": "lipsync",
+  "notionId": "cfaaf25c-f698-82fd-824a-01e2e0b08636",
+  "dbId": "dc2af25c-f698-82eb-b878-810fca768cb7",
+  "pageId": "dfc7a33d-03d8-4300-893e-cabd4dad8739",
+  "pageTitle": "Facial Animation & Lip Sync",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fdcaf25c-f698-8378-a83e-8119b0e33dea",
+      "col_1": "Reallusion AccuLips",
+      "col_2": "https://www.reallusion.com/iclone/",
+      "col_3": "Dialogue-based lip-sync editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a5af25c-f698-8285-bb17-013198e652ff",
+      "col_1": "Faceware",
+      "col_2": "https://facewaretech.com/",
+      "col_3": "Actor-driven facial performance capture",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-82df-9f7f-81d103a3dc6a",
+      "col_1": "Oculus LipSync",
+      "col_2": "https://developers.meta.com/horizon/documentation/unity/audio-ovrlipsync-unity/",
+      "col_3": "Real-time audio-driven mouth movement",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "753af25c-f698-8306-811d-8192655df28e",
+      "col_1": "MetaHuman Animator",
+      "col_2": "https://www.metahuman.com/animate",
+      "col_3": "High-quality facial capture for Unreal Engine characters",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c19af25c-f698-8273-be01-813a4d5a4d91",
+      "col_1": "Rhubarb Lip Sync",
+      "col_2": "https://github.com/DanielSWolf/rhubarb-lip-sync",
+      "col_3": "Free, open-source lip-sync timing for 2D animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "661af25c-f698-8392-babf-81e3c0a9ebd3",
+      "col_1": "SALSA LipSync Suite",
+      "col_2": "https://crazyminnowstudio.com/",
+      "col_3": "Dialogue lip-sync and procedural expressions in Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e71af25c-f698-82a7-9a89-818ec2575486",
+      "col_1": "NVIDIA Audio2Face-3D",
+      "col_2": "https://developer.nvidia.com/ace",
+      "col_3": "AI-generated 3D facial animation from speech",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e1af25c-f698-8258-883d-01c85bf6b2fd",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Custom facial rigs and manual expression animation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

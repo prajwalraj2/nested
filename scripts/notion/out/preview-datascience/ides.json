@@ -1,0 +1,117 @@
+{
+  "slug": "ides",
+  "notionId": "35eaf25c-f698-8296-997f-81e574eabf95",
+  "dbId": "b26af25c-f698-8270-833f-01c9ae89ffa0",
+  "pageId": "933a71b8-a4ab-4feb-8e6d-ebcf9690b269",
+  "pageTitle": "IDEs & Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bc9af25c-f698-82b8-80e7-01f8580d7ce5",
+      "col_1": "PyCharm",
+      "col_2": "https://www.jetbrains.com/pycharm/",
+      "col_3": "Python-focused IDE with debugging, testing, code navigation, environment management, and development tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-82d5-aeb6-81b45ee07430",
+      "col_1": "Positron",
+      "col_2": "https://positron.posit.co/",
+      "col_3": "Data science IDE from Posit built around Python and R workflows, with integrated support for notebooks, data, and development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2adaf25c-f698-83da-98f9-810b4c2b0ca0",
+      "col_1": "Spyder",
+      "col_2": "https://www.spyder-ide.org/",
+      "col_3": "Python IDE designed specifically for scientific computing, data analysis, and interactive development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0caf25c-f698-8252-a9ec-81d7aaef5ec4",
+      "col_1": "JupyterLab",
+      "col_2": "https://jupyter.org/",
+      "col_3": "Web-based development environment combining notebooks, code, terminals, data exploration, and interactive computing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f73af25c-f698-82f9-bf3c-01f815850e1b",
+      "col_1": "RStudio",
+      "col_2": "https://posit.co/products/open-source/rstudio/",
+      "col_3": "IDE designed for R development, statistical analysis, visualization, and reproducible data science workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d5af25c-f698-82c7-a821-81fb503f0aca",
+      "col_1": "Visual Studio Code",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Lightweight, extensible code editor widely used for Python, data science, notebooks, SQL, and general development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c43af25c-f698-83a4-8a82-8110d3857f86",
+      "col_1": "Visual Studio",
+      "col_2": "https://visualstudio.microsoft.com/",
+      "col_3": "Full-featured IDE for .NET and C++ development, useful for performance-oriented data and ML applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

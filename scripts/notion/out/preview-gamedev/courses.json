@@ -1,0 +1,212 @@
+{
+  "slug": "courses",
+  "notionId": "f2eaf25c-f698-8276-bf53-813ab427a26a",
+  "dbId": "fb0af25c-f698-835b-9050-0167184e9718",
+  "pageId": "151c9012-8834-4cb0-835b-1542fe7ab45c",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d6faf25c-f698-824b-b08f-81581e99f02a",
+      "col_1": "HeartBeast",
+      "col_2": "https://www.heartgamedev.com/",
+      "col_3": "Paid Course",
+      "col_4": "Game-development education with strong coverage of Godot, 2D games, RPGs, and gameplay programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "112af25c-f698-8239-8092-01385b5a5999",
+      "col_1": "GDQuest",
+      "col_2": "https://www.gdquest.com/",
+      "col_3": "Paid Course",
+      "col_4": "Structured Godot education covering GDScript, 2D/3D game development, programming, architecture, and game projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38baf25c-f698-835c-87f7-010283fd6ca8",
+      "col_1": "Unreal Sensei Courses",
+      "col_2": "https://www.unrealsensei.com/courses",
+      "col_3": "Paid Course",
+      "col_4": "Unreal Engine learning focused on environments, level creation, Blueprints, and building complete game projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90caf25c-f698-82a3-8fcd-816f747de4ed",
+      "col_1": "CS50's Introduction to Game Development",
+      "col_2": "https://pll.harvard.edu/course/cs50s-introduction-game-development",
+      "col_3": "Free to Audit",
+      "col_4": "Learn about the development of 2D and 3D interactive games in this hands-on course, as you explore the design of games such as Super Mario Bros., Pokémon, Angry Birds, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e8af25c-f698-82a9-8e31-8117ba179667",
+      "col_1": "Vertex School",
+      "col_2": "https://www.vertexschool.com/",
+      "col_3": "Paid Course",
+      "col_4": "Career-oriented education focused on game art, character art, environment art, technical art, and game-development portfolios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2caf25c-f698-82ca-b2ba-81f10049632c",
+      "col_1": "RPG Core Combat Creator: Learn Intermediate Unity C# Coding",
+      "col_2": "https://www.udemy.com/course/unityrpg/",
+      "col_3": "Paid Course",
+      "col_4": "Build Combat for Role Playing Game (RPG) in Unity. Tutorials Cover Code Architecture & Video Game Design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-8357-91d1-81250c57231d",
+      "col_1": "Unreal Engine Blueprint Game Developer",
+      "col_2": "https://www.udemy.com/course/unrealblueprint/",
+      "col_3": "Paid Course",
+      "col_4": "Code Your First Video Game in 100 minutes with Visual Scripting. Created in collaboration with Epic Games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33caf25c-f698-824b-9a32-81b799ad2df7",
+      "col_1": "CG Spectrum",
+      "col_2": "https://www.cgspectrum.com/courses/game-development",
+      "col_3": "Paid Course",
+      "col_4": "Professional game-development education covering game programming, game design, technical art, 3D, and production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6faf25c-f698-83c8-ab75-01760c6f1fe0",
+      "col_1": "The Ultimate Guide to Game Development with Unity (Official)",
+      "col_2": "https://www.udemy.com/course/the-ultimate-guide-to-game-development-with-unity/",
+      "col_3": "Paid Course",
+      "col_4": "Created in partnership with Unity Technologies: learn C# by developing 2D & 3D games with this comprehensive guide",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "931af25c-f698-8297-a318-0154bfc642ff",
+      "col_1": "Unreal Engine 5: The Complete Beginner's Course",
+      "col_2": "https://www.udemy.com/course/unreal-engine-5-the-complete-beginners-course/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Video Game Development & How To Design a Game From Scratch Using UE5",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "550af25c-f698-8368-ac6f-81f376df6975",
+      "col_1": "Unreal Engine 5 C++ Developer: Learn C++ & Make Video Games",
+      "col_2": "https://www.udemy.com/course/unrealcourse/",
+      "col_3": "Paid Course",
+      "col_4": "Created in collaboration with Epic Games. Learn C++ from basics while making your first 5 video games in Unreal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3faf25c-f698-8314-8e6f-81a735aec435",
+      "col_1": "Unreal Engine Learning",
+      "col_2": "https://dev.epicgames.com/community/learning",
+      "col_3": "Free Course",
+      "col_4": "Official Epic learning platform with courses and learning paths for Unreal Engine, Blueprints, C++, environments, animation, and game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bdaf25c-f698-839f-8528-81856833e452",
+      "col_1": "Complete C# Unity Game Developer 2D",
+      "col_2": "https://www.udemy.com/course/unitycourse/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Unity in C# & Code Your First Five 2D Video Games for Web, Mac & PC. The Tutorials Cover Tilemap",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3baf25c-f698-8347-a48c-0173d88269cc",
+      "col_1": "Game Design: Art and Concepts Specialization",
+      "col_2": "https://www.coursera.org/specializations/game-design",
+      "col_3": "Free to Audit",
+      "col_4": "Create Imaginative Games. Design a video game for independent distribution in just four courses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "467af25c-f698-83f5-a4ac-81a67326ca8e",
+      "col_1": "Unity Learn",
+      "col_2": "https://learn.unity.com/",
+      "col_3": "Free Course",
+      "col_4": "With over 750 hours of free live and on-demand learning content for all levels of experience, you'll find what you need to reach your goals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d24af25c-f698-83a9-85e1-818934de1eef",
+      "col_1": "GameDev.tv",
+      "col_2": "https://gamedev.tv/products?page=1&types=Course&sortDirection=descending&sortBy=launchDate",
+      "col_3": "Paid Course",
+      "col_4": "Extensive game-development courses covering Unity, Unreal Engine, Godot, C#, C++, Blender, game design, and complete game projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "voicerecording",
+  "notionId": "762af25c-f698-82c7-999a-01abf860d5f2",
+  "dbId": "9e6af25c-f698-821d-8d0b-8168efe77981",
+  "pageId": "12db292e-9444-4236-a944-1d71d8cff98b",
+  "pageTitle": "Voice Recording & Dialogue Editing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dc4af25c-f698-83f9-903b-814c7c951418",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Professional voice-over editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "745af25c-f698-8213-ae24-813824ca8a96",
+      "col_1": "REAPER",
+      "col_2": "https://www.reaper.fm/",
+      "col_3": "Multitrack dialogue editing and recording",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68caf25c-f698-83cb-bf1c-81099fad559e",
+      "col_1": "iZotope RX",
+      "col_2": "https://www.izotope.com/products/rx",
+      "col_3": "Repairing difficult or noisy recordings",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "567af25c-f698-82e4-96b9-01d32ccd9869",
+      "col_1": "Audacity",
+      "col_2": "https://www.audacityteam.org/",
+      "col_3": "Free voice recording and basic cleanup",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02faf25c-f698-8361-b476-819ebd8964d1",
+      "col_1": "Hindenburg",
+      "col_2": "https://hindenburg.com/",
+      "col_3": "Speech-focused editing and narration",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "732af25c-f698-8336-84a8-818fe23e9ab6",
+      "col_1": "Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Transcript-based dialogue editing",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

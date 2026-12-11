@@ -1,0 +1,152 @@
+{
+  "slug": "intlpayments",
+  "notionId": "b42af25c-f698-82ae-9331-814a0ce175a7",
+  "dbId": "ce8af25c-f698-8321-9c1f-81ff41e75b11",
+  "pageId": "f34fa547-e787-460e-84ab-04c1468e7a79",
+  "pageTitle": "International payment platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4a8af25c-f698-83d9-9217-81cd9672807e",
+      "col_1": "Fiverr",
+      "col_2": "https://www.fiverr.com/",
+      "col_3": "Freelance marketplace that handles client checkout and offers supported seller payout methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba0af25c-f698-8216-9693-010917952802",
+      "col_1": "Upwork",
+      "col_2": "https://www.upwork.com/",
+      "col_3": "Freelance marketplace with platform-managed payments and supported withdrawal methods for eligible users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb3af25c-f698-8273-b884-01341030a741",
+      "col_1": "Bank SWIFT transfer",
+      "col_2": "https://www.rbi.org.in/",
+      "col_3": "Indian banks can receive eligible international wire transfers; confirm charges, documentation, and remittance requirements with your bank.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1fbaf25c-f698-8340-87cc-01394f36e069",
+      "col_1": "Western Union",
+      "col_2": "https://www.westernunion.com/",
+      "col_3": "International money transfer network; confirm that the proposed transaction type is permitted and suitable for business income.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce1af25c-f698-8273-8dba-01fe6169fc7c",
+      "col_1": "PayU",
+      "col_2": "https://payu.in/",
+      "col_3": "Payment infrastructure for eligible merchants, including international payment capabilities where approved.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "983af25c-f698-82b4-b771-01f539d0b185",
+      "col_1": "Xflow",
+      "col_2": "https://www.xflowpay.com/",
+      "col_3": "Cross-border payment infrastructure for Indian exporters and service businesses; check current onboarding and supported transactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a8af25c-f698-8290-bde6-01a8cb0961f0",
+      "col_1": "Cashfree Payments",
+      "col_2": "https://www.cashfree.com/",
+      "col_3": "Payment collection services with international payment capabilities for eligible businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-83ce-b4fd-0185f1b672ea",
+      "col_1": "Razorpay International Payments",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Offers international collection options for eligible businesses, subject to product availability and approval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b5af25c-f698-829a-b34c-010791b836d5",
+      "col_1": "Skydo",
+      "col_2": "https://www.skydo.com/",
+      "col_3": "Cross-border payment collection service designed for Indian freelancers, service exporters, and businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "708af25c-f698-8289-8504-01b971680160",
+      "col_1": "Wise Business",
+      "col_2": "https://wise.com/in/business/",
+      "col_3": "International business payment and currency-conversion services; check current India account features and receiving eligibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc4af25c-f698-834c-a85c-813302a5ce6b",
+      "col_1": "Payoneer",
+      "col_2": "https://www.payoneer.com/",
+      "col_3": "International payment services commonly used by freelancers and marketplace sellers to receive eligible business payments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aabaf25c-f698-834e-8b64-01c75c2c1d43",
+      "col_1": "PayPal",
+      "col_2": "https://www.paypal.com/in/home",
+      "col_3": "Familiar international payment option for eligible Indian accounts, including client invoicing and online payments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "promptplaygrounds",
+  "notionId": "9d1af25c-f698-8229-b9ef-01edc492d03f",
+  "dbId": "b52af25c-f698-83a3-beeb-01d30f6b9d2d",
+  "pageId": "2c289a9a-ee1b-40a5-b95d-e2029b3248ec",
+  "pageTitle": "Prompt playgrounds and experimentation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5c1af25c-f698-82b3-b61f-01ac9ad33b96",
+      "col_1": "Anthropic Claude Console Playground",
+      "col_2": "https://console.anthropic.com/",
+      "col_3": "Test Claude models and API features, adjust prompts and parameters, inspect responses, and export requests as code. Claude Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e8af25c-f698-8233-88f4-8187932cd296",
+      "col_1": "Google AI Studio",
+      "col_2": "https://aistudio.google.com/",
+      "col_3": "Experiment with Gemini models, multimodal inputs, system instructions, generation settings, and API-ready prototypes. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "130af25c-f698-83fa-a9d7-81bdf13a729a",
+      "col_1": "Mistral AI La Plateforme",
+      "col_2": "https://console.mistral.ai/",
+      "col_3": "Test Mistral models and API capabilities, experiment with prompts, and prototype model-powered applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "848af25c-f698-837d-94da-81e719585d32",
+      "col_1": "OpenAI Playground",
+      "col_2": "https://platform.openai.com/playground",
+      "col_3": "Experiment with OpenAI models, system prompts, generation settings, tools, and structured outputs. Supports prompt versioning and comparison workflows. OpenAI Help Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "009af25c-f698-8224-a7a8-01aa6a06c73e",
+      "col_1": "LangSmith Playground",
+      "col_2": "https://smith.langchain.com/",
+      "col_3": "Develop and test prompts with variables, model settings, tools, structured outputs, and reusable prompt versions. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9caf25c-f698-82ec-b205-8164cd382418",
+      "col_1": "Together AI Playground",
+      "col_2": "https://api.together.ai/playground",
+      "col_3": "Experiment with supported open models hosted by Together AI and explore their behavior before using the inference API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43aaf25c-f698-838f-acfa-816091bb5c3a",
+      "col_1": "Groq Playground",
+      "col_2": "https://console.groq.com/playground",
+      "col_3": "Experiment with supported models served by Groq and inspect responses before integrating its API into an application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51faf25c-f698-8258-8030-010dca5b1135",
+      "col_1": "Hugging Face Spaces",
+      "col_2": "https://huggingface.co/spaces",
+      "col_3": "Discover and experiment with community-built AI demos, model interfaces, and prompt-driven applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7deaf25c-f698-836a-8963-810114baf9f1",
+      "col_1": "Cohere Dashboard",
+      "col_2": "https://dashboard.cohere.com/",
+      "col_3": "Explore Cohere's models and API capabilities for generation, retrieval-related workflows, and other language AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c65af25c-f698-82a6-a689-01ca0d6eb110",
+      "col_1": "Hugging Face Chat",
+      "col_2": "https://huggingface.co/chat/",
+      "col_3": "Try supported open and hosted models through a chat interface; useful for exploring model behavior before building an application.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

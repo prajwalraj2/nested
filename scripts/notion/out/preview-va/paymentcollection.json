@@ -1,0 +1,152 @@
+{
+  "slug": "paymentcollection",
+  "notionId": "1dfaf25c-f698-8298-9c83-81d6cc6fd2e0",
+  "dbId": "9d1af25c-f698-8360-a3f4-8167e11a0d35",
+  "pageId": "fa69498e-0a59-435a-88b7-6596fbbdcc41",
+  "pageTitle": "Online payment collection platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e73af25c-f698-822a-98ee-010e7a3a3ab5",
+      "col_1": "GoCardless",
+      "col_2": "https://gocardless.com/",
+      "col_3": "Bank debit collection and recurring payment infrastructure in supported countries, especially useful for eligible subscription businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afcaf25c-f698-8234-a850-01371e32f87f",
+      "col_1": "Square",
+      "col_2": "https://squareup.com/",
+      "col_3": "Point-of-sale and online payment tools for supported countries; not a universal option for India-based VAs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb4af25c-f698-8270-875b-01f59683bdb7",
+      "col_1": "Zoho Payments",
+      "col_2": "https://www.zoho.com/payments/",
+      "col_3": "Payment collection service that can connect with supported Zoho business workflows; verify current availability and supported methods in India.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4eaf25c-f698-8224-be59-8116d34af89c",
+      "col_1": "Paytm for Business",
+      "col_2": "https://business.paytm.com/",
+      "col_3": "Merchant payment solutions and digital collection options for Indian businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0faf25c-f698-82aa-9c25-01b0e97ddf3c",
+      "col_1": "PhonePe Business",
+      "col_2": "https://business.phonepe.com/",
+      "col_3": "Merchant payment solutions, including QR-based collections and eligible business payment services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-837b-9eb0-013213f3daad",
+      "col_1": "Instamojo",
+      "col_2": "https://www.instamojo.com/",
+      "col_3": "Payment links, online payments, and digital selling tools for small businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb9af25c-f698-8363-99f7-81e67c20e8ea",
+      "col_1": "CCAvenue",
+      "col_2": "https://www.ccavenue.com/",
+      "col_3": "Payment gateway supporting multiple payment methods and currencies for eligible businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aadaf25c-f698-8366-8188-816f527f5973",
+      "col_1": "PayU India",
+      "col_2": "https://payu.in/",
+      "col_3": "Payment gateway for eligible Indian merchants, including online payment collection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "112af25c-f698-83a4-bca1-8178d5bb589e",
+      "col_1": "Stripe",
+      "col_2": "https://stripe.com/in",
+      "col_3": "Payment infrastructure for online businesses; verify account eligibility and supported features for your Indian business.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "921af25c-f698-82a5-8f70-0140030e33b3",
+      "col_1": "PayPal",
+      "col_2": "https://www.paypal.com/in/home",
+      "col_3": "Widely recognized option for receiving eligible international client payments and issuing invoices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dbaf25c-f698-8327-bd89-01237a301d80",
+      "col_1": "Cashfree Payments",
+      "col_2": "https://www.cashfree.com/",
+      "col_3": "Payment gateway and collection infrastructure with payment links and business payment tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3eaf25c-f698-82b2-9f7f-011bb7538791",
+      "col_1": "Razorpay",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Indian payment gateway supporting payment links and multiple payment methods for eligible businesses.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

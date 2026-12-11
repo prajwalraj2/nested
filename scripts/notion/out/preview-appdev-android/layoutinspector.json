@@ -1,0 +1,110 @@
+{
+  "slug": "layoutinspector",
+  "notionId": "392af25c-f698-8391-b318-81026a7962b7",
+  "dbId": "5d2af25c-f698-83e6-a16b-01b011f631d2",
+  "pageId": "fa68af65-16c4-404d-b1c1-17ae6b787f85",
+  "pageTitle": "Layout Inspector & UI Debugging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "50aaf25c-f698-8276-9e88-0165eabf19c3",
+      "col_1": "Android Studio UI Check",
+      "col_2": "https://developer.android.com/studio/write/layout-editor",
+      "col_3": "The Layout Editor for XML-based interfaces provides a visual canvas for inspecting and editing view layouts, constraints, and positioning. Particularly useful for diagnosing structural problems in traditional Views layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4baf25c-f698-82ab-be78-8136ca080a11",
+      "col_1": "uiautomatorviewer",
+      "col_2": "https://developer.android.com/tools/help/uiautomatorviewer",
+      "col_3": "A legacy utility that displays a device's UI hierarchy and element properties. It may still be encountered in older workflows, but check current SDK availability and prefer actively supported Android Studio inspection tools for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c5af25c-f698-830c-838d-01a31c81a439",
+      "col_1": "Compose Layout Inspector",
+      "col_2": "https://developer.android.com/develop/ui/compose/tooling/debug",
+      "col_3": "Helps debug Jetpack Compose screens by inspecting composables, their parameters, and recomposition-related information. Useful for understanding unexpected UI structure and state-driven layout behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c98af25c-f698-82dc-89e3-01726a45adef",
+      "col_1": "Android Studio Layout Inspector",
+      "col_2": "https://developer.android.com/studio/debug/layout-inspector",
+      "col_3": "Inspects the live view hierarchy of a running app, displays layout attributes, and helps identify incorrect nesting, sizing, positioning, and visibility. Supports Compose inspection in compatible configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d95af25c-f698-83ca-a06a-81b8994cfd79",
+      "col_1": "Android GPU Debugger (AGI)",
+      "col_2": "https://developer.android.com/agi",
+      "col_3": "Provides advanced graphics debugging and GPU profiling capabilities for supported devices and workflows. Best suited to investigating graphics pipeline issues rather than ordinary layout hierarchy problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-82e0-a2bd-8158573fa515",
+      "col_1": "Android Studio Preview",
+      "col_2": "https://developer.android.com/develop/ui/compose/tooling/previews",
+      "col_3": "Renders Compose UI previews directly in Android Studio, helping developers inspect screen states and layout variations without repeatedly installing the app.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "syntheticdata",
+  "notionId": "ccbaf25c-f698-8298-b5fe-011f0cdd3e3e",
+  "dbId": "421af25c-f698-8086-b2d9-c914b93dc70b",
+  "pageId": "04fce5c9-fd7a-4cba-b07b-9bee1ced0531",
+  "pageTitle": "Synthetic Data Generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "421af25c-f698-807d-9f64-d083c6e7673d",
+      "col_1": "Factory Boy",
+      "col_2": "https://factoryboy.readthedocs.io/",
+      "col_3": "Python fixtures library for generating structured test objects and datasets for application testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8055-bfcf-e372e6b11a94",
+      "col_1": "Bogus",
+      "col_2": "https://github.com/bchavez/Bogus",
+      "col_3": ".NET library for generating realistic fake data for application development and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-808a-aa0e-e7125da3d467",
+      "col_1": "Faker",
+      "col_2": "https://faker.readthedocs.io/",
+      "col_3": "Python library for generating realistic-looking fake names, addresses, dates, identifiers, and other test data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8085-9aee-e0237d82a409",
+      "col_1": "Mockaroo",
+      "col_2": "https://www.mockaroo.com/",
+      "col_3": "Online generator for creating customizable fake datasets in formats such as CSV, JSON, SQL, and Excel.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80a3-90e8-fb32a92d4928",
+      "col_1": "Synthea",
+      "col_2": "https://synthetichealth.github.io/synthea/",
+      "col_3": "Open-source simulator that generates realistic synthetic patient records for healthcare research and software testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80c8-80b5-c9c31a2384fe",
+      "col_1": "Unity Perception",
+      "col_2": "https://github.com/Unity-Technologies/com.unity.perception",
+      "col_3": "Unity toolkit for generating synthetic datasets and ground-truth annotations for computer-vision model development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80a8-85cd-c9b355de0646",
+      "col_1": "NVIDIA Omniverse Replicator",
+      "col_2": "https://developer.nvidia.com/omniverse/replicator",
+      "col_3": "Synthetic-data generation framework for creating physically based training data, particularly for computer vision and robotics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80ab-99ed-e88370f2e379",
+      "col_1": "NVIDIA FLARE",
+      "col_2": "https://developer.nvidia.com/flare",
+      "col_3": "Federated-learning framework that can support privacy-preserving distributed AI and synthetic-data workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80ba-a5ed-fef3ea759beb",
+      "col_1": "Sarus",
+      "col_2": "https://github.com/neuropoly/sarus",
+      "col_3": "Open-source tooling for generating synthetic medical imaging data and supporting privacy-preserving research workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80b2-a689-e1393af6a50a",
+      "col_1": "Diffprivlib",
+      "col_2": "https://github.com/IBM/differential-privacy-library",
+      "col_3": "IBM open-source Python library implementing differential-privacy mechanisms for privacy-preserving data analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-803b-9c84-d779a950c79b",
+      "col_1": "SmartNoise",
+      "col_2": "https://smartnoise.org/",
+      "col_3": "Open-source differential-privacy ecosystem for producing privacy-preserving statistical outputs and synthetic datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80b9-9dff-f2624d835f8b",
+      "col_1": "DataSynthesizer",
+      "col_2": "https://github.com/DataResponsibly/DataSynthesizer",
+      "col_3": "Open-source Python tool for generating synthetic tabular data with privacy-preserving mechanisms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80db-b04d-e7e905444b13",
+      "col_1": "Synthcity",
+      "col_2": "https://github.com/vanderschaarlab/synthcity",
+      "col_3": "Open-source Python library providing multiple synthetic-data generation methods for tabular, time-series, and survival data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8095-8b04-cc11d7948af8",
+      "col_1": "SDMetrics",
+      "col_2": "https://docs.sdv.dev/sdmetrics/",
+      "col_3": "Open-source library for evaluating synthetic data quality, including statistical similarity, privacy, and machine-learning utility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80bb-ad6f-dec39018c3cb",
+      "col_1": "SDV (Synthetic Data Vault)",
+      "col_2": "https://sdv.dev/",
+      "col_3": "Popular open-source ecosystem for learning distributions from real data and generating synthetic tabular, relational, and sequential datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80b2-bff2-c51ab79bfc2b",
+      "col_1": "YData Synthetic",
+      "col_2": "https://github.com/ydataai/ydata-synthetic",
+      "col_3": "Open-source Python library for generating synthetic tabular and time-series data using generative models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80a6-844b-feca995caa48",
+      "col_1": "Hazy",
+      "col_2": "https://hazy.com/",
+      "col_3": "Enterprise synthetic-data platform designed to generate statistically representative data while protecting sensitive information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8078-a9f7-cfc86182c711",
+      "col_1": "Tonic.ai",
+      "col_2": "https://www.tonic.ai/",
+      "col_3": "Synthetic-data platform for creating realistic datasets for software development, testing, analytics, and AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-80c3-80db-fd628009b4e4",
+      "col_1": "Mostly AI",
+      "col_2": "https://mostly.ai/",
+      "col_3": "Platform for generating high-fidelity synthetic tabular and relational data while preserving statistical characteristics and privacy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "421af25c-f698-8047-8c29-cd605414c2bb",
+      "col_1": "Gretel",
+      "col_2": "https://gretel.ai/",
+      "col_3": "Synthetic-data platform for generating privacy-preserving tabular, text, and other datasets for AI and development workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

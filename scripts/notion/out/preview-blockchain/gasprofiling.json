@@ -1,0 +1,103 @@
+{
+  "slug": "gasprofiling",
+  "notionId": "7b7af25c-f698-82f9-8de6-81e21ffe3c1d",
+  "dbId": "24eaf25c-f698-831c-b4fc-81953d4140c3",
+  "pageId": "958fc76e-15ff-4ef9-b645-d693a87a1198",
+  "pageTitle": "Gas Profiling & Optimization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "528af25c-f698-82af-ac22-016113e6ddf1",
+      "col_1": "Solidity Compiler Gas Estimates",
+      "col_2": "https://docs.solidity.org/en/latest/using-the-compiler.html",
+      "col_3": "Documents compiler output for estimating gas requirements, providing an initial cost assessment before testing transactions in an EVM environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-825d-b04c-01dbff9cd21f",
+      "col_1": "Foundry Gas Reports & Snapshots",
+      "col_2": "https://getfoundry.sh/forge/gas-tracking/",
+      "col_3": "Measures gas consumption in Solidity tests and records snapshots to compare changes and detect gas-cost regressions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dfaf25c-f698-8374-a21d-0114f91639e5",
+      "col_1": "evm.codes",
+      "col_2": "https://www.evm.codes/",
+      "col_3": "Interactive EVM opcode reference showing instruction behavior and gas costs to help developers understand and optimize low-level contract execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eaaf25c-f698-836a-a202-01dd1bd33467",
+      "col_1": "Solidity Compiler Optimizer",
+      "col_2": "https://docs.solidity.org/en/latest/internals/optimizer.html",
+      "col_3": "Explains compiler optimizations and configuration options that can reduce smart contract bytecode size and execution costs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-83fc-baf7-0167249f69ba",
+      "col_1": "Hardhat Gas Reporter",
+      "col_2": "https://github.com/cgewecke/hardhat-gas-reporter",
+      "col_3": "Generates reports of gas usage for smart contract functions and deployments during Hardhat tests, helping identify expensive operations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

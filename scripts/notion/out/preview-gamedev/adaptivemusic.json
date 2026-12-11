@@ -1,0 +1,110 @@
+{
+  "slug": "adaptivemusic",
+  "notionId": "384af25c-f698-839a-9f34-814ff3fb988c",
+  "dbId": "595af25c-f698-82c9-8dea-012ee6525d24",
+  "pageId": "e601ee2e-9f38-4af8-8e61-e1c2b6719129",
+  "pageTitle": "Procedural & Adaptive Music",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "22eaf25c-f698-838a-b689-0115d365e524",
+      "col_1": "Manhattan",
+      "col_2": "https://store.steampowered.com/app/1766320/Manhattan/",
+      "col_3": "Algorithmic music composition and MIDI generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "874af25c-f698-8211-a722-816065298ed3",
+      "col_1": "GameSynth",
+      "col_2": "https://tsugi-studio.com/web/en/products-gamesynth-runtime.html",
+      "col_3": "Procedural audio and parameter-driven sound generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "743af25c-f698-8340-a0e6-81344c835a37",
+      "col_1": "Elys Music Engine",
+      "col_2": "https://rogueparadigm.com/music-engine.html",
+      "col_3": "Adaptive music implementation in Unreal Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff1af25c-f698-8335-ae9d-015839dda58d",
+      "col_1": "MuGen",
+      "col_2": "https://store.steampowered.com/app/1806340/MuGen__The_Music_Generator/",
+      "col_3": "Generating MIDI ideas and soundtrack prototypes",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e68af25c-f698-83e8-b6ae-01bfd2ccc5ba",
+      "col_1": "Elias 4",
+      "col_2": "https://elias.audio/elias4/",
+      "col_3": "Adaptive arrangements and gameplay-responsive music",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff8af25c-f698-823c-b297-016f9b5df4d7",
+      "col_1": "Reactional Music",
+      "col_2": "https://reactionalmusic.com/developer/",
+      "col_3": "Real-time procedural music driven by gameplay",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

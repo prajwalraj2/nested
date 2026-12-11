@@ -1,0 +1,152 @@
+{
+  "slug": "visualtesting",
+  "notionId": "756af25c-f698-83ad-9a3b-01d36d10f251",
+  "dbId": "27daf25c-f698-83f9-8cce-01aa5dfc0cc3",
+  "pageId": "942fbf78-2d30-4ff6-83f8-3aca4880ea76",
+  "pageTitle": "Component & Visual Regression Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a88af25c-f698-83ab-8909-0186392e4024",
+      "col_1": "React Testing Library",
+      "col_2": "https://testing-library.com/docs/react-testing-library/intro/",
+      "col_3": "Tests React components through accessible queries and user interactions, helping verify UI behavior independently of implementation details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb0af25c-f698-82b3-a4b9-0168f58a8ff7",
+      "col_1": "Vitest Browser Mode",
+      "col_2": "https://vitest.dev/guide/browser/",
+      "col_3": "Runs tests in browser environments, enabling component behavior checks in a real browser rather than only a simulated DOM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a07af25c-f698-8289-a254-81b87e2480cf",
+      "col_1": "Cypress Component Testing",
+      "col_2": "https://docs.cypress.io/app/component-testing/get-started",
+      "col_3": "Mounts frontend components in a real browser to test rendering, interactions, and component behavior in isolation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7eaf25c-f698-8352-a237-81b600257b21",
+      "col_1": "Playwright Screenshot Comparisons",
+      "col_2": "https://playwright.dev/docs/test-snapshots",
+      "col_3": "Built-in screenshot comparison capabilities for detecting visual changes in pages and UI elements during automated tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-838b-b746-81136776e054",
+      "col_1": "Loki",
+      "col_2": "https://loki.js.org/",
+      "col_3": "Visual regression testing tool for Storybook components that compares screenshots across builds and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c96af25c-f698-83e0-b951-01b07222967b",
+      "col_1": "Lost Pixel",
+      "col_2": "https://lost-pixel.com/",
+      "col_3": "Visual regression testing tool for websites, Storybook components, and selected browser-based UI workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-830f-b391-819ac7140ffd",
+      "col_1": "Argos",
+      "col_2": "https://argos-ci.com/",
+      "col_3": "Visual regression testing service that captures screenshots in CI and presents visual differences for review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a61af25c-f698-83e1-98e7-01e3cbe9276b",
+      "col_1": "Percy",
+      "col_2": "https://percy.io/",
+      "col_3": "Visual testing platform that compares screenshots across builds and helps teams identify unintended UI changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e3af25c-f698-822e-926c-01067bae0f85",
+      "col_1": "Chromatic",
+      "col_2": "https://www.chromatic.com/",
+      "col_3": "Visual testing platform for Storybook that captures UI snapshots, detects visual changes, and supports review workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b1af25c-f698-82d0-b33e-819fcdd6e3f8",
+      "col_1": "Storybook",
+      "col_2": "https://storybook.js.org/",
+      "col_3": "Develop, document, and test UI components independently in an isolated component environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb5af25c-f698-8264-a75a-819db1e6d3fc",
+      "col_1": "BackstopJS",
+      "col_2": "https://github.com/garris/BackstopJS",
+      "col_3": "Open-source visual regression tool that captures reference screenshots and compares them with later browser renders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "890af25c-f698-821d-b205-01454f3e297c",
+      "col_1": "jest-image-snapshot",
+      "col_2": "https://github.com/americanexpress/jest-image-snapshot",
+      "col_3": "Adds image-based snapshot comparisons to Jest tests for identifying unexpected screenshot changes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

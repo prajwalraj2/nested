@@ -1,0 +1,173 @@
+{
+  "slug": "events",
+  "notionId": "2b9af25c-f698-8334-a889-01853f6578a1",
+  "dbId": "268af25c-f698-8381-a83e-81342fba42a6",
+  "pageId": "4c0b3581-7118-4ab0-8445-59593fa9df95",
+  "pageTitle": "Events | Meetups | Conferences | Expo",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 5 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b83af25c-f698-8219-b65d-01796eee827a",
+      "col_1": "KDD",
+      "col_2": "https://kdd.org/conferences/",
+      "col_3": "Data mining, predictive analytics, knowledge discovery, applied ML, and large-scale data science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cdaf25c-f698-835b-99e1-0189ff581f3a",
+      "col_1": "UAI",
+      "col_2": "https://www.auai.org/",
+      "col_3": "Probabilistic reasoning, Bayesian networks, uncertainty modelling, causal inference, and decision-making.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d4af25c-f698-837a-81cb-816735d0a856",
+      "col_1": "IJCAI",
+      "col_2": "https://ijcai.org/",
+      "col_3": "Foundational and applied AI, knowledge representation, reasoning, planning, learning, and multi-agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e5af25c-f698-82d8-b1d4-813571be6dae",
+      "col_1": "AAAI",
+      "col_2": "https://aaai.org/conference/",
+      "col_3": "Broad AI research covering reasoning, search, planning, machine learning, robotics, and intelligent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0baf25c-f698-827d-9c8c-0170426da9e5",
+      "col_1": "AI for Good",
+      "col_2": "https://aiforgood.itu.int/",
+      "col_3": "Connecting AI Innovators with problem owners to solve global challenges",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "535af25c-f698-820c-9f31-818f66d27930",
+      "col_1": "ICLR",
+      "col_2": "https://iclr.cc/",
+      "col_3": "The International Conference on Learning Representations (ICLR) is the premier gathering of professionals dedicated to the advancement of the branch of artificial intelligence called representation learning, but generally referred to as deep learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e88af25c-f698-8223-a1c4-81629a64c295",
+      "col_1": "ACL",
+      "col_2": "https://www.aclweb.org/",
+      "col_3": "Computational linguistics, traditional NLP, language understanding, information extraction, and text processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8faf25c-f698-83a7-b52a-812369b4b8d8",
+      "col_1": "Meetup.com",
+      "col_2": "https://www.meetup.com/",
+      "col_3": "Meetup.com is a social media platform that helps people find and join groups and events based on their interests and hobbies",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbeaf25c-f698-839c-a984-01512ddf7af8",
+      "col_1": "ECCV",
+      "col_2": "https://eccv.ecva.net/",
+      "col_3": "Computer vision research, visual perception, image analysis, and deep learning for vision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dbaf25c-f698-83a4-9da6-81cb5e2218ba",
+      "col_1": "ICML",
+      "col_2": "https://icml.cc/",
+      "col_3": "The International Conference on Machine Learning (ICML) is the premier gathering of professionals dedicated to the advancement of the branch of artificial intelligence known as machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-8240-a4ed-810038280483",
+      "col_1": "ICCV",
+      "col_2": "https://iccv.thecvf.com/",
+      "col_3": "Computer vision algorithms, visual representations, image understanding, and recognition systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90aaf25c-f698-827a-aa3f-81a460393ab4",
+      "col_1": "CVPR",
+      "col_2": "https://cvpr.thecvf.com/",
+      "col_3": "The CVPR is the premier annual computer vision event comprising the main conference and several co-located workshops and short courses. With its high quality and low cost, it provides an exceptional value for students, academics and industry researchers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c9af25c-f698-8231-b821-01798c0a58f0",
+      "col_1": "COLT",
+      "col_2": "https://learningtheory.org/",
+      "col_3": "Theoretical machine learning, statistical learning theory, generalization, sample complexity, and learning algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6efaf25c-f698-8235-92c2-011d8af0b5f8",
+      "col_1": "NeurIPS",
+      "col_2": "https://neurips.cc/",
+      "col_3": "The conference was founded in 1987 and is now a multi-track interdisciplinary annual meeting that includes invited talks, demonstrations, symposia, and oral and poster presentations of refereed papers. Along with the conference is a professional exposition focusing on machine learning in practice, a series of tutorials, and topical workshops that provide a less formal setting for the exchange of ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b64af25c-f698-82f9-832e-01af02935aaf",
+      "col_1": "ECML PKDD",
+      "col_2": "https://ecmlpkdd.org/",
+      "col_3": "Machine learning, data mining, applied data science, research workshops, and algorithmic methods.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

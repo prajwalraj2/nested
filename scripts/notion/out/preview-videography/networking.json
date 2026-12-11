@@ -1,0 +1,103 @@
+{
+  "slug": "networking",
+  "notionId": "abbaf25c-f698-83f1-baf5-81ece655cd32",
+  "dbId": "df5af25c-f698-82f5-9a69-815c1c92005b",
+  "pageId": "1850ce52-3ab0-463f-8a47-9208e94a89ac",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "425af25c-f698-806f-ae77-dbda0005d363",
+      "col_1": "Filmfreeway",
+      "col_2": "https://filmfreeway.com/",
+      "col_3": "Platform for discovering film festivals, animation/VFX showcases, industry events, and submission opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "420af25c-f698-806c-a5ab-dd199e65c4c5",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration, ticketing, and local event discovery platform widely used across India for workshops, meetups, conferences, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92aaf25c-f698-8221-a557-01ac240346e1",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com",
+      "col_3": "Community platform for discovering recurring local groups, skill-sharing sessions, hobby meetups, and professional networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "142af25c-f698-8276-a25b-01cd3e257ec6",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Event discovery directory and community calendar hub for finding local meetups, creative/tech gatherings, and social events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab3af25c-f698-82b3-b0de-815d3c162773",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Global event discovery and ticketing platform for finding local workshops, networking mixers, conferences, and community gatherings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

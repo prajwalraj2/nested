@@ -1,0 +1,96 @@
+{
+  "slug": "networking",
+  "notionId": "cf2af25c-f698-8264-9a88-0164e1f573fc",
+  "dbId": "00aaf25c-f698-835a-a567-015456aaf5dd",
+  "pageId": "7b01399c-7213-4ec3-af83-b957beb6e632",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "9ebaf25c-f698-83a9-9436-011a44d81402",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration, ticketing, and local event discovery platform widely used across India for workshops, meetups, conferences, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "480af25c-f698-8318-b7cd-014b554df537",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/",
+      "col_3": "Community platform for discovering recurring local groups, skill-sharing sessions, hobby meetups, and professional networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f43af25c-f698-83b5-9ae9-01219c29d916",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Global event discovery and ticketing platform for finding local workshops, networking mixers, conferences, and community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45eaf25c-f698-831a-a5ed-811f5e513272",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Event discovery directory and community calendar hub for finding local meetups, tech/creative gatherings, and social events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,276 @@
+{
+  "slug": "podcasts",
+  "notionId": "a07af25c-f698-8323-8dfe-01084fcfecb9",
+  "dbId": "eb3af25c-f698-8368-8af6-01be9de2b295",
+  "pageId": "0a765602-1fb1-420f-a642-c45ae98902d2",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ea9af25c-f698-838b-9526-0150c748577c",
+      "col_1": "Creative Pep Talk",
+      "col_2": "https://www.creativepeptalk.com/",
+      "col_3": "English",
+      "col_4": "Creative-development podcast offering practical advice about creativity, visual communication, creative careers, motivation, and developing a sustainable creative practice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db9af25c-f698-8265-aa31-816aed062096",
+      "col_1": "This Is HCD",
+      "col_2": "https://www.thisishcd.com/",
+      "col_3": "English",
+      "col_4": "Human-centered design podcast network covering UX, service design, design research, accessibility, strategy, and human-centered practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9baf25c-f698-836f-b2ff-811cb5b8623b",
+      "col_1": "Object-Oriented UX Podcast",
+      "col_2": "https://www.ooux.com/podcast",
+      "col_3": "English",
+      "col_4": "Focuses on Object-Oriented UX, information architecture, product structure, content relationships, and designing complex digital experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19daf25c-f698-8220-a1b1-0174a64b27d6",
+      "col_1": "The Design Systems Podcast",
+      "col_2": "https://designsystems.media/",
+      "col_3": "English",
+      "col_4": "Podcast dedicated to design systems, covering system strategy, component libraries, governance, tooling, collaboration, and scaling design across organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "873af25c-f698-8286-9441-011631f02867",
+      "col_1": "The Futur\nPodcast",
+      "col_2": "www.thefutur.com/podcast",
+      "col_3": "English",
+      "col_4": "It’s a platform dedicated to empowering designers. It also offers interviews with industry leaders & valuable business advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ccaf25c-f698-8253-ae64-0127c65574b9",
+      "col_1": "Design Better Podcast",
+      "col_2": "https://designbetterpodcast.com/",
+      "col_3": "English",
+      "col_4": "This Podcast explores the intersection of design, business, and technology with renowned designers & authors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2faaf25c-f698-8371-9427-8124fde3a863",
+      "col_1": "Beyond UX Design",
+      "col_2": "https://beyonduxdesign.com/",
+      "col_3": "English",
+      "col_4": "Conversations extending beyond traditional UX into product strategy, business, leadership, career development, and broader design practice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab3af25c-f698-83e1-8b38-81b2c3ca84c2",
+      "col_1": "UI Breakfast",
+      "col_2": "https://uibreakfast.com/category/podcast/",
+      "col_3": "English",
+      "col_4": "This podcast focuses on UI design, product design, and entrepreneurship",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "669af25c-f698-8327-9c8d-018bfb957beb",
+      "col_1": "Design Matters with Debbie Millman",
+      "col_2": "https://designmattersmedia.com/",
+      "col_3": "English",
+      "col_4": "Long-running design and creativity interview show exploring design, creative careers, culture, branding, and the lives and work of creative professionals. (Apple Podcasts)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "669af25c-f698-8336-ae05-816883428b87",
+      "col_1": "The UX Podcast",
+      "col_2": "https://uxpodcast.com/episodes/",
+      "col_3": "English",
+      "col_4": "Covers a wide range of topics related to UX design, including interviews with industry experts, case studies on UX techniques",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95eaf25c-f698-837f-bb28-0133f5804d88",
+      "col_1": "User Defenders",
+      "col_2": "https://userdefenders.com/",
+      "col_3": "English",
+      "col_4": "UX podcast focused on user advocacy, UX careers, research, design practice, personal development, and stories from experienced designers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "130af25c-f698-824f-829c-81b5f973eb11",
+      "col_1": "Better at UX Research & Design than AI with Dr. Nick Fine",
+      "col_2": "https://www.youtube.com/watch?v=lPQIKha3fhE&ab_channel=vaexperience",
+      "col_3": "English",
+      "col_4": "Discussion with Dr.Nick Fine who is one of the leading UX reserachers and a bold voice for the wider UX design community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a2af25c-f698-8266-8c27-815cf8817f7b",
+      "col_1": "UX Research Geeks",
+      "col_2": "https://www.uxtweak.com/podcast/",
+      "col_3": "English",
+      "col_4": "UX research-focused podcast covering usability testing, user research methods, product discovery, research operations, and insights from experienced researchers. (iDevie)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a24af25c-f698-829b-bf98-0159e9a699c1",
+      "col_1": "How To Learn UI/UX Design Online?",
+      "col_2": "https://www.youtube.com/watch?v=keKQxadqnoA&ab_channel=IshanSharma",
+      "col_3": "English",
+      "col_4": "Discussion between Ishan Sharma and Vaishanvi Dwivedi around the topic Making a career in UI/UX’",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c03af25c-f698-8226-a667-817574906b86",
+      "col_1": "The NN/G UX Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLJOFJ3Ok_idv78lCtzYaKUiO07CC_rU0A&si=h4KuAo0CTL3Ydn2J",
+      "col_3": "English",
+      "col_4": "The Nielsen Norman Group (NN/G) UX Podcast is a podcast on user experience research, design, strategy, and professions, hosted by Senior User Experience Specialist Therese Fessenden. Join us every month as she interviews industry experts, covering common questions, hot takes on pressing UX topics, and tips for building truly great user experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "761af25c-f698-8375-93cd-01953624e854",
+      "col_1": "BEST UI/UX Design Guide 2022",
+      "col_2": "https://www.youtube.com/watch?v=F-7Ya7Pyq1E&ab_channel=IshanSharma",
+      "col_3": "Hindi",
+      "col_4": "Discussion between Ishan Sharma & Ansh Mehra on the topic of Learning UI/UX and Making a career in the field.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8e8af25c-f698-8345-9310-814f8df1192c",
+      "col_1": "UX Design Freelancer Reveals Money Making Secrets!",
+      "col_2": "https://youtu.be/_hYtONrSaA8?si=Qxn-gBUbjAaIw8hi",
+      "col_3": "Hindi",
+      "col_4": "Ansh Mehra is back with another episode of The Cutting Edge Show. This time, he's conversing with Vedant, a 22-year-old freelance UX Designer making 15-18 lakhs a month through international clients.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4a9af25c-f698-82b9-8b84-019123c92dfc",
+      "col_1": "How to Become a UI Designer?",
+      "col_2": "https://www.youtube.com/watch?v=iOS5_SCoxAk&ab_channel=IshanSharma",
+      "col_3": "English",
+      "col_4": "Podcast with Saptarshi Prakash who is Senior Product Design Manager at Swiggy .",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a77af25c-f698-833c-879e-01bef0721ba8",
+      "col_1": "WhiteBoard.FM",
+      "col_2": "https://www.whiteboard.fm/",
+      "col_3": "English",
+      "col_4": "The product & design interview series for everyone. Explore the stories, processes & projects of interesting and upcoming folks in the industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "933af25c-f698-83e0-99e1-012e5410974b",
+      "col_1": "Layout",
+      "col_2": "https://layout.fm/",
+      "col_3": "English",
+      "col_4": "A weekly podcast about design, technology, programming and everything else.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-8228-ba95-8150aa104b0e",
+      "col_1": "Design Details",
+      "col_2": "https://designdetails.fm/episodes",
+      "col_3": "English",
+      "col_4": "Podcast on Design, Development, Products, Interfaces, Games, and more between Marshall and Brian who are leading design at YouTube Gaming and working on GitHub's native mobile app respectively.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "614af25c-f698-82d1-b45e-815771cbe5f5",
+      "col_1": "The Honest UX Talks Podcast",
+      "col_2": "www.honestuxpodcast.com",
+      "col_3": "English",
+      "col_4": "This podcast discusses all things UX and provides practical tips for aspiring designers on topics like portfolio creation & career development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30caf25c-f698-82ca-9fe7-014626963db8",
+      "col_1": "Complete Roadmap for How to Become a UI/UX Designer in 2023",
+      "col_2": "https://www.youtube.com/watch?v=7ff76Rsgvsw&ab_channel=IshanSharma",
+      "col_3": "English",
+      "col_4": "Discussion with Abhinav Chhikarawho the founder of 10kdesigners and was previously the Head of Design at Unacademy on the topic of Graphic Design, UI/UX, making a career in this field.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4adaf25c-f698-830c-8481-81b97c75933c",
+      "col_1": "UI Therapy",
+      "col_2": "https://www.uitherapy.fm/",
+      "col_3": "English",
+      "col_4": "This podcast dives into the world of UI design & tackles common challenges faced by designers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 15
+}

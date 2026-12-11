@@ -1,0 +1,236 @@
+{
+  "slug": "ytube",
+  "notionId": "137af25c-f698-8331-9007-016f9e04d751",
+  "dbId": "d11af25c-f698-8387-8778-81a8003a8d3b",
+  "pageId": "e21433a1-82c1-45ed-ac2f-3fad1067ce3a",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4e1af25c-f698-821a-bede-016bd0f452e0",
+      "col_1": "VR with Andrew",
+      "col_2": "https://www.youtube.com/@VRwithAndrew",
+      "col_3": "English",
+      "col_4": "Focuses on VR game development and Unity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e8af25c-f698-8282-b0b3-81c720516ddb",
+      "col_1": "PrismaticaDev",
+      "col_2": "https://www.youtube.com/@PrismaticaDev",
+      "col_3": "English",
+      "col_4": "Technical game and real-time 3D development content relevant to Unreal, graphics, and immersive development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cfaf25c-f698-8243-b42c-011903713d9e",
+      "col_1": "Valem Tutorials",
+      "col_2": "https://www.youtube.com/@ValemTutorials",
+      "col_3": "English",
+      "col_4": "VR Games Dev | VR Physics | VR Templates | Projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c54af25c-f698-8352-8782-818de23b662b",
+      "col_1": "Awesome Tuts",
+      "col_2": "https://www.youtube.com/@AwesomeTuts",
+      "col_3": "English",
+      "col_4": "Game and 3D development tutorials covering Unity, Unreal, Blender, and related skills useful for XR developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8abaf25c-f698-82e1-b481-01112bdadd0f",
+      "col_1": "Valem",
+      "col_2": "https://www.youtube.com/@ValemVR",
+      "col_3": "English",
+      "col_4": "Game Dev in VR | Various Game Dev Tutorial in AR / VR",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaeaf25c-f698-822c-8357-01d45862b29d",
+      "col_1": "GDXR",
+      "col_2": "https://www.youtube.com/@GDXR",
+      "col_3": "English",
+      "col_4": "XR development content with emphasis on Unreal Engine, VR, AR, C++, Blueprints, and immersive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b1af25c-f698-8311-b561-0183b26f787e",
+      "col_1": "Reality School",
+      "col_2": "https://www.youtube.com/@realityschool",
+      "col_3": "English",
+      "col_4": "Begineer guide to AR /VR | Xcode | Swift UI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2aaf25c-f698-82d0-973b-81bba3c3ee29",
+      "col_1": "Upload VR",
+      "col_2": "https://www.youtube.com/@Uploadvr",
+      "col_3": "English",
+      "col_4": "The #1 VR news source bringing you reviews, gameplay, streams & more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bfaf25c-f698-8372-9c34-81dc0c7f4b36",
+      "col_1": "MatthewHallberg",
+      "col_2": "https://www.youtube.com/@MatthewHallberg",
+      "col_3": "English",
+      "col_4": "Augmented Reality Devlogs | Tutorials on AR | Unity | AR Games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a99af25c-f698-82ec-b979-019cd6e5bba0",
+      "col_1": "Meta VR",
+      "col_2": "https://www.youtube.com/@metavr",
+      "col_3": "English",
+      "col_4": "Meta Quest platform content, developer showcases, mixed-reality experiences, hardware features, and immersive applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa2af25c-f698-829a-a733-81d934a58022",
+      "col_1": "Justin P Barnett",
+      "col_2": "https://www.youtube.com/@JustinPBarnett",
+      "col_3": "English",
+      "col_4": "VR Development | Game Development | Tech Review | Career Development in VR \\",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "548af25c-f698-8335-8c2b-8176e5d9a40e",
+      "col_1": "Meta for Developers",
+      "col_2": "https://www.youtube.com/@MetaDevelopers",
+      "col_3": "English",
+      "col_4": "Official developer channel covering Meta Quest, Meta Spatial SDK, mixed reality, hand tracking, OpenXR, and immersive application development. (YouTube)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a29af25c-f698-8306-a223-81363a7e4200",
+      "col_1": "immersive insiders",
+      "col_2": "https://www.youtube.com/@immersiveinsiders",
+      "col_3": "English",
+      "col_4": "Dive into the world of virtual reality (VR), augmented reality (AR), and mixed reality (MR) with us.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d9af25c-f698-82ad-bb20-01a19582316e",
+      "col_1": "Unity",
+      "col_2": "https://www.youtube.com/@Unity",
+      "col_3": "English",
+      "col_4": "Official Unity channel with engine tutorials, XR development, real-time 3D, Unity releases, technical sessions, and developer presentations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3baf25c-f698-838e-9fb9-01053b164dc4",
+      "col_1": "Dinesh Punni",
+      "col_2": "https://www.youtube.com/@DineshPunni",
+      "col_3": "English",
+      "col_4": "XR Development Roadmap | Career building in  AR / VR | Tutorial Videos",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b51af25c-f698-83d8-b9a2-8119f2c95183",
+      "col_1": "Samyam",
+      "col_2": "https://www.youtube.com/@Samyam",
+      "col_3": "English",
+      "col_4": "Unity VR development tutorials with a strong focus on practical Meta Quest and XR development. (Reality Atlas)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b3af25c-f698-83ff-abb2-81f81229f9f7",
+      "col_1": "Dilmer Valecillos",
+      "col_2": "https://www.youtube.com/@dilmerv",
+      "col_3": "English",
+      "col_4": "XR Development | Career Building in AR / VR | Learning Roadmaps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "726af25c-f698-82b0-8c79-0157b91d74f8",
+      "col_1": "Fist Full of Shrimp",
+      "col_2": "https://www.youtube.com/@FistFullofShrimp",
+      "col_3": "English",
+      "col_4": "Developer-focused XR channel covering Unity VR development, tools, workflows, Meta Quest, and immersive applications. (Reality Atlas)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-831d-aa85-814897750c96",
+      "col_1": "Circuit Stream",
+      "col_2": "https://www.youtube.com/@CircuitStreamEdu",
+      "col_3": "English",
+      "col_4": "Offers webinars, tutorials, and live sessions on AR/VR development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

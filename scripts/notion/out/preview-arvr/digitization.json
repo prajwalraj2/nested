@@ -1,0 +1,117 @@
+{
+  "slug": "digitization",
+  "notionId": "420af25c-f698-8037-8861-e6be5d410484",
+  "dbId": "c00af25c-f698-8250-be2e-81ebde046154",
+  "pageId": "71511258-043f-47a5-97d3-2f75912c2024",
+  "pageTitle": "Real-World Environment Digitization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "699af25c-f698-83aa-946b-81f49248ccfd",
+      "col_1": "Bentley iTwin Capture Modeler",
+      "col_2": "https://www.bentley.com/products/itwin-capture-modeler/",
+      "col_3": "Processes photographs, video, and point clouds into reality models for infrastructure digital twins, including large sites and urban environments.\n\nBentley",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3eaf25c-f698-83cb-95bf-015e25d03931",
+      "col_1": "Autodesk ReCap Pro",
+      "col_2": "https://www.autodesk.com/products/recap/overview",
+      "col_3": "Imports, registers, cleans, and manages laser scans and photogrammetry data. Useful for preparing existing buildings and infrastructure for digital-twin and 3D visualization workflows.\n\nAutodesk Help\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bdaf25c-f698-82e0-8e15-0136cf14547a",
+      "col_1": "NavVis IVION",
+      "col_2": "https://www.navvis.com/cloud",
+      "col_3": "Converts reality-capture data, including point clouds and panoramic imagery, into navigable digital spaces for buildings, factories, and industrial facilities.\n\nnavvis.com\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61daf25c-f698-83cb-b4dd-01c2fba03590",
+      "col_1": "Cesium ion",
+      "col_2": "https://cesium.com/platform/cesium-ion/",
+      "col_3": "Processes and streams large geospatial datasets, including photogrammetry, terrain, point clouds, and 3D buildings, into applications using 3D Tiles. Useful for geographically accurate XR environments.\n\nCesium",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0aaf25c-f698-83d3-bbb8-8181b01cad2e",
+      "col_1": "NVIDIA Omniverse",
+      "col_2": "https://www.nvidia.com/en-us/omniverse/",
+      "col_3": "Provides technologies for assembling 3D data and building physically accurate industrial digital twins and simulations. Best suited to advanced industrial and engineering workflows.\n\nNVIDIA Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "452af25c-f698-8333-b1e0-012e23c990ff",
+      "col_1": "Matterport",
+      "col_2": "https://matterport.com/",
+      "col_3": "Captures and publishes immersive 3D representations of indoor spaces. Useful for virtual walkthroughs, facility documentation, and spatial reference environments.\n\nMatterport\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08caf25c-f698-838b-9902-01036eec8484",
+      "col_1": "CloudCompare",
+      "col_2": "https://www.cloudcompare.org/",
+      "col_3": "Helps inspect, align, compare, and clean point clouds from scanned environments before they are used in visualization or digital-twin pipelines.\n\nAutodesk Help",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

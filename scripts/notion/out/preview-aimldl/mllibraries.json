@@ -1,0 +1,152 @@
+{
+  "slug": "mllibraries",
+  "notionId": "702af25c-f698-8316-a8e4-81d83c276673",
+  "dbId": "860af25c-f698-8377-aa61-811587c44aeb",
+  "pageId": "1dfe5206-2141-4a1f-b630-586abf08c675",
+  "pageTitle": "General-Purpose Machine Learning Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cc0af25c-f698-8240-8475-8148db175429",
+      "col_1": "ML.NET",
+      "col_2": "https://dotnet.microsoft.com/en-us/apps/ai/ml-dotnet",
+      "col_3": ".NET machine-learning framework for building and integrating predictive models into C# and F# applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a6af25c-f698-82c1-968c-81232fbe242c",
+      "col_1": "Tribuo",
+      "col_2": "https://tribuo.org/",
+      "col_3": "Java machine-learning library for classification, regression, clustering, anomaly detection, and model evaluation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-8233-9649-8154473b6228",
+      "col_1": "Smile",
+      "col_2": "https://haifengl.github.io/",
+      "col_3": "Machine-learning and statistical computing library for Java and Scala, covering a broad range of algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78caf25c-f698-8334-ab0c-01a11d20f6af",
+      "col_1": "Apache Spark MLlib",
+      "col_2": "https://spark.apache.org/mllib/",
+      "col_3": "Scalable machine-learning library for distributed data processing, classification, regression, clustering, and pipelines. Spark 4.2.0 Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e5af25c-f698-8240-b2cb-812e836d1873",
+      "col_1": "H2O-3",
+      "col_2": "https://github.com/h2oai/h2o-3",
+      "col_3": "Open-source, distributed machine-learning platform supporting Python, R, Java, and scalable predictive modeling. H2O 3.46.0.12 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d3af25c-f698-82bc-ba4d-01a08459ec83",
+      "col_1": "PyCaret",
+      "col_2": "https://pycaret.org/",
+      "col_3": "High-level Python library that simplifies model training, preprocessing, comparison, and selection through a low-code workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "074af25c-f698-82ce-a492-0133679754a9",
+      "col_1": "Shogun",
+      "col_2": "https://www.shogun-toolbox.org/",
+      "col_3": "Machine-learning toolbox with algorithms for classification, regression, kernels, and related statistical learning tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b28af25c-f698-833c-837a-01a376376a15",
+      "col_1": "caret",
+      "col_2": "https://topepo.github.io/caret/",
+      "col_3": "R package providing a unified interface for training, tuning, and comparing many predictive models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0daaf25c-f698-83dd-b37e-818063c7948d",
+      "col_1": "tidymodels",
+      "col_2": "https://www.tidymodels.org/",
+      "col_3": "Collection of R packages for modeling, preprocessing, resampling, tuning, and evaluating ML workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d23af25c-f698-8231-90f1-01b9bb9b201e",
+      "col_1": "mlr3",
+      "col_2": "https://mlr3.mlr-org.com/",
+      "col_3": "Extensible R framework for machine learning, model training, resampling, benchmarking, and pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68daf25c-f698-8389-a43e-01af657a80fc",
+      "col_1": "Weka",
+      "col_2": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "col_3": "Java-based collection of machine-learning algorithms and data-mining tools with a graphical interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f55af25c-f698-83a5-8930-015b90ae4ebb",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Essential Python library for classical ML, including classification, regression, clustering, preprocessing, pipelines, and model selection. scikit-learn 1.9.1 documentation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "emulators",
+  "notionId": "eb9af25c-f698-8231-b9a1-81144400513b",
+  "dbId": "97eaf25c-f698-8231-b029-811b4015991c",
+  "pageId": "2f838d0b-c55a-49af-84fe-85c56f655b1b",
+  "pageTitle": "Android Emulators & Virtual Devices",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b12af25c-f698-83a0-90c4-81d1536100ac",
+      "col_1": "Gradle Managed Devices",
+      "col_2": "https://developer.android.com/studio/test/gradle-managed-devices",
+      "col_3": "Android Gradle Plugin feature that provisions and manages virtual devices for automated instrumented tests, helping standardize and scale testing across device configurations. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1aaf25c-f698-8314-84b3-01837f97c2e2",
+      "col_1": "Android Emulator",
+      "col_2": "https://developer.android.com/studio/run/emulator",
+      "col_3": "Official Android emulator included with Android Studio. Simulates Android phones, tablets, Wear OS, Android TV, and other device profiles for testing app behavior across Android versions and hardware configurations. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-836a-ab3b-01c20cb9fe3f",
+      "col_1": "Android Virtual Device (AVD) Manager",
+      "col_2": "https://developer.android.com/studio/run/managing-avds",
+      "col_3": "Android Studio's virtual-device management tool for creating, configuring, launching, and managing virtual Android devices with different system images, screen sizes, and hardware profiles. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c3af25c-f698-826c-b6a8-81221d887b1f",
+      "col_1": "Genymotion Desktop",
+      "col_2": "https://www.genymotion.com/product-desktop/",
+      "col_3": "Third-party Android emulator for Windows, macOS, and Linux. Offers customizable virtual devices, sensor simulation, GPS controls, and GPU acceleration for development and testing. Genymotion Android Emulator",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-821a-95ae-8132d39f382c",
+      "col_1": "Genymotion SaaS",
+      "col_2": "https://www.genymotion.com/",
+      "col_3": "Cloud-hosted Android virtual devices accessible remotely for app development, demonstrations, and automated testing without running every emulator locally. Genymotion Android Emulator+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

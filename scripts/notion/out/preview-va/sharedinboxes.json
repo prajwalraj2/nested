@@ -1,0 +1,194 @@
+{
+  "slug": "sharedinboxes",
+  "notionId": "786af25c-f698-8380-8b2e-815dc436c4b1",
+  "dbId": "dd4af25c-f698-82be-9474-813f26ac0024",
+  "pageId": "c4621976-031d-4f5f-86f7-8b616bc5c3e4",
+  "pageTitle": "Shared customer support inboxes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "771af25c-f698-82d7-9b58-813616ac2d81",
+      "col_1": "Chatwoot",
+      "col_2": "https://www.chatwoot.com/",
+      "col_3": "Centralizes customer conversations from supported channels in a shared workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "babaf25c-f698-83c1-82ff-8135ef824109",
+      "col_1": "Crisp",
+      "col_2": "https://crisp.chat/",
+      "col_3": "Shared inbox for website chat and customer messaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edbaf25c-f698-8204-8a32-01b53e10ae6f",
+      "col_1": "Intercom Inbox",
+      "col_2": "https://www.intercom.com/helpdesk/inbox",
+      "col_3": "Shared inbox for supported customer conversations, tickets, and team collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "132af25c-f698-82e4-9aa2-016874ccb8b2",
+      "col_1": "Freshdesk",
+      "col_2": "https://www.freshworks.com/freshdesk/",
+      "col_3": "Centralizes incoming customer support requests into a managed service workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae5af25c-f698-831d-b8d1-013d51cbd7d0",
+      "col_1": "Zendesk",
+      "col_2": "https://www.zendesk.com/",
+      "col_3": "Shared support workspace with ticket ownership and conversation history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7acaf25c-f698-832e-b34c-8111734eaa48",
+      "col_1": "Microsoft Outlook",
+      "col_2": "https://outlook.office.com/",
+      "col_3": "Shared mailbox support through Microsoft 365 and Outlook configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d07af25c-f698-820d-bbbe-81dff1e6e5f4",
+      "col_1": "Google Groups",
+      "col_2": "https://groups.google.com/",
+      "col_3": "Collaborative group email and discussions; less specialized than a full helpdesk.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16faf25c-f698-839d-b1a8-81a32877b0a0",
+      "col_1": "Zoho TeamInbox",
+      "col_2": "https://www.zoho.com/teaminbox/",
+      "col_3": "Shared inbox management for teams handling common email addresses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-8378-a622-01be8d4a9714",
+      "col_1": "Helpwise",
+      "col_2": "https://helpwise.io/",
+      "col_3": "Shared inbox for email and supported messaging channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "404af25c-f698-83c6-834b-01b55aae7fe0",
+      "col_1": "Keeping",
+      "col_2": "https://www.keeping.com/",
+      "col_3": "Shared inbox and customer support tools designed for Gmail-based teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "751af25c-f698-8234-8302-01a90273fa73",
+      "col_1": "Drag",
+      "col_2": "https://www.dragapp.com/",
+      "col_3": "Converts Gmail into a collaborative workspace for shared inboxes and task workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4feaf25c-f698-8304-87e4-81db74d0f2d5",
+      "col_1": "Gmelius",
+      "col_2": "https://gmelius.com/",
+      "col_3": "Gmail collaboration, shared inboxes, and email workflow automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61baf25c-f698-838c-91ce-01d27b53c01c",
+      "col_1": "SupportBee",
+      "col_2": "https://supportbee.com/",
+      "col_3": "Team-based customer support inbox and ticket management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28daf25c-f698-831f-aa71-81738379140d",
+      "col_1": "Groove",
+      "col_2": "https://www.groovehq.com/",
+      "col_3": "Shared inbox and customer support workflows for small businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d2af25c-f698-831f-9a34-0185b58ba520",
+      "col_1": "Help Scout",
+      "col_2": "https://www.helpscout.com/",
+      "col_3": "Shared inbox designed for customer service teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c7af25c-f698-82dc-a7cd-017f19243727",
+      "col_1": "Missive",
+      "col_2": "https://missiveapp.com/",
+      "col_3": "Shared email inbox with internal comments, assignments, and team collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3baf25c-f698-83f4-93d4-817a36b6820e",
+      "col_1": "Front",
+      "col_2": "https://front.com/",
+      "col_3": "Collaborative inbox for email and other supported customer communication channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95baf25c-f698-831b-afb0-812e897aabcd",
+      "col_1": "Hiver",
+      "col_2": "https://hiverhq.com/",
+      "col_3": "Manages shared support emails and assignments directly within Gmail.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

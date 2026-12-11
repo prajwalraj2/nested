@@ -1,0 +1,215 @@
+{
+  "slug": "hosting",
+  "notionId": "41faf25c-f698-8077-944f-f7950f19d513",
+  "dbId": "b1baf25c-f698-8217-a11e-01a38c7a1f37",
+  "pageId": "4a4f95ca-4a05-440c-8842-eea914b05637",
+  "pageTitle": "Website hosting, cloud hosting and deployment",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 21 values are URLs",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "bfbaf25c-f698-82e5-a4ff-01e77526bdd0",
+      "col_1": "Railway",
+      "col_2": "https://railway.com/",
+      "col_3": "Developer-focused platform for deploying applications, services, databases, and supporting infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "743af25c-f698-8204-98ea-812b1a610d4a",
+      "col_1": "Rocket.net",
+      "col_2": "https://rocket.net",
+      "col_3": "Managed WordPress hosting focused on performance, security, and simplified website operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da4af25c-f698-8325-9630-016c1012084c",
+      "col_1": "Render",
+      "col_2": "https://render.com/",
+      "col_3": "Cloud platform for deploying web services, applications, databases, and background workers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7aaf25c-f698-837c-9cf2-01b4860959b3",
+      "col_1": "Liquid Web / Nexcess",
+      "col_2": "https://liquidweb.com",
+      "col_3": "Managed hosting options for WordPress and ecommerce businesses that need additional performance and infrastructure support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "119af25c-f698-8244-bbd3-812f4fe577fa",
+      "col_1": "DigitalOcean",
+      "col_2": "https://www.digitalocean.com/",
+      "col_3": "Cloud hosting and infrastructure services, including virtual servers, managed databases, and application deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e9af25c-f698-8399-94e7-817fe1426d1d",
+      "col_1": "Bluehost",
+      "col_2": "https://bluehost.com",
+      "col_3": "WordPress and WooCommerce hosting with store setup tools, SSL, backups, and commerce-oriented hosting plans. Bluehost India",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32baf25c-f698-835e-9990-81644dc5d595",
+      "col_1": "Microsoft Azure",
+      "col_2": "https://azure.microsoft.com/",
+      "col_3": "Cloud platform for deploying web applications, databases, APIs, and enterprise commerce systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "875af25c-f698-836f-9b08-0159eb537b94",
+      "col_1": "Hostinger",
+      "col_2": "https://hostinger.com",
+      "col_3": "Managed WooCommerce hosting with store setup, SSL, backups, migration tools, and other website management features. Hostinger",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be3af25c-f698-825a-b38d-0158f408081f",
+      "col_1": "Google Cloud",
+      "col_2": "https://cloud.google.com/",
+      "col_3": "Cloud infrastructure and application hosting services for websites, APIs, databases, and commerce backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eaaf25c-f698-82f9-9009-81207720c10c",
+      "col_1": "DreamHost",
+      "col_2": "https://dreamhost.com",
+      "col_3": "Web and WordPress hosting with managed WordPress options suitable for small businesses and WooCommerce stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e0af25c-f698-83e7-ad04-815beb5c05c8",
+      "col_1": "AWS",
+      "col_2": "https://aws.amazon.com/",
+      "col_3": "Cloud platform with computing, databases, storage, networking, and infrastructure services for custom ecommerce applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b02af25c-f698-8362-9076-01b37b41b03a",
+      "col_1": "Cloudways",
+      "col_2": "https://cloudways.com",
+      "col_3": "Managed cloud hosting that simplifies deploying and managing WordPress websites on supported cloud infrastructure providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1daf25c-f698-820e-b87b-81e7b6a0f522",
+      "col_1": "Netlify",
+      "col_2": "https://www.netlify.com/",
+      "col_3": "Web deployment platform offering continuous deployment, preview environments, and hosting for frontend applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a24af25c-f698-8264-bd77-018d91e6c9a2",
+      "col_1": "Pressable",
+      "col_2": "https://pressable.com",
+      "col_3": "Managed WordPress and WooCommerce hosting designed for businesses that want WordPress-specific infrastructure and technical support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbfaf25c-f698-8273-9960-81c44505a336",
+      "col_1": "Vercel",
+      "col_2": "https://vercel.com/",
+      "col_3": "Deployment platform well suited to Next.js and frontend applications, with preview deployments and production hosting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "451af25c-f698-837e-bd9a-01b9eed8fb6b",
+      "col_1": "Kinsta",
+      "col_2": "https://kinsta.com",
+      "col_3": "Premium managed WordPress hosting with backups, staging, performance monitoring, and infrastructure designed for business websites and WooCommerce stores. Kinsta®",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67caf25c-f698-839a-b51f-01a2b01ebe0e",
+      "col_1": "Amazon Web Services (AWS)",
+      "col_2": "https://aws.amazon.com",
+      "col_3": "Cloud infrastructure for custom ecommerce applications and scalable web deployments. Typically requires more technical knowledge than managed WordPress hosting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e1af25c-f698-8395-a558-81581c0a7199",
+      "col_1": "WP Engine",
+      "col_2": "https://wpengine.com",
+      "col_3": "Managed WordPress hosting with development tools, staging environments, performance features, and support for professional ecommerce sites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f2af25c-f698-82f1-bdaa-817e9fdb2b62",
+      "col_1": "DigitalOcean",
+      "col_2": "https://digitalocean.com",
+      "col_3": "Cloud infrastructure for developers who want to deploy and manage custom ecommerce applications or self-hosted WordPress installations. More hands-on server management may be required.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "557af25c-f698-82ec-bbfe-811aaec7e2e0",
+      "col_1": "Hetzner",
+      "col_2": "https://www.hetzner.com/",
+      "col_3": "Cloud servers and dedicated infrastructure for technically capable store owners and developers managing their own applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "912af25c-f698-831e-a279-01c6a27a26e1",
+      "col_1": "SiteGround",
+      "col_2": "https://siteground.com",
+      "col_3": "WordPress hosting with managed updates, backups, caching, and WooCommerce hosting options for small online stores.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

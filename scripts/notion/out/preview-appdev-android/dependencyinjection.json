@@ -1,0 +1,112 @@
+{
+  "slug": "dependencyinjection",
+  "notionId": "237af25c-f698-83ec-9226-018a503d1227",
+  "dbId": "c58af25c-f698-83e2-b227-81d637fea7d2",
+  "pageId": "5586da46-931e-4815-bd27-7244f351562d",
+  "pageTitle": "Dependency Injection & Service Locators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "201af25c-f698-83e9-8929-815651807e2a",
+      "col_1": "Kodein-DI",
+      "col_2": "https://github.com/kosi-libs/Kodein",
+      "col_3": "Kotlin-oriented dependency injection and retrieval container supporting Android and Kotlin Multiplatform. Offers declarative bindings, lazy instantiation, singleton definitions, and integration with Compose. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cafaf25c-f698-838c-9308-01d4f7a6cff0",
+      "col_1": "Dagger",
+      "col_2": "https://github.com/google/dagger",
+      "col_3": "Compile-time dependency injection framework for Kotlin and Java. Generates dependency graphs without reflection and offers fine-grained control over components, scopes, and bindings. Suitable for advanced or highly customized DI setups. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "876af25c-f698-837f-9004-8134357a78e0",
+      "col_1": "Metro",
+      "col_2": "https://github.com/ZacSweers/metro",
+      "col_3": "Kotlin compile-time dependency injection framework designed around generated wiring and Kotlin-friendly APIs. An option for teams exploring newer compile-time DI approaches; verify compatibility and project maturity before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db0af25c-f698-8348-a75c-8123a1c27dd8",
+      "col_1": "Hilt",
+      "col_2": "https://developer.android.com/training/dependency-injection/hilt-android",
+      "col_3": "Google's recommended DI library for Android, built on Dagger. Provides Android lifecycle-aware dependency containers and integrations for Activities, Fragments, ViewModels, and other Android components. A strong default for conventional Android apps. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "963af25c-f698-82c2-b239-01116a0fe9e4",
+      "col_1": "Kotlin Inject",
+      "col_2": "https://github.com/evant/kotlin-inject",
+      "col_3": "Compile-time dependency injection for Kotlin, using generated code rather than runtime reflection. Worth evaluating for Kotlin-centric projects seeking a lighter alternative to a larger DI framework; verify its current maintenance and platform support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e0af25c-f698-836b-b4f3-01239871ae84",
+      "col_1": "Toothpick",
+      "col_2": "https://github.com/stephanenicolas/Toothpick",
+      "col_3": "Scope-based dependency injection framework for Java and Kotlin, with support for dependency scopes and providers. Consider primarily when maintaining an existing project; assess current maintenance and compatibility before selecting it for a new app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "877af25c-f698-8255-be57-016e08769854",
+      "col_1": "Koin",
+      "col_2": "https://github.com/InsertKoinIO/koin",
+      "col_3": "Kotlin-first DI framework with a concise DSL for declaring and resolving dependencies. Supports Android, Jetpack Compose, and Kotlin Multiplatform; its compiler plugin can validate dependency definitions at compile time. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

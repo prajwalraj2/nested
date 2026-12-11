@@ -1,0 +1,152 @@
+{
+  "slug": "cloudresources",
+  "notionId": "66daf25c-f698-826c-b7f0-01ab8b876d8a",
+  "dbId": "2e4af25c-f698-8329-af9f-81466a4e955e",
+  "pageId": "1d88c2be-3d69-43eb-a331-d893133a2f5a",
+  "pageTitle": "Cloud Resource Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a7daf25c-f698-82ff-8e11-0147e975f499",
+      "col_1": "Azure Arc",
+      "col_2": "https://azure.microsoft.com/products/azure-arc",
+      "col_3": "Extends Azure management and governance capabilities to resources outside Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bfaf25c-f698-837a-84a6-0119eae9b822",
+      "col_1": "AWS Control Tower",
+      "col_2": "https://aws.amazon.com/controltower/",
+      "col_3": "Automates governance and management of multi-account AWS environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0cdaf25c-f698-82c3-a4e2-81665630ee19",
+      "col_1": "Crossplane",
+      "col_2": "https://www.crossplane.io/",
+      "col_3": "Kubernetes-based control plane for managing cloud infrastructure through declarative APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d9af25c-f698-8317-9fab-019d9606e2ea",
+      "col_1": "CloudBolt",
+      "col_2": "https://www.cloudbolt.io/",
+      "col_3": "Provides centralized cloud resource provisioning, governance, and lifecycle automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1daaf25c-f698-83be-8482-814d9d7513b4",
+      "col_1": "Morpheus",
+      "col_2": "https://www.morpheusdata.com/",
+      "col_3": "Automates provisioning, lifecycle management, and governance across cloud resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "010af25c-f698-83cf-8860-013a321a2f83",
+      "col_1": "Google Cloud Resource Manager",
+      "col_2": "https://cloud.google.com/resource-manager",
+      "col_3": "Manages Google Cloud organizations, folders, projects, and resource hierarchy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "932af25c-f698-82c4-9951-0182f5bcc5fc",
+      "col_1": "Azure Resource Manager",
+      "col_2": "https://azure.microsoft.com/products/resource-manager",
+      "col_3": "Azure's management layer for organizing, deploying, and controlling cloud resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6baf25c-f698-8302-b025-815ad23aa272",
+      "col_1": "AWS Systems Manager",
+      "col_2": "https://aws.amazon.com/systems-manager/",
+      "col_3": "Centralized AWS service for managing, operating, and automating cloud resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd0af25c-f698-83e4-ae43-0106547f6c28",
+      "col_1": "Steampipe",
+      "col_2": "https://steampipe.io/",
+      "col_3": "Queries and manages cloud infrastructure using SQL-based interfaces and plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "105af25c-f698-8253-b139-01bafd37154c",
+      "col_1": "Pulumi",
+      "col_2": "https://www.pulumi.com/",
+      "col_3": "Manages cloud resources using general-purpose programming languages and infrastructure code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "919af25c-f698-8217-8068-81368c9347ea",
+      "col_1": "CloudQuery",
+      "col_2": "https://www.cloudquery.io/",
+      "col_3": "Extracts cloud infrastructure metadata into databases for inventory, governance, and analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b7af25c-f698-82f7-aa27-81d5293e609b",
+      "col_1": "Terraform",
+      "col_2": "https://www.terraform.io/",
+      "col_3": "Provisions and manages cloud infrastructure resources through declarative configurations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

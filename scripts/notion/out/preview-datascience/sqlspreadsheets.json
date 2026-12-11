@@ -1,0 +1,119 @@
+{
+  "slug": "sqlspreadsheets",
+  "notionId": "993af25c-f698-82ac-8f43-8111ab6dcff1",
+  "dbId": "e24af25c-f698-82cc-8331-8124b80b762b",
+  "pageId": "28bf181b-3ab1-4a89-a69e-077b769ea8cf",
+  "pageTitle": "SQL & Spreadsheets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "146af25c-f698-830f-9a28-81c839cb6530",
+      "col_1": "Tableau Prep",
+      "col_2": "https://www.tableau.com/products/prep",
+      "col_3": "Connects to supported data sources, combines and cleans data, and prepares analytical datasets that can be exported for spreadsheet use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e8af25c-f698-83e7-9577-019dfa836b73",
+      "col_1": "Google Sheets Connected Sheets",
+      "col_2": "https://docs.cloud.google.com/bigquery/docs/connected-sheets",
+      "col_3": "Connects Google Sheets to BigQuery so users can explore warehouse data, run queries, create pivot tables, and refresh results without exporting entire datasets.\n\nGoogle Cloud Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfbaf25c-f698-826a-bdd0-812ed08a795d",
+      "col_1": "DBeaver",
+      "col_2": "https://dbeaver.io/",
+      "col_3": "SQL client for querying databases and exporting results to spreadsheet-friendly formats. Best suited to preparing query results for use in spreadsheets rather than providing a live spreadsheet connection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cecaf25c-f698-821c-843b-8175e1fcdbb7",
+      "col_1": "Devart Excel Add-ins",
+      "col_2": "https://www.devart.com/excel-addins/",
+      "col_3": "Connects Excel to supported databases and cloud applications, enabling users to work with external records through spreadsheet interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53aaf25c-f698-8277-a00d-8100d419237e",
+      "col_1": "Microsoft Excel Power Query",
+      "col_2": "https://support.microsoft.com/en-us/excel/import-data-from-data-sources-power-query",
+      "col_3": "Connects Excel to SQL databases, imports query results, transforms data, and refreshes connected tables.\n\nMicrosoft Support\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "076af25c-f698-83a3-a33b-017a5ffd03db",
+      "col_1": "CData Connect AI for Spreadsheets",
+      "col_2": "https://www.cdata.com/googlesheets/",
+      "col_3": "Connects Google Sheets and other spreadsheet workflows to supported databases and business data sources, with options for querying and synchronizing records.\n\nCData Software\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d21af25c-f698-836f-b44b-0131b2559191",
+      "col_1": "ODBC drivers for Excel and database connectivity",
+      "col_2": "https://learn.microsoft.com/en-us/sql/odbc/",
+      "col_3": "Provides a standardized connectivity layer for applications that need to retrieve data from supported SQL databases through ODBC drivers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b59af25c-f698-83fe-8abc-018fe4c7e288",
+      "col_1": "CData Excel Add-In",
+      "col_2": "https://www.cdata.com/drivers/",
+      "col_3": "Provides spreadsheet connectivity to supported databases and services, including query-based data access and refresh workflows. Specific connectors depend on the source and product.\n\nCData Software\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

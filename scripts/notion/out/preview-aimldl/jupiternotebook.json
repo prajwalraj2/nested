@@ -1,0 +1,145 @@
+{
+  "slug": "jupiternotebook",
+  "notionId": "ba3af25c-f698-83f4-b6d3-818763513789",
+  "dbId": "7ccaf25c-f698-82f2-9710-81aa4dfa704d",
+  "pageId": "b5e7ac5c-6f8c-4d99-bef9-2fb2ec131186",
+  "pageTitle": "Cloud-Based Notebook Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e40af25c-f698-8206-945b-01fbb842a71d",
+      "col_1": "CoCalc",
+      "col_2": "https://cocalc.com/",
+      "col_3": "Hosted collaborative computational environments supporting notebooks, mathematical computing, and scientific programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d0af25c-f698-8312-8101-01abf390e2a6",
+      "col_1": "Saturn Cloud",
+      "col_2": "https://saturncloud.io/",
+      "col_3": "Cloud-based data science environments supporting notebook workflows and scalable compute for ML projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfbaf25c-f698-8206-9873-016d81da7018",
+      "col_1": "DigitalOcean Gradient AI",
+      "col_2": "https://www.digitalocean.com/products/gradient",
+      "col_3": "Managed AI infrastructure and GPU compute for developing and running ML workloads; check current notebook-specific capabilities before listing it as a notebook service.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c7af25c-f698-837d-8b0a-81b2272301d6",
+      "col_1": "Lightning AI Studios",
+      "col_2": "https://lightning.ai/",
+      "col_3": "Cloud development environments for machine learning, with configurable compute and collaborative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52aaf25c-f698-82fc-b097-815594be4539",
+      "col_1": "Azure Machine Learning Notebooks",
+      "col_2": "https://learn.microsoft.com/en-us/azure/machine-learning/how-to-run-jupyter-notebooks",
+      "col_3": "Cloud-hosted notebooks within Azure Machine Learning workspaces, with configurable environments and compute.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b4af25c-f698-83d6-9f4b-01900597efe1",
+      "col_1": "Google Cloud Agent Platform Workbench",
+      "col_2": "https://cloud.google.com/products/gemini-enterprise-agent-platform/notebooks",
+      "col_3": "Managed JupyterLab environments with configurable compute and integration with Google Cloud ML services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "794af25c-f698-8223-8e3a-81506fc00bbf",
+      "col_1": "Google Cloud Colab Enterprise",
+      "col_2": "https://cloud.google.com/products/gemini-enterprise-agent-platform/notebooks",
+      "col_3": "Managed collaborative notebooks integrated with Google Cloud services and enterprise security controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51eaf25c-f698-82fa-86f1-0143aff2934d",
+      "col_1": "Amazon SageMaker Studio",
+      "col_2": "https://aws.amazon.com/sagemaker/",
+      "col_3": "Managed cloud environment for notebook-based development, data preparation, and ML experimentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-8268-9e70-01ed5009f30a",
+      "col_1": "Kaggle Notebooks",
+      "col_2": "https://www.kaggle.com/code",
+      "col_3": "Hosted notebook environments with integrated datasets, competitions, and available accelerator resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba5af25c-f698-824f-bb73-813589977d26",
+      "col_1": "Google Colab",
+      "col_2": "https://colab.research.google.com/",
+      "col_3": "Hosted Jupyter notebooks with minimal setup and access to available CPU, GPU, or TPU runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-82a9-9e8a-81f5e187ea78",
+      "col_1": "Hugging Face Spaces",
+      "col_2": "https://huggingface.co/spaces",
+      "col_3": "Hosted environments primarily for interactive ML demonstrations and applications; useful for sharing experiments rather than a general-purpose notebook replacement.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "backendlanguages",
+  "notionId": "c05af25c-f698-823f-bd2d-81a5873b5490",
+  "dbId": "84baf25c-f698-8349-ac32-012e02ea7411",
+  "pageId": "2a1e9a68-bf00-47da-8184-496bdfabc0a1",
+  "pageTitle": "Backend Languages & Runtimes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 5 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "677af25c-f698-83b7-8625-0138f0476d3a",
+      "col_1": "Deno",
+      "col_2": "https://deno.com/",
+      "col_3": "JavaScript, TypeScript, and WebAssembly runtime with built-in tooling and security-oriented permissions for server-side development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "110af25c-f698-836e-a861-81ab40abb6f9",
+      "col_1": "Bun",
+      "col_2": "https://bun.sh/",
+      "col_3": "JavaScript and TypeScript runtime with an integrated package manager, test runner, and bundler for modern development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f05af25c-f698-8285-ae8c-81a08dbba1f3",
+      "col_1": "Rust",
+      "col_2": "https://www.rust-lang.org/",
+      "col_3": "Systems programming language focused on memory safety and performance, suitable for high-performance services and WebAssembly-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b2af25c-f698-838b-9c10-818c3ffce1d1",
+      "col_1": "Crystal",
+      "col_2": "https://crystal-lang.org/",
+      "col_3": "Compiled language with Ruby-inspired syntax and static typing, offering an alternative for building native backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa7af25c-f698-8386-a819-8171b357a5de",
+      "col_1": "Clojure",
+      "col_2": "https://clojure.org/",
+      "col_3": "Functional Lisp dialect with JVM, JavaScript, and other runtime options, used for data-oriented systems and backend applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0baf25c-f698-83a6-b9d6-81240bd3af7d",
+      "col_1": "Ruby",
+      "col_2": "https://www.ruby-lang.org/",
+      "col_3": "Dynamic, object-oriented programming language known for developer-friendly syntax and its use in web application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "316af25c-f698-8243-9b9a-0179cdfe2882",
+      "col_1": "Kotlin",
+      "col_2": "https://kotlinlang.org/",
+      "col_3": "Modern language commonly used on the JVM for backend services, including applications built with Spring Boot and Ktor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee2af25c-f698-823f-8e83-014910ea0106",
+      "col_1": "Go",
+      "col_2": "https://go.dev/",
+      "col_3": "Compiled language with built-in concurrency support, commonly used for network services, APIs, cloud infrastructure, and microservices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3daf25c-f698-82c0-85cf-01bba6defd04",
+      "col_1": ".NET",
+      "col_2": "https://dotnet.microsoft.com/",
+      "col_3": "Microsoft's cross-platform development platform for building backend services and web applications with C#, F#, and other supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34baf25c-f698-82c7-981d-01dd7f19c106",
+      "col_1": "Scala",
+      "col_2": "https://www.scala-lang.org/",
+      "col_3": "JVM-based language combining object-oriented and functional programming for backend services and distributed applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0cfaf25c-f698-82fc-97de-815cd3feb0ae",
+      "col_1": "Java",
+      "col_2": "https://www.java.com/",
+      "col_3": "General-purpose language and runtime ecosystem used for enterprise backends, web services, and large-scale applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1acaf25c-f698-834b-a17f-81006180af92",
+      "col_1": "Elixir",
+      "col_2": "https://elixir-lang.org/",
+      "col_3": "Functional programming language running on the Erlang VM, suited to concurrent applications and highly available backend systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e1af25c-f698-8335-8f67-81e8c3179376",
+      "col_1": "PHP",
+      "col_2": "https://www.php.net/",
+      "col_3": "Server-side scripting language designed for web development, commonly used for dynamic websites, APIs, and content-driven applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "381af25c-f698-8244-abaa-01de0c2dd01d",
+      "col_1": "Python",
+      "col_2": "https://www.python.org/",
+      "col_3": "General-purpose programming language widely used for web backends, APIs, automation, data processing, and AI-powered applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a12af25c-f698-830e-8f42-01471718ac8d",
+      "col_1": "Erlang/OTP",
+      "col_2": "https://www.erlang.org/",
+      "col_3": "Language and runtime ecosystem designed for concurrent, distributed, and fault-tolerant systems such as messaging and telecommunications services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d5af25c-f698-83fb-9d17-01b87495eeee",
+      "col_1": "Node.js",
+      "col_2": "https://nodejs.org/",
+      "col_3": "JavaScript runtime for building backend services, APIs, real-time applications, and server-side web applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

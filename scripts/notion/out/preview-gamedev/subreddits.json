@@ -1,0 +1,208 @@
+{
+  "slug": "subreddits",
+  "notionId": "cc2af25c-f698-8385-a5bf-81f3876c1328",
+  "dbId": "84aaf25c-f698-824c-a837-8124bac8b87d",
+  "pageId": "32affad6-8597-4b20-8848-bc321cacd0c6",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e45af25c-f698-832b-8b82-81d80dcb44ff",
+      "col_1": "r/gamedevscreens",
+      "col_2": "https://www.reddit.com/r/gamedevscreens/",
+      "col_3": "Developers share screenshots and work-in-progress visuals of their games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "600af25c-f698-821f-b2a6-812d8e029522",
+      "col_1": "r/roguelikedev",
+      "col_2": "https://www.reddit.com/r/roguelikedev/",
+      "col_3": "Community for developers building roguelike games, with technical discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc8af25c-f698-82d9-bd7b-811e0f54704f",
+      "col_1": "r/GameDevClassifieds",
+      "col_2": "https://www.reddit.com/r/GameDevClassifieds/",
+      "col_3": "Classifieds for hiring, freelance work, and collaboration in game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "693af25c-f698-8321-ab1d-0162e3fe57a5",
+      "col_1": "r/GameDevJobs",
+      "col_2": "https://www.reddit.com/r/GameDevJobs/",
+      "col_3": "Job postings and job-seeking posts for the game industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "370af25c-f698-82ce-9b7b-0177524071f7",
+      "col_1": "r/playtesters",
+      "col_2": "https://www.reddit.com/r/playtesters/",
+      "col_3": "Connects developers with people willing to playtest their games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83caf25c-f698-8268-b918-81812fe1a5ec",
+      "col_1": "r/DestroyMyGame",
+      "col_2": "https://www.reddit.com/r/DestroyMyGame/",
+      "col_3": "Developers post their games to get blunt, honest critique.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9baf25c-f698-838f-9992-019e6f8b7bbb",
+      "col_1": "r/INAT",
+      "col_2": "https://www.reddit.com/r/INAT/",
+      "col_3": "\"I Need A Team\": for finding collaborators and teammates for game projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1aaf25c-f698-826b-b326-019de27ec7c7",
+      "col_1": "r/GraphicsProgramming",
+      "col_2": "https://www.reddit.com/r/GraphicsProgramming/",
+      "col_3": "Technical community for rendering, shaders, and graphics APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "baeaf25c-f698-8276-b4dd-81c881ceed90",
+      "col_1": "r/GameAudio",
+      "col_2": "https://www.reddit.com/r/GameAudio/",
+      "col_3": "Game sound design, music, and audio implementation, including middleware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c0af25c-f698-83eb-b3b5-01d2eb11d3e8",
+      "col_1": "r/leveldesign",
+      "col_2": "https://www.reddit.com/r/leveldesign/",
+      "col_3": "Discussion and feedback on level design, layout, pacing, and environment flow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60daf25c-f698-82df-b0cb-81ccefa3e7c1",
+      "col_1": "r/GameMaker",
+      "col_2": "https://www.reddit.com/r/GameMaker/",
+      "col_3": "Community for GameMaker users, mostly 2D game development, with help and showcases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d76af25c-f698-8364-9a12-81c5eacf11ea",
+      "col_1": "r/gameart",
+      "col_2": "https://www.reddit.com/r/gameart/",
+      "col_3": "Showcase and discussion of game art: concept art, 2D/3D assets, and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "029af25c-f698-8322-9de5-013357c4fd6a",
+      "col_1": "r/godot",
+      "col_2": "https://www.reddit.com/r/godot/",
+      "col_3": "Community for the open-source Godot engine: questions, projects, and news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "350af25c-f698-823e-852c-011ac1ee54c0",
+      "col_1": "r/unrealengine",
+      "col_2": "https://www.reddit.com/r/unrealengine/",
+      "col_3": "Community for Unreal Engine developers: Blueprints, C++, tutorials, and showcases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24baf25c-f698-82f9-bf73-01e42bd4de4e",
+      "col_1": "r/Unity3D",
+      "col_2": "https://www.reddit.com/r/Unity3D/",
+      "col_3": "Community for Unity engine users: help, showcases, tips, and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47baf25c-f698-8294-90f5-013717e70bd3",
+      "col_1": "r/gameprogramming",
+      "col_2": "https://www.reddit.com/r/gameprogramming/",
+      "col_3": "Programming-focused community covering code, algorithms, and architecture for games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b7af25c-f698-8207-972a-013faf767fed",
+      "col_1": "r/gamedesign",
+      "col_2": "https://www.reddit.com/r/gamedesign/",
+      "col_3": "Focused on game design theory: mechanics, systems, balance, and player experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3caf25c-f698-8243-b663-81c738e0c9db",
+      "col_1": "r/IndieDev",
+      "col_2": "https://www.reddit.com/r/IndieDev/",
+      "col_3": "Space for indie developers to share progress, screenshots, and devlogs of their games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c72af25c-f698-8222-b5f7-019984f47c7c",
+      "col_1": "r/GameDevelopment",
+      "col_2": "https://www.reddit.com/r/GameDevelopment/",
+      "col_3": "General game development discussion, questions, and project sharing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc5af25c-f698-83a7-aef9-01af3aca533d",
+      "col_1": "r/gamedev",
+      "col_2": "https://www.reddit.com/r/gamedev/",
+      "col_3": "Large general community for game developers to discuss development, industry news, marketing, and career topics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

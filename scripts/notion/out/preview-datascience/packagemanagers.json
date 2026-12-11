@@ -1,0 +1,131 @@
+{
+  "slug": "packagemanagers",
+  "notionId": "688af25c-f698-83bd-9481-81c379dc374b",
+  "dbId": "cb7af25c-f698-8396-b126-8193ed0dc408",
+  "pageId": "98bd282e-bf61-4ab0-877a-f5637df62b7e",
+  "pageTitle": "Package Managers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 4 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c0faf25c-f698-839f-aae2-8117dc39a5d9",
+      "col_1": "Gradle",
+      "col_2": "https://gradle.org/",
+      "col_3": "Flexible build automation and dependency management system commonly used across Java, Kotlin, and JVM projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "920af25c-f698-83a4-a2a2-816696599c2e",
+      "col_1": "Poetry",
+      "col_2": "https://python-poetry.org/",
+      "col_3": "Python dependency and packaging manager for declaring, resolving, installing, and publishing project dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af1af25c-f698-8351-8999-81ce80bbf197",
+      "col_1": "Conda",
+      "col_2": "https://conda.io/",
+      "col_3": "Cross-platform package and environment manager capable of managing Python and non-Python dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adaaf25c-f698-8252-a17e-01cdae6753f4",
+      "col_1": "pnpm",
+      "col_2": "https://pnpm.io/",
+      "col_3": "Efficient JavaScript package manager using a content-addressable store to reduce duplicated dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "537af25c-f698-8311-ae5a-017c21b4ca8c",
+      "col_1": "pip",
+      "col_2": "https://pip.pypa.io/",
+      "col_3": "Standard Python package installer for installing and managing packages from the Python Package Index and other repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a7af25c-f698-83b1-88bd-8138b8c5020b",
+      "col_1": "uv",
+      "col_2": "https://docs.astral.sh/uv/",
+      "col_3": "Fast Python package and project manager with dependency resolution, installation, locking, and environment management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33faf25c-f698-83a0-8302-01e7ae14678b",
+      "col_1": "npm",
+      "col_2": "https://www.npmjs.com/",
+      "col_3": "Package manager and registry for JavaScript and Node.js projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b80af25c-f698-82ab-a7e6-019b8c855fb9",
+      "col_1": "Maven",
+      "col_2": "https://maven.apache.org/",
+      "col_3": "Build and dependency management tool widely used for Java projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "622af25c-f698-83c0-86a6-01a9a0b066cf",
+      "col_1": "Cargo",
+      "col_2": "https://doc.rust-lang.org/cargo/",
+      "col_3": "Rust's package manager and build system for managing dependencies, compiling projects, and publishing packages.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

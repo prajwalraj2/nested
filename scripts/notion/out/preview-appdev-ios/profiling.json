@@ -1,0 +1,124 @@
+{
+  "slug": "profiling",
+  "notionId": "eb0af25c-f698-8307-a9c0-8170451dd55b",
+  "dbId": "565af25c-f698-8279-aa86-81e208446c7a",
+  "pageId": "b8e1bb1c-8f31-40f8-b40e-109dc892c0ef",
+  "pageTitle": "Memory & CPU Profiling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a57af25c-f698-82fa-aa12-013048517e12",
+      "col_1": "Instruments",
+      "col_2": "https://developer.apple.com/xcode/instruments/",
+      "col_3": "Apple's profiling suite for investigating CPU usage, memory allocations, leaks, app responsiveness, energy consumption, and system activity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "349af25c-f698-82c5-9828-8194e83d24d2",
+      "col_1": "Points of Interest",
+      "col_2": "https://developer.apple.com/documentation/os/ossignposter",
+      "col_3": "Adds signposts to important code paths so their timing and execution can be examined alongside other performance data in Instruments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e6af25c-f698-839f-b5d1-81662c485a25",
+      "col_1": "MetricKit",
+      "col_2": "https://developer.apple.com/documentation/metrickit",
+      "col_3": "Apple's framework for collecting diagnostic and performance metrics from users' devices, including supported CPU, memory, and responsiveness data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c05af25c-f698-82b1-9c0c-01c596bb8a0f",
+      "col_1": "Allocations",
+      "col_2": "https://developer.apple.com/tutorials/instruments",
+      "col_3": "Instruments tool for tracking memory allocations, object lifetimes, and memory growth during app execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b4af25c-f698-82d2-b739-81badc17b8e2",
+      "col_1": "Time Profiler",
+      "col_2": "https://developer.apple.com/tutorials/instruments/analyzing-cpu-usage-with-time-profiler",
+      "col_3": "Instruments profiling tool for finding expensive functions and determining where an app spends its CPU time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "017af25c-f698-8286-86fd-017c65f12960",
+      "col_1": "Xcode Organizer Metrics",
+      "col_2": "https://developer.apple.com/documentation/xcode/diagnosing-issues-using-crash-reports-and-device-logs",
+      "col_3": "Helps investigate aggregated app performance and reliability metrics from distributed applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-82d5-be44-8166af921bc8",
+      "col_1": "Leaks",
+      "col_2": "https://developer.apple.com/tutorials/instruments",
+      "col_3": "Detects certain memory leaks by identifying allocated memory that is no longer reachable through normal references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aeaf25c-f698-8326-a480-013f90bc4b57",
+      "col_1": "Embrace",
+      "col_2": "https://embrace.io/",
+      "col_3": "Mobile observability platform for correlating app performance, user sessions, and runtime issues to investigate problems in production.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

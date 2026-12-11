@@ -1,0 +1,159 @@
+{
+  "slug": "cloud",
+  "notionId": "d41af25c-f698-8236-9efa-810862398feb",
+  "dbId": "768af25c-f698-8272-8937-01c4bf0f7d9d",
+  "pageId": "71a9d412-7f45-4821-a43e-03ec75a7a226",
+  "pageTitle": "Cloud Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3a8af25c-f698-82ff-a100-01002f994e6d",
+      "col_1": "Hetzner Cloud",
+      "col_2": "https://www.hetzner.com/cloud/",
+      "col_3": "Cost-focused cloud infrastructure provider offering virtual machines, storage, and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c30af25c-f698-833c-ad93-81fd8a077536",
+      "col_1": "OVHcloud",
+      "col_2": "https://www.ovhcloud.com/",
+      "col_3": "European cloud provider offering public cloud, dedicated servers, Kubernetes, storage, and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf5af25c-f698-82b1-9d9a-011fd1a3ac09",
+      "col_1": "Tencent Cloud",
+      "col_2": "https://www.tencentcloud.com/",
+      "col_3": "Cloud platform providing infrastructure, networking, databases, containers, and application services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "327af25c-f698-8370-93b8-815565f7bca2",
+      "col_1": "DigitalOcean",
+      "col_2": "https://www.digitalocean.com/",
+      "col_3": "Developer-focused cloud platform offering virtual machines, Kubernetes, databases, storage, and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "345af25c-f698-83b8-9f1c-01addb3bbafd",
+      "col_1": "Alibaba Cloud",
+      "col_2": "https://www.alibabacloud.com/",
+      "col_3": "Major cloud platform offering compute, storage, networking, databases, and cloud-native services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f61af25c-f698-83d4-a955-0124886ee02b",
+      "col_1": "IBM Cloud",
+      "col_2": "https://www.ibm.com/cloud",
+      "col_3": "Cloud platform providing infrastructure, containers, AI, security, and enterprise services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7edaf25c-f698-8265-832b-81a794ff911a",
+      "col_1": "Oracle Cloud Infrastructure (OCI)",
+      "col_2": "https://www.oracle.com/cloud/",
+      "col_3": "Enterprise cloud platform focused on compute, databases, networking, and business workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bfaf25c-f698-821e-b6da-01ac7547bc98",
+      "col_1": "Google Cloud",
+      "col_2": "https://cloud.google.com/",
+      "col_3": "Cloud platform providing compute, Kubernetes, data, AI, networking, and developer services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "252af25c-f698-834b-a0c2-814738399b5d",
+      "col_1": "Scaleway",
+      "col_2": "https://www.scaleway.com/",
+      "col_3": "European cloud provider offering compute, Kubernetes, storage, databases, and serverless services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efaaf25c-f698-8392-ae89-01579957200e",
+      "col_1": "Microsoft Azure",
+      "col_2": "https://azure.microsoft.com/",
+      "col_3": "Enterprise cloud platform offering infrastructure, application, data, AI, and DevOps services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f66af25c-f698-8374-be39-0188173e4a4c",
+      "col_1": "Linode (Akamai Cloud)",
+      "col_2": "https://www.linode.com/",
+      "col_3": "Developer-oriented cloud infrastructure platform providing compute, Kubernetes, storage, and networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-8238-9a21-81f15c453e0d",
+      "col_1": "Amazon Web Services (AWS)",
+      "col_2": "https://aws.amazon.com/",
+      "col_3": "Comprehensive cloud platform providing compute, storage, networking, databases, security, and DevOps services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a99af25c-f698-839b-a7fa-01f51dd76c5f",
+      "col_1": "Vultr",
+      "col_2": "https://www.vultr.com/",
+      "col_3": "Global cloud infrastructure provider offering compute, storage, networking, and managed services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

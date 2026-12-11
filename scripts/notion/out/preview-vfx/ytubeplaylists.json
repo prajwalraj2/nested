@@ -1,0 +1,262 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "362af25c-f698-834f-aa57-8136667b6667",
+  "dbId": "8b8af25c-f698-821f-9e55-014d470f4e52",
+  "pageId": "0e69dce7-22b9-4dd9-9b3f-4883e383a60d",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "4c8af25c-f698-8275-b1da-01627ec41a64",
+      "col_1": "Music Video After Effects VFX Breakdown",
+      "col_2": "https://youtu.be/j9D--uEyw-Y?si=_pNbJ78_mpgz8jDg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Breakdown of music video visual effects in After Effects covering 3D camera tracking, snow FX, fire embers, and wall cracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d9af25c-f698-8316-b2da-813b0c7b5f20",
+      "col_1": "Let's Decode with Rajat | VFX Breakdown",
+      "col_2": "https://youtube.com/playlist?list=PLt5cJnIa0cP3eVa8cJv6Hzmd3pARa-Yaa&si=B3wD7BOHaxPvsrFy",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "VFX Breakdown for the movies | Podcast |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "713af25c-f698-8256-9e90-0188375921a9",
+      "col_1": "Blender Tutorial | Hindi",
+      "col_2": "https://youtube.com/playlist?list=PLfURStsUG_8TQXokr_IAJyLiA3lRsFQ72&si=OOlHW3c9TxI432xX",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Blender VFx Tutorials Playlist | Blender basic to advance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4a4af25c-f698-83ed-ba0f-81b60c158de8",
+      "col_1": "AFTER EFFECTS VFX TUTORIALS",
+      "col_2": "https://youtube.com/playlist?list=PL1EvG0FzAGigZ-IS9mdljxeOwYzmN2FI1&si=yQ7CK6z3PsGTXM9N",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "From novice to expert! With this playlist you will be able to learn new techniques in Adobe After Effects to create exciting vfx",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3faf25c-f698-8257-ad5c-818033cc7758",
+      "col_1": "Blender VFX Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLhw3dM6mDkfdNw_DuXqCGLWNKSlgnrhCD&si=fJvKnGZzL0cs_4V_",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist of Blender VFX tutorials focused on visual effects techniques and shot creation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2b2af25c-f698-83a5-b224-0190df99bcba",
+      "col_1": "Stranger Things VFX Recreation",
+      "col_2": "https://youtube.com/playlist?list=PLV0ZcSTi6tB4gAZ5RwW35oMb5vU3VQc94&si=bmfl3y0-ixqr6vxm",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Recreate Effects from the Netflix series 'Stranger Things' with this collections of VFX tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "079af25c-f698-8362-85e6-81dd689633a0",
+      "col_1": "DaVinci Resolve Fusion Tutorial – Learn Motion Graphics & VFX",
+      "col_2": "https://youtu.be/gaFT_Kj2yeQ?si=jJKWUz8INC33yCHJ",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner tutorial covering node-based motion graphics, keyframes, spline editing, and VFX in DaVinci Resolve Fusion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a3af25c-f698-82a1-bc69-81c3b01437ab",
+      "col_1": "Greenscreen Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLV0ZcSTi6tB6Goei_JuAR_KhlXW5rsiKh&si=YRN6Y7O-LN7LAu4T",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Tutorials on how to setup and pull the perfect green-screen at home.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1eaf25c-f698-8348-8816-812269dd17ea",
+      "col_1": "Intro to Nuke for 3D Artists - Full VFX Course",
+      "col_2": "https://www.youtube.com/watch?v=id1HCc2xkIU",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full VFX course introducing node-based compositing in Nuke tailored for 3D artists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19eaf25c-f698-8274-8b5a-819671a8b813",
+      "col_1": "VFX Artists React",
+      "col_2": "https://youtube.com/playlist?list=PLwVUbPpIRn1QspuvMVVfQvO7RPWnMJ1aA&si=GA4-QBI3C-Zn2RsC",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Journey into the art of visual effects | VFX Breakdown of Movies",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d81af25c-f698-82a8-a6f2-81c742cc1474",
+      "col_1": "Adobe After Effects VFX Course 2024 For Beginners | After Effects course | Urdu Hindi",
+      "col_2": "https://youtu.be/TllSckJemW0?si=hk9zikKSpLucgjnw",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Beginner course in Hindi/Urdu covering Adobe After Effects fundamentals and visual effects workflows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "34aaf25c-f698-837d-afc1-012b699a4817",
+      "col_1": "Blender VFX Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PL4c2BDDupIBZULlZJBKRjH0HmOZLqjEch&si=pz3egnIsh5juIeFA",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist of Blender visual effects tutorials covering 3D integration and VFX workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e5af25c-f698-835d-ada0-81abeb9c7665",
+      "col_1": "VFX TUTORIALS",
+      "col_2": "https://youtube.com/playlist?list=PLLleCPARvWzlNSt4Gob0JR6oDNpaD-3qM&si=Z5tEP8bEhDJoVlmj",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Playlist of videos tutorials on VFX | Flimmaking | After Effects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38daf25c-f698-83da-aac7-01c6708d1e2c",
+      "col_1": "Intro to VFX for Short Films in Fusion [FULL COURSE - Resolve 19]",
+      "col_2": "https://youtu.be/RiYHHMJBqtE?si=4FOUJ6v_YlHSMx0n",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full beginner course introducing node-based VFX workflows for short films in DaVinci Resolve 19 Fusion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f52af25c-f698-8392-b543-8165dedcf04b",
+      "col_1": "VFX",
+      "col_2": "https://youtube.com/playlist?list=PLHyem5uRiQhie7ttEN2sO_bKwqRWYdcid&si=mO0BPIELOh_6GVDK",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "VFX Breakdown of movies by Flim Riot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bacaf25c-f698-83e9-b742-017e84644769",
+      "col_1": "VFX Compositing Course for Beginners PART 1",
+      "col_2": "https://youtube.com/playlist?list=PLyYll-SzRYkYbcOcRF2s2rbo6H-01g3t6&si=wgpY9527zDhgFSjK",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Beginner playlist covering core VFX compositing concepts and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "242af25c-f698-8241-800d-81fb25656e8f",
+      "col_1": "Cinematography Tips",
+      "col_2": "https://youtube.com/playlist?list=PLV0ZcSTi6tB5v_kMeqNPEMCMk8MMyvcB8&si=S4YEuzD5fdS33j24",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn new tips on cinematography and bring your film projects to the next level. Sometimes we collaborate with experienced DP's to get real insights from Hollywood.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "011af25c-f698-832e-a533-8124c4c21fd7",
+      "col_1": "How VFX Are Made ? Blender VFX Tutorial",
+      "col_2": "https://youtu.be/tN0w8Tjf4kA?si=RM08fd7zMS7AGszj",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner workflow tutorial integrating 3D CGI, VDB clouds, lighting, rendering, and compositing with real footage using After Effects and Blender.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 10
+}

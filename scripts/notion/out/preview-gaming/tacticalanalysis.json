@@ -1,0 +1,148 @@
+{
+  "slug": "tacticalanalysis",
+  "notionId": "c17af25c-f698-83bd-922f-01e5965f4bf9",
+  "dbId": "656af25c-f698-822e-a8d7-014993e04152",
+  "pageId": "dad80431-d346-44a5-9fe2-c7d0caff571e",
+  "pageTitle": "Tactical Analysis & Map Review",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Game / focus",
+      "notionName": "Game / focus",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 5 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1c9af25c-f698-82b4-bcc6-81abc166ccb1",
+      "col_1": "Google Slides",
+      "col_2": "https://slides.google.com/",
+      "col_3": "Multi-game",
+      "col_4": "Build simple tactical playbooks with screenshots, arrows, rotations, setup diagrams, and notes for team discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c8af25c-f698-8311-ba7d-8139082f54c7",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2",
+      "col_4": "Use match and replay-derived data to investigate teamfights, item timings, lane outcomes, and other strategic decisions. opendota.net+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdbaf25c-f698-8363-baf5-0143555cd429",
+      "col_1": "VALORANT Replay System",
+      "col_2": "https://playvalorant.com/en-us/news/dev/replays-everything-you-need-to-know/",
+      "col_3": "VALORANT",
+      "col_4": "Examine rounds from different player perspectives and use playback controls to study positioning, timing, and ability usage. Valorant",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "602af25c-f698-8392-859f-81bc434cf640",
+      "col_1": "MapSense",
+      "col_2": "https://mapsense.gg/",
+      "col_3": "CS2",
+      "col_4": "Review round sequences and map positioning using tactical demo playback. MapSense",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db1af25c-f698-837e-9248-81bd9ad9a5ac",
+      "col_1": "CS2 Demo Viewer",
+      "col_2": "https://www.cs2.app/demo-viewer",
+      "col_3": "CS2",
+      "col_4": "Review radar movement, view cones, utility usage, bomb plants, and individual rounds; its drawing board supports tactical explanations. CS2.APP",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7edaf25c-f698-8341-8d62-0113f6445f27",
+      "col_1": "Noesis",
+      "col_2": "https://www.noesis.gg/",
+      "col_3": "CS2",
+      "col_4": "Inspect player positions, grenades, and round events for tactical and opponent preparation. Noesis",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da0af25c-f698-8381-8aec-812372f84798",
+      "col_1": "Dota Terminal Replay Analyzer",
+      "col_2": "https://www.dotaterminal.com/match",
+      "col_3": "Dota 2",
+      "col_4": "Explore combat timelines, teamfights, lane performance, and farming patterns in an interactive match analysis. Dota Terminal",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f1af25c-f698-83a0-819d-8144136d55ad",
+      "col_1": "Refrag",
+      "col_2": "https://refrag.gg/",
+      "col_3": "CS2",
+      "col_4": "Revisit tactical situations through demo playback and work through practice scenarios with teammates. Refrag",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

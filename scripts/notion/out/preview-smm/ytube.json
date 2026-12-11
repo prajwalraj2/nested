@@ -1,0 +1,228 @@
+{
+  "slug": "ytube",
+  "notionId": "a77af25c-f698-82e4-8523-01abe31ee18f",
+  "dbId": "562af25c-f698-83a7-8c6f-81e46b69f5ea",
+  "pageId": "e92c679f-f34e-4b3c-965e-a0a4c7c3aba7",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "82baf25c-f698-838f-bf8c-01cacf8fc850",
+      "col_1": "Hootsuite",
+      "col_2": "https://www.youtube.com/@Hootsuite",
+      "col_3": "English",
+      "col_4": "Social media management education covering social strategy, content, scheduling, analytics, platform updates, and practical management workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "674af25c-f698-82b7-b0c5-01eb3c48d565",
+      "col_1": "Thesocialmediaoga",
+      "col_2": "https://www.youtube.com/@Thesocialmediaoga",
+      "col_3": "English",
+      "col_4": "Using Social Media the right way | Social Media Strategy",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a2af25c-f698-834b-87af-012eec7d3349",
+      "col_1": "Britx Sui",
+      "col_2": "https://www.youtube.com/@BritxSui",
+      "col_3": "English",
+      "col_4": "Social Media Management | Book Keeping | Social Media Calender & Scheduling",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88baf25c-f698-83cf-a8d2-01481cf35df7",
+      "col_1": "Digital Dharya",
+      "col_2": "https://www.youtube.com/@digitaldhairya",
+      "col_3": "Hindi",
+      "col_4": "Instagram Management | Digital Marketing | Social Media Management",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d83af25c-f698-82e3-98b8-019976bfd816",
+      "col_1": "Flick - Social Media Marketing Platform",
+      "col_2": "https://www.youtube.com/@flick.social",
+      "col_3": "English",
+      "col_4": "Educational content from Flick covering social media management, Instagram marketing, content planning, hashtag strategy, scheduling, analytics, and social media growth. Particularly useful for social media managers managing content calendars, multiple accounts, and performance reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c67af25c-f698-82e0-9c17-01bff9906ac6",
+      "col_1": "Ellen Mackenzie | Dishing up Digital",
+      "col_2": "https://www.youtube.com/@Ellenmackenziee",
+      "col_3": "English",
+      "col_4": "Online brand Building | Social Media | Online Marketing | Social Media Management",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "942af25c-f698-8275-abfd-8125d5cf2e19",
+      "col_1": "HubSpot Marketing",
+      "col_2": "https://www.youtube.com/@HubSpotMarketing",
+      "col_3": "English",
+      "col_4": "Marketing education covering social media strategy, content marketing, audience growth, lead generation, campaigns, and brand building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-8215-91e6-01b7865825cd",
+      "col_1": "Buffer",
+      "col_2": "https://www.youtube.com/@Bufferapp",
+      "col_3": "English",
+      "col_4": "Social media strategy, content planning, publishing workflows, audience engagement, productivity, and social-media management tips.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d28af25c-f698-8280-8d19-013b32cfd463",
+      "col_1": "Latasha James",
+      "col_2": "https://www.youtube.com/@thelatashajames",
+      "col_3": "English",
+      "col_4": "Content Creation | Social Media Management | Freelancing | Tips & Tricks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04daf25c-f698-8320-aed2-0136eb91717d",
+      "col_1": "Later",
+      "col_2": "https://www.youtube.com/@latermedia",
+      "col_3": "English",
+      "col_4": "Social media planning and management content focused on Instagram, TikTok, content calendars, scheduling, creator strategy, and visual content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b6af25c-f698-831a-b402-819dbe58b878",
+      "col_1": "Hammad Habib",
+      "col_2": "https://www.youtube.com/@hammadhabib",
+      "col_3": "Hindi",
+      "col_4": "Social Media Management | Social Media Strategy | Freelancing | Social Media Marketing",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c97af25c-f698-823c-8336-81eb1a2f469a",
+      "col_1": "HubSpot Marketing",
+      "col_2": "https://www.youtube.com/@HubSpotMarketing",
+      "col_3": "English",
+      "col_4": "Marketing education covering social media strategy, content marketing, audience growth, lead generation, campaigns, and brand building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-825a-943b-013636ab01f5",
+      "col_1": "Kim & Co. by Kimberly Ann Jimenez",
+      "col_2": "https://www.youtube.com/@KimJimenez",
+      "col_3": "English",
+      "col_4": "Content Calendars | Content Creation | Social Media Strategy | Online Marketing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c8af25c-f698-833f-8960-01f7d30b6289",
+      "col_1": "Metricool",
+      "col_2": "https://www.youtube.com/@metricoolapp",
+      "col_3": "English",
+      "col_4": "Social media management tutorials covering content planning, scheduling, analytics, reporting, automation, and managing multiple social platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2eeaf25c-f698-8246-82cc-81f6514414cb",
+      "col_1": "Vanessa Lau",
+      "col_2": "https://www.youtube.com/@VanessaLau",
+      "col_3": "English",
+      "col_4": "Instagram Hacks | Online Marketing | Entrepreneurship | Social Media |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80eaf25c-f698-8277-a091-8154ad0bf00e",
+      "col_1": "Jade Beason",
+      "col_2": "https://www.youtube.com/@JadeBeason",
+      "col_3": "English",
+      "col_4": "Content creation and social media marketing education covering social media strategy, content creation, creator economy, personal branding, audience growth, and building a social media agency. Her content also covers practical marketing fundamentals and how to turn social media skills into a business",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94eaf25c-f698-8392-9cf6-01523c553ca6",
+      "col_1": "Social Media Examiner",
+      "col_2": "https://www.youtube.com/@SocialMediaExaminer",
+      "col_3": "English",
+      "col_4": "Social Media Examiner helps millions of marketers discover how to better connect with customers, drive traffic, generate awareness, and increase sales.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25caf25c-f698-8393-8c55-8158b5cea7cc",
+      "col_1": "Hootsuite Labs",
+      "col_2": "https://www.youtube.com/@HootsuiteLabs",
+      "col_3": "English",
+      "col_4": "Short, practical social-media tutorials, experiments, platform explainers, productivity tips, and strategies for social media professionals. (Find A Channel)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

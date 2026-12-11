@@ -1,0 +1,145 @@
+{
+  "slug": "gitclientsgui",
+  "notionId": "b6caf25c-f698-82d9-a59d-01fb9c701951",
+  "dbId": "0c0af25c-f698-832d-adee-01e29039acc1",
+  "pageId": "0e57de1d-211f-47e4-ada6-89a2e7e86cdb",
+  "pageTitle": "Git Clients",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "11caf25c-f698-8250-bbd8-01c9bc69502a",
+      "col_1": "Magit",
+      "col_2": "https://magit.vc/",
+      "col_3": "Powerful Git interface for Emacs that exposes Git workflows through an interactive text-based environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e3af25c-f698-82ad-a7da-01d66702f93e",
+      "col_1": "lazygit",
+      "col_2": "https://github.com/jesseduffield/lazygit",
+      "col_3": "Terminal-based Git interface that makes staging, committing, branching, rebasing, stashing, and resolving conflicts easier from the command line.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe1af25c-f698-83fe-a1cd-01860a9fc583",
+      "col_1": "tig",
+      "col_2": "https://jonas.github.io/tig/",
+      "col_3": "Text-mode interface for Git that provides an interactive view of commit history, diffs, branches, and repository activity directly in the terminal.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31daf25c-f698-821a-b492-8148c55c1c31",
+      "col_1": "Git Cola",
+      "col_2": "https://git-cola.github.io/",
+      "col_3": "Open-source graphical Git client providing a lightweight interface for staging, committing, branching, and repository management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daaaf25c-f698-8208-ace8-016d9c77c6f9",
+      "col_1": "GitHub Desktop",
+      "col_2": "https://desktop.github.com/",
+      "col_3": "Simple desktop Git client designed around GitHub workflows while also supporting standard Git repositories and local development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd5af25c-f698-82fd-95c7-81e5c171a03e",
+      "col_1": "SmartGit",
+      "col_2": "https://www.syntevo.com/smartgit/",
+      "col_3": "Cross-platform graphical Git client with advanced features for commits, branches, merges, rebases, conflict resolution, and remote repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c4af25c-f698-8300-8d25-81530df8a357",
+      "col_1": "Tower",
+      "col_2": "https://www.git-tower.com/",
+      "col_3": "Professional Git desktop client for macOS and Windows focused on visual workflows, branching, merging, rebasing, and repository management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84caf25c-f698-82e9-a46c-0178713c4509",
+      "col_1": "Fork",
+      "col_2": "https://git-fork.com/",
+      "col_3": "Fast desktop Git client for Windows and macOS with visual commit history, interactive rebase, conflict resolution, and repository management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0daf25c-f698-8359-b3d8-81e7820a620c",
+      "col_1": "Sourcetree",
+      "col_2": "https://www.sourcetreeapp.com/",
+      "col_3": "Free desktop Git client from Atlassian with visual branch management, commit history, merging, rebasing, and repository management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-83d5-bcb3-0100ee290046",
+      "col_1": "GitKraken",
+      "col_2": "https://www.gitkraken.com/",
+      "col_3": "Visual Git client for managing repositories, branches, commits, merges, rebases, and pull requests through a graphical interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-823f-95ed-8163ff00ec32",
+      "col_1": "GitUI",
+      "col_2": "https://github.com/extrawurst/gitui",
+      "col_3": "Fast terminal UI for Git focused on interactive staging, commits, branch management, logs, and repository navigation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

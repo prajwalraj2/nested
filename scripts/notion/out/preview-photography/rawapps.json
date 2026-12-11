@@ -1,0 +1,138 @@
+{
+  "slug": "rawapps",
+  "notionId": "04baf25c-f698-8375-b72b-01a48b1effdd",
+  "dbId": "39eaf25c-f698-8290-b081-011098441c15",
+  "pageId": "9c925a28-d266-4d70-998f-5bf3a26438ae",
+  "pageTitle": "Mobile RAW photography apps",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d57af25c-f698-8255-b5be-8105e7d1ed02",
+      "col_1": "Apple ProRAW",
+      "col_2": "https://support.apple.com/",
+      "col_3": "Apple's computational RAW format on supported iPhone models; check the official iPhone camera documentation for device compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "937af25c-f698-82df-bb33-816d8ac92c43",
+      "col_1": "Camera FV-5",
+      "col_2": "https://www.camerafv5.com/",
+      "col_3": "Android DNG capture for supported hardware, with technical exposure controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-8230-9124-81989aab7988",
+      "col_1": "ProShot",
+      "col_2": "https://www.proshotapp.com/",
+      "col_3": "RAW capture and manual photography tools on compatible devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "442af25c-f698-839d-8e9b-812adcfa4908",
+      "col_1": "Open Camera",
+      "col_2": "https://opencamera.org.uk/",
+      "col_3": "Android RAW/DNG capture when the phone supports the required camera API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa2af25c-f698-8367-bb07-0152ce035422",
+      "col_1": "Lightroom for Android",
+      "col_2": "https://play.google.com/store/apps/details?id=com.adobe.lrmobile",
+      "col_3": "Mobile RAW editing and photo-management workflow for Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "656af25c-f698-8368-b851-811615ec587a",
+      "col_1": "Samsung Expert RAW",
+      "col_2": "https://www.samsung.com/",
+      "col_3": "Multi-frame RAW-oriented capture on supported Galaxy devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ddaf25c-f698-8293-b708-815be0b2f88d",
+      "col_1": "Adobe Lightroom Mobile",
+      "col_2": "https://www.adobe.com/products/photoshop-lightroom/mobile.html",
+      "col_3": "Captures RAW/DNG on compatible devices and supports mobile RAW editing and organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46daf25c-f698-82d7-9f5c-01cf8041d479",
+      "col_1": "Snapseed",
+      "col_2": "https://snapseed.online/",
+      "col_3": "Mobile editor that can open and edit supported RAW files; use the official app-store listing to install the app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "944af25c-f698-83ca-ae72-018f6d86b35f",
+      "col_1": "ProCamera",
+      "col_2": "https://www.procamera-app.com/",
+      "col_3": "Supports RAW-oriented capture workflows on compatible iPhones.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e03af25c-f698-835a-99f3-81af0919b6c1",
+      "col_1": "Halide",
+      "col_2": "https://halide.cam/",
+      "col_3": "iPhone RAW capture with manual controls and deliberate image-processing options.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

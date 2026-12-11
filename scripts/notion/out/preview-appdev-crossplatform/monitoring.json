@@ -1,0 +1,194 @@
+{
+  "slug": "monitoring",
+  "notionId": "b8eaf25c-f698-82fc-a8d2-01cf0cb5bf3e",
+  "dbId": "ccbaf25c-f698-837f-829e-81a94f736017",
+  "pageId": "ea54da7d-e807-433e-b362-50109887a063",
+  "pageTitle": "App Performance & Production Monitoring",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "203af25c-f698-834a-a5c7-81017cbc4898",
+      "col_1": "Azure Monitor",
+      "col_2": "https://azure.microsoft.com/products/monitor",
+      "col_3": "Collects and analyzes telemetry for application services and infrastructure hosted on Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2faf25c-f698-8219-9eb8-017034b4a87f",
+      "col_1": "AWS CloudWatch",
+      "col_2": "https://aws.amazon.com/cloudwatch/",
+      "col_3": "Monitors application logs, metrics, alarms, and backend infrastructure for applications running on AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adfaf25c-f698-8228-938a-815ce306f5e5",
+      "col_1": "Firebase App Check",
+      "col_2": "https://firebase.google.com/docs/app-check",
+      "col_3": "Helps protect backend resources from unauthorized clients; it complements monitoring rather than replacing it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb3af25c-f698-8394-ab20-01b50bb9d09d",
+      "col_1": "Microsoft Clarity",
+      "col_2": "https://clarity.microsoft.com/",
+      "col_3": "Provides session recordings and heatmaps for supported web interfaces, including web views or hybrid experiences where properly configured.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c3af25c-f698-8362-bf22-01b19ea4982c",
+      "col_1": "PostHog",
+      "col_2": "https://posthog.com/",
+      "col_3": "Product analytics platform with session replay, feature flags, experiments, and related insights into user behavior and product issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cdaf25c-f698-82b3-b2f9-011458d84d4d",
+      "col_1": "Jaeger",
+      "col_2": "https://www.jaegertracing.io/",
+      "col_3": "Distributed tracing system for finding latency bottlenecks across backend services called by mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80eaf25c-f698-8361-a963-01e04708501f",
+      "col_1": "OpenTelemetry",
+      "col_2": "https://opentelemetry.io/",
+      "col_3": "Vendor-neutral instrumentation framework for generating and exporting traces, metrics, and logs from supported application components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6caf25c-f698-8293-b171-81a63048d0c7",
+      "col_1": "Prometheus",
+      "col_2": "https://prometheus.io/",
+      "col_3": "Collects and queries time-series metrics from backend services and infrastructure supporting mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb8af25c-f698-82aa-b09c-8194e4a5b477",
+      "col_1": "Grafana Cloud",
+      "col_2": "https://grafana.com/products/cloud/",
+      "col_3": "Provides dashboards, metrics, logs, traces, and alerting for monitoring app backends and supporting services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0aaf25c-f698-8268-93f1-8117b0706a34",
+      "col_1": "Elastic Observability",
+      "col_2": "https://www.elastic.co/observability",
+      "col_3": "Analyzes logs, metrics, traces, and service behavior to investigate production issues across application and backend infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "303af25c-f698-82c3-9d1a-014cb8266332",
+      "col_1": "AppDynamics",
+      "col_2": "https://www.cisco.com/site/us/en/products/observability/appdynamics/index.html",
+      "col_3": "Application performance monitoring platform for tracing transactions and diagnosing backend and service bottlenecks that affect mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25daf25c-f698-8329-9f65-8127e3c028b8",
+      "col_1": "Instabug",
+      "col_2": "https://www.instabug.com/",
+      "col_3": "Provides mobile observability, performance monitoring, bug reporting, and contextual diagnostics from live app sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da6af25c-f698-833f-89fb-011132b73336",
+      "col_1": "Dynatrace Mobile Application Monitoring",
+      "col_2": "https://www.dynatrace.com/platform/mobile-app-monitoring/",
+      "col_3": "Provides real-user monitoring and diagnostic insights for mobile application performance and user experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c57af25c-f698-83c2-9e90-01e1629f7077",
+      "col_1": "New Relic Mobile Monitoring",
+      "col_2": "https://newrelic.com/platform/mobile-monitoring",
+      "col_3": "Tracks mobile app health, responsiveness, crashes, and performance trends in production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d1af25c-f698-83f3-a17a-01e1e6101acc",
+      "col_1": "Datadog Mobile App Monitoring",
+      "col_2": "https://www.datadoghq.com/product/mobile-app-monitoring/",
+      "col_3": "Monitors mobile app performance, user sessions, errors, and distributed traces alongside backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-82b5-bbbf-01e9d6c149bc",
+      "col_1": "Embrace",
+      "col_2": "https://embrace.io/",
+      "col_3": "Mobile observability platform for investigating user sessions, app hangs, network issues, and real-world application behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7baf25c-f698-8209-a1c6-01fa3b8454c6",
+      "col_1": "Sentry",
+      "col_2": "https://sentry.io/",
+      "col_3": "Combines error monitoring with performance tracing to investigate slow transactions, errors, and application bottlenecks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "455af25c-f698-83c6-97ef-01fd7baa396e",
+      "col_1": "Firebase Performance Monitoring",
+      "col_2": "https://firebase.google.com/docs/perf-mon",
+      "col_3": "Tracks app startup, screen rendering, network requests, and performance trends for supported mobile platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

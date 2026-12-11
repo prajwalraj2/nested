@@ -1,0 +1,138 @@
+{
+  "slug": "llmframeworks",
+  "notionId": "639af25c-f698-83ac-85c8-812728a86c15",
+  "dbId": "d12af25c-f698-8390-9ce3-01417450365c",
+  "pageId": "a5f3b39b-8b31-43ac-bf81-38db4b19d70e",
+  "pageTitle": "LLM application frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ddbaf25c-f698-832b-8a5a-017db9dfba12",
+      "col_1": "LlamaIndex",
+      "col_2": "https://www.llamaindex.ai/",
+      "col_3": "Framework for building LLM applications that connect models with external data, document sources, retrieval components, and knowledge-intensive workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b89af25c-f698-83ba-84a2-819855297249",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for building AI-powered applications with model integrations, reusable components, workflows, and developer tooling. It also supports agent development, which is covered more deeply in Section 7. Mastra Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07faf25c-f698-8282-9d77-014d84c3a031",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Framework for programming and optimizing LM pipelines through modules and optimizers rather than relying entirely on manually written prompts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b36af25c-f698-838e-b116-812f0fea2a7c",
+      "col_1": "Vercel AI SDK",
+      "col_2": "https://ai-sdk.dev/",
+      "col_3": "TypeScript toolkit for integrating multiple model providers, generating text and structured data, streaming responses, and building AI-powered application features. Particularly useful with Next.js and React. Vercel",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b43af25c-f698-83ac-b0ad-0189c8e1656d",
+      "col_1": "LangChain",
+      "col_2": "https://www.langchain.com/",
+      "col_3": "Widely used framework for building LLM applications with model integrations, prompt templates, tools, retrievers, and composable components. Available in Python and JavaScript/TypeScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ecaf25c-f698-82e3-aa6b-01e18e5b91dd",
+      "col_1": "Spring AI",
+      "col_2": "https://spring.io/projects/spring-ai",
+      "col_3": "Framework for integrating generative AI models into Java and Spring applications, with abstractions for chat models, embeddings, vector stores, and related components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f49af25c-f698-8374-bc46-01d46e805394",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://github.com/microsoft/semantic-kernel",
+      "col_3": "Microsoft's SDK for integrating AI models with application code, functions, and reusable components across supported programming languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "564af25c-f698-82e7-ad87-01507e5b3b1a",
+      "col_1": "LiteLLM",
+      "col_2": "https://www.litellm.ai/",
+      "col_3": "Provides a unified interface to many LLM providers and can act as a gateway. Useful for simplifying model access, though it is more focused on model abstraction and routing than full application composition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "533af25c-f698-82b6-b50b-81851cdc7134",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework emphasizing type-safe AI application development, structured outputs, dependency injection, and validation using Pydantic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94caf25c-f698-8275-9b2e-01169c451acb",
+      "col_1": "Haystack",
+      "col_2": "https://haystack.deepset.ai/",
+      "col_3": "Python framework for composing modular LLM pipelines, search and retrieval systems, document processing, and question-answering applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

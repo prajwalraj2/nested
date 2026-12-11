@@ -1,0 +1,194 @@
+{
+  "slug": "outputparsing",
+  "notionId": "a42af25c-f698-83f6-bcf9-010e5dc2d53f",
+  "dbId": "14eaf25c-f698-823d-b362-81853f548ad9",
+  "pageId": "64a17243-31e3-4f63-a81b-549c660ae809",
+  "pageTitle": "Output parsing and structured generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8acaf25c-f698-833f-9744-0190c75a2d8a",
+      "col_1": "Outlines",
+      "col_2": "https://dottxt-ai.github.io/outlines/",
+      "col_3": "Constrain supported model generation to structured formats such as JSON and other defined patterns. Particularly relevant to local and open-weight model serving.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72caf25c-f698-83de-b279-01409c15ed2a",
+      "col_1": "BAML",
+      "col_2": "https://docs.boundaryml.com/",
+      "col_3": "Define typed LLM functions and output schemas with generated client interfaces, reusable prompt definitions, and validation-oriented workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "481af25c-f698-83c2-b8de-019064cf2961",
+      "col_1": "JSON Schema",
+      "col_2": "https://json-schema.org/",
+      "col_3": "Standard for expressing JSON data structures and constraints; serves as a foundation for structured generation and cross-service validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86baf25c-f698-8237-b7c8-01188848820b",
+      "col_1": "Instructor for TypeScript",
+      "col_2": "https://www.useinstructor.com/",
+      "col_3": "Use Instructor's TypeScript implementation for structured LLM outputs, schema validation, and related extraction workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af1af25c-f698-8231-8609-018b3cbb4c47",
+      "col_1": "Marshmallow",
+      "col_2": "https://marshmallow.readthedocs.io/",
+      "col_3": "Python library for serializing, deserializing, and validating data structures. Useful in existing Python applications that use Marshmallow schemas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e1af25c-f698-83e0-b356-81873c284d26",
+      "col_1": "OpenAI Structured Outputs",
+      "col_2": "https://developers.openai.com/api/docs/guides/structured-outputs",
+      "col_3": "Use supported models and JSON Schema constraints to obtain responses conforming to a specified structure. The OpenAI SDK supports Pydantic and Zod schemas. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dbaf25c-f698-82ba-b377-81cbf0c7c8d1",
+      "col_1": "Ajv",
+      "col_2": "https://ajv.js.org/",
+      "col_3": "Fast JSON Schema validator for JavaScript and TypeScript, useful for checking generated JSON before processing or storing it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b66af25c-f698-834b-9504-818231ef1a45",
+      "col_1": "Vercel AI SDK — Structured Data",
+      "col_2": "https://ai-sdk.dev/docs/ai-sdk-core/generating-structured-data",
+      "col_3": "Generate schema-constrained data in TypeScript applications using supported models and schema libraries such as Zod.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d51af25c-f698-8208-bdcb-019d18c81d0b",
+      "col_1": "TypeBox",
+      "col_2": "https://github.com/sinclairzx81/typebox",
+      "col_3": "Build JSON Schema objects in TypeScript while deriving corresponding static types. Useful for applications needing a schema shared between validation and model requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "601af25c-f698-835b-8e2e-010a0af11552",
+      "col_1": "Pydantic AI Output Types",
+      "col_2": "https://ai.pydantic.dev/output/",
+      "col_3": "Define typed outputs for Python AI applications, including structured models, validation, and custom output schemas. Pydantic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97eaf25c-f698-835d-b000-81bbcb0135f4",
+      "col_1": "Jsonformer",
+      "col_2": "https://github.com/1rgs/jsonformer",
+      "col_3": "Lightweight library for producing structured JSON with supported Hugging Face models by controlling parts of the generation process.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4aaf25c-f698-8368-9d9a-0165828119a7",
+      "col_1": "LangChain Output Parsers",
+      "col_2": "https://docs.langchain.com/oss/python/langchain/models",
+      "col_3": "Use output parsers and model integrations to convert LLM responses into strings, structured objects, or other expected application formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d44af25c-f698-83e4-9c32-81070afe8682",
+      "col_1": "LM Format Enforcer",
+      "col_2": "https://github.com/noamgat/lm-format-enforcer",
+      "col_3": "Constrain compatible model generation to formats such as JSON Schema or regular-expression patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "508af25c-f698-83da-abdf-0106aa037f9e",
+      "col_1": "Zod",
+      "col_2": "https://zod.dev/",
+      "col_3": "TypeScript-first schema validation library for validating LLM outputs at runtime and inferring static types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "927af25c-f698-83e1-aaaa-01212267017e",
+      "col_1": "Guardrails AI",
+      "col_2": "https://www.guardrailsai.com/",
+      "col_3": "Define output specifications and validators to detect invalid or undesirable results, with mechanisms for handling validation failures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "276af25c-f698-83c9-98b7-81c08b1ab827",
+      "col_1": "Pydantic",
+      "col_2": "https://docs.pydantic.dev/latest/",
+      "col_3": "Define Python data models, validate model-generated values, parse responses into typed objects, and generate JSON Schema.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a92af25c-f698-8235-a6bb-0140b1410436",
+      "col_1": "Guidance",
+      "col_2": "https://github.com/guidance-ai/guidance",
+      "col_3": "Programmatically control generation and construct constrained outputs using templates and generation-time rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "714af25c-f698-8295-9293-01f4adba99a2",
+      "col_1": "Instructor",
+      "col_2": "https://python.useinstructor.com/",
+      "col_3": "Extract structured data from LLM responses using typed schemas, validation, retries, and streaming. Particularly useful for Python applications and data-extraction pipelines. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

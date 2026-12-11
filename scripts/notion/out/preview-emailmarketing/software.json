@@ -1,0 +1,212 @@
+{
+  "slug": "software",
+  "notionId": "41faf25c-f698-8092-a11c-dd2eb38c1f52",
+  "dbId": "ebbaf25c-f698-839b-8930-01110a21e545",
+  "pageId": "d4a37d85-018e-4c82-ad48-f10c0b73708b",
+  "pageTitle": "Email Service Providers (ESPs)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "16aaf25c-f698-82ca-9700-016641fd15dc",
+      "col_1": "Omnisend",
+      "col_2": "https://www.omnisend.com/features/campaigns/",
+      "col_3": "Freemium",
+      "col_4": "Ecommerce-focused email and SMS marketing platform with campaigns, automation, segmentation, personalization, product recommendations, and customer journeys. Its current free plan supports up to 500 emails/month and 250 contacts. (Omnisend Help Center)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e1af25c-f698-82e7-925f-0119ad4322a5",
+      "col_1": "Constant Contact",
+      "col_2": "https://www.constantcontact.com/email-marketing",
+      "col_3": "Paid",
+      "col_4": "Email marketing platform for campaigns, newsletters, contact management, automation, templates, social marketing, events, and reporting. Constant Contact currently offers a free trial rather than a permanent free plan. (Constant Contact)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e03af25c-f698-8323-b478-81a864f6e0b4",
+      "col_1": "Campaign Monitor",
+      "col_2": "https://www.campaignmonitor.com/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform for branded campaigns, newsletters, automation, segmentation, personalization, transactional messaging, and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "689af25c-f698-834c-b782-0174e6d76023",
+      "col_1": "MailerLite",
+      "col_2": "https://www.mailerlite.com/features/email-marketing",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform for newsletters, campaigns, landing pages, signup forms, automation, segmentation, and audience management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-82cf-8c80-817dd0972b9a",
+      "col_1": "HubSpot Marketing Hub",
+      "col_2": "https://www.hubspot.com/products/marketing",
+      "col_3": "Freemium",
+      "col_4": "CRM-centered marketing platform combining email marketing with customer data, automation, forms, lead nurturing, analytics, and sales workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "365af25c-f698-8299-a0f8-81cf28e4823b",
+      "col_1": "Benchmark Email",
+      "col_2": "https://www.benchmarkemail.com/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform for newsletters, automation, surveys, forms, landing pages, segmentation, and campaign reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "214af25c-f698-82f1-a14e-81f34cc9e22e",
+      "col_1": "Zoho Campaigns",
+      "col_2": "https://www.zoho.com/campaigns/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform integrated with the Zoho ecosystem, offering campaigns, autoresponders, segmentation, automation, analytics, and subscriber management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "322af25c-f698-824c-a648-81164010c3b1",
+      "col_1": "CleverReach",
+      "col_2": "https://www.cleverreach.com/en/newsletter-tool/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing and automation platform for newsletters, transactional messages, segmentation, workflows, templates, and campaign analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-82b4-865e-8159460e3009",
+      "col_1": "Mailercloud",
+      "col_2": "https://www.mailercloud.com/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform offering campaign creation, automation, segmentation, newsletters, templates, analytics, and transactional email capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "651af25c-f698-83c0-95dc-816f43156ad1",
+      "col_1": "Sendlane",
+      "col_2": "https://www.sendlane.com/features/email-marketing",
+      "col_3": "Paid",
+      "col_4": "Ecommerce-focused email and SMS platform offering automation, segmentation, personalization, customer journeys, and campaign analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2caf25c-f698-82bf-8797-015dea81794b",
+      "col_1": "Kit (formerly ConvertKit)",
+      "col_2": "https://kit.com/",
+      "col_3": "Freemium",
+      "col_4": "Creator-focused email platform for newsletters, subscriber management, visual automations, digital products, and audience monetization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3daaf25c-f698-8253-bfb2-8132b8b77d47",
+      "col_1": "GetResponse",
+      "col_2": "https://www.getresponse.com/features/email-marketing",
+      "col_3": "Freemium",
+      "col_4": "Email marketing and automation platform offering newsletters, autoresponders, workflows, landing pages, webinars, funnels, and ecommerce tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "742af25c-f698-82fd-8827-01fb541b89c0",
+      "col_1": "Brevo",
+      "col_2": "https://www.brevo.com/features/email-marketing/",
+      "col_3": "Freemium",
+      "col_4": "Multi-channel marketing platform combining email campaigns, automation, transactional email, SMS, WhatsApp, and CRM capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "877af25c-f698-8325-b1fb-0174e62ffff6",
+      "col_1": "ActiveCampaign",
+      "col_2": "https://www.activecampaign.com/platform/email-marketing",
+      "col_3": "Paid",
+      "col_4": "Email marketing and CRM automation platform built around visual workflows, segmentation, lead nurturing, behavioral triggers, and customer journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-836a-bb4e-818d34eaa63e",
+      "col_1": "Klaviyo",
+      "col_2": "https://www.klaviyo.com/uk/products/email-marketing",
+      "col_3": "Freemium",
+      "col_4": "Customer data and email/SMS platform focused on ecommerce, behavioral segmentation, automated flows, personalization, and revenue attribution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f26af25c-f698-835e-aa8d-8184075f0ba0",
+      "col_1": "Mailchimp",
+      "col_2": "https://mailchimp.com/",
+      "col_3": "Freemium",
+      "col_4": "Email marketing platform for campaigns, newsletters, audience management, automation, segmentation, templates, and marketing analytics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 13
+}

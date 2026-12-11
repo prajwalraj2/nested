@@ -1,0 +1,131 @@
+{
+  "slug": "streamprocessing",
+  "notionId": "cdeaf25c-f698-83ee-9f47-8141cc93dc36",
+  "dbId": "d00af25c-f698-83d4-bd46-01f348e6f87b",
+  "pageId": "05ef8403-5bd7-4470-acb5-56ddc40bbbc5",
+  "pageTitle": "Stream Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "636af25c-f698-8233-9eae-8160f52dd24f",
+      "col_1": "Bytewax",
+      "col_2": "https://bytewax.io/",
+      "col_3": "Python stream-processing framework for stateful, event-driven data transformations and real-time applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "506af25c-f698-833e-a8f0-81609a02aba2",
+      "col_1": "Materialize",
+      "col_2": "https://materialize.com/",
+      "col_3": "Streaming database that incrementally maintains SQL query results as source data changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f0af25c-f698-835a-97e4-81d9757dfcaa",
+      "col_1": "RisingWave",
+      "col_2": "https://risingwave.com/",
+      "col_3": "Streaming database that processes continuous data using SQL and maintains incrementally updated results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e81af25c-f698-83c2-8bf9-81bc3540364f",
+      "col_1": "Apache Beam",
+      "col_2": "https://beam.apache.org/",
+      "col_3": "Unified programming model for event-time-aware stream processing and batch pipelines across supported execution engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbaaf25c-f698-8228-9071-81a0a6fa7032",
+      "col_1": "Pathway",
+      "col_2": "https://pathway.com/",
+      "col_3": "Python framework for building real-time data-processing pipelines over continuously changing data sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a2af25c-f698-82b9-89e8-016c1206e5bb",
+      "col_1": "Apache Storm",
+      "col_2": "https://storm.apache.org/",
+      "col_3": "Distributed real-time computation system for processing continuous streams of data; mainly relevant to existing deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66aaf25c-f698-8328-92a5-81a7f25ee208",
+      "col_1": "Apache Flink",
+      "col_2": "https://flink.apache.org/",
+      "col_3": "Distributed stream-processing engine supporting stateful computation, event-time processing, and exactly-once state consistency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af6af25c-f698-8260-b47c-81d6501158b0",
+      "col_1": "Spark Structured Streaming",
+      "col_2": "https://spark.apache.org/streaming/",
+      "col_3": "Spark's streaming API for processing continuously arriving data using structured DataFrame and SQL operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abfaf25c-f698-83d9-96e7-014d1ec559d7",
+      "col_1": "Kafka Streams",
+      "col_2": "https://kafka.apache.org/documentation/streams/",
+      "col_3": "Java library for building real-time stream-processing applications directly from Apache Kafka topics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

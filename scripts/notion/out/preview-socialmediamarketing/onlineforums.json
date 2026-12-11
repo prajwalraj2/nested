@@ -1,0 +1,103 @@
+{
+  "slug": "onlineforums",
+  "notionId": "7a1af25c-f698-8395-a8da-0146c0d7ea6b",
+  "dbId": "bfeaf25c-f698-8367-a4da-01fcee5e248d",
+  "pageId": "fc026ce5-6157-48a3-b17a-9429aba8182b",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "425af25c-f698-80c8-afe0-fb5391c0eef1",
+      "col_1": "Melbourn Marketing Forum",
+      "col_2": "https://www.marketingforum.melbourne/",
+      "col_3": "Local marketers in Melbourne gather to network, share regional insights, and discuss events and opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "156af25c-f698-8391-9a9d-01e9fa0ea800",
+      "col_1": "DaniWeb - Digital Marketing Forum",
+      "col_2": "https://www.daniweb.com/digital-media/digital-marketing/25",
+      "col_3": "Q&A threads on SEO, social, and online promotion, hosted in the digital marketing section of a long-running tech discussion site.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d2af25c-f698-828a-b93f-01762b5692a0",
+      "col_1": "AI Marketing forum",
+      "col_2": "https://www.aimarketingforum.com/",
+      "col_3": "Conversation on applying AI tools to campaigns, content, and automation, aimed at marketers exploring new workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "accaf25c-f698-83e6-9fa5-01301b9493e5",
+      "col_1": "Warrior Forum - Digital Marketing Forum",
+      "col_2": "https://www.warriorforum.com/",
+      "col_3": "A veteran internet marketing board where members discuss affiliate marketing, traffic methods, and ways to earn online.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-8311-9eb9-013fc0a07ec4",
+      "col_1": "Marketing Profs",
+      "col_2": "https://www.marketingprofs.com/ea/",
+      "col_3": "Practitioners ask questions and swap advice through the \"Ask an Expert\" area of a training and education site for marketers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

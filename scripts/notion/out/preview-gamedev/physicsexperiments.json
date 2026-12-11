@@ -1,0 +1,117 @@
+{
+  "slug": "physicsexperiments",
+  "notionId": "a3faf25c-f698-8386-b5f2-01826a3f0fd7",
+  "dbId": "ce1af25c-f698-8255-a229-01fefc9b1f79",
+  "pageId": "546efdc8-e084-4178-8c82-5a5153e611d1",
+  "pageTitle": "Physics & Gameplay Experimentation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9d1af25c-f698-823a-94da-01c1cf1ee309",
+      "col_1": "Jolt Physics",
+      "col_2": "https://jrouwe.github.io/JoltPhysicsDocs/5.5.0/index.html",
+      "col_3": "High-performance 3D rigid-body physics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ccaf25c-f698-83bc-9374-810dad6be6ea",
+      "col_1": "Box2D",
+      "col_2": "https://box2d.org/",
+      "col_3": "2D physics and collision experiments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "147af25c-f698-820d-98ca-81219598bda2",
+      "col_1": "Rapier",
+      "col_2": "https://rapier.rs/",
+      "col_3": "Cross-language 2D and 3D physics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-8243-95c4-8157f4ca8428",
+      "col_1": "NVIDIA PhysX",
+      "col_2": "https://developer.nvidia.com/physx-sdk",
+      "col_3": "Advanced 3D physics and vehicle experiments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67caf25c-f698-82b1-b87a-81f32d473a22",
+      "col_1": "Matter.js",
+      "col_2": "https://brm.io/matter-js/",
+      "col_3": "Quick browser-based 2D physics experiments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6acaf25c-f698-8206-9f37-81418a53e593",
+      "col_1": "Algodoo",
+      "col_2": "https://www.algodoo.com/",
+      "col_3": "Visual, no-code physics experimentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "121af25c-f698-832e-a3a4-810ab8523457",
+      "col_1": "Pymunk",
+      "col_2": "https://www.pymunk.org/",
+      "col_3": "Rapid physics experiments using Python",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

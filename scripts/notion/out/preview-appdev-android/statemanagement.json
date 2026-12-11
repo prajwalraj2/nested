@@ -1,0 +1,112 @@
+{
+  "slug": "statemanagement",
+  "notionId": "31baf25c-f698-8317-97c7-8185313af68d",
+  "dbId": "e2baf25c-f698-83b8-b3db-01ffcd9a3f4e",
+  "pageId": "84acc652-0693-4243-ad9f-f27a9559df07",
+  "pageTitle": "State Management & UI State Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "97daf25c-f698-83a9-89b4-8168231a0a6a",
+      "col_1": "Ballast",
+      "col_2": "https://github.com/copper-leaf/ballast",
+      "col_3": "Opinionated state-management framework for Kotlin Multiplatform and Android. Provides structured inputs, state updates, background jobs, and extension modules for more complex application workflows. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71baf25c-f698-828b-a00f-01a28decc133",
+      "col_1": "AndroidX ViewModel",
+      "col_2": "https://developer.android.com/topic/libraries/architecture/viewmodel",
+      "col_3": "Lifecycle-aware state holder for screen-level UI state and business logic. A foundational choice for both Compose and View-based Android apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "278af25c-f698-8241-8f5a-81469ea4ae36",
+      "col_1": "Molecule",
+      "col_2": "https://github.com/cashapp/molecule",
+      "col_3": "Uses Jetpack Compose's runtime to produce Flow or StateFlow streams from presenter-style logic. Useful when you want to keep presentation logic separate from UI rendering while leveraging Compose state APIs. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98aaf25c-f698-8361-96fd-01fb468c5108",
+      "col_1": "Fluxo",
+      "col_2": "https://github.com/fluxo-kt/fluxo",
+      "col_3": "Kotlin Multiplatform state-management framework inspired by MVI and MVVM approaches. Worth evaluating for teams that want a structured state-management system across shared application code. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b92af25c-f698-828e-8800-012bf3ef51ac",
+      "col_1": "Jetpack Compose State",
+      "col_2": "https://developer.android.com/develop/ui/compose/state",
+      "col_3": "Built-in Compose state APIs, including remember, mutableStateOf, and state hoisting. Best for managing local UI state such as selections, expanded sections, and input values. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "108af25c-f698-82a9-8b46-01cc2b12f5c4",
+      "col_1": "Kotlin StateFlow",
+      "col_2": "https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines.flow/-state-flow/",
+      "col_3": "Observable state holder that exposes the latest value and emits updates to collectors. Commonly used with ViewModel to represent loading, success, error, and content states.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e9af25c-f698-83d0-a946-81efcc17508c",
+      "col_1": "Orbit MVI",
+      "col_2": "https://github.com/orbit-mvi/orbit-mvi",
+      "col_3": "MVI framework built around state containers, user intents, and side effects. Supports Android and Kotlin Multiplatform, making it useful for applications that need predictable, testable state transitions. GitHub+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "adlabs",
+  "notionId": "421af25c-f698-8094-ab04-f9397fa615f9",
+  "dbId": "1a6af25c-f698-82b6-b05e-011cecb7cad2",
+  "pageId": "c68da157-778b-4188-a62b-c381bb75b4c1",
+  "pageTitle": "Active Directory Practice Labs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "77aaf25c-f698-83d2-869e-01fb123b79ca",
+      "col_1": "Microsoft Windows Server Evaluation",
+      "col_2": "https://www.microsoft.com/en-us/evalcenter/download-windows-server-2025",
+      "col_3": "Official Windows Server evaluation media for building your own domain controller and enterprise identity lab. Pair it with Windows client VMs and an isolated virtual network. Evaluation terms and duration apply.\n\nMicrosoft AI\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bbaf25c-f698-834c-80dd-01f879c1d5bd",
+      "col_1": "DetectionLab",
+      "col_2": "https://github.com/clong/DetectionLab",
+      "col_3": "Builds a Windows domain lab with security monitoring and logging tools for blue-team detection and investigation practice. Note: the original project states it is no longer actively maintained, so review compatibility and alternatives before deploying it.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d50af25c-f698-83f4-b76c-0180d5ca0019",
+      "col_1": "GOAD (Game of Active Directory)",
+      "col_2": "https://github.com/Orange-Cyberdefense/GOAD",
+      "col_3": "A deliberately vulnerable, multi-domain Active Directory lab for practicing domain enumeration, misconfiguration discovery, privilege escalation, and enterprise attack paths. Includes smaller lab variants for more modest hardware.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c64af25c-f698-83da-a791-81948b0f49ca",
+      "col_1": "Hack The Box Pro Labs",
+      "col_2": "https://www.hackthebox.com/hacker/pro-labs",
+      "col_3": "Hosted enterprise-style environments for practicing Active Directory enumeration, lateral movement, privilege escalation, and red-team operations. Access and some scenarios require a paid plan.\n\nHack The Box\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbbaf25c-f698-82f1-8588-01775c1a90c9",
+      "col_1": "BadBlood",
+      "col_2": "https://github.com/davidprowe/BadBlood",
+      "col_3": "Populates a test Active Directory domain with large numbers of fictional users, groups, computers, and permissions, helping create a more realistic environment for assessment and detection exercises. Use only in a disposable test domain.\n\nGitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

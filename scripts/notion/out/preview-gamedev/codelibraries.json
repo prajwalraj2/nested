@@ -1,0 +1,124 @@
+{
+  "slug": "codelibraries",
+  "notionId": "421af25c-f698-8064-aa69-c0e8447ec76f",
+  "dbId": "d41af25c-f698-8346-9ddf-81ef2ab04d32",
+  "pageId": "39146a9d-6fea-4fe5-be86-fe9b165446c9",
+  "pageTitle": "Reusable Code Libraries & Components",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "65baf25c-f698-82dd-b56d-013367e14447",
+      "col_1": "Arch ECS",
+      "col_2": "https://github.com/genaray/Arch",
+      "col_3": "High-performance C# ECS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0daf25c-f698-8227-afbb-8166e71e26ea",
+      "col_1": "MonoGame",
+      "col_2": "https://github.com/MonoGame/MonoGame",
+      "col_3": "Reusable cross-platform C# game framework",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa2af25c-f698-83be-8aba-010537937e0f",
+      "col_1": "DefaultEcs",
+      "col_2": "https://github.com/Doraku/DefaultEcs",
+      "col_3": "Lightweight, modular C# entity systems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "220af25c-f698-8228-b866-01ddea8182d5",
+      "col_1": "LibGDX",
+      "col_2": "https://libgdx.com/",
+      "col_3": "Java game framework components",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bfaf25c-f698-8234-bcff-81defbcf3a16",
+      "col_1": "EnTT",
+      "col_2": "https://github.com/skypjack/entt",
+      "col_3": "C++ ECS architecture",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7eaf25c-f698-828f-87a7-011032c6f2f4",
+      "col_1": "GLM",
+      "col_2": "https://github.com/g-truc/glm",
+      "col_3": "C++ vector and matrix mathematics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "671af25c-f698-839c-a411-01f9a223084d",
+      "col_1": "Flecs",
+      "col_2": "https://www.flecs.dev/",
+      "col_3": "C/C++ ECS and simulation systems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc9af25c-f698-8303-aac7-8113c35cc78b",
+      "col_1": "Unity Entities (ECS)",
+      "col_2": "https://unity.com/ecs",
+      "col_3": "Data-oriented gameplay systems in Unity",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

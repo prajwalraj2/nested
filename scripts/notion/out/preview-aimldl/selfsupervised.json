@@ -1,0 +1,110 @@
+{
+  "slug": "selfsupervised",
+  "notionId": "ba1af25c-f698-825f-8c90-01f9dc6259a3",
+  "dbId": "e14af25c-f698-83f1-8eb6-81c81c5263ba",
+  "pageId": "bd1716f3-0373-4f2d-a943-e49f28500cf8",
+  "pageTitle": "Semi-Supervised & Self-Supervised Learning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4e4af25c-f698-83fe-b7f9-01efbb2dda3a",
+      "col_1": "Snorkel",
+      "col_2": "https://snorkel.ai/",
+      "col_3": "Framework for programmatically labeling training data using labeling functions and weak supervision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec5af25c-f698-829a-927a-0175abc9a7d2",
+      "col_1": "Weka",
+      "col_2": "https://www.cs.waikato.ac.nz/ml/weka/",
+      "col_3": "General-purpose Java ML toolkit useful for supervised baselines and exploring semi-supervised extensions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "108af25c-f698-824d-822b-8100e6ad01e0",
+      "col_1": "SETRED",
+      "col_2": "https://github.com/",
+      "col_3": "Research method family for semi-supervised learning using self-training and example selection; locate a maintained implementation before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5daf25c-f698-8292-b0c8-01e7945bebd5",
+      "col_1": "scikit-learn Semi-Supervised Learning",
+      "col_2": "https://scikit-learn.org/stable/api/sklearn.semi_supervised.html",
+      "col_3": "Core Python tools including label propagation, label spreading, and self-training classifiers. scikit-learn 1.9.1 documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5eeaf25c-f698-8350-9211-81fd94d72b8c",
+      "col_1": "skweak",
+      "col_2": "https://github.com/NorskRegnesentral/skweak",
+      "col_3": "Weak-supervision framework for generating probabilistic labels, particularly for NLP sequence-labeling tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c1af25c-f698-834d-b903-01e9f4a8f314",
+      "col_1": "SSlearn",
+      "col_2": "https://github.com/javiersanchezr/sslearn",
+      "col_3": "Python library focused on semi-supervised classification methods and workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

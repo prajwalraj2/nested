@@ -1,0 +1,103 @@
+{
+  "slug": "authtesting",
+  "notionId": "4b3af25c-f698-8271-bffa-01d46dac5e0c",
+  "dbId": "daeaf25c-f698-83af-9a3e-01a1481b98bb",
+  "pageId": "14d6e486-3a4c-4b0c-a12d-01e60c287016",
+  "pageTitle": "Authentication & Authorization Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a41af25c-f698-8371-9457-818adb878e72",
+      "col_1": "OWASP ZAP",
+      "col_2": "https://www.zaproxy.org/",
+      "col_3": "Supports authentication configuration, session handling, and security testing of applications with different login requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "211af25c-f698-8375-87cb-81e20dcad9e7",
+      "col_1": "OWASP WebGoat",
+      "col_2": "https://owasp.org/projects/webgoat/",
+      "col_3": "Deliberately vulnerable training application with guided lessons for practicing authentication, session management, and access-control testing in a lab.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "082af25c-f698-8240-8287-01032850a5c7",
+      "col_1": "Autorize",
+      "col_2": "https://github.com/Quitten/Autorize",
+      "col_3": "Burp Suite extension that helps detect authorization flaws by replaying requests with a lower-privileged or unauthenticated context.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e61af25c-f698-82ad-be97-01e3311516f0",
+      "col_1": "jwt_tool",
+      "col_2": "https://github.com/ticarpi/jwt_tool",
+      "col_3": "Tests JSON Web Tokens for common implementation weaknesses and configuration issues, including problems with token validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "663af25c-f698-8210-a3da-812b32a3ec88",
+      "col_1": "AuthMatrix",
+      "col_2": "https://github.com/SecurityInnovation/AuthMatrix",
+      "col_3": "Burp Suite extension that tests authorization across multiple users, roles, and requests to help uncover access-control weaknesses.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

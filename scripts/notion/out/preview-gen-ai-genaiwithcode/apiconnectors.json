@@ -1,0 +1,180 @@
+{
+  "slug": "apiconnectors",
+  "notionId": "6ebaf25c-f698-82ff-8741-816c1ae63791",
+  "dbId": "e0baf25c-f698-82cf-9dac-8177342bdd3a",
+  "pageId": "847e6c83-6f68-46a3-9310-be38bfbde5af",
+  "pageTitle": "API connectors and action execution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7c1af25c-f698-8264-b9f9-01c7753c7d62",
+      "col_1": "Stripe API",
+      "col_2": "https://docs.stripe.com/api",
+      "col_3": "API for payment, billing, customer, and subscription operations. Useful for learning action execution in a system where idempotency and strict authorization are particularly important.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a19af25c-f698-83ae-8946-817a38a6d855",
+      "col_1": "GitHub REST API",
+      "col_2": "https://docs.github.com/en/rest",
+      "col_3": "Provides programmatic access to repositories, issues, pull requests, actions, and other GitHub resources. A useful example of turning agent decisions into developer-workflow actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f57af25c-f698-8378-be56-01c74a1b42d2",
+      "col_1": "Microsoft Graph",
+      "col_2": "https://learn.microsoft.com/en-us/graph/overview",
+      "col_3": "Unified API for Microsoft 365 and related services, including Outlook, Teams, OneDrive, and SharePoint. Useful for agents operating in Microsoft-based environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a19af25c-f698-83d8-ab17-81a080423358",
+      "col_1": "Google API Client Libraries",
+      "col_2": "https://developers.google.com/api-client-library",
+      "col_3": "Official client libraries and API resources for integrating Google services directly into application code. Useful when you need fine-grained control over API operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27caf25c-f698-833c-8ecc-01ac32436545",
+      "col_1": "n8n",
+      "col_2": "https://n8n.io/",
+      "col_3": "Workflow automation platform for connecting APIs and applications. Useful for creating reusable action workflows and adding AI steps without implementing every integration manually.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c43af25c-f698-8329-b7a3-81e6876f819c",
+      "col_1": "Pipedream Workflows",
+      "col_2": "https://pipedream.com/",
+      "col_3": "Build and run event-driven workflows that connect APIs, execute custom code, and respond to external events. Useful for turning agent decisions into multi-step actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "510af25c-f698-832f-8397-81ae3fcc63ef",
+      "col_1": "Paragon",
+      "col_2": "https://www.useparagon.com/",
+      "col_3": "Embedded integration infrastructure for SaaS products that need to let customers connect their own applications and automate actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c2af25c-f698-839b-8a79-8158f1d406b7",
+      "col_1": "Merge",
+      "col_2": "https://www.merge.dev/",
+      "col_3": "Unified APIs for selected business software categories, helping applications integrate with multiple vendors through a normalized interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f52af25c-f698-83a1-89f0-01956c043db7",
+      "col_1": "Zapier Platform",
+      "col_2": "https://platform.zapier.com/",
+      "col_3": "Build integrations and expose application actions through Zapier's automation ecosystem. Useful for business workflows spanning many SaaS products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "182af25c-f698-8276-83fe-81c1d6474581",
+      "col_1": "Pipedream Connect",
+      "col_2": "https://pipedream.com/connect",
+      "col_3": "Provides managed authentication and integrations for connecting applications to AI agents and software products. Useful for quickly exposing third-party actions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cecaf25c-f698-8329-b633-018f2dd5e592",
+      "col_1": "Nango",
+      "col_2": "https://nango.dev/",
+      "col_3": "Integration infrastructure for OAuth, API connections, webhooks, and synchronization. Particularly useful for SaaS products in which each customer connects their own third-party accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d1af25c-f698-8258-ad12-012d5e624004",
+      "col_1": "Composio",
+      "col_2": "https://composio.dev/",
+      "col_3": "Agent-oriented integrations for third-party apps, including authentication and executable actions. Useful when you want to avoid implementing each SaaS integration from scratch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7faf25c-f698-836b-8f33-01eac8f00353",
+      "col_1": "OpenAI Remote MCP Connections",
+      "col_2": "https://developers.openai.com/api/docs/guides/tools-connectors-mcp",
+      "col_3": "Connect agents to remote MCP servers that expose external actions. Supports restricting available tools and requiring approval for sensitive operations. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-82ed-86b5-815ee663d421",
+      "col_1": "OpenAI Agents SDK — Function Tools",
+      "col_2": "https://openai.github.io/openai-agents-python/tools/",
+      "col_3": "Define application functions that agents can invoke, with execution handled by your application. Useful for Python-based agents that call internal services or external APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63caf25c-f698-8302-aad9-8178d20dfe59",
+      "col_1": "OpenAI Function Calling",
+      "col_2": "https://developers.openai.com/api/docs/guides/function-calling",
+      "col_3": "Connect model-generated tool calls to your own API clients and application functions. Useful when you want full control over execution, validation, and results. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dfaf25c-f698-83a8-b28b-01fc5e23a512",
+      "col_1": "OpenAPI Specification",
+      "col_2": "https://www.openapis.org/",
+      "col_3": "Standard format for describing REST APIs, endpoints, request parameters, authentication, and responses. A foundational resource for making existing APIs usable by AI agents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

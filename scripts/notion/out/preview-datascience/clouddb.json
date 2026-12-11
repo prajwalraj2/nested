@@ -1,0 +1,161 @@
+{
+  "slug": "clouddb",
+  "notionId": "615af25c-f698-83ec-a743-81942899ae5d",
+  "dbId": "4faaf25c-f698-825e-aec3-01d7a24745cb",
+  "pageId": "4bb3ee56-db16-4dde-bfa7-48b386a11be4",
+  "pageTitle": "Cloud Databases & Database Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "377af25c-f698-832e-9376-812f9066ea64",
+      "col_1": "Supabase",
+      "col_2": "https://supabase.com/",
+      "col_3": "Developer platform built around managed PostgreSQL, with database tools, authentication, storage, and APIs.\n\nSupabase Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f83af25c-f698-83bc-8cfa-814273df6b99",
+      "col_1": "Google Cloud Spanner",
+      "col_2": "https://cloud.google.com/spanner",
+      "col_3": "Distributed relational database service built for global scale, strong consistency, and high availability.\n\nGoogle Cloud Blog\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efdaf25c-f698-8391-9078-81ba334c6b69",
+      "col_1": "Google AlloyDB",
+      "col_2": "https://cloud.google.com/alloydb",
+      "col_3": "Managed PostgreSQL-compatible database designed for demanding transactional and analytical workloads.\n\nGoogle Cloud\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b6af25c-f698-83f4-b9ce-0177f7ce8f8d",
+      "col_1": "Google Cloud SQL",
+      "col_2": "https://cloud.google.com/sql",
+      "col_3": "Managed relational database service for MySQL, PostgreSQL, and SQL Server.\n\nGoogle Cloud Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "783af25c-f698-82c0-9d18-8189430b810c",
+      "col_1": "Azure Cosmos DB",
+      "col_2": "https://azure.microsoft.com/en-us/products/cosmos-db",
+      "col_3": "Globally distributed, managed database service supporting NoSQL and multiple data access APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a4af25c-f698-83ff-b760-010e08fa7a4c",
+      "col_1": "Azure Database for PostgreSQL",
+      "col_2": "https://azure.microsoft.com/en-us/products/postgresql/",
+      "col_3": "Managed PostgreSQL service with automated maintenance, backups, security, and scaling options.\n\nMicrosoft Learn\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d1af25c-f698-8221-92df-815b2b61e029",
+      "col_1": "Oracle Autonomous Database",
+      "col_2": "https://www.oracle.com/autonomous-database/",
+      "col_3": "Automated Oracle database service with managed provisioning, tuning, patching, and maintenance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f3af25c-f698-8298-9063-01636b91b5d4",
+      "col_1": "Azure SQL Database",
+      "col_2": "https://azure.microsoft.com/en-us/products/azure-sql/database/",
+      "col_3": "Fully managed relational database service based on Microsoft SQL Server technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "902af25c-f698-8201-93cc-81b95a4283d8",
+      "col_1": "DigitalOcean Managed Databases",
+      "col_2": "https://www.digitalocean.com/products/managed-databases",
+      "col_3": "Managed database service offering popular database engines with simplified provisioning and maintenance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e4af25c-f698-82d0-88d4-819487320e65",
+      "col_1": "Amazon DynamoDB",
+      "col_2": "https://aws.amazon.com/dynamodb/",
+      "col_3": "Fully managed serverless key-value and NoSQL document database.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "016af25c-f698-825d-8657-0130b62ca038",
+      "col_1": "MongoDB Atlas",
+      "col_2": "https://www.mongodb.com/products/platform/atlas-database",
+      "col_3": "Managed cloud platform for deploying, scaling, and operating MongoDB databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43caf25c-f698-82e1-92d3-011ceca16cf3",
+      "col_1": "Amazon Aurora",
+      "col_2": "https://aws.amazon.com/rds/aurora/",
+      "col_3": "Cloud-native relational database compatible with PostgreSQL and MySQL, designed for high availability and scalability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-8314-8db0-01ea7390d8a0",
+      "col_1": "Neon",
+      "col_2": "https://neon.tech/",
+      "col_3": "Serverless PostgreSQL platform with autoscaling and database branching for development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad7af25c-f698-83b1-8bca-0109cc4e6597",
+      "col_1": "Amazon RDS",
+      "col_2": "https://aws.amazon.com/rds/",
+      "col_3": "Managed relational database service supporting engines such as PostgreSQL, MySQL, MariaDB, Oracle, and SQL Server.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "accessibilitytools",
+  "notionId": "448af25c-f698-826a-a039-817568089eb2",
+  "dbId": "97daf25c-f698-83b3-b0ff-81a115340d72",
+  "pageId": "1e410aa4-3d1c-4774-816b-e22162c90ac3",
+  "pageTitle": "Accessibility & Localization Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e60af25c-f698-839d-a97e-81e21c8bbd48",
+      "col_1": "Accessibility Inspector",
+      "col_2": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "col_3": "Apple's Xcode utility for inspecting accessibility properties, auditing interface issues, and testing accessibility behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6abaf25c-f698-82af-ab8c-01624356c204",
+      "col_1": "AXe",
+      "col_2": "https://github.com/WorldDownTown/AXe",
+      "col_3": "Open-source accessibility testing tool for iOS that helps detect common accessibility issues in application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "135af25c-f698-831f-afe0-8174d677374d",
+      "col_1": "String Catalogs",
+      "col_2": "https://developer.apple.com/documentation/xcode/localizing-and-varying-text-with-a-string-catalog",
+      "col_3": "Xcode's localization workflow for managing translated strings, plural variations, and language-specific content in Apple-platform apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c21af25c-f698-82cf-8376-81f8ef8bde69",
+      "col_1": "Accessibility in SwiftUI",
+      "col_2": "https://developer.apple.com/documentation/swiftui/accessibility",
+      "col_3": "Apple's native accessibility APIs for VoiceOver labels, hints, grouping, accessibility actions, and assistive technology support in SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f3af25c-f698-8215-b7d7-01c893d0ab69",
+      "col_1": "Phrase",
+      "col_2": "https://phrase.com/",
+      "col_3": "Localization platform for managing translations, automating workflows, and coordinating multilingual releases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f89af25c-f698-8395-ae47-8149b800e034",
+      "col_1": "SwiftGen",
+      "col_2": "https://github.com/SwiftGen/SwiftGen",
+      "col_3": "Generates type-safe Swift accessors for localized strings and other resources, reducing errors from manually referencing localization keys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c6af25c-f698-8308-818a-81a527f8e845",
+      "col_1": "Lokalise",
+      "col_2": "https://lokalise.com/",
+      "col_3": "Localization management platform for organizing translations, collaborating with translators, and integrating localized content into app development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8caf25c-f698-82e7-80c9-014699674c63",
+      "col_1": "Crowdin",
+      "col_2": "https://crowdin.com/",
+      "col_3": "Translation management platform with collaboration, automation, and integrations for localizing app text and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad3af25c-f698-8365-9674-81d8bf8a944a",
+      "col_1": "UIKit Accessibility",
+      "col_2": "https://developer.apple.com/documentation/uikit/accessibility-for-uikit",
+      "col_3": "UIKit accessibility APIs for making views, controls, and interactions usable with assistive technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb2af25c-f698-8225-8add-01f7d32b5351",
+      "col_1": "Weblate",
+      "col_2": "https://weblate.org/",
+      "col_3": "Open-source translation management system for collaborative localization and version-controlled translation workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

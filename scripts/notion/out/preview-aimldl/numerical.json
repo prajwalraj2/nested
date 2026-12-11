@@ -1,0 +1,145 @@
+{
+  "slug": "numerical",
+  "notionId": "130af25c-f698-83f3-8c3f-8123ef22ce08",
+  "dbId": "82faf25c-f698-82a5-831f-81288f7117e5",
+  "pageId": "ff34781f-a96a-4ab7-bf39-f95da2b48527",
+  "pageTitle": "Numerical Computing Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "00baf25c-f698-82c7-a60d-01ecd195a42e",
+      "col_1": "R",
+      "col_2": "https://www.r-project.org/",
+      "col_3": "Programming environment with built-in vectorized arithmetic, statistical computation, matrix operations, and numerical analysis capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ccaf25c-f698-831e-94c5-01f1659c316a",
+      "col_1": "GSL Shell",
+      "col_2": "https://www.nongnu.org/gsl-shell/",
+      "col_3": "Lua-based scientific computing environment built around the GNU Scientific Library for numerical experiments and analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "018af25c-f698-8273-b8f9-81307b36d240",
+      "col_1": "xtensor",
+      "col_2": "https://xtensor.readthedocs.io/",
+      "col_3": "C++ multidimensional array library with NumPy-inspired operations and expression-based numerical computation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa7af25c-f698-8240-b260-81615f1919ff",
+      "col_1": "Eigen",
+      "col_2": "https://eigen.tuxfamily.org/",
+      "col_3": "C++ template library for matrix and vector operations, numerical solvers, and linear algebra used in scientific and ML applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "239af25c-f698-82a7-8a0e-81e036269ad5",
+      "col_1": "Boost.Math",
+      "col_2": "https://www.boost.org/doc/libs/release/libs/math/",
+      "col_3": "C++ mathematical library providing special functions, statistical distributions, numerical tools, and related algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c9af25c-f698-82bf-9141-010679d70673",
+      "col_1": "GNU Scientific Library (GSL)",
+      "col_2": "https://www.gnu.org/software/gsl/",
+      "col_3": "C library providing numerical routines for integration, special functions, random numbers, statistics, and linear algebra.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d84af25c-f698-823e-ad1a-81d3d6998204",
+      "col_1": "MATLAB",
+      "col_2": "https://www.mathworks.com/products/matlab.html",
+      "col_3": "Numerical computing environment for matrix operations, mathematical modeling, algorithm development, and scientific simulations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c4af25c-f698-83cf-a1f6-81accf27865d",
+      "col_1": "GNU Octave",
+      "col_2": "https://octave.org/",
+      "col_3": "Open-source numerical computing environment with MATLAB-compatible syntax for mathematical computation and prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "165af25c-f698-831f-94ef-010da2adb654",
+      "col_1": "SciPy",
+      "col_2": "https://scipy.org/",
+      "col_3": "Scientific computing library with numerical integration, optimization, interpolation, signal processing, statistics, and scientific algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53aaf25c-f698-8348-ab7a-01fec3c227b1",
+      "col_1": "Julia",
+      "col_2": "https://julialang.org/",
+      "col_3": "High-performance language designed for numerical computing, scientific algorithms, and mathematical modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "976af25c-f698-825b-af90-01439eeca0c2",
+      "col_1": "NumPy",
+      "col_2": "https://numpy.org/",
+      "col_3": "Core Python library for multidimensional arrays, vectorized operations, linear algebra, random sampling, and numerical computation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

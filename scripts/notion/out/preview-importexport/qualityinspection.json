@@ -1,0 +1,236 @@
+{
+  "slug": "qualityinspection",
+  "notionId": "32faf25c-f698-836c-b318-81fd71fa8e24",
+  "dbId": "12baf25c-f698-8320-ac26-011899752978",
+  "pageId": "a1892423-f878-4a85-b026-0f8beeb0ed2b",
+  "pageTitle": "Quality Inspection & Supplier Audit Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 24 values are URLs",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "9e1af25c-f698-83aa-9e94-81689c4447e3",
+      "col_1": "DEKRA India",
+      "col_2": "https://www.dekra.in/en/product-inspections/",
+      "col_3": "Product and factory inspections, initial production checks, during-production inspections, final random inspections and supplier audits.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4a5af25c-f698-832b-8119-81df31ab62a1",
+      "col_1": "DNV",
+      "col_2": "https://www.dnv.com/",
+      "col_3": "Supply-chain assurance, management-system audits, inspection and certification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4f2af25c-f698-8303-96c9-01c085d6f4f7",
+      "col_1": "QIMA India",
+      "col_2": "https://www.qima.com/consumer-products/quality-control/quality-control-india",
+      "col_3": "Product inspections, supplier audits, production monitoring, pre-shipment inspection and container loading checks.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "69eaf25c-f698-8323-a13b-81481c53e854",
+      "col_1": "DEKRA",
+      "col_2": "https://www.dekra.us/",
+      "col_3": "Industrial inspection, product testing, safety assessment and quality assurance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e5baf25c-f698-838d-8c83-813508f8881e",
+      "col_1": "Cotecna India",
+      "col_2": "https://www.cotecna.co.in/services",
+      "col_3": "Supplier audits, vendor evaluation, quality audits, production supervision, pre-shipment inspection and loading supervision.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "98faf25c-f698-8246-826f-8106633f01bf",
+      "col_1": "UL Solutions",
+      "col_2": "https://www.ul.com/",
+      "col_3": "Product safety testing, supplier quality audits and certification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "731af25c-f698-834d-8126-019b007f1f96",
+      "col_1": "TÜV NORD India",
+      "col_2": "https://www.tuv-nord.com/in/en/our-services/industrial-inspection-service/",
+      "col_3": "Third-party industrial inspection, project quality assurance, warehouse audits, technical compliance reviews and factory inspections.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "68baf25c-f698-838d-8467-01979136595c",
+      "col_1": "TÜV Rheinland USA",
+      "col_2": "https://www.tuv.com/usa/en/",
+      "col_3": "Product safety testing, quality audits, inspection and certification services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2daaf25c-f698-834c-af67-011c1c582482",
+      "col_1": "TÜV Rheinland India",
+      "col_2": "https://www.tuv.com/india/en/",
+      "col_3": "Product inspection, factory audits, technical assessments and quality assurance for industrial and consumer products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7aeaf25c-f698-8232-8c57-01a050b11411",
+      "col_1": "TÜV SÜD America",
+      "col_2": "https://www.tuvsud.com/en-us",
+      "col_3": "Product testing, industrial inspection, supplier audits and certification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3fbaf25c-f698-825a-a53e-01cc966a37d5",
+      "col_1": "TÜV SÜD India",
+      "col_2": "https://www.tuvsud.com/en-in",
+      "col_3": "Industrial inspections, supplier assessments, quality assurance, audits and conformity assessment services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2d8af25c-f698-8348-afe7-016d06b9bdfd",
+      "col_1": "Intertek USA",
+      "col_2": "https://www.intertek.com/",
+      "col_3": "Product testing, factory audits, quality assurance and supply-chain inspection.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2d9af25c-f698-836f-8ffc-0190de624b9f",
+      "col_1": "Bureau Veritas India",
+      "col_2": "https://www.bureauveritas.co.in/consumer-products-services",
+      "col_3": "Factory assessments, product inspections, supplier quality management, social and environmental audits and consumer product assurance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "475af25c-f698-82ad-9a64-8119b2f9030d",
+      "col_1": "Bureau Veritas USA",
+      "col_2": "https://www.bureauveritas.com/",
+      "col_3": "Inspection, testing, supplier quality assurance and conformity assessment.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a39af25c-f698-8320-8740-8107addaf202",
+      "col_1": "NSF",
+      "col_2": "https://www.nsf.org/",
+      "col_3": "Product testing, food and water safety audits, certification and supplier assurance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "34eaf25c-f698-82cc-8ab9-81f405e9c686",
+      "col_1": "Intertek India",
+      "col_2": "https://www.intertek.com/india/",
+      "col_3": "Quality assurance, product inspection, factory assessment and supply-chain assurance services across multiple industries.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "80eaf25c-f698-8315-a1ba-81053750c53a",
+      "col_1": "SGS USA",
+      "col_2": "https://www.sgs.com/en-us",
+      "col_3": "Product inspection, supplier assessment, technical audits, testing and certification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "141af25c-f698-831d-aa29-014fbcb7a01d",
+      "col_1": "Cotecna",
+      "col_2": "https://www.cotecna.com/",
+      "col_3": "Commodity inspection, supplier verification, pre-shipment inspection and testing.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "533af25c-f698-83d7-9029-01482731d7f8",
+      "col_1": "SGS - Supplier Inspections",
+      "col_2": "https://www.sgs.com/en-in/services/supplier-inspections",
+      "col_3": "Supplier evaluation, source inspection, manufacturing process inspection, documentation review and quality verification.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "513af25c-f698-8374-9a75-016077e3d71e",
+      "col_1": "HQTS",
+      "col_2": "https://www.hqts.com/landing-inspections-india/",
+      "col_3": "Product quality inspections, supplier audits, production monitoring, sample checking and container loading supervision.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bdaaf25c-f698-82ec-ba21-81378e30d9a2",
+      "col_1": "Eurofins",
+      "col_2": "https://www.eurofins.com/",
+      "col_3": "Laboratory testing, product quality, food safety, chemical analysis and regulatory testing.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "beaaf25c-f698-8230-9e12-81a22d1c17ea",
+      "col_1": "Apave India",
+      "col_2": "https://india.apave.com/",
+      "col_3": "Independent inspection, quality assurance, industrial inspection, pre-shipment and post-shipment inspection services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "901af25c-f698-82f1-93a5-0105a1dd9aa5",
+      "col_1": "Applus+",
+      "col_2": "https://www.applus.com/",
+      "col_3": "Industrial inspection, non-destructive testing, quality assurance and certification.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f54af25c-f698-8225-8e8c-01b7144e5df7",
+      "col_1": "SGS India",
+      "col_2": "https://www.sgs.com/en-in/services/product-inspection",
+      "col_3": "Product inspections, initial production checks, during-production inspections, final random inspections and container loading supervision.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "ustradedata",
+  "notionId": "805af25c-f698-82ca-bdc4-81f15e600678",
+  "dbId": "844af25c-f698-82c4-803e-811b66987595",
+  "pageId": "70f8a979-140c-47a8-a5b5-fd8b165d29aa",
+  "pageTitle": "U.S. Import & Export Trade Statistics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (Full)",
+      "notionName": "Link (Full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2eeaf25c-f698-8331-bcf5-01c97ff62980",
+      "col_1": "World Integrated Trade Solution (WITS)",
+      "col_2": "https://wits.worldbank.org/",
+      "col_3": "Analyze international merchandise trade, tariffs, and trade indicators across countries. Useful for comparing the United States with potential trading partners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e91af25c-f698-8311-b850-818df8b8b695",
+      "col_1": "U.S. Bureau of Economic Analysis - International Trade",
+      "col_2": "https://www.bea.gov/data/intl-trade-investment/international-trade-goods-and-services",
+      "col_3": "Explore U.S. international trade in goods and services, including exports, imports, and trade balances.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d35af25c-f698-82fb-8f60-817537913bb9",
+      "col_1": "U.S. International Trade Commission — DataWeb",
+      "col_2": "https://dataweb.usitc.gov/",
+      "col_3": "Research U.S. import and export statistics by product, country, and period. Useful for analyzing trade flows and sourcing opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e89af25c-f698-82c3-ae34-819d21a91e2d",
+      "col_1": "USA Trade Online",
+      "col_2": "https://usatradeonline.census.gov/home",
+      "col_3": "Search detailed U.S. export and import data by commodity, country, and time period to research potential products and markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "452af25c-f698-83c6-9a57-815a7b86be3f",
+      "col_1": "UN Comtrade",
+      "col_2": "https://comtradeplus.un.org/",
+      "col_3": "Search international trade statistics reported by countries worldwide to compare U.S. trade with global import and export flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "febaf25c-f698-82c0-bdfb-81e757dd2f87",
+      "col_1": "U.S. Census Bureau - Foreign Trade",
+      "col_2": "https://www.census.gov/foreign-trade/",
+      "col_3": "Official U.S. import and export statistics, including trade balances, country data, and merchandise trade trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-839d-aa0f-01110f5a1ecc",
+      "col_1": "U.S. Census Bureau - International Trade",
+      "col_2": "https://www.census.gov/topics/international-trade.html",
+      "col_3": "Central resource for official U.S. trade data, statistical publications, and tools for analyzing imports and exports.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,215 @@
+{
+  "slug": "visualtesting",
+  "notionId": "438af25c-f698-839d-b87c-0187f4003c2e",
+  "dbId": "6e2af25c-f698-830f-a963-01f0f2dffb9c",
+  "pageId": "beb7301e-b827-4230-81da-c79186bdb533",
+  "pageTitle": "UI Automation & Visual Regression Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 21 values are URLs",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4a9af25c-f698-835e-8bc9-818df0b6b4ec",
+      "col_1": "Argos",
+      "col_2": "https://argos-ci.com/",
+      "col_3": "Visual regression testing platform that compares screenshots from automated test runs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd6af25c-f698-83db-a920-01b538613129",
+      "col_1": "Chromatic",
+      "col_2": "https://www.chromatic.com/",
+      "col_3": "Visual review and regression testing platform for Storybook components and UI changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18daf25c-f698-8359-94b2-8114503aa801",
+      "col_1": "Percy",
+      "col_2": "https://percy.io/",
+      "col_3": "Visual testing platform that captures screenshots and compares UI changes within development and CI workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "556af25c-f698-828e-842e-0185b34414ef",
+      "col_1": "Applitools",
+      "col_2": "https://applitools.com/",
+      "col_3": "Visual AI testing platform for detecting UI differences across browsers, devices, and application states.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-8397-b52b-01d6bf4ea18e",
+      "col_1": "Screenshot Testing for Flutter",
+      "col_2": "https://pub.dev/packages/golden_toolkit",
+      "col_3": "Flutter utilities for golden tests, including screen-size variants and grouped widget snapshots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c7af25c-f698-826d-87e8-8121f15b90c1",
+      "col_1": "WebdriverIO",
+      "col_2": "https://webdriver.io/",
+      "col_3": "Web and mobile automation framework with integrations for visual comparison and screenshot-based testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f44af25c-f698-8213-a526-01ca6dc4184e",
+      "col_1": "Paparazzi",
+      "col_2": "https://github.com/cashapp/paparazzi",
+      "col_3": "Android screenshot testing library that renders UI snapshots on the JVM without requiring an emulator.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59baf25c-f698-8370-ab90-014d6cb510b8",
+      "col_1": "Roborazzi",
+      "col_2": "https://github.com/takahirom/roborazzi",
+      "col_3": "Android screenshot testing library for capturing and comparing UI output, including Compose-based interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0eaf25c-f698-8219-b28a-019ed360369a",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "End-to-end UI testing framework designed for React Native applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6daf25c-f698-828f-918a-8120fef21663",
+      "col_1": "iOSSnapshotTestCase",
+      "col_2": "https://github.com/uber/ios-snapshot-test-case",
+      "col_3": "iOS library for capturing and comparing view snapshots to identify unexpected visual changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04aaf25c-f698-83c4-b975-01b5b6920ff5",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.mobile.dev/",
+      "col_3": "Mobile UI automation framework for testing user flows across Android and iOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e89af25c-f698-83b4-8b23-81f7274d4234",
+      "col_1": "swift-snapshot-testing",
+      "col_2": "https://github.com/pointfreeco/swift-snapshot-testing",
+      "col_3": "Swift testing library for comparing rendered views and other outputs against stored snapshots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "103af25c-f698-82ef-8161-81ed66138954",
+      "col_1": "Playwright Visual Comparisons",
+      "col_2": "https://playwright.dev/docs/test-snapshots",
+      "col_3": "Built-in screenshot comparison functionality for identifying visual changes in browser-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d50af25c-f698-8212-84ff-01d3fb6a0dbb",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/",
+      "col_3": "Cross-platform UI automation framework for native, hybrid, and mobile web applications on Android and iOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "191af25c-f698-8369-adac-01763a8ccfa2",
+      "col_1": "jest-image-snapshot",
+      "col_2": "https://github.com/americanexpress/jest-image-snapshot",
+      "col_3": "Jest matcher for comparing screenshots and images against reference snapshots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c58af25c-f698-839e-a473-01450f13d2de",
+      "col_1": "Flutter Golden Toolkit",
+      "col_2": "https://pub.dev/packages/golden_toolkit",
+      "col_3": "Helps create and manage Flutter golden-image tests for validating layouts and rendered widgets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3feaf25c-f698-8289-ae77-01a359760db7",
+      "col_1": "Cypress",
+      "col_2": "https://www.cypress.io/",
+      "col_3": "Web UI testing framework with screenshot support and integrations for visual testing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "236af25c-f698-8211-bb2f-01f89e5ca3b3",
+      "col_1": "Lost Pixel",
+      "col_2": "https://lost-pixel.com/",
+      "col_3": "Visual regression testing platform for web applications, component libraries, and Storybook-based projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "547af25c-f698-8203-9573-0147a48e39f3",
+      "col_1": "Loki",
+      "col_2": "https://loki.js.org/",
+      "col_3": "Visual regression testing tool for React component libraries and Storybook stories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "693af25c-f698-821c-bfe1-81630c20d98d",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Browser automation framework with screenshot assertions for detecting visual regressions in web and hybrid app interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2abaf25c-f698-82f0-9ea9-01261f7bb28e",
+      "col_1": "BackstopJS",
+      "col_2": "https://github.com/garris/BackstopJS",
+      "col_3": "Open-source screenshot comparison tool for detecting visual changes in web interfaces.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

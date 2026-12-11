@@ -1,0 +1,145 @@
+{
+  "slug": "nativebridge",
+  "notionId": "43baf25c-f698-83f1-958a-0123af8fcf9b",
+  "dbId": "114af25c-f698-82b1-b158-017c55dc75f2",
+  "pageId": "695fedf6-a483-4afd-ba79-b5c1f4720893",
+  "pageTitle": "Native Bridge & Interoperability Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "daaaf25c-f698-82e1-8a0e-8106c5b5d9a3",
+      "col_1": "UniFFI",
+      "col_2": "https://mozilla.github.io/uniffi-rs/",
+      "col_3": "Generates language bindings for Rust libraries, helping integrate shared Rust logic into applications written in languages such as Kotlin and Swift.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a8af25c-f698-8393-b5b6-01ffbf73fb7f",
+      "col_1": "Java Native Interface (JNI)",
+      "col_2": "https://docs.oracle.com/en/java/javase/21/docs/specs/jni/",
+      "col_3": "Enables Java and JVM-based code to call native libraries and allows native code to interact with JVM objects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba7af25c-f698-821e-b49a-814c2703656a",
+      "col_1": "Kotlin/Native C Interoperability",
+      "col_2": "https://kotlinlang.org/docs/native-c-interop.html",
+      "col_3": "Integrates Kotlin/Native with C libraries and native APIs using generated bindings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7daf25c-f698-8219-9e5b-81c7df7c2ae6",
+      "col_1": "Kotlin/Native Objective-C and Swift Interoperability",
+      "col_2": "https://kotlinlang.org/docs/native-objc-interop.html",
+      "col_3": "Exposes Kotlin Multiplatform code to Apple platforms through Objective-C-compatible frameworks and supports interoperability with Swift.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9aaf25c-f698-8321-918f-01fd3a1bbec3",
+      "col_1": "Expo Modules API",
+      "col_2": "https://docs.expo.dev/modules/overview/",
+      "col_3": "Create native modules and expose platform-specific APIs to React Native applications in the Expo ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61faf25c-f698-8236-afd9-01d4ed066df6",
+      "col_1": "Capacitor Plugin API",
+      "col_2": "https://capacitorjs.com/docs/plugins",
+      "col_3": "Build custom plugins that expose native Android and iOS functionality to web-based applications using Capacitor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08faf25c-f698-830b-92f1-814c7de0ecb0",
+      "col_1": "Dart FFI",
+      "col_2": "https://dart.dev/interop/c-interop",
+      "col_3": "Lets Dart call C APIs and native libraries, useful for integrating existing native code and performance-critical functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-833e-b5ca-010b2d42aec0",
+      "col_1": "Pigeon",
+      "col_2": "https://pub.dev/packages/pigeon",
+      "col_3": "Generates type-safe messaging interfaces between Flutter and native platform code, reducing manual channel handling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e72af25c-f698-825e-b10c-81240148dd15",
+      "col_1": "Flutter Platform Channels",
+      "col_2": "https://docs.flutter.dev/platform-integration/platform-channels",
+      "col_3": "Enable communication between Dart code and native Android or iOS code through platform-specific messaging channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7caf25c-f698-832b-a2a1-018077a27a00",
+      "col_1": "React Native Codegen",
+      "col_2": "https://reactnative.dev/docs/the-new-architecture/what-is-codegen",
+      "col_3": "Generates type-safe native interfaces and boilerplate for React Native Turbo Native Modules and Fabric components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86caf25c-f698-836a-8db9-818dc73ee6ac",
+      "col_1": "React Native Native Modules",
+      "col_2": "https://reactnative.dev/docs/turbo-native-modules-introduction",
+      "col_3": "Create native Android and iOS modules that expose platform-specific functionality to JavaScript or TypeScript.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

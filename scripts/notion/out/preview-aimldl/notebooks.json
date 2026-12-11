@@ -1,0 +1,152 @@
+{
+  "slug": "notebooks",
+  "notionId": "cd6af25c-f698-8216-a705-01dd3a8d623f",
+  "dbId": "9b5af25c-f698-83ac-8d29-0171f958dadf",
+  "pageId": "59c2f2f9-95a0-4976-ac84-c5e8e098d257",
+  "pageTitle": "Interactive Notebooks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "794af25c-f698-8384-81ea-0134838531df",
+      "col_1": "Polynote",
+      "col_2": "https://polynote.org/",
+      "col_3": "Multilingual notebook environment designed for data science, with support for Scala, Python, and SQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-8319-a343-01d187620a24",
+      "col_1": "Apache Zeppelin",
+      "col_2": "https://zeppelin.apache.org/",
+      "col_3": "Web-based notebooks for interactive data analysis, SQL, Spark, and distributed computing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5daf25c-f698-83de-87dc-010ca9094ed7",
+      "col_1": "SageMathCell",
+      "col_2": "https://sagecell.sagemath.org/",
+      "col_3": "Browser-based execution of mathematical computations for algebra, calculus, linear algebra, and related foundations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "003af25c-f698-8288-9086-8124307a08b0",
+      "col_1": "CoCalc",
+      "col_2": "https://cocalc.com/",
+      "col_3": "Collaborative computational notebooks supporting Python, R, Julia, SageMath, and other scientific tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af4af25c-f698-8257-859b-815f28b8c81e",
+      "col_1": "marimo",
+      "col_2": "https://marimo.io/",
+      "col_3": "Reactive Python notebooks designed for reproducibility, interactive exploration, and executable Python files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbbaf25c-f698-826e-a3dc-0182b825bbb8",
+      "col_1": "Deepnote",
+      "col_2": "https://deepnote.com/",
+      "col_3": "Collaborative data-science notebooks with Python, SQL, visualization, and shared project workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f59af25c-f698-83d7-81d9-81b964497221",
+      "col_1": "Kaggle Notebooks",
+      "col_2": "https://www.kaggle.com/code",
+      "col_3": "Hosted notebooks with integrated datasets, competitions, and environments for reproducible ML experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "893af25c-f698-83d7-a7c0-8107371b2452",
+      "col_1": "Google Colab",
+      "col_2": "https://colab.research.google.com/",
+      "col_3": "Browser-based notebooks for Python, data analysis, machine learning experiments, and optional accelerator access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "896af25c-f698-82d6-b8fa-813b276ac658",
+      "col_1": "JupyterLab",
+      "col_2": "https://jupyter.org/",
+      "col_3": "A flexible notebook workspace with terminals, editors, file management, and interactive computing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60baf25c-f698-83e2-814a-01c1726b75ec",
+      "col_1": "IPython",
+      "col_2": "https://ipython.org/",
+      "col_3": "Interactive Python shell and computing infrastructure underlying many Python notebook workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e7af25c-f698-8238-8382-01fb4fba1231",
+      "col_1": "Jupyter Notebook",
+      "col_2": "https://jupyter.org/",
+      "col_3": "The foundational notebook environment for interactive Python, R, and scientific computing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-8216-b913-8135b65d0f7d",
+      "col_1": "R Markdown",
+      "col_2": "https://rmarkdown.rstudio.com/",
+      "col_3": "Reproducible documents combining R code, analysis, narrative, and generated outputs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

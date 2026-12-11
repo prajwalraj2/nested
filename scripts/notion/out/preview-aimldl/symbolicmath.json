@@ -1,0 +1,159 @@
+{
+  "slug": "symbolicmath",
+  "notionId": "431af25c-f698-83ce-8db5-012e01d9e888",
+  "dbId": "391af25c-f698-8310-997f-016d2548d109",
+  "pageId": "c9d6d5ff-6493-4600-a278-9c5c52758e02",
+  "pageTitle": "Symbolic Mathematics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "de9af25c-f698-8320-b9b1-01454220f596",
+      "col_1": "FLINT",
+      "col_2": "https://flintlib.org/",
+      "col_3": "High-performance C library for exact arithmetic, polynomial computations, and algebra over integers and finite fields.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77daf25c-f698-82fa-8fb1-0152ca3712a1",
+      "col_1": "PARI/GP",
+      "col_2": "https://pari.math.u-bordeaux.fr/",
+      "col_3": "Computer algebra system specializing in number theory, algebraic number fields, and exact arithmetic.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "927af25c-f698-82c3-8b2b-8128067ba595",
+      "col_1": "Axiom",
+      "col_2": "https://axiom-developer.org/",
+      "col_3": "Strongly typed computer algebra system for symbolic computations, algebraic structures, and exact mathematical operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cbaf25c-f698-82c7-942b-812fad6ff77e",
+      "col_1": "FriCAS",
+      "col_2": "https://fricas.sourceforge.io/",
+      "col_3": "Open-source computer algebra system designed for symbolic mathematics, algebra, calculus, and advanced mathematical research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d5af25c-f698-83f3-ad17-814870e3287b",
+      "col_1": "Reduce",
+      "col_2": "https://reduce-algebra.sourceforge.io/",
+      "col_3": "General-purpose computer algebra system for symbolic manipulation, algebraic calculations, and mathematical applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d29af25c-f698-830a-9dc0-81fcec024742",
+      "col_1": "Giac / Xcas",
+      "col_2": "https://www-fourier.univ-grenoble-alpes.fr/~parisse/giac.html",
+      "col_3": "Computer algebra system and interactive environment for symbolic calculations, algebra, calculus, and exact mathematics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a66af25c-f698-8229-969b-0129724942a6",
+      "col_1": "Maxima",
+      "col_2": "https://maxima.sourceforge.io/",
+      "col_3": "Open-source computer algebra system supporting symbolic differentiation, integration, limits, series, differential equations, and algebraic operations. maxima.sourceforge.io",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28baf25c-f698-83c5-a452-81a4d9328e15",
+      "col_1": "MATLAB Symbolic Math Toolbox",
+      "col_2": "https://www.mathworks.com/products/symbolic.html",
+      "col_3": "Extends MATLAB with symbolic variables, exact expressions, algebra, calculus, and symbolic equation solving.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f34af25c-f698-839d-871c-01646a497c0a",
+      "col_1": "Maple",
+      "col_2": "https://www.maplesoft.com/products/Maple/",
+      "col_3": "Computer algebra system for symbolic calculus, algebraic manipulation, equation solving, and mathematical modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-835e-843e-016876001f1a",
+      "col_1": "Wolfram Language",
+      "col_2": "https://www.wolfram.com/language/",
+      "col_3": "Symbolic programming language for representing and transforming mathematical expressions and performing computational mathematics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83caf25c-f698-8306-93a5-013e1ea0e376",
+      "col_1": "Wolfram Mathematica",
+      "col_2": "https://www.wolfram.com/mathematica/",
+      "col_3": "Comprehensive computer algebra system for symbolic manipulation, calculus, equation solving, mathematical modeling, and visualization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09aaf25c-f698-8260-9d99-01ab4975e563",
+      "col_1": "SageMath",
+      "col_2": "https://www.sagemath.org/",
+      "col_3": "Open-source mathematics system integrating symbolic computation, algebra, calculus, number theory, and other mathematical tools through a Python-based interface. Open-Source Mathematical Software System",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c81af25c-f698-82ee-970e-811b99f8940b",
+      "col_1": "SymPy",
+      "col_2": "https://www.sympy.org/",
+      "col_3": "Python library for symbolic algebra, differentiation, integration, equation solving, limits, series expansions, and exact mathematical computation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "forums",
+  "notionId": "b1baf25c-f698-83c2-b609-01ed8665d3f0",
+  "dbId": "e00af25c-f698-83d9-8bce-81d7ebdd2f75",
+  "pageId": "01f6e9e3-2e64-4475-a610-e333c695ecfe",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "94faf25c-f698-8398-a809-01e903dd925e",
+      "col_1": "KodeKloud Community",
+      "col_2": "https://kodekloud.com/community",
+      "col_3": "DevOps learning community for discussing Kubernetes, Docker, Cloud, Linux, Terraform, CI/CD, and certifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad1af25c-f698-83e4-9a74-01aaca325a8c",
+      "col_1": "AWS Builder Community",
+      "col_2": "https://builder.aws.com/",
+      "col_3": "Join a community of builders, access AWS tools and services and connect with the teams behind the products. All in one place.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "649af25c-f698-837e-9ca3-0158ce5a44a8",
+      "col_1": "Kubernetes Forum",
+      "col_2": "https://discuss.kubernetes.io/",
+      "col_3": "Official community discussion platform for Kubernetes users and contributors. It provides a space to ask questions, troubleshoot issues, share knowledge, discuss Kubernetes features and best practices, and connect with other members of the Kubernetes community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec0af25c-f698-833d-961a-81b395f396a3",
+      "col_1": "Docker Forum",
+      "col_2": "https://forums.docker.com/",
+      "col_3": "A public forum for users to discuss questions and explore current design patterns and best practices about Docker and related projects in the Docker Ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76aaf25c-f698-82f5-86b1-01e5bb831dbc",
+      "col_1": "CNCF Slack",
+      "col_2": "https://cncf-slack.netlify.app/",
+      "col_3": "The massive, official home for all things Cloud Native. Join specific channels like #kubernetes-novice or #prometheus to talk directly to maintainers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "501af25c-f698-836f-abe3-81cefb133e1f",
+      "col_1": "HashiCorp Discuss",
+      "col_2": "https://discuss.hashicorp.com/",
+      "col_3": "The official forum for Terraform, Vault, and Nomad. Highly active community for solving complex HCL and state-management issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9caaf25c-f698-82e4-9cf5-81ae3558448e",
+      "col_1": "DevOps Stack Exchange",
+      "col_2": "https://devops.stackexchange.com/",
+      "col_3": "A specialized Q&A site for software software delivery. Best for specific technical hurdles in CI/CD, Docker, and Infrastructure as Code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "104af25c-f698-82cf-9934-013736b64da1",
+      "col_1": "SweetOps Slack",
+      "col_2": "https://cloudposse.com/slack",
+      "col_3": "Hosted by Cloud Posse. A collaborative community focused specifically on Terraform-centric DevOps and building modular infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "677af25c-f698-8216-9f6d-812deaeb4d0b",
+      "col_1": "Dev.to Portal DevOps",
+      "col_2": "https://dev.to/t/devops",
+      "col_3": "A vibrant, community-driven blogging platform where engineers share real-world tutorials, \"lessons learned\" from outages, and beginner-friendly guides. It is excellent for staying current with the \"human side\" of DevOps and new tool trends.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

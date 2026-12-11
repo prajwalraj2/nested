@@ -1,0 +1,138 @@
+{
+  "slug": "calendarmanagement",
+  "notionId": "817af25c-f698-825f-998c-010285b5c79d",
+  "dbId": "e6daf25c-f698-8293-ac61-01692b39f10c",
+  "pageId": "931e0734-72ff-4e11-b99c-58c124b4c8bd",
+  "pageTitle": "Calendar management tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c4af25c-f698-8212-8653-014279bfefa0",
+      "col_1": "Zoho Calendar",
+      "col_2": "https://www.zoho.com/calendar/",
+      "col_3": "Online calendar for events, sharing, group schedules, and business coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88caf25c-f698-8384-a9ef-813b8a0a531c",
+      "col_1": "Fantastical",
+      "col_2": "https://flexibits.com/fantastical",
+      "col_3": "Calendar application with natural-language event creation and calendar views for Apple platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddbaf25c-f698-8384-aa19-813147e9445d",
+      "col_1": "Microsoft Outlook Calendar",
+      "col_2": "https://outlook.office.com/calendar/",
+      "col_3": "Business calendar integrated with Outlook email, Microsoft 365, and delegated calendar workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "815af25c-f698-835a-b91c-01964d4472da",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Combines calendar availability with appointment scheduling and booking workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c5af25c-f698-8225-b969-01aa74a47a6b",
+      "col_1": "Apple Calendar",
+      "col_2": "https://www.icloud.com/calendar/",
+      "col_3": "Calendar management across Apple devices with iCloud synchronization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "659af25c-f698-8362-8e06-0107eaefc31b",
+      "col_1": "Business Calendar 2",
+      "col_2": "https://www.appgenix-software.com/",
+      "col_3": "Android calendar app with detailed views, widgets, and event management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dceaf25c-f698-82d4-8251-819115d44a70",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Calendar management with shared calendars, recurring events, invitations, and scheduling features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00faf25c-f698-82ee-aad0-013f19085608",
+      "col_1": "Morgen",
+      "col_2": "https://www.morgen.so/",
+      "col_3": "Combines calendars, tasks, and time-blocking in a unified planning interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85caf25c-f698-82d5-9532-81585ce6aa14",
+      "col_1": "Reclaim.ai",
+      "col_2": "https://reclaim.ai/",
+      "col_3": "AI-assisted calendar scheduling for tasks, habits, meetings, and focus time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4eaf25c-f698-82b2-971d-01d3da779af9",
+      "col_1": "Proton Calendar",
+      "col_2": "https://proton.me/calendar",
+      "col_3": "Privacy-focused calendar with event scheduling and calendar sharing features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

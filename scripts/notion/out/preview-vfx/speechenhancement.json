@@ -1,0 +1,152 @@
+{
+  "slug": "speechenhancement",
+  "notionId": "426af25c-f698-823a-a960-81d77a62db4e",
+  "dbId": "5f8af25c-f698-8215-b809-0191c2665936",
+  "pageId": "f7541a07-f3bd-4b9b-aad1-59569dfefd52",
+  "pageTitle": "Speech Enhancement Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d31af25c-f698-83cc-977c-81e004e21343",
+      "col_1": "Krisp",
+      "col_2": "https://krisp.ai/",
+      "col_3": "Real-time noise cancellation for microphone capture and remote recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e1af25c-f698-8339-9bd3-015abb90c97a",
+      "col_1": "Auphonic",
+      "col_2": "https://auphonic.com/",
+      "col_3": "Automatic speech-oriented processing, including loudness leveling and noise reduction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd9af25c-f698-820a-91de-81f1260d7217",
+      "col_1": "Descript Studio Sound",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Enhances spoken audio as part of a text-based editing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62aaf25c-f698-829f-a15b-01565177afa0",
+      "col_1": "Accentize dxRevive",
+      "col_2": "https://www.accentize.com/",
+      "col_3": "Neural speech restoration for recordings with noise or degraded voice quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afbaf25c-f698-83e4-9131-0159aa22949d",
+      "col_1": "Supertone Clear",
+      "col_2": "https://www.supertone.ai/clear",
+      "col_3": "AI dialogue processing with separate voice and ambience controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5eaf25c-f698-8209-93b4-01d6b021ce4e",
+      "col_1": "Waves Clarity Vx Pro",
+      "col_2": "https://www.waves.com/plugins/clarity-vx-pro",
+      "col_3": "Advanced voice-focused noise reduction for production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "594af25c-f698-8246-81c2-81af78660523",
+      "col_1": "Waves Clarity Vx",
+      "col_2": "https://www.waves.com/plugins/clarity-vx",
+      "col_3": "AI-based voice cleanup for noisy recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70faf25c-f698-832a-a82e-81d24243ee50",
+      "col_1": "iZotope RX Dialogue Isolate",
+      "col_2": "https://www.izotope.com/en/products/rx/features",
+      "col_3": "Separates dialogue from unwanted background sound.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8aaf25c-f698-838a-9224-0103087d9ec2",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Manual and effects-based speech enhancement for detailed post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "272af25c-f698-823b-878b-018bbbf35da1",
+      "col_1": "iZotope RX Voice De-noise",
+      "col_2": "https://www.izotope.com/en/products/rx/features",
+      "col_3": "Reduces background noise in voice recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bddaf25c-f698-8332-a3c4-018329c11a49",
+      "col_1": "NVIDIA Broadcast",
+      "col_2": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "col_3": "Real-time AI microphone noise removal and room-echo reduction on supported systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-82b3-94c5-01b93bc07dc8",
+      "col_1": "Adobe Podcast Enhance Speech",
+      "col_2": "https://podcast.adobe.com/en/enhancespeech",
+      "col_3": "One-click web-based speech enhancement for audio and supported video files.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

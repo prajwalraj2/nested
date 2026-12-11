@@ -1,0 +1,166 @@
+{
+  "slug": "blogs",
+  "notionId": "ca5af25c-f698-8304-a4f4-817cf94e2011",
+  "dbId": "c64af25c-f698-8394-841a-014e218b7ca8",
+  "pageId": "27e1221a-f8f9-42c5-987d-fb99286596f9",
+  "pageTitle": "Blogs | Magazines | Publications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7b5af25c-f698-829c-916a-81c69ff6a2b6",
+      "col_1": "Platform Engineering Community",
+      "col_2": "https://platformengineering.org/blog",
+      "col_3": "Platform engineering resource covering internal developer platforms, developer experience, infrastructure, automation, Kubernetes, and modern DevOps practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f3af25c-f698-837b-956d-0184948245d6",
+      "col_1": "Google Cloud Blog",
+      "col_2": "https://cloud.google.com/blog",
+      "col_3": "Google Cloud publication covering cloud infrastructure, DevOps, Kubernetes, security, architecture, developer technologies, and cloud operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b9af25c-f698-82d7-8de9-812b899fb409",
+      "col_1": "Kubernetes Blog",
+      "col_2": "https://kubernetes.io/blog/",
+      "col_3": "Official Kubernetes publication covering releases, features, ecosystem developments, technical guidance, and project news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-8295-9aff-01d8dc2a3840",
+      "col_1": "CNCF Blog",
+      "col_2": "https://www.cncf.io/blog/",
+      "col_3": "Cloud-native ecosystem publication covering Kubernetes, containers, observability, infrastructure, platform engineering, and CNCF projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aaaf25c-f698-83de-b5fa-014a1e3d3bc2",
+      "col_1": "InfoQ",
+      "col_2": "https://www.infoq.com/devops/",
+      "col_3": "Software engineering publication covering DevOps, cloud, architecture, distributed systems, SRE, platform engineering, DevSecOps, and emerging engineering practices. (InfoQ)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "738af25c-f698-8318-b4fc-814927632967",
+      "col_1": "AWS Case Studies",
+      "col_2": "https://aws.amazon.com/solutions/case-studies/",
+      "col_3": "Official AWS collection of real-world Indian DevOps and cloud transformation case studies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-8341-af1f-01d89f7eb78d",
+      "col_1": "Kube.today",
+      "col_2": "https://kube.today/",
+      "col_3": "Kube Today is a community curated Kubernetes publication covering daily Kubernetes news, articles, tools and utilities, events, jobs, case studies, and tutorials, plus a podcast on running Kubernetes in production",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c2af25c-f698-8301-8986-81c4b0a1c76c",
+      "col_1": "HashiCorp Blog",
+      "col_2": "https://www.hashicorp.com/en/blog",
+      "col_3": "Official source for Terraform, Vault, Consul updates and IaC best practices",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "099af25c-f698-834d-976a-01d162ac73bf",
+      "col_1": "Azure DevOps Blog",
+      "col_2": "https://devblogs.microsoft.com/devops/",
+      "col_3": "DevOps, Git, and Agile updates from the team building Azure DevOps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ceaf25c-f698-8327-a47a-013b87f96a3a",
+      "col_1": "The New Stack",
+      "col_2": "https://thenewstack.io/devops/",
+      "col_3": "The latest news and resources on cloud native technologies, distributed systems and data architectures with emphasis on DevOps and open source projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "071af25c-f698-8222-b299-813d1ebdfb5d",
+      "col_1": "DZone DevOps Zone",
+      "col_2": "https://dzone.com/devops-and-cicd",
+      "col_3": "A community-fed blog with tutorials, news, cheat sheets, and how-tos on various DevOps topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "432af25c-f698-83c7-9751-01ec2f904f7f",
+      "col_1": "AWS DevOps Blog",
+      "col_2": "https://aws.amazon.com/blogs/devops/",
+      "col_3": "The AWS DevOps & Developer Productivity Blog is Amazon’s official blog for all things DevOps on AWS. Given that AWS is arguably the most prominent cloud platform today, this blog’s content is a must-read for cloud-focused DevOps practitioners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "495af25c-f698-82db-ad7d-818717cb3b1b",
+      "col_1": "KodeKloud Blogs",
+      "col_2": "https://kodekloud.com/blog/",
+      "col_3": "The official blog section of the KodeKloud learning platform. It features regularly-published technical articles, guides, and insights on DevOps, Cloud computing, Kubernetes, Linux, Docker, and related topics written primarily for learners and professionals advancing in modern infrastructure and cloud roles. The posts range from beginner-friendly explainers to certification tips and industry trends, helping readers deepen practical skills and stay current with tech developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d90af25c-f698-83cd-a917-81b9c3abd8c6",
+      "col_1": "DevOps.com",
+      "col_2": "https://devops.com/",
+      "col_3": "DevOps.com is an established online technology publication focused on DevOps and related software delivery topics. It publishes original news, articles, features, videos, and webinars covering DevOps culture, tools, practices, security, cloud, and industry trends to help IT professionals stay informed and learn about modern development and operations approaches",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 18
+}

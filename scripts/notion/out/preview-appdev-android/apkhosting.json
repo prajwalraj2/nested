@@ -1,0 +1,110 @@
+{
+  "slug": "apkhosting",
+  "notionId": "bd5af25c-f698-8263-b340-0192b0f7a7f3",
+  "dbId": "88faf25c-f698-83c3-9fcd-01100f25f1cc",
+  "pageId": "ac9c97b9-0e78-4488-95bd-fb3d3b57ed30",
+  "pageTitle": "APK/AAB Hosting & Direct Distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "218af25c-f698-83e1-969f-01d77cb24122",
+      "col_1": "InstallOnAir",
+      "col_2": "https://www.installonair.com/?utm_source=chatgpt.com",
+      "col_3": "Provides shareable installation links and QR codes for uploaded Android APKs. Useful for quickly sharing builds with clients or testers without setting up a full distribution pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-8238-9d25-0156d242dc27",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage/docs?utm_source=chatgpt.com",
+      "col_3": "Object storage for hosting APK downloads behind public URLs or controlled access. Suitable for custom download portals and scalable distribution infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6aaf25c-f698-8224-b408-817349f53fb7",
+      "col_1": "Amazon S3",
+      "col_2": "https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html?utm_source=chatgpt.com",
+      "col_3": "Object storage for APK files and release archives. Supports download links, access policies, and integration with a custom website or content delivery network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "948af25c-f698-826c-833c-01402e227416",
+      "col_1": "Firebase App Distribution",
+      "col_2": "https://firebase.google.com/docs/app-distribution?utm_source=chatgpt.com",
+      "col_3": "Hosts APKs and AABs for pre-release distribution. Provides tester access and downloadable builds, making it useful for client previews and QA rather than unrestricted public downloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5baf25c-f698-8349-a617-01234f756bf5",
+      "col_1": "GitHub Releases",
+      "col_2": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases?utm_source=chatgpt.com",
+      "col_3": "Hosts downloadable release files alongside version tags and release notes. Suitable for distributing APKs from open-source projects or providing downloads to a project's users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "660af25c-f698-82a3-bca5-014c9d410d08",
+      "col_1": "Cloudflare R2",
+      "col_2": "https://developers.cloudflare.com/r2/?utm_source=chatgpt.com",
+      "col_3": "S3-compatible object storage for hosting downloadable APKs and release files. Useful for custom distribution sites that need object storage and CDN integration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

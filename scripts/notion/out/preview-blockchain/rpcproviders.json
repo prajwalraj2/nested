@@ -1,0 +1,110 @@
+{
+  "slug": "rpcproviders",
+  "notionId": "be7af25c-f698-82ff-a0a5-814c98344758",
+  "dbId": "dd1af25c-f698-8221-88a1-8183f7cecfec",
+  "pageId": "9a6b309d-b257-409d-b508-cb65df83aa8c",
+  "pageTitle": "Hosted RPC & Node Providers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "325af25c-f698-830d-952b-01a75e7b6e57",
+      "col_1": "QuickNode",
+      "col_2": "https://www.quicknode.com/",
+      "col_3": "Managed blockchain node and RPC platform with access to a broad range of networks. Useful for obtaining network endpoints without running your own nodes.\n\nQuicknode Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "113af25c-f698-8367-85ed-01be16ec1a8a",
+      "col_1": "GetBlock",
+      "col_2": "https://getblock.io/",
+      "col_3": "Provides managed blockchain nodes and RPC endpoints for supported networks, allowing developers to connect applications without maintaining node infrastructure themselves.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c7af25c-f698-8207-b68b-0126adf3aca1",
+      "col_1": "Alchemy",
+      "col_2": "https://www.alchemy.com/",
+      "col_3": "Hosted blockchain RPC provider with developer APIs for accessing supported EVM and non-EVM networks, reading on-chain data, and submitting transactions.\n\nAlchemy Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-8355-80d0-01dd34c31794",
+      "col_1": "Chainstack",
+      "col_2": "https://chainstack.com/",
+      "col_3": "Managed blockchain infrastructure providing node access across multiple networks. Useful for developers who want hosted RPC endpoints and the option to expand into more infrastructure services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74faf25c-f698-832d-8e0b-816c87ffb0e0",
+      "col_1": "Infura",
+      "col_2": "https://www.infura.io/",
+      "col_3": "Hosted Web3 infrastructure offering RPC access and APIs for supported blockchain networks. A practical option for connecting dApps and backend services to Ethereum and other supported networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-8274-81cd-8121398b80eb",
+      "col_1": "Ankr Web3 API",
+      "col_2": "https://www.ankr.com/rpc/",
+      "col_3": "Hosted RPC service providing access to numerous blockchain networks, with tools for testing API methods and monitoring usage.\n\nAnkr",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

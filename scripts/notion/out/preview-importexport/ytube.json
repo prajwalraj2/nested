@@ -1,0 +1,324 @@
+{
+  "slug": "ytube",
+  "notionId": "c74af25c-f698-83e4-ba4b-0138e103d245",
+  "dbId": "540af25c-f698-83a2-8853-01428ec7de49",
+  "pageId": "ccc6807c-f16c-4627-9fc4-a0e65b8b7a42",
+  "pageTitle": "YouTube Channel",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "85eaf25c-f698-830d-a2a1-01cc1cb04e0c",
+      "col_1": "Willship International",
+      "col_2": "https://www.youtube.com/@willshipinternational1575",
+      "col_3": "English",
+      "col_4": "Shares freight forwarding and logistics guidance covering air and sea freight (FCL/LCL), customs clearance, Incoterms, and importing/exporting to and from Australia.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "172af25c-f698-8362-b5bd-819f3ae106cc",
+      "col_1": "Manufacturer's Guide",
+      "col_2": "https://youtube.com/@ManufacturersGuide",
+      "col_3": "Hindi",
+      "col_4": "While broader in scope, this channel provides the \"source\" information—showing how products are made in factories and calculating profit margins for manufacturing-based exports.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5fdaf25c-f698-82bf-9506-01accced7c80",
+      "col_1": "HiiEM - Export Import Business Training Center",
+      "col_2": "https://www.youtube.com/@hiiem-ExportImportBusiness",
+      "col_3": "Hindi",
+      "col_4": "A major training center with years of real-world experience. They offer experiential training and guidance on setting up logistics, merchant exporting, and CHA operations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fc0af25c-f698-8294-b0a8-81aab1358777",
+      "col_1": "U.S. Small Business Administration",
+      "col_2": "https://www.youtube.com/@sbagov",
+      "col_3": "English",
+      "col_4": "Supports small business owners with resources on exporting essentials, trade compliance, and export financing options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "610af25c-f698-8253-90e2-0109d67821d1",
+      "col_1": "Kshemkari Export Import Academy",
+      "col_2": "https://www.youtube.com/@KshemkariExportImportAcademy",
+      "col_3": "Hindi",
+      "col_4": "Provides practical training sessions and workshops aimed at making Indian exporters self-reliant in the global marketplace.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "baeaf25c-f698-825a-9f7d-01c8e5431e3c",
+      "col_1": "Global Vyapar",
+      "col_2": "https://www.youtube.com/@GlobalVyapar",
+      "col_3": "Hindi",
+      "col_4": "Known for technical, data-backed, and actionable videos. They provide highly specific content like \"5 Most Important Websites\" and \"Import Document Checklists.\"",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c74af25c-f698-8384-a1c9-01798c5a064f",
+      "col_1": "Tony Sourcing",
+      "col_2": "https://www.youtube.com/@TonySourcing",
+      "col_3": "English",
+      "col_4": "Helps importers, wholesalers, and brands source products (especially toys and wholesale goods) from China, with sourcing guides from markets and factories in Shantou and Yiwu.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "783af25c-f698-8385-97b7-014ffb4be808",
+      "col_1": "KDSushma - Export Import",
+      "col_2": "https://www.youtube.com/@kdsushma",
+      "col_3": "Hindi",
+      "col_4": "Offers simplified educational content for everyone. Her videos focus on global market development and making international trade accessible to the common person.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f17af25c-f698-82ff-8295-818b57986a59",
+      "col_1": "GFE Business - Trade and Travel News!",
+      "col_2": "https://www.youtube.com/@gfebusiness",
+      "col_3": "Hindi",
+      "col_4": "Delivers regular updates on international trade news, travel requirements for business, and global market trends essential for active traders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7f7af25c-f698-821e-86a8-01c0de17a3c1",
+      "col_1": "JBS Academy Private Limited",
+      "col_2": "https://www.youtube.com/@JBSAcademy",
+      "col_3": "Hindi",
+      "col_4": "Focuses on the logistics side of the business, including customs clearance (Reg 6/13 exams), freight forwarding, and air/sea cargo management.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "326af25c-f698-821e-ae88-81633fef1513",
+      "col_1": "Tim Forrest Consulting",
+      "col_2": "https://www.youtube.com/@TimForrestConsulting",
+      "col_3": "English",
+      "col_4": "Provides practical guides on importing and exporting—including starting an import-export business and navigating food imports and customs procedures into the U.S.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "32daf25c-f698-8247-a37d-81247d0a32f6",
+      "col_1": "Flexport",
+      "col_2": "https://www.youtube.com/@Flexport",
+      "col_3": "English",
+      "col_4": "Covers digital global trade, supply chain visibility, freight forwarding, and tariff and logistics trends to help businesses move goods across borders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "de8af25c-f698-83a6-982b-811f925fef8c",
+      "col_1": "ITC Trade and Market Intelligence",
+      "col_2": "https://www.youtube.com/@MarketAnalysisTools",
+      "col_3": "English",
+      "col_4": "Offers distance-learning tutorials and webinars on International Trade Centre market analysis tools—including Trade Map, Market Access Map, and Export Potential Map—to assess trade data and tariffs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "694af25c-f698-8293-ad6f-8175c5c9e566",
+      "col_1": "Spencer Jan",
+      "col_2": "https://www.youtube.com/@SpencerJan",
+      "col_3": "English",
+      "col_4": "Focuses on importing physical products and e-commerce sourcing (especially from China), covering step-by-step import workflows, supplier sourcing, and profit margins.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "03eaf25c-f698-8319-93fa-8108f868cb99",
+      "col_1": "FIEO",
+      "col_2": "https://www.youtube.com/@FIEOHQ/videos",
+      "col_3": "Hindi",
+      "col_4": "The Federation of Indian Export Organisations represents the Indian entrepreneur's spirit of enterprise in the global market.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "795af25c-f698-838b-aa97-011b02e3f04e",
+      "col_1": "International Trade Administration",
+      "col_2": "https://www.youtube.com/@TradeGov",
+      "col_3": "English",
+      "col_4": "Official channel of the U.S. International Trade Administration, offering export resources, trade policy updates, and market insights for global business expansion.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c8aaf25c-f698-834b-aea5-014759e0ae9b",
+      "col_1": "SIIEA.in-Start up india Import export academy",
+      "col_2": "https://www.youtube.com/@Siiea.in-importexport",
+      "col_3": "Hindi",
+      "col_4": "Specifically designed for the \"Startup India\" mindset, focusing on how new entrepreneurs can navigate the legal and financial hurdles of starting an EXIM unit.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b8daf25c-f698-83e6-b86e-01ebbd0dae59",
+      "col_1": "Exim Business Advisor Chetan Verma",
+      "col_2": "https://www.youtube.com/@EximBusinessAdviserChetanVerma",
+      "col_3": "Hindi",
+      "col_4": "Offers comprehensive information on starting an export business from home, including document checklists and how to find genuine international buyers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e79af25c-f698-8324-b164-019f3699d36e",
+      "col_1": "India Import Export",
+      "col_2": "https://www.youtube.com/@IndiaImportExport",
+      "col_3": "Hindi",
+      "col_4": "Specialized guidance on Customs Auctions and government procedures. Excellent for learning how to buy goods through MSTC and customs auctions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bc2af25c-f698-82bd-a2d3-81c68dc34582",
+      "col_1": "Rajeev Saini -International Business Trainer",
+      "col_2": "https://www.youtube.com/@rajeevsaini-internationalbusin",
+      "col_3": "Hindi",
+      "col_4": "Focuses on the training and development of international business skills, helping startups understand the nuances of global market entries.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "762af25c-f698-83e3-b90f-81c0df05ff16",
+      "col_1": "Connecting India Exim Solution",
+      "col_2": "https://www.youtube.com/@howtoexportcies",
+      "col_3": "Hindi",
+      "col_4": "A practical guide that debunks common export myths. They focus on building smart systems and providing risk-free guidance for Indian MSMEs to ship globally.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "74daf25c-f698-83ff-bda4-814b8e118582",
+      "col_1": "Import Export USA",
+      "col_2": "https://www.youtube.com/@ImportExportUSA",
+      "col_3": "English",
+      "col_4": "Shares guides and updates for importers, exporters, and traders covering international trade terms (such as Incoterms), buyer sourcing, and current market trends.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0d8af25c-f698-825a-afa9-817e23ebb780",
+      "col_1": "PWIP - Rice Export Import Business Experts",
+      "col_2": "https://www.youtube.com/@pwipindia",
+      "col_3": "Hindi",
+      "col_4": "The ultimate niche resource for the Rice Trade. They provide daily ex-mill prices, quality testing tips, and end-to-end support for rice exports.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "47faf25c-f698-83d9-976b-017b9acd1119",
+      "col_1": "Careerguru Export Experts Global",
+      "col_2": "https://www.youtube.com/@CareerguruExportExperts",
+      "col_3": "Hindi",
+      "col_4": "Provides mentorship and real-life success stories. Their content is geared toward transforming students and small business owners into professional exporters through expert advice.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bfeaf25c-f698-82bf-9984-015e2c1a14e7",
+      "col_1": "Import Export Federation",
+      "col_2": "https://www.youtube.com/@importexportfederation",
+      "col_3": "Hindi",
+      "col_4": "A massive platform with operations in Mumbai and Dubai. They provide \"ground-level\" insights, including port tours (JNPT) and factory-to-export case studies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f83af25c-f698-83d7-95e4-0110cb2c70a1",
+      "col_1": "Paresh Solanki",
+      "col_2": "https://www.youtube.com/@PareshSolankiOES",
+      "col_3": "Hindi",
+      "col_4": "An international trainer who focuses on buyer psychology, common mistakes for new exporters, and the operational \"how-to\" of international trade.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bfeaf25c-f698-82af-a99f-0102622c0022",
+      "col_1": "Barai Overseas - Export Import Guru",
+      "col_2": "https://www.youtube.com/@BaraiOverseas",
+      "col_3": "Hindi",
+      "col_4": "One of the most prominent mentors in the field, providing detailed technical knowledge, buyer-finding strategies, and AI-assisted communication tools for international trade.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0bbaf25c-f698-830d-93e9-01df08fb0780",
+      "col_1": "iiiEM - Export Import Business Training Center",
+      "col_2": "https://www.youtube.com/@iiiemeximinstitute",
+      "col_3": "Hindi",
+      "col_4": "One of India's leading institutes for international trade education, focusing on building a \"Global India\" through structured academic and practical courses.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4c8af25c-f698-82db-a44b-8125e9d9d752",
+      "col_1": "Nisha Menon",
+      "col_2": "https://www.youtube.com/@NishaMenonBusinessTalks",
+      "col_3": "Hindi",
+      "col_4": "Provides a unique perspective on the food industry, covering marketing, distribution, and the specific regulations for importing/exporting food products.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d1eaf25c-f698-825a-b93a-8127f8c40722",
+      "col_1": "Amit Mulani & Team",
+      "col_2": "https://www.youtube.com/@amitmulaniteam",
+      "col_3": "Hindi",
+      "col_4": "Focuses on practical, step-by-step training for startups. They specialize in 360-degree marketing strategies and helping beginners navigate the first steps of global trade.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

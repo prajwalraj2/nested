@@ -1,0 +1,138 @@
+{
+  "slug": "anomalydetection",
+  "notionId": "5d6af25c-f698-8352-b9af-01d6dde5277f",
+  "dbId": "fa5af25c-f698-836f-908b-8136152add36",
+  "pageId": "8bf85f1a-c540-46d0-a3fc-c0fc7cb39491",
+  "pageTitle": "Anomaly Detection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cdeaf25c-f698-83af-b40d-01dd69426b7a",
+      "col_1": "InfluxDB",
+      "col_2": "https://www.influxdata.com/",
+      "col_3": "Time-series platform with query and monitoring workflows useful for identifying abnormal telemetry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-82aa-a1fe-81ee3b9661d2",
+      "col_1": "Nixtla StatsForecast",
+      "col_2": "https://github.com/Nixtla/statsforecast",
+      "col_3": "Supports anomaly detection using statistical forecasts and prediction intervals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6baf25c-f698-826c-93a9-811a1c36102d",
+      "col_1": "Ruptures",
+      "col_2": "https://github.com/deepcharles/ruptures",
+      "col_3": "Primarily a change-point library, also useful for investigating abrupt shifts that may indicate anomalies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d5af25c-f698-82ac-b38f-01380b81be68",
+      "col_1": "PyOD",
+      "col_2": "https://pyod.readthedocs.io/",
+      "col_3": "Broad collection of outlier-detection algorithms that can be applied to engineered time-series features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a95af25c-f698-82c7-9fea-819f3ff034a8",
+      "col_1": "ADTK",
+      "col_2": "https://adtk.readthedocs.io/",
+      "col_3": "Rule-based and unsupervised detectors for spikes, level shifts, and unusual patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "483af25c-f698-83ba-a8db-81bf4f4d0c36",
+      "col_1": "Darts",
+      "col_2": "https://github.com/unit8co/darts",
+      "col_3": "Forecast-based and other anomaly detection approaches for time-series data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "994af25c-f698-82d4-948a-01d02a794380",
+      "col_1": "Merlion",
+      "col_2": "https://opensource.salesforce.com/Merlion/latest/",
+      "col_3": "Time-series anomaly detection, forecasting, model ensembles, and evaluation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f97af25c-f698-83a9-a93c-016710790939",
+      "col_1": "Kats",
+      "col_2": "https://github.com/facebookresearch/Kats",
+      "col_3": "Time-series analysis toolkit with anomaly detection and forecasting capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5afaf25c-f698-8347-a1eb-0188bea495df",
+      "col_1": "Azure Data Explorer",
+      "col_2": "https://learn.microsoft.com/en-us/azure/data-explorer/",
+      "col_3": "KQL-based time-series analysis with built-in anomaly detection capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79baf25c-f698-83d2-bbcd-81c79d88ba7e",
+      "col_1": "Skyline",
+      "col_2": "https://github.com/skyline-commons/skyline",
+      "col_3": "Monitoring-oriented anomaly detection for streams of metrics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "batchprocessing",
+  "notionId": "868af25c-f698-830e-979f-81200f30c2f9",
+  "dbId": "056af25c-f698-8348-946b-01263b609aff",
+  "pageId": "f3826682-20b2-4e5b-97d6-54066c725316",
+  "pageTitle": "Batch Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "66aaf25c-f698-825d-82e2-81abbf929954",
+      "col_1": "Ray Data",
+      "col_2": "https://docs.ray.io/en/latest/data/data.html",
+      "col_3": "Distributed data-processing library for scalable batch ingestion, transformation, and preparation for machine learning workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad9af25c-f698-83b9-bfb9-814bd603b738",
+      "col_1": "AWS Batch",
+      "col_2": "https://aws.amazon.com/batch/",
+      "col_3": "Managed service for scheduling and running batch computing jobs on AWS resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8baf25c-f698-8283-b26c-015220daeeb9",
+      "col_1": "Polars",
+      "col_2": "https://pola.rs/",
+      "col_3": "High-performance DataFrame library for executing transformations and analytical workloads on structured data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c43af25c-f698-82e2-8ba8-013c4d8ad178",
+      "col_1": "Dask",
+      "col_2": "https://www.dask.org/",
+      "col_3": "Python framework that parallelizes DataFrame, array, and task-based computations across cores or distributed clusters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b57af25c-f698-8355-8481-818c2fb02753",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "In-process analytical database optimized for SQL-based batch processing of local files and larger analytical datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f7af25c-f698-8353-9b30-8151447206c3",
+      "col_1": "Google Cloud Batch",
+      "col_2": "https://cloud.google.com/batch",
+      "col_3": "Managed service for provisioning compute resources and executing batch jobs on Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa5af25c-f698-8360-a75e-81c828bb70b6",
+      "col_1": "Apache Spark",
+      "col_2": "https://spark.apache.org/",
+      "col_3": "Distributed processing engine for large-scale batch workloads, SQL analytics, and data transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef3af25c-f698-830f-9674-81b7d78d401e",
+      "col_1": "Apache Beam",
+      "col_2": "https://beam.apache.org/",
+      "col_3": "Unified programming model for defining batch and streaming data-processing pipelines across supported runners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f4af25c-f698-82fe-b0a5-01ce54977f82",
+      "col_1": "Apache Flink",
+      "col_2": "https://flink.apache.org/",
+      "col_3": "Distributed processing engine supporting bounded batch workloads alongside stateful stream processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e68af25c-f698-820c-b210-01f85de61758",
+      "col_1": "Azure Batch",
+      "col_2": "https://azure.microsoft.com/en-us/products/batch",
+      "col_3": "Cloud service for running large-scale parallel and high-performance computing batch workloads.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

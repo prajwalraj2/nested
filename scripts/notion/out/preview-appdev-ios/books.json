@@ -1,0 +1,148 @@
+{
+  "slug": "books",
+  "notionId": "ca2af25c-f698-8324-931c-8130c3e9faf8",
+  "dbId": "cabaf25c-f698-8302-870b-818535f4a975",
+  "pageId": "0f9129f4-06f2-40c7-8ec7-40a3a80170db",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 30 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-807a-a86e-e2fb7c17d374",
+      "col_1": "Thinking in SwiftUI",
+      "col_2": "https://amzn.asia/d/0gQi72gI",
+      "col_3": "Chris Eidhof & Florian Kugler",
+      "col_4": "Deep architectural guide explaining SwiftUI's underlying layout system, state updates, view lifecycle, and data flow mental model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd0af25c-f698-83f6-a775-0147704c51a9",
+      "col_1": "SwiftUI for Mobile App Designers & Developers",
+      "col_2": "https://amzn.in/d/0hFPXF2N",
+      "col_3": "Wei-Meng Lee (or equivalent edition author)",
+      "col_4": "Practical guide bridging UI/UX design principles and declarative code to build responsive, modern iOS interfaces in SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec9af25c-f698-82e2-8f7a-01fb9d567181",
+      "col_1": "SwiftUI for Masterminds",
+      "col_2": "https://amzn.in/d/08xyyLd9",
+      "col_3": "J.D. Gauchat",
+      "col_4": "In-depth manual covering declarative UI design, state management, Combine, and cross-platform Apple app development with SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cdaf25c-f698-83a3-83c4-818afbe799ee",
+      "col_1": "Swift Programming Language",
+      "col_2": "https://amzn.in/d/0b3I8VpG",
+      "col_3": "Apple Inc. (or Matthew Mathias & John Gallagher for the Big Nerd Ranch edition)",
+      "col_4": "Comprehensive language reference covering Swift syntax, type safety, protocols, generics, and memory management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6eaf25c-f698-8269-bb33-0184a5184231",
+      "col_1": "Swift Cookbook",
+      "col_2": "https://amzn.in/d/0eHInSVA",
+      "col_3": "Keith Moon & Chris Barker",
+      "col_4": "Problem-solution reference featuring practical code recipes for modern Swift features, concurrency, and Apple framework integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d6af25c-f698-829f-a8c8-016c580c7eea",
+      "col_1": "iOS Unit Testing by Example",
+      "col_2": "https://amzn.in/d/096qaBVu",
+      "col_3": "Jon Reid",
+      "col_4": "Practical handbook for writing maintainable unit tests, managing dependencies, and refactoring legacy iOS codebases with XCTest.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b48af25c-f698-83b2-ab70-011af222f3a1",
+      "col_1": "IOS Programming: The Big Nerd Ranch Guide",
+      "col_2": "https://amzn.in/d/0jlIxBsx",
+      "col_3": "Christian Keur & Aaron Hillegass",
+      "col_4": "Project-based foundational textbook teaching core iOS SDK concepts, UIKit architecture, and programmatic app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "212af25c-f698-824a-b786-81ec5854d10e",
+      "col_1": "iOS 17 Programming for Beginners",
+      "col_2": "https://amzn.in/d/06IEJv7m",
+      "col_3": "Ahmad Sahar",
+      "col_4": "Beginner-friendly step-by-step guide covering Swift fundamentals, Xcode, and building complete iOS apps from scratch.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

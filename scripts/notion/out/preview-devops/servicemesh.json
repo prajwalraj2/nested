@@ -1,0 +1,117 @@
+{
+  "slug": "servicemesh",
+  "notionId": "6c2af25c-f698-8283-87f8-016525de50b6",
+  "dbId": "b20af25c-f698-827b-a6f8-0191129973c9",
+  "pageId": "708461c6-4517-49d6-b078-08189be2cd52",
+  "pageTitle": "Service Mesh",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "742af25c-f698-83bf-b7f0-81fa87f6b6b9",
+      "col_1": "Gloo Mesh",
+      "col_2": "https://www.solo.io/products/gloo-mesh",
+      "col_3": "Enterprise service mesh platform for managing multi-cluster and multi-cloud service networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92caf25c-f698-82f2-9d5a-81c5499d0bed",
+      "col_1": "Cilium Service Mesh",
+      "col_2": "https://cilium.io/service-mesh/",
+      "col_3": "eBPF-based service mesh providing traffic management, security, and observability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e87af25c-f698-83b8-8930-81720a2f6936",
+      "col_1": "OpenShift Service Mesh",
+      "col_2": "https://www.redhat.com/en/technologies/cloud-computing/openshift/service-mesh",
+      "col_3": "Red Hat's supported service mesh based on Istio, Envoy, and Kiali.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b1af25c-f698-82b4-9b32-81518234fa46",
+      "col_1": "Consul",
+      "col_2": "https://developer.hashicorp.com/consul",
+      "col_3": "Service networking platform providing service discovery, secure communication, and traffic management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "208af25c-f698-8354-b273-0156423ca19e",
+      "col_1": "Kuma",
+      "col_2": "https://kuma.io/",
+      "col_3": "Envoy-based service mesh supporting Kubernetes and VM-based environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "019af25c-f698-8301-a331-010972b1cb75",
+      "col_1": "Istio",
+      "col_2": "https://istio.io/",
+      "col_3": "Service mesh for traffic management, security, observability, and service-to-service communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a8af25c-f698-8365-9b3c-8178662f25c1",
+      "col_1": "Linkerd",
+      "col_2": "https://linkerd.io/",
+      "col_3": "Lightweight Kubernetes service mesh focused on reliability, security, and observability.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

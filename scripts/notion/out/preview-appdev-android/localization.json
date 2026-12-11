@@ -1,0 +1,110 @@
+{
+  "slug": "localization",
+  "notionId": "6d1af25c-f698-837e-98ec-810177d02d22",
+  "dbId": "ed2af25c-f698-82dd-9ba8-81c3d5ab9add",
+  "pageId": "ce9130f9-1ea1-4e19-a4f1-8baa12f09645",
+  "pageTitle": "Localization & Store Listing Translation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ce2af25c-f698-83da-a531-81111023ebb3",
+      "col_1": "Crowdin",
+      "col_2": "https://crowdin.com/",
+      "col_3": "Localization management platform with Android project integrations, translation workflows, collaboration tools, and a Google Play integration for store listing text. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f4af25c-f698-8333-a803-81aa9baa015f",
+      "col_1": "Android Studio Translation Editor",
+      "col_2": "https://developer.android.com/studio/write/translations-editor",
+      "col_3": "Helps Android developers manage translated string resources within Android Studio. Useful for maintaining strings.xml translations across language-specific resource directories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d6af25c-f698-8267-bc60-81c88bee2d76",
+      "col_1": "Google Gemini in Play Console",
+      "col_2": "https://google.play/business/translationservices/",
+      "col_3": "Helps developers localize supported store listing content and app strings through Google Play's translation features. Review machine-generated text before publishing, particularly for culturally sensitive wording or technical terminology. Google Play Console",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62eaf25c-f698-823e-8d70-81f094c5f70c",
+      "col_1": "Google Play Console Translation Tools",
+      "col_2": "https://support.google.com/googleplay/android-developer/answer/9844778",
+      "col_3": "Manages translations for store listings and in-app products. Supports adding localized text and graphics, ordering professional translations, and using available machine-translation features. Play Console Help+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "854af25c-f698-8329-abde-8105ca8daca1",
+      "col_1": "Phrase",
+      "col_2": "https://phrase.com/",
+      "col_3": "Translation management platform with localization workflows, terminology management, and integrations for software development teams. Useful for coordinating app UI translations and localized content at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6caf25c-f698-82c0-bac2-81f4f35185f0",
+      "col_1": "Lokalise",
+      "col_2": "https://lokalise.com/",
+      "col_3": "Localization platform for managing app strings, translation workflows, reviewer approvals, and integrations with development tools. Suitable for teams maintaining multiple languages across frequent releases.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

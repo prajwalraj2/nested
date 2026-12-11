@@ -1,0 +1,166 @@
+{
+  "slug": "travelbooking",
+  "notionId": "482af25c-f698-8217-a7d1-01916da41e23",
+  "dbId": "b82af25c-f698-82a9-93d8-0143e8939c21",
+  "pageId": "6126d5ee-03e9-45f7-9a33-d6c9e81199d7",
+  "pageTitle": "Travel booking and reservation resources",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "328af25c-f698-8359-ab71-81b7c8378d2f",
+      "col_1": "Trip.com",
+      "col_2": "https://www.trip.com/",
+      "col_3": "International travel booking for flights, hotels, rail, and other services in supported markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fcaf25c-f698-8200-aa98-013e6ac88802",
+      "col_1": "Navan",
+      "col_2": "https://navan.com/",
+      "col_3": "Business travel booking and expense management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e04af25c-f698-82da-ac31-01271590d30e",
+      "col_1": "TravelPerk",
+      "col_2": "https://www.travelperk.com/",
+      "col_3": "Business travel booking and travel management for companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c5af25c-f698-83d6-9996-0102c243ba25",
+      "col_1": "Expedia",
+      "col_2": "https://www.expedia.com/",
+      "col_3": "Travel booking for flights, hotels, car rentals, and trip packages in supported markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4baf25c-f698-8378-80ef-019966c77a02",
+      "col_1": "Uber",
+      "col_2": "https://www.uber.com/",
+      "col_3": "Rides and eligible business travel options in supported locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67baf25c-f698-8200-add7-81f41580704b",
+      "col_1": "Airbnb",
+      "col_2": "https://www.airbnb.com/",
+      "col_3": "Books eligible homes, rooms, and other accommodation options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "381af25c-f698-822c-8c84-01a58aee58a7",
+      "col_1": "Agoda",
+      "col_2": "https://www.agoda.com/",
+      "col_3": "Hotel and accommodation booking with destination and date-based search.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c23af25c-f698-8357-a18b-013f53780fdb",
+      "col_1": "Booking.com",
+      "col_2": "https://www.booking.com/",
+      "col_3": "Accommodation search and booking, with transport-related services in supported locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "363af25c-f698-82b3-a87e-01485cc7b065",
+      "col_1": "IRCTC",
+      "col_2": "https://www.irctc.co.in/",
+      "col_3": "Official Indian Railways online ticket booking and related passenger services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3aaf25c-f698-8352-a026-01c4ccbc44bf",
+      "col_1": "ixigo",
+      "col_2": "https://www.ixigo.com/",
+      "col_3": "India-focused travel search and booking, including trains, flights, and buses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "188af25c-f698-83ca-943a-81209ae11d6e",
+      "col_1": "Cleartrip",
+      "col_2": "https://www.cleartrip.com/",
+      "col_3": "Travel booking for flights, hotels, and related services in supported markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "224af25c-f698-8342-9792-81acc44e6be7",
+      "col_1": "MakeMyTrip",
+      "col_2": "https://www.makemytrip.com/",
+      "col_3": "Indian travel booking platform for flights, hotels, holidays, and other travel services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b59af25c-f698-83f2-bb93-813855debb33",
+      "col_1": "Skyscanner",
+      "col_2": "https://www.skyscanner.co.in/",
+      "col_3": "Compares flights, hotels, and car rentals, with India-focused search options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "925af25c-f698-82ba-ac94-81a7bb226e14",
+      "col_1": "Google Flights",
+      "col_2": "https://www.google.com/travel/flights",
+      "col_3": "Searches and compares flight options, dates, routes, and fares.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

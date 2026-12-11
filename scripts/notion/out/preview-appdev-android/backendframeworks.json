@@ -1,0 +1,138 @@
+{
+  "slug": "backendframeworks",
+  "notionId": "b87af25c-f698-826e-ad03-8144a95162ff",
+  "dbId": "016af25c-f698-824e-9a78-01fba1f12e83",
+  "pageId": "d1bbf583-df56-45e3-8b6e-126478575d1a",
+  "pageTitle": "Backend Frameworks for Mobile Applications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e28af25c-f698-83b2-a52c-01f7b5a77ea4",
+      "col_1": "Ktor",
+      "col_2": "https://ktor.io/",
+      "col_3": "Kotlin-first framework from JetBrains for building asynchronous HTTP APIs and backend services using coroutines. A natural fit for Kotlin developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "454af25c-f698-8310-a450-81b7b61be97f",
+      "col_1": "NestJS",
+      "col_2": "https://nestjs.com/",
+      "col_3": "Structured Node.js framework built around TypeScript, modules, dependency injection, and controllers. Well suited to maintainable REST APIs, GraphQL services, and larger backend projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bffaf25c-f698-83f5-997b-810a182dcd35",
+      "col_1": "Laravel",
+      "col_2": "https://laravel.com/",
+      "col_3": "PHP framework with routing, ORM, validation, queues, and authentication integrations. Useful for mobile apps backed by content-heavy platforms, commerce systems, or conventional web infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f65af25c-f698-8340-b762-81d1b71685d0",
+      "col_1": "Django REST Framework",
+      "col_2": "https://www.django-rest-framework.org/",
+      "col_3": "Toolkit for building REST APIs on Django, with serializers, authentication integrations, permissions, and a browsable API. Particularly useful for apps with complex data models and administrative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd0af25c-f698-83a7-bc2d-011ced656883",
+      "col_1": "FastAPI",
+      "col_2": "https://fastapi.tiangolo.com/",
+      "col_3": "Python framework for building APIs with type hints, automatic OpenAPI documentation, request validation, and asynchronous support. Useful for data-intensive and AI-powered mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "524af25c-f698-835c-a50d-81052e562959",
+      "col_1": "Gin",
+      "col_2": "https://gin-gonic.com/",
+      "col_3": "Lightweight Go web framework for building HTTP APIs and backend services. A good option for developers prioritizing efficient request handling and straightforward service deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "74daf25c-f698-8396-bdc2-81a2a6e58555",
+      "col_1": "Spring Boot",
+      "col_2": "https://spring.io/projects/spring-boot",
+      "col_3": "Mature Java framework with Kotlin support, dependency injection, database integrations, and production-ready application tooling. Excellent for enterprise backends and large mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "892af25c-f698-82a9-a87a-81ff4aa42457",
+      "col_1": "Ruby on Rails",
+      "col_2": "https://rubyonrails.org/",
+      "col_3": "Full-stack Ruby framework with database conventions, migrations, and API-only application support. Helps teams build feature-rich backend products quickly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "050af25c-f698-8254-851b-81717d4224b7",
+      "col_1": "ASP.NET Core",
+      "col_2": "https://learn.microsoft.com/en-us/aspnet/core/",
+      "col_3": "Microsoft's cross-platform framework for building APIs and real-time services in C#. Suitable for enterprise Android backends and Azure-based systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a92af25c-f698-82c8-89d0-81bc05d112f3",
+      "col_1": "Express.js",
+      "col_2": "https://expressjs.com/",
+      "col_3": "Minimal Node.js web framework for creating REST endpoints and lightweight mobile backends. Offers flexibility and a large ecosystem of middleware.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

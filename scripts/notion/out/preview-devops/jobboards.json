@@ -1,0 +1,229 @@
+{
+  "slug": "jobboards",
+  "notionId": "847af25c-f698-823e-9dca-81c2be4f7fc5",
+  "dbId": "e86af25c-f698-83a0-a2fe-01e98d2af221",
+  "pageId": "499f15d4-e82c-4301-b745-9a743120462c",
+  "pageTitle": "Job Board ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "74aaf25c-f698-822d-b279-015ba7e14891",
+      "col_1": "JobServe",
+      "col_2": "https://jobserve.com/in/en/Job-Search/",
+      "col_3": "IT-focused job board with DevOps, Cloud, and Infrastructure opportunities, particularly in the UK.",
+      "targetCountries": "GB"
+    },
+    {
+      "id": "013af25c-f698-8351-b64d-81e851cb3a1f",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com/?categories%5B%5D=6",
+      "col_3": "Established remote job board with DevOps, Cloud, SRE, and Infrastructure opportunities from distributed companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "931af25c-f698-8336-bb4b-010cfd34a451",
+      "col_1": "Instahyre",
+      "col_2": "https://www.instahyre.com/search-jobs",
+      "col_3": "Curated hiring platform in India for DevOps, Cloud, Kubernetes, SRE, and Infrastructure roles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "50eaf25c-f698-83de-93b5-01e8d917a92a",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com/devops-jobs",
+      "col_3": "Major Australian job board with strong coverage of DevOps, Cloud, SRE, and Infrastructure roles.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "15daf25c-f698-8211-b438-01dddeef7bb9",
+      "col_1": "Remotive",
+      "col_2": "https://remotive.com/remote-jobs?query=devops",
+      "col_3": "Curated remote job board with DevOps, SRE, Cloud, Infrastructure, and Platform Engineering roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "879af25c-f698-83cc-a0f4-0135337354cb",
+      "col_1": "Indeed",
+      "col_2": "http://www.indeed.com",
+      "col_3": "Large job board with high-volume DevOps, Cloud, SRE, and Infrastructure opportunities across industries and locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98baf25c-f698-8210-806d-01fdecd8a2ef",
+      "col_1": "Remote.co",
+      "col_2": "https://remote.co/remote-jobs/search?searchkeyword=DevOps%2C%20Software%20Engineer",
+      "col_3": "Remote job platform with DevOps, Cloud, Infrastructure, SRE, and software engineering opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "55caf25c-f698-82e6-b780-814da870161c",
+      "col_1": "Glassdoor",
+      "col_2": "https://www.glassdoor.com/Job/index.htm",
+      "col_3": "Job platform for DevOps and Cloud roles, with useful company reviews, salary data, and interview insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b26af25c-f698-83d8-8fd1-0143db7200ed",
+      "col_1": "Remote Rocketship",
+      "col_2": "https://www.remoterocketship.com/jobs/devops/?page=1&sort=DateAdded&jobTitle=DevOps%2520Engineer",
+      "col_3": "Remote tech and startup job board featuring DevOps, SRE, Cloud, and Platform Engineering roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "191af25c-f698-8358-9ce7-0189d9394d01",
+      "col_1": "Reed",
+      "col_2": "https://www.reed.co.uk/jobs/devops-jobs",
+      "col_3": "A UK-based job search platform page dedicated to DevOps opportunities. It helps job seekers find roles such as DevOps Engineer, AWS DevOps Engineer, Senior DevOps Engineer, and DevSecOps Engineer across different UK locations.",
+      "targetCountries": "US, GB"
+    },
+    {
+      "id": "282af25c-f698-83f8-b58c-015ed0b458ea",
+      "col_1": "FlexJobs",
+      "col_2": "https://www.flexjobs.com/remote-jobs",
+      "col_3": "Remote and flexible job board featuring DevOps, Cloud, SRE, and Infrastructure roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bdaf25c-f698-828f-8833-011134c5cd13",
+      "col_1": "Remote Ok",
+      "col_2": "https://remoteok.com/remote-devops-jobs",
+      "col_3": "Remote-first job board with DevOps, SRE, Cloud, SysAdmin, and Infrastructure opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7eaf25c-f698-825d-b02b-816041ddb993",
+      "col_1": "Platform Engineering Jobs",
+      "col_2": "https://platformengineering.org/jobs",
+      "col_3": "Job portal focused on platform engineering and related technology roles. It connects job seekers with employers looking for professionals in areas such as DevOps, cloud infrastructure, Kubernetes, automation, and developer platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "487af25c-f698-8271-b1c9-01a2475c78e4",
+      "col_1": "Dice",
+      "col_2": "https://www.dice.com/jobs/q-DevOps+Engineer-jobs",
+      "col_3": "Tech-focused job board with DevOps, Cloud, SRE, and Infrastructure roles, particularly across the US enterprise and contracting market.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8eaaf25c-f698-825e-918c-01843c557526",
+      "col_1": "Wellfound (formerly AngelList)",
+      "col_2": "https://wellfound.com/role/devops-engineer",
+      "col_3": "Startup-focused job board for DevOps, Cloud, SRE, and Platform roles, often with remote work and equity options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b7af25c-f698-834d-bf6c-01fae099d09b",
+      "col_1": "Naukri",
+      "col_2": "https://www.naukri.com/devops-engineer-jobs?k=devops%2C%20devops%20engineer",
+      "col_3": "Major Indian job board with a large volume of DevOps, Cloud, SRE, Kubernetes, and Infrastructure roles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "718af25c-f698-826c-8b84-81a61bdd1792",
+      "col_1": "DevOpsJobs.io",
+      "col_2": "https://devopsjobs.io/",
+      "col_3": "Dedicated job board for DevOps, SRE, Cloud, Infrastructure, and Platform Engineering roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a36af25c-f698-822e-8f15-81c886812cfb",
+      "col_1": "Welcome To The Jungle",
+      "col_2": "https://www.welcometothejungle.com/en/get-started/jobs-preview",
+      "col_3": "Company-focused job platform featuring DevOps, Cloud, SRE, and Infrastructure roles across international markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da9af25c-f698-8341-9b10-01076f71e965",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs/search-results/?currentJobId=4375956165&keywords=devops&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "col_3": "Professional job platform with extensive DevOps, SRE, Cloud, Platform, and DevSecOps opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56daf25c-f698-834b-b074-019cc5b2c464",
+      "col_1": "BuiltIn",
+      "col_2": "https://builtin.com/jobs/engineering/devops-platform-engineering",
+      "col_3": "US-focused tech job board with DevOps, SRE, Cloud, and Platform Engineering roles, especially at tech companies and startups.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "720af25c-f698-834d-b1cf-01b7d5f7b185",
+      "col_1": "JustRemote",
+      "col_2": "https://justremote.co/remote-devops-sysadmin-jobs",
+      "col_3": "Remote job board with dedicated opportunities for DevOps, SysAdmin, Cloud, and Infrastructure engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-83f5-8983-0109a441134c",
+      "col_1": "Braintrust",
+      "col_2": "https://app.usebraintrust.com/jobs/?skills=1338%2C487%2C522%2C1289",
+      "col_3": "A talent network for DevOps, SRE, Cloud, and Platform engineers, with a strong focus on connecting experienced technical talent with enterprise clients for contract and freelance opportunities. Useful for engineers looking for remote engagements and higher-value project-based work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9acaf25c-f698-83eb-b54f-019161bab2cd",
+      "col_1": "Joindevops.com",
+      "col_2": "https://jobs.joindevops.com/jobs",
+      "col_3": "DevOps-focused job board featuring DevOps, Cloud, SRE, and Infrastructure opportunities, mainly in India.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

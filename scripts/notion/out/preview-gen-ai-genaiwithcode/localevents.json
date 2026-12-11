@@ -1,0 +1,138 @@
+{
+  "slug": "localevents",
+  "notionId": "270af25c-f698-83bf-bf2c-01463492d1c1",
+  "dbId": "262af25c-f698-8348-9d41-815f1f81dcbb",
+  "pageId": "74cfc927-bf85-4936-9376-179a5ca7bb0f",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "dfeaf25c-f698-8384-a8b3-814384903e16",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Event discovery and ticketing platform for finding Generative AI conferences, AI workshops, machine learning meetups, hackathons, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e3af25c-f698-8242-99ac-81008d723986",
+      "col_1": "LinkedIn Events",
+      "col_2": "https://www.linkedin.com/events/",
+      "col_3": "Professional networking platform for discovering AI webinars, Generative AI developer events, machine learning discussions, AI industry conferences, and technical meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d23af25c-f698-83fd-b68f-81baf7e9f885",
+      "col_1": "AllEvents",
+      "col_2": "https://allevents.in/",
+      "col_3": "Event discovery platform for finding local AI meetups, Generative AI workshops, artificial intelligence conferences, and developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d85af25c-f698-821b-8d31-017a0590d5c2",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/events",
+      "col_3": "Indian technology community platform for discovering AI events, Generative AI developer workshops, machine learning hackathons, technical sessions, and networking opportunities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "799af25c-f698-8206-8203-81608bed30e2",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration and ticketing platform for finding AI conferences, Generative AI events, machine learning workshops, AI meetups, and professional networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b28af25c-f698-83b4-b37c-81a28a6b9c0e",
+      "col_1": "Dev.events",
+      "col_2": "https://dev.events/",
+      "col_3": "Community-curated directory for discovering AI and Generative AI developer conferences, technical meetups, hackathons, and other AI programming events worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21faf25c-f698-83da-831a-81f9e047d4a1",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com",
+      "col_3": "Community platform for discovering and joining local AI and Generative AI groups, machine learning meetups, deep learning workshops, and AI developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dbaf25c-f698-829f-bff7-81066d578e38",
+      "col_1": "10times",
+      "col_2": "https://10times.com/",
+      "col_3": "Event discovery platform for finding artificial intelligence and Generative AI conferences, machine learning exhibitions, technology events, and professional networking opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f4af25c-f698-82bb-b452-81069a53d316",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/",
+      "col_3": "Event platform for discovering and hosting AI conferences, Generative AI workshops, AI hackathons, technical sessions, and developer community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "894af25c-f698-82c2-970d-01e72454a3b1",
+      "col_1": "B2Bangalore",
+      "col_2": "https://www.b2bangalore.com/",
+      "col_3": "Bengaluru-focused event discovery platform for finding AI and Generative AI technology gatherings, startup networking opportunities, and developer community events.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

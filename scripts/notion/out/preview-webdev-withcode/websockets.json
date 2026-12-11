@@ -1,0 +1,189 @@
+{
+  "slug": "websockets",
+  "notionId": "516af25c-f698-82d2-a7bb-81edfbd8badf",
+  "dbId": "dbdaf25c-f698-8397-8386-81e5f285bd6d",
+  "pageId": "d5c4c000-7b9c-4322-b2e0-3d20c25f4ae0",
+  "pageTitle": "Real-Time Communication & WebSockets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ee3af25c-f698-82f6-a01a-01401df58803",
+      "col_1": "ws",
+      "col_2": "https://github.com/websockets/ws",
+      "col_3": "A minimal Node.js WebSocket implementation for applications that need the protocol directly rather than a broader event-based abstraction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa6af25c-f698-832b-bed4-018632e65004",
+      "col_1": "Flask-SocketIO",
+      "col_2": "https://flask-socketio.readthedocs.io/",
+      "col_3": "Adds Socket.IO-based real-time, bidirectional communication to Flask applications, including events and connection management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "901af25c-f698-8269-a543-01b9fa934c52",
+      "col_1": "AWS AppSync",
+      "col_2": "https://aws.amazon.com/appsync/",
+      "col_3": "Managed API service with real-time subscriptions and GraphQL integration for applications that need live data updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19aaf25c-f698-8349-a260-817492491c32",
+      "col_1": "Django Channels",
+      "col_2": "https://channels.readthedocs.io/",
+      "col_3": "Extends Django beyond traditional HTTP request handling to support WebSockets, asynchronous consumers, and other long-lived connections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "631af25c-f698-83be-8e09-8137f7b412fe",
+      "col_1": "Supabase Realtime",
+      "col_2": "https://supabase.com/realtime",
+      "col_3": "Real-time features for Supabase applications, including database change subscriptions, broadcast messaging, and presence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75daf25c-f698-8244-aa38-01b53dfa43e6",
+      "col_1": "Phoenix Channels",
+      "col_2": "https://hexdocs.pm/phoenix/channels.html",
+      "col_3": "Real-time messaging functionality in the Phoenix framework, using channels and topics to organize communication between clients and servers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e1daf25c-f698-8293-9304-01b8388aaac2",
+      "col_1": "Firebase Realtime Database",
+      "col_2": "https://firebase.google.com/docs/database",
+      "col_3": "Cloud-hosted database that synchronizes data changes to connected clients in real time, suitable for live application state and simple collaborative features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "983af25c-f698-820e-a1cf-0103484795b6",
+      "col_1": "Centrifugo",
+      "col_2": "https://centrifugal.dev/",
+      "col_3": "Scalable real-time messaging server supporting WebSockets and publish/subscribe delivery for applications that need live updates across many connected clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bffaf25c-f698-83ad-a6c8-01a18143b2a2",
+      "col_1": "PartyKit",
+      "col_2": "https://www.partykit.io/",
+      "col_3": "Tools for building real-time, multiplayer web applications with server-side rooms and synchronized client interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "904af25c-f698-8371-adbf-0161872c0a14",
+      "col_1": "SignalR",
+      "col_2": "https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction",
+      "col_3": "ASP.NET Core library for real-time server-to-client communication, with WebSockets and alternative transports, plus client libraries for web applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b0af25c-f698-82fb-a920-016a4a582e91",
+      "col_1": "Liveblocks",
+      "col_2": "https://liveblocks.io/",
+      "col_3": "Developer platform for collaborative applications, offering real-time presence, shared state, and synchronization features for multi-user experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "540af25c-f698-8369-8ffa-81556a6e7a20",
+      "col_1": "SocketCluster",
+      "col_2": "https://socketcluster.io/",
+      "col_3": "Real-time framework for building scalable applications with WebSockets, pub/sub messaging, and distributed communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df9af25c-f698-82f3-9b95-81e153c9ce5c",
+      "col_1": "PubNub",
+      "col_2": "https://www.pubnub.com/",
+      "col_3": "Managed real-time messaging infrastructure for interactive applications, device communication, live updates, and event-driven experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96daf25c-f698-8244-93d0-810a14542abb",
+      "col_1": "uWebSockets.js",
+      "col_2": "https://github.com/uNetworking/uWebSockets.js",
+      "col_3": "High-performance WebSocket and HTTP library for Node.js applications with demanding connection and throughput requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8aaf25c-f698-82df-a9c3-81ba14f0dfe9",
+      "col_1": "Pusher Channels",
+      "col_2": "https://pusher.com/channels",
+      "col_3": "Hosted pub/sub service for broadcasting real-time events to subscribed clients, useful for live dashboards, notifications, and online-user indicators.\n\npusher.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-8348-b8b1-812a4a028b27",
+      "col_1": "ws",
+      "col_2": "https://github.com/websockets/ws",
+      "col_3": "Lightweight WebSocket client and server implementation for Node.js, ideal when you want direct control over WebSocket communication without a higher-level framework.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06eaf25c-f698-829d-9da4-01166585640f",
+      "col_1": "Ably",
+      "col_2": "https://ably.com/",
+      "col_3": "Managed real-time messaging platform with pub/sub channels, message history, presence, and connection resilience for web and mobile apps.\n\nChannel concepts\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a14af25c-f698-83f5-9848-01ecd0121403",
+      "col_1": "Socket.IO",
+      "col_2": "https://socket.io/",
+      "col_3": "Popular real-time communication library with event-based messaging, rooms, namespaces, reconnection, and fallback transports. Particularly useful for chat, notifications, and collaborative applications.\n\nSocket.IO\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

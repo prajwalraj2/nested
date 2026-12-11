@@ -1,0 +1,217 @@
+{
+  "slug": "taskqueues",
+  "notionId": "ec6af25c-f698-8244-93c2-8148444682ec",
+  "dbId": "4beaf25c-f698-8206-97e6-012d29c7c7cb",
+  "pageId": "82b457f0-163f-48bc-a0e2-321e2a96f85b",
+  "pageTitle": "Background Jobs & Task Queues",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "42caf25c-f698-8342-b2d6-018f61776231",
+      "col_1": "Azure Queue Storage",
+      "col_2": "https://azure.microsoft.com/products/storage/queues",
+      "col_3": "Cloud-hosted message queues for storing and processing asynchronous work in Azure-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a06af25c-f698-8267-8116-01f037dac290",
+      "col_1": "Google Cloud Tasks",
+      "col_2": "https://cloud.google.com/tasks",
+      "col_3": "Managed task delivery service for dispatching asynchronous HTTP tasks with scheduling, retry policies, and rate controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "951af25c-f698-834d-9582-0174b4041a0b",
+      "col_1": "Bree",
+      "col_2": "https://github.com/breejs/bree",
+      "col_3": "Node.js job scheduler that runs jobs in worker threads, useful for scheduled scripts and recurring maintenance tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6afaf25c-f698-8282-aa93-01f77c8377ca",
+      "col_1": "AWS Simple Queue Service (SQS)",
+      "col_2": "https://aws.amazon.com/sqs/",
+      "col_3": "Managed message-queue service for decoupling distributed application components and processing messages asynchronously.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c3af25c-f698-8236-8036-81a1b5535226",
+      "col_1": "Agenda",
+      "col_2": "https://github.com/agenda/agenda",
+      "col_3": "Node.js job scheduler backed by MongoDB, supporting delayed jobs, recurring tasks, and configurable job processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "344af25c-f698-8365-9b77-01821f43ee8e",
+      "col_1": "Spring Batch",
+      "col_2": "https://spring.io/projects/spring-batch",
+      "col_3": "Java framework for reliable, restartable batch processing of large datasets, imports, exports, and scheduled data operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "567af25c-f698-83d7-b49d-01cad9c293a3",
+      "col_1": "Graphile Worker",
+      "col_2": "https://worker.graphile.org/",
+      "col_3": "PostgreSQL-backed job queue for Node.js, designed for reliable background tasks and scheduled work using an existing database.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-82e7-b108-8191a4500c04",
+      "col_1": "Laravel Queues",
+      "col_2": "https://laravel.com/docs/queues",
+      "col_3": "Built-in Laravel queue system supporting background jobs, multiple queue backends, retries, delayed execution, and failed-job handling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe9af25c-f698-83a3-83c4-819e9410a795",
+      "col_1": "GoodJob",
+      "col_2": "https://github.com/bensheldon/good_job",
+      "col_3": "Active Job backend for Ruby on Rails that uses PostgreSQL for background processing, concurrency controls, and scheduled jobs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c74af25c-f698-8317-8eaf-01cdbeb65581",
+      "col_1": "Quartz",
+      "col_2": "https://www.quartz-scheduler.net/",
+      "col_3": "Job scheduling library for .NET that supports time-based triggers, recurring schedules, and persistent scheduling configurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fceaf25c-f698-8231-8e4d-01ff2c19b698",
+      "col_1": "Sidekiq",
+      "col_2": "https://sidekiq.org/",
+      "col_3": "Redis-backed background job processor for Ruby applications, commonly used with Rails for asynchronous and scheduled work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ecaf25c-f698-823f-ad81-819d00e5de7c",
+      "col_1": "Hangfire",
+      "col_2": "https://www.hangfire.io/",
+      "col_3": "Background job framework for .NET applications with persistent job storage, recurring jobs, retries, and a monitoring dashboard.\n\nHangfire Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0faf25c-f698-8231-bff5-81aedda9eabb",
+      "col_1": "Dramatiq",
+      "col_2": "https://dramatiq.io/",
+      "col_3": "Python task-processing library with message brokers, automatic retries, and support for asynchronous background work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "210af25c-f698-83ff-8e8b-8145b8a55282",
+      "col_1": "Prefect",
+      "col_2": "https://www.prefect.io/",
+      "col_3": "Python workflow orchestration platform for scheduling, observing, and recovering data pipelines and other automated workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10caf25c-f698-833c-8692-81158959816f",
+      "col_1": "RQ (Redis Queue)",
+      "col_2": "https://python-rq.org/",
+      "col_3": "Straightforward Python job queue using Redis, well suited to moving slow functions out of web requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-828d-b568-812cf29d3164",
+      "col_1": "Hatchet",
+      "col_2": "https://hatchet.run/",
+      "col_3": "Background task and workflow engine supporting distributed execution, retries, scheduling, and concurrency management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc7af25c-f698-82b5-a290-0175a0361277",
+      "col_1": "Celery",
+      "col_2": "https://docs.celeryq.dev/",
+      "col_3": "Distributed task queue for Python applications, supporting asynchronous task execution, retries, scheduling, and multiple workers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56baf25c-f698-8279-9a6f-816d8086728f",
+      "col_1": "Temporal",
+      "col_2": "https://temporal.io/",
+      "col_3": "Durable workflow orchestration platform for coordinating long-running, multi-step processes that must recover from failures and resume execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d6af25c-f698-8220-9d9c-01255a2847df",
+      "col_1": "pg-boss",
+      "col_2": "https://pgboss.io/",
+      "col_3": "PostgreSQL-backed job queue for Node.js, useful for applications that want durable background jobs without operating a separate Redis service.\n\npg-boss",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c8af25c-f698-835a-82b0-816b6742daf7",
+      "col_1": "Trigger.dev",
+      "col_2": "https://trigger.dev/",
+      "col_3": "Background task platform for TypeScript and JavaScript applications, designed for long-running jobs, retries, scheduled tasks, and observable execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61faf25c-f698-82db-b920-0154c43c76fa",
+      "col_1": "BullMQ",
+      "col_2": "https://bullmq.io/",
+      "col_3": "Redis- and PostgreSQL-backed job queue for Node.js and TypeScript, with retries, delayed jobs, recurring schedules, priorities, and worker concurrency.\n\nBullMQ\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "544af25c-f698-823b-ba33-01025a89e42e",
+      "col_1": "Inngest",
+      "col_2": "https://www.inngest.com/",
+      "col_3": "Event-driven background functions and durable workflows with retries, concurrency controls, scheduling, and event-triggered execution.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

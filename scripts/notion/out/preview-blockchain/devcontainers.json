@@ -1,0 +1,103 @@
+{
+  "slug": "devcontainers",
+  "notionId": "84aaf25c-f698-82ee-b2b9-816b2a4896d3",
+  "dbId": "b22af25c-f698-8393-bb35-01593f400de4",
+  "pageId": "4771b85b-0a5d-4aa9-a289-46864d2a8510",
+  "pageTitle": "Blockchain Development Containers & Sandboxes",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9c2af25c-f698-8352-9be5-01fb62c6329e",
+      "col_1": "Docker Compose",
+      "col_2": "https://docs.docker.com/compose/",
+      "col_3": "Defines and runs multi-container applications from configuration files. Useful for running a dApp backend, local blockchain node, database, and supporting services together.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d6af25c-f698-822d-9592-0135d32631eb",
+      "col_1": "Kurtosis",
+      "col_2": "https://www.kurtosis.com/",
+      "col_3": "Creates reproducible, containerized blockchain environments using Docker or Kubernetes. Useful for spinning up complete test networks with multiple clients and supporting services.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fafaf25c-f698-820b-a1cf-814670572184",
+      "col_1": "GitHub Codespaces",
+      "col_2": "https://github.com/features/codespaces",
+      "col_3": "Provides cloud-hosted development environments that can be configured for blockchain projects, reducing the need to install every development dependency locally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc9af25c-f698-82ea-8997-012103b9a856",
+      "col_1": "DAppNode",
+      "col_2": "https://docs.dappnode.io/",
+      "col_3": "Provides a package-based environment for running and managing blockchain nodes and decentralized services. More relevant to developers exploring self-hosted infrastructure than everyday contract coding.\n\n⁦ethereum.org⁩\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "084af25c-f698-82f2-818d-0156752b5fa8",
+      "col_1": "VS Code Dev Containers",
+      "col_2": "https://code.visualstudio.com/docs/devcontainers/containers",
+      "col_3": "Creates consistent development environments inside containers, so team members can use the same tools, dependencies, and configurations for blockchain projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

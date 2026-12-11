@@ -1,0 +1,117 @@
+{
+  "slug": "inputmapping",
+  "notionId": "420af25c-f698-8047-9729-c3a0d025872f",
+  "dbId": "f1aaf25c-f698-83db-8433-01cb5fe6624c",
+  "pageId": "6e54e0ba-b028-43f4-addf-5bd94647fdd8",
+  "pageTitle": "Controller & Input Mapping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8b6af25c-f698-8379-82c3-01576b3b3d10",
+      "col_1": "Unreal Engine Enhanced Input",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/enhanced-input-in-unreal-engine",
+      "col_3": "Provides action mappings, input modifiers, and contextual input configurations for Unreal projects, including XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f46af25c-f698-82af-b5c4-0174909462f4",
+      "col_1": "OpenXR Interaction Profiles",
+      "col_2": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "col_3": "Defines standardized input layouts for supported XR controller types. Important when configuring device-specific bindings and testing cross-headset compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9caf25c-f698-8263-9b29-016f42196359",
+      "col_1": "SteamVR Input",
+      "col_2": "https://partner.steamgames.com/doc/features/steamvr/input",
+      "col_3": "Lets VR developers map application actions to different supported controller layouts. Users can customize bindings, helping applications accommodate different input devices.\n\nSteamworks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-8235-9175-0157451d0c2e",
+      "col_1": "Unity XR Input Documentation",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.6/manual/input/xr_input",
+      "col_3": "Reference for accessing XR controller buttons, triggers, axes, tracked poses, and other device features through Unity's XR input APIs.\n\nUnity Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83eaf25c-f698-8327-b222-01d8bdae36dc",
+      "col_1": "Unity Input System",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.inputsystem@latest",
+      "col_3": "Defines reusable input actions and bindings for buttons, triggers, thumbsticks, and other controls. Helps map different XR controllers to consistent in-game actions.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7baf25c-f698-8327-ac29-015325a4d354",
+      "col_1": "Godot XR Action Map",
+      "col_2": "https://docs.godotengine.org/en/4.4/tutorials/xr/xr_action_map.html",
+      "col_3": "Maps named actions to XR controller buttons, analog triggers, thumbsticks, tracked poses, and supported outputs through Godot's OpenXR integration.\n\nGodot Engine (4.4) documentation in English",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a3af25c-f698-833c-8c5f-8155a49ca9a9",
+      "col_1": "Unity OpenXR Input",
+      "col_2": "https://docs.unity.cn/Packages/com.unity.xr.openxr%401.17/manual/input.html",
+      "col_3": "Configures controller bindings and interaction profiles for OpenXR devices in Unity. Useful for supporting multiple compatible headsets through a common input workflow.\n\n1.17.0-pre.2",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "prompttemplates",
+  "notionId": "217af25c-f698-8317-9d1e-01f6f95becd3",
+  "dbId": "3f9af25c-f698-827b-8378-81bf407f7f6f",
+  "pageId": "b28680d5-9c02-447f-a0c1-c61f96a32660",
+  "pageTitle": "Prompt templates and version management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5a8af25c-f698-83c9-802b-01cc3af4747d",
+      "col_1": "DVC",
+      "col_2": "https://dvc.org/",
+      "col_3": "Version-control tooling for data and ML workflows that can complement Git-based prompt and evaluation dataset management. It is not a dedicated prompt registry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f73af25c-f698-823b-9047-01bb9be59499",
+      "col_1": "Git",
+      "col_2": "https://git-scm.com/",
+      "col_3": "General-purpose version control for prompt files stored alongside application code, enabling diffs, branches, pull-request reviews, and rollbacks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92baf25c-f698-82d4-8b73-01bf76d01ee0",
+      "col_1": "Vellum",
+      "col_2": "https://www.vellum.ai/",
+      "col_3": "AI development platform with visual prompt and workflow building capabilities; assess its current offerings for your prompt lifecycle requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c8af25c-f698-82ae-b11f-81f451d8c1de",
+      "col_1": "Helicone",
+      "col_2": "https://www.helicone.ai/",
+      "col_3": "LLM observability and request management platform with prompt-related workflows. Verify current product support and maintenance before adopting it specifically as a prompt registry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "372af25c-f698-82a7-a13f-0191c73d8cf3",
+      "col_1": "Humanloop",
+      "col_2": "https://humanloop.com/",
+      "col_3": "Historically provided prompt templates, version management, evaluation, and collaboration workflows. Check current service status before considering it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f4af25c-f698-82df-a7e6-814309d65dfc",
+      "col_1": "Promptfoo",
+      "col_2": "https://www.promptfoo.dev/",
+      "col_3": "Manage prompt test configurations in files and version control; compare prompt variants and run repeatable regression evaluations from the CLI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04aaf25c-f698-83e7-a9cb-81f3d589fc82",
+      "col_1": "Weights & Biases Weave",
+      "col_2": "https://weave-docs.wandb.ai/",
+      "col_3": "Tracks LLM application executions and supports prompt iteration and versioned experimentation within an AI observability and evaluation workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "274af25c-f698-82a3-8900-014929a552d3",
+      "col_1": "MLflow Prompt Registry",
+      "col_2": "https://mlflow.org/docs/latest/genai/prompt-registry/",
+      "col_3": "Version and manage prompts through MLflow's registry, including aliases and integration with evaluation and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4acaf25c-f698-822e-89de-811829bfeb95",
+      "col_1": "Agenta",
+      "col_2": "https://agenta.ai/",
+      "col_3": "Open-source LLMOps platform for managing prompt variants, comparing configurations, and evaluating prompt changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b4af25c-f698-83b4-82de-813d9a68e92f",
+      "col_1": "Braintrust",
+      "col_2": "https://www.braintrust.dev/",
+      "col_3": "AI development platform that supports prompt management and versioning alongside evaluations and quality measurement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2faf25c-f698-8250-8911-818864cd8d5f",
+      "col_1": "Langfuse Prompt Management",
+      "col_2": "https://langfuse.com/docs/prompt-management/overview",
+      "col_3": "Open-source-oriented prompt management with versioning, labels, reusable templates, and integration with LLM tracing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "324af25c-f698-830c-9138-816f924bfca6",
+      "col_1": "LangSmith Prompts",
+      "col_2": "https://docs.langchain.com/langsmith/manage-prompts",
+      "col_3": "Manage reusable prompts with commit history, version comparisons, tags, and integration with application code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8aaaf25c-f698-8327-a097-81ec0b3f2e95",
+      "col_1": "PromptLayer",
+      "col_2": "https://www.promptlayer.com/prompt-management/",
+      "col_3": "Dedicated prompt management platform with a central registry, version history, visual editing, release labels, and deployment workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "logging",
+  "notionId": "c7baf25c-f698-8246-900d-81a858957d4c",
+  "dbId": "437af25c-f698-8395-a7d2-01de7ae1353f",
+  "pageId": "4f5254e3-beff-4639-a4a6-9e90286b45c4",
+  "pageTitle": "Log Aggregation | Logging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "66aaf25c-f698-828d-8865-01f2a3fc82c8",
+      "col_1": "Logz.io",
+      "col_2": "https://logz.io/",
+      "col_3": "Managed observability platform providing centralized log aggregation and analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "415af25c-f698-8328-b353-018c18938a10",
+      "col_1": "Mezmo",
+      "col_2": "https://www.mezmo.com/",
+      "col_3": "Cloud-native observability platform for collecting, routing, and analyzing centralized logs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31daf25c-f698-8220-9b33-817440dc7be9",
+      "col_1": "Coralogix",
+      "col_2": "https://coralogix.com/",
+      "col_3": "Centralized log aggregation and observability platform with real-time analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7eaf25c-f698-838c-bfce-01530c3f3a43",
+      "col_1": "Better Stack",
+      "col_2": "https://betterstack.com/logs",
+      "col_3": "Centralized cloud log management and search for applications and infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e1af25c-f698-827c-bf50-010ac16b6437",
+      "col_1": "Sumo Logic",
+      "col_2": "https://www.sumologic.com/",
+      "col_3": "Cloud-native platform for centralized log aggregation, search, and observability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f0af25c-f698-83e6-9182-01a87085b86b",
+      "col_1": "Splunk",
+      "col_2": "https://www.splunk.com/",
+      "col_3": "Enterprise platform for centralized collection, indexing, search, and analysis of machine data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e5af25c-f698-833a-a1ca-017c3f8d216a",
+      "col_1": "Graylog",
+      "col_2": "https://graylog.org/",
+      "col_3": "Centralized log management platform for collecting and aggregating logs across infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bafaf25c-f698-83c9-9181-81e06523dcb5",
+      "col_1": "OpenSearch",
+      "col_2": "https://opensearch.org/",
+      "col_3": "Open-source search and analytics platform for centralized logs and observability data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f0af25c-f698-82d4-985e-81cae70c53f0",
+      "col_1": "Elasticsearch",
+      "col_2": "https://www.elastic.co/elasticsearch",
+      "col_3": "Distributed search and analytics engine widely used for centralized log aggregation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8faf25c-f698-8277-aea7-0108fff4e347",
+      "col_1": "Grafana Loki",
+      "col_2": "https://grafana.com/oss/loki/",
+      "col_3": "Horizontally scalable log aggregation system designed for cloud-native environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-8397-9ce0-0106a574e98e",
+      "col_1": "Papertrail",
+      "col_2": "https://www.papertrail.com/",
+      "col_3": "Hosted centralized log aggregation and real-time log search service.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

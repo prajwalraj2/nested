@@ -1,0 +1,124 @@
+{
+  "slug": "labenvironments",
+  "notionId": "421af25c-f698-80b7-8ef0-d20e3ba1526c",
+  "dbId": "643af25c-f698-8273-89b3-81e23b4090da",
+  "pageId": "114a8fd5-641c-43f0-9f20-1a05f13e5a59",
+  "pageTitle": "Cybersecurity Lab Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e52af25c-f698-83c4-9b95-81a59f2b6c73",
+      "col_1": "OverTheWire",
+      "col_2": "https://overthewire.org/wargames/",
+      "col_3": "Free security wargames that teach Linux, command-line skills, networking, and security concepts through practical challenges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc7af25c-f698-82bf-8fe8-016baeccba6c",
+      "col_1": "CyberDefenders",
+      "col_2": "https://cyberdefenders.org/",
+      "col_3": "Hands-on blue-team labs and investigation challenges focused on threat hunting, digital forensics, and incident response.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "330af25c-f698-82ab-acc5-81c834711fce",
+      "col_1": "PortSwigger Web Security Academy",
+      "col_2": "https://portswigger.net/web-security",
+      "col_3": "Free interactive web security labs covering SQL injection, cross-site scripting, authentication flaws, access control, and other web vulnerabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aaaf25c-f698-82d3-a8de-816d98e0330a",
+      "col_1": "picoCTF",
+      "col_2": "https://picoctf.org/",
+      "col_3": "Accessible cybersecurity challenges covering cryptography, forensics, reverse engineering, web exploitation, and general security fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afeaf25c-f698-832a-aeed-014d4bdda414",
+      "col_1": "Hack The Box Academy",
+      "col_2": "https://academy.hackthebox.com/",
+      "col_3": "Structured, hands-on training modules covering penetration testing, system security, web exploitation, and defensive topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fadaf25c-f698-831d-b5d8-0117cc22555c",
+      "col_1": "TryHackMe",
+      "col_2": "https://tryhackme.com/",
+      "col_3": "Beginner-friendly guided cybersecurity labs covering networking, Linux, web security, penetration testing, and defensive security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-83a1-9dc7-018e1fa955da",
+      "col_1": "Hack The Box Labs",
+      "col_2": "https://www.hackthebox.com/",
+      "col_3": "Interactive target machines and challenges for practicing penetration testing and security assessment skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41eaf25c-f698-831f-babc-01443a8a15df",
+      "col_1": "LetsDefend",
+      "col_2": "https://letsdefend.io/",
+      "col_3": "SOC-focused practice environments for investigating alerts, analyzing incidents, and learning security operations workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

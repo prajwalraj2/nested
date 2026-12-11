@@ -1,0 +1,145 @@
+{
+  "slug": "localevents",
+  "notionId": "567af25c-f698-8262-a57f-818f51e96c13",
+  "dbId": "1ceaf25c-f698-8296-be03-81caadf33ee6",
+  "pageId": "bb458efe-ff72-47b1-b54a-a4c165bdf9bc",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Text",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "3b5af25c-f698-8221-9d21-81a4d909d02e",
+      "col_1": "B2Bangalore",
+      "col_2": "https://www.b2bangalore.com/",
+      "col_3": "Bengaluru-focused event discovery platform for finding web development and coding events, technology and startup gatherings, developer meetups, and software engineering networking opportunities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "105af25c-f698-83a8-abc7-81e0c10d8da8",
+      "col_1": "Dev.events",
+      "col_2": "https://dev.events/",
+      "col_3": "Community-curated directory for discovering web development and programming conferences, developer meetups, coding hackathons, technical workshops, and software engineering events worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "484af25c-f698-825b-b03a-01612ab2773b",
+      "col_1": "10times",
+      "col_2": "https://10times.com/",
+      "col_3": "Event discovery platform for finding web development and software engineering conferences, coding exhibitions, technology events, and professional networking opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c6af25c-f698-8252-85c3-011397189c4c",
+      "col_1": "LinkedIn Events",
+      "col_2": "https://www.linkedin.com/events/",
+      "col_3": "Professional networking platform for discovering web development webinars, coding sessions, software engineering events, technology conferences, and professional developer meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d36af25c-f698-8200-a828-016d609b2b89",
+      "col_1": "AllEvents",
+      "col_2": "https://allevents.in/",
+      "col_3": "Event discovery platform for finding local web development meetups, coding workshops, software engineering conferences, hackathons, and developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad8af25c-f698-8235-9f16-813923438819",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration and ticketing platform for finding web development conferences, coding competitions, programming workshops, tech meetups, and professional developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89daf25c-f698-83d4-bc34-81ab4353a428",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/events",
+      "col_3": "Indian technology community platform for discovering web development events, coding workshops, programming hackathons, technical sessions, and developer networking opportunities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8f6af25c-f698-83d2-a2c3-819de6ba3cc6",
+      "col_1": "Conf.tech",
+      "col_2": "https://confs.tech/",
+      "col_3": "",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45aaf25c-f698-8252-9c4c-012f9022ad2f",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/",
+      "col_3": "Event platform for discovering and hosting web development events, coding workshops, hackathons, tech conferences, and developer community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb7af25c-f698-8222-a32f-818fecfb5bee",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com",
+      "col_3": "Community platform for discovering and joining local web development and programming groups, coding meetups, software engineering workshops, and developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bfaf25c-f698-82aa-8b9a-8107a6a17fc5",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Event discovery and ticketing platform for finding web development conferences, coding workshops, programming bootcamps, hackathons, and developer networking events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

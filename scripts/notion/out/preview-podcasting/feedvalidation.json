@@ -1,0 +1,117 @@
+{
+  "slug": "feedvalidation",
+  "notionId": "6cdaf25c-f698-837a-a158-013e8129a32e",
+  "dbId": "b67af25c-f698-8318-835b-81d2d5aaac9c",
+  "pageId": "ca4b317a-bfb2-4683-86c6-36f932762cbd",
+  "pageTitle": "Podcast feed validation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "214af25c-f698-8220-9c3e-810e4cc70458",
+      "col_1": "Apple Podcasts Connect validation",
+      "col_2": "https://podcasters.apple.com/support/829-validate-your-podcast",
+      "col_3": "Apple's official validation process for checking technical feed requirements when submitting a show.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7daf25c-f698-82f2-9f4d-815934ec3810",
+      "col_1": "Spotify for Creators",
+      "col_2": "https://creators.spotify.com/",
+      "col_3": "Hosting and publishing dashboard with feed and show-management workflows; use its support resources when resolving submission issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1daf25c-f698-832e-8e77-81ce1844e8fd",
+      "col_1": "Castos RSS validation guide",
+      "col_2": "https://support.castos.com/article/118-validate-your-rss-feed-before-migrating-your-podcast",
+      "col_3": "Guidance on validating episode counts, feed access, and errors before migration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "129af25c-f698-83e0-ae1f-81b609570f1c",
+      "col_1": "W3C Feed Validation Service",
+      "col_2": "https://validator.w3.org/feed/",
+      "col_3": "General RSS and Atom feed validator; useful for basic XML/feed checks, but not a substitute for podcast-specific validation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d41af25c-f698-820e-bac1-812eb97c1c3e",
+      "col_1": "Cast Feed Validator",
+      "col_2": "https://castfeedvalidator.com/",
+      "col_3": "Checks a podcast RSS feed and reports technical issues with feed content and media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51aaf25c-f698-8298-b961-8126d1520061",
+      "col_1": "RSS.com validation guide",
+      "col_2": "https://help.rss.com/en/support/solutions/articles/44000641875-how-do-i-validate-my-podcast-rss-feed-",
+      "col_3": "Explains feed validation and how to interpret common issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-8207-b0bf-011e6db74a71",
+      "col_1": "Podbase Podcast Validator",
+      "col_2": "https://podba.se/validate/",
+      "col_3": "Checks podcast feeds for compatibility and common metadata or technical problems.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

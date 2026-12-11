@@ -1,0 +1,216 @@
+{
+  "slug": "ytubeplaylist",
+  "notionId": "e5faf25c-f698-82b6-b111-01b62677c3b6",
+  "dbId": "7dcaf25c-f698-827d-b5f2-017999d9242b",
+  "pageId": "cdec560f-0c24-4311-b0b5-7528c96a7434",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 36 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Topic Category",
+      "notionName": "Topic Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 4 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_6",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8a9af25c-f698-8291-bc46-01d1a958cd60",
+      "col_1": "Neural networks",
+      "col_2": "https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=sz-MYTEtd83sdWaS",
+      "col_3": "Deep Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Learn the basics of neural networks and backpropagation, one of the most important algorithms for the modern world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd5af25c-f698-82e5-95f8-01cb9e5dbabb",
+      "col_1": "Python Programming Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLzMcBGfZo4-mFu00qxl0a67RhjjZj3jXm&si=sZx0LueGJhLIGquF",
+      "col_3": "Programming Language",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Tutorial on neural network from scratch  from open AI co-founder. |   Back propagation |  Project on building chat GPT from scratch |  GPT  tokenizer",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d7af25c-f698-8222-9764-81e36cf6bb39",
+      "col_1": "Neural Networks: Zero to Hero",
+      "col_2": "https://youtube.com/playlist?list=PLAqhIrjkxbuWI23v9cThsA9GvCAUhRvKZ&si=mKCy-nK2Hn5XWPSP",
+      "col_3": "Deep Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Neural Network | Backpropagation | Deep Learnings Fundamentals",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a5af25c-f698-8236-bc7e-8118dea31d6d",
+      "col_1": "Python for Beginners – Full Course [Programming Tutorial]",
+      "col_2": "https://youtu.be/eWRfhZUzrAc?si=gQ9K3pDllthkL03q",
+      "col_3": "Programming Language",
+      "col_4": "Video",
+      "col_5": "English",
+      "col_6": "Learn the Python programming language in this full course for beginners! You will learn the fundamentals of Python and code two Python programs line-by-line. No previous programming experience is necessary before watching this course.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da7af25c-f698-8393-aed3-815638cfcaa1",
+      "col_1": "CS50's Introduction to Artificial Intelligence with Python 2023",
+      "col_2": "https://youtube.com/playlist?list=PLhQjrBD2T381PopUTYtMSstgk-hsTGkVm&si=jhqupfOeepqTeM5h",
+      "col_3": "Deep Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "This course explores the concepts and algorithms at the foundation of modern artificial intelligence, diving into the ideas that give rise to technologies like game-playing engines, handwriting recognition, and machine translation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ceaf25c-f698-833f-aaa4-81669aa5e592",
+      "col_1": "Machine Learning with Python",
+      "col_2": "https://youtube.com/playlist?list=PLQVvvaa0QuDfKTOs3Keq_kaG2P55YRn5v&si=KXeKuaQNPPg7xuBa",
+      "col_3": "Machine Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Machine learning course form basic with python programming. Regression | Pickling & Scaling | R Squared Theory | Classification Algorithm | KNN Algorithm.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b4af25c-f698-82d2-8491-819b3b979ada",
+      "col_1": "AI Plays Flappy Bird - NEAT Python",
+      "col_2": "https://youtube.com/playlist?list=PLzMcBGfZo4-lwGZWXz5Qgta_YNX3_vLS2&si=okbphgeHlWaKycI3",
+      "col_3": "Project",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Project on AI play flappy Bird using python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fecaf25c-f698-82a4-9c4b-019708f2c5c0",
+      "col_1": "Machine Learning Roadmap (87% valid for 2024)",
+      "col_2": "https://www.youtube.com/watch?v=pHiMN_gy9mk",
+      "col_3": "Machine Learning",
+      "col_4": "Video",
+      "col_5": "English",
+      "col_6": "A roadmap connecting many of the most important concepts in machine learning, how to learn them and what tools to use to perform them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "987af25c-f698-82b5-8db4-812d0a2092e0",
+      "col_1": "Machine Learning by StatQues",
+      "col_2": "https://youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF&si=GbTsgHVPKxCrhgtl",
+      "col_3": "Machine Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Introduction to machine learning |  fundamentals |  sensitivity |  linear regression |  Logistic regression | StatQuest |  K nearest neighbour  | Naive Bayes",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a41af25c-f698-8385-8d09-8190e5542f3a",
+      "col_1": "Neural Networks and Deep Learning",
+      "col_2": "https://youtube.com/playlist?list=PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0&si=EMEwwDr_zcafHqi2",
+      "col_3": "Deep Learning",
+      "col_4": "Playlist",
+      "col_5": "English",
+      "col_6": "Intro to Neural Networks by Andrew Ng | Deep Learning | Course from Basics",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

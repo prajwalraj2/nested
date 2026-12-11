@@ -1,0 +1,124 @@
+{
+  "slug": "devplatforms",
+  "notionId": "420af25c-f698-8030-a816-f1397132f941",
+  "dbId": "7ccaf25c-f698-82fb-892a-01a60ea6c336",
+  "pageId": "0c9b39c5-d9b4-41e6-bf4f-aa46f40eecd4",
+  "pageTitle": "ARKit & ARCore Development SDKs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6a7af25c-f698-83c8-83e1-815f862dbeb6",
+      "col_1": "ARKit + RealityKit Integration",
+      "col_2": "https://developer.apple.com/documentation/realitykit",
+      "col_3": "Combines ARKit's environmental sensing and tracking with RealityKit's 3D rendering, animation, physics, and interactive content for native Apple AR apps. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40eaf25c-f698-8393-80e0-01d527d9019f",
+      "col_1": "ARCore Scene Semantics API",
+      "col_2": "https://developers.google.com/ar/develop/scene-semantics",
+      "col_3": "Uses machine learning to classify outdoor scene elements such as roads, buildings, trees, and sidewalks, enabling context-aware AR. Supported devices and scene conditions are limited. Google for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93daf25c-f698-83f0-860e-01de32f2121c",
+      "col_1": "ARCore SDK for Android",
+      "col_2": "https://developers.google.com/ar/reference",
+      "col_3": "Native API reference for Android and Android NDK development, covering ARCore classes, methods, and functions for Kotlin, Java, and C applications. Google for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37aaf25c-f698-82f5-863b-015cabba91d3",
+      "col_1": "ARCore Depth API",
+      "col_2": "https://developers.google.com/ar/develop/depth",
+      "col_3": "Generates depth information about the surrounding environment to improve real-world occlusion, object placement, hit testing, and realistic interactions. Device support varies. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "477af25c-f698-8292-961c-81c601c00d48",
+      "col_1": "ARCore Geospatial API",
+      "col_2": "https://developers.google.com/ar/develop/geospatial",
+      "col_3": "Builds location-based AR using device sensors, GPS, and Google's Visual Positioning System (VPS) to anchor digital content to geographic locations. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee7af25c-f698-83a7-bdc5-01f332767220",
+      "col_1": "ARCore Extensions for Unity",
+      "col_2": "https://github.com/google-ar/arcore-unity-extensions",
+      "col_3": "Extends Unity's AR Foundation with Google ARCore-specific capabilities, including Cloud Anchors, geospatial features, and additional AR workflows. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "835af25c-f698-828a-82b3-813c8ed40d93",
+      "col_1": "Google ARCore SDK",
+      "col_2": "https://developers.google.com/ar/develop",
+      "col_3": "Google's AR platform for creating mobile augmented-reality experiences, with motion tracking, environmental understanding, light estimation, and virtual-object placement. Google for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f9af25c-f698-83d2-95f6-01a07cd90a7c",
+      "col_1": "Apple ARKit",
+      "col_2": "https://developer.apple.com/documentation/arkit",
+      "col_3": "Apple's native AR framework for iPhone, iPad, and supported Apple platforms, providing motion and world tracking, image detection, scene understanding, and real-world anchoring. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

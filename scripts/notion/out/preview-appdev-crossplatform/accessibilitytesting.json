@@ -1,0 +1,222 @@
+{
+  "slug": "accessibilitytesting",
+  "notionId": "417af25c-f698-8239-ace1-014f123b3d54",
+  "dbId": "172af25c-f698-8351-b0db-8124cc965624",
+  "pageId": "ecd35523-4729-421c-b201-aa4c3558b1e5",
+  "pageTitle": "Accessibility & Localization Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 22 values are URLs",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "18aaf25c-f698-83db-b8e5-8115c4fa56e6",
+      "col_1": "Weblate",
+      "col_2": "https://weblate.org/",
+      "col_3": "Open-source translation management system that supports collaborative translation and version-controlled localization files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b68af25c-f698-82f6-82e5-0109fb66e85f",
+      "col_1": "jest-axe",
+      "col_2": "https://github.com/NickColley/jest-axe",
+      "col_3": "Adds automated accessibility assertions to Jest tests for web UI components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27caf25c-f698-8259-aa8d-814c13e0b039",
+      "col_1": "Phrase",
+      "col_2": "https://phrase.com/",
+      "col_3": "Localization platform for managing translations, language resources, and software localization workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aecaf25c-f698-835f-bd7f-817af4c306f9",
+      "col_1": "Playwright",
+      "col_2": "https://playwright.dev/",
+      "col_3": "Automates browser-based accessibility-related workflows, keyboard interactions, and locale-specific UI tests; can be combined with accessibility assertion libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "176af25c-f698-8364-8269-81a7d655d0b8",
+      "col_1": "Crowdin",
+      "col_2": "https://crowdin.com/",
+      "col_3": "Translation management and localization collaboration platform with integrations for application development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3caf25c-f698-830f-b977-01fb0cf73d44",
+      "col_1": "Pa11y",
+      "col_2": "https://pa11y.org/",
+      "col_3": "Open-source accessibility testing tools for running automated checks against web pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7abaf25c-f698-820a-b714-81bbbd306da0",
+      "col_1": "Lokalise",
+      "col_2": "https://lokalise.com/",
+      "col_3": "Translation management platform with workflows for mobile apps, localization files, and collaborative review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72caf25c-f698-83c7-b057-81c11979cb38",
+      "col_1": "Lighthouse",
+      "col_2": "https://developer.chrome.com/docs/lighthouse/overview",
+      "col_3": "Audits web interfaces for accessibility alongside performance, SEO, and other quality indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2eeaf25c-f698-832f-9b55-016827643696",
+      "col_1": "i18next",
+      "col_2": "https://www.i18next.com/",
+      "col_3": "Internationalization framework for JavaScript and React applications, with translation resource management and locale switching.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39aaf25c-f698-8350-877a-810107db333a",
+      "col_1": "WAVE",
+      "col_2": "https://wave.webaim.org/",
+      "col_3": "Evaluates web pages for accessibility errors and potential usability barriers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "328af25c-f698-82b9-b5dd-81ccbf0558f9",
+      "col_1": "FormatJS",
+      "col_2": "https://formatjs.io/",
+      "col_3": "Internationalization libraries for locale-aware messages, dates, numbers, and pluralization in JavaScript applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfdaf25c-f698-82ac-a573-8190d054bc94",
+      "col_1": "Accessibility Insights",
+      "col_2": "https://accessibilityinsights.io/",
+      "col_3": "Accessibility evaluation tools for web and Windows applications, including automated checks and guided assessments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd8af25c-f698-8210-bd8f-816c8e5ad5a7",
+      "col_1": "Lingui",
+      "col_2": "https://lingui.dev/",
+      "col_3": "Internationalization framework for JavaScript and React applications with message extraction and translation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-82e9-b6ce-8133706f2ba5",
+      "col_1": "axe DevTools",
+      "col_2": "https://www.deque.com/axe/devtools/",
+      "col_3": "Accessibility testing tools for identifying common WCAG-related issues in web and hybrid app interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79eaf25c-f698-82bc-8e6f-81ea21275006",
+      "col_1": "React Native Accessibility",
+      "col_2": "https://reactnative.dev/docs/accessibility",
+      "col_3": "Documents accessibility labels, roles, states, and platform-specific assistive-technology support for React Native apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b14af25c-f698-8346-8364-0101ab2b68e5",
+      "col_1": "Accessibility Inspector (Apple)",
+      "col_2": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "col_3": "Inspects Apple-platform interfaces for accessibility properties and helps evaluate assistive-technology behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c2af25c-f698-83c0-a207-817ef1a15a17",
+      "col_1": "Flutter Localizations",
+      "col_2": "https://docs.flutter.dev/ui/accessibility-and-internationalization/internationalization",
+      "col_3": "Flutter documentation and tooling for localization, translated resources, and locale-aware application behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e5af25c-f698-83e1-ad7e-01a567492a5b",
+      "col_1": "Unicode CLDR",
+      "col_2": "https://cldr.unicode.org/",
+      "col_3": "Locale data reference for dates, numbers, currencies, plural rules, calendars, and other internationalization requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8aaf25c-f698-82d8-bc1d-81635b26be4c",
+      "col_1": "Android Accessibility Test Framework",
+      "col_2": "https://github.com/google/Accessibility-Test-Framework-for-Android",
+      "col_3": "Automated checks for accessibility issues in Android UI components and instrumentation tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "effaf25c-f698-83ae-97b2-01973b845621",
+      "col_1": "pseudo-loc",
+      "col_2": "https://github.com/trygve-lie/pseudo-loc",
+      "col_3": "JavaScript utility for generating pseudo-localized strings to reveal layout expansion and hard-coded text issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f7af25c-f698-828c-8392-016b4cfeae71",
+      "col_1": "Flutter Accessibility Guideline API",
+      "col_2": "https://api.flutter.dev/flutter/flutter_test/AccessibilityGuideline-class.html",
+      "col_3": "Supports accessibility guideline checks in Flutter widget tests, including text contrast and target sizing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c64af25c-f698-8220-8417-010b7a85bdcc",
+      "col_1": "Accessibility Scanner",
+      "col_2": "https://support.google.com/accessibility/android/answer/6376570",
+      "col_3": "Android tool that scans app screens for accessibility improvement opportunities, including contrast and touch-target issues.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "richtext",
+  "notionId": "f25af25c-f698-8307-8998-811cc7e01a7e",
+  "dbId": "e8faf25c-f698-8257-a3cc-816883324b7e",
+  "pageId": "a3d93367-081a-4c3d-addb-3ae06b97d3c2",
+  "pageTitle": "Rich Text, Markdown & HTML Rendering",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7f1af25c-f698-8219-b622-8130b7168fd7",
+      "col_1": "Android HtmlCompat",
+      "col_2": "https://developer.android.com/reference/androidx/core/text/HtmlCompat",
+      "col_3": "AndroidX utility for converting HTML-formatted text into styled text that can be displayed in Android text widgets. Useful for relatively simple HTML content that does not require a full WebView.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f4af25c-f698-8278-a63a-015c06b03d3b",
+      "col_1": "Compose RichText",
+      "col_2": "https://github.com/halilozercan/compose-richtext",
+      "col_3": "Collection of Compose libraries for rendering Markdown and structured rich text, including headings, blockquotes, and styled content. The project describes itself as experimental, so assess maturity before production use. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "556af25c-f698-8220-8d6a-815d6bd30e4f",
+      "col_1": "CommonMark Java",
+      "col_2": "https://github.com/commonmark/commonmark-java",
+      "col_3": "Java implementation of the CommonMark Markdown specification. Provides parsing and extension support for developers who want more control over how Markdown content is transformed and rendered.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb7af25c-f698-823a-a293-010ea64ca381",
+      "col_1": "MarkdownTwain",
+      "col_2": "https://github.com/colintheshots/MarkdownTwain",
+      "col_3": "Compose-based Markdown editor and viewer with syntax highlighting and live preview, built around Markwon. Useful for notes, Markdown editors, and content-authoring interfaces. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f6af25c-f698-8326-abdd-01d1a8372e56",
+      "col_1": "Markwon",
+      "col_2": "https://github.com/noties/Markwon",
+      "col_3": "Mature Markdown rendering library for Android Views that converts Markdown into native Android text, without requiring a WebView. Supports headings, lists, tables, links, images, code highlighting, and extensions. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-828d-8ea6-011ca85235b8",
+      "col_1": "Compose Rich Editor",
+      "col_2": "https://github.com/MohamedRejeb/compose-rich-editor",
+      "col_3": "Rich-text editing library for Compose and Compose Multiplatform, supporting formatted text, HTML and Markdown import/export, and undo/redo. Best suited to apps where users create or edit content. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf5af25c-f698-8244-9fd9-819382af1998",
+      "col_1": "Compose Markdown",
+      "col_2": "https://github.com/jeziellago/compose-markdown",
+      "col_3": "Displays Markdown inside Jetpack Compose with support for tables, HTML, images, task lists, clickable links, and text selection. Uses a TextView-based renderer wrapped for Compose. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cffaf25c-f698-82ac-8b9b-81b38d6a0eb5",
+      "col_1": "Android WebView",
+      "col_2": "https://developer.android.com/develop/ui/views/layout/webapps/webview",
+      "col_3": "Android component for rendering HTML, CSS, and JavaScript inside an app. Appropriate for web-formatted content or embedded web pages when a browser-like rendering engine is needed.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

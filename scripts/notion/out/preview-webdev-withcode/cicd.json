@@ -1,0 +1,180 @@
+{
+  "slug": "cicd",
+  "notionId": "421af25c-f698-80e0-b739-ff6195b9043e",
+  "dbId": "7a5af25c-f698-825d-a095-817e28297c1d",
+  "pageId": "46ecd1ff-f08a-46d3-bacb-15e2df06f889",
+  "pageTitle": "CI/CD & Deployment Automation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "21daf25c-f698-834b-a3c2-81c062934a10",
+      "col_1": "Octopus Deploy",
+      "col_2": "https://octopus.com/",
+      "col_3": "Automates releases and deployments across environments, with release promotion and deployment controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc9af25c-f698-8256-93a4-817a0d38ada4",
+      "col_1": "Dependabot",
+      "col_2": "https://github.com/dependabot",
+      "col_3": "Creates dependency update pull requests and alerts for supported package ecosystems and repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7abaf25c-f698-83c9-845d-815d8d931153",
+      "col_1": "Renovate",
+      "col_2": "https://docs.renovatebot.com/",
+      "col_3": "Automates dependency update pull requests, helping teams keep libraries and tooling up to date.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "489af25c-f698-8373-a631-01215593531d",
+      "col_1": "Dagger",
+      "col_2": "https://dagger.io/",
+      "col_3": "Programmable CI/CD engine for defining reusable pipelines as code that can run locally or in automated environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-82ee-ad71-01bb4c680a5e",
+      "col_1": "Tekton",
+      "col_2": "https://tekton.dev/",
+      "col_3": "Kubernetes-native framework for defining and executing reusable CI/CD pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8caf25c-f698-8258-80d8-01b9e0fc63b5",
+      "col_1": "Spinnaker",
+      "col_2": "https://spinnaker.io/",
+      "col_3": "Open-source continuous delivery platform designed for complex, multi-environment and multi-cloud deployment pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7baf25c-f698-8209-b751-81c9d14ace36",
+      "col_1": "Flux CD",
+      "col_2": "https://fluxcd.io/",
+      "col_3": "GitOps toolkit that continuously reconciles Kubernetes infrastructure and applications against version-controlled configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdbaf25c-f698-8381-b624-818541618032",
+      "col_1": "Argo CD",
+      "col_2": "https://argo-cd.readthedocs.io/",
+      "col_3": "Kubernetes-focused GitOps continuous delivery tool that synchronizes cluster deployments with declared configuration in Git.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "580af25c-f698-83e9-aede-01816378cedb",
+      "col_1": "AWS CodePipeline",
+      "col_2": "https://aws.amazon.com/codepipeline/",
+      "col_3": "Automates software release workflows by connecting source control, build, test, and deployment stages in AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6faf25c-f698-8288-9396-011f5c3aa0a2",
+      "col_1": "Azure Pipelines",
+      "col_2": "https://azure.microsoft.com/products/devops/pipelines",
+      "col_3": "Builds, tests, and deploys applications across platforms and integrates with Azure DevOps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59daf25c-f698-828e-bcb7-81cc47a8c177",
+      "col_1": "TeamCity",
+      "col_2": "https://www.jetbrains.com/teamcity/",
+      "col_3": "CI/CD server for build automation, test execution, and release workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "817af25c-f698-83bb-afab-011ba084d6f6",
+      "col_1": "Buildkite",
+      "col_2": "https://buildkite.com/",
+      "col_3": "CI/CD platform that orchestrates pipelines using agents running in infrastructure you control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eaaf25c-f698-8247-a171-01ca89be27fa",
+      "col_1": "CircleCI",
+      "col_2": "https://circleci.com/",
+      "col_3": "Cloud and self-hosted CI/CD platform for automated testing, builds, and software delivery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f26af25c-f698-83d4-a849-0147c0dba242",
+      "col_1": "Jenkins",
+      "col_2": "https://www.jenkins.io/",
+      "col_3": "Extensible automation server for custom CI/CD pipelines and complex build and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f16af25c-f698-8288-bae8-01afef0cb0cf",
+      "col_1": "GitLab CI/CD",
+      "col_2": "https://docs.gitlab.com/ci/",
+      "col_3": "Provides repository-integrated pipelines for building, testing, securing, and deploying applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bfaf25c-f698-834f-bbbf-012130613aaa",
+      "col_1": "GitHub Actions",
+      "col_2": "https://github.com/features/actions",
+      "col_3": "Automates builds, tests, code checks, and deployments using workflow files stored in a GitHub repository.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

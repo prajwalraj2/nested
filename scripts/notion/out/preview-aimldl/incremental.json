@@ -1,0 +1,117 @@
+{
+  "slug": "incremental",
+  "notionId": "a2faf25c-f698-8296-8dfc-01cad7d858e4",
+  "dbId": "5d9af25c-f698-82d1-8a19-01fc67c53f21",
+  "pageId": "0dc3e470-b032-4e5c-be23-baf1a2407d66",
+  "pageTitle": "Online & Incremental Learning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e13af25c-f698-83b1-8def-0140f55e797e",
+      "col_1": "MOA — Massive Online Analysis",
+      "col_2": "https://moa.cms.waikato.ac.nz/",
+      "col_3": "Framework for stream mining, online classification, clustering, and evaluation of evolving data streams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-832f-adfb-012164e6b492",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Provides partial_fit support in selected estimators for incremental classification, regression, and clustering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "297af25c-f698-83f2-a9ea-8177d8f6776f",
+      "col_1": "River",
+      "col_2": "https://riverml.xyz/",
+      "col_3": "Python library specifically designed for online machine learning, streaming data, evaluation, and adaptive models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b53af25c-f698-83a1-ad38-8151767153b2",
+      "col_1": "Creme",
+      "col_2": "https://github.com/creme-ml/creme",
+      "col_3": "Historical predecessor to River, combining online-learning libraries; prefer River for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2daf25c-f698-820d-8c18-8140af3df090",
+      "col_1": "SAMOA",
+      "col_2": "https://samoa.incubator.apache.org/",
+      "col_3": "Distributed streaming machine-learning framework designed for scalable stream mining; check project maintenance and compatibility before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afdaf25c-f698-839d-8946-01bdd1b5f672",
+      "col_1": "scikit-multiflow",
+      "col_2": "https://scikit-multiflow.github.io/",
+      "col_3": "Historical Python framework for multi-output learning and data-stream mining; verify maintenance before selecting it for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-835b-bc98-014335b19cb3",
+      "col_1": "Vowpal Wabbit",
+      "col_2": "https://vowpalwabbit.org/",
+      "col_3": "High-performance learning system for online prediction, sparse features, and large-scale incremental training.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

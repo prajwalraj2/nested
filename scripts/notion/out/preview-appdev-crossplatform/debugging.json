@@ -1,0 +1,194 @@
+{
+  "slug": "debugging",
+  "notionId": "f83af25c-f698-82a1-b455-018229e1f664",
+  "dbId": "c3baf25c-f698-83b5-9bdd-01aa4d4eefb7",
+  "pageId": "4937a048-2aef-48c2-b493-91c455c74871",
+  "pageTitle": "Debugging & Runtime Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "db5af25c-f698-8307-bf22-81236babc994",
+      "col_1": "Android Studio Profiler",
+      "col_2": "https://developer.android.com/studio/profile",
+      "col_3": "Inspects CPU usage, memory allocations, network activity, and other runtime behavior in Android applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a8af25c-f698-83ed-9e39-814d78680bed",
+      "col_1": "LeakCanary",
+      "col_2": "https://github.com/square/leakcanary",
+      "col_3": "Detects memory leaks in Android applications and helps identify objects retained longer than expected.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2daf25c-f698-82db-89c7-81fb9bd9350b",
+      "col_1": "React DevTools",
+      "col_2": "https://react.dev/learn/react-developer-tools",
+      "col_3": "Inspects React component trees and props, and helps developers investigate component rendering behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7eaf25c-f698-8324-aa7f-0197cb4202ec",
+      "col_1": "HTTP Toolkit",
+      "col_2": "https://httptoolkit.com/",
+      "col_3": "Intercepts and inspects HTTP(S) traffic to help diagnose API communication issues during application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "565af25c-f698-83d0-afc7-017b5131fd4e",
+      "col_1": "Proxyman",
+      "col_2": "https://proxyman.com/",
+      "col_3": "Network debugging proxy for inspecting and troubleshooting HTTP and HTTPS traffic from mobile devices and simulators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56baf25c-f698-828b-982a-8101073329c4",
+      "col_1": "Charles Proxy",
+      "col_2": "https://www.charlesproxy.com/",
+      "col_3": "Intercepts and inspects HTTP and HTTPS traffic to troubleshoot API calls, request headers, responses, and connectivity problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "822af25c-f698-83df-ab0c-810757128861",
+      "col_1": "Sentry",
+      "col_2": "https://sentry.io/",
+      "col_3": "Captures application errors and stack traces, helping developers investigate runtime failures across supported mobile and web platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9aaf25c-f698-82ee-b072-814f37bac06b",
+      "col_1": "Visual Studio Debugger",
+      "col_2": "https://learn.microsoft.com/en-us/visualstudio/debugger/",
+      "col_3": "Provides debugging, breakpoints, variable inspection, and diagnostics for C# and .NET MAUI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04caf25c-f698-8291-9dae-010ddd437843",
+      "col_1": "LLDB",
+      "col_2": "https://lldb.llvm.org/",
+      "col_3": "Native debugger for inspecting program execution, memory, threads, and variables in supported compiled applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5daf25c-f698-827b-92e2-01073c5679ee",
+      "col_1": "Xcode Debugger",
+      "col_2": "https://developer.apple.com/documentation/xcode/debugging",
+      "col_3": "Debugs native iOS code with breakpoints, variable inspection, LLDB integration, and runtime diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0eaf25c-f698-83cb-9a71-81eadb952b84",
+      "col_1": "Android Logcat",
+      "col_2": "https://developer.android.com/tools/logcat",
+      "col_3": "Displays system and application logs to diagnose crashes, runtime errors, and device-specific behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcbaf25c-f698-8236-a300-0148ca3deeb9",
+      "col_1": "Android Studio Debugger",
+      "col_2": "https://developer.android.com/studio/debug",
+      "col_3": "Provides breakpoints, variable inspection, call-stack navigation, and debugging for Android and JVM-based native code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cbaf25c-f698-83ae-89ab-817c39f23ebc",
+      "col_1": "Safari Web Inspector",
+      "col_2": "https://developer.apple.com/documentation/safari-developer-tools/web-inspector",
+      "col_3": "Inspects and debugs web content running in Safari and supported iOS web views.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "785af25c-f698-82bc-aff2-81412d9988d6",
+      "col_1": "Chrome DevTools",
+      "col_2": "https://developer.chrome.com/docs/devtools",
+      "col_3": "Browser debugging suite for inspecting web applications, JavaScript execution, network requests, storage, and rendering performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29aaf25c-f698-839d-9047-81541b77364b",
+      "col_1": "Reactotron",
+      "col_2": "https://github.com/infinitered/reactotron",
+      "col_3": "Desktop debugging tool for React Native and other JavaScript applications, with support for logs, API requests, and application-state inspection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "890af25c-f698-83b7-81c6-0189b3035ba4",
+      "col_1": "Flipper",
+      "col_2": "https://fbflipper.com/",
+      "col_3": "Desktop debugging platform with plugins for inspecting logs, network traffic, and application behavior; compatibility depends on the React Native version and setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a2af25c-f698-83bb-8890-81363c195aaf",
+      "col_1": "React Native DevTools",
+      "col_2": "https://reactnative.dev/docs/react-native-devtools",
+      "col_3": "Official debugging tools for inspecting JavaScript execution, breakpoints, source code, and supported React Native runtime information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d1af25c-f698-82fb-950d-01cc64ad678e",
+      "col_1": "Flutter DevTools",
+      "col_2": "https://docs.flutter.dev/tools/devtools",
+      "col_3": "Official Flutter debugging suite for inspecting widget trees, memory, CPU performance, network activity, and application state.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

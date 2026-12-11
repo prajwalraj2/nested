@@ -1,0 +1,131 @@
+{
+  "slug": "amazonmusic",
+  "notionId": "347af25c-f698-823f-b3de-817e089d9eee",
+  "dbId": "eb4af25c-f698-8355-b500-81d5cb795f23",
+  "pageId": "d2d70ad8-01a6-47c8-8815-60816f87e09c",
+  "pageTitle": "Amazon Music podcast distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ebdaf25c-f698-82cd-8726-01517998236a",
+      "col_1": "RSS.com Amazon Music Guide",
+      "col_2": "https://help.rss.com/en/support/solutions/articles/44002269668",
+      "col_3": "Guide to claiming a podcast on Amazon Music and confirming ownership.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "accaf25c-f698-8356-a1a6-813f380ee830",
+      "col_1": "Amazon Music Podcast Support",
+      "col_2": "https://amazonmusic.zendesk.com/hc/en-us/requests/new",
+      "col_3": "Contact support for feed submissions, listing issues, and other podcast questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66aaf25c-f698-8370-a8eb-01190f0c9cb2",
+      "col_1": "Buzzsprout Distribution",
+      "col_2": "https://www.buzzsprout.com/features/distribution",
+      "col_3": "Hosting-based distribution assistance for Amazon Music and other services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "689af25c-f698-8253-83b4-81f8daf126b7",
+      "col_1": "Amazon Music for Podcasters Terms",
+      "col_2": "https://podcasters.amazon.com/terms-of-service",
+      "col_3": "Terms governing delivery and use of podcast content on Amazon Music.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b0af25c-f698-839a-a854-013a663d1829",
+      "col_1": "Amazon Music",
+      "col_2": "https://music.amazon.com/",
+      "col_3": "Public listening platform where audiences can search for podcasts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "864af25c-f698-8202-9f99-01a09f9cc8a5",
+      "col_1": "Amazon Music for Podcasters",
+      "col_2": "https://podcasters.amazon.com/",
+      "col_3": "Official podcast publishing and management portal.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39baf25c-f698-82fb-bff2-815256a63181",
+      "col_1": "Amazon Music Podcast Submission",
+      "col_2": "https://podcasters.amazon.com/submit-rss",
+      "col_3": "Submit a podcast RSS feed for consideration on Amazon Music.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8331-9376-81d529e80913",
+      "col_1": "Amazon Music for Artists — Podcast FAQs",
+      "col_2": "https://artists.amazonmusic.com/faqs",
+      "col_3": "Official FAQ covering podcast submission, listing times, and hosting behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "237af25c-f698-8231-9816-01d39fc11f3a",
+      "col_1": "Transistor Distribution Guide",
+      "col_2": "https://support.transistor.fm/en/article/which-platforms-can-transistor-distribute-my-show-to-kku54r/",
+      "col_3": "Lists supported distribution destinations, including Amazon Music.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

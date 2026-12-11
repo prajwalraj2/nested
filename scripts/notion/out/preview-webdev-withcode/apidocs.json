@@ -1,0 +1,173 @@
+{
+  "slug": "apidocs",
+  "notionId": "5aeaf25c-f698-8333-8643-815267fe83fc",
+  "dbId": "fa3af25c-f698-824d-917c-018fdc2b6c88",
+  "pageId": "e589a634-7d17-47b6-bdc0-4905a4f5f8c5",
+  "pageTitle": "API Documentation & Portals",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "93caf25c-f698-8251-ae42-0173f707849d",
+      "col_1": "VitePress",
+      "col_2": "https://vitepress.dev/",
+      "col_3": "Vue-powered static site generator suited to fast documentation websites, technical guides, and project documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "caeaf25c-f698-8372-8506-81fb12c1fa61",
+      "col_1": "Docusaurus",
+      "col_2": "https://docusaurus.io/",
+      "col_3": "Open-source React-based static site generator for versioned documentation websites, tutorials, and developer portals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b80af25c-f698-83ab-9389-01591a897b6c",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Collaborative documentation platform for publishing developer guides, API documentation, and searchable knowledge bases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "348af25c-f698-8374-a5c7-01cfe998f0d0",
+      "col_1": "Fern",
+      "col_2": "https://buildwithfern.com/",
+      "col_3": "Developer documentation platform that generates API references and supports documentation sites, SDKs, and API-focused developer experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "156af25c-f698-8348-81a9-81556970cb71",
+      "col_1": "ReadMe",
+      "col_2": "https://readme.com/",
+      "col_3": "Hosted developer hub with interactive API reference documentation, guides, versioning, and tools for tracking developer API usage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4daf25c-f698-83e2-be10-0188f378b374",
+      "col_1": "GitHub Pages",
+      "col_2": "https://pages.github.com/",
+      "col_3": "Hosts static documentation websites directly from GitHub repositories, useful for project docs and lightweight developer portals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7caf25c-f698-820f-879c-0113425eed33",
+      "col_1": "Mintlify",
+      "col_2": "https://mintlify.com/",
+      "col_3": "Documentation platform for building modern developer docs, API references, guides, and searchable documentation sites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "951af25c-f698-8277-ade5-818ad23156c8",
+      "col_1": "Redoc",
+      "col_2": "https://github.com/Redocly/redoc",
+      "col_3": "Open-source OpenAPI documentation renderer for generating clean, responsive API reference pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbcaf25c-f698-8240-9b6a-814ba556d09b",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "Platform for creating, organizing, and publishing API documentation alongside API design and specification workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd4af25c-f698-825f-b1ff-0108a6c5160a",
+      "col_1": "Elements by Stoplight",
+      "col_2": "https://github.com/stoplightio/elements",
+      "col_3": "Embeddable API documentation components for integrating interactive OpenAPI references into existing websites and documentation portals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e08af25c-f698-838a-997b-01801b2b7a5b",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Generates interactive API documentation from OpenAPI definitions, allowing developers to inspect endpoints and try requests in the browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a2af25c-f698-823f-952e-01b2a5dcd3ff",
+      "col_1": "RapiDoc",
+      "col_2": "https://rapidocweb.com/",
+      "col_3": "Customizable web component that renders interactive API documentation directly from an OpenAPI specification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5caf25c-f698-8307-95b4-812ebd2c28c6",
+      "col_1": "Scalar",
+      "col_2": "https://scalar.com/",
+      "col_3": "Modern API reference platform that renders interactive documentation from OpenAPI specifications, with request examples and an integrated API client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c6af25c-f698-83e0-b0ce-0152c43d714b",
+      "col_1": "Nextra",
+      "col_2": "https://nextra.site/",
+      "col_3": "Next.js-based documentation framework for building documentation sites and knowledge bases with Markdown or MDX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23eaf25c-f698-8316-8807-81b8a00da15c",
+      "col_1": "Redocly",
+      "col_2": "https://redocly.com/",
+      "col_3": "API documentation and governance platform for building polished API reference pages and managing documentation workflows from OpenAPI definitions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

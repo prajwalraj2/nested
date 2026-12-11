@@ -1,0 +1,117 @@
+{
+  "slug": "spatialanchors",
+  "notionId": "420af25c-f698-80af-ba47-d6a97f352a59",
+  "dbId": "382af25c-f698-82f0-a63a-819c0c4c822f",
+  "pageId": "6f67ff50-2a56-4e16-98d7-9911ac3785e3",
+  "pageTitle": "Spatial Anchors & Persistent Experiences",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b99af25c-f698-83e1-b6bc-81c192291f16",
+      "col_1": "Unity AR Foundation Persistent Anchors",
+      "col_2": "https://docs.unity.cn/Packages/com.unity.xr.arfoundation@6.1/manual/features/anchors/persistent-anchors.html",
+      "col_3": "Cross-platform API for saving, loading, and deleting spatial anchors across sessions on supported devices. Availability depends on the platform provider; saved anchors generally cannot be transferred between different platforms.\n\n6.1.0-pre.2",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "979af25c-f698-8203-9968-812e33109644",
+      "col_1": "Niantic Spatial SDK — VPS2",
+      "col_2": "https://www.nianticspatial.com/docs/nsdk/how-to/vps2/adding_vps2/index.html",
+      "col_3": "Supports georeferenced anchors that can persist and be shared across AR sessions. Useful for location-based experiences tied to mapped real-world places.\n\nNiantic Spatial Platform\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "622af25c-f698-83e0-9c90-8158dae07fc1",
+      "col_1": "Meta Quest Spatial Anchors",
+      "col_2": "https://developers.meta.com/vr/documentation/unity/unity-sample-starter-spatial-anchor/",
+      "col_3": "Creates and persists anchors in Quest environments, allowing virtual objects to remain positioned in physical space across sessions. Meta also provides shared-anchor capabilities for supported multiplayer experiences.\n\nMeta Horizon OS Developers\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67daf25c-f698-83c4-9b40-0159c479724c",
+      "col_1": "Apple ARKit World Anchors",
+      "col_2": "https://developer.apple.com/documentation/visionos/tracking-points-in-world-space",
+      "col_3": "Places and tracks world anchors in visionOS. ARKit can restore saved anchor positions when users return to the same space; the application must separately save associated content and metadata.\n\nApple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0caf25c-f698-829e-af53-01fab3c912d2",
+      "col_1": "OpenXR Spatial Entities",
+      "col_2": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "col_3": "The OpenXR specification is a starting point for understanding standardized XR capabilities and extensions. Check the target runtime's supported extensions before relying on spatial-anchor functionality; support varies by device and vendor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd9af25c-f698-823a-8315-019ff788cc78",
+      "col_1": "ARCore Geospatial API",
+      "col_2": "https://developers.google.com/ar/develop/geospatial",
+      "col_3": "Uses geographic positioning and visual localization to place AR content at real-world locations. Best suited to outdoor, city-scale, and location-aware AR experiences rather than ordinary room-only persistence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f5af25c-f698-8353-9b40-013795a7284f",
+      "col_1": "ARCore Cloud Anchors",
+      "col_2": "https://developers.google.com/ar/develop/cloud-anchors",
+      "col_3": "Hosts anchors in the cloud so compatible devices can resolve the same real-world reference point. Useful for shared mobile AR, collaborative placement, and experiences that users revisit later.\n\nGoogle for Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "androidsdk",
+  "notionId": "6b4af25c-f698-8350-ac0c-81cc4a004df5",
+  "dbId": "ab0af25c-f698-826e-a9ec-812a352a3f77",
+  "pageId": "65330c6e-8c47-47c4-9f0b-3ae7eb797ecd",
+  "pageTitle": "Android SDK, SDK Manager & Command-Line Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Title",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "80faf25c-f698-8329-8890-81cf6e6f3331",
+      "col_1": "Android SDK Build Tools",
+      "col_2": "https://developer.android.com/tools",
+      "col_3": "Essential build utilities for compiling, packaging, aligning, and signing Android applications. Includes tools such as AAPT2, apksigner, and zipalign. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23caf25c-f698-832b-ba60-812ce1921995",
+      "col_1": "Android SDK Command-Line Tools",
+      "col_2": "https://developer.android.com/tools",
+      "col_3": "Official command-line tool package for managing Android SDK components and performing development tasks without relying entirely on Android Studio. Includes utilities for SDK package management, virtual-device management, and APK analysis. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c87af25c-f698-8318-af60-8127aeb00779",
+      "col_1": "Android SDK Platform Tools",
+      "col_2": "https://developer.android.com/tools/releases/platform-tools",
+      "col_3": "Collection of platform-specific utilities, including Android Debug Bridge (ADB), for interacting with Android devices and emulators. Particularly useful in command-line development and automated build workflows. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3caf25c-f698-82c6-af79-81c6d3b628f4",
+      "col_1": "Android CLI",
+      "col_2": "https://developer.android.com/tools/agents/android-cli",
+      "col_3": "Google's newer command-line interface for Android development, providing commands for managing SDK packages and Android virtual devices, running apps, and performing other development tasks from a terminal. Android Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d7af25c-f698-83d1-a9c5-816aaff29607",
+      "col_1": "Android SDK Manager",
+      "col_2": "https://developer.android.com/tools/sdkmanager",
+      "col_3": "Official utility for listing, installing, updating, and removing Android SDK packages, including platform versions and build tools. The traditional sdkmanager command is being superseded by the newer Android CLI commands. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a6af25c-f698-82f8-aa64-01cf40adcd98",
+      "col_1": "APK Analyzer (apkanalyzer)",
+      "col_2": "https://developer.android.com/tools/apkanalyzer",
+      "col_3": "Command-line utility for examining APK contents, manifests, DEX files, resources, package information, and file sizes. Helps developers investigate application packaging and size issues. Android Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

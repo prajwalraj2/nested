@@ -1,0 +1,103 @@
+{
+  "slug": "monitors",
+  "notionId": "594af25c-f698-83fd-8ff5-818e0b278158",
+  "dbId": "e09af25c-f698-8209-a77d-81190a817236",
+  "pageId": "3e8df493-a95b-4618-a83e-39232f88ba7c",
+  "pageTitle": "Editing Monitors & Displays",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "215af25c-f698-8284-816c-014b69ecbdcc",
+      "col_1": "BenQ Professional Monitors",
+      "col_2": "https://www.benq.com/en-in/monitor.html",
+      "col_3": "Monitors for creative workflows, including color-focused display options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43daf25c-f698-832e-b6c9-01b3be4f1179",
+      "col_1": "ASUS ProArt Monitors",
+      "col_2": "https://www.asus.com/in/displays-desktops/monitors/proart",
+      "col_3": "Creator monitors with options for color-accurate editing and grading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c30af25c-f698-8394-87aa-81ee40d5ab23",
+      "col_1": "HP Monitors",
+      "col_2": "https://www.hp.com/in-en/monitors-accessories/computer-monitors.html",
+      "col_3": "General-purpose and professional displays, including creator-oriented models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-8343-98fd-0174e7e93d8b",
+      "col_1": "LG Monitors",
+      "col_2": "https://www.lg.com/in/monitors",
+      "col_3": "Displays for editing, multitasking, and high-resolution viewing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "545af25c-f698-8215-80a8-0180429736ad",
+      "col_1": "Dell Monitors",
+      "col_2": "https://www.dell.com/en-in/shop/monitors-monitor-accessories/ar/8605",
+      "col_3": "External displays for timeline space and multi-monitor editing setups.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,220 @@
+{
+  "slug": "publishing",
+  "notionId": "640af25c-f698-8242-aaa6-01996d61e99e",
+  "dbId": "632af25c-f698-83da-9dd5-0123df7a31f5",
+  "pageId": "e4479901-797f-4d5f-99c7-76829130a4cd",
+  "pageTitle": "Article/Content Publishing Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Monetization Available",
+      "notionName": "Monetization Available",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fcfaf25c-f698-8303-8a05-015280192171",
+      "col_1": "Hashnode",
+      "col_2": "https://hashnode.com/",
+      "col_3": "Yes",
+      "col_4": "A publishing platform for creating developer and technology blogs, useful for sharing UI/UX engineering, design systems, and product design content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4baf25c-f698-8240-8d6e-81b444d2e2a4",
+      "col_1": "Quora",
+      "col_2": "https://www.quora.com/",
+      "col_3": "Yes",
+      "col_4": "Answer questions related to UI/UX, design careers, tools, processes, and user experience while building professional visibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f9af25c-f698-83e5-a77c-017b6bf06ab8",
+      "col_1": "Scribd",
+      "col_2": "https://www.scribd.com/",
+      "col_3": "Yes",
+      "col_4": "A digital publishing and document-sharing platform for discovering and sharing ebooks, documents, guides, and other written resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f1af25c-f698-83e7-99d4-016e49919339",
+      "col_1": "X",
+      "col_2": "https://x.com/compose/articles",
+      "col_3": "Yes",
+      "col_4": "Share short-form UI/UX insights, design work, resources, threads, and industry discussions while connecting with the design community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "498af25c-f698-8366-89d6-817169d80cb3",
+      "col_1": "Blogger",
+      "col_2": "https://blogger.com/",
+      "col_3": "Yes",
+      "col_4": "Create and manage a design blog for publishing UI/UX tutorials, articles, case studies, and design-related insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "955af25c-f698-8215-b11d-8184b0e09fc7",
+      "col_1": "DEV Community",
+      "col_2": "http://dev.to/",
+      "col_3": "Yes",
+      "col_4": "A developer-focused publishing community where designers can share UI/UX insights, design-development workflows, tutorials, and experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce5af25c-f698-82c0-aa6e-81aefb05d44e",
+      "col_1": "Vocal Media",
+      "col_2": "https://vocal.media/",
+      "col_3": "Yes",
+      "col_4": "Publish creative and informative content around UI/UX, design trends, tutorials, experiences, and industry topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "965af25c-f698-8269-bbe5-0150a654d8a9",
+      "col_1": "Write.as",
+      "col_2": "https://write.as/",
+      "col_3": "Yes",
+      "col_4": "A minimalist publishing platform for writing and sharing design articles, thoughts, tutorials, and professional insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4aaf25c-f698-8214-aaf8-819eb031c9a3",
+      "col_1": "Reedsy Studio",
+      "col_2": "https://reedsy.com/studio/",
+      "col_3": "Yes",
+      "col_4": "An online writing and publishing workspace for creating, formatting, and preparing long-form content for publication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b93af25c-f698-830c-a80c-01efb21063d4",
+      "col_1": "WordPress.com",
+      "col_2": "https://wordpress.com/",
+      "col_3": "Yes",
+      "col_4": "Create a personal or professional design blog for publishing UI/UX articles, tutorials, case studies, and portfolio content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "031af25c-f698-83e7-936b-01741521671b",
+      "col_1": "HubPages",
+      "col_2": "https://discover.hubpages.com/",
+      "col_3": "Yes",
+      "col_4": "Publish informative articles covering UI/UX design, usability, design tools, tutorials, and related topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a75af25c-f698-82a1-b98e-015d48868fcb",
+      "col_1": "Royal Road",
+      "col_2": "https://www.royalroad.com/home",
+      "col_3": "Yes",
+      "col_4": "A publishing platform focused primarily on serialized fiction, allowing writers to publish stories and build a reader community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5eaf25c-f698-8379-b08e-81a735daa695",
+      "col_1": "Ghost",
+      "col_2": "https://ghost.org/",
+      "col_3": "Yes",
+      "col_4": "Create an independent publication for sharing UI/UX articles, design resources, case studies, and newsletters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0beaf25c-f698-82b0-a555-819551745f2c",
+      "col_1": "Substack",
+      "col_2": "https://substack.com/",
+      "col_3": "Yes",
+      "col_4": "Build a design-focused newsletter and share UX insights, design thinking, tutorials, and long-form content with subscribers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4daaf25c-f698-82dd-8fd7-01b6365061f1",
+      "col_1": "Wattpad",
+      "col_2": "https://www.wattpad.com/",
+      "col_3": "Yes",
+      "col_4": "Publish and discover written content while building an audience through stories, articles, and creative writing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "741af25c-f698-82fa-b19e-81d818909d48",
+      "col_1": "Medium",
+      "col_2": "https://medium.com/",
+      "col_3": "Yes",
+      "col_4": "Publish UI/UX articles, design case studies, tutorials, and industry insights while reaching a large design and technology audience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d41af25c-f698-8373-9090-0142e49e5a76",
+      "col_1": "Wattpad Creators",
+      "col_2": "https://creators.wattpad.com/",
+      "col_3": "Yes",
+      "col_4": "Resources and guidance for creators publishing written content and building an audience through the Wattpad platform.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

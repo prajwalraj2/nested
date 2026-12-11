@@ -1,0 +1,217 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "fd1af25c-f698-8221-9727-0144607f6c24",
+  "dbId": "149af25c-f698-839f-b444-0179261a7905",
+  "pageId": "53e5d28b-b95d-40b2-97c0-99759f7ee287",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video",
+      "notionName": "Playlist / Video",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "d16af25c-f698-82f9-9e13-81819d2955b9",
+      "col_1": "Free Figma Advanced Course: Become a Figma Pro!",
+      "col_2": "https://youtu.be/Od7AfBvBwWo?si=SoUhaymVMb1Z9Vjp",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Advanced  Figma course by Dan Scott, build a real portfolio app while learning AI features, Auto Layout, components/variants, animations, and effects. Needs basic Figma knowledge; free plan mostly OK.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "881af25c-f698-8239-9951-812d74dda20d",
+      "col_1": "Free Figma Crash Course for Beginners 2026 | UI/UX Design",
+      "col_2": "https://youtu.be/1SNZRCVNizg?si=4DWH5mF47crEaTFK",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "If you're looking to dive into UI/UX design, this course is the perfect starting point! You'll learn the fundamentals of Figma, from the basics to creating stunning user interfaces and seamless user experiences. Whether you're a complete beginner or just looking to sharpen your skills, this course will give you the hands-on knowledge you need to get started with confidence!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d66af25c-f698-82f7-acb5-01b4679dbdbc",
+      "col_1": "Create a Design System with Figma",
+      "col_2": "https://www.youtube.com/watch?v=RYDiDpW2VkM&ab_channel=freeCodeCamp.org",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn how to build a design system in Figma. By the end of this course you will become a master of building design systems in Figma and understanding master components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca6af25c-f698-82e0-9005-81738139b744",
+      "col_1": "Get started with \"Figma for beginners",
+      "col_2": "https://youtube.com/playlist?list=PLXDU_eVOJTx7QHLShNqIXL1Cgbxj7HlN4&si=t1Q1fTbQP1_qNU1-",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn a rough approximation of the design process, and a project of designing a mobile app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1aaf25c-f698-8366-b57a-01d99c917a23",
+      "col_1": "Learn UI/UX in 30 Days",
+      "col_2": "https://youtube.com/playlist?list=PL0lNJEnwfVVOQ8qKmLoT7tLdTDKhEDzmG&si=gm5h16-isI-LptH4",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn the foundational principles of UI/UX design in 30 days with this free video series by Gary Simon of https://designcourse.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eeaf25c-f698-83ee-b3e1-81c515ccb48a",
+      "col_1": "Free Figma UX Design UI Essentials Course",
+      "col_2": "https://www.youtube.com/watch?v=kbZejnPXyLM&ab_channel=BringYourOwnLaptop",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Free Figma Course. Learn Figma for Free. Figma for UX Design. Figma for UI Design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b33af25c-f698-8296-b575-01f074613941",
+      "col_1": "Introduction to design systems - Figma",
+      "col_2": "https://youtube.com/playlist?list=PLXDU_eVOJTx6vqOWJSWH87Zb5-riiG63A&si=mOW7iP0qjEb-xORX",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "In this 80 min course you will learn entire Design System over 4 lessons | fundamental concepts, building and testing, documenting your system, etc.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "307af25c-f698-82a2-ae26-0142763dd3ca",
+      "col_1": "UI/UX Design For Beginners with Projects 2026",
+      "col_2": "https://youtube.com/playlist?list=PLdvOfoe7PXT0ouChAnR1nHlT8BJIo5hP_&si=z8zGIModZwSDqYOr",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Complete UI/UX Designing 4 Weeks Course.  Ui/ux design, ux design, user experience design, ui/ux design india, how to become a ui/ux designer, become a ui/ux designer, web design, figma, figma tutorial,",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d67af25c-f698-831e-bd7c-01c6c5a65e79",
+      "col_1": "Figma Crash Course",
+      "col_2": "https://www.youtube.com/watch?v=lg7w3Ntfqy0&ab_channel=AdrianTwarog",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This Figma Crash Course 2021 is beginner-friendly and will help you get up and running with the design platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "beeaf25c-f698-82d2-90f5-815f92d4c172",
+      "col_1": "UI / UX Design Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=c9Wg6Cb_YlU&ab_channel=freeCodeCamp.org",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn UI/UX Designing from Zero to Hero | Wireframe | Mockup | Design in Figma",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95aaf25c-f698-83be-a561-018d256155f9",
+      "col_1": "Sketch App Tutorials",
+      "col_2": "https://www.youtube.com/playlist?list=PLLnpHn493BHE6UIsdKYlS5zu-ZYvx22CS",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full Playlist on beginner to advance tutorials on Sketch App",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad9af25c-f698-836b-8886-81b26ef86fdf",
+      "col_1": "Learn UX at $0 in English",
+      "col_2": "https://www.youtube.com/playlist?list=PLlHtucAD9KT3wgeeVqILeW-0rYoQgR1Rh",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn the most effective and practical techniques to kickstart your career as a UX Designer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03aaf25c-f698-8297-a1cc-012a402dd654",
+      "col_1": "Figma Tutorials: The Ultimate Crash Course",
+      "col_2": "https://youtube.com/playlist?list=PLvnhVb8yYRQ3TDOsSgN0pf0XqG6E56IYM&si=m4dP1d7ptJaAUt96",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full Playlist for learning Figma from beginner to advance",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

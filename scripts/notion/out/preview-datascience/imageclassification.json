@@ -1,0 +1,138 @@
+{
+  "slug": "imageclassification",
+  "notionId": "50baf25c-f698-835c-9e89-01a30f99a478",
+  "dbId": "84eaf25c-f698-8306-8578-0187ccb07dcd",
+  "pageId": "fcd602fa-57a4-46ce-980a-04c9f8bb4156",
+  "pageTitle": "Image Classification",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b2faf25c-f698-82d8-a8c2-814416617d27",
+      "col_1": "Torchvision Models",
+      "col_2": "https://pytorch.org/vision/stable/models.html",
+      "col_3": "Pretrained classification architectures and model weights for PyTorch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-83dd-83d8-01874a02b512",
+      "col_1": "AutoGluon",
+      "col_2": "https://auto.gluon.ai/",
+      "col_3": "Automates image classification and other machine learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "020af25c-f698-8263-9138-81637ad33df1",
+      "col_1": "Keras Applications",
+      "col_2": "https://keras.io/api/applications/",
+      "col_3": "Ready-to-use classification architectures such as ResNet, EfficientNet, and MobileNet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66baf25c-f698-8371-8428-812653845660",
+      "col_1": "PyTorch Image Models",
+      "col_2": "https://github.com/huggingface/pytorch-image-models",
+      "col_3": "Open-source image architectures, pretrained weights, and training recipes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "223af25c-f698-8383-970c-01c28755fd14",
+      "col_1": "fastai",
+      "col_2": "https://www.fast.ai/",
+      "col_3": "Practical deep learning library with a high-level image classification workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0cdaf25c-f698-837c-8bf8-814cc7d1847b",
+      "col_1": "Ludwig",
+      "col_2": "https://ludwig.ai/",
+      "col_3": "Declarative machine learning framework that supports image-related model workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "812af25c-f698-8364-9a74-0190502dedf8",
+      "col_1": "Roboflow",
+      "col_2": "https://roboflow.com/",
+      "col_3": "Dataset management, annotation, preprocessing, and model training workflows for vision projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9deaf25c-f698-8200-b04b-81d6c1101a99",
+      "col_1": "Hugging Face Image Classification",
+      "col_2": "https://huggingface.co/tasks/image-classification",
+      "col_3": "Model discovery, pretrained checkpoints, and inference examples.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b72af25c-f698-82ac-b5f2-8148db68fcf0",
+      "col_1": "Google Teachable Machine",
+      "col_2": "https://teachablemachine.withgoogle.com/",
+      "col_3": "Beginner-friendly, browser-based image classifier training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a5af25c-f698-833a-be87-0123fd345cda",
+      "col_1": "timm",
+      "col_2": "https://huggingface.co/docs/timm",
+      "col_3": "Large collection of image models, pretrained weights, and training utilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

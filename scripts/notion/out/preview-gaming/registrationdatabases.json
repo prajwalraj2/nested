@@ -1,0 +1,131 @@
+{
+  "slug": "registrationdatabases",
+  "notionId": "aabaf25c-f698-82e0-b12f-017840f00e2e",
+  "dbId": "ebeaf25c-f698-8382-b988-0188d04463a0",
+  "pageId": "4443c7e4-88ba-4621-9238-f3ebc68a14a6",
+  "pageTitle": "Team and Player Registration Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ce1af25c-f698-8289-aeb2-012f7ab40082",
+      "col_1": "Google Forms",
+      "col_2": "https://forms.google.com/",
+      "col_3": "Simple intake for team name, captain contact, game ID, roster, region, and declarations. Pair it with a controlled database and manual verification process.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "243af25c-f698-82bb-960f-012bc177ed62",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Practical for small events needing a roster register, eligibility checklist, match assignment list, and check-in status. Restrict edit access to staff.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dfaf25c-f698-83d5-b9f0-81da0fd26058",
+      "col_1": "Battlefy",
+      "col_2": "https://battlefy.com/",
+      "col_3": "Handles participant and team entries for tournaments hosted on its platform. Use the organizer tools to confirm the available fields and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "152af25c-f698-820f-9faa-014e3676be5c",
+      "col_1": "Challengermode",
+      "col_2": "https://challengermode.com/",
+      "col_3": "Provides player and team participation workflows within supported competitive gaming events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "419af25c-f698-8233-b0ae-01d36baf3859",
+      "col_1": "Battlin",
+      "col_2": "https://www.battlin.in/",
+      "col_3": "India-focused KRAFTON tournament platform launched with a BGMI-first approach, intended to bring tournament discovery, participation, and rewards together. Check its current organizer capabilities and supported competition workflows. PTI News",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c44af25c-f698-8315-84d4-811959ed2397",
+      "col_1": "COMPETIZE",
+      "col_2": "https://www.competize.com/en/",
+      "col_3": "Registration and participant-management features for tournaments, leagues, clubs, and federations. COMPETIZE",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac0af25c-f698-838e-a287-01ebb0b89931",
+      "col_1": "Toornament",
+      "col_2": "https://www.toornament.com/",
+      "col_3": "Supports competition participant management and tournament data. Useful where registrations need to be connected to the event structure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "344af25c-f698-83bc-b6d3-814a2da86fda",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Useful for a more structured registration database with linked teams, players, documents, verification status, and roster-change history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "565af25c-f698-8270-8634-817736400bad",
+      "col_1": "CompOPS",
+      "col_2": "https://compops.gg/",
+      "col_3": "Connects organizations, teams, player profiles, competition participation, and match history across tournaments and leagues. CompOPS",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

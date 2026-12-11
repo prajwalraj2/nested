@@ -1,0 +1,119 @@
+{
+  "slug": "forms",
+  "notionId": "020af25c-f698-8388-aaec-8120b44dc15d",
+  "dbId": "3e9af25c-f698-83e8-957f-012bb4295016",
+  "pageId": "108a90af-4b72-4c64-b8c2-16a2497abb9e",
+  "pageTitle": "Forms, Input Fields & Validation Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d65af25c-f698-82b9-9393-812029d996ef",
+      "col_1": "FormCraft",
+      "col_2": "https://github.com/sundramsinghdev007/formcraft",
+      "col_3": "Form validation library for Compose and Kotlin Multiplatform, offering declarative rules, asynchronous validation, cross-field checks, and multi-step forms. Check its stated Kotlin and Compose requirements before adopting it. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2daaf25c-f698-8300-8d4a-81e8e267f904",
+      "col_1": "ViForm",
+      "col_2": "https://github.com/windedge/viform-multiplatform",
+      "col_3": "Kotlin Multiplatform form-validation library with type-safe rules, form state management, and optional Compose integration. Useful for projects sharing validation logic across platforms. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "276af25c-f698-8343-a196-019575fcc474",
+      "col_1": "Material Components TextInputLayout",
+      "col_2": "https://github.com/material-components/material-components-android",
+      "col_3": "View-based text input components for XML layouts, including floating labels, helper text, error messages, and password visibility controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d61af25c-f698-82c0-ac80-011be7f4f2cf",
+      "col_1": "Jetpack Compose TextField",
+      "col_2": "https://developer.android.com/develop/ui/compose/text/user-input",
+      "col_3": "Official Compose text-input components with keyboard configuration, input transformations, password fields, selection handling, and customizable field presentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab6af25c-f698-8385-a70f-81865e627ac3",
+      "col_1": "Android Form Validation",
+      "col_2": "https://github.com/Dhaval2404/android-form-validation",
+      "col_3": "Validation library for traditional Android Views, supporting common widgets such as EditText, TextInputLayout, and CheckBox, with customizable validation rules. Review its dependency and maintenance status before use. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dcaf25c-f698-839b-8ba8-81f47086e52e",
+      "col_1": "Compose Form",
+      "col_2": "https://github.com/benjamin-luescher/compose-form",
+      "col_3": "Compose form library with reusable fields, built-in validators, data binding, and support for custom validation rules. Its repository lists a February 2026 release. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd1af25c-f698-8348-9602-0121e97bc755",
+      "col_1": "Formk",
+      "col_2": "https://github.com/fadibouteraa/formk-kmp",
+      "col_3": "UI-agnostic Kotlin Multiplatform validation library designed to separate field-validation logic from UI components and share rules across supported platforms. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "514af25c-f698-82ea-9a47-819cb06bf48b",
+      "col_1": "Android Input Validation Guide",
+      "col_2": "https://developer.android.com/develop/ui/compose/quick-guides/content/validate-input",
+      "col_3": "Official example showing how to validate input as the user types and present inline error states in Compose fields. Useful when implementing validation without an additional dependency. Android Developers",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

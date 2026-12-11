@@ -1,0 +1,145 @@
+{
+  "slug": "mcpservers",
+  "notionId": "937af25c-f698-831e-a2b1-01356f04d6f0",
+  "dbId": "002af25c-f698-82f6-8e31-015063b7ae93",
+  "pageId": "57db8145-be67-4fa2-a9a9-6fc4a9673d8d",
+  "pageTitle": "MCP Servers for Video Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "da1af25c-f698-8299-af2d-8137f9dca8c8",
+      "col_1": "ChatCut Agent Plugin",
+      "col_2": "https://chatcut.io/docs/agent-plugin",
+      "col_3": "Plugin for the Claude Code and Codex desktop apps. Edits, captions, builds motion graphics and generates media. Exports MP4/WebM, SRT, and XML for Premiere/Resolve. Not for web chat clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3caf25c-f698-825c-8e79-8193e99b6259",
+      "col_1": "Descript",
+      "col_2": "https://help.descript.com/api-and-mcp/mcp",
+      "col_3": "Hosted connector. Handles imports, Underlord edits and project management, scoped to one Drive. Rendered-file URLs need web-link publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eedaf25c-f698-8302-9003-814bd95c64f7",
+      "col_1": "Rendley Automation",
+      "col_2": "https://docs.rendley.com/mcp/automation/",
+      "col_3": "Cloud editing agent with optional generation, motion graphics and rendering. Needs a paid plan. Endpoint https://mcp.rendley.com/mcp/automation. The lighter /mcp connector only prepares a draft.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-83ee-aa6b-014a8c6894d5",
+      "col_1": "OpusClip",
+      "col_2": "https://help.opus.pro/api-reference/agent-setup",
+      "col_3": "Clips YouTube/Vimeo links or uploads into short clips ranked by virality score. Edits captions and filler words, and posts or schedules to social. Endpoint https://mcp.opus.pro/mcp. Tool calls need Pro Beta, Max or Business API access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e81af25c-f698-83a1-80c5-81cd6478666c",
+      "col_1": "Reap",
+      "col_2": "https://docs.reap.video/help-center/connect-reap-mcp-server",
+      "col_3": "AI clipping, captions in 100+ languages and dubbing in 80+. 30 tools. Endpoint https://mcp.reap.video/mcp. The setup guide says a paid plan is required.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-83d6-8191-819f407542c9",
+      "col_1": "OpenClip",
+      "col_2": "https://openclip.app/mcp",
+      "col_3": "Video submission, clip listing and rendering (render_clip, get_render_status), plus transcripts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e3af25c-f698-8299-964b-016adc23c56c",
+      "col_1": "Riverside",
+      "col_2": "https://support.riverside.com/hc/en-us/articles/37803607978141-Connect-to-Riverside-MCP",
+      "col_3": "Search transcripts, create and export edits and clips, and schedule social posts. Gradual beta for Grow, Webinar and Business plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fcaf25c-f698-8221-9509-01412652b93c",
+      "col_1": "Runway (generation MCP)",
+      "col_2": "https://help.runwayml.com/hc/en-us/articles/51931843164691-Connecting-to-Runway-MCP",
+      "col_3": "Generates images and video with your Runway account credits. Does not edit timelines. Endpoint https://mcp.runwayml.com/mcp.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa8af25c-f698-83a9-ba88-013f97772795",
+      "col_1": "invideo Remote Agents",
+      "col_2": "https://invideo.io/remote-agents/",
+      "col_3": "Agent edits a shared multi-track timeline live (cuts, transitions, text, color, audio) and can generate media. Exports a video or a Premiere/Final Cut/Resolve project. Endpoint https://mcp.invideo.io/mcp.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f4af25c-f698-83f9-8f91-8154b90d6aa0",
+      "col_1": "Valmera",
+      "col_2": "https://valmera.io/mcp",
+      "col_3": "Hosted editor for your own footage: word-level transcript, silence and filler cuts, captions, reframing, b-roll, music, and MP4 export. Streamable HTTP at https://valmera.io/mcp/server, OAuth 2.1. 143 tools. Registry name: io.valmera/video-editor. Editing requires a subscription.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b6af25c-f698-8290-8f80-81f78b5b3b5c",
+      "col_1": "Vyra",
+      "col_2": "https://www.usevyra.com/mcp",
+      "col_3": "50+ tools for rough cuts, captions, masks, reframing and keyframes. Edits uploaded footage only and doesn't generate video. Needs a browser tab bound first. Exports MP4/WebM. Endpoint https://api.usevyra.com/mcp.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

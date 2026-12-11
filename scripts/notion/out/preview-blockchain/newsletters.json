@@ -1,0 +1,152 @@
+{
+  "slug": "newsletters",
+  "notionId": "ab5af25c-f698-837e-b66a-81ce332ebe64",
+  "dbId": "bb0af25c-f698-82f2-8e2f-81411f92c9af",
+  "pageId": "c78ade41-7389-4037-a25b-b1e1b3899bcf",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Newsletter",
+      "notionName": "Newsletter",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Url",
+      "notionName": "Url",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "89eaf25c-f698-8294-9d58-81f8c1053fec",
+      "col_1": "Web3 Weekly",
+      "col_2": "https://a16zcrypto.com/follow-us",
+      "col_3": "Weekly newsletter from a16z crypto covering Web3 technology, protocols, builders, research, and the development of the next internet. (a16z crypto)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f48af25c-f698-82f1-bce2-0159675a2c19",
+      "col_1": "Cyfrin Smart Contract Security Newsletter",
+      "col_2": "https://newsletter.cyfrin.io/",
+      "col_3": "Smart-contract security newsletter covering vulnerabilities, auditing, Solidity security, developer practices, and Web3 security research. (Cyfrin Newsletter)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58eaf25c-f698-827a-903d-8162778bf2d0",
+      "col_1": "Bitcoin Optech Newsletter",
+      "col_2": "https://bitcoinops.org/en/newsletters/",
+      "col_3": "One of the strongest technical newsletters for Bitcoin developers, covering protocol proposals, Lightning, Bitcoin Core, wallet infrastructure, releases, and developer discussions. (Bitcoin Optech)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "652af25c-f698-826b-a173-017c92bfbdae",
+      "col_1": "The Daily Gwei",
+      "col_2": "https://thedailygwei.substack.com/",
+      "col_3": "The Daily Gwei provides daily Ethereum-focused news, insights, and analysis covering ecosystem updates, DeFi, protocol developments, and Layer 2 innovations",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b9af25c-f698-8334-87c9-8104b174150f",
+      "col_1": "Unchained",
+      "col_2": "https://unchainedcrypto.com/newsletters/",
+      "col_3": "Unchained offers crypto-focused newsletters delivering daily industry news, market updates, expert insights, and analysis on blockchain and digital asset trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b68af25c-f698-82ab-9a39-8109e780dee3",
+      "col_1": "DeFi Prime",
+      "col_2": "https://defiprime.substack.com/",
+      "col_3": "A Substack newsletter focused on decentralized finance topics, often covering DeFi news, protocol developments, and ecosystem analysis within the blockchain and crypto sector",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8afaf25c-f698-82ed-8c0d-01983ea0d01f",
+      "col_1": "BlockWorks",
+      "col_2": "https://blockworks.co/newsletter",
+      "col_3": "Delivers daily digest emails like The Breakdown that summarize how crypto markets are moving and highlight top trends and insights to help readers understand market context quickly",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afbaf25c-f698-83f5-8425-013db8d5fdd7",
+      "col_1": "Decr",
+      "col_2": "https://decrypt.co/newsletters",
+      "col_3": "The newsletter from Decrypt sends curated crypto and blockchain news, features, and educational pieces from its broader media coverage of markets, technology, NFTs, and culture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45faf25c-f698-8248-b658-8103c13d7d86",
+      "col_1": "The Block",
+      "col_2": "https://www.theblock.co/newsletters",
+      "col_3": "A widely respected crypto and blockchain news source offering newsletters with market news, analysis, and industry trends from its editorial team (site also provides broader newsletter sign-ups covering news and data)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd7af25c-f698-82da-8274-8148cefac25d",
+      "col_1": "The Breakdown",
+      "col_2": "https://blockworks.com/newsletter/the-breakdown",
+      "col_3": "Daily newsletter covering crypto markets, protocols, technology, and major developments across the industry. (Blockworks)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "048af25c-f698-83b6-804f-81158ebe365d",
+      "col_1": "Bankless",
+      "col_2": "https://www.bankless.com/daily-brief",
+      "col_3": "A free daily crypto newsletter from Bankless delivering quick, concise summaries of key developments in Web3, DeFi, and markets in about 3–5 minutes so readers can stay informed without reading long reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec4af25c-f698-8304-a1df-816c381e9777",
+      "col_1": "Ethereum Weekly",
+      "col_2": "https://www.bankless.com/ethereum-weekly",
+      "col_3": "Weekly Ethereum-focused newsletter covering developments across the Ethereum ecosystem. (Bankless)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

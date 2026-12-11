@@ -1,0 +1,124 @@
+{
+  "slug": "datasetexploration",
+  "notionId": "eecaf25c-f698-8394-94cb-81af842004a7",
+  "dbId": "9e3af25c-f698-82f5-8972-818597fb91bf",
+  "pageId": "239ee03f-e8db-46ea-8e18-9b062f973db5",
+  "pageTitle": "Interactive Dataset Exploration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "443af25c-f698-8372-af6f-81f314837eb8",
+      "col_1": "VisiData",
+      "col_2": "https://www.visidata.org/",
+      "col_3": "Explore large tabular files interactively in a terminal, with spreadsheet-like navigation and filtering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dcaf25c-f698-820d-9834-01932e92f2c1",
+      "col_1": "Kaggle Datasets",
+      "col_2": "https://www.kaggle.com/datasets",
+      "col_3": "Discover public datasets and inspect their descriptions, formats, metadata, and community notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "761af25c-f698-8232-bbd6-01fd8d5a63d6",
+      "col_1": "Datasette",
+      "col_2": "https://datasette.io/",
+      "col_3": "Browse, filter, query, and publish datasets stored in SQLite databases through a web interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "874af25c-f698-831d-9dc8-81f6be29e2db",
+      "col_1": "OpenML",
+      "col_2": "https://www.openml.org/",
+      "col_3": "Find and inspect machine-learning datasets, including dataset metadata, features, and benchmark-related information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "169af25c-f698-8267-8ff1-01890af2680e",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "Query CSV, Parquet, JSON, and other data directly with SQL without needing to load everything into a database server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a32af25c-f698-8233-adc4-016b42344c68",
+      "col_1": "Data Wrangler",
+      "col_2": "https://code.visualstudio.com/docs/datascience/data-wrangler",
+      "col_3": "Inspect DataFrames, view column summaries, filter rows, and explore data interactively inside Visual Studio Code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "064af25c-f698-8209-9eb5-01dec9278b50",
+      "col_1": "OpenRefine",
+      "col_2": "https://openrefine.org/",
+      "col_3": "Explore, filter, cluster, and inspect messy tabular datasets while identifying inconsistencies in values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "211af25c-f698-8222-8548-01d52a538d3d",
+      "col_1": "Hugging Face Datasets",
+      "col_2": "https://huggingface.co/datasets",
+      "col_3": "Discover and preview datasets for machine learning, NLP, computer vision, audio, and other data-intensive tasks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

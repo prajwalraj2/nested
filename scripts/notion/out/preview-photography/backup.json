@@ -1,0 +1,152 @@
+{
+  "slug": "backup",
+  "notionId": "5dbaf25c-f698-8271-8f05-81198146d4ec",
+  "dbId": "1a1af25c-f698-82b2-a55a-81c823ad81cf",
+  "pageId": "f6fd2a22-def7-4393-ba1c-a4fe547efeca",
+  "pageTitle": "Image backup and synchronization tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3e0af25c-f698-828c-a7de-01e700653d82",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Cloud file storage and sharing for project assets and selected photo deliverables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1faf25c-f698-8301-abd2-81d7e8b2d4a3",
+      "col_1": "Microsoft OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Cloud storage and synchronization for working files and shared project folders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21caf25c-f698-83f4-937a-81164dcac0e2",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Cloud file synchronization and sharing for active projects and collaborative handoffs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "571af25c-f698-8241-aed2-0109d0e29f33",
+      "col_1": "IDrive",
+      "col_2": "https://www.idrive.com/",
+      "col_3": "Cloud backup for computers and supported devices, suitable for off-site copies of photo archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59baf25c-f698-82e5-aa5f-01d6bdcbe63a",
+      "col_1": "QNAP Hybrid Backup Sync",
+      "col_2": "https://www.qnap.com/en/software/hybrid-backup-sync",
+      "col_3": "QNAP solution for backup, restore, and synchronization across local and remote storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11baf25c-f698-826a-a214-010322d7deb7",
+      "col_1": "Synology Cloud Sync",
+      "col_2": "https://www.synology.com/en-us/dsm/feature/cloud_sync",
+      "col_3": "Synchronizes NAS files with supported cloud services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2caf25c-f698-835f-a35c-01484f6536c6",
+      "col_1": "Synology Hyper Backup",
+      "col_2": "https://www.synology.com/en-us/dsm/feature/hyper_backup",
+      "col_3": "Backs up NAS data to external drives, remote servers, and supported cloud destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88faf25c-f698-8367-b9d1-01e07c0087c1",
+      "col_1": "ChronoSync",
+      "col_2": "https://www.econtechnologies.com/chronosync/overview.html",
+      "col_3": "macOS tool for scheduled backups, synchronization, and file transfers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6faf25c-f698-829f-b08f-014faf93c2f1",
+      "col_1": "FreeFileSync",
+      "col_2": "https://freefilesync.org/",
+      "col_3": "Free file synchronization and backup utility for copying photo folders between drives and locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "469af25c-f698-8256-88c7-8118ca01fe28",
+      "col_1": "Arq Backup",
+      "col_2": "https://www.arqbackup.com/",
+      "col_3": "Backup software that can store data on local disks and supported cloud storage destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d91af25c-f698-8238-abf8-019c267e4542",
+      "col_1": "Backblaze B2 Cloud Storage",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Object storage for off-site backup and archive workflows, including compatible NAS integrations. Backblaze Help+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "045af25c-f698-8249-aa59-01144ee03503",
+      "col_1": "Backblaze Computer Backup",
+      "col_2": "https://www.backblaze.com/cloud-backup/personal",
+      "col_3": "Off-site cloud backup for supported computers and attached storage configurations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "questsdk",
+  "notionId": "420af25c-f698-801f-9557-e37abc6f127b",
+  "dbId": "9bcaf25c-f698-8210-8923-01fe8832c79d",
+  "pageId": "98d8b93d-d1e0-4e41-b7cb-4183d09f1ea1",
+  "pageTitle": "Meta Quest / Horizon OS SDKs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "26baf25c-f698-8386-bed8-015a7ac8098a",
+      "col_1": "Meta XR Core SDK",
+      "col_2": "https://developers.meta.com/horizon/documentation/unity/unity-sdks-overview/",
+      "col_3": "Foundational Unity SDK for Meta Quest XR development, including device integration, input, passthrough, spatial anchors, and core mixed-reality capabilities. Meta Horizon OS Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d7af25c-f698-8306-a42f-81962adba4b8",
+      "col_1": "Meta Mixed Reality Utility Kit (MRUK)",
+      "col_2": "https://developers.meta.com/horizon/documentation/unity/unity-mr-utility-kit-overview/",
+      "col_3": "Simplifies room-aware mixed-reality development with tools for interpreting scene data, querying walls and floors, positioning virtual objects, and visualizing room geometry. Meta Horizon OS Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-8354-a9c1-014cb8229480",
+      "col_1": "Meta OpenXR SDK",
+      "col_2": "https://github.com/meta-quest/Meta-OpenXR-SDK",
+      "col_3": "Native C/C++ OpenXR SDK and samples for Quest, demonstrating Meta-specific extensions for hand tracking, passthrough, scene understanding, spatial anchors, and other XR capabilities. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18daf25c-f698-833c-8df2-814d27e6d003",
+      "col_1": "Meta XR Simulator",
+      "col_2": "https://developers.meta.com/vr/documentation/unity/xrsim-getting-started/",
+      "col_3": "Lets developers test supported OpenXR applications in a simulated Quest environment from a development computer, including simulated headset, controller, and hand input. Feature and runtime support are limited to what the simulator implements. Meta Horizon OS Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c06af25c-f698-82d1-b8c2-01a9821ccd4c",
+      "col_1": "Meta XR Interaction SDK",
+      "col_2": "https://developers.meta.com/horizon/documentation/unity/unity-isdk-interaction-sdk-overview/",
+      "col_3": "Provides reusable interactions for controllers and hands, such as grabbing objects, pressing buttons, interacting with UI, hand-pose detection, and locomotion. Meta Horizon OS Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bcaf25c-f698-8224-a618-013d256cd4a5",
+      "col_1": "Meta XR Platform SDK",
+      "col_2": "https://developers.meta.com/vr/documentation/unity/unity-development-overview/",
+      "col_3": "Adds Quest platform services such as user identity, achievements, leaderboards, in-app purchases, matchmaking, and social features. Meta for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a80af25c-f698-832e-b042-8151ab12d6a2",
+      "col_1": "Meta Spatial SDK",
+      "col_2": "https://developers.meta.com/horizon/documentation/spatial-sdk/",
+      "col_3": "Kotlin-based SDK for Android developers building spatial applications on Horizon OS, with APIs for spatial panels, 3D content, spatial anchors, and mixed-reality experiences. Meta Horizon OS Developers+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

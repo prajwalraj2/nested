@@ -1,0 +1,131 @@
+{
+  "slug": "compose",
+  "notionId": "535af25c-f698-834b-b6f9-81317e846994",
+  "dbId": "8bdaf25c-f698-82d3-97e4-01ce1b21e788",
+  "pageId": "b20e7ad6-eddf-4465-8c46-6b4f9c559cf8",
+  "pageTitle": "Jetpack Compose & Declarative UI Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "76aaf25c-f698-83ab-b88d-81ac5cb4db4e",
+      "col_1": "Compose Multiplatform",
+      "col_2": "https://www.jetbrains.com/compose-multiplatform/",
+      "col_3": "Declarative UI framework based on Compose that allows developers to share UI code across Android, iOS, desktop, and web targets where supported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb3af25c-f698-839a-bec4-8120bc61c2fe",
+      "col_1": "Material 3 for Compose",
+      "col_2": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "col_3": "Google's Material Design component library for Compose, including buttons, cards, navigation elements, themes, and adaptive styling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdfaf25c-f698-82c1-96e6-8134a31d3063",
+      "col_1": "Molecule",
+      "col_2": "https://github.com/cashapp/molecule",
+      "col_3": "Cash App library for running Compose-style state production outside the UI layer, useful for building state holders that expose flows to other parts of an application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "442af25c-f698-8210-a3ba-811a19ada74b",
+      "col_1": "Compose Destinations",
+      "col_2": "https://github.com/raamcosta/compose-destinations",
+      "col_3": "Navigation code-generation library that simplifies type-safe navigation between Compose destinations. Check the repository's current maintenance and compatibility status before selecting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4efaf25c-f698-826b-8864-814cf5059924",
+      "col_1": "Compose Unstyled",
+      "col_2": "https://github.com/composablehorizons/compose-unstyled",
+      "col_3": "Headless Compose components that provide interaction and accessibility behavior without imposing a fixed visual design, allowing teams to create their own design systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4aaf25c-f698-837c-9b52-81c133cb8f8c",
+      "col_1": "Circuit",
+      "col_2": "https://github.com/slackhq/circuit",
+      "col_3": "Compose-oriented architecture framework from Slack for structuring UI presentation, navigation, and screen state using reusable presenters and UI components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf4af25c-f698-8273-919d-017d1dba544f",
+      "col_1": "Jetpack Compose",
+      "col_2": "https://developer.android.com/compose",
+      "col_3": "Google's modern declarative UI toolkit for building native Android interfaces using Kotlin. Supports reactive UI updates, reusable components, and previews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c4af25c-f698-820e-8111-8125fb4aea59",
+      "col_1": "Compose Material 3 Adaptive",
+      "col_2": "https://developer.android.com/develop/ui/compose/layouts/adaptive",
+      "col_3": "Libraries and guidance for creating responsive layouts that adapt to phones, tablets, foldables, and different window sizes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ddaf25c-f698-83e6-b290-81846f0bc3a9",
+      "col_1": "Voyager",
+      "col_2": "https://voyager.adriel.cafe/",
+      "col_3": "Navigation and screen-management library designed for Compose, with support for screen transitions, tab navigation, and dependency-injection integrations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

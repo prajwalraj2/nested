@@ -1,0 +1,180 @@
+{
+  "slug": "mockdata",
+  "notionId": "421af25c-f698-8084-95d1-f2efbe4e3a42",
+  "dbId": "6b2af25c-f698-8351-8da6-81dc2b895a0c",
+  "pageId": "7a9c1721-2010-4c10-934a-2dd678f45361",
+  "pageTitle": "Placeholder Content & Mock Data Generators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "01aaf25c-f698-8281-b477-8178f914d2fc",
+      "col_1": "FakerPHP",
+      "col_2": "https://fakerphp.org/",
+      "col_3": "PHP library for generating realistic fake data for tests, seeders, and development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d65af25c-f698-820d-9518-81e54c4035f5",
+      "col_1": "Random Data API",
+      "col_2": "https://random-data-api.com/",
+      "col_3": "Provides API-generated sample records for experimenting with data-driven interfaces; verify service availability before depending on it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7baf25c-f698-8249-b0b6-016e9a281a8d",
+      "col_1": "UI Faces",
+      "col_2": "https://www.uifaces.co/",
+      "col_3": "Source of avatar imagery for interface mockups; check current availability and image licensing before production use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a27af25c-f698-8239-b431-81406f53bb70",
+      "col_1": "Placehold.co",
+      "col_2": "https://placehold.co/",
+      "col_3": "Generates simple placeholder images with configurable dimensions, colors, and text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5faf25c-f698-83fe-a648-812723ab351c",
+      "col_1": "Lorem Picsum",
+      "col_2": "https://picsum.photos/",
+      "col_3": "Provides random placeholder photographs at configurable image dimensions for prototypes and mockups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12caf25c-f698-8381-8946-01d974ca144d",
+      "col_1": "Lorem Ipsum",
+      "col_2": "https://www.lipsum.com/",
+      "col_3": "Generates traditional placeholder paragraphs for testing typography and page layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67daf25c-f698-827c-9540-81d20908e16e",
+      "col_1": "MSW (Mock Service Worker)",
+      "col_2": "https://mswjs.io/",
+      "col_3": "Intercepts network requests and returns controlled responses for frontend development and automated tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e5af25c-f698-8349-9684-81e815d3cb9b",
+      "col_1": "json-server",
+      "col_2": "https://github.com/typicode/json-server",
+      "col_3": "Creates a mock REST API from a JSON file for local frontend development and prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdfaf25c-f698-83fa-92fd-0131d92dd3c0",
+      "col_1": "Fishery",
+      "col_2": "https://github.com/thoughtbot/fishery",
+      "col_3": "Factory library for creating consistent, customizable test objects in JavaScript and TypeScript projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e2af25c-f698-825f-838b-8138f4ec2ab4",
+      "col_1": "Chance.js",
+      "col_2": "https://chancejs.com/",
+      "col_3": "JavaScript library for generating random names, addresses, numbers, dates, strings, and other sample values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-837e-9631-01eec286c9bc",
+      "col_1": "ReqRes",
+      "col_2": "https://reqres.in/",
+      "col_3": "API testing service for experimenting with HTTP requests and example user-related endpoints. Check current access and plan requirements before relying on it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b83af25c-f698-8398-99fb-01f1665dae14",
+      "col_1": "RandomUser",
+      "col_2": "https://randomuser.me/",
+      "col_3": "API for generating random user profiles with names, contact details, locations, and profile photos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "507af25c-f698-82e7-a092-01ae1b9788e4",
+      "col_1": "DummyJSON",
+      "col_2": "https://dummyjson.com/",
+      "col_3": "Fake REST API with sample products, users, posts, comments, authentication flows, and pagination for application prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b67af25c-f698-830c-84ee-81c4d3dc4d96",
+      "col_1": "JSONPlaceholder",
+      "col_2": "https://jsonplaceholder.typicode.com/",
+      "col_3": "Free fake REST API providing sample posts, users, comments, albums, and other resources for frontend testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e27af25c-f698-8261-9d0d-017592e323e8",
+      "col_1": "Mockaroo",
+      "col_2": "https://www.mockaroo.com/",
+      "col_3": "Generates customized datasets in formats such as CSV, JSON, SQL, and Excel using configurable field types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "605af25c-f698-83cc-92b8-81cb9eeaae78",
+      "col_1": "Faker.js",
+      "col_2": "https://fakerjs.dev/",
+      "col_3": "JavaScript and TypeScript library for generating realistic fake names, emails, addresses, dates, companies, and other test data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

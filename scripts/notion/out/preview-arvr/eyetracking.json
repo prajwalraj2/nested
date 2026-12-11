@@ -1,0 +1,117 @@
+{
+  "slug": "eyetracking",
+  "notionId": "420af25c-f698-803a-a2ee-febb6f3a3c77",
+  "dbId": "9f0af25c-f698-82f8-8236-0121986edcbd",
+  "pageId": "58381651-3cb6-4697-807a-980e518212c5",
+  "pageTitle": "Eye Tracking & Gaze Interaction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "23baf25c-f698-8369-9e29-81a954048f27",
+      "col_1": "Unity OpenXR Eye Gaze Interaction",
+      "col_2": "https://docs.unity.cn/Packages/com.unity.xr.openxr%401.13/manual/features/eyegazeinteraction.html",
+      "col_3": "Exposes eye-gaze pose data through Unity's OpenXR integration, enabling gaze-based pointing and selection on compatible hardware and runtimes.\n\n1.13.0",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b53af25c-f698-83f8-b821-817f2f3b96bc",
+      "col_1": "Apple ARKit for visionOS",
+      "col_2": "https://developer.apple.com/documentation/arkit",
+      "col_3": "Provides spatial input and tracking capabilities for visionOS applications. Developers should use Apple's supported interaction APIs rather than assume unrestricted access to raw eye-tracking data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b9af25c-f698-8275-81d5-81d7aeb9d417",
+      "col_1": "OpenXR Eye Gaze Interaction Extension",
+      "col_2": "https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html",
+      "col_3": "Standardizes gaze-pose input through XR_EXT_eye_gaze_interaction, enabling applications and compatible runtimes to communicate eye-gaze input through OpenXR.\n\nVarjo for developers\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9caf25c-f698-831c-a100-8185f8a2c6ee",
+      "col_1": "Varjo OpenXR Eye Tracking",
+      "col_2": "https://developer.varjo.com/docs/openxr/user-input",
+      "col_3": "Supports gaze-based input through Varjo's OpenXR runtime, allowing compatible applications to use eye gaze alongside controller and hand input.\n\nVarjo for developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "030af25c-f698-83a3-b145-01549d6a2b01",
+      "col_1": "Tobii XR SDK",
+      "col_2": "https://developer.tobii.com/xr/",
+      "col_3": "Developer resources for integrating eye tracking on supported Tobii-enabled XR hardware. Useful for gaze interaction, attention analysis, and research workflows; confirm current hardware and SDK compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-83a1-b436-81f0e328c97c",
+      "col_1": "Varjo Foveated Rendering",
+      "col_2": "https://developer.varjo.com/docs/v3.4.0/openxr/openxr",
+      "col_3": "Supports eye-tracking-driven rendering workflows on compatible Varjo hardware, helping prioritize visual detail around the user's gaze. This overlaps with Section 13.6, so use it here primarily as an example of gaze-enabled capability.\n\nVarjo for developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07eaf25c-f698-83a9-b81d-81516c539706",
+      "col_1": "Meta XR Eye Tracking APIs",
+      "col_2": "https://developers.meta.com/vr/documentation/unity/move-eye-tracking-interactions/",
+      "col_3": "Provides gaze pose data for targeting, pointing, and selection on supported Meta devices. Requires compatible hardware, runtime support, and user permission.\n\nMeta Horizon OS Developers\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

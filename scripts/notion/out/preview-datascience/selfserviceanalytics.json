@@ -1,0 +1,110 @@
+{
+  "slug": "selfserviceanalytics",
+  "notionId": "579af25c-f698-82be-bf71-81de6614f99a",
+  "dbId": "ce6af25c-f698-82a2-b2f3-017e766e593c",
+  "pageId": "a5b3891a-1593-45e9-80b6-2259f8b8a8a4",
+  "pageTitle": "Self-Service Analytics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4a8af25c-f698-82a8-a248-81cd653340ac",
+      "col_1": "Sigma Computing",
+      "col_2": "https://www.sigmacomputing.com/",
+      "col_3": "Spreadsheet-style analytics that works directly with cloud data warehouses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-82ef-bb64-0179a213e859",
+      "col_1": "ThoughtSpot",
+      "col_2": "https://www.thoughtspot.com/",
+      "col_3": "Search-driven and AI-assisted analytics for business users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9faf25c-f698-82c7-bb6d-0174fb164824",
+      "col_1": "Tableau",
+      "col_2": "https://www.tableau.com/",
+      "col_3": "Visual data exploration with drag-and-drop analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "298af25c-f698-8250-85c9-01c73e320dd1",
+      "col_1": "Microsoft Power BI",
+      "col_2": "https://powerbi.microsoft.com/",
+      "col_3": "Self-service reports, semantic models, and interactive dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f20af25c-f698-8224-81f7-01c18e3e7800",
+      "col_1": "Metabase",
+      "col_2": "https://www.metabase.com/",
+      "col_3": "Question builder and dashboards for users who may not know SQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43eaf25c-f698-8220-bf24-01e3baa0fc17",
+      "col_1": "Looker Studio",
+      "col_2": "https://lookerstudio.google.com/",
+      "col_3": "Browser-based dashboards and reports, particularly useful for Google data sources.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

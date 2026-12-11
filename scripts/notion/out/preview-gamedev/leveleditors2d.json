@@ -1,0 +1,117 @@
+{
+  "slug": "leveleditors2d",
+  "notionId": "128af25c-f698-8351-88d1-01d21fd81de6",
+  "dbId": "b4faf25c-f698-82da-acb8-8192a0a11679",
+  "pageId": "5dc6f2dd-b805-4e6f-9f87-636686345319",
+  "pageTitle": "2D Level Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d1faf25c-f698-828c-bf1c-01fc9a2b17d4",
+      "col_1": "GameMaker",
+      "col_2": "https://gamemaker.io/",
+      "col_3": "Room-based 2D level construction",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebeaf25c-f698-82ec-9378-817884da58c5",
+      "col_1": "LDtk",
+      "col_2": "https://ldtk.io/",
+      "col_3": "Modern 2D level design and structured level data",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01faf25c-f698-830e-a178-01c41084cad4",
+      "col_1": "Godot TileMapLayer",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/2d/using_tilemaps.html",
+      "col_3": "Tile-based level creation in Godot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3baf25c-f698-82d1-9736-01ecb8b56c5d",
+      "col_1": "Tiled",
+      "col_2": "https://www.mapeditor.org/",
+      "col_3": "General-purpose 2D tilemap and object-based level design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-8381-8764-015970f9a504",
+      "col_1": "RPG Maker",
+      "col_2": "https://www.rpgmakerweb.com/",
+      "col_3": "RPG maps and event-driven environments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "808af25c-f698-82d4-8e70-01a41341318b",
+      "col_1": "Unity Tilemap Editor",
+      "col_2": "https://docs.unity3d.com/Manual/class-Tilemap.html",
+      "col_3": "Tile-based level design in Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59baf25c-f698-83a5-b0bd-018cadd97109",
+      "col_1": "Ogmo Editor",
+      "col_2": "https://ogmo-editor-3.github.io/",
+      "col_3": "Custom-engine and framework-based 2D games",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

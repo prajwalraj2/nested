@@ -1,0 +1,138 @@
+{
+  "slug": "cloudstorage",
+  "notionId": "c33af25c-f698-831e-865a-81e7607d7083",
+  "dbId": "44eaf25c-f698-825e-8105-8145f75ae8cd",
+  "pageId": "577de242-1fbb-4870-881c-14683a05323b",
+  "pageTitle": "Cloud Storage & File Upload Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cc7af25c-f698-83cd-be3f-01a3bd1d5466",
+      "col_1": "Uploadcare Android",
+      "col_2": "https://uploadcare.com/",
+      "col_3": "Managed file-upload and media-processing service for handling user uploads, delivery, and image transformations. Check current Android SDK support and recommended integration methods before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-828d-88cd-01acbc5dbc67",
+      "col_1": "Firebase Cloud Storage",
+      "col_2": "https://firebase.google.com/docs/storage/android/start",
+      "col_3": "Android SDK for uploading and downloading files with Firebase integration. Supports upload progress, resumable transfers, and access control through security rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b95af25c-f698-82db-93c5-818e28ad2dee",
+      "col_1": "Amazon S3",
+      "col_2": "https://aws.amazon.com/s3/",
+      "col_3": "Scalable object storage for images, documents, videos, and other app files. Android apps can upload through AWS-supported SDKs or use backend-issued presigned URLs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd8af25c-f698-8377-9a52-01a167c6f3ec",
+      "col_1": "Cloudinary Android SDK",
+      "col_2": "https://cloudinary.com/documentation/android_integration",
+      "col_3": "Media management and delivery platform with image and video transformations, optimization, and upload workflows. Especially useful for apps that handle large volumes of user-generated media.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea2af25c-f698-828d-a15f-01e6434d4fcf",
+      "col_1": "AWS SDK for Kotlin",
+      "col_2": "https://docs.aws.amazon.com/sdk-for-kotlin/",
+      "col_3": "Kotlin SDK for accessing AWS services, including S3. Useful for Kotlin projects, but verify the supported Android runtime and dependency compatibility for your specific setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79faf25c-f698-8347-a0c5-816b8f546a86",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage",
+      "col_3": "Object storage for app assets and user files. Commonly accessed by Android apps through a secure backend or signed upload URLs rather than privileged service-account credentials embedded in the app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b4af25c-f698-8355-9de8-8119a66085f5",
+      "col_1": "Supabase Storage",
+      "col_2": "https://supabase.com/docs/guides/storage",
+      "col_3": "Object storage with buckets, access policies, and SDK integrations. Useful for apps already using Supabase authentication and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e43af25c-f698-82ac-8504-81db413a7881",
+      "col_1": "Backblaze B2 Cloud Storage",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Object storage compatible with S3 APIs. A potential option for cost-conscious file-storage workloads, typically accessed through a backend or short-lived authorized upload credentials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "189af25c-f698-82ad-9e01-014c083bc62d",
+      "col_1": "Appwrite Storage",
+      "col_2": "https://appwrite.io/docs/products/storage",
+      "col_3": "File storage integrated with Appwrite's authentication, permissions, and database services. Offers a convenient option for apps using Appwrite as their backend platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3caf25c-f698-8394-99b1-810f3a285a58",
+      "col_1": "MinIO",
+      "col_2": "https://min.io/",
+      "col_3": "S3-compatible object storage for self-hosted or private-cloud deployments. Useful when an organization needs greater control over where uploaded files are stored.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

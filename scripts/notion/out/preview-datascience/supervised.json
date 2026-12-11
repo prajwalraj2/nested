@@ -1,0 +1,110 @@
+{
+  "slug": "supervised",
+  "notionId": "7e7af25c-f698-821c-98d6-811f430df202",
+  "dbId": "aaaaf25c-f698-8350-970c-019d6dc83e25",
+  "pageId": "1bf35afc-db57-45dc-a0c0-945ff736e2ca",
+  "pageTitle": "Supervised Learning",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "816af25c-f698-821f-aa74-81ce720076eb",
+      "col_1": "LIBLINEAR",
+      "col_2": "https://www.csie.ntu.edu.tw/~cjlin/liblinear/",
+      "col_3": "Linear classification and regression for large, sparse datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c5af25c-f698-830b-b104-01c737dfba45",
+      "col_1": "XGBoost",
+      "col_2": "https://xgboost.ai/",
+      "col_3": "Boosted-tree classification and regression.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efcaf25c-f698-82d2-9904-012c296342fb",
+      "col_1": "LIBSVM",
+      "col_2": "https://www.csie.ntu.edu.tw/~cjlin/libsvm/",
+      "col_3": "Support vector classification and regression.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c36af25c-f698-8324-8578-01c2e0a36d09",
+      "col_1": "CatBoost",
+      "col_2": "https://catboost.ai/",
+      "col_3": "Supervised learning with strong categorical-variable support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d14af25c-f698-83ec-9c58-81173a658e53",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Implements linear models, decision trees, support vector machines, nearest neighbors, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0caf25c-f698-8310-8cf1-811800f3d4e4",
+      "col_1": "LightGBM",
+      "col_2": "https://lightgbm.readthedocs.io/",
+      "col_3": "Fast tree-based supervised learning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

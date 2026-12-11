@@ -1,0 +1,110 @@
+{
+  "slug": "shipmenttracking",
+  "notionId": "83faf25c-f698-82dc-83c4-0145dfbb2e77",
+  "dbId": "9e9af25c-f698-826c-b353-81e9e1be39c5",
+  "pageId": "79a7d110-f3e5-43ed-a45c-8d5bc42c0b28",
+  "pageTitle": "International Shipment & Container Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c35af25c-f698-828a-91cd-015040c0dddd",
+      "col_1": "ShipsGo",
+      "col_2": "https://shipsgo.com/ocean",
+      "col_3": "Multi-carrier ocean container tracking across 160+ shipping lines, with shipment milestones, vessel information, ETA, delay alerts, email notifications and API integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "479af25c-f698-83cc-9697-813341f32f99",
+      "col_1": "Track-Trace",
+      "col_2": "https://www.track-trace.com/container",
+      "col_3": "Simple container lookup tool that identifies the shipping line and directs users to the relevant carrier tracking information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d4af25c-f698-82be-8182-8185e0d0ee97",
+      "col_1": "GoComet Container Tracking",
+      "col_2": "https://www.gocomet.com/online-container-tracking",
+      "col_3": "India-origin logistics platform offering multi-carrier container tracking, shipment dashboards, ETA updates and email/mobile notifications. Supports container, MBL, booking and other shipment references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17daf25c-f698-822e-a2e7-01e86284ecfe",
+      "col_1": "TraceContainer",
+      "col_2": "https://www.tracecontainer.com/",
+      "col_3": "Online container lookup across 200+ shipping lines, with a browser extension for detecting container numbers in Bills of Lading and other documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dbaf25c-f698-83ca-8672-8122e93215c9",
+      "col_1": "SeaRates Tracking System",
+      "col_2": "https://www.searates.com/tracking/",
+      "col_3": "International container tracking by container number, Bill of Lading or booking number, with vessel and route information, shipment events and notifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b79af25c-f698-8320-9e4a-810b57e76b6a",
+      "col_1": "Terminal49",
+      "col_2": "https://terminal49.com/",
+      "col_3": "Container visibility platform combining ocean carrier, terminal, vessel and rail information, with shipment milestones and automated tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

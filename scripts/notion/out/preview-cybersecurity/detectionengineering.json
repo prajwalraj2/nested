@@ -1,0 +1,98 @@
+{
+  "slug": "detectionengineering",
+  "notionId": "169af25c-f698-8307-b463-8150fdb2ad10",
+  "dbId": "5e0af25c-f698-8227-8430-81bf577b94a7",
+  "pageId": "186ed5a1-6294-4906-9ded-1f5703dc028f",
+  "pageTitle": "Detection Engineering & Rule Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ad6af25c-f698-830b-be31-815f3dd6edbc",
+      "col_1": "Elastic Detection Rules",
+      "col_2": "https://github.com/elastic/detection-rules",
+      "col_3": "Repository of detection rules and supporting tools for developing, testing, validating, and maintaining detections for Elastic Security.\n\nelastic/detection-rules · GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eedaf25c-f698-8289-9d7f-8199f9efaf04",
+      "col_1": "Uncoder AI",
+      "col_2": "https://socprime.com/uncoder-ai/",
+      "col_3": "Detection engineering workspace for creating, translating, explaining, and optimizing detection queries across supported security platforms.\n\nSOC Prime\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24eaf25c-f698-83d7-8c75-012e22ddfe85",
+      "col_1": "Splunk Security Content",
+      "col_2": "https://github.com/splunk/security_content",
+      "col_3": "Collection of analytic stories, detection searches, and supporting content mapped to frameworks such as MITRE ATT&CK.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47eaf25c-f698-821d-b53a-01e7252d8824",
+      "col_1": "Sigma",
+      "col_2": "https://github.com/SigmaHQ/sigma",
+      "col_3": "Open detection-rule format for describing security events in a platform-independent way, allowing rules to be adapted for different SIEM systems.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48caf25c-f698-82f7-82df-813278634b27",
+      "col_1": "Chainsaw",
+      "col_2": "https://github.com/WithSecureLabs/chainsaw",
+      "col_3": "Fast tool for searching Windows forensic artefacts and applying Sigma detection rules to Windows event logs. Useful for testing detections against collected logs.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

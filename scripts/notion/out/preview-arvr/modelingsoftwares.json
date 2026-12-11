@@ -1,0 +1,124 @@
+{
+  "slug": "modelingsoftwares",
+  "notionId": "420af25c-f698-80a0-b23c-d8a191fb95f5",
+  "dbId": "e83af25c-f698-82f5-bf0e-0100582f9247",
+  "pageId": "f6cf5cbd-67f1-408e-aa1a-c3e4cafbe357",
+  "pageTitle": "3D Modeling & Sculpting Software",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "21aaf25c-f698-830f-a20d-012f2ade3c2b",
+      "col_1": "Wings 3D",
+      "col_2": "https://www.wings3d.com/",
+      "col_3": "Free, open-source subdivision modeler for creating and editing polygonal 3D objects. A lightweight option for learning foundational modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4eaf25c-f698-827e-9625-015bb869dca5",
+      "col_1": "Cinema 4D",
+      "col_2": "https://www.maxon.net/en/cinema-4d",
+      "col_3": "3D modeling and animation software suited to motion-design assets, product visuals, and stylized objects for immersive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59daf25c-f698-823b-9108-812e555a746a",
+      "col_1": "Autodesk Maya",
+      "col_2": "https://www.autodesk.com/products/maya/overview",
+      "col_3": "Professional 3D modeling and animation software used to create detailed assets and production-ready models for real-time applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "867af25c-f698-83b3-ab10-810517129590",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Free, open-source 3D suite for modeling, sculpting, UV mapping, and asset preparation. An excellent starting point for XR developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cbaf25c-f698-83de-ab43-814c3d435431",
+      "col_1": "Modo",
+      "col_2": "https://www.foundry.com/products/modo",
+      "col_3": "Polygonal modeling and 3D content-creation software known for hard-surface modeling, product design, and asset development. Check current licensing and support before adopting it for a new pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "912af25c-f698-8220-b475-0133db2746a9",
+      "col_1": "Autodesk 3ds Max",
+      "col_2": "https://www.autodesk.com/products/3ds-max/overview",
+      "col_3": "Professional modeling software suited to hard-surface objects, props, architectural assets, and detailed 3D scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5aaf25c-f698-82f8-8c3a-0131d0c8e217",
+      "col_1": "ZBrush",
+      "col_2": "https://www.maxon.net/en/zbrush",
+      "col_3": "Digital sculpting software for highly detailed characters, creatures, organic forms, and surface details that can later be baked onto optimized XR models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aaeaf25c-f698-829b-9a27-01a7ca46ed5d",
+      "col_1": "Meshmixer",
+      "col_2": "https://meshmixer.com/",
+      "col_3": "Mesh editing utility for combining, repairing, and preparing 3D models. Useful for cleanup tasks, although it is a legacy tool rather than a primary modern modeling suite.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 3
+}

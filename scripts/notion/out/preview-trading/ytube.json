@@ -1,0 +1,708 @@
+{
+  "slug": "ytube",
+  "notionId": "f40af25c-f698-8325-8c82-014c02b52875",
+  "dbId": "481af25c-f698-8287-8459-8153cb898b4c",
+  "pageId": "2ebc550a-aadb-43b9-90db-258f3af431d7",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 78,
+      "total": 78,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 78,
+      "total": 78,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 78,
+      "total": 78,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 78,
+      "total": 78,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "908af25c-f698-8265-b37c-81e2243f562e",
+      "col_1": "TraderTV Live",
+      "col_2": "https://www.youtube.com/@TraderTVLive",
+      "col_3": "English",
+      "col_4": "Live market coverage and trading talk shows for active traders and investors.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c01af25c-f698-828b-87ea-816e6ef72ea8",
+      "col_1": "TraderNick",
+      "col_2": "https://www.youtube.com/@TraderNick",
+      "col_3": "English",
+      "col_4": "Forex Trading | Futures Trading | Technical Analysis | Price Action | Live Trading | Trading Strategies | Market Analysis | Risk Management | Trading Psychology | Trading Education",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1e1af25c-f698-82a5-920b-015af748d251",
+      "col_1": "Zerodha Varsity",
+      "col_2": "https://www.youtube.com/@varsitybyzerodha",
+      "col_3": "English",
+      "col_4": "Varsity is an extensive and in-depth collection of stock market and financial lessons created by Karthik Rangappa at Zerodha. It is openly accessible to everyone and is one of the largest financial education resources on the web. This channel is the video version of Varsity.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c5baf25c-f698-82bf-8b9b-0133103177d4",
+      "col_1": "TheChartGuys",
+      "col_2": "https://www.youtube.com/@ChartGuys",
+      "col_3": "English",
+      "col_4": "Technical analysis videos on chart patterns, momentum, and stock market trends.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e81af25c-f698-830b-866a-01f216f5ec70",
+      "col_1": "Yahoo Finance",
+      "col_2": "https://www.youtube.com/@YahooFinance",
+      "col_3": "English",
+      "col_4": "Stock Market News | Market Analysis | Investing | Business News | Economic News | Earnings | Market Trends | Expert Interviews | Financial News",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e1daf25c-f698-8342-9b51-015b26f37195",
+      "col_1": "The Trading Channel",
+      "col_2": "https://www.youtube.com/@thetradingchannel",
+      "col_3": "English",
+      "col_4": "Videos on trading strategies and technical analysis, often tested and explained step by step.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "921af25c-f698-830a-9f55-816d47e97130",
+      "col_1": "Vivek Bajaj",
+      "col_2": "https://www.youtube.com/@VivekBajaj",
+      "col_3": "Hindi",
+      "col_4": "Podcast with Investors and Traders | Total Trading Knowledge | Free Investing Courses | Trading Strategies | Investig Ideas | Option Trading Course",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7e4af25c-f698-83be-9302-019ac289cd30",
+      "col_1": "The Plain Bagel",
+      "col_2": "https://www.youtube.com/@ThePlainBagel",
+      "col_3": "English",
+      "col_4": "Accessible explanations of investing, personal finance, financial markets, and economics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "008af25c-f698-8280-a4bc-01a827305746",
+      "col_1": "Verified Investing",
+      "col_2": "https://www.youtube.com/@verifiedinvesting",
+      "col_3": "English",
+      "col_4": "Investing education and market analysis aimed at long-term investors.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c8faf25c-f698-83f5-aa93-01ff941b1b1d",
+      "col_1": "The Money Guy Show",
+      "col_2": "https://www.youtube.com/@MoneyGuyShow",
+      "col_3": "English",
+      "col_4": "Wealth building, retirement investing, financial planning, and long-term investing principles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8a8af25c-f698-8247-9952-01cc3fd82b4d",
+      "col_1": "Upstox",
+      "col_2": "https://www.youtube.com/@UpstoxOfficial",
+      "col_3": "Hindi",
+      "col_4": "Nifty & Banknifty Analysis | IPO | Investing | Trading | Mutual Funds Simplified | Taxes",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "68aaf25c-f698-8242-afc5-817a859bf9d4",
+      "col_1": "The Investor's Podcast",
+      "col_2": "https://www.youtube.com/@TheInvestorsPodcastShow",
+      "col_3": "English",
+      "col_4": "Podcast network on value investing, markets, and business, with long-form interviews and analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "600af25c-f698-8258-a93f-012e1ef06fb2",
+      "col_1": "Two Cents",
+      "col_2": "https://www.youtube.com/@TwoCentsPBS",
+      "col_3": "English",
+      "col_4": "Personal finance education covering saving, investing, debt, and money management.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9bfaf25c-f698-8383-b37c-81637bfe1241",
+      "col_1": "tastylive",
+      "col_2": "https://www.youtube.com/@tastyliveshow",
+      "col_3": "English",
+      "col_4": "Financial network with shows on options and futures trading, market commentary, and strategy segments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d86af25c-f698-82dc-96ce-015345d5d37b",
+      "col_1": "TradingView",
+      "col_2": "https://www.youtube.com/@TradingView",
+      "col_3": "English",
+      "col_4": "Official channel of the TradingView charting platform, with tutorials, feature demos, and market commentary.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7d5af25c-f698-83d3-81f6-0114ba845383",
+      "col_1": "Sunil Minglani",
+      "col_2": "https://www.youtube.com/@SunilMinglani",
+      "col_3": "Hindi",
+      "col_4": "Hindi videos on stock market investing and trading basics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e5daf25c-f698-8256-8504-01c7baf8b5a5",
+      "col_1": "Trading Chanakya",
+      "col_2": "https://www.youtube.com/@TradingChanakya",
+      "col_3": "Hindi",
+      "col_4": "Hindi trading education covering technical analysis and trading strategies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b9aaf25c-f698-8280-94d0-8105281c543a",
+      "col_1": "Steve | Call to Leap",
+      "col_2": "https://www.youtube.com/@CalltoLeap",
+      "col_3": "English",
+      "col_4": "Personal Finance | Investing | Stock Market | Financial Independence | Wealth Building | Money Management | Retirement Planning | Passive Income | Building Wealth | Investment Education",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3bfaf25c-f698-8332-bf25-81719e572b71",
+      "col_1": "SMB Capital",
+      "col_2": "https://www.youtube.com/@smbcapital",
+      "col_3": "English",
+      "col_4": "Trading lessons and trader interviews from a proprietary trading firm, focused on discretionary day trading.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "09faf25c-f698-820a-a9a1-81f5411a4218",
+      "col_1": "Malkansview",
+      "col_2": "https://www.youtube.com/@Malkansview1",
+      "col_3": "Hindi",
+      "col_4": "Time cycle trading | Nifty & Banknifty analysis | Tranding Psychology | Tutorials on Trading Indicators | Trading Patterns | Quadrants of Trading |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "be5af25c-f698-83a1-b80f-81ede3108aa4",
+      "col_1": "Pranjal kamra",
+      "col_2": "https://www.youtube.com/c/PranjalKamra",
+      "col_3": "Hindi",
+      "col_4": "Videos on Long-term Investing | Trading | Mutual Funds | Budget Analysis | Long-term Investing",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b14af25c-f698-82e1-902d-81505bfd8253",
+      "col_1": "Sky View Trading",
+      "col_2": "https://www.youtube.com/@skyviewtrading",
+      "col_3": "English",
+      "col_4": "Chart analysis and trading strategy videos for active traders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4a0af25c-f698-8302-9be5-011275c241e7",
+      "col_1": "Live Traders",
+      "col_2": "https://www.youtube.com/@Live.Traders",
+      "col_3": "English",
+      "col_4": "Live trading sessions and market commentary for active traders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fa3af25c-f698-82b1-9b3d-016ac283a438",
+      "col_1": "PowerOF Stock",
+      "col_2": "https://www.youtube.com/@POWEROFSTOCKSBySubasish",
+      "col_3": "Hindi",
+      "col_4": "Daily Market Analysis | Stock Analysis | Option Buying Course | Advance Option Strategy",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "16daf25c-f698-825b-b6f0-01d22ea45253",
+      "col_1": "Sensibull Hindi",
+      "col_2": "https://www.youtube.com/@SensibullHindi",
+      "col_3": "Hindi",
+      "col_4": "Option Trading Analysis | Future & Option Trading analysis | Future Analysis |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "223af25c-f698-8305-a7b7-819d37f9194a",
+      "col_1": "Learn to Invest - Investors Grow",
+      "col_2": "https://www.youtube.com/@learntoinvest",
+      "col_3": "English",
+      "col_4": "Introductory investing lessons covering stock market basics for beginners.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1bfaf25c-f698-822b-a25c-016d67b5811d",
+      "col_1": "Power of Stocks",
+      "col_2": "https://www.youtube.com/@POWEROFSTOCKSBySubasish",
+      "col_3": "Hindi",
+      "col_4": "Daily Market Analysis | Stock Analysis | Option Buying Course | Advance Option Strategy",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "613af25c-f698-82b5-aa6f-01078ea89c24",
+      "col_1": "Ryan Scribner",
+      "col_2": "https://youtube.com/@RyanScribner",
+      "col_3": "English",
+      "col_4": "Ryan Scribner provides content on personal finance, investing, stock market basics, side hustles, passive income, and achieving financial independence.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "174af25c-f698-828f-9077-814784f6467e",
+      "col_1": "Justin Bennett",
+      "col_2": "https://www.youtube.com/@JustinBennettfx",
+      "col_3": "English",
+      "col_4": "Forex Trading | Price Action Trading | Smart Money Concepts | Technical Analysis | Market Structure | Trading Strategies | Risk Management | Weekly Market Analysis | Trading Psychology | Trading Education",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a4daf25c-f698-826d-81dc-018dd6511606",
+      "col_1": "Paul - Masterpiece Finance",
+      "col_2": "https://www.youtube.com/@MasterpieceFinance",
+      "col_3": "English",
+      "col_4": "Index Funds | ETFs | Roth IRA | Retirement Planning | Stock Market | Passive Investing | Money Management | Financial Independence",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b93af25c-f698-8292-81d0-8131783f8504",
+      "col_1": "Ross Cameron - Warrior Trading",
+      "col_2": "https://www.youtube.com/@DaytradeWarrior",
+      "col_3": "English",
+      "col_4": "Day trading education from Warrior Trading, centered on momentum stocks, with live trading recaps.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "94daf25c-f698-83ce-884d-81f7ae0f26d2",
+      "col_1": "Joseph Carlson After Hours",
+      "col_2": "https://www.youtube.com/@JosephCarlsonAfterHours",
+      "col_3": "English",
+      "col_4": "Conversations on dividend growth and long-term investing, with portfolio updates and stock market discussion.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "567af25c-f698-83ed-ba0a-81f31a0360c8",
+      "col_1": "Patrick Boyle",
+      "col_2": "https://www.youtube.com/@PBoyle",
+      "col_3": "English",
+      "col_4": "Financial markets, hedge funds, investing, economics, and analysis of market events.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2c9af25c-f698-83c5-a11d-0181a56f0601",
+      "col_1": "Rob Berger",
+      "col_2": "https://www.youtube.com/@rob_berger",
+      "col_3": "English",
+      "col_4": "Personal finance and investing guidance on retirement planning, portfolios, and index funds.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "657af25c-f698-8373-86c0-8164cfe1b010",
+      "col_1": "Investors way",
+      "col_2": "https://www.youtube.com/@investorsway",
+      "col_3": "Hindi",
+      "col_4": "Sectorial analysis | RBI rules | IPO | Trading App Full analysis | Mutual Funds | Stock Fundamental Analysis",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9a3af25c-f698-83dd-a5ec-012efb3af69c",
+      "col_1": "Optionables",
+      "col_2": "https://www.youtube.com/@optionables",
+      "col_3": "Hindi",
+      "col_4": "Option Strategy | Option Buying & Selling | Open Interest | Trading Analysis | Crypto Trading | Option Strategy",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bd4af25c-f698-82e0-bd05-01bf169299f3",
+      "col_1": "Ricky Gutierrez",
+      "col_2": "https://www.youtube.com/@RickyGutierrezz",
+      "col_3": "English",
+      "col_4": "Trading education and market breakdowns for newer and active traders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b92af25c-f698-825b-bb1b-01a6ba9e3729",
+      "col_1": "Martik Finance",
+      "col_2": "https://www.youtube.com/@MartikFinance",
+      "col_3": "English",
+      "col_4": "Martik Finance focuses on long-term investing, stock market analysis, ETFs, dividend investing, portfolio building, and wealth creation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "88eaf25c-f698-8372-a9e1-81f814178795",
+      "col_1": "Option Alpha",
+      "col_2": "https://www.youtube.com/@OptionAlpha",
+      "col_3": "English",
+      "col_4": "Options trading education covering strategies, backtests, and automated trading.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "12daf25c-f698-83f1-b10f-011aa5f9a354",
+      "col_1": "Rayner Teo",
+      "col_2": "https://www.youtube.com/@tradingwithrayner",
+      "col_3": "English",
+      "col_4": "Price action trading education covering strategies, risk management, and trader mindset.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6d8af25c-f698-835c-9c93-01f9030d77be",
+      "col_1": "Markets by Zerodha Hindi",
+      "col_2": "https://www.youtube.com/@marketsbyzerodhahindi",
+      "col_3": "Hindi",
+      "col_4": "Hindi version of Zerodha's markets channel, with investing explainers and market discussions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a5daf25c-f698-83c9-a894-8129f05b64c4",
+      "col_1": "Nitin Bhatia",
+      "col_2": "https://www.youtube.com/@NitinBhatia",
+      "col_3": "Hindi",
+      "col_4": "Hindi videos on stock market and trading education.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6a8af25c-f698-83db-9739-01f5d7810b65",
+      "col_1": "projectfinance",
+      "col_2": "https://www.youtube.com/@projectoption",
+      "col_3": "English",
+      "col_4": "Options trading education covering strategies, volatility, and trade examples.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d48af25c-f698-8295-8509-81e59007750d",
+      "col_1": "Markets by Zerodha",
+      "col_2": "https://www.youtube.com/@marketsbyzerodha",
+      "col_3": "English",
+      "col_4": "Zerodha's channel with explainers on markets, investing, and the Indian financial system, plus interviews and discussions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "450af25c-f698-833b-8135-8178d3c26779",
+      "col_1": "Neeraj joshi",
+      "col_2": "https://www.youtube.com/@Neerajjoshi",
+      "col_3": "Hindi",
+      "col_4": "Hindi videos teaching stock market investing and trading concepts.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3f8af25c-f698-8280-aa40-010f28662f46",
+      "col_1": "Prateek Singh - LearnApp",
+      "col_2": "https://www.youtube.com/@PrateekSinghLearnApp",
+      "col_3": "Hindi",
+      "col_4": "Finance Knowledge | Videos on Investing | Trading for Everyone | Basic Trading Courses | IPO | Mutual Funds | LearnAPP Trading",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a76af25c-f698-8255-b6f7-01a4a8399443",
+      "col_1": "Marketfeed",
+      "col_2": "https://www.youtube.com/@marketfeedbyShariqueSamsudheen",
+      "col_3": "English",
+      "col_4": "Stock market content every single day | Stock Market Analysis | Personal Finances | Intraday Trading Tips | Stock Market Analysis |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d1caf25c-f698-836f-aab7-81d9b3be37cf",
+      "col_1": "Moneycontrol",
+      "col_2": "https://www.youtube.com/@moneycontrol",
+      "col_3": "Hindi",
+      "col_4": "Indian financial news channel with stock market updates, expert interviews, and market analysis.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "edaaf25c-f698-825a-9364-017c72dffeba",
+      "col_1": "BWB - Business With Brian",
+      "col_2": "https://www.youtube.com/@BusinessWithBrian",
+      "col_3": "English",
+      "col_4": "Stock Market Investing | Stock Picks | Business Analysis | Long-Term Investing | Portfolio Building | AI Stocks | ETFs | Market Trends | Personal Finance",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1ceaf25c-f698-820f-b5b5-015c02c9ebe6",
+      "col_1": "Investor's Business Daily",
+      "col_2": "https://www.youtube.com/@investorsbusinessdaily",
+      "col_3": "English",
+      "col_4": "Channel of the US financial news publisher, with market analysis, stock-picking methods, and investing education.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d06af25c-f698-8269-b560-01733ab9162f",
+      "col_1": "Everything Money",
+      "col_2": "https://www.youtube.com/@EverythingMoney",
+      "col_3": "English",
+      "col_4": "Personal finance and investing videos on saving, investing, and building wealth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0bcaf25c-f698-83db-96ee-011719eb67a7",
+      "col_1": "Brian Feroldi",
+      "col_2": "https://www.youtube.com/@BrianFeroldiYT",
+      "col_3": "English",
+      "col_4": "Plain-language lessons on how stocks, businesses, and financial statements work, aimed at newer investors.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c45af25c-f698-829b-985e-819849c3c88b",
+      "col_1": "Invest Aaj For Kal",
+      "col_2": "https://www.youtube.com/@InvestAajForKal",
+      "col_3": "Hindi",
+      "col_4": "Videos on Trading & Investing | Detailed Option Course | SIP | Mutual Funds | Stock Market Masterclass | International Investing",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6f5af25c-f698-82be-8cec-8188a9f20591",
+      "col_1": "Elearnmarkets by StockEdge",
+      "col_2": "https://www.youtube.com/@Elearnmarkets",
+      "col_3": "English",
+      "col_4": "Mutual Funds | SME Stock Investing | Podcast on Investing & Trading | Option Trading Strategies | Long-term Investing | Swing Trading",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3d2af25c-f698-8214-a3b8-8127d29392b8",
+      "col_1": "Ben Felix",
+      "col_2": "https://www.youtube.com/@BenFelixCSI",
+      "col_3": "English",
+      "col_4": "Evidence-based investing, portfolio construction, asset allocation, and financial research.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d79af25c-f698-8303-b759-013cb3c1a978",
+      "col_1": "InTheMoney",
+      "col_2": "https://www.youtube.com/@InTheMoneyAdam",
+      "col_3": "English",
+      "col_4": "Options and stock market education, with trade ideas and explanations of strategies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3ffaf25c-f698-83ba-baf1-8142f5773688",
+      "col_1": "Dividend Data",
+      "col_2": "https://www.youtube.com/@DividendData",
+      "col_3": "English",
+      "col_4": "Dividend growth investing channel with weekly dividend income updates, stock watchlists, and analysis of dividend stocks.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cfcaf25c-f698-8390-8ff5-01b20b2b7db5",
+      "col_1": "Be Sensibull",
+      "col_2": "https://www.youtube.com/@BeSensibull",
+      "col_3": "English",
+      "col_4": "Everyday Nifty & Banknifty analysis | Option Trading Courses | Market Analysis | Paper Trading | Market News |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "85aaf25c-f698-82d7-be81-8170aec41b5b",
+      "col_1": "Humphrey Yang",
+      "col_2": "https://www.youtube.com/@humphrey",
+      "col_3": "English",
+      "col_4": "Beginner-friendly personal finance, investing concepts, and explanations of financial products.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f14af25c-f698-8308-9734-81f398598cab",
+      "col_1": "Danny Sully",
+      "col_2": "https://www.youtube.com/@DannySully",
+      "col_3": "English",
+      "col_4": "Personal Finance | Investing | High-Yield Savings | Brokerage Accounts | Retirement Planning | Credit Cards | ETFs | Money Management | Financial Education | Wealth Building",
+      "targetCountries": "US"
+    },
+    {
+      "id": "834af25c-f698-8233-91a7-814e3cf8a43c",
+      "col_1": "Aswath Damodaran",
+      "col_2": "https://www.youtube.com/@AswathDamodaranonValuation",
+      "col_3": "English",
+      "col_4": "Lectures and market commentary from NYU Stern's finance professor, known for his work on company valuation and corporate finance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bf4af25c-f698-83eb-8f76-0198930efc15",
+      "col_1": "Humphrey Yang",
+      "col_2": "https://www.youtube.com/@humphrey",
+      "col_3": "English",
+      "col_4": "Humphrey Yang provides beginner-friendly content on personal finance, investing, budgeting, credit cards, and building long-term wealth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "04baf25c-f698-825b-b713-01c1f1aa678a",
+      "col_1": "Craig Percoco",
+      "col_2": "https://www.youtube.com/@craig_percoco",
+      "col_3": "English",
+      "col_4": "Day Trading | Stock Trading | Trading Strategies | Technical Analysis | Trading Tutorials | Beginner Trading Courses | Crypto Investing | Risk Management | Market Psychology | Trading Education",
+      "targetCountries": "US"
+    },
+    {
+      "id": "792af25c-f698-82a9-b266-0197eb1c80f1",
+      "col_1": "Asset Yogi",
+      "col_2": "https://www.youtube.com/c/AssetYogi",
+      "col_3": "Hindi",
+      "col_4": "Asset Yogi is your complete Finance Guide. Everything about money, investments & business is explained in the easiest way.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "51aaf25c-f698-820b-a3a3-0195c87fdb03",
+      "col_1": "Humbled Trader",
+      "col_2": "https://www.youtube.com/@HumbledTraderOfficial",
+      "col_3": "English",
+      "col_4": "Day trading and swing trading education, backed by a trader community and the creator's own stock scanner.",
+      "targetCountries": "CA, US"
+    },
+    {
+      "id": "392af25c-f698-83ab-ac78-816a25d940c4",
+      "col_1": "ClearValue Tax",
+      "col_2": "https://youtube.com/@clearvaluetax9382",
+      "col_3": "English",
+      "col_4": "ClearValue Tax provides educational content on personal finance, investing, taxes, retirement planning, and major economic and financial developments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6f6af25c-f698-820c-8cb4-818d97d5d026",
+      "col_1": "Anant Ladha",
+      "col_2": "https://www.youtube.com/@anantladhaofficial",
+      "col_3": "Hindi",
+      "col_4": "Hindi-language videos on stock market investing, personal finance, and business topics.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "553af25c-f698-8363-9c9f-01c1d604cd6d",
+      "col_1": "Groww",
+      "col_2": "https://www.youtube.com/c/Groww",
+      "col_3": "Hindi",
+      "col_4": "Investing Strategy | Podcast with Ivestors & Traders | Mutual Funds | Ulips | Stock sector analysis | Finance knowledge in various languages",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "06faf25c-f698-83b0-acd0-816ae25233e3",
+      "col_1": "Charles Schwab",
+      "col_2": "https://www.youtube.com/@CharlesSchwab",
+      "col_3": "English",
+      "col_4": "Investing fundamentals, retirement planning, market education, and investor guidance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e8baf25c-f698-8259-89c7-018ee6c069b2",
+      "col_1": "Akshat Shrivastava",
+      "col_2": "https://www.youtube.com/@AkshatZayn",
+      "col_3": "English",
+      "col_4": "Videos on Personal Finances | Investing | Stock Analysis | Mutual Funds | Stock Sector |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fb1af25c-f698-8335-8e9c-01bd4af9d87f",
+      "col_1": "Goela School of Finance LLP",
+      "col_2": "https://www.youtube.com/@goela",
+      "col_3": "English",
+      "col_4": "Videos on Fundamental Analysis | Stock Analysis | Investing & Trading | Scam Analysis | Budget Analysis",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "36aaf25c-f698-8239-a9e9-0149dd616d14",
+      "col_1": "Carmine Rosato",
+      "col_2": "https://www.youtube.com/@carmine_rosato",
+      "col_3": "English",
+      "col_4": "Trading education for beginners from the founder of InvestiTrade, covering supply and demand zones, order flow, and price action.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "553af25c-f698-828d-9223-8174b73d8f31",
+      "col_1": "Adam Khoo",
+      "col_2": "https://www.youtube.com/@AdamKhoo",
+      "col_3": "English",
+      "col_4": "Singapore-based entrepreneur and trader teaching investing, trading, business, and personal development.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "582af25c-f698-8287-93d2-812ea77aafab",
+      "col_1": "FinnovationZ by Prasad",
+      "col_2": "https://www.youtube.com/@namaskarprasad",
+      "col_3": "Hindi",
+      "col_4": "Fundamental analysis | Trading | Business Case-studies | Stockmarket analysis | Mutual Funds | Scam Analysis",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "76caf25c-f698-83d5-902d-011577bac852",
+      "col_1": "CapitalZone",
+      "col_2": "https://www.youtube.com/@CapitalZone",
+      "col_3": "English",
+      "col_4": "Option Strategy | Option analysis | Tutorials on Option Trading | Intraday Course | Expiry Trading",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f67af25c-f698-823d-896a-013cb3b4568f",
+      "col_1": "A Digital Blogger",
+      "col_2": "https://www.youtube.com/@ADigitalBlogger",
+      "col_3": "Hindi",
+      "col_4": "Podcast with Traders & Investors | Scams on Trading | SEBI Rules | Trading Psychology | News of Stockmarket",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fe4af25c-f698-837f-9a45-01e05a43d338",
+      "col_1": "CA Rachana Phadke Ranade",
+      "col_2": "https://www.youtube.com/@CARachanaRanade",
+      "col_3": "English",
+      "col_4": "Rachana Ranade provides beginner-friendly tutorials on the stock market, technical analysis, and personal finance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1deaf25c-f698-83d8-8c2f-01bf4c58aa96",
+      "col_1": "Fidelity Investments",
+      "col_2": "https://www.youtube.com/@fidelityinvestments",
+      "col_3": "English",
+      "col_4": "Financial education, market insights, investment concepts, and retirement planning.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

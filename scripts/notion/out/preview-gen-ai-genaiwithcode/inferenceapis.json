@@ -1,0 +1,138 @@
+{
+  "slug": "inferenceapis",
+  "notionId": "11eaf25c-f698-8202-bcbf-01b980199fe6",
+  "dbId": "a7baf25c-f698-8268-a2b7-019029d7106f",
+  "pageId": "c121d6dc-cf87-4108-b1c3-40c1ce407182",
+  "pageTitle": "Open-model inference APIs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "245af25c-f698-837c-aea0-017294434ab6",
+      "col_1": "Hugging Face Inference Providers",
+      "col_2": "https://huggingface.co/docs/inference-providers",
+      "col_3": "Access models from multiple inference providers through Hugging Face's unified interface and SDKs. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1eaaf25c-f698-83be-ace7-811846138fa4",
+      "col_1": "Cerebras Inference",
+      "col_2": "https://www.cerebras.ai/inference",
+      "col_3": "High-throughput inference service for supported language models using Cerebras systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79caf25c-f698-828b-899c-01e5f0f08f26",
+      "col_1": "Public AI",
+      "col_2": "https://publicai.co/",
+      "col_3": "Explore hosted inference for open models through a provider focused on accessible AI infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f92af25c-f698-8314-a086-0129a606f429",
+      "col_1": "DeepInfra",
+      "col_2": "https://deepinfra.com/",
+      "col_3": "Hosted inference APIs for open models across language and other supported AI tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "120af25c-f698-837b-9d78-01636953d78a",
+      "col_1": "GroqCloud",
+      "col_2": "https://console.groq.com/",
+      "col_3": "Low-latency inference APIs for supported open models, useful for responsive applications and agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bcaf25c-f698-821b-85c3-81e843194bf3",
+      "col_1": "Featherless AI",
+      "col_2": "https://featherless.ai/",
+      "col_3": "Access a broad catalog of open-weight language models through hosted inference APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "252af25c-f698-8336-af31-8159430e7c08",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Run published models through APIs without managing the underlying deployment infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-833a-9ea1-01d3b1b90d19",
+      "col_1": "Novita AI",
+      "col_2": "https://novita.ai/",
+      "col_3": "Hosted APIs for open-source LLMs and generative image and video models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "830af25c-f698-836d-affd-0175eaa24f80",
+      "col_1": "Fireworks AI",
+      "col_2": "https://fireworks.ai/",
+      "col_3": "Fast hosted inference for open models, including language and multimodal models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "618af25c-f698-8325-8061-8119c69235d5",
+      "col_1": "Together AI",
+      "col_2": "https://www.together.ai/",
+      "col_3": "Hosted inference for open models, with APIs for language, image, and other generative AI workloads.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,124 @@
+{
+  "slug": "localization",
+  "notionId": "41faf25c-f698-80f6-95e6-fa25caf3b30e",
+  "dbId": "f65af25c-f698-83a9-b026-01f5d575f6aa",
+  "pageId": "9c7589ff-bec3-4282-987a-925f38e6234f",
+  "pageTitle": "Localization, Multilingual Storefronts & Currency Display",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ebbaf25c-f698-8296-ad1e-01621d26cd82",
+      "col_1": "WooCommerce Multilingual & Multicurrency",
+      "col_2": "https://wpml.org/documentation/related-projects/woocommerce-multilingual/",
+      "col_3": "WPML tools for multilingual WooCommerce stores and multi-currency features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c6af25c-f698-820d-bcec-816bb02e0822",
+      "col_1": "Shopify Translate & Adapt",
+      "col_2": "https://apps.shopify.com/translate-and-adapt",
+      "col_3": "Shopify app for translating supported store content, including products, collections, pages, and policies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed4af25c-f698-83e1-b461-01049a4f04e3",
+      "col_1": "Polylang",
+      "col_2": "https://polylang.pro",
+      "col_3": "WordPress multilingual tools for publishing website content in multiple languages, with WooCommerce support available through compatible offerings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c1af25c-f698-827e-a521-01c64659ca23",
+      "col_1": "Shopify Currency & Localization Documentation",
+      "col_2": "https://shopify.dev/docs/storefronts/themes/markets",
+      "col_3": "Developer documentation for language and currency selectors and market-specific storefront behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96caf25c-f698-8337-99f0-8191779a28d4",
+      "col_1": "Shopify Markets",
+      "col_2": "https://www.shopify.com/markets",
+      "col_3": "Shopify’s tools for managing international markets and configuring supported market-specific storefront experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-820a-b3f2-81aff424d201",
+      "col_1": "TranslatePress",
+      "col_2": "https://translatepress.com",
+      "col_3": "WordPress translation plugin with visual translation tools for multilingual websites and supported WooCommerce stores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ddaf25c-f698-8297-bad2-015fe6708b2a",
+      "col_1": "WPML",
+      "col_2": "https://wpml.org",
+      "col_3": "WordPress multilingual plugin ecosystem for translating WooCommerce products, pages, cart, checkout, and other store content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a1af25c-f698-83ef-a3b4-81c8a502ece7",
+      "col_1": "WooCommerce Multicurrency",
+      "col_2": "https://woocommerce.com/document/multicurrency-switcher-and-converter/",
+      "col_3": "Documentation for configuring currency selection and currency display through supported WooCommerce functionality.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

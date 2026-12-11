@@ -1,0 +1,124 @@
+{
+  "slug": "xrplugins",
+  "notionId": "420af25c-f698-8009-b2e7-f103288ee9a1",
+  "dbId": "758af25c-f698-8286-a1f2-815852c11ebc",
+  "pageId": "1dcb2498-9a9b-4e70-9ca1-f324f256dcda",
+  "pageTitle": "XR Plugin & Platform Integration Packages",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7e5af25c-f698-835d-aaac-81ed3e16f983",
+      "col_1": "Unity OpenXR Plugin",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.5/manual/packages-list/packages-all/pack-safe/com-unity-xr-openxr",
+      "col_3": "Adds OpenXR support to Unity, allowing applications to target compatible XR devices through a common API. Available extensions and device features depend on the provider and runtime. Unity Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "307af25c-f698-8243-b774-01fe6afde02f",
+      "col_1": "Unity XR Plug-in Management",
+      "col_2": "https://docs.unity.com/en-us/engine/7000.0/manual/xr/configuring-project-for/plugin-management",
+      "col_3": "Central configuration system for enabling XR provider plugins, selecting target platforms, adjusting provider settings, and validating Unity XR project configuration. Unity Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-839a-9359-0141bff85e75",
+      "col_1": "Unity XR Hands",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.5/manual/packages-list/packages-all/pack-safe/com-unity-xr-hands",
+      "col_3": "Provides a cross-platform API for accessing tracked hand and joint data. Requires a compatible provider plugin that implements the hand-tracking subsystem. Unity Docs+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "966af25c-f698-8245-a306-01a596d990df",
+      "col_1": "Unreal Engine OpenXR Plugin",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/API/PluginIndex/OpenXR",
+      "col_3": "Integrates OpenXR into Unreal Engine for compatible head-mounted displays, with additional functionality available through supported extensions and platform-specific plugins.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4baf25c-f698-83cd-99fe-81e03002ee0b",
+      "col_1": "Unity XR Interaction Toolkit",
+      "col_2": "https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@latest",
+      "col_3": "Provides reusable interaction components for controllers, ray interaction, object manipulation, locomotion, and XR user interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b30af25c-f698-8370-9071-0195576e3b81",
+      "col_1": "Godot OpenXR Integration",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/xr/openxr_settings.html",
+      "col_3": "Enables and configures Godot's built-in OpenXR support, including headset form factor, action maps, and runtime settings for compatible XR devices. Godot Engine (stable) documentation in English+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-8259-bfdb-01ac12fd3960",
+      "col_1": "Unreal Engine OpenXR Extensions",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/developing-for-head-mounted-experiences-with-openxr-in-unreal-engine",
+      "col_3": "Explains OpenXR setup and extension-based functionality for head-mounted experiences in Unreal Engine, including capabilities that vary by runtime and hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "355af25c-f698-822a-8de3-01d7ab485cb6",
+      "col_1": "SteamVR Unity Plugin",
+      "col_2": "https://github.com/ValveSoftware/steamvr_unity_plugin",
+      "col_3": "Valve's Unity integration for SteamVR, including controller models, input handling, and example interaction systems. Check compatibility carefully: the repository README lists testing with older Unity versions. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

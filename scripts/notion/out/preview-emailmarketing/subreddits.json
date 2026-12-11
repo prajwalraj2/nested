@@ -1,0 +1,215 @@
+{
+  "slug": "subreddits",
+  "notionId": "41faf25c-f698-8068-ab03-f12802d2d3c6",
+  "dbId": "fdfaf25c-f698-8266-a554-810ca596ef92",
+  "pageId": "73bd8291-8ec9-43a2-bfe9-1c3027d51592",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 21,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ca8af25c-f698-82d2-9f74-01c89bcdc243",
+      "col_1": "r/sales",
+      "col_2": "https://www.reddit.com/r/sales/",
+      "col_3": "Sales strategy, prospecting, outreach, and customer acquisition",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "200af25c-f698-8346-8086-01c2a8a85bfe",
+      "col_1": "r/SaaS",
+      "col_2": "https://www.reddit.com/r/SaaS/",
+      "col_3": "SaaS-focused community where topics include lifecycle email, onboarding, retention, product-led growth, customer communication, and marketing automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccaaf25c-f698-83f3-a83d-81d25e7c1453",
+      "col_1": "r/marketingresearch",
+      "col_2": "https://www.reddit.com/r/marketingresearch/",
+      "col_3": "Market research, consumer research, surveys, and insights",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "670af25c-f698-827d-a3d0-818709df1efa",
+      "col_1": "r/marketingjobs",
+      "col_2": "https://www.reddit.com/r/marketingjobs/",
+      "col_3": "Marketing jobs, hiring, careers, and opportunities",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a2af25c-f698-8245-886f-0141c43be328",
+      "col_1": "r/marketingautomation",
+      "col_2": "https://www.reddit.com/r/marketingautomation/",
+      "col_3": "Marketing automation platforms, workflows, and tactics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a2af25c-f698-8255-a578-81938f2e7db4",
+      "col_1": "r/marketing",
+      "col_2": "https://www.reddit.com/r/marketing/",
+      "col_3": "Broad marketing strategy, campaigns, branding, and industry discussions",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "566af25c-f698-824b-9bfb-0193533a8d89",
+      "col_1": "r/MailChimp",
+      "col_2": "https://www.reddit.com/r/MailChimp/",
+      "col_3": "Discussions around Mailchimp campaigns, audiences, automations, templates, integrations, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3daf25c-f698-8300-aacf-01e0dbb87668",
+      "col_1": "r/LeadGeneration",
+      "col_2": "https://www.reddit.com/r/LeadGeneration/",
+      "col_3": "Lead acquisition, prospecting, funnels, and conversion",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f60af25c-f698-8261-80ea-018d87e3d1aa",
+      "col_1": "r/Klaviyo",
+      "col_2": "https://www.reddit.com/r/Klaviyo/",
+      "col_3": "Community for Klaviyo users discussing email/SMS marketing, ecommerce flows, segmentation, campaigns, and platform implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b29af25c-f698-834d-bf96-8168d648f8b9",
+      "col_1": "r/InstagramMarketing",
+      "col_2": "https://www.reddit.com/r/InstagramMarketing/",
+      "col_3": "Instagram growth, content, Reels, engagement, and marketing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "106af25c-f698-82f1-beb9-01775af8315e",
+      "col_1": "r/GrowthMarketing",
+      "col_2": "https://www.reddit.com/r/GrowthMarketing/",
+      "col_3": "Growth strategy, acquisition, conversion, retention, and experimentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "467af25c-f698-830f-827d-018c9a8a62c9",
+      "col_1": "r/GrowthHacking",
+      "col_2": "https://www.reddit.com/r/GrowthHacking/",
+      "col_3": "Growth experiments, acquisition tactics, retention, and experimentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be0af25c-f698-82bf-b219-812e7a1492d9",
+      "col_1": "r/freelance",
+      "col_2": "https://www.reddit.com/r/freelance/",
+      "col_3": "Freelancing, client acquisition, pricing, and independent work",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67caf25c-f698-827a-9df5-81bf6798a845",
+      "col_1": "r/Emailmarketing",
+      "col_2": "https://www.reddit.com/r/Emailmarketing/",
+      "col_3": "Email marketing, newsletters, automation, and campaigns",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f46af25c-f698-83ed-af6b-81346bb57984",
+      "col_1": "r/ecommerce",
+      "col_2": "https://www.reddit.com/r/ecommerce/",
+      "col_3": "E-commerce growth, marketing, conversion, and customer acquisition",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85eaf25c-f698-8397-bc7f-81a4b8044bdf",
+      "col_1": "r/digital_marketing",
+      "col_2": "https://www.reddit.com/r/digital_marketing/",
+      "col_3": "General digital marketing strategies, tools, trends, and discussions",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "948af25c-f698-82d2-a1df-01e1fa72da2d",
+      "col_1": "r/copywriting",
+      "col_2": "https://www.reddit.com/r/copywriting/",
+      "col_3": "Copywriting, persuasive writing, conversion copy, and feedback",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "301af25c-f698-823f-98b8-810072765507",
+      "col_1": "r/ConversionRateOptimization",
+      "col_2": "https://www.reddit.com/r/ConversionRateOptimization/",
+      "col_3": "Landing pages, conversion optimization, UX, testing, and funnels",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b18af25c-f698-821e-861b-01b703e187ec",
+      "col_1": "r/branding",
+      "col_2": "https://www.reddit.com/r/branding/",
+      "col_3": "Brand strategy, positioning, identity, and brand development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b5af25c-f698-830f-b2e3-8183fb873433",
+      "col_1": "r/B2BMarketing",
+      "col_2": "https://www.reddit.com/r/B2BMarketing/",
+      "col_3": "B2B marketing discussions including lead nurturing, demand generation, lifecycle marketing, CRM, and email campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "997af25c-f698-829e-affb-01773439e00d",
+      "col_1": "r/AskMarketing",
+      "col_2": "https://www.reddit.com/r/AskMarketing",
+      "col_3": "Marketing questions, advice, and practical problem-solving",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "photoselection",
+  "notionId": "0deaf25c-f698-82a0-aabe-01480deff1f9",
+  "dbId": "e40af25c-f698-82f8-982c-81fcca96d24b",
+  "pageId": "fb5eb29d-4543-45c6-8b4d-c40d497ae344",
+  "pageTitle": "Online photo selection and favorites",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c2daf25c-f698-8243-ad19-81e6bf1d52ea",
+      "col_1": "ShootProof",
+      "col_2": "https://www.shootproof.com/",
+      "col_3": "Offers image favorites and selection features for client proofing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2faf25c-f698-8370-bd0f-012273d286fb",
+      "col_1": "ShootProof Favorites",
+      "col_2": "https://www.shootproof.com/",
+      "col_3": "Client favorites can help photographers collect selections for final edits, albums, or print orders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e43af25c-f698-82cd-8376-81d29e752502",
+      "col_1": "Pic-Time",
+      "col_2": "https://www.pic-time.com/",
+      "col_3": "Supports client favorites and selection workflows within photo galleries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "744af25c-f698-833e-8edb-811581f8e21e",
+      "col_1": "SmugMug",
+      "col_2": "https://www.smugmug.com/",
+      "col_3": "Supports client viewing and photo-selection workflows, depending on configuration and plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-8259-b3cb-01d465509539",
+      "col_1": "Zenfolio",
+      "col_2": "https://zenfolio.com/",
+      "col_3": "Provides client proofing and photo-selection features through its gallery tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb0af25c-f698-8259-b8f8-8162b25df54c",
+      "col_1": "Lightroom for web",
+      "col_2": "https://lightroom.adobe.com/",
+      "col_3": "Enables supported shared-album review and feedback workflows through a browser.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "588af25c-f698-8336-8036-81da6b94fefc",
+      "col_1": "Pixieset",
+      "col_2": "https://pixieset.com/",
+      "col_3": "Clients can favorite photographs and communicate their selections through online galleries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "92eaf25c-f698-8241-9f62-81bdd4f8346a",
+      "col_1": "Lightroom Classic",
+      "col_2": "https://www.adobe.com/products/photoshop-lightroom-classic.html",
+      "col_3": "Photographers can share review links and use supported feedback or selection features through Lightroom's sharing workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "065af25c-f698-82ef-84ed-0173d2318a1a",
+      "col_1": "CloudSpot",
+      "col_2": "https://cloudspot.io/",
+      "col_3": "Lets clients review galleries and select favorite images in supported workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56eaf25c-f698-837c-8003-01144479aaa5",
+      "col_1": "PhotoShelter",
+      "col_2": "https://www.photoshelter.com/",
+      "col_3": "Galleries and collection tools support review and selection workflows for professional clients.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

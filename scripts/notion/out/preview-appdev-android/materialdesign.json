@@ -1,0 +1,138 @@
+{
+  "slug": "materialdesign",
+  "notionId": "83aaf25c-f698-8305-923c-01f449cab126",
+  "dbId": "eebaf25c-f698-8293-972d-81aff7bc218b",
+  "pageId": "6cc2a012-85f1-4a8c-b012-3e2f341e0acd",
+  "pageTitle": "Material Design & Android UI Guidelines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ba3af25c-f698-83c1-9e0c-8139cdbe8103",
+      "col_1": "Edge-to-Edge Design",
+      "col_2": "https://developer.android.com/develop/ui/views/layout/edge-to-edge",
+      "col_3": "Explains how to draw app content behind system bars and correctly handle insets for modern Android layouts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b7af25c-f698-8278-b72b-81c2cc2a62df",
+      "col_1": "Material 3 for Jetpack Compose",
+      "col_2": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "col_3": "Implementation guidance for Material 3 themes, components, typography, color schemes, and design tokens in Compose applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cbaf25c-f698-8265-ac03-018c0abba60d",
+      "col_1": "Adaptive Layouts in Compose",
+      "col_2": "https://developer.android.com/develop/ui/compose/layouts/adaptive",
+      "col_3": "Guidance and APIs for adapting interfaces to different window sizes, tablets, foldables, multi-window modes, and device orientations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "481af25c-f698-8385-8e50-81231189915d",
+      "col_1": "Android Quality Guidelines",
+      "col_2": "https://developer.android.com/docs/quality-guidelines/core-app-quality",
+      "col_3": "Official app-quality checklist covering usability, visual consistency, accessibility, compatibility, and expected platform behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b9af25c-f698-833b-905c-01bb46acfdff",
+      "col_1": "Navigation Principles",
+      "col_2": "https://developer.android.com/design/ui/mobile/guides/layout-and-content/navigation",
+      "col_3": "Guidance for choosing and implementing navigation patterns that help users move through mobile app content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f8af25c-f698-82e8-8eea-813929e40c15",
+      "col_1": "Material Design 3",
+      "col_2": "https://m3.material.io/",
+      "col_3": "Google's primary design system reference, covering components, color, typography, shapes, motion, accessibility, and interface patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b04af25c-f698-8216-85b5-015ad08478e9",
+      "col_1": "Android Accessibility Guidelines",
+      "col_2": "https://developer.android.com/guide/topics/ui/accessibility",
+      "col_3": "Official guidance for accessible Android interfaces, including screen-reader support, focus behavior, touch targets, and descriptions for UI elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cacaf25c-f698-8398-892e-01052b2c794a",
+      "col_1": "Android UI Guidelines",
+      "col_2": "https://developer.android.com/develop/ui/views",
+      "col_3": "Official documentation for building interfaces with Android Views, including layout systems, widgets, and traditional XML-based UI development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a57af25c-f698-82a8-9702-813e5dd687b1",
+      "col_1": "Window Size Classes",
+      "col_2": "https://developer.android.com/develop/ui/compose/layouts/adaptive/use-window-size-classes",
+      "col_3": "Helps developers select suitable layouts based on available window space rather than assuming every Android device is a phone of a fixed size.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2baf25c-f698-8265-bede-013356317347",
+      "col_1": "Android Design Guidelines",
+      "col_2": "https://developer.android.com/design",
+      "col_3": "Official Android design guidance for building high-quality applications that follow platform conventions and work across different device types.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

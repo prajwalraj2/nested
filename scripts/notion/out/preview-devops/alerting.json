@@ -1,0 +1,138 @@
+{
+  "slug": "alerting",
+  "notionId": "104af25c-f698-839a-927e-8101c7a274ff",
+  "dbId": "fafaf25c-f698-838e-81f3-815d323d5ff8",
+  "pageId": "f813b315-b99f-441e-a1ad-aa2425445baf",
+  "pageTitle": "Alerting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "27daf25c-f698-8257-9cb9-8150bbbe786b",
+      "col_1": "New Relic Alerts",
+      "col_2": "https://newrelic.com/platform/alerts",
+      "col_3": "Alerting based on application, infrastructure, and observability conditions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90aaf25c-f698-8321-832a-81785aa30ff5",
+      "col_1": "Datadog Monitors",
+      "col_2": "https://www.datadoghq.com/product/monitoring/",
+      "col_3": "Monitoring alerts across infrastructure, applications, logs, and cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebbaf25c-f698-82fc-aa6e-015d16daac3b",
+      "col_1": "Prometheus Alertmanager",
+      "col_2": "https://prometheus.io/docs/alerting/latest/alertmanager/",
+      "col_3": "Handles alert grouping, deduplication, silencing, and routing for Prometheus alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e2af25c-f698-82ba-a0e8-01c979470aa0",
+      "col_1": "Alerta",
+      "col_2": "https://alerta.io/",
+      "col_3": "Open-source alert management system for consolidating and routing monitoring alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51caf25c-f698-839a-b134-011366098cb5",
+      "col_1": "ElastAlert 2",
+      "col_2": "https://elastalert2.readthedocs.io/",
+      "col_3": "Alerting framework that evaluates Elasticsearch data and triggers notifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dabaf25c-f698-8222-8efd-818370677da8",
+      "col_1": "Sensu",
+      "col_2": "https://sensu.io/",
+      "col_3": "Monitoring and event pipeline for detecting, processing, and routing infrastructure events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78faf25c-f698-8326-a58c-01e248bfd1d7",
+      "col_1": "PagerDuty",
+      "col_2": "https://www.pagerduty.com/",
+      "col_3": "Intelligent alert routing, escalation, and notification for operational teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49eaf25c-f698-82be-937d-81e7a2224ba9",
+      "col_1": "Dynatrace Davis AI",
+      "col_2": "https://www.dynatrace.com/platform/davis/",
+      "col_3": "Automated anomaly detection, event correlation, and intelligent alerting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe9af25c-f698-834d-acfe-012380c797d0",
+      "col_1": "Grafana Alerting",
+      "col_2": "https://grafana.com/docs/grafana/latest/alerting/",
+      "col_3": "Unified alerting across metrics, logs, and other observability data sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daaaf25c-f698-8367-8901-819ee3f684d5",
+      "col_1": "Zabbix",
+      "col_2": "https://www.zabbix.com/",
+      "col_3": "Infrastructure monitoring with configurable triggers, notifications, and escalation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

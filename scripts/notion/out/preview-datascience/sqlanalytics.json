@@ -1,0 +1,110 @@
+{
+  "slug": "sqlanalytics",
+  "notionId": "04faf25c-f698-829c-ad47-816d411aeb28",
+  "dbId": "f45af25c-f698-8234-92fe-01ddff3fe31f",
+  "pageId": "36734e4e-720d-4ee3-987e-d9ec9d402e62",
+  "pageTitle": "SQL Analytics & Query Interfaces",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fa4af25c-f698-83e9-b532-8108d90dcd9f",
+      "col_1": "PopSQL",
+      "col_2": "https://popsql.com/",
+      "col_3": "Collaborative SQL editor for querying databases and sharing results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f40af25c-f698-8384-adbb-812f917a2c80",
+      "col_1": "JetBrains DataGrip",
+      "col_2": "https://www.jetbrains.com/datagrip/",
+      "col_3": "SQL IDE with database navigation, query editing, and development assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a3af25c-f698-82c1-8982-01d5c0537b57",
+      "col_1": "Hex",
+      "col_2": "https://hex.tech/",
+      "col_3": "Collaborative SQL and Python workspace for analytical investigations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "501af25c-f698-8312-b694-81f31ba659b3",
+      "col_1": "Metabase",
+      "col_2": "https://www.metabase.com/",
+      "col_3": "Visual query builder alongside a SQL editor and dashboard tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e45af25c-f698-8388-ba81-012c104e4cd3",
+      "col_1": "Mode",
+      "col_2": "https://mode.com/",
+      "col_3": "SQL-based analysis with notebooks, visualizations, and shareable reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-8308-9ad6-81164e825868",
+      "col_1": "DBeaver",
+      "col_2": "https://dbeaver.io/",
+      "col_3": "Database client for running SQL and inspecting query results across many engines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

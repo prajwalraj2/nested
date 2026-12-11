@@ -1,0 +1,103 @@
+{
+  "slug": "discordservers",
+  "notionId": "b6baf25c-f698-8205-9bb1-01eddfb7fbd9",
+  "dbId": "0d5af25c-f698-822f-abfc-01ef9867de5b",
+  "pageId": "9dd98a1b-1159-4ec8-bb52-28ba413cb084",
+  "pageTitle": "Discord Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e82af25c-f698-831f-a47f-015ec625584b",
+      "col_1": "Machine Learning Street Talk",
+      "col_2": "https://discord.com/invite/ESrGqhf5CB",
+      "col_3": "Community server for the Machine Learning Street Talk podcast, where listeners discuss AI research, episodes, and ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d54af25c-f698-836b-bb34-8168725b1421",
+      "col_1": "Artificial Intelligence",
+      "col_2": "https://discord.com/servers/167811324590424065",
+      "col_3": "Large general AI community for discussing artificial intelligence, machine learning, tools, and news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-83b3-b28a-816da6fa27d5",
+      "col_1": "Learn AI Together",
+      "col_2": "https://discord.com/invite/learnaitogether",
+      "col_3": "Learning-focused community for AI and machine learning, with study groups, resources, and project collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c6af25c-f698-83ab-9d5d-017f41e78605",
+      "col_1": "AI HUB",
+      "col_2": "https://discord.com/servers/ai-hub",
+      "col_3": "General AI development community for learning, building, sharing projects, and collaborating on AI. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2daf25c-f698-83fa-95a5-01fd07bf4f60",
+      "col_1": "MLDiscord.com",
+      "col_2": "https://discord.com/invite/kaggle-discord-789909633854341120",
+      "col_3": "Machine learning and data science community, likely connected to Kaggle, for competitions, questions, and learning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

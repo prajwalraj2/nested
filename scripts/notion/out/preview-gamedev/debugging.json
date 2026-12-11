@@ -1,0 +1,138 @@
+{
+  "slug": "debugging",
+  "notionId": "aa0af25c-f698-8385-8aaa-81b463035223",
+  "dbId": "435af25c-f698-83d2-a95b-812744e56ed5",
+  "pageId": "c9c54c2c-b171-4f94-ae91-78169d250e8a",
+  "pageTitle": "Debugging & Code Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best suited for",
+      "notionName": "Best suited for",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3ceaf25c-f698-829b-a7c9-01cb3d7ee1a2",
+      "col_1": "RenderDoc",
+      "col_2": "https://renderdoc.org/",
+      "col_3": "GPU frame and rendering inspection",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "781af25c-f698-83ae-8876-81a3cda54ee0",
+      "col_1": "LLDB",
+      "col_2": "https://lldb.llvm.org/",
+      "col_3": "Cross-platform native debugging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1aaf25c-f698-8313-b953-01f9dbc67003",
+      "col_1": "Visual Studio Debugger",
+      "col_2": "https://visualstudio.microsoft.com/vs/features/debugging-and-diagnostics/",
+      "col_3": "C++, C#, Unity, and Unreal Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88aaf25c-f698-8285-9cd7-015489e6aa45",
+      "col_1": "GDB",
+      "col_2": "https://www.sourceware.org/gdb/",
+      "col_3": "Native C/C++ debugging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-8318-86ed-01781d68b986",
+      "col_1": "Godot Debugger",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/scripting/debug/debugger_panel.html",
+      "col_3": "Godot scripts and runtime scenes",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db4af25c-f698-82bb-8278-01dc069c9889",
+      "col_1": "Unity Debugging Tools",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.0/manual/programming-environment/environment-and-tools/debugging-and-diagnostics",
+      "col_3": "Unity C# scripts",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ceaf25c-f698-8226-8a67-814678ce0913",
+      "col_1": "Rider Debugger",
+      "col_2": "https://www.jetbrains.com/rider/features/debugger/",
+      "col_3": "C# and .NET game projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "943af25c-f698-833d-b9cc-8167c7f0308b",
+      "col_1": "WinDbg",
+      "col_2": "https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/",
+      "col_3": "Windows crashes and memory dumps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f1af25c-f698-8331-b575-81c464c5ecb3",
+      "col_1": "Android Studio Debugger",
+      "col_2": "https://developer.android.com/studio/debug",
+      "col_3": "Android game debugging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "410af25c-f698-83bd-890e-012d88ef25a9",
+      "col_1": "Chrome DevTools",
+      "col_2": "https://developer.chrome.com/docs/devtools/",
+      "col_3": "JavaScript and browser games",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "ranking",
+  "notionId": "f11af25c-f698-82d4-aded-810c69121b42",
+  "dbId": "2b5af25c-f698-838e-8b75-01a3306a3c7b",
+  "pageId": "bbb169f5-073e-4d61-a4c8-8c24d3434520",
+  "pageTitle": "Ranking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "59faf25c-f698-83f4-b1ed-0159f898ab39",
+      "col_1": "Elasticsearch Learning to Rank",
+      "col_2": "https://elasticsearch-learning-to-rank.readthedocs.io/",
+      "col_3": "Apply trained ranking models to improve relevance ordering in Elasticsearch search results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcaaf25c-f698-8263-b0c1-0140fc5fed40",
+      "col_1": "OpenSearch Learning to Rank",
+      "col_2": "https://github.com/opensearch-project/opensearch-learning-to-rank-base",
+      "col_3": "Integrate machine-learning ranking models into OpenSearch search pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "053af25c-f698-83e4-b9fb-016848922212",
+      "col_1": "XGBoost LTR",
+      "col_2": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "col_3": "Optimize ranking objectives for grouped queries and evaluate results using ranking metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10faf25c-f698-827c-a7a5-816720fa53f0",
+      "col_1": "LightGBM LTR",
+      "col_2": "https://github.com/microsoft/LightGBM",
+      "col_3": "Use gradient-boosted decision trees for ranking with query-grouped training data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac7af25c-f698-834b-9a28-81c8e5390b93",
+      "col_1": "RankLib",
+      "col_2": "https://sourceforge.net/p/lemur/wiki/RankLib/",
+      "col_3": "Experiment with established learning-to-rank algorithms, including RankNet, LambdaMART, and coordinate ascent.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "645af25c-f698-8251-ac92-0175a27f02d5",
+      "col_1": "PyTerrier",
+      "col_2": "https://pyterrier.readthedocs.io/",
+      "col_3": "Build and evaluate information-retrieval and learning-to-rank pipelines for search applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae0af25c-f698-82d0-b9a9-0194e7ea5c9e",
+      "col_1": "TensorFlow Ranking",
+      "col_2": "https://www.tensorflow.org/ranking",
+      "col_3": "Develop neural learning-to-rank models with listwise losses, ranking metrics, and distributed training support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "172af25c-f698-8319-8089-81836179d440",
+      "col_1": "CatBoost Ranking",
+      "col_2": "https://catboost.ai/en/docs/concepts/loss-functions-ranking",
+      "col_3": "Train ranking models using pairwise and listwise objectives for ordered search results and recommendations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40baf25c-f698-8295-81bf-0172bcd929a2",
+      "col_1": "LightGBM Ranking",
+      "col_2": "https://lightgbm.readthedocs.io/en/latest/Parameters.html",
+      "col_3": "Build learning-to-rank models using objectives such as LambdaRank and ranking-specific metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c6af25c-f698-82f2-9faf-81cbd4e5327e",
+      "col_1": "Rerankers",
+      "col_2": "https://github.com/AnswerDotAI/rerankers",
+      "col_3": "Provides a unified interface to several reranking models for ordering retrieved documents by relevance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3faf25c-f698-82ad-a96e-016f92440f68",
+      "col_1": "XGBoost Learning to Rank",
+      "col_2": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "col_3": "Train ranking models using pairwise and listwise objectives, including LambdaMART-style ranking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e9af25c-f698-8356-a897-812f83a2b73e",
+      "col_1": "Sentence Transformers",
+      "col_2": "https://www.sbert.net/",
+      "col_3": "Generate semantic embeddings and use similarity scores for candidate ranking and reranking workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

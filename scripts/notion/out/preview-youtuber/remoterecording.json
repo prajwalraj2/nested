@@ -1,0 +1,166 @@
+{
+  "slug": "remoterecording",
+  "notionId": "420af25c-f698-8003-affe-cef11fc3452c",
+  "dbId": "79aaf25c-f698-82ce-b50e-8101c947d71b",
+  "pageId": "6c491d32-930a-4ca8-8cf9-523c05d100b0",
+  "pageTitle": "Remote Recording & Guest Interviews",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "457af25c-f698-8250-b142-0115cc65952b",
+      "col_1": "Jitsi Meet",
+      "col_2": "https://meet.jit.si/",
+      "col_3": "Open-source video-conferencing option for hosting remote conversations; additional recording may require compatible external software or infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16caf25c-f698-833d-8c42-811612078df7",
+      "col_1": "VDO.Ninja",
+      "col_2": "https://vdo.ninja/",
+      "col_3": "Browser-based tool for bringing remote guests' video and audio into OBS or other compatible production software, useful for custom interview setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eeaf25c-f698-82e4-a643-016219cb0bc3",
+      "col_1": "Adobe Podcast",
+      "col_2": "https://podcast.adobe.com/",
+      "col_3": "Browser-based podcast tools for enhancing speech and improving recorded audio; particularly useful after an interview when the audio needs cleanup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70aaf25c-f698-822c-a8ff-81baed2dcbb4",
+      "col_1": "SquadCast by Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Descript's broader recording and editing ecosystem provides an option for creators who want remote conversations connected to a transcript-based production workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f18af25c-f698-8294-b118-015499d06363",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com/",
+      "col_3": "Accessible video-call option for guest interviews and discussions, with recording available on eligible Google Workspace plans.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "050af25c-f698-822d-9794-812975831089",
+      "col_1": "Zoom",
+      "col_2": "https://zoom.us/",
+      "col_3": "Familiar video-conferencing platform for interviews and group discussions, with meeting recording options depending on device and account settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc9af25c-f698-8392-9ce6-011d42d73e02",
+      "col_1": "Boomcaster",
+      "col_2": "https://www.boomcaster.com/",
+      "col_3": "Remote podcast recording and production platform for capturing interviews and conversations with guests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b6af25c-f698-83a0-9979-81a9016e0506",
+      "col_1": "Podcastle",
+      "col_2": "https://podcastle.ai/",
+      "col_3": "AI-assisted audio and video recording and editing platform for interviews, podcasts, voice recordings, and content production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b91af25c-f698-834d-b7ea-0111542f7675",
+      "col_1": "Cleanfeed",
+      "col_2": "https://cleanfeed.net/",
+      "col_3": "Browser-based remote audio recording and contribution platform, especially useful for interviews where clean speech and audio quality matter more than video.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed3af25c-f698-8238-a38a-812659d31102",
+      "col_1": "StreamYard",
+      "col_2": "https://streamyard.com/",
+      "col_3": "Browser-based studio for recording guest interviews, hosting panel discussions, and creating branded video podcasts with guests joining through a link.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "341af25c-f698-83e7-bb5e-81baa232ba41",
+      "col_1": "SquadCast",
+      "col_2": "https://squadcast.fm/",
+      "col_3": "Remote recording service associated with Descript, designed for capturing individual participant tracks. Check current availability and account options before adopting it for a new workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f47af25c-f698-83c6-a3c7-019604ddc49e",
+      "col_1": "Descript Rooms",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Remote recording rooms integrated with Descript's editing workflow, useful for recording conversations and moving directly into transcript-based editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9eaf25c-f698-83f2-aba1-011df12024da",
+      "col_1": "Zencastr",
+      "col_2": "https://zencastr.com/",
+      "col_3": "Remote podcast and interview platform combining separate-track recording with podcast production and publishing features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18caf25c-f698-83aa-93cc-0144a98bc21b",
+      "col_1": "Riverside",
+      "col_2": "https://riverside.com/",
+      "col_3": "Remote recording studio for high-quality interviews, with separate participant tracks, video recording, transcripts, and tools for repurposing recordings into clips.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

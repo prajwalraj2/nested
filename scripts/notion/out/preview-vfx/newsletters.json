@@ -1,0 +1,110 @@
+{
+  "slug": "newsletters",
+  "notionId": "b2eaf25c-f698-8311-bcdc-0116654a8851",
+  "dbId": "67faf25c-f698-82e3-be53-01be961c0851",
+  "pageId": "9e3fae61-992b-4e80-9192-e00ed7802dfa",
+  "pageTitle": "Newsletters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ec5af25c-f698-82e5-9e6b-81f40d64be98",
+      "col_1": "Art Of VFX Newsletter",
+      "col_2": "https://www.artofvfx.com/newsletter/",
+      "col_3": "Art of VFX was created by the industry veteran Vincent Frei who has worked on some of the most well-known titles in the entertainment industry including Asterix & Obelix: Mission Cleopatra, Fast & Furious 7, Fantastic Beasts and Where to Find Them, and Stranger Things.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0feaf25c-f698-825b-8628-01eabb81419a",
+      "col_1": "Realtime VFX Monthly Newsletter",
+      "col_2": "https://1mafx.gumroad.com/l/Newsletter?layout=profile",
+      "col_3": "In this newsletter, you will find info about upcoming Patreon tutorials, courses, and tips and tricks on creating stunning VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e1af25c-f698-82ec-9bfa-018badbcc961",
+      "col_1": "Sam Claitor VFX Newsletter",
+      "col_2": "https://sam-claitor.com/vfxnewsletter/",
+      "col_3": "VFX Newsletter by Sam Claitor",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2faf25c-f698-83f7-b342-01fa78df46f6",
+      "col_1": "Out Post VFX Newsletter",
+      "col_2": "https://www.outpost-vfx.com/en/sign-up/",
+      "col_3": "Sign up to Outpost's monthly newsletter today and be the first to receive our latest vacancies, industry tips and studio updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77eaf25c-f698-835b-bb81-818e261d819f",
+      "col_1": "Image Engine Newsletter",
+      "col_2": "https://www.linkedin.com/newsletters/image-engine-newsletter-7069044079350710272/",
+      "col_3": "Journey into the world of VFX with the latest updates from Image Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93caf25c-f698-83c9-a6d3-0129d68560d2",
+      "col_1": "LearnVFX Newsletter",
+      "col_2": "https://www.learnvfx.com/",
+      "col_3": "Weekly VFX tips, tricks, tutorials and career advice with a focus on Nuke and compositing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

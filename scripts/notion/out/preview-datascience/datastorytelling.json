@@ -1,0 +1,110 @@
+{
+  "slug": "datastorytelling",
+  "notionId": "e73af25c-f698-8315-8ea7-81c6ea2501ab",
+  "dbId": "67faf25c-f698-8383-a595-819e3213cacc",
+  "pageId": "9e33ff15-dc5d-4ce8-ac89-f2a57fe8e6db",
+  "pageTitle": "Data Storytelling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e01af25c-f698-8318-b486-01c2844a9ab0",
+      "col_1": "Datawrapper",
+      "col_2": "https://www.datawrapper.de/",
+      "col_3": "Produces clean, embeddable charts and maps for articles and reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4daf25c-f698-8394-b535-81b83e8d514a",
+      "col_1": "Knight Lab — StoryMapJS",
+      "col_2": "https://storymap.knightlab.com/",
+      "col_3": "Creates location-based stories organized around interactive maps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8215-aeea-812fce157481",
+      "col_1": "Observable",
+      "col_2": "https://observablehq.com/",
+      "col_3": "Combines code, narrative, and interactive visualizations in web-based notebooks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "730af25c-f698-833e-9e37-0107b2e45aee",
+      "col_1": "Tableau Public",
+      "col_2": "https://public.tableau.com/",
+      "col_3": "Publishes interactive visualizations and portfolios for public viewing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c8af25c-f698-8307-8c61-81f46cc7a772",
+      "col_1": "Knight Lab — TimelineJS",
+      "col_2": "https://timeline.knightlab.com/",
+      "col_3": "Creates interactive, media-rich timelines for chronological narratives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f24af25c-f698-838c-98b7-81e5970c0861",
+      "col_1": "Flourish",
+      "col_2": "https://flourish.studio/",
+      "col_3": "Creates interactive stories, animated charts, and visual explainers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,404 @@
+{
+  "slug": "podcasts",
+  "notionId": "41caf25c-f698-80aa-ada2-e0c8d4edf642",
+  "dbId": "062af25c-f698-8200-be7b-01bddc2cd530",
+  "pageId": "919c8aab-bd12-4c00-8f59-7f2ac74300e1",
+  "pageTitle": "Podcasts/Interviews ( Video | Audio )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Podcast Name",
+      "notionName": "Podcast Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 40,
+      "total": 40,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 40,
+      "total": 40,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 40,
+      "total": 40,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 40,
+      "total": 40,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "90daf25c-f698-83e3-97be-011da8f61dbd",
+      "col_1": "The Rework Podcast",
+      "col_2": "https://37signals.com/podcast/",
+      "col_3": "English",
+      "col_4": "Jason Fried and David Heinemeier Hansson challenge conventional tech wisdom around calm work, software craft, and profitability.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b2eaf25c-f698-8279-85e7-8135758f9156",
+      "col_1": "Indie Hackers Podcasts",
+      "col_2": "[suspicious link removed]",
+      "col_3": "English",
+      "col_4": "Bootstrapped builders share revenue numbers, customer acquisition experiments, and solo or small-team product stories.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d9aaf25c-f698-82d0-8d35-81d564054f52",
+      "col_1": "Gary Vaynerchuk",
+      "col_2": "https://garyvaynerchuk.com/podcast/",
+      "col_3": "English",
+      "col_4": "Keynote clips, Q&As, and candid commentary cover marketing, branding, attention dynamics, and entrepreneurship.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "368af25c-f698-823b-8eee-812041bffe7b",
+      "col_1": "Founders Unfiltered By Sahil Khanna",
+      "col_2": "https://youtu.be/k0CthZZQXpE?si=0C00pHJO33TFltxQ",
+      "col_3": "Hindi",
+      "col_4": "This podcast is India's best business and Entrepreneurship podcast, that too in Hindi. Just watch learn and apply. We have all the top founders from different industries. So much to learn. Please note after watching you might change.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8fcaf25c-f698-827e-928c-8143e0b8b3f2",
+      "col_1": "The Tropical MBA",
+      "col_2": "https://tropicalmba.com/",
+      "col_3": "English",
+      "col_4": "Location-independent founders discuss remote operations, bootstrapping, and running profitable online businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d1caf25c-f698-83ed-be4f-81288a23c854",
+      "col_1": "The Sweaty Startup",
+      "col_2": "https://www.sweatystartup.com/podcast",
+      "col_3": "English",
+      "col_4": "Nick Huber focuses on gritty, cash-flowing service and local businesses rather than chasing venture capital.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7b3af25c-f698-822c-aa00-81a79d3f581b",
+      "col_1": "The Indian Dream",
+      "col_2": "https://podcasts.apple.com/in/podcast/the-indian-dream/id1524189147",
+      "col_3": "English",
+      "col_4": "Interviews chronicle founders and professionals building ambitious careers and companies tied to India's growth story.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "887af25c-f698-8395-97ee-813d485b4b96",
+      "col_1": "How Startups Raise Crores | Startup Fundraising Masterclass",
+      "col_2": "https://youtu.be/m7jDj7oLZBM?si=DaMF6XIWINf-tLZf",
+      "col_3": "Hindi",
+      "col_4": "Capital-raising stages, investor expectations, and funding playbooks are broken down in Hindi for Indian founders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "88faf25c-f698-8221-b2cb-01a44defadd0",
+      "col_1": "Entrepreneurs on Fire",
+      "col_2": "https://www.eofire.com/podcast/",
+      "col_3": "English",
+      "col_4": "Daily interviews with entrepreneurs share income journeys, mindset shifts, and repeatable business habits.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "66daf25c-f698-8324-a60e-01140597a89a",
+      "col_1": "Masters of Scale",
+      "col_2": "https://mastersofscale.com/",
+      "col_3": "English",
+      "col_4": "Reid Hoffman pairs founder interviews with actionable theories on how startups scale from small teams to global reach.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ca0af25c-f698-82a2-9126-81ce1bd61432",
+      "col_1": "The Innovators and Disruptors Podcast",
+      "col_2": "https://tidpodcast.in/",
+      "col_3": "English",
+      "col_4": "Stories from Indian entrepreneurs and change-makers highlight new business models, challenges, and market execution.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "918af25c-f698-832a-92c2-01fc2b043eba",
+      "col_1": "Indian Silicon Valley",
+      "col_2": "https://www.youtube.com/@IndianSiliconValley",
+      "col_3": "English",
+      "col_4": "This channel bring you inspiring conversations with visionary founders and industry leaders. Their podcast delves into the journeys of entrepreneurs, exploring the challenges they face, the innovations they bring, and the impact they create in the startup ecosystem.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "65caf25c-f698-82d5-a078-014b237a3af6",
+      "col_1": "Equity by TechCrunch",
+      "col_2": "https://techcrunch.com/podcasts/equity/",
+      "col_3": "English",
+      "col_4": "Startup funding news, public market moves, and venture trends are unpacked by TechCrunch journalists.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0e6af25c-f698-821b-8078-01f495769ca9",
+      "col_1": "Startup Therapy Podcast",
+      "col_2": "https://www.startups.com/podcast",
+      "col_3": "English",
+      "col_4": "Honest founder conversations address co-founder friction, burnout, pricing doubts, and emotional trade-offs in building companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1c5af25c-f698-83a6-baa9-0134b33d98f5",
+      "col_1": "The Startup Speakeasy",
+      "col_2": "https://kpmg.com/in/en/insights/2025/12/the-startup-speakeasy-podcast-by-kpmg-in-india.html",
+      "col_3": "English",
+      "col_4": "KPMG in India's series features candid chats with founders, operators, and ecosystem voices on scaling and governance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "650af25c-f698-8362-bfe4-0138ea0a31a4",
+      "col_1": "The BarberShop with Shantanu",
+      "col_2": "https://www.youtube.com/@thebarbershopwithshantanu6670",
+      "col_3": "English",
+      "col_4": "Podcasts with Startup founders | Startup Case-studies | Startup analysis | Business case-studies",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a6daf25c-f698-832c-a6e4-014e220021e6",
+      "col_1": "Mixergy",
+      "col_2": "https://mixergy.com/",
+      "col_3": "English",
+      "col_4": "Andrew Warner interviews founders on concrete growth tactics, failed experiments, and how they built traction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c5af25c-f698-820c-81a6-0158ff587414",
+      "col_1": "Idea to Startup",
+      "col_2": "https://podcasts.apple.com/us/podcast/idea-to-startup/id1458889590",
+      "col_3": "English",
+      "col_4": "Step-by-step episodes walk through turning raw concepts into structured early-stage businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7a2af25c-f698-8233-8663-81999dbc02ec",
+      "col_1": "First Principles",
+      "col_2": "https://the-ken.com/podcasts/first-principles/",
+      "col_3": "English",
+      "col_4": "Investigative reporting and analytical discussions unpack technology, business models, and economic shifts in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b01af25c-f698-8219-a1dc-01027d7509f0",
+      "col_1": "KaashSeAkash",
+      "col_2": "https://www.youtube.com/@kaashseakash",
+      "col_3": "English",
+      "col_4": "Podcasts with Startup founders | Investors | Startup Case-studies | Startup analysis | Business case-studies",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "447af25c-f698-829d-8213-81617c3a9291",
+      "col_1": "Startup Savant",
+      "col_2": "https://startupsavant.com/startup-savant-podcast",
+      "col_3": "English",
+      "col_4": "Founder interviews spotlight early customer discovery, fundraising realities, and practical lessons for new operators.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6a1af25c-f698-837c-a8d7-01bca14975c6",
+      "col_1": "Y Combinator Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLQ-uHSnFig5PACZiyiDk1O24Zm9wxAEUi&si=xQLyaDv5CDuR6Tef",
+      "col_3": "English",
+      "col_4": "YC partners and founders unpack early traction, product decisions, and company-building fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "784af25c-f698-830e-9337-812e79f1c11e",
+      "col_1": "Acquired",
+      "col_2": "https://www.acquired.fm/",
+      "col_3": "English",
+      "col_4": "Multi-hour deep dives examine iconic acquisitions, IPOs, and business histories through detailed financial and strategic analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "753af25c-f698-83e6-a4f4-0187859daa4f",
+      "col_1": "Sahil Khanna",
+      "col_2": "https://www.youtube.com/@IntellectualIndies",
+      "col_3": "Hindi",
+      "col_4": "Startup Case-studies | Startup analysis | Business case-studies | Podcasts with Startup founders",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "283af25c-f698-838d-be83-01148e8611bb",
+      "col_1": "Lenny's Podcast",
+      "col_2": "https://www.youtube.com/@LennysPodcast",
+      "col_3": "English",
+      "col_4": "Lenny Rachitsky interviews product leaders and growth operators on retention, distribution, team building, and career craft.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea9af25c-f698-8311-bbe9-0134bfdc682b",
+      "col_1": "Strictly VC",
+      "col_2": "https://strictlyvc.com/podcasts/",
+      "col_3": "English",
+      "col_4": "Venture capital deal flow, market shifts, and founder-investor dynamics get concise coverage from a US-centric lens.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5cfaf25c-f698-820b-a360-81562121fe2d",
+      "col_1": "The Pitch",
+      "col_2": "https://www.thepitch.show/",
+      "col_3": "English",
+      "col_4": "Real founders pitch live to active investors, revealing due diligence questions and term-sheet negotiations in real time.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ce9af25c-f698-824e-ba49-0155ff645d34",
+      "col_1": "Rajshamani",
+      "col_2": "https://www.youtube.com/@rajshamani",
+      "col_3": "Hindi",
+      "col_4": "Biggest Business Podcast channel with the brand name “Figuring Out”. | Podcast with startup founders | Business owners | Top 3% people from every industries",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6e6af25c-f698-827e-82d2-01edf1ffb2a1",
+      "col_1": "Smart Passive Income Podcast",
+      "col_2": "https://www.smartpassiveincome.com/spi/",
+      "col_3": "English",
+      "col_4": "Pat Flynn covers audience building, digital products, online courses, and sustainable creator businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "609af25c-f698-821d-9e5d-81263a47e66f",
+      "col_1": "Indian Silicon Valley Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLGK0AFnhlBXULSOqko6u8Uug4jZglZHIL&si=iNY9xFihIIxlRRzo",
+      "col_3": "English",
+      "col_4": "Conversations with Indian startup operators, builders, and ecosystem leaders trace product journeys and growth lessons.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fecaf25c-f698-8308-8ec2-812071f69de8",
+      "col_1": "This Week in Startups",
+      "col_2": "https://www.thisweekinstartups.com/",
+      "col_3": "English",
+      "col_4": "Jason Calacanis and guests review tech headlines, startup pitches, and early-stage investing trends.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "522af25c-f698-8351-a135-815344acf325",
+      "col_1": "WTF is with Nikhil Kamath",
+      "col_2": "https://youtube.com/playlist?list=PLVPkbpccdn98Mb43hFbfxXHRLQxAS4tyU&si=KYfh3DL-2crQE_Nk",
+      "col_3": "English",
+      "col_4": "Podcasts with Startup founders | Investors | Startup Case-studies | Startup analysis | Business case-studies",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b6faf25c-f698-8324-9332-811aaf053007",
+      "col_1": "Founders",
+      "col_2": "https://founders.simplecast.com/",
+      "col_3": "English",
+      "col_4": "David Senra breaks down biographies and lessons from historical founders, inventors, and builders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "bb3af25c-f698-8288-94cc-010c5efec8f6",
+      "col_1": "How To Start A Business With 25K? Ideas, Plan & Marketing",
+      "col_2": "https://www.youtube.com/watch?v=JABjvOCl4Mg",
+      "col_3": "Hindi",
+      "col_4": "Small-budget launch concepts, planning basics, and early marketing moves fit into a tight twenty-five-thousand-rupee framework.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b28af25c-f698-8298-9225-017d3095b7cc",
+      "col_1": "The Tim Ferriss Show",
+      "col_2": "https://tim.blog/podcast/",
+      "col_3": "English",
+      "col_4": "Long-form interviews dissect routines, mental models, and habits of top performers across business, science, and craft.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e95af25c-f698-827a-a324-01004c3c4f78",
+      "col_1": "Create Wealth with Sandeep Jethwani",
+      "col_2": "https://www.youtube.com/@CreateWealthwithSandeep",
+      "col_3": "English",
+      "col_4": "Podcasts with Startup founders | Investors | Incubators | VC | Startup Case-studies | Startup analysis | Business case-studies",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "30aaf25c-f698-8382-8e98-01528db77f34",
+      "col_1": "The Diary Of A CEO",
+      "col_2": "https://creators.spotify.com/pod/profile/thediaryofaceo/",
+      "col_3": "English",
+      "col_4": "Steven Bartlett hosts long-form conversations exploring leadership, psychology, health, and entrepreneurial highs and lows.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5dcaf25c-f698-8320-81b3-818643c9c370",
+      "col_1": "Start Business With No Money In India & Business Secrets",
+      "col_2": "https://www.youtube.com/watch?v=m1DQx1_mweE",
+      "col_3": "Hindi",
+      "col_4": "Bootstrapping tactics, lean execution, and low-capital starting ideas are explored with a focus on Indian markets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "48baf25c-f698-8355-8887-814e53f01ce5",
+      "col_1": "My First Million",
+      "col_2": "https://www.mfmpod.com/",
+      "col_3": "English",
+      "col_4": "Rapid-fire brainstorming, niche market angles, and business media breakdowns anchor this high-energy show.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "15aaf25c-f698-838e-95d3-81b318f49c78",
+      "col_1": "Entrepreneurship - The Ranveer Show",
+      "col_2": "https://youtube.com/playlist?list=PL9uK6jbdzfVfvaj-4yNEMM5649ILe4tf5&si=Vq8xZzfCkZquOurW",
+      "col_3": "Hindi",
+      "col_4": "Interviews with various Entrepreneurs | Investors | Startup Founders | Business owners | Angle Investors",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

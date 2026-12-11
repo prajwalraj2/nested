@@ -1,0 +1,180 @@
+{
+  "slug": "backup",
+  "notionId": "916af25c-f698-82fc-8ef6-81a78fd322ac",
+  "dbId": "9afaf25c-f698-83c4-9883-81dfd6a21b86",
+  "pageId": "8fbe8156-bc16-4bc2-a249-099d0ef7fd86",
+  "pageTitle": "Backup & Disaster Recovery Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7baaf25c-f698-82d6-bd13-0108bc58ba68",
+      "col_1": "Veeam Agent",
+      "col_2": "https://www.veeam.com/products/free/agent-for-windows.html",
+      "col_3": "Computer backup and recovery options; check current edition availability and licensing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aceaf25c-f698-83ee-85b4-811329ce936a",
+      "col_1": "Kopia",
+      "col_2": "https://kopia.io/",
+      "col_3": "Open-source backup software with encrypted snapshots and support for local and cloud storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28eaf25c-f698-8307-887a-012bca6e8cea",
+      "col_1": "BorgBackup",
+      "col_2": "https://www.borgbackup.org/",
+      "col_3": "Deduplicating backup software for creating space-efficient, encrypted backups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-8373-aec2-0128e7562ff6",
+      "col_1": "Restic",
+      "col_2": "https://restic.net/",
+      "col_3": "Open-source backup tool supporting encrypted, deduplicated backups to local and remote repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "374af25c-f698-82af-a2e9-815f3603ce9a",
+      "col_1": "Duplicati",
+      "col_2": "https://duplicati.com/",
+      "col_3": "Open-source backup software for encrypting and backing up files to supported storage destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b86af25c-f698-83db-907e-81afb926cbb4",
+      "col_1": "Arq Backup",
+      "col_2": "https://www.arqbackup.com/",
+      "col_3": "Backup software for computers and external drives to supported local and cloud destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "229af25c-f698-83db-80c1-018f488d9a57",
+      "col_1": "Synology Hyper Backup",
+      "col_2": "https://www.synology.com/en-us/dsm/feature/hyper_backup",
+      "col_3": "Back up NAS data to other destinations, including supported external and remote storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdfaf25c-f698-82a1-a921-018378162188",
+      "col_1": "Synology Active Backup for Business",
+      "col_2": "https://www.synology.com/en-us/dsm/feature/active_backup_business",
+      "col_3": "Centralized backup for supported computers, servers, and virtual environments on Synology systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b48af25c-f698-826d-b55d-0192c48749d1",
+      "col_1": "Veeam Data Platform",
+      "col_2": "https://www.veeam.com/products/veeam-data-platform.html",
+      "col_3": "Backup, recovery, and data resilience for professional and organizational environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b58af25c-f698-8209-8ccd-01b717460e53",
+      "col_1": "Acronis Cyber Protect",
+      "col_2": "https://www.acronis.com/",
+      "col_3": "Backup and recovery software with additional cybersecurity features for supported environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c19af25c-f698-836c-b2d7-818134b88f48",
+      "col_1": "Backblaze B2",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Object storage for off-site backups and media archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f0af25c-f698-83cc-b3ac-012853c3b97b",
+      "col_1": "Backblaze Computer Backup",
+      "col_2": "https://www.backblaze.com/cloud-backup/personal",
+      "col_3": "Cloud backup for eligible computers and attached storage under the service's current terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23caf25c-f698-838d-b304-816cd3691750",
+      "col_1": "YoYotta",
+      "col_2": "https://yoyotta.com/",
+      "col_3": "Media copying, checksum verification, and archive workflows for production teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "891af25c-f698-836d-8aa6-818ce1c1fc15",
+      "col_1": "ShotPut Pro",
+      "col_2": "https://www.imagineproducts.com/product/shotput-pro",
+      "col_3": "Verified camera-media offloading and copying to multiple destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "400af25c-f698-824a-ac6b-014dbcf8e268",
+      "col_1": "Pomfort Silverstack",
+      "col_2": "https://pomfort.com/silverstack/",
+      "col_3": "On-set media copying, verification, logging, and reporting for professional productions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e92af25c-f698-82e5-b3e5-0143676e4fe4",
+      "col_1": "Hedge OffShoot",
+      "col_2": "https://hedge.video/offshoot",
+      "col_3": "Offload camera cards to multiple destinations with verification and production-focused reporting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

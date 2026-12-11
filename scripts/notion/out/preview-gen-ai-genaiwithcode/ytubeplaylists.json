@@ -1,0 +1,217 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "d6daf25c-f698-82af-9960-013170d0a184",
+  "dbId": "9b1af25c-f698-83b1-81fb-01fd89ca2a0b",
+  "pageId": "f072ea97-fd17-47d3-9baa-f0b285204e0a",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 61 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "db5af25c-f698-8262-a9ba-0119feaf2c22",
+      "col_1": "Agentic AI Crash Course using LangChain | LangChain Crash Course",
+      "col_2": "https://youtu.be/D74el9mvNak?si=HAHUz1NbhvlR8nPG",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Quick crash course on building agentic AI applications with LangChain, covering the core concepts and a first agent.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a7af25c-f698-8273-a440-8110607c4f36",
+      "col_1": "Agentic AI Full Course for Beginners 2026 | Complete AI Agents Tutorial | Intellipaat",
+      "col_2": "https://youtu.be/P2_U45akVvA?si=IiazBsUirCARPaSU",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Beginner-friendly full course from Intellipaat on agentic AI, explaining how AI agents work and how to build them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "596af25c-f698-8281-b452-81b8d205e2b9",
+      "col_1": "Complete Agentic AI Course In 10 Hours- Langchain, Langgraph, RAG,Vectorless RAG",
+      "col_2": "https://youtu.be/rV3HJ4LEZ7k?si=WhCvbNwbJNtnLmxD",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Long-form course on building AI agents with LangChain and LangGraph, covering RAG, vectorless RAG, and agent workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ffaf25c-f698-83bb-add5-81f808efaa33",
+      "col_1": "Ollama Course – Build AI Apps Locally",
+      "col_2": "https://youtu.be/GWB9ApTPTv4?si=8mR86Udxr3tdi9eM",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn how to set up and use Ollama to build powerful AI applications locally. This hands-on course covers pulling and customizing models, REST APIs, Python integrations, and real-world projects like a Grocery List Organizer, RAG System, and an AI Recruiter Agency.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "357af25c-f698-83eb-9d38-811483ae56cf",
+      "col_1": "Don't learn AI Agents without Learning these Fundamentals",
+      "col_2": "https://youtu.be/ZaPbP9DwBOE?si=MFG4hCJD83nDKm0X",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Explains the core fundamentals to understand before building AI agents, so beginners avoid common gaps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a49af25c-f698-83e9-baef-016f313250cb",
+      "col_1": "Agentic AI using LangGraph",
+      "col_2": "https://youtube.com/playlist?list=PLKnIA16_RmvYsvB8qkUQuJmJNuiCUJFPL&si=vvHNNH-ZeKHI6zqC",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "In this course you'll learn core concepts like state management, prompt chaining, orchestrator-worker patterns, conditional edges, tool calling, and multi-agent setups. Along the way, you'll explore advanced workflows including RAG, agentic RAG, memory, persistence, observability, and deployment strategies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "41faf25c-f698-835d-954a-81dd7f51f96a",
+      "col_1": "Generative AI Full Course – Gemini Pro, OpenAI, Llama, Langchain, Pinecone, Vector Databases & More",
+      "col_2": "https://youtu.be/mEsleV16qdo?si=KQiandyjBZtM-Ovz",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn about generative models and different frameworks, investigating the production of text and visual material produced by artificial intelligence. This course was originally recorded live.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65baf25c-f698-82df-a47d-01d39e0d5cec",
+      "col_1": "Agentic AI Full Course | Build Real World AI Agents with LangChain, LangGraph, LlamaIndex & CrewAI",
+      "col_2": "https://youtu.be/MSsqjZ0_GpU?si=oMi3MwMU-Rq6JA-r",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Full course on building real-world AI agents using LangChain, LangGraph, LlamaIndex, and CrewAI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d86af25c-f698-8396-b6af-81ede3d2a3f7",
+      "col_1": "LangGraph Complete Course for Beginners – Complex AI Agents with Python",
+      "col_2": "https://youtu.be/jGg_1h0qzaM?si=L-LM5mI_8H3RmSvH",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this course, Vaibhav Mehra will teach you how to design, implement, and manage complex dialogue systems using a graph-based approach. By the end, you'll be equipped to build robust, scalable conversational applications that leverage the full potential of large language models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "228af25c-f698-8392-8b62-81339a27e713",
+      "col_1": "Complete RAG Crash Course With Langchain In 2 Hours",
+      "col_2": "https://youtu.be/o126p1QN_RI?si=s0SOUoOogtfZK2vz",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Retrieval-Augmented Generation (RAG) is the process of optimizing the output of a large language model, so it references an authoritative knowledge base outside of its training data sources before generating a response.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe5af25c-f698-8324-94c1-015791d94122",
+      "col_1": "Python Tutorial for AI: Everything You Need in 2 Hours",
+      "col_2": "https://youtu.be/6GuyMZ-cSzE?si=R6Iab54GmEENvLGT",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Two-hour Python primer for AI work, covering the language basics and the skills needed before building AI projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80faf25c-f698-821c-932e-81830555cdce",
+      "col_1": "Python Essentials for AI Agents – Tutorial",
+      "col_2": "https://www.youtube.com/watch?v=UsfpzxZNsPo",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This Python course will help you master the technical stack behind autonomous intelligence. This course is designed to take you from the core syntax of Python through the complexities of data handling and API integration, culminating in the deployment of sophisticated Large Language Models. You will learn to write code and to architect systems that can reason, use tools, and solve real-world problems using both proprietary and open-source AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "279af25c-f698-8396-9a2e-01bdd95955c1",
+      "col_1": "Generative AI using LangChain",
+      "col_2": "https://youtube.com/playlist?list=PLKnIA16_RmvaTbihpo4MtzVm4XOQa0ER0&si=65xORidDzs-O4SO_",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This playlist is your hands-on guide to building intelligent, conversational, and reasoning AI applications with ease.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "onlineforums",
+  "notionId": "098af25c-f698-82b0-981b-81f269f974a1",
+  "dbId": "e53af25c-f698-8270-896b-0172891b4787",
+  "pageId": "9e5dfbcd-e7d1-4210-8c5b-e718547f76e6",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e2aaf25c-f698-83f9-ae43-810b87b628b3",
+      "col_1": "Writing forum",
+      "col_2": "https://www.writingforums.com/",
+      "col_3": "Discussion-driven writing community where writers share work, exchange feedback, discuss writing craft, and learn from other writers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d8af25c-f698-83d3-ae62-0133a654390d",
+      "col_1": "The Write Practice Community",
+      "col_2": "https://thewritepractice.com/join/",
+      "col_3": "Writing community focused on developing a consistent writing practice through prompts, feedback, lessons, and interaction with other writers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f0af25c-f698-8344-a173-8129b14e3be6",
+      "col_1": "Scribophile",
+      "col_2": "https://www.scribophile.com/",
+      "col_3": "Online writing community built around peer critiques, writing groups, discussions, and feedback to help writers improve their work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77baf25c-f698-83ac-a04a-81b37fbaf6f1",
+      "col_1": "Writing Stack Exchange",
+      "col_2": "https://writing.stackexchange.com/",
+      "col_3": "Question-and-answer community for writers covering writing technique, style, grammar, publishing, research, and practical writing problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9feaf25c-f698-8240-825a-817940382541",
+      "col_1": "Critique Circle",
+      "col_2": "https://www.critiquecircle.com/",
+      "col_3": "Peer-review writing community where members submit writing for critique, exchange feedback, and participate in writing discussions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

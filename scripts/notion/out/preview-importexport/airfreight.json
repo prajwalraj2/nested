@@ -1,0 +1,152 @@
+{
+  "slug": "airfreight",
+  "notionId": "37caf25c-f698-8323-94e2-017b799d8136",
+  "dbId": "543af25c-f698-83a4-8c07-012cdd2ad12c",
+  "pageId": "9f62228b-ef84-41d5-a055-b1832d6427ae",
+  "pageTitle": "Air Freight Booking & Rate Comparison",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "b80af25c-f698-8219-82b9-01a16622f5ea",
+      "col_1": "Expeditors",
+      "col_2": "https://www.expeditors.com/",
+      "col_3": "Air freight forwarding and global logistics services for commercial shipments.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d56af25c-f698-8344-b37f-0198071c247c",
+      "col_1": "Cogoport",
+      "col_2": "https://www.cogoport.com/en-IN",
+      "col_3": "Digital freight platform for comparing air freight rates, checking shipment options and arranging international air cargo bookings.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2c0af25c-f698-822a-956a-8107b987ade0",
+      "col_1": "Kuehne+Nagel myKN",
+      "col_2": "https://mykn.kuehne-nagel.com/",
+      "col_3": "Online platform for requesting freight quotes, booking shipments, and tracking cargo across transport modes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f67af25c-f698-8292-8b31-81d23a0c2829",
+      "col_1": "Freightos",
+      "col_2": "https://www.freightos.com/",
+      "col_3": "Digital freight marketplace with air freight rate comparison and booking options; availability depends on route and shipment details.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d74af25c-f698-83bb-99aa-01fe3fec0255",
+      "col_1": "Air India Cargo - Booking Information",
+      "col_2": "https://cargo.airindia.com/in/en/frequently-asked-questions/booking.html",
+      "col_3": "Explains how freight forwarders register and book shipments, including the iCargo portal and Air India's Rapid and Rapid++ services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a18af25c-f698-827d-8459-018a6300b3fb",
+      "col_1": "UPS International Shipping",
+      "col_2": "https://www.ups.com/us/en/shipping/international-shipping",
+      "col_3": "International shipping services for businesses, with options based on destination, shipment size, and speed.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4b1af25c-f698-83ce-86db-8114a5e7ee68",
+      "col_1": "DHL Global Forwarding - Air Freight India",
+      "col_2": "https://www.dhl.com/in-en/home/global-forwarding/products-and-solutions/air-freight.html",
+      "col_3": "Air freight quotations and forwarding services from India, including priority, economy and specialised cargo solutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "557af25c-f698-822b-a84f-81123c4da5c0",
+      "col_1": "DHL Global Forwarding",
+      "col_2": "https://www.dhl.com/us-en/home/global-forwarding.html",
+      "col_3": "Air freight and international forwarding services for commercial cargo.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4a4af25c-f698-8299-bc49-811804e0ea48",
+      "col_1": "IndiGo CarGo",
+      "col_2": "https://www.goindigo.in/cargo.html",
+      "col_3": "IndiGo's cargo service for domestic and international air freight, with cargo enquiries, service information and booking assistance.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "abdaf25c-f698-83ce-b612-81b0d2c786ce",
+      "col_1": "DSV Air Freight",
+      "col_2": "https://www.dsv.com/en-us/our-solutions/modes-of-transport/air-freight",
+      "col_3": "Air cargo services for businesses shipping internationally.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "98daf25c-f698-8348-8e0b-8176c88d04e9",
+      "col_1": "FedEx International Shipping",
+      "col_2": "https://www.fedex.com/en-us/shipping/international.html",
+      "col_3": "International shipping services and shipment tools for packages and eligible freight.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "781af25c-f698-8277-b04e-016977429902",
+      "col_1": "Air India Cargo - iCargo Portal",
+      "col_2": "https://cargo.airindia.com/",
+      "col_3": "Official Air India Cargo portal for freight-forwarder registration, air cargo booking and shipment tracking. Account registration requires company credentials and approval.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

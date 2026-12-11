@@ -1,0 +1,138 @@
+{
+  "slug": "projecttracking",
+  "notionId": "8f2af25c-f698-8328-ac18-8165c0ffc743",
+  "dbId": "9c9af25c-f698-8249-9a0b-817cd63f821b",
+  "pageId": "2f0193ea-9227-41a7-a898-e055c3878b2c",
+  "pageTitle": "Project tracking and status reporting tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d03af25c-f698-8260-b79a-81e4fc26fa0b",
+      "col_1": "Smartsheet",
+      "col_2": "https://www.smartsheet.com/",
+      "col_3": "Spreadsheet-based reports, dashboards, and cross-project summaries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-82bb-af90-01ae51d8334b",
+      "col_1": "Microsoft Planner",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/business/task-management-software",
+      "col_3": "Tracks assigned tasks, status, and plan progress within Microsoft 365 workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d7af25c-f698-837f-8bf0-017fd4e2db44",
+      "col_1": "Zoho Projects",
+      "col_2": "https://www.zoho.com/projects/",
+      "col_3": "Tracks milestones, task completion, project progress, and timesheets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59aaf25c-f698-82d8-842c-017a4c511ca0",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Dashboards, task statuses, workload views, and reporting across projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72eaf25c-f698-8301-bc83-81ece24fed62",
+      "col_1": "Wrike",
+      "col_2": "https://www.wrike.com/",
+      "col_3": "Project reporting, dashboards, progress tracking, and cross-project visibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f5af25c-f698-82f7-a21f-0122457da507",
+      "col_1": "monday.com",
+      "col_2": "https://monday.com/",
+      "col_3": "Visual status dashboards and reporting based on project boards and task data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-8237-8220-812c48355f43",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Builds custom tracking dashboards from task and project databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "248af25c-f698-826c-a72f-01b6b34bf7ff",
+      "col_1": "Teamwork.com",
+      "col_2": "https://www.teamwork.com/",
+      "col_3": "Client project tracking with reporting for delivery, time, and project progress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b8af25c-f698-822e-b52a-819f60f53f0c",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Project dashboards and reporting to summarize progress, tasks, and goals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a2af25c-f698-8230-ac24-8133471b8c5a",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Creates lightweight project trackers, client status reports, and custom progress dashboards.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

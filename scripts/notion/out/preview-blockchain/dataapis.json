@@ -1,0 +1,110 @@
+{
+  "slug": "dataapis",
+  "notionId": "cb9af25c-f698-83dc-bbc6-01c1568a3bce",
+  "dbId": "93faf25c-f698-834f-b550-81102fc3db00",
+  "pageId": "b9fcc2d1-d2ab-4f33-baf4-a57824b77949",
+  "pageTitle": "Blockchain Data APIs & Explorers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4d6af25c-f698-83d9-a0aa-019c82d9e7ec",
+      "col_1": "Helius Data APIs",
+      "col_2": "https://www.helius.dev/docs/getting-data",
+      "col_3": "A Solana-focused data toolkit for retrieving enriched transaction details, wallet activity, token and NFT data, and historical information. Useful when raw Solana RPC responses need additional decoding or indexing.\n\nHelius Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3faf25c-f698-833c-bea6-8185f1f5d277",
+      "col_1": "Blockscout",
+      "col_2": "https://www.blockscout.com/",
+      "col_3": "An open-source explorer for Ethereum and other EVM-based networks. Useful for exploring transactions and contracts, and accessing indexed data through REST and other APIs.\n\nBlockscout",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bafaf25c-f698-8216-864b-81339ea0dc8e",
+      "col_1": "Etherscan",
+      "col_2": "https://etherscan.io/",
+      "col_3": "A leading explorer for Ethereum and many EVM-compatible chains. Inspect transactions, addresses, token transfers, contract code, and event logs; use its API to retrieve blockchain data in your application.\n\nEtherscan",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7baf25c-f698-82b9-9e8b-0148270342b3",
+      "col_1": "Routescan",
+      "col_2": "https://routescan.io/",
+      "col_3": "A multichain explorer and API platform covering numerous EVM networks. Retrieve indexed address balances, token holdings, transfers, transactions, contract information, and event logs through its APIs.\n\nRoutescan\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8adaf25c-f698-8393-bcd4-016f3b4d92a5",
+      "col_1": "Moralis Data API",
+      "col_2": "https://docs.moralis.com/",
+      "col_3": "Provides structured blockchain data such as wallet balances, transaction histories, token and NFT information, prices, and DeFi positions. Supports multiple ecosystems, including EVM chains and Solana, with feature availability varying by chain.\n\nMoralis Developers Help Center\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "383af25c-f698-839f-be8b-0143ee8de8fc",
+      "col_1": "Solscan",
+      "col_2": "https://solscan.io",
+      "col_3": "A Solana-focused explorer for inspecting transactions, wallet accounts, tokens, and on-chain activity. Helpful when developing or debugging Solana applications.\n\nSolscan Documentation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

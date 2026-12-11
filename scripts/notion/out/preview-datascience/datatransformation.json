@@ -1,0 +1,145 @@
+{
+  "slug": "datatransformation",
+  "notionId": "6d5af25c-f698-83b8-b8ab-015bcf260140",
+  "dbId": "67caf25c-f698-825a-b721-0137f90f12bf",
+  "pageId": "ef89cfdd-e393-4a75-a323-3028b0449b27",
+  "pageTitle": "Data Transformation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "376af25c-f698-8342-9aeb-815698f18fa9",
+      "col_1": "PySpark",
+      "col_2": "https://spark.apache.org/docs/latest/api/python/",
+      "col_3": "Python API for defining distributed DataFrame transformations and SQL-based processing with Apache Spark.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff7af25c-f698-823b-a1c3-018f95b91f54",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "Analytical SQL engine for transforming and querying local files and structured datasets efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fabaf25c-f698-837d-8947-01f1d3d97544",
+      "col_1": "Apache Beam",
+      "col_2": "https://beam.apache.org/",
+      "col_3": "Unified framework for defining portable transformations over batch and streaming datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2faf25c-f698-83ad-80b9-01f026897111",
+      "col_1": "Apache Spark SQL",
+      "col_2": "https://spark.apache.org/sql/",
+      "col_3": "Distributed SQL and DataFrame engine for transforming structured data at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bbaf25c-f698-8331-b610-01f36db190f4",
+      "col_1": "pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Python library for cleaning, joining, reshaping, aggregating, and transforming tabular data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dafaf25c-f698-826d-8ae3-01086e4cdbad",
+      "col_1": "Polars",
+      "col_2": "https://pola.rs/",
+      "col_3": "High-performance DataFrame library for filtering, joining, aggregating, reshaping, and transforming structured datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "094af25c-f698-83c9-90f9-8119f9e0621b",
+      "col_1": "Ibis",
+      "col_2": "https://ibis-project.org/",
+      "col_3": "Python framework for expressing DataFrame-style transformations and analytical queries across multiple execution backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dbaf25c-f698-8381-bbb3-01b51bb59762",
+      "col_1": "SQLGlot",
+      "col_2": "https://sqlglot.com/",
+      "col_3": "Python SQL parser and transpiler for translating SQL between dialects, analyzing queries, and manipulating SQL expressions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "853af25c-f698-837e-97dc-0121b5b1af80",
+      "col_1": "jq",
+      "col_2": "https://jqlang.org/",
+      "col_3": "Command-line JSON processor for filtering, mapping, and transforming JSON data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83aaf25c-f698-8363-ba1b-812c865854b1",
+      "col_1": "SQLMesh",
+      "col_2": "https://sqlmesh.com/",
+      "col_3": "SQL transformation framework for defining models, managing dependencies, testing changes, and deploying data transformations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-8212-98a0-819409f357bf",
+      "col_1": "dbt",
+      "col_2": "https://www.getdbt.com/",
+      "col_3": "SQL-based framework for transforming warehouse data into tested, documented, and reusable analytical models.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

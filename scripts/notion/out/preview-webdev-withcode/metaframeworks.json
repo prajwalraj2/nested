@@ -1,0 +1,173 @@
+{
+  "slug": "metaframeworks",
+  "notionId": "f41af25c-f698-82c3-bec8-01423af116ee",
+  "dbId": "df6af25c-f698-82e2-889e-013b0889bc19",
+  "pageId": "f7d1ef6a-9201-4225-ba20-343d8947839e",
+  "pageTitle": "Meta-Frameworks & Full-Stack Web Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c2af25c-f698-82db-a43a-816250be5113",
+      "col_1": "SolidStart",
+      "col_2": "https://start.solidjs.com/",
+      "col_3": "Full-stack framework for SolidJS supporting server rendering, server functions, data loading, and flexible deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "645af25c-f698-82e7-880a-810dab1aace7",
+      "col_1": "Qwik City",
+      "col_2": "https://qwik.dev/",
+      "col_3": "Application framework for Qwik with routing, server rendering, data loading, and resumability-focused delivery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccaaf25c-f698-8289-9e9c-810989bf6b74",
+      "col_1": "Gatsby",
+      "col_2": "https://www.gatsbyjs.com/",
+      "col_3": "React-based framework historically focused on static site generation and data-driven content websites, with plugin-based integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "559af25c-f698-8248-bfbc-8117e4f7b2fe",
+      "col_1": "Remix",
+      "col_2": "https://remix.run/",
+      "col_3": "Web framework known for nested routes, server loaders and actions, and web-standard request handling; its framework lineage now continues within React Router.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e2af25c-f698-8324-9881-0140859705cf",
+      "col_1": "TanStack Start",
+      "col_2": "https://tanstack.com/start/",
+      "col_3": "Full-stack React framework built around TanStack Router, with type-safe routing, server rendering, streaming, and server functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "417af25c-f698-820c-bf8f-0144805c60ab",
+      "col_1": "Hono",
+      "col_2": "https://hono.dev/",
+      "col_3": "Lightweight web framework for building web applications and APIs across JavaScript runtimes, including edge and serverless environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d1af25c-f698-8294-8c6a-01667ffec608",
+      "col_1": "React Router",
+      "col_2": "https://reactrouter.com/",
+      "col_3": "Routing framework with loaders, actions, server rendering, and full-stack application capabilities through its Framework Mode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89eaf25c-f698-8245-be22-81c4fbc30476",
+      "col_1": "Fresh",
+      "col_2": "https://fresh.deno.dev/",
+      "col_3": "Deno-oriented web framework emphasizing server rendering and islands architecture to limit unnecessary client-side JavaScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f93af25c-f698-8297-8b96-01723928df44",
+      "col_1": "Astro",
+      "col_2": "https://astro.build/",
+      "col_3": "Web framework optimized for content-driven websites, with server rendering, static generation, and selective hydration of interactive components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d2af25c-f698-8363-942e-814345b6ee6f",
+      "col_1": "Vike",
+      "col_2": "https://vike.dev/",
+      "col_3": "Flexible framework for building server-rendered, statically generated, or client-rendered applications with React, Vue, and other UI libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "213af25c-f698-83f1-b89c-814884d8c3a1",
+      "col_1": "SvelteKit",
+      "col_2": "https://svelte.dev/",
+      "col_3": "Official application framework for Svelte, supporting server rendering, static generation, routing, form actions, and multiple deployment environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6daf25c-f698-8296-8630-812116911dfa",
+      "col_1": "RedwoodSDK",
+      "col_2": "https://rwsdk.com/",
+      "col_3": "React-oriented full-stack framework for building web applications on Cloudflare Workers, with server-side rendering and server functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "823af25c-f698-83a0-a698-81225173065c",
+      "col_1": "Nuxt",
+      "col_2": "https://nuxt.com/",
+      "col_3": "Vue-based framework offering server rendering, file-based routing, data fetching, and full-stack application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e5af25c-f698-8208-8787-81967acf2893",
+      "col_1": "Analog",
+      "col_2": "https://analogjs.org/",
+      "col_3": "Angular meta-framework that adds file-based routing, server rendering, API routes, and full-stack development capabilities to Angular applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e0af25c-f698-8371-9629-01692050a059",
+      "col_1": "Next.js",
+      "col_2": "https://nextjs.org/",
+      "col_3": "React-based full-stack framework with file-based routing, server and client components, server rendering, static generation, and backend capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

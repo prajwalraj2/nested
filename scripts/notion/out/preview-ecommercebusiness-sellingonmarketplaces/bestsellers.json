@@ -1,0 +1,222 @@
+{
+  "slug": "bestsellers",
+  "notionId": "30faf25c-f698-8357-9cf9-81fa9dbc1c5e",
+  "dbId": "19daf25c-f698-83ff-a132-81c321bd3327",
+  "pageId": "af900265-9caa-4d64-a67e-b08714aff2c5",
+  "pageTitle": "Marketplace bestsellers and trending products",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 28 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 21,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "851af25c-f698-83fc-baed-81488942e661",
+      "col_1": "Hilior",
+      "col_2": "https://hilior.com/",
+      "col_3": "Flipkart-focused product intelligence platform offering trend scores, price movement tracking, review velocity, and category research.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bf4af25c-f698-83ea-9172-01e672159590",
+      "col_1": "Amazon US Best Sellers",
+      "col_2": "https://www.amazon.com/Best-Sellers/zgbs",
+      "col_3": "Browse top-performing products by category on Amazon US to identify established consumer demand and high-volume niches.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f40af25c-f698-82e3-ac88-8162cc4e658c",
+      "col_1": "Amazon US Movers & Shakers",
+      "col_2": "https://www.amazon.com/gp/movers-and-shakers",
+      "col_3": "Tracks Amazon US products with the biggest 24-hour jumps in sales rank to spot fast-rising trends and viral items.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "45caf25c-f698-824e-bcf3-01ef3135309d",
+      "col_1": "Flipkart Seller Lens",
+      "col_2": "https://seller.flipkart.com/seller-lens",
+      "col_3": "Flipkart's official seller research tool providing search demand, category bestsellers, seasonal trends, traffic, conversion, and price history.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eedaf25c-f698-82f6-a294-81d95b10e1a7",
+      "col_1": "Amazon US Hot New Releases",
+      "col_2": "https://www.amazon.com/gp/new-releases",
+      "col_3": "Showcases top-selling new releases on Amazon US across categories to spot early-stage product trends.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7caaf25c-f698-83a8-863e-81884f5d6ca7",
+      "col_1": "Amazon US Most Wished For",
+      "col_2": "https://www.amazon.com/gp/most-wished-for",
+      "col_3": "Highlights items most frequently saved to Amazon US customer wishlists, indicating strong gifting and purchase intent.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f5baf25c-f698-83b9-9023-81e862cb3fd6",
+      "col_1": "Amazon India What's Hot",
+      "col_2": "https://sell.amazon.in/ml/seller-blog/whats-hot-on-amazon",
+      "col_3": "Amazon India's seller blog highlighting trending product categories, seasonal opportunities, and educational trend videos.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d66af25c-f698-82d0-b51d-81cf6250c1a1",
+      "col_1": "Amazon Product Opportunity Explorer",
+      "col_2": "https://sell.amazon.com/tools/product-opportunity-explorer",
+      "col_3": "Official Amazon analytics tool detailing customer search volume, niche demand, competition, pricing, and unmet customer needs. Requires seller account access.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "538af25c-f698-8335-b282-015624b26c02",
+      "col_1": "Amazon India Product Categories",
+      "col_2": "https://sell.amazon.in/sell-online/product-categories",
+      "col_3": "Overview of major selling categories on Amazon India with category-level trends and guidance for prospective sellers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "b42af25c-f698-8298-bf92-81207b35997b",
+      "col_1": "Walmart Best Sellers",
+      "col_2": "https://www.walmart.com/shop/best-sellers",
+      "col_3": "Browse top-selling items across Walmart's online catalog to identify high-volume retail staples and popular household goods.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a87af25c-f698-8262-8602-010c7110678a",
+      "col_1": "Walmart Trending Sellers",
+      "col_2": "https://www.walmart.com/browse/trending-sellers/1085632_9958442",
+      "col_3": "Showcases fast-moving and trending products on Walmart.com across everyday consumer categories.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "479af25c-f698-8341-a128-81241d66914e",
+      "col_1": "Amazon India Product Suggestion Tool",
+      "col_2": "https://sellercentral.amazon.in/help/hub/reference/external/GF3SZ4NR83TFPC32",
+      "col_3": "Official Seller Central tool recommending high-demand products, brands, and price ranges based on Amazon.in supply-and-demand gaps. Requires seller account access.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f70af25c-f698-8363-9a75-81cd7fb72ef0",
+      "col_1": "eBay Research Tools (Seller Hub)",
+      "col_2": "https://www.ebay.com/sellercenter/growth/ebay-research-tools",
+      "col_3": "Suite of official eBay Seller Hub analytics tools for evaluating marketplace price trends, demand, and listing performance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "892af25c-f698-83f8-b8e6-810fce790441",
+      "col_1": "eBay Product Research (Terapeak)",
+      "col_2": "https://www.ebay.com/help/selling/selling-tools/terapeak?id=4853",
+      "col_3": "Official eBay research tool offering multi-year historical sales data, sell-through rates, average sold prices, and sourcing insights.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "10aaf25c-f698-8270-9778-813a2071fd25",
+      "col_1": "Amazon India Most Wished For",
+      "col_2": "https://www.amazon.in/gp/most-wished-for",
+      "col_3": "Ranks products most frequently added to customer wishlists on Amazon India, signaling high buyer intent and future demand.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e1eaf25c-f698-8392-8138-817377cc66c1",
+      "col_1": "TikTok Shop Best Sellers & Viral Products",
+      "col_2": "https://shop.tiktok.com/us/events/ranking-list",
+      "col_3": "Official TikTok Shop US ranking list showcasing top-selling and viral social-commerce products driven by creator trends.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2afaf25c-f698-8311-9920-81086792a0e0",
+      "col_1": "Amazon India New Releases",
+      "col_2": "https://www.amazon.in/gp/new-releases",
+      "col_3": "Explore recently released products by category to track new product variations and emerging marketplace offerings in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1cfaf25c-f698-830e-8491-01fbef59284f",
+      "col_1": "Etsy Marketplace Insights & Seasonal Tips",
+      "col_2": "https://www.etsy.com/in-en/seller-handbook/topic/seasonal-tips?ref=handbook",
+      "col_3": "Etsy Seller Handbook hub featuring seasonal trend guides, keyword insights, and buyer demand patterns for handmade and vintage goods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0eaf25c-f698-82cd-80c9-81cff851fc2b",
+      "col_1": "Amazon India Movers & Shakers",
+      "col_2": "https://www.amazon.in/gp/movers-and-shakers",
+      "col_3": "Discover products experiencing rapid 24-hour gains in sales rank on Amazon India, helping identify emerging demand spikes.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "fb5af25c-f698-838e-a489-010a359a5b3c",
+      "col_1": "Etsy Seller Handbook & Trend Reports",
+      "col_2": "https://www.etsy.com/seller-handbook",
+      "col_3": "Official Etsy trend forecasts and search-based marketplace reports covering gifts, weddings, home décor, and accessories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6daf25c-f698-82f5-bcb9-817fa8c4ae54",
+      "col_1": "Amazon India Best Sellers",
+      "col_2": "https://www.amazon.in/gp/bestsellers",
+      "col_3": "Browse bestselling products by category on Amazon India to discover popular items and product types attracting consistent customer purchases.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "316af25c-f698-83b2-a1bc-01efb7870834",
+      "col_1": "TikTok Shop Best Sellers & Viral Products",
+      "col_2": "https://shop.tiktok.com/us/events/ranking-list",
+      "col_3": "",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "jobboards",
+  "notionId": "011af25c-f698-83e5-ba29-8197ad2d3dab",
+  "dbId": "82baf25c-f698-838b-87ab-01e60c0b5d82",
+  "pageId": "eb169884-6230-4161-8f41-2a5234a9b796",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Counties",
+  "rows": [
+    {
+      "id": "c85af25c-f698-8354-9768-013476edd93f",
+      "col_1": "Authentic Jobs",
+      "col_2": "https://authenticjobs.com/",
+      "col_3": "Job board for designers, developers, and creative professionals, featuring opportunities across design, UX, development, and related fields.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8daf25c-f698-83e5-be06-013827edc768",
+      "col_1": "If You Could Jobs",
+      "col_2": "https://www.ifyoucouldjobs.com/",
+      "col_3": "A curated job board focused on creative and design roles, often at agencies, studios, and brands. Known for a cleaner, smaller list of higher-quality listings rather than mass postings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "359af25c-f698-8249-a906-8124b7da329f",
+      "col_1": "Reed.co.uk",
+      "col_2": "https://www.reed.co.uk/jobs/design-jobs?q=design",
+      "col_3": "A general UK job site with a filtered search for design roles. Covers a broad range, from graphic design to product and industrial design, mostly UK-based positions.",
+      "targetCountries": "GB, US"
+    },
+    {
+      "id": "801af25c-f698-831a-a52c-0172b618ab25",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs/search-results/?keywords=Graphic%20Design",
+      "col_3": "Professional job marketplace for discovering graphic design, UI/UX, product design, and other creative roles across locations and work arrangements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "649af25c-f698-8210-98cb-81a0dc213aec",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com/search?promptid=f8801fe0-296d-4114-85c4-f3438653d12b",
+      "col_3": "Australian job search platform where designers can find graphic design, UX/UI, product design, and other creative roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25baf25c-f698-821d-95e9-8160d6eff94c",
+      "col_1": "Remote OK",
+      "col_2": "https://remoteok.com/remote-design-jobs",
+      "col_3": "A remote job board filtered specifically for design roles across many countries. Listings include freelance, contract, and full-time remote design positions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f1af25c-f698-82ca-91da-8195b6f696d6",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com/categories/remote-design-jobs",
+      "col_3": "Remote job platform with a dedicated design category covering UI/UX, product, graphic, web, and other design roles.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

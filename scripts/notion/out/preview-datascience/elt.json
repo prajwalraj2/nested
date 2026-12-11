@@ -1,0 +1,124 @@
+{
+  "slug": "elt",
+  "notionId": "44eaf25c-f698-829c-8755-0121782a6bd8",
+  "dbId": "472af25c-f698-8323-aba9-01693832d56a",
+  "pageId": "ed372233-17da-4fd5-bb41-5cda74cc1440",
+  "pageTitle": "ELT Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e07af25c-f698-82d6-a31a-8136d389521c",
+      "col_1": "Dataform",
+      "col_2": "https://cloud.google.com/dataform",
+      "col_3": "SQL workflow development service for managing, testing, and orchestrating transformations in Google BigQuery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0daf25c-f698-82c1-b53f-81214e5caf71",
+      "col_1": "Coalesce",
+      "col_2": "https://coalesce.io/",
+      "col_3": "Visual data transformation platform for developing and orchestrating warehouse-centric data pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39baf25c-f698-8399-af66-01366d10bf63",
+      "col_1": "Airbyte",
+      "col_2": "https://airbyte.com/",
+      "col_3": "Data movement platform that replicates data from many sources into warehouses and lakehouses for subsequent transformation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "652af25c-f698-8388-b698-8190bbc26198",
+      "col_1": "dbt",
+      "col_2": "https://www.getdbt.com/",
+      "col_3": "SQL-based transformation framework for building, testing, documenting, and managing data models inside warehouses and lakehouses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4daf25c-f698-82d9-a9f1-0124aaebb47c",
+      "col_1": "Matillion",
+      "col_2": "https://www.matillion.com/",
+      "col_3": "Cloud data integration platform supporting warehouse-native transformations and ELT workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-83ea-91df-81d97c838e78",
+      "col_1": "Fivetran",
+      "col_2": "https://www.fivetran.com/",
+      "col_3": "Managed data movement platform that loads data from application and database sources into analytical destinations for downstream transformation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91caf25c-f698-8398-85ee-81cc3f7abfbd",
+      "col_1": "Rivery",
+      "col_2": "https://rivery.io/",
+      "col_3": "Managed data integration platform for building and orchestrating pipelines that load data into analytical destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "672af25c-f698-8202-9173-0150a74ef539",
+      "col_1": "SQLMesh",
+      "col_2": "https://sqlmesh.com/",
+      "col_3": "SQL transformation framework with data-aware planning, testing, versioning, and deployment of analytical models.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

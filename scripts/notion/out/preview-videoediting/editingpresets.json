@@ -1,0 +1,124 @@
+{
+  "slug": "editingpresets",
+  "notionId": "0d0af25c-f698-829f-857b-017ca508399f",
+  "dbId": "490af25c-f698-828f-ba3c-016d08053795",
+  "pageId": "efa1af95-c621-48c7-916d-fc567468d853",
+  "pageTitle": "Editing Presets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ea1af25c-f698-82af-a851-01c69860c312",
+      "col_1": "Uppbeat",
+      "col_2": "https://uppbeat.io/motion-graphics",
+      "col_3": "Downloadable motion-graphics templates, transitions, and effects for content creators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "096af25c-f698-821b-b51b-0199fcfe60f0",
+      "col_1": "Envato Elements",
+      "col_2": "https://elements.envato.com/video-templates",
+      "col_3": "Downloadable video templates, transitions, presets, and motion-graphics assets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "648af25c-f698-837e-b0a8-01a65e684b2e",
+      "col_1": "Film Impact",
+      "col_2": "https://www.filmimpact.com/",
+      "col_3": "Customizable transitions and motion effects for Premiere Pro workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b1af25c-f698-832f-b139-815b57abc4dd",
+      "col_1": "Mister Horse",
+      "col_2": "https://misterhorse.com/",
+      "col_3": "Editing and animation tools, including preset-based workflows for supported Adobe applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58faf25c-f698-83a5-8771-81f563624f24",
+      "col_1": "MotionVFX",
+      "col_2": "https://www.motionvfx.com/",
+      "col_3": "Presets, transitions, effects, and templates for supported editing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "227af25c-f698-832e-8399-818302d38d22",
+      "col_1": "CinePacks",
+      "col_2": "https://cinepacks.store/collections/packs",
+      "col_3": "Creative preset and effects packs for stylized edits, including VHS, glow, film, and distortion looks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "985af25c-f698-830b-9157-81e1d18db134",
+      "col_1": "Dehancer",
+      "col_2": "https://www.dehancer.com/",
+      "col_3": "Film-emulation looks and adjustable effects for repeatable film-inspired treatments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd1af25c-f698-83a7-ba19-81697250313f",
+      "col_1": "Motion Array",
+      "col_2": "https://motionarray.com/",
+      "col_3": "Presets, templates, transitions, and effects for several popular video-editing applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

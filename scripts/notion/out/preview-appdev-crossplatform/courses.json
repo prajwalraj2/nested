@@ -1,0 +1,220 @@
+{
+  "slug": "courses",
+  "notionId": "bf4af25c-f698-83ca-97dd-014653a9ace8",
+  "dbId": "96aaf25c-f698-836d-bec8-01eb778bcf7f",
+  "pageId": "dc2a7243-cc97-4d8e-aa64-99405e42a9a1",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "94caf25c-f698-82a0-af4c-0144cc5c75d2",
+      "col_1": "Flutter & Dart – The Complete Flutter App Development Course",
+      "col_2": "https://www.udemy.com/course/flutter-dart-the-complete-flutter-app-development-course/",
+      "col_3": "Paid Course",
+      "col_4": "Practical Flutter course covering mobile UI, navigation, state, and backend integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53eaf25c-f698-82ed-be82-01ec6f52a26d",
+      "col_1": "Flutter Development Bootcamp with Dart",
+      "col_2": "https://www.udemy.com/course/flutter-bootcamp-with-dart/",
+      "col_3": "Paid Course",
+      "col_4": "Project-based Flutter course covering Dart, widgets, APIs, and app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ddaf25c-f698-8227-a752-81ec392bb061",
+      "col_1": "Flutter & Dart – The Complete Guide",
+      "col_2": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/",
+      "col_3": "Paid Course",
+      "col_4": "Comprehensive course for building Android and iOS apps with Flutter and Dart.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "179af25c-f698-8334-81a7-017c96b9a77f",
+      "col_1": "Flutter and Dart: Developing iOS, Android, and Mobile Apps",
+      "col_2": "https://www.coursera.org/learn/flutter-and-dart-developing-ios-android-mobile-apps",
+      "col_3": "Paid Course",
+      "col_4": "Coursera Flutter and Dart Course is an online course that teaches how to build iOS and Android mobile applications using Flutter and Dart.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d1af25c-f698-828a-87f7-015c5adbfd79",
+      "col_1": "React Native - The Practical Guide [2024]",
+      "col_2": "https://www.udemy.com/course/react-native-the-practical-guide/",
+      "col_3": "Paid Course",
+      "col_4": "Use React Native and your React knowledge to build native iOS and Android Apps - incl. Push Notifications, Hooks, Redux",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e85af25c-f698-82a3-b191-81c7f8c2ae6c",
+      "col_1": "Build Your First App with .NET MAUI",
+      "col_2": "https://learn.microsoft.com/en-us/dotnet/maui/get-started/first-app",
+      "col_3": "Paid Course",
+      "col_4": "Beginner-friendly Microsoft tutorial for creating a first .NET MAUI application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f19af25c-f698-82b7-a555-810ed3556fb6",
+      "col_1": "The Complete React Native + Hooks Course",
+      "col_2": "https://www.udemy.com/course/the-complete-react-native-and-redux-course/",
+      "col_3": "Paid Course",
+      "col_4": "Understand React Native with Hooks, Context, and React Navigation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3acaf25c-f698-8207-a2c5-01e670e9a55c",
+      "col_1": "Kotlin Multiplatform Development",
+      "col_2": "https://www.coursera.org/learn/advance-kotlin-for-multi-platform-development",
+      "col_3": "Paid Course",
+      "col_4": "Course introducing Kotlin Multiplatform for sharing code across mobile platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d60af25c-f698-839d-bb51-81246995d401",
+      "col_1": "React Native School",
+      "col_2": "https://learn.reactnativeschool.com/",
+      "col_3": "Paid Course",
+      "col_4": "Various courses on React Native",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed2af25c-f698-82a3-b42f-81049175d608",
+      "col_1": "Ionic Academy",
+      "col_2": "https://ionicacademy.com/",
+      "col_3": "Paid Course",
+      "col_4": "Courses and tutorials focused on Ionic and cross-platform application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53faf25c-f698-82fd-9c5b-0152a1124579",
+      "col_1": "Kodeco",
+      "col_2": "https://www.kodeco.com/flutter",
+      "col_3": "Paid Course",
+      "col_4": "Learn iOS and Swift, Android and Kotlin & Dart and Flutter development with the largest and highest-quality catalog of video courses and books on the Internet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "609af25c-f698-82ba-8e46-81a54a84b01a",
+      "col_1": "Expo Courses",
+      "col_2": "https://expo.dev/learn",
+      "col_3": "Paid Course",
+      "col_4": "Official hands-on tutorial for building a cross-platform app with Expo and React Native.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98aaf25c-f698-8271-b638-8184d594e630",
+      "col_1": "The Complete Flutter Development Bootcamp with Dart",
+      "col_2": "https://www.udemy.com/course/flutter-bootcamp-with-dart/",
+      "col_3": "Paid Course",
+      "col_4": "Officially created in collaboration with the Google Flutter team",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3baaf25c-f698-8388-826e-0117fa73a51d",
+      "col_1": "Developing Mobile Apps with React Native",
+      "col_2": "https://www.coursera.org/specializations/developing-mobile-apps-with-react-native",
+      "col_3": "Paid Course",
+      "col_4": "Introduction to building cross-platform mobile applications with React Native.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "028af25c-f698-83c8-9c52-0182e01844af",
+      "col_1": "Flutter & Dart - The Complete Guide",
+      "col_2": "https://www.udemy.com/course/learn-flutter-dart-to-build-ios-android-apps/",
+      "col_3": "Paid Course",
+      "col_4": "A Complete Guide to the Flutter SDK & Flutter Framework for building native iOS and Android apps",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67faf25c-f698-832a-a748-81d288d43d38",
+      "col_1": "Meta React Native Specialization",
+      "col_2": "https://www.coursera.org/specializations/meta-react-native",
+      "col_3": "Paid Course",
+      "col_4": "Multi-course program covering React Native development and mobile application fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "823af25c-f698-8363-bf84-016c0bc77827",
+      "col_1": "React Native – The Practical Guide",
+      "col_2": "https://www.udemy.com/course/react-native-the-practical-guide/",
+      "col_3": "Paid Course",
+      "col_4": "Comprehensive React Native course covering iOS and Android app development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "discordservers",
+  "notionId": "e89af25c-f698-82e2-be6f-81294aabcb6c",
+  "dbId": "6edaf25c-f698-8236-88be-01dc618fed24",
+  "pageId": "d8d1d46c-e4d9-4e01-ad8d-bdc51cb12a02",
+  "pageTitle": "Discord Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1caaf25c-f698-8221-a215-810a20aaa344",
+      "col_1": "AndroidDev",
+      "col_2": "https://discord.com/invite/XcdJeTK",
+      "col_3": "Discord community associated with r/AndroidDev for Android developers and development discussions. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59faf25c-f698-8242-af2c-01ac451c2be3",
+      "col_1": "Android Discord",
+      "col_2": "https://discord.com/invite/android",
+      "col_3": "Large Android community covering Android development, technical support, Android devices, and technology discussions. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbfaf25c-f698-8371-a47c-81c267cecc9e",
+      "col_1": "Discord Developers",
+      "col_2": "https://discord.com/servers/discord-developers-613425648685547541",
+      "col_3": "Official Discord developer community for building applications, bots, games, and integrations with Discord APIs. (Discord)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4faf25c-f698-829a-9c5e-01ba9854bcb1",
+      "col_1": "Android Developers",
+      "col_2": "https://discord.me/androiddevelopers",
+      "col_3": "Community focused on Android, Android app development, smartphones, and general technology discussions. (Discord Me)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

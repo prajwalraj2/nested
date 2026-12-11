@@ -1,0 +1,98 @@
+{
+  "slug": "privesc",
+  "notionId": "17baf25c-f698-831d-8a07-016580082070",
+  "dbId": "e59af25c-f698-8204-9ca6-01e4485255c1",
+  "pageId": "b584e421-b662-4998-8e26-87a80cd4e506",
+  "pageTitle": "Privilege Escalation Assessment",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "927af25c-f698-83ae-890f-01af6fa1e574",
+      "col_1": "Linuxprivchecker",
+      "col_2": "https://github.com/linted/linuxprivchecker",
+      "col_3": "Python-based Linux auditing script that searches for common privilege-escalation vectors, including weak permissions and system misconfigurations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "726af25c-f698-82d4-9482-01e4c86b5382",
+      "col_1": "Linux Smart Enumeration (LSE)",
+      "col_2": "https://github.com/diego-treitos/linux-smart-enumeration",
+      "col_3": "Linux enumeration script that organizes findings by importance, helping testers investigate risky permissions, services, scheduled tasks, and configuration weaknesses.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2afaf25c-f698-8200-9dd9-01e6802d2eb9",
+      "col_1": "PEASS-ng (LinPEAS & WinPEAS)",
+      "col_2": "https://github.com/peass-ng/PEASS-ng",
+      "col_3": "Collection of scripts for enumerating potential privilege-escalation weaknesses on Linux and Windows systems. Useful for learning common misconfigurations and assessment workflows.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-83cc-a0ba-810f26acd19b",
+      "col_1": "Seatbelt",
+      "col_2": "https://github.com/GhostPack/Seatbelt",
+      "col_3": "Windows security-oriented enumeration tool that collects system and configuration information useful during authorized security assessments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dcaf25c-f698-83f9-8239-81f00dd9e785",
+      "col_1": "Linux Exploit Suggester",
+      "col_2": "https://github.com/mzet-/linux-exploit-suggester",
+      "col_3": "Checks Linux kernel and system information against known vulnerabilities to suggest potential areas for further investigation. Results require manual verification.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,229 @@
+{
+  "slug": "subreddits",
+  "notionId": "a02af25c-f698-83f5-a81f-819ca6cc2257",
+  "dbId": "808af25c-f698-83e2-8443-0193c582bb3b",
+  "pageId": "4ee85564-ffbd-418b-8fdc-ed1a07c92d59",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "96daf25c-f698-83a5-b2eb-81c818f74e21",
+      "col_1": "r/Rlanguage",
+      "col_2": "https://www.reddit.com/r/Rlanguage/",
+      "col_3": "Statistical modelling, data analysis, and machine learning using R.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "250af25c-f698-82b8-91ff-81c4e72be433",
+      "col_1": "r/ResearchML",
+      "col_2": "https://www.reddit.com/r/ResearchML/",
+      "col_3": "Machine learning research papers, technical findings, and research discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce7af25c-f698-835d-adc4-81ee2d3bd695",
+      "col_1": "r/reinforcementlearning",
+      "col_2": "https://www.reddit.com/r/reinforcementlearning/",
+      "col_3": "Markov decision processes, Q-learning, policy optimization, and sequential decision-making.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "506af25c-f698-8386-855d-016fb4d025ed",
+      "col_1": "r/Python",
+      "col_2": "https://www.reddit.com/r/Python/",
+      "col_3": "Python programming for implementing AI and machine learning algorithms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f4af25c-f698-8366-8a4b-01677da74712",
+      "col_1": "r/NLP",
+      "col_2": "https://www.reddit.com/r/NLP/",
+      "col_3": "Natural language processing methods, text analysis, and NLP research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30daf25c-f698-8274-ad76-01b44f706cfb",
+      "col_1": "r/neuralnetworks",
+      "col_2": "https://www.reddit.com/r/neuralnetworks/",
+      "col_3": "Neural network architectures, training principles, and computational learning models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f1af25c-f698-8230-bfbe-0128c160ae75",
+      "col_1": "r/MLQuestions",
+      "col_2": "https://www.reddit.com/r/MLQuestions/",
+      "col_3": "Questions about machine learning concepts, algorithms, implementations, and troubleshooting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c9af25c-f698-8272-9c7d-81e50064712b",
+      "col_1": "r/learnpython",
+      "col_2": "https://www.reddit.com/r/learnpython/",
+      "col_3": "Python fundamentals for learners preparing to work with ML libraries and datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72baf25c-f698-83ff-a657-01e98e48e51f",
+      "col_1": "r/mlops",
+      "col_2": "https://www.reddit.com/r/mlops/",
+      "col_3": "Model deployment, experiment tracking, monitoring, reproducibility, and production ML workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3aaf25c-f698-82ac-8f30-01edc18ded28",
+      "col_1": "r/learnmachinelearning",
+      "col_2": "https://www.reddit.com/r/learnmachinelearning/",
+      "col_3": "Learning ML concepts, implementing algorithms, and getting project guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62daf25c-f698-82ae-b6e2-01735955ce23",
+      "col_1": "r/math",
+      "col_2": "https://www.reddit.com/r/math/",
+      "col_3": "Mathematical foundations relevant to AI, including calculus, linear algebra, probability, and optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8abaf25c-f698-83ba-bbd8-019f651bb3c0",
+      "col_1": "r/deeplearning",
+      "col_2": "https://www.reddit.com/r/deeplearning/",
+      "col_3": "Neural networks, backpropagation, CNNs, RNNs, and deep learning research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32daf25c-f698-82e9-beba-819dce6e1002",
+      "col_1": "r/MachineLearning",
+      "col_2": "https://www.reddit.com/r/MachineLearning/",
+      "col_3": "Research papers, classical ML algorithms, model evaluation, and technical discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e49af25c-f698-83e5-b733-01cf96c0beb0",
+      "col_1": "r/datasets",
+      "col_2": "https://www.reddit.com/r/datasets/",
+      "col_3": "Dataset discovery, data sources, and datasets for research and experimentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6faf25c-f698-82eb-8ae8-012c810945b8",
+      "col_1": "r/datascience",
+      "col_2": "https://www.reddit.com/r/datascience/",
+      "col_3": "Statistical learning, data analysis, predictive modelling, and applied machine learning workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "903af25c-f698-834c-99b3-81112750861a",
+      "col_1": "r/dataengineering",
+      "col_2": "https://www.reddit.com/r/dataengineering/",
+      "col_3": "Data pipelines, feature preparation, and infrastructure supporting machine learning systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5aaf25c-f698-82a2-afdd-812c6660afb6",
+      "col_1": "r/computervision",
+      "col_2": "https://www.reddit.com/r/computervision/",
+      "col_3": "Image processing, feature extraction, object detection, image classification, and traditional computer vision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "401af25c-f698-82bf-8f8a-81c43856a082",
+      "col_1": "r/statistics",
+      "col_2": "https://www.reddit.com/r/statistics/",
+      "col_3": "Statistical inference, regression, probability, hypothesis testing, and statistical foundations of ML.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98eaf25c-f698-8215-98fe-810e852af0f1",
+      "col_1": "r/artificial",
+      "col_2": "https://www.reddit.com/r/artificial/",
+      "col_3": "Artificial intelligence concepts, symbolic AI, reasoning, intelligent systems, and AI history.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b3daf25c-f698-822a-b3ab-81a4c8f12ff8",
+      "col_1": "r/singularity",
+      "col_2": "https://www.reddit.com/r/singularity/",
+      "col_3": "Everything pertaining to the technological singularity and related topics, e.g. AI, human enhancement, etc.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a13af25c-f698-82cc-8bde-81c1be07ee15",
+      "col_1": "Learn Machine Learning",
+      "col_2": "https://www.reddit.com/r/learnmachinelearning/",
+      "col_3": "A subreddit dedicated to learning machine learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "816af25c-f698-8256-9184-8153d182945d",
+      "col_1": "r/robotics",
+      "col_2": "https://www.reddit.com/r/robotics/",
+      "col_3": "Robotics algorithms, perception, planning, control systems, and autonomous systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "957af25c-f698-8216-8e33-01e7a1c1b98e",
+      "col_1": "Deep Learning",
+      "col_2": "https://www.reddit.com/r/deeplearning/",
+      "col_3": "Deep learning subreddit to discuss deep learning concepts | topics, etc.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 12
+}

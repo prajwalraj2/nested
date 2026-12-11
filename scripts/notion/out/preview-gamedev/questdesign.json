@@ -1,0 +1,117 @@
+{
+  "slug": "questdesign",
+  "notionId": "acbaf25c-f698-838c-a1f2-813b2e089ac1",
+  "dbId": "96eaf25c-f698-8226-ab0e-0113b808899a",
+  "pageId": "3b801dd4-2790-4fc3-8f51-9fc60a09f367",
+  "pageTitle": "Quest & Mission Design",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fe4af25c-f698-8240-8bb4-0128716c92d7",
+      "col_1": "Arcweave",
+      "col_2": "https://arcweave.com/",
+      "col_3": "Visual quest prototyping and narrative outcomes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12eaf25c-f698-82d5-998d-0167bcf590df",
+      "col_1": "HacknPlan",
+      "col_2": "https://hacknplan.com/",
+      "col_3": "Connecting game-design elements to production tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de7af25c-f698-824b-9bf9-8163b3b88a08",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Large quest catalogs and reward tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f48af25c-f698-8225-ad08-013a51dc96bc",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Structured quest databases and content tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c2af25c-f698-83e7-8bc8-017630ae9560",
+      "col_1": "diagrams.net",
+      "col_2": "https://www.diagrams.net/",
+      "col_3": "Free quest flowcharts and objective dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3baf25c-f698-8319-9218-81765e142b47",
+      "col_1": "Twine",
+      "col_2": "https://twinery.org/",
+      "col_3": "Interactive mission prototypes and branching scenarios.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca4af25c-f698-8288-9a8a-01e5d29858a1",
+      "col_1": "articy:draft X",
+      "col_2": "https://www.articy.com/en/",
+      "col_3": "Complex quest graphs and conditional progression.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

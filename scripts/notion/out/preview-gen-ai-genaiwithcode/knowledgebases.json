@@ -1,0 +1,124 @@
+{
+  "slug": "knowledgebases",
+  "notionId": "0d4af25c-f698-826c-b82f-0110f6df64a5",
+  "dbId": "b5aaf25c-f698-82df-a45c-81e498003e06",
+  "pageId": "e2504c23-91e6-4d57-80c1-76167d318028",
+  "pageTitle": "Knowledge-Base Construction & Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e88af25c-f698-8311-b91d-811e40eadbec",
+      "col_1": "Google Vertex AI Search",
+      "col_2": "https://cloud.google.com/generative-ai-app-builder/docs/enterprise-search-introduction",
+      "col_3": "Enterprise search and grounding capabilities for building applications over organizational content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ebaf25c-f698-82b9-8d94-017938bb5db4",
+      "col_1": "Azure AI Search",
+      "col_2": "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview",
+      "col_3": "Managed search and retrieval platform for RAG, including indexing, hybrid retrieval, semantic ranking, and knowledge-base workflows. Microsoft Learn+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "209af25c-f698-823d-bed6-011e4f83e741",
+      "col_1": "Google Vertex AI RAG Engine",
+      "col_2": "https://cloud.google.com/vertex-ai/generative-ai/docs/rag-engine/rag-overview",
+      "col_3": "Managed RAG infrastructure on Google Cloud for building retrieval pipelines over private data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "973af25c-f698-835c-96eb-8101f45f504c",
+      "col_1": "LlamaIndex",
+      "col_2": "https://docs.llamaindex.ai/",
+      "col_3": "Build custom knowledge pipelines using document loaders, transformations, indexes, metadata, and retrieval components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "786af25c-f698-8297-96c5-01952397eb8e",
+      "col_1": "RAGFlow",
+      "col_2": "https://ragflow.net/docs",
+      "col_3": "Open-source RAG platform with datasets, document parsing, retrieval configuration, and citation-grounded AI chat. RAGFlow+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f10af25c-f698-82a7-8a6b-0192d7b27914",
+      "col_1": "Amazon Bedrock Knowledge Bases",
+      "col_2": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html",
+      "col_3": "Managed knowledge-base service for connecting data sources to generative AI applications, retrieving relevant content, and grounding responses with citations. Amazon Bedrock+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0caf25c-f698-8359-99d6-817778fd1e5a",
+      "col_1": "Haystack",
+      "col_2": "https://docs.haystack.deepset.ai/",
+      "col_3": "Construct modular document-processing and retrieval pipelines with components for indexing, storage, search, and generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-83ce-ad4a-810892c02fa8",
+      "col_1": "Dify Knowledge",
+      "col_2": "https://docs.dify.ai/guides/knowledge-base/retrieval",
+      "col_3": "Build and manage knowledge bases through a visual interface, upload documents, configure indexing, and connect knowledge to AI applications. Dify Docs+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

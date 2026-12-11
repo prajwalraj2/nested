@@ -1,0 +1,138 @@
+{
+  "slug": "ndk",
+  "notionId": "693af25c-f698-8374-988e-019886a2155f",
+  "dbId": "1a1af25c-f698-826d-a59a-019bb9ac7ef3",
+  "pageId": "728710de-7804-4946-af78-cfc9e3a5536b",
+  "pageTitle": "Native C/C++ Development & Android NDK",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cc5af25c-f698-8377-bdfa-01bd0d42c2d6",
+      "col_1": "Google Benchmark",
+      "col_2": "https://github.com/google/benchmark",
+      "col_3": "C++ microbenchmarking library for measuring native function performance and comparing implementation choices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "515af25c-f698-822b-976c-01282f68e960",
+      "col_1": "LLVM Clang",
+      "col_2": "https://clang.llvm.org/",
+      "col_3": "C, C++, and Objective-C compiler used by the Android NDK toolchain to compile native Android code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85faf25c-f698-831c-aa6e-01da9597ba14",
+      "col_1": "GoogleTest",
+      "col_2": "https://github.com/google/googletest",
+      "col_3": "C++ testing framework containing GoogleTest and GoogleMock for testing native code and creating mock dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71eaf25c-f698-83ff-8798-81a1a9677a47",
+      "col_1": "CMake",
+      "col_2": "https://cmake.org/",
+      "col_3": "Cross-platform build-system generator commonly used with the Android NDK to configure and compile C/C++ code for Android.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cfaf25c-f698-82e6-a1a7-81f6f7750ec5",
+      "col_1": "GNU Make",
+      "col_2": "https://www.gnu.org/software/make/",
+      "col_3": "Build automation utility for projects that use Makefiles. Useful for some existing native codebases, though CMake is the more common choice for modern Android NDK integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa3af25c-f698-83ed-bec3-012a86148fc3",
+      "col_1": "Android NDK",
+      "col_2": "https://developer.android.com/ndk",
+      "col_3": "Google's official toolkit for developing Android native libraries using C and C++. Includes headers, libraries, toolchains, and build support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "986af25c-f698-828a-b3ee-814c0f4f25b3",
+      "col_1": "LLD Linker",
+      "col_2": "https://lld.llvm.org/",
+      "col_3": "LLVM's linker, used in native compilation toolchains to link compiled object files and libraries into native binaries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4beaf25c-f698-8306-b42e-01967cb6b04a",
+      "col_1": "SWIG",
+      "col_2": "https://www.swig.org/",
+      "col_3": "Interface generator that helps connect C and C++ libraries with languages such as Java, useful when wrapping existing native libraries for Android integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "557af25c-f698-8304-8c3f-012726317ebc",
+      "col_1": "Ninja Build",
+      "col_2": "https://ninja-build.org/",
+      "col_3": "Fast, low-overhead build system often used behind CMake to compile native projects efficiently.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f77af25c-f698-8372-8f28-814f2dfa87bc",
+      "col_1": "Android JNI",
+      "col_2": "https://developer.android.com/training/articles/perf-jni",
+      "col_3": "Android's Java Native Interface guidance for connecting Kotlin/Java code to native C/C++ functions and managing interactions across the language boundary.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

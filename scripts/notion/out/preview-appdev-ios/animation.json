@@ -1,0 +1,124 @@
+{
+  "slug": "animation",
+  "notionId": "940af25c-f698-8223-a5d1-012ad23c7251",
+  "dbId": "48faf25c-f698-83f6-b36a-01b8df9bfca7",
+  "pageId": "c1040430-98de-4228-b789-f698a49e4057",
+  "pageTitle": "Animation & Interaction Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7c2af25c-f698-836c-b94d-0181f04a954e",
+      "col_1": "Hero",
+      "col_2": "https://github.com/HeroTransitions/Hero",
+      "col_3": "UIKit transition library for creating customizable view-controller transitions and matched-element-style animations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e0af25c-f698-833f-8254-81ef493ee743",
+      "col_1": "Rive",
+      "col_2": "https://rive.app/",
+      "col_3": "Interactive animation platform with a runtime for embedding responsive, state-machine-driven animations in iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb9af25c-f698-82ef-8574-81c779f9f4a0",
+      "col_1": "ViewAnimator",
+      "col_2": "https://github.com/marcosgriselli/ViewAnimator",
+      "col_3": "UIKit library for applying animation effects to views and collections with reusable animation sequences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7daf25c-f698-83af-adf4-813ee08cd20f",
+      "col_1": "Spring",
+      "col_2": "https://github.com/MengTo/Spring",
+      "col_3": "Animation library for UIKit that simplifies common spring, shake, fade, and other view animations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f9af25c-f698-835e-966f-811e2789f169",
+      "col_1": "SwiftUI Animations",
+      "col_2": "https://developer.apple.com/documentation/swiftui/animations",
+      "col_3": "Apple's built-in animation system for animating state changes, transitions, view properties, and interactive interface elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "930af25c-f698-83b4-9bad-81aebe9d63e9",
+      "col_1": "KeyframeAnimator",
+      "col_2": "https://developer.apple.com/documentation/swiftui/keyframeanimator",
+      "col_3": "SwiftUI animation API for building multi-stage animations with keyframes and coordinated property changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c15af25c-f698-826a-90ad-811e8ace4a02",
+      "col_1": "LottieFiles",
+      "col_2": "https://lottiefiles.com/",
+      "col_3": "Platform for discovering and creating animation assets that can be integrated into iOS apps using compatible runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-8255-9997-81074840f092",
+      "col_1": "Lottie for iOS",
+      "col_2": "https://github.com/airbnb/lottie-ios",
+      "col_3": "Renders vector animations exported from Adobe After Effects using the Bodymovin workflow, with support for UIKit and SwiftUI integration.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

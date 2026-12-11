@@ -1,0 +1,222 @@
+{
+  "slug": "unittesting",
+  "notionId": "1fcaf25c-f698-82ae-adb3-0196a357cb13",
+  "dbId": "4baaf25c-f698-8332-8345-81af08c7a7a1",
+  "pageId": "a909dcba-4c53-41e6-a2e2-82c300ddc27c",
+  "pageTitle": "Unit Testing Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 22 values are URLs",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 22,
+      "total": 22,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6c7af25c-f698-82fb-90a3-81a6badb4f62",
+      "col_1": "Flutter Test",
+      "col_2": "https://docs.flutter.dev/testing",
+      "col_3": "Flutter's testing tools and guidance for verifying Dart logic and application behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebbaf25c-f698-8232-a88d-819a4857658f",
+      "col_1": "Kotest",
+      "col_2": "https://kotest.io/",
+      "col_3": "Kotlin testing framework supporting multiple test styles, property-based testing, and data-driven tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f2af25c-f698-8363-9ad7-0124d6afb75b",
+      "col_1": "Rust test framework",
+      "col_2": "https://doc.rust-lang.org/book/ch11-00-testing.html",
+      "col_3": "Official Rust testing guidance covering unit tests, integration tests, and documentation tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7eaf25c-f698-8291-b04b-01d2d6aae408",
+      "col_1": "Kotlin Test",
+      "col_2": "https://kotlinlang.org/api/latest/kotlin.test/",
+      "col_3": "Kotlin testing utilities for assertions and test annotations across supported Kotlin targets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a8af25c-f698-8372-a40f-0113e7705f39",
+      "col_1": "Go testing",
+      "col_2": "https://pkg.go.dev/testing",
+      "col_3": "Go's built-in testing package for unit tests, benchmarks, examples, and test helpers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df6af25c-f698-82cb-9f51-0136e1eac94a",
+      "col_1": "JUnit 5",
+      "col_2": "https://junit.org/junit5/",
+      "col_3": "Java testing framework commonly used for unit testing Android application logic and JVM-based projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d74af25c-f698-8287-bacb-016dacd3152f",
+      "col_1": "PHPUnit",
+      "col_2": "https://phpunit.de/",
+      "col_3": "Unit testing framework for PHP applications and libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f74af25c-f698-8200-8c78-8140c9a788da",
+      "col_1": "Swift Testing",
+      "col_2": "https://developer.apple.com/xcode/swift-testing/",
+      "col_3": "Modern Swift testing framework featuring expressive test declarations, parameterized tests, and concurrency support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb3af25c-f698-827d-a014-017e490fe4e9",
+      "col_1": "unittest",
+      "col_2": "https://docs.python.org/3/library/unittest.html",
+      "col_3": "Python's standard-library testing framework for test cases, assertions, fixtures, and test suites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c43af25c-f698-8300-aa57-017feeb686f6",
+      "col_1": "XCTest",
+      "col_2": "https://developer.apple.com/documentation/xctest",
+      "col_3": "Apple's testing framework for unit and performance tests in Swift and Objective-C projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-825d-a218-01f2ec310147",
+      "col_1": "pytest",
+      "col_2": "https://pytest.org/",
+      "col_3": "Python testing framework with fixtures, parametrization, and plugin support for backend and utility code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61faf25c-f698-8298-8a94-012a50018e6b",
+      "col_1": "Node.js Test Runner",
+      "col_2": "https://nodejs.org/api/test.html",
+      "col_3": "Built-in test runner for JavaScript and TypeScript workflows supported by Node.js.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5aaf25c-f698-8390-8c35-81b00eb3a733",
+      "col_1": "MSTest",
+      "col_2": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-mstest",
+      "col_3": "Microsoft's unit testing framework for .NET applications and libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "691af25c-f698-8293-827b-010ec97e44d9",
+      "col_1": "Jasmine",
+      "col_2": "https://jasmine.github.io/",
+      "col_3": "Behavior-driven testing framework for JavaScript with built-in assertions, spies, and test organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "007af25c-f698-833a-892e-0182c5284955",
+      "col_1": "xUnit.net",
+      "col_2": "https://xunit.net/",
+      "col_3": "Extensible testing framework for .NET projects, including C# application and shared-library tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "235af25c-f698-8241-8db5-812c540c3665",
+      "col_1": "Mocha",
+      "col_2": "https://mochajs.org/",
+      "col_3": "JavaScript testing framework that supports flexible test structures and integrates with assertion and mocking libraries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a89af25c-f698-838c-a95b-81bb293fd955",
+      "col_1": "NUnit",
+      "col_2": "https://nunit.org/",
+      "col_3": "Unit testing framework for .NET applications, supporting parameterized tests and assertions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcfaf25c-f698-83e6-b525-019ff8268c70",
+      "col_1": "Vitest",
+      "col_2": "https://vitest.dev/",
+      "col_3": "Fast unit testing framework for JavaScript and TypeScript projects, with a Jest-compatible API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8faf25c-f698-824e-bbb1-0169c6387958",
+      "col_1": "MockK",
+      "col_2": "https://mockk.io/",
+      "col_3": "Mocking library for Kotlin that supports mocks, spies, and verification of interactions in unit tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "287af25c-f698-83e9-af9d-8137f6429aa8",
+      "col_1": "CTest",
+      "col_2": "https://cmake.org/cmake/help/latest/manual/ctest.1.html",
+      "col_3": "Test execution and reporting tool commonly used with CMake-based C and C++ projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d9af25c-f698-8216-8e45-01455e706657",
+      "col_1": "Jest",
+      "col_2": "https://jestjs.io/",
+      "col_3": "JavaScript testing framework with assertions, mocks, and code coverage, widely used in React Native projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63baf25c-f698-8281-b59d-81b031a05281",
+      "col_1": "Turbine",
+      "col_2": "https://github.com/cashapp/turbine",
+      "col_3": "Kotlin testing library for collecting and asserting values emitted by Kotlin Flow streams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

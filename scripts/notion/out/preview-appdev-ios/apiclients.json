@@ -1,0 +1,131 @@
+{
+  "slug": "apiclients",
+  "notionId": "c38af25c-f698-8338-bfd4-01b3dc864ee9",
+  "dbId": "24caf25c-f698-834f-b885-81320147dd97",
+  "pageId": "69a6228d-4a62-4202-9daa-92f1985cb65e",
+  "pageTitle": "API Clients & Networking Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2d2af25c-f698-8220-b958-010531895b03",
+      "col_1": "Moya",
+      "col_2": "https://github.com/Moya/Moya",
+      "col_3": "Network abstraction layer built on Alamofire that organizes API requests around typed targets and endpoint definitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83daf25c-f698-83ff-96a9-81bf369a5501",
+      "col_1": "Swift OpenAPI Generator",
+      "col_2": "https://github.com/apple/swift-openapi-generator",
+      "col_3": "Generates type-safe Swift client code from OpenAPI specifications, reducing handwritten networking and request-model code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ebaf25c-f698-82e4-a671-81f9533d73a2",
+      "col_1": "gRPC Swift",
+      "col_2": "https://github.com/grpc/grpc-swift",
+      "col_3": "Swift implementation of gRPC for strongly typed, schema-defined remote procedure calls between apps and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "005af25c-f698-827b-9edd-014821c6eeb0",
+      "col_1": "GraphQL.swift",
+      "col_2": "https://github.com/GraphQLSwift/GraphQL.swift",
+      "col_3": "Swift implementation of GraphQL language and execution components, useful for GraphQL-related development rather than a typical iOS client alone.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "898af25c-f698-82c9-bfc3-8181fb489502",
+      "col_1": "URLSession",
+      "col_2": "https://developer.apple.com/documentation/foundation/urlsession",
+      "col_3": "Apple's native networking API for HTTP requests, downloads, uploads, authentication challenges, and asynchronous network operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5baf25c-f698-827e-88bf-0149b59825df",
+      "col_1": "AFNetworking",
+      "col_2": "https://github.com/AFNetworking/AFNetworking",
+      "col_3": "Established Objective-C networking library, mainly relevant to maintaining existing Objective-C applications and legacy codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c8af25c-f698-831a-b734-01df9de6af5f",
+      "col_1": "Alamofire",
+      "col_2": "https://github.com/Alamofire/Alamofire",
+      "col_3": "Popular Swift networking library that simplifies HTTP requests, response validation, request adaptation, and uploads or downloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a76af25c-f698-83f2-915a-01883737a534",
+      "col_1": "URLSessionWebSocketTask",
+      "col_2": "https://developer.apple.com/documentation/foundation/urlsessionwebsockettask",
+      "col_3": "Native API for WebSocket communication when an app needs persistent, bidirectional connections with a server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "725af25c-f698-8378-b404-8119bbd1dd28",
+      "col_1": "Apollo iOS",
+      "col_2": "https://www.apollographql.com/docs/ios",
+      "col_3": "GraphQL client for Swift with query and mutation support, normalized caching, and generated types from GraphQL schemas.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

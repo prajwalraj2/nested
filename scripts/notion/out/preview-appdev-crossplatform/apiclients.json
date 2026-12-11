@@ -1,0 +1,173 @@
+{
+  "slug": "apiclients",
+  "notionId": "e7aaf25c-f698-825f-a874-81a536a8c0b4",
+  "dbId": "1cdaf25c-f698-8312-8480-810c26851d25",
+  "pageId": "5ad3a5b0-8a81-4f14-88fa-8ef594e77915",
+  "pageTitle": "API Client & HTTP Request Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4e0af25c-f698-833f-87cf-81a7b2042a31",
+      "col_1": "WireMock",
+      "col_2": "https://wiremock.org/",
+      "col_3": "Mock HTTP API server for simulating backend responses and testing application behavior under controlled conditions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b4af25c-f698-827d-b48c-8107a3e8cf82",
+      "col_1": "Mockoon",
+      "col_2": "https://mockoon.com/",
+      "col_3": "Creates mock API servers so mobile and web developers can test application behavior before backend endpoints are ready.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "780af25c-f698-836a-9573-013729e4c8d3",
+      "col_1": "wget",
+      "col_2": "https://www.gnu.org/software/wget/",
+      "col_3": "Command-line utility for retrieving resources over HTTP and other supported protocols, useful for basic endpoint and download testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52daf25c-f698-82b5-a535-81b90fa27240",
+      "col_1": "curl",
+      "col_2": "https://curl.se/",
+      "col_3": "Command-line utility for making HTTP requests, testing endpoints, and diagnosing API connectivity across development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6deaf25c-f698-8212-ac2b-81b2d07a2d59",
+      "col_1": "Scalar",
+      "col_2": "https://scalar.com/",
+      "col_3": "API reference and testing interface that presents OpenAPI documentation with interactive request capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f2af25c-f698-82e7-b226-01269691cc78",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Interactive interface generated from OpenAPI specifications for exploring endpoints and trying API requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6aaf25c-f698-83d2-a0a6-81930822f47d",
+      "col_1": "Apollo Explorer",
+      "col_2": "https://www.apollographql.com/docs/graphos/explorer",
+      "col_3": "Interactive GraphQL IDE for developing and testing queries against GraphQL APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "255af25c-f698-83b4-9283-01e854312870",
+      "col_1": "GraphiQL",
+      "col_2": "https://github.com/graphql/graphiql",
+      "col_3": "In-browser IDE for exploring GraphQL schemas, composing queries, and inspecting API responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "256af25c-f698-822e-830c-0173ce3c15c1",
+      "col_1": "RapidAPI Client",
+      "col_2": "https://paw.cloud/",
+      "col_3": "API testing tool historically known as Paw; check current product availability and platform support before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e63af25c-f698-8395-9489-811ca282889d",
+      "col_1": "Yaak",
+      "col_2": "https://yaak.app/",
+      "col_3": "Desktop API client for organizing requests, managing environments, and testing backend endpoints locally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d69af25c-f698-8275-88c3-81902e13c01b",
+      "col_1": "HTTPie",
+      "col_2": "https://httpie.io/",
+      "col_3": "Command-line and desktop API client for making HTTP requests and inspecting responses with a developer-friendly interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00aaf25c-f698-83d6-8e09-8148ed2d408b",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Web-based API development tool for testing REST, GraphQL, WebSocket, and other supported request types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "947af25c-f698-82b9-b86f-018dcf3d1ec8",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Git-friendly API client that stores collections as files locally, making requests and environments easier to version-control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8afaf25c-f698-837d-9543-81a6fe3408ab",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for testing REST, GraphQL, and other HTTP-based services with request organization and environment variables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6daaf25c-f698-828c-9089-81692c4e5c2c",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "API platform for sending requests, managing collections, testing endpoints, and documenting API workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

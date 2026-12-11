@@ -1,0 +1,152 @@
+{
+  "slug": "chains",
+  "notionId": "d70af25c-f698-8247-bede-01870e277fd8",
+  "dbId": "dc7af25c-f698-828c-a9e1-810876b02e81",
+  "pageId": "b978c42f-17cd-47cc-8237-0df6fab9eac2",
+  "pageTitle": "Model Abstraction & Chains",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "50baf25c-f698-82cf-8a1c-0193c9764389",
+      "col_1": "Instructor",
+      "col_2": "https://python.useinstructor.com/",
+      "col_3": "Adds a consistent structured-output layer to LLM calls using typed models, validation, and retry patterns. A focused abstraction rather than a general chain framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "610af25c-f698-8203-80f6-8107e17df7b5",
+      "col_1": "Burr",
+      "col_2": "https://burr.dagworks.io/",
+      "col_3": "Python framework for defining stateful application flows as actions and transitions. Useful for explicit application logic and stateful AI pipelines, although it overlaps with workflow orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3ffaf25c-f698-825b-be0d-81c98ddfbb57",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Compose LM programs from modules and optimize prompts or demonstrations against evaluation metrics. More focused on programming and optimization than generic chain construction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24daf25c-f698-8285-953f-8137338df05d",
+      "col_1": "Spring AI",
+      "col_2": "https://docs.spring.io/spring-ai/reference/",
+      "col_3": "Java/Spring abstractions for chat models, embeddings, prompt templates, and related AI components, helping Spring applications work with different providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a40af25c-f698-8254-a55d-0119b601df9b",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "col_3": "SDK for integrating AI services and reusable functions into applications, with support for composing functions and working across supported languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd2af25c-f698-829e-9c7b-0145e879acd3",
+      "col_1": "LangChain4j",
+      "col_2": "https://docs.langchain4j.dev/intro/",
+      "col_3": "Java library offering low-level model abstractions and higher-level AI Services, along with integrations for building LLM-powered Java applications. LangChain4j",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "328af25c-f698-837f-bc71-81cf61b4ad9f",
+      "col_1": "Haystack Pipelines",
+      "col_2": "https://docs.haystack.deepset.ai/docs/pipelines",
+      "col_3": "Connect typed components such as prompt builders, retrievers, and LLMs into reusable pipelines with branching, parallel flows, and other pipeline structures. Haystack Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-826e-ae01-01fb2b819b98",
+      "col_1": "Vercel AI SDK — Providers & Models",
+      "col_2": "https://ai-sdk.dev/docs/foundations/providers-and-models",
+      "col_3": "Provider abstraction for TypeScript applications, making it easier to switch supported models while using consistent SDK interfaces. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd0af25c-f698-821b-bc04-01e68c4a1a27",
+      "col_1": "LiteLLM",
+      "col_2": "https://docs.litellm.ai/docs/",
+      "col_3": "Unified API and SDK for calling models across many providers with a common interface, consistent response formats, and configurable retries and fallbacks. liteLLM",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bedaf25c-f698-8396-ae6b-018a8d3d164e",
+      "col_1": "LangChain Chat Models",
+      "col_2": "https://docs.langchain.com/oss/python/langchain/models",
+      "col_3": "Standardized model interfaces for working with supported providers through common invocation, streaming, and structured-output patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db6af25c-f698-8345-94bc-81a483b14ef5",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Provides model and tool abstractions for agent applications. Included as a related resource, but its primary focus is agents, which belong in Section 7.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d0baf25c-f698-8379-9ebf-01ee27f374ee",
+      "col_1": "Guidance",
+      "col_2": "https://github.com/guidance-ai/guidance",
+      "col_3": "Compose prompts and control generation programmatically, particularly when structured or constrained output is important.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

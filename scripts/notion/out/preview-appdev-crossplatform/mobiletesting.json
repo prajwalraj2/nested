@@ -1,0 +1,208 @@
+{
+  "slug": "mobiletesting",
+  "notionId": "7a5af25c-f698-8382-bf3d-81eacccc929b",
+  "dbId": "a05af25c-f698-82d8-aff0-81c2759ee418",
+  "pageId": "f9ba2e46-c6f5-4f2c-b945-db659db4457a",
+  "pageTitle": "Automated Mobile Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7d9af25c-f698-8354-9d36-010973d0e874",
+      "col_1": "Kaspresso",
+      "col_2": "https://github.com/KasperskyLab/Kaspresso",
+      "col_3": "Android UI testing framework built around Espresso and UI Automator, with additional test-writing and debugging utilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b7af25c-f698-8222-b593-81252096c681",
+      "col_1": "TestProject archive",
+      "col_2": "https://github.com/testproject-io",
+      "col_3": "Archived automation project formerly used for mobile and web testing; included for historical reference, not recommended for new deployments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "941af25c-f698-8285-b321-01f48c012ea3",
+      "col_1": "EarlGrey",
+      "col_2": "https://github.com/google/EarlGrey",
+      "col_3": "Native iOS UI automation framework with synchronization features; review current maintenance and compatibility before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af2af25c-f698-82b2-aa0e-012e893c15b9",
+      "col_1": "HeadSpin",
+      "col_2": "https://www.headspin.io/",
+      "col_3": "Mobile testing platform combining device access, automation, and performance insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fdaf25c-f698-82eb-9654-81fd92beb746",
+      "col_1": "XCUITest",
+      "col_2": "https://developer.apple.com/documentation/xctest",
+      "col_3": "Apple's UI automation framework for testing application interactions on iOS and other supported platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-82a0-aaa8-814d680573b6",
+      "col_1": "Perfecto",
+      "col_2": "https://www.perfecto.io/",
+      "col_3": "Enterprise testing platform for automating mobile and web applications across device and browser environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-82b5-94fc-81b960b26dc4",
+      "col_1": "UI Automator",
+      "col_2": "https://developer.android.com/training/testing/other-components/ui-automator",
+      "col_3": "Android automation framework for interacting with system dialogs, settings, and interfaces beyond the app under test.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "494af25c-f698-82e4-9a3d-8124361edb1b",
+      "col_1": "Kobiton",
+      "col_2": "https://kobiton.com/",
+      "col_3": "Mobile testing platform offering real-device access and automated testing capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "637af25c-f698-826a-9252-0105d2aa80bf",
+      "col_1": "Espresso",
+      "col_2": "https://developer.android.com/training/testing/espresso",
+      "col_3": "Android UI testing framework for automating interactions and assertions within native app screens.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad4af25c-f698-8323-81ea-01c8a6de06ba",
+      "col_1": "Firebase Test Lab",
+      "col_2": "https://firebase.google.com/docs/test-lab",
+      "col_3": "Cloud service for running Android and iOS tests on hosted devices and supported virtual environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3aaf25c-f698-8273-8072-01c6790b7000",
+      "col_1": "Patrol",
+      "col_2": "https://patrol.leancode.co/",
+      "col_3": "Flutter testing framework that extends integration testing with native platform interactions and system-level UI support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d9af25c-f698-83df-812c-81833f7a62a4",
+      "col_1": "AWS Device Farm",
+      "col_2": "https://aws.amazon.com/device-farm/",
+      "col_3": "Managed service for testing Android and iOS applications on a range of physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e22af25c-f698-83bc-b186-010828f46da5",
+      "col_1": "Flutter Integration Test",
+      "col_2": "https://docs.flutter.dev/cookbook/testing/integration/introduction",
+      "col_3": "Flutter framework for automating complete application workflows on emulators and physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "212af25c-f698-8372-a0ce-01d82213849c",
+      "col_1": "Sauce Labs Mobile App Testing",
+      "col_2": "https://saucelabs.com/platform/real-device-cloud",
+      "col_3": "Cloud testing platform for automating mobile application tests on real devices and simulators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f1af25c-f698-82bd-b1dc-01b8deca9cbf",
+      "col_1": "Detox",
+      "col_2": "https://wix.github.io/Detox/",
+      "col_3": "End-to-end testing framework built specifically for React Native applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f49af25c-f698-8288-ae71-8173ad3f30cb",
+      "col_1": "BrowserStack App Automate",
+      "col_2": "https://www.browserstack.com/app-automate",
+      "col_3": "Cloud service for running automated native and hybrid mobile tests on real Android and iOS devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe7af25c-f698-8285-b787-81ec67843e0a",
+      "col_1": "Maestro",
+      "col_2": "https://maestro.mobile.dev/",
+      "col_3": "Mobile UI automation tool with readable YAML-based test flows for Android and iOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d77af25c-f698-83bc-954f-0139cc5931ad",
+      "col_1": "WebdriverIO",
+      "col_2": "https://webdriver.io/",
+      "col_3": "Automation framework that supports mobile testing through Appium and related services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "897af25c-f698-8210-bb3f-81fd19de4dec",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/",
+      "col_3": "Cross-platform automation framework for testing native, hybrid, and mobile web apps on Android and iOS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf3af25c-f698-82b2-9d8d-81385180a762",
+      "col_1": "Robot Framework",
+      "col_2": "https://robotframework.org/",
+      "col_3": "Keyword-driven automation framework that can support mobile testing through integrations such as AppiumLibrary.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

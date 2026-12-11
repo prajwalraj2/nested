@@ -1,0 +1,159 @@
+{
+  "slug": "gitclients",
+  "notionId": "580af25c-f698-8362-8570-814fff316d14",
+  "dbId": "728af25c-f698-82ab-82c2-815cd1b85189",
+  "pageId": "6d494365-d8c0-4e45-8776-07b60fe8645d",
+  "pageTitle": "Git Clients & GUI Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d52af25c-f698-832d-b753-815f52d92c42",
+      "col_1": "LazyGit",
+      "col_2": "https://github.com/jesseduffield/lazygit",
+      "col_3": "Terminal-based interactive Git interface for navigating commits, staging changes, managing branches, and resolving conflicts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d48af25c-f698-8298-b3b9-016f9de065db",
+      "col_1": "JetBrains Git Integration",
+      "col_2": "https://www.jetbrains.com/help/idea/using-git-integration.html",
+      "col_3": "Built-in version-control interface for JetBrains IDEs, including Rider, with commit review, branch operations, and conflict resolution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8caf25c-f698-83b1-b2dd-01345769165e",
+      "col_1": "VS Code Source Control",
+      "col_2": "https://code.visualstudio.com/docs/sourcecontrol/overview",
+      "col_3": "Integrated Git interface for staging files, reviewing diffs, committing changes, and handling branches directly in VS Code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ffaf25c-f698-83e5-b683-8149c9f463cb",
+      "col_1": "Visual Studio Git Tools",
+      "col_2": "https://learn.microsoft.com/en-us/visualstudio/version-control/",
+      "col_3": "Built-in Git tools for Visual Studio, including repository management, branches, commits, and change review.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7caf25c-f698-82ff-92d8-8149d4529b6a",
+      "col_1": "Git Cola",
+      "col_2": "https://git-cola.github.io/",
+      "col_3": "Open-source graphical Git client for staging, reviewing diffs, committing changes, and managing repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0afaf25c-f698-82ce-b8ab-81343ce96aa0",
+      "col_1": "TortoiseGit",
+      "col_2": "https://tortoisegit.org/",
+      "col_3": "Windows Git client integrated into File Explorer, allowing developers to perform Git operations through context menus.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-823b-a5ec-014f65dd74f5",
+      "col_1": "Git Extensions",
+      "col_2": "https://gitextensions.github.io/",
+      "col_3": "Open-source Git GUI for Windows with repository browsing, commit management, and integration with development tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06caf25c-f698-83d5-8b4a-810b5d18da0e",
+      "col_1": "Tower",
+      "col_2": "https://www.git-tower.com/",
+      "col_3": "Commercial Git client with visual history, interactive staging, undo tools, and conflict resolution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "479af25c-f698-8328-b4e5-8131d185dea5",
+      "col_1": "SmartGit",
+      "col_2": "https://www.syntevo.com/smartgit/",
+      "col_3": "Cross-platform Git client offering graphical history, branching, merging, and advanced repository operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c54af25c-f698-82d5-a1e8-81e10cb51f8a",
+      "col_1": "Fork",
+      "col_2": "https://git-fork.com/",
+      "col_3": "Fast Git client for Windows and macOS with interactive rebasing, staging, commit history, and conflict resolution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7aaf25c-f698-827d-aa80-01e97698d064",
+      "col_1": "GitKraken Desktop",
+      "col_2": "https://www.gitkraken.com/git-client",
+      "col_3": "Visual Git client with commit graphs, branch management, merge-conflict tools, and repository integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad5af25c-f698-82fe-85d9-011a8a1f1543",
+      "col_1": "Sourcetree",
+      "col_2": "https://www.sourcetreeapp.com/",
+      "col_3": "Free graphical Git client with visual branch history, commit inspection, and repository management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3aaf25c-f698-825e-871a-015ebf3e702d",
+      "col_1": "GitHub Desktop",
+      "col_2": "https://desktop.github.com/",
+      "col_3": "Beginner-friendly Git client for cloning repositories, committing changes, managing branches, and syncing with GitHub.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

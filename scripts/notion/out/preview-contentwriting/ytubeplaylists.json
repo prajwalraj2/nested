@@ -1,0 +1,163 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "30aaf25c-f698-82ab-b4aa-0191f33bb3ee",
+  "dbId": "f8baf25c-f698-8364-b4ce-01d236d34a43",
+  "pageId": "88760e30-f54b-400a-9113-28bbe256995b",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 53 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "723af25c-f698-838f-810a-81c2043711f4",
+      "col_1": "Content Marketing and Blogging Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLvJ_dXFSpd2u5dP7r3VJY_RXCQ84StTXv&si=lsqX3lnCSkQT69wB",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Free Playlist on Content Marketing & Blogging",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "569af25c-f698-8245-b6a6-01c6eeed6a59",
+      "col_1": "Content Writing Complete Course in Hindi (Beginner to Pro)",
+      "col_2": "https://youtube.com/playlist?list=PLjVLYmrlmjGdxy_kIIkOKNZrE3zf9V2lY&si=hRLNkA7p_vVfWUpb",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Course on Content Writing from Beginner to Advance",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "56daf25c-f698-83bb-b9ba-01d7c8831239",
+      "col_1": "Blogging for Business Course\\",
+      "col_2": "https://youtube.com/playlist?list=PLvJ_dXFSpd2tbI3mYhAO8oZ2NYMrJuNPq&si=ZFHWdirvv5AYzMAM",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "In this course, you'll learn tried and tested blogging strategies and tips to grow traffic, but most importantly, you'll learn how blogging for business can grow your company's revenue.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-83a4-a82a-819b50b16f2b",
+      "col_1": "FULL Blogging Course (A to Z): How To Start A Blog in 2026",
+      "col_2": "https://youtu.be/lKAz444MDNU?si=WonT9A3PpmDQBnIP",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "In this complete blogging course, you will learn blogging from absolute scratch, assuming you have no prior experience with websites, SEO, or content creation. We start with the basics, including what blogging really is, how search engines discover content, how bloggers make money, and why blogging is still one of the most powerful long term assets you can build online if done correctly.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "5a9af25c-f698-8291-bd2f-8165ebfb4bbf",
+      "col_1": "Technical Writing Course for Beginners",
+      "col_2": "https://youtu.be/vT5pcc30Ffw?si=BibXDl98b6_kOqZ9",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this technical writing course, you’ll begin by exploring the fundamentals of technical writing and understanding its importance in various fields. By the end of this course, you’ll have the skills and confidence to communicate complex information clearly and professionally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c73af25c-f698-822c-8f6e-810383aec796",
+      "col_1": "Writing Tools & Hacks: Content Writing/Copywriting/Blogging",
+      "col_2": "https://youtube.com/playlist?list=PL28eq_nhJTOerKxY3f9wFOB6eXBXZup-f&si=043yzBya-s19I2GJ",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "The best FREE writing tools & apps + Hacks to take your copywriting, blogging, & content writing to the next level.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ccaf25c-f698-8218-8596-01ef3d40f7c9",
+      "col_1": "FREE 1-hour Freelance Content Writing Course for Beginners : Everything You Need to Know",
+      "col_2": "https://www.youtube.com/watch?v=vCP0LQR11mg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This is also a copywriting course to help you figure out if copywriting is for you or content writing is for you where I teach you copywriting exercises and principles to write in a converting way.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

@@ -1,0 +1,132 @@
+{
+  "slug": "certifications",
+  "notionId": "50daf25c-f698-82f5-b8a9-019bfe805708",
+  "dbId": "91baf25c-f698-82bc-b23c-81b6da2b9b0e",
+  "pageId": "2592984e-daea-4224-8ceb-b2badcd1d177",
+  "pageTitle": "Official Certifications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 43 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Type",
+      "notionName": "Type",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f3faf25c-f698-8228-9636-01c102fafd64",
+      "col_1": "Certified Kubernetes Administrator (CKA)",
+      "col_2": "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
+      "col_3": "Kubernetes Certifications",
+      "col_4": "Proves your ability to install, configure, and manage production-grade Kubernetes clusters. It is the gold standard for Platform Engineering roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f8af25c-f698-83f7-a3a3-017ae3c0c992",
+      "col_1": "Certified Kubernetes Security Specialist (CKS)",
+      "col_2": "https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/",
+      "col_3": "Kubernetes Certifications",
+      "col_4": "Advanced certification focused on Shift Left security. Teaches cluster hardening, runtime security, and securing the entire container supply chain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "254af25c-f698-8317-8bbf-81f6d46b70d7",
+      "col_1": "Microsoft Certified: Azure DevOps Engineer Expert",
+      "col_2": "https://learn.microsoft.com/en-us/credentials/certifications/devops-engineer/",
+      "col_3": "Cloud Certification",
+      "col_4": "Focuses on combining people, processes, and technologies (Azure DevOps, GitHub) to deliver continuous value. Essential for enterprise Microsoft environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-83ab-9de1-8161ace5e40d",
+      "col_1": "AWS Certified DevOps Engineer – Professional",
+      "col_2": "https://aws.amazon.com/certification/certified-devops-engineer-professional/",
+      "col_3": "Cloud Certification",
+      "col_4": "Validates expertise in automating AWS infrastructure, implementing CI/CD pipelines at scale, and managing high-availability systems using CloudFormation and OpsWorks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f4af25c-f698-821f-8b0b-01b0f4c68b48",
+      "col_1": "Google Professional Cloud DevOps Engineer",
+      "col_2": "https://cloud.google.com/learn/certification/cloud-devops-engineer",
+      "col_3": "Cloud Certification",
+      "col_4": "Heavily emphasizes Site Reliability Engineering (SRE) principles. Validates skills in monitoring, troubleshooting, and balancing reliability with delivery speed on GCP.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcbaf25c-f698-834f-87b2-019860c46444",
+      "col_1": "HashiCorp Certified: Terraform Associate",
+      "col_2": "https://developer.hashicorp.com/certifications/infrastructure-automation",
+      "col_3": "IaC Certifications",
+      "col_4": "Demonstrates proficiency in Infrastructure as Code (IaC). This is a tool-specific must-have for engineers responsible for multi-cloud provisioning and automation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 7
+}

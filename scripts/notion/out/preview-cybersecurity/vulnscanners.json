@@ -1,0 +1,103 @@
+{
+  "slug": "vulnscanners",
+  "notionId": "9b1af25c-f698-83d7-acdb-81a30dc64afb",
+  "dbId": "0a6af25c-f698-82f8-ada1-012b266db4fd",
+  "pageId": "b4bb57c1-51b3-4ca4-99c6-0bc25aa16fef",
+  "pageTitle": "Vulnerability Scanners",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dfeaf25c-f698-8305-96d3-01eaec3fd556",
+      "col_1": "Qualys Community Edition",
+      "col_2": "https://www.qualys.com/community-edition/",
+      "col_3": "Free entry point to Qualys security tools, including vulnerability assessment capabilities subject to its current offering and limits.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "445af25c-f698-826e-8327-01e2456a1e23",
+      "col_1": "OpenVAS Community Edition",
+      "col_2": "https://openvas.org/",
+      "col_3": "Open-source vulnerability scanner for assessing hosts and network services against known security issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e89af25c-f698-82d1-81c6-81c2e768be6e",
+      "col_1": "Nuclei",
+      "col_2": "https://github.com/projectdiscovery/nuclei",
+      "col_3": "Template-based scanner that detects known vulnerabilities and security misconfigurations across supported targets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3caf25c-f698-82c7-b820-814ee2d3b548",
+      "col_1": "Greenbone OPENVAS",
+      "col_2": "https://www.greenbone.net/en/products/",
+      "col_3": "Vulnerability scanning and assessment products, including community and commercial options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fbaf25c-f698-837e-a1c7-8138a1c62831",
+      "col_1": "Nessus",
+      "col_2": "https://www.tenable.com/products/nessus",
+      "col_3": "Widely used scanner for identifying vulnerabilities, missing patches, and configuration weaknesses across systems and networks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

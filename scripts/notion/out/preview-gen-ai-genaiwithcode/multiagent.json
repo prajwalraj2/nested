@@ -1,0 +1,152 @@
+{
+  "slug": "multiagent",
+  "notionId": "5daaf25c-f698-8279-a8c2-812ed63060e4",
+  "dbId": "809af25c-f698-8347-8f70-810d5fa5c48b",
+  "pageId": "4bddddac-c27d-449f-bf4d-c09cd1de747c",
+  "pageTitle": "Multi-agent orchestration frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3e3af25c-f698-8340-8ba8-01051d8fdcda",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://github.com/microsoft/semantic-kernel",
+      "col_3": "SDK for integrating AI models, plugins, and application logic. Existing users may find it useful for coordinating AI components, although new Microsoft-focused projects should also evaluate Microsoft Agent Framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbcaf25c-f698-839f-83f3-81aae1b0333f",
+      "col_1": "OpenAI Agents SDK — TypeScript",
+      "col_2": "https://openai.github.io/openai-agents-js/",
+      "col_3": "TypeScript implementation of the OpenAI agent SDK, supporting agent handoffs and coordinated execution. Useful for multi-agent features in Node.js and web application stacks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daaaf25c-f698-83b2-9076-812b686fbb1b",
+      "col_1": "Swarms",
+      "col_2": "https://www.swarms.ai/",
+      "col_3": "Framework focused on multi-agent coordination and configurable collaboration patterns. Explore it for applications that need to coordinate several specialized agents using different organizational structures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-8385-a6dd-015dcaf839da",
+      "col_1": "Agno",
+      "col_2": "https://www.agno.com/",
+      "col_3": "Framework and platform for developing agents and teams with tools, knowledge, and memory. Consider it when you want to move from individual agents toward coordinated teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-8205-8bb5-019204f92ea6",
+      "col_1": "Mastra",
+      "col_2": "https://mastra.ai/",
+      "col_3": "TypeScript framework for agentic applications, with tools, workflows, memory, and developer tooling. A practical option for teams building multi-agent features in JavaScript or TypeScript.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7eeaf25c-f698-8361-b45f-816a56961b53",
+      "col_1": "LlamaIndex Workflows",
+      "col_2": "https://developers.llamaindex.ai/python/workflows/",
+      "col_3": "Event-driven orchestration for agents and data-intensive applications. Useful for coordinating specialist agents around documents, retrieval, and knowledge-intensive tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "719af25c-f698-8251-b729-0122c1b44c02",
+      "col_1": "AutoGen",
+      "col_2": "https://github.com/microsoft/autogen",
+      "col_3": "Framework and research ecosystem for conversational multi-agent systems, including agents that collaborate through messages. Review Microsoft's current Agent Framework guidance before choosing AutoGen for a new production project. LangChain+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf8af25c-f698-832e-99f5-019c3fdda87e",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "Supports agent handoffs, tool execution, guardrails, and tracing. Useful for coordinating specialist agents while keeping the implementation relatively lightweight.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b44af25c-f698-827c-8dd2-810ab78f84cb",
+      "col_1": "Google Agent Development Kit (ADK)",
+      "col_2": "https://adk.dev/",
+      "col_3": "Framework for creating, composing, and coordinating agents with tools and workflow components. A good choice for developers working with Gemini, Google Cloud, or multi-agent applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4faf25c-f698-838f-b82e-01818858804e",
+      "col_1": "Microsoft Agent Framework",
+      "col_2": "https://learn.microsoft.com/en-us/agent-framework/overview/",
+      "col_3": "Microsoft's framework for building and orchestrating agents and workflows in Python and .NET. Particularly relevant for enterprise applications and teams using Microsoft's ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d10af25c-f698-8397-a1e3-014dfb1b884a",
+      "col_1": "CrewAI",
+      "col_2": "https://www.crewai.com/",
+      "col_3": "Build teams of specialized agents that collaborate on tasks. Its role-and-task abstractions make it approachable for research teams, content workflows, and business-process automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82baf25c-f698-8286-bc18-01af104f9803",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Graph-based orchestration for coordinating multiple agents, routing tasks, sharing state, and controlling execution. A strong option for complex, stateful systems that need explicit control over agent interactions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

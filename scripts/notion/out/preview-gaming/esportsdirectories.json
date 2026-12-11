@@ -1,0 +1,124 @@
+{
+  "slug": "esportsdirectories",
+  "notionId": "1b1af25c-f698-8323-8c34-01ae05e92370",
+  "dbId": "e0eaf25c-f698-825b-9944-0163fc32b34b",
+  "pageId": "cd634c2b-fd9c-459a-ae59-b239db332fe8",
+  "pageTitle": "Esports Game Directories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "126af25c-f698-83ef-9f6c-819e51cc4a5b",
+      "col_1": "GameTournaments",
+      "col_2": "https://www.gametournaments.com/",
+      "col_3": "Explore gaming competitions and tournament information; verify the breadth and current activity of listings before relying on it as a primary directory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30faf25c-f698-8343-8960-81b48d15d94c",
+      "col_1": "SpawnTimes",
+      "col_2": "https://www.spawntimes.com/",
+      "col_3": "Multi-game esports event directory for discovering competitive titles, tournaments, schedules, and results. Global Esports Events Directory",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59aaf25c-f698-82ed-b473-01f4ce48f0f7",
+      "col_1": "Esports Earnings",
+      "col_2": "https://www.esportsearnings.com/",
+      "col_3": "Historical esports prize-money database covering games, tournaments, players, and teams. Useful for researching competitive scenes, though prize money alone does not measure career viability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-83c7-bfbe-015ccebaf09c",
+      "col_1": "GosuGamers",
+      "col_2": "https://www.gosugamers.net/",
+      "col_3": "Competitive gaming portal with game-specific news, tournaments, match coverage, and esports results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "419af25c-f698-83b2-aa55-81f0f6228a31",
+      "col_1": "Electronic Sports Compendium",
+      "col_2": "https://independent-esports.com/programs/esports-compendium/",
+      "col_3": "Research catalogue of competitive video games, including titles documented through formal competition and prize-money records. Its 2026 edition lists over 1,000 titles. Independent Electronic Sports",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9efaf25c-f698-82c2-b35e-81dcfd226d1e",
+      "col_1": "Esports Innovation Center — Links",
+      "col_2": "https://www.esportsnj.org/links/",
+      "col_3": "Curated starting point for exploring esports games, publishers, leagues, tournament platforms, and related organizations. Esports Innovation Center",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e15af25c-f698-83fc-9244-81a0589ce940",
+      "col_1": "Esports Charts",
+      "col_2": "https://escharts.com/",
+      "col_3": "Explore esports games, tournaments, teams, and audiences through event coverage and viewership data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c7af25c-f698-8243-96b7-01173d464cf5",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Broad esports encyclopedia covering games, professional scenes, teams, players, leagues, tournaments, and results across many competitive titles. Liquipedia",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

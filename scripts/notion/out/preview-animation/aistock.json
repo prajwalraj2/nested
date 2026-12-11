@@ -1,0 +1,148 @@
+{
+  "slug": "aistock",
+  "notionId": "944af25c-f698-825d-9f65-01063cfbf93e",
+  "dbId": "6b6af25c-f698-83d7-857b-018a7471d219",
+  "pageId": "d117c412-a5fd-47d5-afb1-c875d06af006",
+  "pageTitle": "AI Stock Photos & Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Website Name",
+      "notionName": "Website Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Type",
+      "notionName": "Type",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3eeaf25c-f698-82be-98be-01618e40ca1f",
+      "col_1": "Artlist Stock Footage",
+      "col_2": "https://artlist.io/stock-footage",
+      "col_3": "Stock Footage",
+      "col_4": "Premium stock video library with high-quality footage for creative, commercial, advertising, and video-production projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01baf25c-f698-8386-b747-01118b4463a5",
+      "col_1": "Neurascapes",
+      "col_2": "https://www.neurascapes.com/",
+      "col_3": "Stock Images",
+      "col_4": "Collection of AI-generated visual artwork and images available for creative projects, design inspiration, and visual content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4baf25c-f698-821e-826a-818a756cf7c4",
+      "col_1": "StockCake",
+      "col_2": "https://stockcake.com/",
+      "col_3": "Stock Images",
+      "col_4": "Free AI-generated stock image library offering ready-to-use visuals for websites, presentations, social media, and creative projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae0af25c-f698-8268-bdd7-81f57d4c2f0d",
+      "col_1": "Generated Photos",
+      "col_2": "https://generated.photos/",
+      "col_3": "Avatar Images",
+      "col_4": "AI-generated photorealistic people and faces that can be used for avatars, mockups, presentations, and creative design projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e66af25c-f698-8370-8943-819183c39f85",
+      "col_1": "UIFaces",
+      "col_2": "https://www.uifaces.co/",
+      "col_3": "Avatar Images",
+      "col_4": "Collection of ready-to-use human avatar images designed for websites, apps, UI mockups, prototypes, and design presentations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-83aa-b30e-01345f7d8058",
+      "col_1": "Lummi",
+      "col_2": "https://www.lummi.ai/",
+      "col_3": "Stock Images",
+      "col_4": "Curated library of free stock images featuring human-curated and AI-generated visuals for websites, presentations, marketing, and design projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c1af25c-f698-83a9-8e88-81419489d33b",
+      "col_1": "Gratisography",
+      "col_2": "https://gratisography.com",
+      "col_3": "Stock Images",
+      "col_4": "Free high-resolution stock photos with distinctive, unusual, and creative imagery for personal and commercial projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7baf25c-f698-83d7-a4f6-8106977147e6",
+      "col_1": "This Person Does Not Exist",
+      "col_2": "https://thispersondoesnotexist.com/",
+      "col_3": "Avatar Images",
+      "col_4": "Generates realistic AI-created human faces that do not represent real people, useful for concepts, prototypes, and visual experimentation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

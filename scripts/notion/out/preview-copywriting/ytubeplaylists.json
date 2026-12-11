@@ -1,0 +1,172 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "13daf25c-f698-827a-821a-01537b9ace8c",
+  "dbId": "e6eaf25c-f698-82fd-b374-0143ac1892fe",
+  "pageId": "8bacbbce-cd9a-416d-a0ce-8ccbf7ee0065",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 59 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "320af25c-f698-82c6-b46a-017e8452c74e",
+      "col_1": "How To Start Copywriting",
+      "col_2": "https://youtube.com/playlist?list=PL56Rdybt5tTTiC3ZLIqAPIn_xtnnD243y&si=RfwzQpYe15qA5oNP",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "If you're looking to learn highly-paid copywriting skills, start your freelance copywriting business and build an irresistible portfolio (even though you have zero experience) – start here. This playlist is a collection of my best videos all geared towards helping you become a copywriter from the ground up.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-82c0-9af0-01298405a0dc",
+      "col_1": "CopyWriting Full Course in One Video | Umar Tazkeer",
+      "col_2": "https://youtu.be/vOo34AcUNlw?si=ixIAai75-8NW95L5",
+      "col_3": "Full Video",
+      "col_4": "Hindi",
+      "col_5": "This is a beginner-friendly, practical copywriting course in Hindi, focused on understanding the fundamentals of persuasive writing and applying them to marketing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ab8af25c-f698-82ee-8e71-813cb530994f",
+      "col_1": "Learn Copywriting in 76 Minutes – Harry Dry",
+      "col_2": "https://www.youtube.com/watch?v=TUMjnmfsPeM&t=5s",
+      "col_3": "Full Video",
+      "col_4": "English",
+      "col_5": "Harry is a master copywriter, and that’s not hyperbole. With Marketing Examples, he’s taught over 100,000 people how to write copy that rips. Harry and David get down-and-dirty with the most important principles of copywriting. You’ll learn “The Three Rules” of good copy. You’ll compare ads that worked with ads that didn’t. You’ll get an inside look into how Harry writes his copy, down to his favorite software and tea of choice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "558af25c-f698-82d5-8b44-81363111b5c3",
+      "col_1": "Copywriting Full Course (FREE) for Beginners in 1 HOUR | Complete Roadmap",
+      "col_2": "https://www.youtube.com/watch?v=2IFuTWJ9Tdo",
+      "col_3": "Full Video",
+      "col_4": "Hindi",
+      "col_5": "This course is designed for beginners who want to learn what copywriting is, how it works, and how it can be used as a professional skill.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1f6af25c-f698-832c-97b4-81346704e462",
+      "col_1": "Copywriting For Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLnfaOpPSsCZYaT-b_hlbjFEhtuKVlrVmJ&si=u6E7_PGaCNxMdGZb",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Starting with our free online course Conversion Copywriting 101, you'll get nearly three hours of foundational copywriting talk from some of the best minds in conversion copywriting. Hosted by Joanna Wiebe, the OG Conversion Copywriter and founder of Copyhackers, this training will help you understand the foundations of writing winning copy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "505af25c-f698-837b-a6c2-8135ae8f16fe",
+      "col_1": "FREE 8 Hour Copywriting Course For Beginners | $0-$10k/mo In 90 Days",
+      "col_2": "https://youtu.be/OC0nBt3nuDg?si=mIVFocZbhrZIRAiL",
+      "col_3": "Full Video",
+      "col_4": "English",
+      "col_5": "In this FREE 8-Hour Copywriting Course For Beginners, I give you everything you need to go from $0 to $10k/mo in only 90 days. This video includes FREE templates, scripts, and tools that you can steal and start making money within as little as 30 days or less.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6eeaf25c-f698-83e8-9c49-81e16f1a0432",
+      "col_1": "Copywriting Full Course for Beginners in 7 HOURS | Become Copywriter Without Experience",
+      "col_2": "https://youtu.be/vcQxkgHSPTc?si=WYBY-VKkElf3SY8w",
+      "col_3": "Full Video",
+      "col_4": "Hindi",
+      "col_5": "Full Copywriting Course for Beginners in 7 Hours | Become Copywriter Without Experience (FREE)",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8fbaf25c-f698-8226-bf46-8122a4731679",
+      "col_1": "The Copywriting Megacourse | The Only Course You Need to Launch Your Career (No Experience Required)",
+      "col_2": "https://youtu.be/tC6bom34his?si=kgZq2FRCx5ZCh6In",
+      "col_3": "Full Video",
+      "col_4": "English",
+      "col_5": "This is a much more comprehensive, career-oriented copywriting course, designed to take a beginner from understanding copywriting to actually pursuing paid copywriting work.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

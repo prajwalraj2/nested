@@ -1,0 +1,96 @@
+{
+  "slug": "networking",
+  "notionId": "b15af25c-f698-8206-89f4-81c898eed08a",
+  "dbId": "8b1af25c-f698-838c-b954-81113d2c60a0",
+  "pageId": "e74257a8-1731-422d-8631-3a90dda05f41",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f44af25c-f698-83f8-bf77-81eca92f32d9",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/find/?keywords=design&location=us--ca--San+Francisco&source=EVENTS",
+      "col_3": "Find local design groups, meetups, workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abfaf25c-f698-83ff-83f5-81af83c912dd",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/d/ca--san-francisco/design/",
+      "col_3": "Discover design events, workshops, conferences, and creative meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ceaf25c-f698-8242-84d5-81c7fe6b3bee",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Discover and register for design workshops, conferences, and creative events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "51faf25c-f698-83ad-9ada-81fcfab5a0f5",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Discover design talks, creative workshops, meetups, and conferences.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

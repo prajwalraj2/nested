@@ -1,0 +1,117 @@
+{
+  "slug": "pythonenvs",
+  "notionId": "c5baf25c-f698-8238-b017-81d636a23c7a",
+  "dbId": "6f2af25c-f698-8299-9ff9-819d148fa9a9",
+  "pageId": "4378e07f-de4f-43b8-96a1-85cb2ea83638",
+  "pageTitle": "Python Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5f1af25c-f698-824a-9882-81899537bf36",
+      "col_1": "venv",
+      "col_2": "https://docs.python.org/3/library/venv.html",
+      "col_3": "Python's built-in mechanism for creating lightweight isolated virtual environments for individual projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "153af25c-f698-8282-804c-01910bbf8abb",
+      "col_1": "Conda",
+      "col_2": "https://conda.io/",
+      "col_3": "Environment and package management system widely used for Python and data science, including management of Python versions and non-Python dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afbaf25c-f698-8372-8b52-818efd3c3685",
+      "col_1": "pyenv",
+      "col_2": "https://github.com/pyenv/pyenv",
+      "col_3": "Tool for installing and switching between multiple Python versions on the same machine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2caf25c-f698-82be-b86f-818c776bf2cc",
+      "col_1": "Anaconda Distribution",
+      "col_2": "https://www.anaconda.com/download",
+      "col_3": "Full Python/R distribution focused on data science, scientific computing, and managed environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3afaf25c-f698-8207-94f3-019123a38ed7",
+      "col_1": "Poetry",
+      "col_2": "https://python-poetry.org/",
+      "col_3": "Python project and dependency management tool that also creates and manages project virtual environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa6af25c-f698-827b-a2c8-81c650afb8af",
+      "col_1": "Miniconda",
+      "col_2": "https://docs.anaconda.com/miniconda/",
+      "col_3": "Lightweight Conda distribution providing a minimal installation for creating customized Python environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b8af25c-f698-820d-8a03-815b038a95eb",
+      "col_1": "uv",
+      "col_2": "https://docs.astral.sh/uv/",
+      "col_3": "Fast Python tooling that can install and manage Python versions and project virtual environments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

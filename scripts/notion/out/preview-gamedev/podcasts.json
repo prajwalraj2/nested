@@ -1,0 +1,188 @@
+{
+  "slug": "podcasts",
+  "notionId": "900af25c-f698-826e-a672-811d91a6f464",
+  "dbId": "136af25c-f698-82ea-8f5c-81e17c8c7119",
+  "pageId": "f6c42b9f-9eeb-4142-9d54-5e8a47163217",
+  "pageTitle": "Podcast",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "5dcaf25c-f698-8290-a48f-01ecfa811ee2",
+      "col_1": "Indie Game Movement",
+      "col_2": "https://www.rengenmarketing.com/podcast/",
+      "col_3": "English",
+      "col_4": "Focuses on the business and marketing side of indie games, including community building, crowdfunding, advertising, social media, and project management. (Apple Podcasts)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "014af25c-f698-82ae-9c2e-01f7f2ec0b3d",
+      "col_1": "Game Developer Podcast",
+      "col_2": "https://www.gamedeveloper.com/program/game-developer-podcast",
+      "col_3": "English",
+      "col_4": "Official GameDeveloper.com podcast covering game design, production, programming, art, audio, careers, and the realities of making games. (Game Developer)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d12af25c-f698-8312-8cad-011fedd460d6",
+      "col_1": "DevLog Game Development Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLZhNP5qJ2IA1-JSY_aDk-R5LU9Nhn6ech&si=N4e50F9Y5K6u2Yda",
+      "col_3": "English",
+      "col_4": "Playlist of Podcast of Amazing People in the Game Development Industry",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-82fc-a120-0136947a8243",
+      "col_1": "Game Developer Podcast",
+      "col_2": "https://open.spotify.com/show/3IjaJ0YoZiVvgOK5xRlDQx",
+      "col_3": "English",
+      "col_4": "The official podcast for GameDeveloper.com brings you illuminating conversation and commentary from brilliant people in the video game industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76caf25c-f698-83f2-9758-01926bfabac4",
+      "col_1": "Board Game Design Podcast",
+      "col_2": "https://boardgamedesignlab.com/episodes/",
+      "col_3": "English",
+      "col_4": "Board Game Design Podcast | Gaming Blogs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14caf25c-f698-8203-847c-817499d18b0d",
+      "col_1": "The Game Design Roundtable",
+      "col_2": "https://thegamedesignroundtable.com/",
+      "col_3": "English",
+      "col_4": "The Game Design Round Table is by game designers, for game designers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "402af25c-f698-82fa-a123-819affcb6bd4",
+      "col_1": "Using Science To Make Games Better | A Game Development Podcast",
+      "col_2": "https://youtu.be/Cp9fc0F2GkE?si=NcfyrxyCDVIgFQmS",
+      "col_3": "English",
+      "col_4": "How do you become a playtester for video games and how does a playtest work? And what are the User Researchers, that are running the tests, looking for?",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "369af25c-f698-8258-bc60-81b471f997fc",
+      "col_1": "Let's Talk Game Dev",
+      "col_2": "https://youtu.be/2aglBWI0iac?si=qjcJ0eLh2AML7DdC",
+      "col_3": "English",
+      "col_4": "In Conversation with CodeMonkey on Unity | Game Development | Gaming Industry",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c89af25c-f698-8222-ba76-01f87dcbcb3a",
+      "col_1": "GameDev Breakdown",
+      "col_2": "https://www.gamedeveloper.com/latest-interviews",
+      "col_3": "English",
+      "col_4": "Development-focused discussions and interviews covering how games are designed, built, and shipped.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04faf25c-f698-833b-a0d5-0160aa578bca",
+      "col_1": "Interviews with people in the Game Industry",
+      "col_2": "https://youtube.com/playlist?list=PLKERDLXpXl_ipHbWp-8_1tdKC2hrs5Rp-&si=--xoP84VBmZMXkVP",
+      "col_3": "English",
+      "col_4": "In conversation with amazing people in the game dev industry",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81baf25c-f698-831f-b359-019ceb8be0b4",
+      "col_1": "Game Dev Field Guide",
+      "col_2": "https://www.gamedevfieldguide.com/",
+      "col_3": "English",
+      "col_4": "Practical discussions about the realities of working in game development, including production, careers, teams, and studio life.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d12af25c-f698-83b1-9294-81b2b39f8e94",
+      "col_1": "The Thomas Brush Show",
+      "col_2": "https://youtube.com/playlist?list=PLevEUceJDgAosPCrttUVhhhs8QDbXogps&si=S9VF5oEKMUooNrcv",
+      "col_3": "English",
+      "col_4": "Podcast with indie game developers who make a living creating indie games, full time!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9eaf25c-f698-832c-a585-0129c9aa508c",
+      "col_1": "Designer Notes",
+      "col_2": "https://www.designer-notes.com/podcasts/",
+      "col_3": "English",
+      "col_4": "Interviews with influential game designers about their careers, design philosophy, development processes, and notable games.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

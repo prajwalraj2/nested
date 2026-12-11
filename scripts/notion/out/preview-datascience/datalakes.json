@@ -1,0 +1,159 @@
+{
+  "slug": "datalakes",
+  "notionId": "32daf25c-f698-8222-9604-01556521a912",
+  "dbId": "273af25c-f698-83ed-a6f1-015c5f49b6ed",
+  "pageId": "2bdad373-d3ff-44d5-9750-ab712d408cfb",
+  "pageTitle": "Data Lakes & Storage Layers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d98af25c-f698-8255-83f8-01bbc3512b49",
+      "col_1": "Apache Parquet",
+      "col_2": "https://parquet.apache.org/",
+      "col_3": "Columnar file format widely used for compressed and efficient analytical data storage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b2af25c-f698-82d0-9c3d-810725050a69",
+      "col_1": "MinIO",
+      "col_2": "https://min.io/",
+      "col_3": "S3-compatible object storage for self-managed data lake infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7afaf25c-f698-83ec-957c-0129a8bae18e",
+      "col_1": "Project Zen",
+      "col_2": "https://project-zen.org/",
+      "col_3": "Open-source initiative for managing data lakehouse tables and interoperable data infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08aaf25c-f698-8381-9769-8141a2af67cf",
+      "col_1": "Project Nessie",
+      "col_2": "https://projectnessie.org/",
+      "col_3": "Catalog with Git-like versioning for data lakes and table metadata.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "694af25c-f698-83af-8366-01f306b3b853",
+      "col_1": "Apache Hudi",
+      "col_2": "https://hudi.apache.org/",
+      "col_3": "Data lake technology for incremental processing, record-level updates, and streaming ingestion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "816af25c-f698-8288-90f9-818c099e86d6",
+      "col_1": "Project Nessie / Iceberg REST Catalog implementations",
+      "col_2": "https://iceberg.apache.org/",
+      "col_3": "Catalog and metadata interfaces used to coordinate table access across lakehouse engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81faf25c-f698-82e8-ace5-8156432aee76",
+      "col_1": "Delta Lake",
+      "col_2": "https://delta.io/",
+      "col_3": "Open table format providing transaction support and data reliability for lakehouse workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea6af25c-f698-822e-8b0a-81bb234dd3f3",
+      "col_1": "Apache Iceberg",
+      "col_2": "https://iceberg.apache.org/",
+      "col_3": "Open table format that adds schema evolution, snapshots, and reliable table management to data lakes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-822c-b0da-812f6673798f",
+      "col_1": "Apache Arrow",
+      "col_2": "https://arrow.apache.org/",
+      "col_3": "Language-independent columnar memory format supporting efficient data exchange and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71faf25c-f698-82b1-968e-01e0e379a3a2",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage",
+      "col_3": "Object storage for analytical files, raw datasets, and data lake architectures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38caf25c-f698-8306-aa85-817da233ba20",
+      "col_1": "Azure Data Lake Storage",
+      "col_2": "https://azure.microsoft.com/en-us/products/storage/data-lake-storage",
+      "col_3": "Cloud storage designed for large-scale analytics and data lake workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02aaf25c-f698-828d-8b0f-81c6f6c608e3",
+      "col_1": "Apache ORC",
+      "col_2": "https://orc.apache.org/",
+      "col_3": "Columnar file format designed for efficient storage and analytical query processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be1af25c-f698-83e7-abb0-81a2f1894f44",
+      "col_1": "Amazon S3",
+      "col_2": "https://aws.amazon.com/s3/",
+      "col_3": "Object storage commonly used as the foundation for cloud data lakes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

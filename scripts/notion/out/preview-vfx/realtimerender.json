@@ -1,0 +1,117 @@
+{
+  "slug": "realtimerender",
+  "notionId": "5f0af25c-f698-828b-9a26-01c42d4ddce5",
+  "dbId": "dcbaf25c-f698-83cb-a74a-012d78971ac0",
+  "pageId": "3464a4f3-ce89-4495-a77e-a690b8a635f6",
+  "pageTitle": "Real-Time Rendering & GPU Rendering",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "751af25c-f698-82a8-984f-817731baa443",
+      "col_1": "OctaneRender",
+      "col_2": "https://home.otoy.com/render/octane-render/",
+      "col_3": "GPU path-tracing renderer for physically based lighting and look development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9beaf25c-f698-833c-88b0-01c5b1475b7d",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.unrealengine.com/",
+      "col_3": "Real-time rendering platform with advanced lighting, global illumination, reflections, and virtual production tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa8af25c-f698-829b-aec4-81458ba6e028",
+      "col_1": "Redshift",
+      "col_2": "https://www.maxon.net/en/redshift",
+      "col_3": "GPU-accelerated production renderer for animation, motion graphics, and VFX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "154af25c-f698-8355-bd8e-818fb8bb0a0a",
+      "col_1": "Blender Eevee",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Real-time rendering engine integrated into Blender for fast previews and final rendering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35caf25c-f698-837a-8b3a-012d77bc41d6",
+      "col_1": "V-Ray GPU",
+      "col_2": "https://www.chaos.com/vray",
+      "col_3": "GPU rendering option within V-Ray for supported workflows and hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ffaf25c-f698-8262-9d39-81d29429cfd1",
+      "col_1": "NVIDIA Iray",
+      "col_2": "https://developer.nvidia.com/iray",
+      "col_3": "Physically based rendering technology used in supported visualization and rendering applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a59af25c-f698-82b3-8cf4-817926b8a781",
+      "col_1": "NVIDIA Omniverse",
+      "col_2": "https://www.nvidia.com/en-us/omniverse/",
+      "col_3": "Platform for 3D workflows, collaboration, and RTX-accelerated rendering using supported applications and integrations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

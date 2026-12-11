@@ -1,0 +1,180 @@
+{
+  "slug": "scientific",
+  "notionId": "5c7af25c-f698-826b-a807-0142fcb60709",
+  "dbId": "34aaf25c-f698-8374-88bb-81cc91234633",
+  "pageId": "916cb97a-5437-42a4-873e-380198dd2421",
+  "pageTitle": "Scientific Computing Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "17caf25c-f698-820c-bab2-018b8ce09914",
+      "col_1": "Trilinos",
+      "col_2": "https://trilinos.github.io/",
+      "col_3": "Collection of scalable scientific computing libraries for numerical algorithms, solver frameworks, and high-performance simulations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a3af25c-f698-821c-a9cb-015497dab6f3",
+      "col_1": "PETSc",
+      "col_2": "https://petsc.org/",
+      "col_3": "Toolkit for scalable numerical solutions of scientific problems, including sparse linear systems, nonlinear equations, and time-dependent PDEs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-826b-a157-817ee92917c7",
+      "col_1": "Sundials",
+      "col_2": "https://computing.llnl.gov/projects/sundials",
+      "col_3": "Suite of numerical solvers for differential equations and nonlinear systems, widely used in scientific and engineering simulations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67aaf25c-f698-82c8-94d6-0192d133e66c",
+      "col_1": "OrdinaryDiffEq.jl",
+      "col_2": "https://docs.sciml.ai/OrdinaryDiffEq/stable/",
+      "col_3": "Julia solvers for ordinary differential equations, supporting a range of numerical methods and problem types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bdaf25c-f698-8311-a4d6-0112fd56fe0b",
+      "col_1": "OpenModelica",
+      "col_2": "https://openmodelica.org/",
+      "col_3": "Open-source modeling and simulation environment for equation-based modeling of complex physical and engineering systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e8af25c-f698-82d3-b961-0198fee51fe2",
+      "col_1": "ModelingToolkit.jl",
+      "col_2": "https://docs.sciml.ai/ModelingToolkit/stable/",
+      "col_3": "Symbolic modeling framework for representing, simplifying, and generating computational models of scientific systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a6af25c-f698-836e-9704-01065376b713",
+      "col_1": "FiPy",
+      "col_2": "https://www.ctcms.nist.gov/fipy/",
+      "col_3": "Python-based PDE solver using the finite-volume method, often applied to transport, diffusion, and materials science problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "be6af25c-f698-833c-9ef2-8145047ab1c1",
+      "col_1": "DifferentialEquations.jl",
+      "col_2": "https://docs.sciml.ai/DiffEqDocs/stable/",
+      "col_3": "Suite of solvers for ordinary, stochastic, delay, differential-algebraic, and other differential equation systems. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdcaf25c-f698-8204-982c-014b766bfbf7",
+      "col_1": "SfePy",
+      "col_2": "https://sfepy.org/",
+      "col_3": "Python framework for solving systems of PDEs using finite-element methods, useful for mechanics and other scientific applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fdaf25c-f698-8218-8026-01ede0bf630c",
+      "col_1": "SciML",
+      "col_2": "https://sciml.ai/",
+      "col_3": "Julia-centered scientific machine learning ecosystem combining numerical simulation, differential equations, optimization, and machine learning. Overview of Julia's SciML",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fabaf25c-f698-8376-813d-81b6e6f42ab1",
+      "col_1": "FreeFEM",
+      "col_2": "https://freefem.org/",
+      "col_3": "Scientific computing environment for solving PDEs using finite-element methods and mathematical modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "320af25c-f698-8234-b5f3-81ab976ae616",
+      "col_1": "mpmath",
+      "col_2": "https://mpmath.org/",
+      "col_3": "Arbitrary-precision floating-point arithmetic and mathematical functions for computations requiring greater precision than standard floating-point numbers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-8309-b94f-016b4665fffc",
+      "col_1": "FEniCSx",
+      "col_2": "https://fenicsproject.org/",
+      "col_3": "Computational framework for solving differential equations using finite-element methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "430af25c-f698-8382-a7b9-81de2c3c4e9f",
+      "col_1": "SymPy",
+      "col_2": "https://www.sympy.org/",
+      "col_3": "Python library for computer algebra, exact mathematical expressions, calculus, equation solving, and symbolic manipulation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f23af25c-f698-83cc-80f4-814a23da1ffc",
+      "col_1": "deal.II",
+      "col_2": "https://www.dealii.org/",
+      "col_3": "C++ finite-element library for solving partial differential equations and developing scientific simulation software.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f4af25c-f698-83df-b4e4-81b9b5a070b2",
+      "col_1": "SciPy",
+      "col_2": "https://scipy.org/",
+      "col_3": "Broad scientific computing toolkit for integration, interpolation, differential equations, optimization, statistics, and scientific algorithms. SciPy v1.18.0 Manual+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

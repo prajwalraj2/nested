@@ -1,0 +1,124 @@
+{
+  "slug": "lidar",
+  "notionId": "420af25c-f698-80d3-9c00-c48887b1f1f0",
+  "dbId": "214af25c-f698-8231-a1fa-01f826e6b14a",
+  "pageId": "fd2889fb-5034-484c-ae11-ef702f6750d4",
+  "pageTitle": "LiDAR & 3D Scanning Applications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "848af25c-f698-833d-830d-8124e6115047",
+      "col_1": "Polycam",
+      "col_2": "https://poly.cam/",
+      "col_3": "Mobile 3D scanning app with LiDAR capture on supported devices. Useful for scanning rooms, objects, and environments for AR/VR prototypes.\n\nPolycam\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af2af25c-f698-826e-bfeb-019c50cdcb2f",
+      "col_1": "KIRI Engine",
+      "col_2": "https://www.kiriengine.app/",
+      "col_3": "Mobile 3D scanning platform with scene and object capture options, including supported LiDAR workflows. Useful for converting physical spaces and objects into digital assets.\n\nKIRI Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae0af25c-f698-8235-887a-01b87e0bafbc",
+      "col_1": "Apple RoomPlan",
+      "col_2": "https://developer.apple.com/augmented-reality/roomplan/",
+      "col_3": "Apple's API for creating 3D room plans using supported iPhone and iPad hardware. Useful for building spatial layouts and room-capture features into iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d36af25c-f698-83e5-8caa-01db7ae93862",
+      "col_1": "SiteScape",
+      "col_2": "https://sitescape.ai/",
+      "col_3": "LiDAR scanning app focused on capturing rooms and buildings as point clouds for architecture, engineering, and construction workflows.\n\nApp Store\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3daaf25c-f698-83b6-9bfe-016e01290851",
+      "col_1": "3D Scanner App",
+      "col_2": "https://3dscannerapp.com/",
+      "col_3": "iPhone and iPad scanning application for capturing physical objects and spaces and exporting 3D assets in supported formats. Check device and sensor compatibility before use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56daf25c-f698-8262-ad0a-01f2fdd4bdf1",
+      "col_1": "Leica Cyclone REGISTER 360 PLUS",
+      "col_2": "https://dr.leica-geosystems.com/products/laser-scanners/software/leica-cyclone/leica-cyclone-register-360",
+      "col_3": "Professional point-cloud registration software that aligns multiple laser scans into a common coordinate system for large-scale spatial reconstruction.\n\nLeica Geosystems",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58baf25c-f698-8203-b5c5-0184342af5d3",
+      "col_1": "FARO SCENE",
+      "col_2": "https://www.faro.com/en/Products/Software/SCENE-Software",
+      "col_3": "Professional software for processing and registering laser scans from compatible scanners. Supports point-cloud visualization, environment documentation, and VR-based inspection.\n\nFARO",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bbaf25c-f698-831f-8383-81ce046f2553",
+      "col_1": "Scaniverse",
+      "col_2": "https://scaniverse.com/",
+      "col_3": "Mobile 3D capture application for scanning real-world scenes and objects, with mesh and Gaussian-splatting workflows. Useful for quick spatial captures and visual previews.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

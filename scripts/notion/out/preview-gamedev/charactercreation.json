@@ -1,0 +1,124 @@
+{
+  "slug": "charactercreation",
+  "notionId": "59eaf25c-f698-836f-8277-81343ff6509c",
+  "dbId": "330af25c-f698-821a-9837-01947fb49e7c",
+  "pageId": "b1e72e93-86fc-4baf-83c0-c22b09b7dbbf",
+  "pageTitle": "Character Creation & Customization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "002af25c-f698-82d9-bbe1-01e3362711bb",
+      "col_1": "MB-Lab",
+      "col_2": "https://mb-lab-community.github.io/MB-Lab.github.io/",
+      "col_3": "Procedural character creation in Blender",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2eaaf25c-f698-825c-8397-01fedae4f24a",
+      "col_1": "MetaHuman Creator",
+      "col_2": "https://www.metahuman.com/",
+      "col_3": "Realistic digital humans, especially for Unreal Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96aaf25c-f698-831a-a0f6-81a87e8419fa",
+      "col_1": "Blockbench",
+      "col_2": "https://www.blockbench.net/",
+      "col_3": "Low-poly and stylized game characters",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5caf25c-f698-829c-9809-01c0887e2d4f",
+      "col_1": "MakeHuman",
+      "col_2": "https://www.makehumancommunity.org/",
+      "col_3": "Open-source human generation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-83ed-a06c-81c5da3c50f7",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Original character modeling and sculpting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dcaf25c-f698-835c-93f4-01b632e72db8",
+      "col_1": "Reallusion Character Creator",
+      "col_2": "https://www.reallusion.com/character-creator/",
+      "col_3": "Customizable human characters for production pipelines",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60baf25c-f698-8389-a983-811b294928e9",
+      "col_1": "Daz Studio",
+      "col_2": "https://www.daz3d.com/daz-studio",
+      "col_3": "Detailed human figures and appearance customization",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78eaf25c-f698-83fa-ac98-01ec330ae4ea",
+      "col_1": "VRoid Studio",
+      "col_2": "https://vroid.com/en/studio",
+      "col_3": "Free anime-style 3D characters",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

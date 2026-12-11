@@ -1,0 +1,243 @@
+{
+  "slug": "customsbrokers",
+  "notionId": "815af25c-f698-8260-806f-014fbd8b387b",
+  "dbId": "3abaf25c-f698-839c-97fb-819f587f9129",
+  "pageId": "439181ee-6d05-406a-ae4a-836df6135240",
+  "pageTitle": "Customs House Agents (CHA) & Customs Brokers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "14daf25c-f698-8387-80a3-01da2ca332af",
+      "col_1": "Mallory Alexander International Logistics",
+      "col_2": "https://www.mallorygroup.com/",
+      "col_3": "U.S. logistics provider offering customs brokerage, freight forwarding, warehousing and supply-chain services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fe8af25c-f698-8250-9756-01a078290064",
+      "col_1": "SEKO Logistics",
+      "col_2": "https://www.sekologistics.com/",
+      "col_3": "International logistics provider offering customs brokerage, freight forwarding and e-commerce logistics services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "973af25c-f698-828d-85fe-813c6cdb8012",
+      "col_1": "C.H. Robinson",
+      "col_2": "https://www.chrobinson.com/",
+      "col_3": "Global logistics provider offering customs brokerage, trade compliance and cross-border transportation services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "934af25c-f698-839b-adf1-81fc53a88baf",
+      "col_1": "NNR Global Logistics",
+      "col_2": "https://www.nnrglobal.com/",
+      "col_3": "International logistics provider offering customs clearance, air and ocean freight and related trade services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b27af25c-f698-822b-a158-817abeda8a54",
+      "col_1": "DSV",
+      "col_2": "https://www.dsv.com/en-us",
+      "col_3": "Global transport and logistics company offering U.S. customs clearance, freight forwarding and trade compliance services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "72faf25c-f698-837c-b77c-81665121e998",
+      "col_1": "ECU Worldwide",
+      "col_2": "https://www.ecuworldwide.com/",
+      "col_3": "Global logistics and LCL consolidation provider with customs-clearance and freight services through its network.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "dceaf25c-f698-8262-9f6c-010143499685",
+      "col_1": "CBIC - Central Board of Indirect Taxes and Customs",
+      "col_2": "https://www.cbic.gov.in/",
+      "col_3": "Official customs authority portal for customs laws, notifications, circulars, regulations and customs broker licensing updates.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a5caf25c-f698-82b3-9c72-814d4fadaba1",
+      "col_1": "Livingston International",
+      "col_2": "https://www.livingstonintl.com/",
+      "col_3": "Customs brokerage and trade-services provider supporting U.S. imports, exports, tariff classification and compliance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "37aaf25c-f698-83f9-ba0a-81929e7336da",
+      "col_1": "OEC Group",
+      "col_2": "https://www.oecgroup.com/",
+      "col_3": "International freight-forwarding and logistics company offering customs brokerage and import-export services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a7eaf25c-f698-8349-87e3-010ff2b63c92",
+      "col_1": "Kuehne+Nagel",
+      "col_2": "https://www.kuehne-nagel.com/",
+      "col_3": "Global logistics provider offering customs brokerage, customs consulting and international freight services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "48daf25c-f698-835f-bf8b-01451718bee5",
+      "col_1": "Nippon Express",
+      "col_2": "https://www.nipponexpress.com/",
+      "col_3": "Global logistics provider with U.S. customs clearance, air and ocean freight and trade-support services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b63af25c-f698-8324-b764-81e296cfae3b",
+      "col_1": "DHL Global Forwarding",
+      "col_2": "https://www.dhl.com/us-en/home/global-forwarding.html",
+      "col_3": "International freight-forwarding business offering customs clearance and trade-related services in the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b3aaf25c-f698-83db-9bb7-810cc57da560",
+      "col_1": "Janel Group",
+      "col_2": "https://www.janelgroup.com/",
+      "col_3": "U.S. freight forwarder and customs broker offering import and export clearance, transportation and logistics services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4f1af25c-f698-832e-b256-8101179df606",
+      "col_1": "Mumbai Customs Zone III",
+      "col_2": "https://mumbaicustomszone3.gov.in/procedure-for-imported-goods",
+      "col_3": "Official import clearance procedure explaining the role of the importer and authorised Customs Broker in Bill of Entry filing.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bc0af25c-f698-8393-9bdd-8140564684d4",
+      "col_1": "UPS Supply Chain Solutions",
+      "col_2": "https://www.ups.com/us/en/supplychain/home",
+      "col_3": "Supply-chain services provider offering customs brokerage, international freight and trade-management services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "388af25c-f698-83b0-8a9e-811672544121",
+      "col_1": "FedEx Logistics",
+      "col_2": "https://www.fedex.com/en-us/logistics.html",
+      "col_3": "Logistics provider offering customs brokerage, trade services and international transportation support.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b21af25c-f698-8368-9a68-8174c1af2871",
+      "col_1": "Crane Worldwide Logistics",
+      "col_2": "https://craneww.com/",
+      "col_3": "U.S.-based logistics provider offering customs brokerage, international freight and trade compliance services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fbaaf25c-f698-83c9-a86c-81c5683bf34f",
+      "col_1": "Flexport",
+      "col_2": "https://www.flexport.com/",
+      "col_3": "Digital freight-forwarding and customs brokerage provider offering import clearance and shipment visibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9a0af25c-f698-83e0-8a59-815af49e9775",
+      "col_1": "Expeditors",
+      "col_2": "https://www.expeditors.com/",
+      "col_3": "Global logistics company offering U.S. customs brokerage, customs compliance and international freight services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "69faf25c-f698-83ad-b46e-8101539a6dcd",
+      "col_1": "Customs Brokers Licensing Regulations, 2018",
+      "col_2": "https://www.cbic.gov.in/",
+      "col_3": "Regulatory framework governing customs broker licensing, responsibilities, conduct, obligations, suspension and revocation. Search the CBIC website for the current consolidated regulations and amendments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "887af25c-f698-83a6-bc07-81bdf625769d",
+      "col_1": "CBIC Customs Brokers Examination",
+      "col_2": "https://www.cbic.gov.in/entities/cbic-content-mst/MTcwMDc%3D",
+      "col_3": "Official notices, examination guidelines and results relating to the Customs Brokers Licensing Examination.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "353af25c-f698-8353-b4df-818eb2fd862d",
+      "col_1": "AIT Worldwide Logistics",
+      "col_2": "https://www.aitworldwide.com/",
+      "col_3": "U.S.-based global logistics company offering customs brokerage, international freight and supply-chain services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d14af25c-f698-823b-8672-819fb28d0d94",
+      "col_1": "GEODIS",
+      "col_2": "https://geodis.com/us/",
+      "col_3": "International logistics provider offering customs brokerage, freight forwarding and supply-chain services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7ccaf25c-f698-8314-9e5e-01d1d404e945",
+      "col_1": "A.N. Deringer",
+      "col_2": "https://www.anderinger.com/",
+      "col_3": "Established U.S. customs broker offering customs clearance, trade compliance, drawback, warehousing and international logistics services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "631af25c-f698-828d-8980-01d25d6822ed",
+      "col_1": "Andhra Pradesh Customs - Licensed CHA List",
+      "col_2": "https://apcustoms.gov.in/Details%20of%20Licenced%20Customs%20House%20Agents.pdf",
+      "col_3": "Published list of licensed Customs House Agents under the relevant Andhra Pradesh Customs jurisdiction; useful as a regional example of an official licence list.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,220 @@
+{
+  "slug": "podcasts",
+  "notionId": "99eaf25c-f698-83c8-9a56-812947e513e7",
+  "dbId": "6a9af25c-f698-8391-b4b4-017e6a3a9581",
+  "pageId": "1df13d55-5389-43ab-acd4-4dfdd41ce815",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "97caf25c-f698-8388-a99f-81da00cc0e09",
+      "col_1": "DevOps and Cloud Podcasts",
+      "col_2": "https://www.youtube.com/show/VLPLl4APkPHzsUWr7SI4Kym5dr80DovuSbL2?sbp=KgthNWRHMGVBWjg3d0AB",
+      "col_3": "English",
+      "col_4": "YouTube playlist of DevOps and cloud podcast-style episodes by Tech Tutorials with Piyush, covering DevOps career guidance, cloud topics, and live Q&A sessions",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3caf25c-f698-833b-bce6-01a0b7f0e52f",
+      "col_1": "The Changelog",
+      "col_2": "https://changelog.com/podcast",
+      "col_3": "English",
+      "col_4": "Software development and open-source podcast frequently covering infrastructure, cloud-native technologies, developer tooling, DevOps, and engineering practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-83a9-ad12-817d1dff313c",
+      "col_1": "Software Engineering Daily",
+      "col_2": "https://softwareengineeringdaily.com/",
+      "col_3": "English",
+      "col_4": "Broad software engineering podcast with extensive coverage of cloud infrastructure, distributed systems, Kubernetes, DevOps, databases, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-82f4-9e89-019b91d424d3",
+      "col_1": "AWS Podcast",
+      "col_2": "https://aws.amazon.com/podcasts/aws-podcast/",
+      "col_3": "English",
+      "col_4": "Official AWS podcast covering cloud services, architecture, infrastructure, DevOps, security, containers, and technical solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f23af25c-f698-8224-a23d-81ce1b561fff",
+      "col_1": "Google Cloud Platform Podcast",
+      "col_2": "https://www.gcppodcast.com/",
+      "col_3": "English",
+      "col_4": "Google Cloud-focused discussions covering Kubernetes, infrastructure, cloud architecture, DevOps, developer tools, and cloud-native technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0baf25c-f698-836b-ad59-81ead7f33641",
+      "col_1": "Kubernetes Podcast from Google",
+      "col_2": "https://kubernetespodcast.com/",
+      "col_3": "English",
+      "col_4": "Kubernetes and cloud-native podcast featuring project news, technical discussions, ecosystem developments, and conversations with practitioners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-8289-bd32-811d24fac5cc",
+      "col_1": "The Cloud Pod",
+      "col_2": "https://www.thecloudpod.net/",
+      "col_3": "English",
+      "col_4": "Popular cloud and DevOps podcast covering AWS, Azure, and GCP news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "634af25c-f698-8393-b1c0-01c741c1f5d1",
+      "col_1": "Ship It Weekly",
+      "col_2": "https://rss.com/podcasts/ship-it-weekly/",
+      "col_3": "English",
+      "col_4": "Ship It Weekly is a short, practical recap of what actually matters in DevOps, SRE, and platform engineering.\nEach episode, your host Brian Teller walks through the latest outages, releases, tools, and incident writeups, then translates them into “here’s what this means for your systems” instead of just reading headlines. Expect a couple of main stories with context, a quick hit of tools or releases worth bookmarking, and the occasional segment on on-call, burnout, or team culture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a5af25c-f698-8333-abea-815e4642df61",
+      "col_1": "Arrested DevOps",
+      "col_2": "https://www.arresteddevops.com/",
+      "col_3": "English",
+      "col_4": "Arrested DevOps is the podcast that helps you achieve understanding, develop good practices, and operate your team and organization for maximum DevOps awesomeness.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d8af25c-f698-8391-8d46-01eb2c48d6db",
+      "col_1": "Screaming in the Cloud",
+      "col_2": "https://www.lastweekinaws.com/podcast/screaming-in-the-cloud/",
+      "col_3": "English",
+      "col_4": "Corey Quinn interviews domain experts in the world of Cloud Computing to discuss AWS, GCP, Azure, Oracle Cloud, and how businesses are coming to think about the Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cacaf25c-f698-82f6-80cb-81974bfbeb0b",
+      "col_1": "Ship It!",
+      "col_2": "https://open.spotify.com/episode/4H8pigRsbKfO1tvTcCZHHr",
+      "col_3": "English",
+      "col_4": "Part of the Changelog network, this show explores the technical details and \"people problems\" involved in shipping code to production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c8af25c-f698-82a4-9c55-01e6b346675a",
+      "col_1": "DevOps and Docker Talk",
+      "col_2": "https://podcast.bretfisher.com/",
+      "col_3": "English",
+      "col_4": "Hosted by Bret Fisher; features interviews and audience Q&A focused on Docker, Kubernetes, and container security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "643af25c-f698-836c-bba3-0164970f84d7",
+      "col_1": "The AI DevOps Podcasts",
+      "col_2": "https://azuredevopspodcast.clear-measure.com/",
+      "col_3": "English",
+      "col_4": "Specifically tailored for developers and ops professionals using Microsoft technologies to ship higher-quality software.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-8252-b88a-813bb18b3b9a",
+      "col_1": "DevOps Paradox",
+      "col_2": "https://www.devopsparadox.com/",
+      "col_3": "English",
+      "col_4": "DevOps Paradox is a weekly podcast co-hosted by Darin Pope and Viktor Farcic about all things DevOps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ddaf25c-f698-837c-a139-81db001d3e5f",
+      "col_1": "Humans of DevOps",
+      "col_2": "https://www.devopsinstitute.com/humans-of-devops-podcast/",
+      "col_3": "English",
+      "col_4": "Focuses on the \"human\" element culture, leadership, and soft skills using the SKIL framework to help professionals grow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7baf25c-f698-8283-a159-814c2cd82ea7",
+      "col_1": "The CloudCast",
+      "col_2": "https://www.thecloudcast.net/",
+      "col_3": "English",
+      "col_4": "The Cloudcast is owned by Massive Studios, LLC. The Cloudcast is the industry's leading Cloud Computing + AI podcast. Co-hosts Aaron Delp & Brian Gracely speak with technology and business leaders that are shaping the future of computing. Topics will include Cloud Computing | AI | AGI | ChatGPT | Open Source | AWS | Azure | GCP | Serverless | DevOps | Big Data | ML | Security | Kubernetes | AppDev | SaaS | PaaS .",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7cbaf25c-f698-8207-b602-016124f2c1e1",
+      "col_1": "DevOps.com",
+      "col_2": "https://devops.com/devops-unbound/",
+      "col_3": "English",
+      "col_4": "A bi-weekly series featuring round-table discussions on automation, CI/CD, and the daily challenges of software delivery teams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 10
+}

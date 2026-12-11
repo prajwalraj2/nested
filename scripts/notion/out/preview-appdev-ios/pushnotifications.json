@@ -1,0 +1,124 @@
+{
+  "slug": "pushnotifications",
+  "notionId": "614af25c-f698-8354-b3bd-81fa0a8f73b7",
+  "dbId": "fcbaf25c-f698-827c-b2ad-013ae6c77bd1",
+  "pageId": "eef96f6b-fdd0-4b4f-bafc-c33fa20b4e91",
+  "pageTitle": "Push Notifications & In-App Messaging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f44af25c-f698-82f9-a4b6-81183303b206",
+      "col_1": "Sendbird",
+      "col_2": "https://sendbird.com/",
+      "col_3": "Messaging SDKs and APIs for adding in-app chat and conversations, with push notification integrations for message alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "822af25c-f698-8331-8d6e-81ec7d2b25fd",
+      "col_1": "Braze",
+      "col_2": "https://www.braze.com/",
+      "col_3": "Customer engagement platform for push notifications, in-app messaging, and cross-channel campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "068af25c-f698-82fc-9b8e-811377cd7c75",
+      "col_1": "Firebase Cloud Messaging (FCM)",
+      "col_2": "https://firebase.google.com/docs/cloud-messaging/ios/client",
+      "col_3": "Sends remote notifications to iOS apps and integrates with APNs for delivery to Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dcaf25c-f698-8219-a71f-8100d4f84ee9",
+      "col_1": "Apple Push Notification service (APNs)",
+      "col_2": "https://developer.apple.com/documentation/usernotifications/registering-your-app-with-apns",
+      "col_3": "Apple's push notification infrastructure for delivering remote notifications to iOS devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daeaf25c-f698-8305-83fa-01852a43c26b",
+      "col_1": "OneSignal",
+      "col_2": "https://onesignal.com/",
+      "col_3": "Customer messaging platform with iOS push notifications, in-app messages, audience segmentation, and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "338af25c-f698-8335-87ba-81c8a622d92a",
+      "col_1": "Iterable",
+      "col_2": "https://iterable.com/",
+      "col_3": "Cross-channel marketing platform supporting mobile push notifications, in-app messaging, and personalized customer journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e58af25c-f698-836a-9209-81a6e3163f73",
+      "col_1": "Airship",
+      "col_2": "https://www.airship.com/",
+      "col_3": "Mobile customer engagement platform for push notifications, in-app messages, and audience-based messaging journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4eaf25c-f698-8239-942c-81f310144712",
+      "col_1": "Customer.io",
+      "col_2": "https://customer.io/",
+      "col_3": "Messaging automation platform with mobile push and in-app messaging capabilities driven by customer events and behavioral data.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

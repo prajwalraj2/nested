@@ -1,0 +1,133 @@
+{
+  "slug": "pythonspreadsheets",
+  "notionId": "42caf25c-f698-833c-8163-016df54bf9a2",
+  "dbId": "f67af25c-f698-8361-8d17-81b0074e1a0d",
+  "pageId": "8a08dc5e-3f19-47c2-bc44-f2cca3130dd0",
+  "pageTitle": "Python & Spreadsheets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d6baf25c-f698-82a5-8b38-816c80a9710b",
+      "col_1": "python-calamine",
+      "col_2": "https://github.com/dimastbk/python-calamine",
+      "col_3": "Python bindings for the Calamine spreadsheet-reading library, useful for reading Excel and OpenDocument files; can also be used as a pandas Excel-reading engine.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b91af25c-f698-820a-ac70-81dc56dfb686",
+      "col_1": "xlwings",
+      "col_2": "https://www.xlwings.org/",
+      "col_3": "Connects Python with Excel for workbook automation, custom functions, interactive analysis, and integration with NumPy and pandas.\n\nxlwings Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "456af25c-f698-822c-a61e-01a7145b8a9f",
+      "col_1": "pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Reads and writes Excel and CSV files, cleans tabular data, performs aggregations, and exports analysis results using DataFrames.\n\npandas 3.0.6 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecdaf25c-f698-8327-8dd3-81cbbbfcb659",
+      "col_1": "Pycel",
+      "col_2": "https://github.com/dgorissen/pycel",
+      "col_3": "Converts supported Excel formulas into a dependency graph for evaluation in Python; formula compatibility is limited, so test complex workbooks carefully.\n\nexcelpython.org",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a14af25c-f698-829c-a0ba-81dc286ca5c6",
+      "col_1": "XlsxWriter",
+      "col_2": "https://xlsxwriter.readthedocs.io/",
+      "col_3": "Generates formatted Excel workbooks with charts, conditional formatting, data validation, formulas, and multiple worksheets.\n\nXlsxWriter",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52eaf25c-f698-8208-b620-013b277536e6",
+      "col_1": "openpyxl",
+      "col_2": "https://openpyxl.readthedocs.io/en/stable/",
+      "col_3": "Reads, creates, and edits Excel .xlsx and .xlsm workbooks, including cells, worksheets, styles, formulas, and formatting.\n\nopenpyxl 3.1.3 documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19caf25c-f698-82c9-b00d-817c81f6a6fe",
+      "col_1": "Polars",
+      "col_2": "https://pola.rs/",
+      "col_3": "High-performance DataFrame library for processing spreadsheet exports and large tabular datasets before writing results to files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-83f0-a7ab-81ad5984c8d9",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "Runs analytical SQL queries over CSV, Parquet, and other data sources, providing an alternative to loading every dataset into a spreadsheet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eacaf25c-f698-824d-beaf-01f66983ba81",
+      "col_1": "Python in Excel",
+      "col_2": "https://support.microsoft.com/en-us/office/python-in-excel",
+      "col_3": "Runs Python analysis within supported Microsoft Excel environments, enabling spreadsheet workflows to use Python libraries and analytical code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "076af25c-f698-83ad-9e0c-811f450c21c5",
+      "col_1": "pyxlsb",
+      "col_2": "https://github.com/willtrnr/pyxlsb",
+      "col_3": "Reads Excel binary workbook files (.xlsb) from Python. Check current compatibility and consider alternatives for new projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

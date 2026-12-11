@@ -1,0 +1,117 @@
+{
+  "slug": "prototyping3d",
+  "notionId": "229af25c-f698-83ec-98e7-8187b01d5890",
+  "dbId": "087af25c-f698-8207-b3df-81683a7a2e28",
+  "pageId": "43f296e3-542a-4f4f-9484-b0643afed8d7",
+  "pageTitle": "3D Game Prototyping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "733af25c-f698-83e5-ba3d-014b9c585d95",
+      "col_1": "Unity",
+      "col_2": "https://unity.com/",
+      "col_3": "Flexible 3D gameplay experiments and physics-based prototypes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8edaf25c-f698-82cc-bf98-819b6d8d6db7",
+      "col_1": "Roblox Studio",
+      "col_2": "https://create.roblox.com/",
+      "col_3": "Rapid multiplayer and social 3D experience prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f99af25c-f698-82f4-b1c4-01506dfb72b8",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Free, open-source 3D prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c4aaf25c-f698-8255-a5e0-01a854d095fe",
+      "col_1": "Bevy",
+      "col_2": "https://bevy.org/",
+      "col_3": "Rust-based, code-first 3D experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01caf25c-f698-8260-ba00-0186e71629ae",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.unrealengine.com/",
+      "col_3": "3D prototypes using Blueprints and reusable actors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "596af25c-f698-8339-b9f7-0194a96a1591",
+      "col_1": "PlayCanvas",
+      "col_2": "https://playcanvas.com/",
+      "col_3": "Browser-based, collaborative 3D prototyping.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "186af25c-f698-83a1-a949-01de2d6998e9",
+      "col_1": "Babylon.js Playground",
+      "col_2": "https://playground.babylonjs.com/",
+      "col_3": "Quick web-based 3D coding experiments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

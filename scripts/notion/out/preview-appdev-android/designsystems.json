@@ -1,0 +1,138 @@
+{
+  "slug": "designsystems",
+  "notionId": "c6daf25c-f698-82fe-98f0-81cda69d9d9a",
+  "dbId": "3afaf25c-f698-83c4-9305-81c12590a832",
+  "pageId": "da73ea2d-b296-4fac-8b46-cffe64ebfd91",
+  "pageTitle": "Mobile App Design Systems & Component Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "596af25c-f698-8351-88c0-81521bf48e5d",
+      "col_1": "Ionic UI Components",
+      "col_2": "https://ionicframework.com/docs/components",
+      "col_3": "Ready-made mobile UI components for hybrid apps, including lists, tabs, modals, forms, and navigation patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "030af25c-f698-835a-8ea3-019de7fce2bb",
+      "col_1": "Carbon Design System",
+      "col_2": "https://carbondesignsystem.com/",
+      "col_3": "IBM's open design system with reusable components, design guidelines, and accessibility guidance. More suitable for enterprise and data-heavy interfaces than Android-native styling out of the box.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a1af25c-f698-82a1-a2c5-01dda78bc665",
+      "col_1": "DaisyUI",
+      "col_2": "https://daisyui.com/",
+      "col_3": "Tailwind CSS component library offering reusable themed interface components. Relevant to hybrid Android apps built with web technologies rather than native Android UI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5caf25c-f698-835e-ac05-8124cf54acfb",
+      "col_1": "AndroidX Compose Material 3 Adaptive",
+      "col_2": "https://developer.android.com/develop/ui/compose/layouts/adaptive",
+      "col_3": "Libraries and guidance for adapting layouts to phones, tablets, foldables, and changing window sizes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecdaf25c-f698-8363-91fd-815b2f1bde9e",
+      "col_1": "Material Design 3",
+      "col_2": "https://m3.material.io/",
+      "col_3": "Google's design system for Android and other platforms, covering colors, typography, shapes, components, accessibility, and interaction patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "775af25c-f698-8291-89dd-01dc970d8cf2",
+      "col_1": "Material 3 for Jetpack Compose",
+      "col_2": "https://developer.android.com/develop/ui/compose/designsystems/material3",
+      "col_3": "Android's Compose implementation of Material 3 components, themes, and design tokens for building consistent native interfaces with Kotlin.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1dcaf25c-f698-83ae-acf7-0159ebca892a",
+      "col_1": "Material Components for Android",
+      "col_2": "https://github.com/material-components/material-components-android",
+      "col_3": "Material Design components for traditional Android Views and XML layouts, including buttons, text fields, navigation elements, and dialogs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5aaf25c-f698-8289-b834-013fe8b25409",
+      "col_1": "Framework7 UI Components",
+      "col_2": "https://framework7.io/",
+      "col_3": "Mobile-oriented component library for web-based applications, with platform-inspired UI patterns and components for hybrid app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "777af25c-f698-833c-85c6-01c8ced58505",
+      "col_1": "Untitled UI",
+      "col_2": "https://www.untitledui.com/",
+      "col_3": "A comprehensive Figma UI kit and design system with reusable components, patterns, and tokens. Primarily web-oriented, so Android-specific conventions may need adjustment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a92af25c-f698-82f3-9c88-014bb1262fc2",
+      "col_1": "Figma Community",
+      "col_2": "https://www.figma.com/community",
+      "col_3": "A collection of community-published UI kits, Android screen templates, component libraries, and design-system resources that can be duplicated and adapted.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

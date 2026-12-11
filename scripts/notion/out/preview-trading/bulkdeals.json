@@ -1,0 +1,201 @@
+{
+  "slug": "bulkdeals",
+  "notionId": "2edaf25c-f698-8352-951c-81ab6bc41906",
+  "dbId": "826af25c-f698-8297-8f7b-0191a626ffce",
+  "pageId": "90485371-f2c2-4a7e-8142-6a4ff092e93d",
+  "pageTitle": "Bulk/Block Deal Trackers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "989af25c-f698-8300-bef2-81b4570890b1",
+      "col_1": "SEC Form ATS-N Filings",
+      "col_2": "https://www.sec.gov/foia-services/frequently-requested-documents/alternative-trading-systems-ats-list",
+      "col_3": "Lists alternative trading systems and provides disclosures about their operations.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ff8af25c-f698-8209-9a5f-81186800533f",
+      "col_1": "Bullflow",
+      "col_2": "https://bullflow.io/",
+      "col_3": "Tracks dark pool prints, large trades, options flow and institutional activity with alerts and analytics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6dcaf25c-f698-83b6-8077-81b27f28d16e",
+      "col_1": "FINRA OTC Weekly Data",
+      "col_2": "https://otctransparency.finra.org/",
+      "col_3": "Searchable official database for weekly ATS and non-ATS trading activity.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a89af25c-f698-82aa-ac12-01ab6fe4ffe2",
+      "col_1": "Nasdaq Market Activity",
+      "col_2": "https://www.nasdaq.com/market-activity",
+      "col_3": "Exchange market data, trading activity, stock volume and market statistics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "282af25c-f698-8325-bcf4-01983223940d",
+      "col_1": "InsiderFinance",
+      "col_2": "https://insiderfinance.io/",
+      "col_3": "Tracks dark pool activity, equity prints, unusual options flow and institutional trading signals.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0ddaf25c-f698-8216-986b-81e7b382495a",
+      "col_1": "BlackBoxStocks",
+      "col_2": "https://blackboxstocks.com/",
+      "col_3": "Provides unusual trading activity scanners, block trade alerts, dark pool data and options flow.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0acaf25c-f698-823d-b08d-01da103cd47d",
+      "col_1": "Cheddar Flow",
+      "col_2": "https://www.cheddarflow.com/",
+      "col_3": "Offers dark pool trade tracking, historical data, large order activity and price-level analysis.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "320af25c-f698-83ac-8f3a-01a47757a1ae",
+      "col_1": "NYSE Market Data",
+      "col_2": "https://www.nyse.com/market-data",
+      "col_3": "Exchange data, trading statistics and market activity information.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7a8af25c-f698-829f-bf2a-81655664acfa",
+      "col_1": "FINRA ATS Block Data",
+      "col_2": "https://www.finra.org/finra-data/browse-catalog/ats-block-data",
+      "col_3": "Reports aggregated block-size trading activity occurring on ATS platforms.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a5aaf25c-f698-83cf-8751-013a5c4eb5f1",
+      "col_1": "Unusual Whales",
+      "col_2": "https://unusualwhales.com/",
+      "col_3": "Tracks dark pool activity, large trades, options flow and institutional-style trading activity.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "97aaf25c-f698-83e1-8081-01d8cb03d6d8",
+      "col_1": "FINRA OTC Transparency",
+      "col_2": "https://www.finra.org/finra-data/browse-catalog/otc-transparency",
+      "col_3": "Official data on alternative trading system (ATS) and off-exchange trading volumes by security and trading venue.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5d0af25c-f698-837f-9232-8122cdf4434f",
+      "col_1": "TradeAlgo",
+      "col_2": "https://tradealgo.com/",
+      "col_3": "Institutional trading analytics covering dark pool activity, block trades and large transaction patterns.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2acaf25c-f698-8357-b353-018d00c8c8f8",
+      "col_1": "Tradytics",
+      "col_2": "https://tradytics.com/",
+      "col_3": "Tracks dark pool prints and large exchange blocks, with historical data, price levels and print rankings.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f02af25c-f698-828b-b3df-0118bd284d7a",
+      "col_1": "SpotGamma",
+      "col_2": "https://spotgamma.com/",
+      "col_3": "Provides dark pool indicators, options positioning and institutional market-level analytics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f5caf25c-f698-829a-90b9-01fdc01a7a38",
+      "col_1": "Quant Data",
+      "col_2": "https://quantdata.us/",
+      "col_3": "Provides dark pool prints, equity trade flow, options flow, unusual activity and historical analytics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c36af25c-f698-8370-97d3-014785219ac9",
+      "col_1": "BSE Block Deals",
+      "col_2": "https://www.bseindia.com/markets/equity/EQReports/block_deals.aspx",
+      "col_3": "Official BSE block deal disclosures and transaction details.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eceaf25c-f698-835a-a3c5-0176a9d102ee",
+      "col_1": "BSE Bulk Deals",
+      "col_2": "https://www.bseindia.com/markets/equity/EQReports/bulk_deals.aspx",
+      "col_3": "Official BSE bulk deal disclosures.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6faaf25c-f698-8358-bcd4-01d2d9a77bf0",
+      "col_1": "NSE Block Deal Watch",
+      "col_2": "https://www.nseindia.com/market-data/block-deal-watch",
+      "col_3": "Tracks block deals executed in NSE's dedicated block deal windows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "bedaf25c-f698-8329-be6c-01ee3feb8d9a",
+      "col_1": "NSE Bulk & Block Deals",
+      "col_2": "https://www.nseindia.com/report-detail/display-bulk-and-block-deals",
+      "col_3": "Official NSE disclosures for bulk deals, block deals and short selling, with historical data and CSV downloads.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

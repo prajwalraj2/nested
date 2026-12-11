@@ -1,0 +1,284 @@
+{
+  "slug": "courses",
+  "notionId": "b29af25c-f698-835e-a0da-81d23f8925f7",
+  "dbId": "442af25c-f698-835a-a3f3-012e758c96f9",
+  "pageId": "ffc32062-5279-4791-8830-92cd83b2fc8a",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 41 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 131 chars",
+      "filled": 25,
+      "total": 25,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "426af25c-f698-8012-a3db-ed67b1362a6f",
+      "col_1": "Building and Evaluating Advanced RAG Applications — DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+      "col_3": "Free Course",
+      "col_4": "Advanced RAG techniques, retrieval strategies, evaluation, and improving production LLM applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b87af25c-f698-8262-bd91-818123936642",
+      "col_1": "Anthropic Courses",
+      "col_2": "https://anthropic.skilljar.com/",
+      "col_3": "Free Course",
+      "col_4": "Training programs focused on building applications with Claude models, covering safe prompting, structured outputs, tool use, and responsible AI system design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d5af25c-f698-8383-82b6-011058d41674",
+      "col_1": "Complete Generative AI Course With Langchain and Huggingface",
+      "col_2": "https://www.udemy.com/course/complete-generative-ai-course-with-langchain-and-huggingface/",
+      "col_3": "Paid Course",
+      "col_4": "End-to-end generative AI course covering LLM fundamentals, Hugging Face models, LangChain integration, embeddings, vector databases, and RAG system development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "036af25c-f698-8344-ae86-81dde87390dc",
+      "col_1": "LangChain- Develop AI Agents with LangChain & LangGraph",
+      "col_2": "https://www.udemy.com/course/langchain/",
+      "col_3": "Paid Course",
+      "col_4": "Learn AI Engineering with LangChain and LangGraph by building real world AI Agents (Python, Latest Version 1.0+)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7aaf25c-f698-8387-9d73-81c9f6cea445",
+      "col_1": "LangChain Academy",
+      "col_2": "https://academy.langchain.com/collections",
+      "col_3": "Free Course",
+      "col_4": "Official learning platform for mastering LangChain and LangGraph, focused on building agents, tool-calling workflows, memory systems, and production LLM applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d83af25c-f698-83bc-8990-01b6d81fe0c4",
+      "col_1": "AI courses by Deeplearning.ai",
+      "col_2": "https://learn.deeplearning.ai/",
+      "col_3": "Free to Audit",
+      "col_4": "Comprehensive catalog of courses covering large language models, retrieval augmented generation, fine-tuning, prompt engineering, and real-world generative AI application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e34af25c-f698-8320-bdc7-81b24503a885",
+      "col_1": "Multi AI Agent Systems with crewAI — DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/short-courses/multi-ai-agent-systems-with-crewai/",
+      "col_3": "Free Course",
+      "col_4": "Builds multi-agent systems with specialized agents, collaboration, delegation, and task orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de7af25c-f698-8236-81e2-01a5dce3cceb",
+      "col_1": "ChatGPT Prompt Engineering for Developers",
+      "col_2": "https://learn.deeplearning.ai/courses/chatgpt-prompt-eng/lesson/dfbds/introduction",
+      "col_3": "Free Course",
+      "col_4": "Practical course on prompt design, structured outputs, function calling, and building reliable LLM-powered applications using modern prompting techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "882af25c-f698-823f-9f3a-811325357d91",
+      "col_1": "Hugging Face Course",
+      "col_2": "https://huggingface.co/learn/llm-course",
+      "col_3": "Free Course",
+      "col_4": "Free technical course covering Transformers, datasets, tokenizers, fine-tuning, demos, and modern LLM development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "233af25c-f698-8265-9b1c-810a47fc29a6",
+      "col_1": "AI Agentic Design Patterns with AutoGen",
+      "col_2": "https://www.deeplearning.ai/short-courses/ai-agentic-design-patterns-with-autogen/",
+      "col_3": "Free Course",
+      "col_4": "Explores agentic design patterns and multi-agent workflows using Microsoft AutoGen.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a5af25c-f698-83b8-8236-0175924d614a",
+      "col_1": "Hugging Face Agents Course",
+      "col_2": "https://huggingface.co/learn/agents-course",
+      "col_3": "Free Course",
+      "col_4": "Free course focused on AI agents, tools, agent frameworks, planning, and building autonomous AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f62af25c-f698-8273-80a5-81374bd173c7",
+      "col_1": "AI Engineer Agentic Track: The Complete Agent & MCP Course",
+      "col_2": "https://www.udemy.com/course/the-complete-agentic-ai-engineering-course/?couponCode=MT261005G1",
+      "col_3": "Paid Course",
+      "col_4": "Master AI Agents in 30 days: build 8 real-world projects with OpenAI Agents SDK, CrewAI, LangGraph, AutoGen and MCP.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1eaf25c-f698-83a6-868f-0144372d36c2",
+      "col_1": "Full Stack LLM Bootcamp",
+      "col_2": "https://fullstackdeeplearning.com/llm-bootcamp/",
+      "col_3": "Free Course",
+      "col_4": "Practical training on building LLM-powered applications, prompt engineering, augmented language models, UX, and deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b9af25c-f698-83d0-b9c5-01ac809ebff4",
+      "col_1": "Full Stack Agentic AI Specialization",
+      "col_2": "https://www.coursera.org/specializations/agentic-ai",
+      "col_3": "Free to Audit",
+      "col_4": "Specialization covering agentic AI, autonomous agents, tool use, planning, memory, and multi-agent systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a6af25c-f698-83f9-bcf4-81791b4b55ca",
+      "col_1": "Agentic AI and AI Agents: A Primer for Leaders",
+      "col_2": "https://www.coursera.org/learn/agentic-ai",
+      "col_3": "Free to Audit",
+      "col_4": "Executive-focused introduction to agentic AI, explaining how autonomous agents work, where they create business value, and how leaders can strategically adopt AI agents in organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3caf25c-f698-82df-b3cc-01509a4d7ec5",
+      "col_1": "LLM University — Cohere",
+      "col_2": "https://cohere.com/llmu",
+      "col_3": "Free Course",
+      "col_4": "Educational material covering LLM fundamentals, embeddings, semantic search, RAG, and enterprise AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d2af25c-f698-8224-a79a-010550abd213",
+      "col_1": "Generative AI Engineering with LLMs — IBM",
+      "col_2": "https://www.coursera.org/professional-certificates/generative-ai-engineering-with-llms",
+      "col_3": "Free to Audit",
+      "col_4": "Professional program covering generative AI, LLMs, prompt engineering, RAG, LangChain, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff4af25c-f698-82de-9b7e-0145d6915352",
+      "col_1": "LangChain for LLM Application Development — DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+      "col_3": "Free Course",
+      "col_4": "Builds LLM applications using LangChain, prompts, memory, chains, document handling, and agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "165af25c-f698-82a1-994c-017c87e1d154",
+      "col_1": "Building Systems with the ChatGPT API — DeepLearning.AI",
+      "col_2": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
+      "col_3": "Free Course",
+      "col_4": "Hands-on course for building multi-step LLM applications using APIs, moderation, classification, and evaluation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32caf25c-f698-82c9-b30e-8100dbe43fb7",
+      "col_1": "Generative AI for Everyone — DeepLearning.AI",
+      "col_2": "https://www.coursera.org/learn/generative-ai-for-everyone",
+      "col_3": "Free to Audit",
+      "col_4": "Introduction to generative AI, LLM capabilities, applications, prompting, and AI project workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3beaf25c-f698-838b-95ce-0113f1143e70",
+      "col_1": "IBM Generative AI Engineering Professional Certificate",
+      "col_2": "https://www.coursera.org/professional-certificates/ibm-generative-ai-engineering",
+      "col_3": "Free to Audit",
+      "col_4": "Comprehensive GenAI engineering program covering Python, LLMs, RAG, fine-tuning, vector databases, and AI applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "743af25c-f698-8375-befc-8106ac9c6735",
+      "col_1": "Generative AI with Large Language Models — DeepLearning.AI",
+      "col_2": "https://www.coursera.org/learn/generative-ai-with-llms",
+      "col_3": "Free to Audit",
+      "col_4": "Covers the LLM lifecycle, transformer architecture, fine-tuning, evaluation, and deployment of generative AI models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11caf25c-f698-8348-90f4-8197c0181583",
+      "col_1": "Generative AI Learning Path — Google Cloud",
+      "col_2": "https://www.cloudskillsboost.google/paths/118",
+      "col_3": "Free Course",
+      "col_4": "Google Cloud learning path covering generative AI, Gemini, Vertex AI, LLMs, and AI application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eefaf25c-f698-825e-81db-014a191bb331",
+      "col_1": "Generative AI for beginners",
+      "col_2": "https://www.mygreatlearning.com/academy/learn-for-free/courses/generative-ai-for-beginners",
+      "col_3": "Free Course",
+      "col_4": "Learn the fundamentals of AI, machine learning algorithms, neural networks, and deep learning techniques like CNNs and RNNs. Join this free Generative AI course and discover the impact of LLMs in real-world applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "564af25c-f698-8224-9c47-81e5813b5e9c",
+      "col_1": "AI Agents with LangChain and LangGraph",
+      "col_2": "https://www.udacity.com/course/ai-agents-with-langchain-and-langgraph--cd13764",
+      "col_3": "Paid Course",
+      "col_4": "Master the design of AI-driven agents with LangChain and LangGraph. Automate workflows, implement RAG pipelines, and create interactive systems for knowledge management and application development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

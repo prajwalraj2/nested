@@ -1,0 +1,124 @@
+{
+  "slug": "featureengineering",
+  "notionId": "12eaf25c-f698-8378-a6f2-812fb4b7f832",
+  "dbId": "41baf25c-f698-8236-802c-817972bf43e6",
+  "pageId": "120d6062-5246-4f35-a8aa-8381f93db923",
+  "pageTitle": "Feature Engineering",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8c9af25c-f698-8346-ae37-0180508c960f",
+      "col_1": "tsfel",
+      "col_2": "https://tsfel.readthedocs.io/",
+      "col_3": "Feature extraction for time-series and signal data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6eaf25c-f698-837a-9219-818b15ec3b94",
+      "col_1": "Featuretools",
+      "col_2": "https://www.featuretools.com/",
+      "col_3": "Automated feature engineering from relational and time-dependent datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8daf25c-f698-83c7-afb4-014025e56e77",
+      "col_1": "Feature-engine",
+      "col_2": "https://feature-engine.trainindata.com/",
+      "col_3": "Transformers for missing values, outliers, categorical variables, and numerical features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdaaf25c-f698-83d0-8704-81204cf2e886",
+      "col_1": "autofeat",
+      "col_2": "https://github.com/cod3licious/autofeat",
+      "col_3": "Automated construction and selection of features, including nonlinear combinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b12af25c-f698-8252-b7cb-018ec934a7dd",
+      "col_1": "Category Encoders",
+      "col_2": "https://contrib.scikit-learn.org/category_encoders/",
+      "col_3": "Encoding methods for categorical variables, including target and ordinal encoding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c35af25c-f698-8346-94a3-81fb612d274e",
+      "col_1": "tsfresh",
+      "col_2": "https://tsfresh.readthedocs.io/",
+      "col_3": "Automatic feature extraction and relevance testing for time-series data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef4af25c-f698-826a-8ea3-015788fe143f",
+      "col_1": "scikit-learn Preprocessing",
+      "col_2": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "col_3": "Scaling, encoding, imputation, discretization, and feature transformation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "675af25c-f698-821f-b80d-81afd7b0e8a3",
+      "col_1": "OpenFE",
+      "col_2": "https://github.com/IIIS-Li-Group/OpenFE",
+      "col_3": "Automated feature generation for tabular machine learning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

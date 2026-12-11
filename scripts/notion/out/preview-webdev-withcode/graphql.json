@@ -1,0 +1,194 @@
+{
+  "slug": "graphql",
+  "notionId": "b30af25c-f698-83ec-be44-011e57c97cd6",
+  "dbId": "6e1af25c-f698-83e3-8960-8199fa7ac0b3",
+  "pageId": "7017aa8f-965e-4ed4-a465-4fbb7d23cf2c",
+  "pageTitle": "GraphQL Development Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a47af25c-f698-831d-9118-81744b3ad9cc",
+      "col_1": "GraphQL Code Generator",
+      "col_2": "https://the-guild.dev/graphql/codegen",
+      "col_3": "Generates TypeScript types, operation types, and other code artifacts from GraphQL schemas and documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36faf25c-f698-8271-90dd-01ace9fcb648",
+      "col_1": "urql",
+      "col_2": "https://urql.dev/",
+      "col_3": "Modular GraphQL client with exchanges for customizing request handling, caching, and application integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89baf25c-f698-82e0-810b-01e04a896277",
+      "col_1": "Relay",
+      "col_2": "https://relay.dev/",
+      "col_3": "React framework for data-driven applications using GraphQL, with compiler-based query optimization and a normalized data store.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16aaf25c-f698-832b-9a69-013d5d16e2a6",
+      "col_1": "StepZen",
+      "col_2": "https://stepzen.com/",
+      "col_3": "GraphQL API platform historically used to compose APIs from existing data sources; verify current product availability before including it in an actively maintained directory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "feeaf25c-f698-838c-be79-81fa168f2276",
+      "col_1": "Apollo Client",
+      "col_2": "https://www.apollographql.com/docs/react/",
+      "col_3": "GraphQL client library for React applications, with caching, query management, mutations, and local state integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e3af25c-f698-8341-b9b7-814e7ce8a4b1",
+      "col_1": "GraphQL ESLint",
+      "col_2": "https://the-guild.dev/graphql/eslint",
+      "col_3": "Linting tools for GraphQL schemas and operations that help enforce conventions and detect common mistakes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c2af25c-f698-8346-a1f7-0118a98e5bd7",
+      "col_1": "Apollo Client Devtools",
+      "col_2": "https://www.apollographql.com/docs/react/get-started/dev",
+      "col_3": "Developer tools for inspecting Apollo Client's cache and GraphQL operations in supported development environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c10af25c-f698-83ab-ad02-011f7d85b680",
+      "col_1": "Pothos GraphQL",
+      "col_2": "https://pothos-graphql.dev/",
+      "col_3": "TypeScript-first GraphQL schema builder for defining strongly typed schemas and integrating with databases and other backend systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d79af25c-f698-82d9-ac2e-812d3ac250cb",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client with GraphQL support for executing operations, setting headers and variables, and managing API requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b1af25c-f698-83a5-b5f5-01ea5605277f",
+      "col_1": "GraphQL Yoga",
+      "col_2": "https://the-guild.dev/graphql/yoga-server",
+      "col_3": "GraphQL server implementation for building GraphQL APIs with a flexible plugin system and support for modern server environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "feeaf25c-f698-8224-8deb-01f178074f7b",
+      "col_1": "Altair GraphQL Client",
+      "col_2": "https://altairgraphql.dev/",
+      "col_3": "GraphQL client for sending queries and mutations, managing variables and headers, and exploring schemas across multiple environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61baf25c-f698-8305-835a-8162f4ff2c9e",
+      "col_1": "Hasura",
+      "col_2": "https://hasura.io/",
+      "col_3": "Platform that exposes database-backed APIs through GraphQL and supports schema-driven development and API management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e3daf25c-f698-8399-8014-01d71ce99a1e",
+      "col_1": "GraphQL Playground",
+      "col_2": "https://github.com/graphql/graphql-playground",
+      "col_3": "Interactive GraphQL IDE with query editing, schema exploration, and request history; check compatibility and maintenance before adopting it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69aaf25c-f698-8304-86db-01c60337c09c",
+      "col_1": "GraphQL Hive",
+      "col_2": "https://the-guild.dev/graphql/hive",
+      "col_3": "GraphQL platform for schema registry, schema checks, usage analytics, and monitoring changes across GraphQL services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1daf25c-f698-8334-bc49-810c313ee7f2",
+      "col_1": "Apollo Sandbox",
+      "col_2": "https://www.apollographql.com/docs/graphos/explorer/sandbox",
+      "col_3": "Browser-based environment for exploring GraphQL APIs, running operations, and examining schemas and responses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed0af25c-f698-8366-9d87-016458653ebc",
+      "col_1": "GraphQL Inspector",
+      "col_2": "https://graphql-inspector.com/",
+      "col_3": "Tooling for comparing GraphQL schemas, detecting breaking changes, validating operations, and checking schema compatibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c2af25c-f698-83f9-9008-015af3183257",
+      "col_1": "GraphiQL",
+      "col_2": "https://github.com/graphql/graphiql",
+      "col_3": "Interactive GraphQL IDE for writing queries, exploring schema documentation, and inspecting query results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c6af25c-f698-83e0-9259-01ed30230991",
+      "col_1": "GQty",
+      "col_2": "https://gqty.dev/",
+      "col_3": "Type-safe GraphQL client that lets developers select data through a generated schema-aware API rather than manually writing query strings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

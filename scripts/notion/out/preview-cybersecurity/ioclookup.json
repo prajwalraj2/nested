@@ -1,0 +1,98 @@
+{
+  "slug": "ioclookup",
+  "notionId": "ba2af25c-f698-82ee-9a77-019c4231522d",
+  "dbId": "92baf25c-f698-824a-b972-81739fa07a9a",
+  "pageId": "d82d18a7-0d42-4143-a105-3a853c5aeb04",
+  "pageTitle": "IOC & Reputation Lookup",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "58daf25c-f698-820b-a30e-813fdee35031",
+      "col_1": "AbuseIPDB",
+      "col_2": "https://www.abuseipdb.com/",
+      "col_3": "Provides IP reputation and community-submitted abuse reports to help assess whether an address has been associated with suspicious activity.\n\nAbuseIPDB",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1feaf25c-f698-820f-9467-81cef3aa5de7",
+      "col_1": "GreyNoise Visualizer",
+      "col_2": "https://viz.greynoise.io/",
+      "col_3": "Provides context about IP addresses observed scanning the internet, helping analysts distinguish widespread internet scanning from activity that may warrant closer investigation.\n\ngreynoise.io\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "239af25c-f698-82a4-896f-01de07c9c31e",
+      "col_1": "urlscan.io",
+      "col_2": "https://urlscan.io/",
+      "col_3": "Analyzes submitted URLs by loading pages in a scanning environment and presenting information about page behavior, contacted domains, and network requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "116af25c-f698-8291-8d34-0183a3788265",
+      "col_1": "Cisco Talos Intelligence Reputation Center",
+      "col_2": "https://talos.talosintelligence.com/reputation_center",
+      "col_3": "Looks up IP addresses, domains, URLs, and file hashes using Cisco Talos threat intelligence and reputation data.\n\nComprehensive Threat Intelligence\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a59af25c-f698-8387-953e-0196cebea0e0",
+      "col_1": "VirusTotal",
+      "col_2": "https://www.virustotal.com/",
+      "col_3": "Checks file hashes, URLs, domains, and IP addresses against multiple security engines and threat intelligence sources. Useful for an initial indicator investigation.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

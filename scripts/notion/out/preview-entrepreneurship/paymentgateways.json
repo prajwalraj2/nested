@@ -1,0 +1,159 @@
+{
+  "slug": "paymentgateways",
+  "notionId": "41caf25c-f698-809e-9020-d9953638b6d0",
+  "dbId": "b8aaf25c-f698-83d8-b5b1-819a1615e4a1",
+  "pageId": "1fa284a2-806f-4d97-afe6-00bfadd14d37",
+  "pageTitle": "Payment Gateways | Payment Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "427af25c-f698-802f-b85d-f92fe5d5e2f9",
+      "col_1": "PhonePe PG",
+      "col_2": "https://business.phonepe.com/payment-gateway",
+      "col_3": "Enables businesses to accept online payments through UPI, cards, and other digital methods.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1d7af25c-f698-83a0-9f82-01c7dc581186",
+      "col_1": "Amazon Pay Gateway",
+      "col_2": "https://paymentservices.amazon.com/",
+      "col_3": "Payment service enabling businesses to accept online payments through Amazon Pay and other methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83faf25c-f698-83d0-bbdb-8151514aa09a",
+      "col_1": "Paytm",
+      "col_2": "https://www.paytmpayments.com/payment-gateway",
+      "col_3": "Online payment gateway supporting UPI, cards, net banking, and digital payments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "397af25c-f698-83d6-a9d5-8132c22d167e",
+      "col_1": "Juspay",
+      "col_2": "https://juspay.io/in/docs/payment-page-enterprise/web/resources/gateways--aggregators",
+      "col_3": "Payment infrastructure platform offering checkout, payment orchestration, and gateway integrations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d2caf25c-f698-830a-859e-012dd8c16f4e",
+      "col_1": "PayU",
+      "col_2": "https://payu.in/payment-gateway/",
+      "col_3": "Enables Indian businesses to accept online payments through multiple payment methods.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d7aaf25c-f698-83ab-a789-81c10fd66603",
+      "col_1": "Razorpay",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Indian payment gateway supporting UPI, cards, net banking, and wallets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c1caf25c-f698-8395-b7a0-016f7afca890",
+      "col_1": "Payoneer",
+      "col_2": "http://payoneer.com/checkout/",
+      "col_3": "Enables businesses to accept international payments from customers and marketplaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16faf25c-f698-8218-bc71-0191e06322f2",
+      "col_1": "SquareUP",
+      "col_2": "https://squareup.com/",
+      "col_3": "Payment processing platform for accepting online and in-person payments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a6af25c-f698-831e-bbd7-01a644b64e32",
+      "col_1": "PayPal",
+      "col_2": "https://www.paypal.com/",
+      "col_3": "Global payment platform for sending, receiving, and accepting online payments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "741af25c-f698-820d-a0c2-81d88867482b",
+      "col_1": "Cashfree",
+      "col_2": "https://www.cashfree.com/payment-gateway-india/",
+      "col_3": "Payment gateway offering online payments, payment links, and recurring payment solutions.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "eecaf25c-f698-8211-8a3e-01763f1e6e7f",
+      "col_1": "Stripe",
+      "col_2": "https://stripe.com/",
+      "col_3": "Accepts online and international payments, manages subscriptions, and processes transactions through payment APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dedaf25c-f698-82a6-8bf9-01622a9a59e4",
+      "col_1": "ZaakPay (by MobiKwik)",
+      "col_2": "https://zaakpay.com",
+      "col_3": "Payment gateway supporting online payments through cards, UPI, and net banking.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dfdaf25c-f698-8320-b5b4-011052cbc0fd",
+      "col_1": "Pine Labs",
+      "col_2": "https://www.pinelabs.com/online-payment-gateway",
+      "col_3": "Provides online payment gateway and digital payment processing solutions for businesses.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

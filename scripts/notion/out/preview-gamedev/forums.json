@@ -1,0 +1,173 @@
+{
+  "slug": "forums",
+  "notionId": "ebbaf25c-f698-829e-90da-8130fe1ff716",
+  "dbId": "31faf25c-f698-8294-b236-0129b79559ff",
+  "pageId": "f6740af4-2d25-4dae-b1e9-cb6154b63727",
+  "pageTitle": "Online Forums | Discussions | Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "427af25c-f698-8021-8f3a-fe2481fc6cf3",
+      "col_1": "Airwiggles",
+      "col_2": "https://www.airwiggles.com/feed",
+      "col_3": "Feed from Airwiggles, which appears to be a game development community or news site. The focus isn't clear from the link, so please check.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a67af25c-f698-82e4-b3f2-0145fa24e9b0",
+      "col_1": "Mod DB Forums",
+      "col_2": "https://www.moddb.com/forum",
+      "col_3": "Forum for modding and game development on Mod DB, covering mods, tools, and modding discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09caf25c-f698-8264-8fd1-01c1d8ee25a5",
+      "col_1": "GameMaker Community",
+      "col_2": "https://forum.gamemaker.io/",
+      "col_3": "Official forum for GameMaker users, with help, tutorials, and game showcases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0beaf25c-f698-829b-b8ee-812a93cd294c",
+      "col_1": "Godot Forum",
+      "col_2": "https://forum.godotengine.org/",
+      "col_3": "Forum for the Godot engine community, with help, project showcases, and discussion about GDScript and the editor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cfaf25c-f698-8384-866d-81fbb0bca8a7",
+      "col_1": "Unity Discussions",
+      "col_2": "https://discussions.unity.com/",
+      "col_3": "Official Unity community forum for questions, announcements, and discussion about the Unity engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "21daf25c-f698-829b-9ec7-01365550c517",
+      "col_1": "Unreal Engine Forum",
+      "col_2": "https://forums.unrealengine.com/",
+      "col_3": "Official Epic Games forum for Unreal Engine users, covering Blueprints, C++, tools, and help requests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa4af25c-f698-8341-ba9b-8114c6d6359b",
+      "col_1": "GameDev.tv Community",
+      "col_2": "https://community.gamedev.tv/",
+      "col_3": "Community forum for GameDev.tv students and fans, with course help, project feedback, and game development discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c4af25c-f698-8230-92ca-81d2316d5bd3",
+      "col_1": "IndieDB Forums",
+      "col_2": "https://www.indiedb.com/forum",
+      "col_3": "Forum on IndieDB, a database of indie games, for developers to share projects and discuss game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d29af25c-f698-83fb-b64c-81009b59cfe5",
+      "col_1": "GameDev.net",
+      "col_2": "https://gamedev.net/forums/",
+      "col_3": "Long-running game development forum covering programming, graphics, design, audio, and the games industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e64af25c-f698-8255-a943-810b6f98aeec",
+      "col_1": "TIGSource Forums",
+      "col_2": "https://forums.tigsource.com/",
+      "col_3": "Indie game community forum known for devlogs, feedback, and discussion among independent developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "45caf25c-f698-8358-861c-81bba5ee05e6",
+      "col_1": "Construct Community",
+      "col_2": "https://www.construct.net/en/forum",
+      "col_3": "Official forum for Construct, the no-code and low-code game engine, with help and project discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e6af25c-f698-822a-834d-811a7e2b381d",
+      "col_1": "Game Development Stack Exchange",
+      "col_2": "https://gamedev.stackexchange.com/",
+      "col_3": "Q&A site for game developers, with answers to programming, design, and engine questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a33af25c-f698-83ed-a849-81cc1d9287f8",
+      "col_1": "RPG Maker Forums",
+      "col_2": "https://forums.rpgmakerweb.com/",
+      "col_3": "Official community forum for RPG Maker users, covering plugins, resources, and help.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90eaf25c-f698-82d7-baab-81aa89f6f8fe",
+      "col_1": "GameDev.net",
+      "col_2": "https://gamedev.net/forums/",
+      "col_3": "Long-running game development forum covering programming, graphics, design, audio, and the games industry.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0aaf25c-f698-83b0-9039-817919284061",
+      "col_1": "HTML5 Game Devs Forum",
+      "col_2": "https://www.html5gamedevs.com/",
+      "col_3": "Forum for developers building browser and HTML5 games, with discussion of frameworks such as Phaser, Babylon.js, and PixiJS.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

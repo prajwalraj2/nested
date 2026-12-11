@@ -1,0 +1,131 @@
+{
+  "slug": "whitebalance",
+  "notionId": "7eeaf25c-f698-82ec-8074-8147498ad059",
+  "dbId": "6f1af25c-f698-8382-b146-81ab3cc6bf6f",
+  "pageId": "bf1aadce-26e2-4b45-b3a4-60694c1f99ad",
+  "pageTitle": "Color Temperature & White Balance Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "be5af25c-f698-837f-8661-01f31280e615",
+      "col_1": "LEE Filters Colour Temperature Calculator",
+      "col_2": "https://leefilters.com/lighting/colour-temperature-calculator/",
+      "col_3": "Recommends filter gels or combinations to convert between source and target color temperatures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "729af25c-f698-839c-90ed-0156897e60f2",
+      "col_1": "Aputure Sidus Link",
+      "col_2": "https://www.aputure.com/sidus-link-app/",
+      "col_3": "Set and control the color temperature and color output of compatible Aputure fixtures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e0af25c-f698-8335-a921-01a23c1c8312",
+      "col_1": "Sekonic",
+      "col_2": "https://sekonic.com/",
+      "col_3": "Professional metering products and resources relevant to exposure and color measurement; confirm the functions of each meter model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e9af25c-f698-83f8-a543-01e4cf3e3c7d",
+      "col_1": "AsteraApp",
+      "col_2": "https://astera-led.com/asteraapp/",
+      "col_3": "Control compatible Astera LED fixtures, including color settings and lighting effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb4af25c-f698-828c-ad49-8199d6470799",
+      "col_1": "Blackmagic Camera",
+      "col_2": "https://www.blackmagicdesign.com/products/blackmagiccamera",
+      "col_3": "Camera app with white-balance controls for supported devices and workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccbaf25c-f698-8384-ada6-019ecb898222",
+      "col_1": "ARRI Lighting",
+      "col_2": "https://www.arri.com/lighting",
+      "col_3": "Fixture specifications and lighting resources for understanding color and output characteristics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91faf25c-f698-820f-9a70-0162b31184dc",
+      "col_1": "X-Rite / Calibrite",
+      "col_2": "https://calibrite.com/",
+      "col_3": "Color-management products and references useful for camera color workflows; not a substitute for measuring the spectrum of a light source.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a1af25c-f698-83d2-8af1-01bb5783f5bd",
+      "col_1": "Rosco",
+      "col_2": "https://www.rosco.com/",
+      "col_3": "Lighting-gel and color-correction resources for selecting filters to balance or stylize lighting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab9af25c-f698-82e5-b9f4-816ac9825737",
+      "col_1": "Nanlite",
+      "col_2": "https://nanlite.com/",
+      "col_3": "Product specifications and controls for compatible fixtures with adjustable color temperature or color modes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

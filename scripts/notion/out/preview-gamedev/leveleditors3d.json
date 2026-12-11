@@ -1,0 +1,117 @@
+{
+  "slug": "leveleditors3d",
+  "notionId": "5b4af25c-f698-8356-a292-01516ba314aa",
+  "dbId": "1f8af25c-f698-8235-8c79-018acf6712aa",
+  "pageId": "7759edc2-5688-402c-ad02-b488aa23065c",
+  "pageTitle": "3D Level & Environment Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c4faf25c-f698-82a0-8e20-818672a1be16",
+      "col_1": "Unreal Engine Level Editor",
+      "col_2": "https://dev.epicgames.com/documentation/en-us/unreal-engine/level-editor-in-unreal-engine",
+      "col_3": "Full 3D level construction",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a54af25c-f698-8279-88cb-81e028a88d11",
+      "col_1": "Godot 3D Editor",
+      "col_2": "https://docs.godotengine.org/en/stable/tutorials/3d/introduction_to_3d.html",
+      "col_3": "Scene assembly in Godot",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc8af25c-f698-8283-b8f8-018197742ab6",
+      "col_1": "Radiant / GtkRadiant",
+      "col_2": "https://icculus.org/gtkradiant/",
+      "col_3": "Brush-based mapping for supported engines",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd9af25c-f698-82dc-8370-8118beaa0a9a",
+      "col_1": "Hammer Editor",
+      "col_2": "https://developer.valvesoftware.com/wiki/Category:Hammer",
+      "col_3": "Levels for supported Source-engine games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "888af25c-f698-83a8-8360-01efddb4fd36",
+      "col_1": "Unity ProBuilder",
+      "col_2": "https://docs.unity.com/en-us/engine/6000.5/manual/packages-list/packages-all/pack-safe/com-unity-probuilder",
+      "col_3": "Greyboxing and in-engine geometry editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "016af25c-f698-827b-9108-0123f687367d",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Custom geometry and modular environments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fefaf25c-f698-8330-a97a-816b64d9165f",
+      "col_1": "TrenchBroom",
+      "col_2": "https://trenchbroom.github.io/",
+      "col_3": "Brush-based FPS maps and classic-engine levels",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

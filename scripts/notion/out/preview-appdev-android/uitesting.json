@@ -1,0 +1,124 @@
+{
+  "slug": "uitesting",
+  "notionId": "510af25c-f698-8353-b56a-8149dbb662f3",
+  "dbId": "ac2af25c-f698-8329-b43c-81ffc22d8331",
+  "pageId": "4ef3f25b-4131-4b63-b61e-62dae06b9f38",
+  "pageTitle": "UI Testing & Instrumentation Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f0daf25c-f698-822b-9582-81f955cb9166",
+      "col_1": "UI Automator",
+      "col_2": "https://developer.android.com/training/testing/other-components/ui-automator",
+      "col_3": "Tests interactions that extend beyond a single app, including system dialogs, Android Settings, permission prompts, and interactions with other installed apps. The modern API is recommended for new development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87aaf25c-f698-8224-9302-01b926faa851",
+      "col_1": "AndroidJUnitRunner",
+      "col_2": "https://developer.android.com/training/testing/instrumented-tests",
+      "col_3": "Standard instrumentation test runner for executing Android tests on physical devices and emulators. Commonly used with JUnit-based Android tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c3af25c-f698-82f2-b20b-01f7c09c855e",
+      "col_1": "AndroidX Test",
+      "col_2": "https://developer.android.com/training/testing/instrumented-tests/androidx-test-libraries/test-setup",
+      "col_3": "Collection of Android testing libraries that provides instrumentation support, test runners, rules, and utilities for running tests on devices and emulators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "823af25c-f698-820a-bffc-81f17eb1f874",
+      "col_1": "Espresso Web",
+      "col_2": "https://developer.android.com/training/testing/espresso/web",
+      "col_3": "Extends Espresso testing to WebView content, allowing developers to interact with web elements embedded in Android applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d80af25c-f698-8323-bc89-01233934f101",
+      "col_1": "Android Test Orchestrator",
+      "col_2": "https://developer.android.com/training/testing/instrumented-tests/androidx-test-libraries/runner",
+      "col_3": "Runs instrumentation tests in separate instrumented processes to improve isolation between tests and help prevent shared application state from affecting results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "09baf25c-f698-82d6-8301-01cdab2982bd",
+      "col_1": "Espresso Intents",
+      "col_2": "https://developer.android.com/training/testing/espresso/intents",
+      "col_3": "Validates outgoing Android intents and supports stubbing intent responses, useful for testing interactions such as opening external activities or launching another app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb3af25c-f698-838b-9c2f-01c1a4a6611c",
+      "col_1": "Espresso",
+      "col_2": "https://developer.android.com/training/testing/espresso",
+      "col_3": "Google's primary UI testing framework for native Android Views. Automates user interactions and checks UI state with synchronization that helps reduce flaky tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8aaf25c-f698-8241-84c8-8124fa25f1b8",
+      "col_1": "Appium",
+      "col_2": "https://appium.io/docs/en/latest/",
+      "col_3": "Open-source UI automation platform for Android, iOS, and other platforms. Useful for cross-platform test suites and teams that prefer automation through WebDriver-compatible clients.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

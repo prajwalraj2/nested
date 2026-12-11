@@ -1,0 +1,196 @@
+{
+  "slug": "books",
+  "notionId": "5f4af25c-f698-8334-b7fb-014d438b144f",
+  "dbId": "e00af25c-f698-824e-9998-81ce3b043cf1",
+  "pageId": "02c4fa54-8bc6-40c9-a7c8-901b5f1e5799",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 40 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 32 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4d1af25c-f698-83aa-b75f-0174932d509e",
+      "col_1": "An Introduction to Statistical Learning",
+      "col_2": "https://amzn.in/d/07iS9O3b",
+      "col_3": "Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",
+      "col_4": "Accessible introduction to statistical learning methods such as regression, classification, tree-based models, and resampling, with applied examples.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e04af25c-f698-820e-9a81-01435319c223",
+      "col_1": "Artificial Intelligence: A Modern Approach (Prentice Hall Series in Artificial Intelligence)",
+      "col_2": "https://amzn.in/d/006QulyZ",
+      "col_3": "Stuart Russell, Peter Norvig",
+      "col_4": "Widely used university textbook covering the whole field of AI, including search, logic, probability, machine learning, and intelligent agents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "becaf25c-f698-8371-aad3-8168da455fdf",
+      "col_1": "Pattern Recognition and Machine Learning",
+      "col_2": "https://www.microsoft.com/en-us/research/uploads/prod/2006/01/Bishop-Pattern-Recognition-and-Machine-Learning-2006.pdf",
+      "col_3": "Christopher Bishop",
+      "col_4": "A good introduction to ML concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b2af25c-f698-8298-acca-817cf2e70650",
+      "col_1": "Machine Learning Yearning",
+      "col_2": "https://info.deeplearning.ai/machine-learning-yearning-book",
+      "col_3": "Andrew Ng",
+      "col_4": "Focuses on practical advice for machine learning projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eedaf25c-f698-8313-aa82-81bf002c66ee",
+      "col_1": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+      "col_2": "https://amzn.in/d/2C1tRbn",
+      "col_3": "Aurélien Géron",
+      "col_4": "The book introduces new concepts with examples illustrations and code (in Python)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a0af25c-f698-8318-811a-015cf1189433",
+      "col_1": "The Hundred-Page Machine Learning Book",
+      "col_2": "https://amzn.in/d/0hkREICA",
+      "col_3": "Andriy Burkov",
+      "col_4": "A great introduction to machine learning from a world-class practitioner",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "142af25c-f698-83bd-9449-01ed70d63721",
+      "col_1": "All of Statistics",
+      "col_2": "https://amzn.in/d/07SbCE5g",
+      "col_3": "Larry Wasserman",
+      "col_4": "Concise textbook covering the statistics and probability that machine learning and data science rely on, including inference and modeling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb8af25c-f698-82fa-9998-012139423d50",
+      "col_1": "Machine Learning using Python",
+      "col_2": "https://amzn.in/d/iJVWNwT",
+      "col_3": "Manaranjan Pradhan, U Dinesh Kumar",
+      "col_4": "This book provide a strong foundation in machine learning using Python libraries by providing real-life case studies and examples.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "899af25c-f698-83ab-9903-81b796485230",
+      "col_1": "Dive into Deep Learning",
+      "col_2": "https://amzn.in/d/00ixqzOY",
+      "col_3": "Aston Zhang, Zachary C. Lipton, Mu Li, Alexander J. Smola",
+      "col_4": "Interactive deep learning textbook that combines explanations, math, and runnable code, covering modern architectures from basics to advanced topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a79af25c-f698-8204-be7d-816ada976f5f",
+      "col_1": "Mathematics for Machine Learning",
+      "col_2": "https://amzn.in/d/5xYMPqg",
+      "col_3": "Marc Peter Deisenroth, A. Aldo Faisal, Cheng Soon Ong",
+      "col_4": "The fundamental mathematical tools needed to understand machine learning include linear algebra, analytic geometry, matrix decompositions, vector calculus, optimization, probability and statistics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e3af25c-f698-8307-812c-018170eddf3b",
+      "col_1": "Machine Learning: A Probabilistic Perspective",
+      "col_2": "https://amzn.in/d/04OBOqJA",
+      "col_3": "Kevin P. Murphy",
+      "col_4": "Comprehensive reference presenting machine learning through probability and statistics, covering a wide range of models and methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "262af25c-f698-837c-8cd9-81e805fa0ecf",
+      "col_1": "Deep Learning E-book",
+      "col_2": "https://www.deeplearningbook.org/",
+      "col_3": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+      "col_4": "The Deep Learning textbook is a resource intended to help students and practitioners enter the field of machine learning in general and deep learning in particular.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97daf25c-f698-838e-b1ec-01f640df6733",
+      "col_1": "Deep Learning (Adaptive Computation and Machine Learning series)",
+      "col_2": "https://amzn.in/d/0ycnwJq",
+      "col_3": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+      "col_4": "This book introduces a broad range of topics in deep learning. It describes deep learning techniques used by practitioners in industry, including deep feedforward networks, regularization, optimization algorithms, convolutional networks, sequence modeling, and practical methodology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "371af25c-f698-83ff-919c-810e59a79449",
+      "col_1": "Understanding Machine Learning:",
+      "col_2": "https://amzn.in/d/08r42TS4",
+      "col_3": "Shai Shalev-Shwartz, Shai Ben-David",
+      "col_4": "Theory-focused textbook explaining the principles behind machine learning algorithms, including learning theory, generalization, and optimization.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

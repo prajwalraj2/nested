@@ -1,0 +1,124 @@
+{
+  "slug": "renderengines",
+  "notionId": "1b9af25c-f698-8300-b61c-81ad54e10438",
+  "dbId": "ae5af25c-f698-8338-97e5-0177c795cbc3",
+  "pageId": "1c12c0e5-029a-4f44-a729-02ce4d2328b2",
+  "pageTitle": "Offline & Physically Based Render Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "68daf25c-f698-83ca-af85-01bbfc5ef150",
+      "col_1": "Redshift",
+      "col_2": "https://www.maxon.net/en/redshift",
+      "col_3": "GPU-accelerated production renderer for complex 3D scenes and animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "156af25c-f698-82c0-8716-8188b5897e0b",
+      "col_1": "RenderMan",
+      "col_2": "https://renderman.pixar.com/",
+      "col_3": "Production rendering system used in film, animation, and visual effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "971af25c-f698-83a1-afbb-81cc3524184a",
+      "col_1": "Corona Renderer",
+      "col_2": "https://www.chaos.com/corona",
+      "col_3": "Photorealistic renderer particularly popular for architectural visualization and environment rendering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44baf25c-f698-82b6-8c60-01fa68939615",
+      "col_1": "OctaneRender",
+      "col_2": "https://home.otoy.com/render/octane-render/",
+      "col_3": "GPU-based path-tracing renderer for physically based lighting and materials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20daf25c-f698-83ae-a893-015677c5fd23",
+      "col_1": "Karma",
+      "col_2": "https://www.sidefx.com/products/houdini/",
+      "col_3": "Houdini's rendering system, including Karma CPU and GPU options for procedural production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e75af25c-f698-8252-99a2-81a3374bd22b",
+      "col_1": "Cycles",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Physically based path-tracing renderer integrated into Blender.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "341af25c-f698-82b4-8c28-8178fe597835",
+      "col_1": "V-Ray",
+      "col_2": "https://www.chaos.com/vray",
+      "col_3": "Physically based rendering engine for photorealistic lighting, materials, and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b12af25c-f698-8309-8c71-01580067fbd0",
+      "col_1": "Arnold",
+      "col_2": "https://www.autodesk.com/products/arnold",
+      "col_3": "Production renderer used for physically based lighting, shading, and high-quality VFX rendering.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "timeseries",
+  "notionId": "124af25c-f698-8238-8617-0135f70e5dd2",
+  "dbId": "2b4af25c-f698-83a8-bbe8-81b241adced0",
+  "pageId": "c9a8160e-e2ed-42f2-845e-232e61cdb582",
+  "pageTitle": "Time-Series Analysis Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b5eaf25c-f698-8324-9b6f-01ee313a0cd3",
+      "col_1": "Darts",
+      "col_2": "https://unit8co.github.io/darts/",
+      "col_3": "Broad time-series toolkit for analysis, forecasting, probabilistic models, and anomaly detection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "613af25c-f698-8302-91cd-01f94bd04c4f",
+      "col_1": "statsmodels",
+      "col_2": "https://www.statsmodels.org/",
+      "col_3": "Statistical time-series analysis, decomposition, autocorrelation, and model diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f7af25c-f698-83b3-a5a2-817599a18197",
+      "col_1": "sktime",
+      "col_2": "https://www.sktime.net/",
+      "col_3": "Unified framework for time-series forecasting, classification, transformations, and evaluation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "940af25c-f698-83f5-ab5e-010f98336169",
+      "col_1": "R forecast",
+      "col_2": "https://pkg.robjhyndman.com/forecast/",
+      "col_3": "Established R package for statistical forecasting and time-series methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70caf25c-f698-839e-b9d8-01c509920e54",
+      "col_1": "tslearn",
+      "col_2": "https://tslearn.readthedocs.io/",
+      "col_3": "Time-series clustering, classification, and similarity analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "528af25c-f698-83c1-ace3-015ec285075e",
+      "col_1": "pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Core time-indexed data manipulation, resampling, rolling windows, and date-time operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f8af25c-f698-8260-aad3-816aade5145e",
+      "col_1": "aeon",
+      "col_2": "https://www.aeon-toolkit.org/",
+      "col_3": "Open-source toolkit for time-series machine learning, including classification, clustering, and forecasting-related workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72baf25c-f698-83e8-ab13-01f482ce991d",
+      "col_1": "skforecast",
+      "col_2": "https://skforecast.org/",
+      "col_3": "Forecasting with scikit-learn-compatible estimators and time-series workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f5af25c-f698-8292-897c-81e24f97039c",
+      "col_1": "tsfresh",
+      "col_2": "https://tsfresh.com/",
+      "col_3": "Automated extraction and selection of time-series features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c44af25c-f698-8240-b007-81556178f6a1",
+      "col_1": "Merlion",
+      "col_2": "https://opensource.salesforce.com/Merlion/latest/",
+      "col_3": "Time-series intelligence covering forecasting, anomaly detection, and change-point detection.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

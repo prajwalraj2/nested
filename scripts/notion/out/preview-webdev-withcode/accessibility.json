@@ -1,0 +1,168 @@
+{
+  "slug": "accessibility",
+  "notionId": "64caf25c-f698-8259-ad61-01c66e240499",
+  "dbId": "874af25c-f698-8298-85ef-81370221391e",
+  "pageId": "bc724a4f-c566-4a8f-adf4-f8642ed62660",
+  "pageTitle": "Accessibility Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fc3af25c-f698-8315-a01a-81c8d26d1d88",
+      "col_1": "eslint-plugin-jsx-a11y",
+      "col_2": "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y",
+      "col_3": "ESLint plugin that flags common accessibility problems in JSX, including invalid ARIA attributes and potentially inaccessible elements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "690af25c-f698-82de-b15b-015a86cc8f82",
+      "col_1": "Storybook Accessibility Addon",
+      "col_2": "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+      "col_3": "Runs axe-core accessibility checks on individual UI component stories and can integrate checks into component testing workflows. Storybook docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1caf25c-f698-8247-8d0b-8127329c821b",
+      "col_1": "IBM Equal Access Accessibility Checker",
+      "col_2": "https://www.ibm.com/able/",
+      "col_3": "Accessibility testing tools and resources from IBM for evaluating web experiences against accessibility requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25faf25c-f698-836c-b89d-0138f7c462bb",
+      "col_1": "Pa11y",
+      "col_2": "https://pa11y.org/",
+      "col_3": "Open-source accessibility testing tools that can run automated checks against webpages and integrate into development workflows. DWP Accessibility Manual",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cfaf25c-f698-8213-af42-01c8a059d70d",
+      "col_1": "ARC Toolkit",
+      "col_2": "https://www.tpgi.com/arc-platform/arc-toolkit/",
+      "col_3": "Browser-based accessibility inspection tool for identifying accessibility problems in rendered webpages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "553af25c-f698-838b-befb-8121e7d1b0ad",
+      "col_1": "Accessibility Insights for Web",
+      "col_2": "https://accessibilityinsights.io/",
+      "col_3": "Provides automated checks and guided manual assessment workflows to help developers evaluate web accessibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-82e9-9d8e-81deda54d78b",
+      "col_1": "VoiceOver",
+      "col_2": "https://www.apple.com/accessibility/",
+      "col_3": "Apple's built-in screen reader for manually testing websites with macOS, iOS, and other supported Apple devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7afaf25c-f698-83a3-8513-8175c245c575",
+      "col_1": "Google Lighthouse",
+      "col_2": "https://developer.chrome.com/docs/lighthouse/overview",
+      "col_3": "Audits webpage accessibility alongside performance, SEO, and other quality dimensions through Chrome DevTools and automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b94af25c-f698-8287-b9c9-0106e6966ba2",
+      "col_1": "NVDA",
+      "col_2": "https://www.nvaccess.org/",
+      "col_3": "Free Windows screen reader useful for manually testing whether web content and interactive controls work with assistive technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "819af25c-f698-823d-8edf-811ca1e8ad24",
+      "col_1": "WAVE",
+      "col_2": "https://wave.webaim.org/",
+      "col_3": "Visual accessibility evaluation tool that overlays errors, alerts, structural information, and other accessibility indicators on webpages. WAVE",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "994af25c-f698-8334-b941-8154b67d5383",
+      "col_1": "HeadingsMap",
+      "col_2": "https://rumoroso.bitbucket.io/",
+      "col_3": "Browser extension for inspecting page heading hierarchy and identifying potentially confusing document structure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc0af25c-f698-82cd-9747-01288483737b",
+      "col_1": "axe DevTools",
+      "col_2": "https://www.deque.com/axe/devtools/",
+      "col_3": "Browser-based accessibility testing tools for inspecting pages and identifying issues with actionable remediation guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc9af25c-f698-82dc-9ef9-81682889b35d",
+      "col_1": "WebAIM Contrast Checker",
+      "col_2": "https://webaim.org/resources/contrastchecker/",
+      "col_3": "Checks foreground and background color combinations against WCAG contrast requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f14af25c-f698-83cf-980e-011a48fe3260",
+      "col_1": "axe-core",
+      "col_2": "https://github.com/dequelabs/axe-core",
+      "col_3": "Open-source accessibility testing engine that detects many common WCAG-related issues and integrates with automated test suites. Deque",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60faf25c-f698-83d5-876b-8174ee8fd07a",
+      "col_1": "Playwright + axe-core",
+      "col_2": "https://playwright.dev/·axe-core",
+      "col_3": "Combines browser automation with axe-core checks to test accessibility across routes and interactive states.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

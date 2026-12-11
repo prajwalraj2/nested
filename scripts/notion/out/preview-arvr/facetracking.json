@@ -1,0 +1,117 @@
+{
+  "slug": "facetracking",
+  "notionId": "420af25c-f698-8002-bb2a-d8730d3232b8",
+  "dbId": "454af25c-f698-8204-9b77-81386125bdd6",
+  "pageId": "20387835-aa62-4f80-b0f0-fb0659a235ad",
+  "pageTitle": "Face Tracking & Facial Effects",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "911af25c-f698-8322-82a3-0116f34f3597",
+      "col_1": "ARKit Face Tracking Sample",
+      "col_2": "https://developer.apple.com/documentation/arkit/tracking-and-visualizing-faces",
+      "col_3": "Apple's sample demonstrates face tracking, face-mesh visualization, virtual overlays, and facial-expression-driven character animation. Useful as a practical starting point for ARKit implementations. Apple Developer Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c6af25c-f698-8397-b461-81cdd74d6d78",
+      "col_1": "DeepAR SDK",
+      "col_2": "https://docs.deepar.ai/deepar-sdk/how-it-works/",
+      "col_3": "Commercial AR SDK for iOS, Android, and web that uses machine learning to track facial position and expressions, then renders 2D and 3D effects over the camera feed. DeepAR",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c0af25c-f698-8236-8565-01bab4a7880c",
+      "col_1": "MediaPipe Face Landmarker",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/vision/face_landmarker",
+      "col_3": "Detects 3D facial landmarks and can output facial-expression blendshape scores and transformation matrices. Useful for custom filters, face-driven animation, and computer-vision applications. Google AI for Developers+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ccaaf25c-f698-829b-a917-01b62b31b280",
+      "col_1": "Banuba Face AR SDK",
+      "col_2": "https://docs.banuba.com/far-sdk/",
+      "col_3": "Commercial face-tracking SDK for iOS, Android, web, desktop, Unity, Flutter, and React Native workflows. Includes facial effects, virtual makeup, face masks, and related tracking capabilities; feature availability varies by platform. Banuba SDK v1.18.5+2",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15caf25c-f698-83a8-9a0f-81be4564a95d",
+      "col_1": "Snap Lens Studio",
+      "col_2": "https://ar.snap.com/lens-studio",
+      "col_3": "AR creation platform for building interactive Snapchat Lenses, including face tracking, face effects, and virtual try-on experiences. Also supports development for other Snap platforms and Camera Kit integrations. Snap AR",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b7af25c-f698-8324-b3e7-812969ef262f",
+      "col_1": "Apple ARKit Face Tracking",
+      "col_2": "https://developer.apple.com/documentation/arkit/arfacetrackingconfiguration/",
+      "col_3": "Tracks facial position, orientation, geometry, and expressions using the front-facing camera. Useful for face masks, avatar animation, and iOS facial AR effects. Requires supported Apple hardware. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c25af25c-f698-8293-b63a-812443147c90",
+      "col_1": "TikTok Effect House",
+      "col_2": "https://effecthouse.tiktok.com/",
+      "col_3": "Visual authoring platform for creating TikTok effects, including face masks, makeup effects, and interactive facial filters. Best suited to creators building for TikTok's ecosystem. TikTok Effect House+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

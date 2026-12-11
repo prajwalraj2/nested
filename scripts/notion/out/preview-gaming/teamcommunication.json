@@ -1,0 +1,145 @@
+{
+  "slug": "teamcommunication",
+  "notionId": "d0daf25c-f698-82e4-97c8-81d0724772ca",
+  "dbId": "b91af25c-f698-8348-8c32-81c2f8195f67",
+  "pageId": "f09b5872-278a-482d-97b6-3615dbd41f03",
+  "pageTitle": "Team Communication and Task Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "899af25c-f698-82e1-a445-011c5e8d3b60",
+      "col_1": "Miro",
+      "col_2": "https://miro.com/",
+      "col_3": "Collaborative visual boards for strategy workshops, event planning, role mapping, and organizational process design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4caf25c-f698-82a4-b3ca-01a060824e1a",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Shared storage for team strategies, match footage, media assets, internal policies, and administrative documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e44af25c-f698-8342-baff-01fcbd7e54f0",
+      "col_1": "Linear",
+      "col_2": "https://linear.app/",
+      "col_3": "Structured issue and project tracking for organizations with a technical or digital-operations team—for example, maintaining a team website or internal tools. It is not an esports-specific roster platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7efaf25c-f698-8393-8ffa-8187cd2b9b19",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Centralized tasks, documents, goals, dashboards, and calendars for multi-team organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cdaf25c-f698-82a5-81ba-014ebd2d25be",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Task ownership, deadlines, project tracking, and team coordination across esports operations and business departments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "781af25c-f698-825f-bb74-0126653b5129",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Visual task boards for scrims, tournament preparation, player recruitment, content schedules, and event planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34baf25c-f698-83f2-9616-81cc04c44094",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Team wiki, strategy documentation, meeting notes, task databases, policies, and operational checklists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d84af25c-f698-8304-8931-81d22c872b97",
+      "col_1": "Google Meet",
+      "col_2": "https://meet.google.com/",
+      "col_3": "Video meetings for coaching sessions, strategy discussions, management reviews, and remote staff interviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-827e-9cf1-01fa3504de0c",
+      "col_1": "Microsoft Teams",
+      "col_2": "https://www.microsoft.com/microsoft-teams/group-chat-software",
+      "col_3": "Meetings, chat, shared files, and collaboration for organizations or college programs using Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "355af25c-f698-82d3-91e4-81eaf6a1bc56",
+      "col_1": "Slack",
+      "col_2": "https://slack.com/",
+      "col_3": "Organized messaging, searchable conversations, and integrations for staff, coaches, analysts, marketing, and management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfcaf25c-f698-83b5-868b-01a02f9494bb",
+      "col_1": "Discord",
+      "col_2": "https://discord.com/",
+      "col_3": "Common communication platform for esports teams, with voice channels, text channels, role permissions, bots, and integrations. Useful for scrims, match-day coordination, announcements, and community-facing team spaces.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

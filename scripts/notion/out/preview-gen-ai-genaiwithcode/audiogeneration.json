@@ -1,0 +1,138 @@
+{
+  "slug": "audiogeneration",
+  "notionId": "ef2af25c-f698-8330-a862-817f1738e717",
+  "dbId": "215af25c-f698-832c-9708-8196bbe4e04c",
+  "pageId": "f7a3e6b1-ee24-45df-94aa-3ff058da7c56",
+  "pageTitle": "Audio generation and speech-processing frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9d5af25c-f698-83ff-b3a3-0168dc831375",
+      "col_1": "Google Lyria",
+      "col_2": "https://ai.google.dev/gemini-api/docs/music-generation",
+      "col_3": "Generate music from prompts and supported multimodal inputs using Google's Gemini API. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1faf25c-f698-836f-9245-01e8986f83e0",
+      "col_1": "Meta AudioCraft",
+      "col_2": "https://github.com/facebookresearch/audiocraft",
+      "col_3": "Core open-source research library for generative audio, music, sound effects, and audio codecs. Check model-weight licenses separately from code licensing. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-8329-8b2c-8163da7b0cb0",
+      "col_1": "Stable Audio Open",
+      "col_2": "https://github.com/Stability-AI/stable-audio-tools",
+      "col_3": "Open-model toolkit for experimenting with audio generation and training workflows; verify the specific checkpoint's usage terms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c9aaf25c-f698-8213-8934-81eb797bfeca",
+      "col_1": "Hugging Face Audio Generation Models",
+      "col_2": "https://huggingface.co/models?pipeline_tag=text-to-audio",
+      "col_3": "Explore text-to-audio models and compare capabilities, supported inputs, hardware needs, and licenses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf3af25c-f698-8366-a181-015b17a6a961",
+      "col_1": "MusicGen",
+      "col_2": "https://github.com/facebookresearch/audiocraft/blob/main/docs/MUSICGEN.md",
+      "col_3": "Generate music from text descriptions, with supported melody-conditioning workflows. audiocraft",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e80af25c-f698-824d-a095-01143193e026",
+      "col_1": "AudioSeal",
+      "col_2": "https://github.com/facebookresearch/audiocraft",
+      "col_3": "Audio watermarking research for marking generated audio and supporting synthetic-audio detection workflows. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e6af25c-f698-82b0-a315-0104450cbef6",
+      "col_1": "MAGNeT",
+      "col_2": "https://github.com/facebookresearch/audiocraft",
+      "col_3": "Non-autoregressive approach to text-conditioned music and audio generation within AudioCraft. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e84af25c-f698-82b3-82a5-01e94950ca2d",
+      "col_1": "AudioCraft EnCodec",
+      "col_2": "https://github.com/facebookresearch/audiocraft",
+      "col_3": "Neural audio codec components for compressing audio into representations used in generative modeling. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a86af25c-f698-838e-9667-0186974fcd48",
+      "col_1": "AudioGen",
+      "col_2": "https://github.com/facebookresearch/audiocraft/blob/main/docs/AUDIOGEN.md",
+      "col_3": "Generate environmental sounds and sound effects from text descriptions. facebook/MelodyFlow at main",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa0af25c-f698-821f-bda4-818378a7a282",
+      "col_1": "JASCO",
+      "col_2": "https://github.com/facebookresearch/audiocraft",
+      "col_3": "Music-generation research with additional musical conditioning, including chords and melodies. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

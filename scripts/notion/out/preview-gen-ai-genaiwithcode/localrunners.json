@@ -1,0 +1,152 @@
+{
+  "slug": "localrunners",
+  "notionId": "c49af25c-f698-83b4-873f-815c5c4d57d7",
+  "dbId": "907af25c-f698-83e4-92e6-81d5351454f2",
+  "pageId": "62b9bf42-be0f-4849-887e-c50ef8a55293",
+  "pageTitle": "Local model runners",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ae0af25c-f698-8214-8a64-812d6bb78440",
+      "col_1": "PowerInfer",
+      "col_2": "https://github.com/SJTU-IPADS/PowerInfer",
+      "col_3": "Research-oriented inference system designed to accelerate selected LLM workloads on consumer GPUs by exploiting activation patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08caf25c-f698-8287-943e-81d8550e5882",
+      "col_1": "text-generation-webui",
+      "col_2": "https://github.com/oobabooga/text-generation-webui",
+      "col_3": "Web-based interface for running and experimenting with language models, with configurable loading options and support for multiple backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9eaf25c-f698-82c9-bb12-011cc78ff882",
+      "col_1": "KoboldCpp",
+      "col_2": "https://github.com/LostRuins/koboldcpp",
+      "col_3": "Portable inference application based on llama.cpp, popular for local text generation and interactive storytelling workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c6af25c-f698-824c-926f-01fab2896c65",
+      "col_1": "Msty Studio",
+      "col_2": "https://msty.ai/",
+      "col_3": "Desktop AI workspace that can connect to local model runtimes and remote providers, depending on the selected configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d23af25c-f698-827a-a913-019ebf84d4cc",
+      "col_1": "MLX LM",
+      "col_2": "https://github.com/ml-explore/mlx-lm",
+      "col_3": "Python tools for running and fine-tuning language models on Apple silicon using Apple's MLX machine-learning framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b68af25c-f698-82e7-9ebc-81e42fa81632",
+      "col_1": "LocalAI",
+      "col_2": "https://localai.io/",
+      "col_3": "Self-hosted AI runtime offering OpenAI-compatible API endpoints and support for multiple model types and inference backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df7af25c-f698-8236-929a-012b55cb8b34",
+      "col_1": "llamafile",
+      "col_2": "https://github.com/mozilla-ai/llamafile",
+      "col_3": "Packages a model and inference runtime into a portable executable, making it convenient to run supported models with minimal setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b79af25c-f698-8303-9632-015712381fac",
+      "col_1": "GPT4All",
+      "col_2": "https://www.nomic.ai/gpt4all",
+      "col_3": "Desktop application for running supported language models locally, with a focus on private AI chat and interaction with local documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e7af25c-f698-83d3-aff2-013b61a5c501",
+      "col_1": "Jan",
+      "col_2": "https://jan.ai/",
+      "col_3": "Open-source desktop AI assistant that runs supported models locally and offers a familiar chat interface and local API capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6cfaf25c-f698-835c-8937-81366cb55e1f",
+      "col_1": "llama.cpp",
+      "col_2": "https://github.com/ggml-org/llama.cpp",
+      "col_3": "Lightweight, highly configurable inference engine supporting CPU and multiple GPU backends, with quantized model support and a server mode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d79af25c-f698-83f3-990f-019a32ae1aee",
+      "col_1": "LM Studio",
+      "col_2": "https://lmstudio.ai/",
+      "col_3": "Desktop application for discovering, downloading, and chatting with local models, with a graphical interface and local inference server.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c3af25c-f698-83fd-b2e5-01fce0bb4d51",
+      "col_1": "Ollama",
+      "col_2": "https://ollama.com/",
+      "col_3": "Developer-friendly local model runner with CLI commands, model management, and a local API for integrating LLMs into applications and agents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

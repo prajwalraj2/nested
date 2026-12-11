@@ -1,0 +1,138 @@
+{
+  "slug": "toolchains",
+  "notionId": "ec5af25c-f698-8204-a3f8-8125d48492a9",
+  "dbId": "91eaf25c-f698-8373-b454-819fa30263a9",
+  "pageId": "1d956dba-fe94-4772-85ab-8444129ebb6f",
+  "pageTitle": "Programming Language Toolchains",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best suited for",
+      "notionName": "Best suited for",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "df8af25c-f698-83e8-8774-8104c3533cc4",
+      "col_1": "Emscripten SDK",
+      "col_2": "https://emscripten.org/",
+      "col_3": "C/C++ games targeting browsers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-8390-8183-81155bbf3a17",
+      "col_1": "Clang / LLVM",
+      "col_2": "https://clang.llvm.org/",
+      "col_3": "Cross-platform C/C++ compilation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5daf25c-f698-832f-b075-01ad5e3d7a8c",
+      "col_1": "CMake",
+      "col_2": "https://cmake.org/",
+      "col_3": "Cross-platform C/C++ project builds",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bd2af25c-f698-825a-b9bb-816789de72a1",
+      "col_1": "MSVC",
+      "col_2": "https://visualstudio.microsoft.com/vs/features/cplusplus/",
+      "col_3": "Windows C++ and Unreal Engine",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2daf25c-f698-8231-b940-0190c0f68cdc",
+      "col_1": "Ninja",
+      "col_2": "https://ninja-build.org/",
+      "col_3": "Fast incremental builds",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "980af25c-f698-82a2-81b4-81b02b786f0e",
+      "col_1": ".NET SDK",
+      "col_2": "https://dotnet.microsoft.com/en-us/download",
+      "col_3": "C# and .NET game projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40daf25c-f698-8287-9a70-0151e0dc5047",
+      "col_1": "Android NDK",
+      "col_2": "https://developer.android.com/ndk",
+      "col_3": "Native Android game development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c4af25c-f698-83cb-ac28-017e0c92b453",
+      "col_1": "GCC",
+      "col_2": "https://gcc.gnu.org/",
+      "col_3": "Linux and open-source native projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00daf25c-f698-832f-9ce5-8134c8760ef2",
+      "col_1": "Rust Toolchain",
+      "col_2": "https://www.rust-lang.org/tools/install",
+      "col_3": "Rust game development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "998af25c-f698-839c-96b3-8177b9145d51",
+      "col_1": "JDK",
+      "col_2": "https://jdk.java.net/",
+      "col_3": "Java game frameworks",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

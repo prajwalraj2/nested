@@ -1,0 +1,117 @@
+{
+  "slug": "webanalytics",
+  "notionId": "3bbaf25c-f698-8211-96b2-0159198f2b3a",
+  "dbId": "8ccaf25c-f698-8204-8e34-812d4cb633b0",
+  "pageId": "a4edc73f-b941-4fa5-8053-424f6453a8ce",
+  "pageTitle": "Web & Digital Analytics",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ebdaf25c-f698-829f-86b8-81341f5d0831",
+      "col_1": "Google Search Console",
+      "col_2": "https://search.google.com/search-console/",
+      "col_3": "Search performance, indexing, and organic visibility reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-828b-92d0-815d8a624878",
+      "col_1": "Fathom Analytics",
+      "col_2": "https://usefathom.com/",
+      "col_3": "Simple website analytics emphasizing privacy and readable reports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6eaaf25c-f698-830a-909e-016ff776340f",
+      "col_1": "Matomo",
+      "col_2": "https://matomo.org/",
+      "col_3": "Web analytics with privacy-conscious and self-hosted deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ffaf25c-f698-8358-a8fd-010b56e799b2",
+      "col_1": "Google Analytics 4",
+      "col_2": "https://analytics.google.com/",
+      "col_3": "Website and app analytics covering acquisition, engagement, and conversions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b72af25c-f698-83aa-bd66-0122b2c527a9",
+      "col_1": "Plausible Analytics",
+      "col_2": "https://plausible.io/",
+      "col_3": "Lightweight website analytics with a privacy-focused approach.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac8af25c-f698-8285-afa4-01cb98973042",
+      "col_1": "Adobe Analytics",
+      "col_2": "https://business.adobe.com/products/analytics/adobe-analytics.html",
+      "col_3": "Enterprise digital analytics for customer journeys and marketing performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2baf25c-f698-82ac-b450-81ecd52f671a",
+      "col_1": "Microsoft Clarity",
+      "col_2": "https://clarity.microsoft.com/",
+      "col_3": "Website behavior analytics with session recordings and heatmaps.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

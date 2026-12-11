@@ -1,0 +1,117 @@
+{
+  "slug": "profiling",
+  "notionId": "070af25c-f698-8222-9df6-81b8491fbc01",
+  "dbId": "c1eaf25c-f698-83a2-9b83-81e48b259e48",
+  "pageId": "e4539530-3fa4-4291-9d27-d80a0505871d",
+  "pageTitle": "Android Studio Profiler & Performance Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 23 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3f2af25c-f698-8386-9211-011381510690",
+      "col_1": "simpleperf",
+      "col_2": "https://android.googlesource.com/platform/system/extras/+/refs/heads/main/simpleperf/",
+      "col_3": "Android's native CPU profiling tool for collecting sampled performance data and examining where native or application code spends CPU time. Particularly useful for NDK-based apps and advanced investigations. Android Source",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61aaf25c-f698-8299-b8ad-01dba1f4942c",
+      "col_1": "Android Studio Profiler",
+      "col_2": "https://developer.android.com/studio/profile",
+      "col_3": "The primary Android profiling suite. Provides tools to inspect CPU activity, memory usage, thread behavior, and network activity to identify performance bottlenecks. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c9af25c-f698-833c-8a42-01a77e7e5acb",
+      "col_1": "Android Performance Analyzer (APA)",
+      "col_2": "https://android-developers.googleblog.com/2026/05/introducing-android-performance-analyzer.html",
+      "col_3": "Google's newer, cross-platform performance analysis tool, announced in open beta in May 2026. Its System Profiler supports analysis of CPU, GPU, memory, and power behavior, particularly useful for advanced app and game profiling. Check its current beta status and supported hardware before adopting it. Android Developers Blog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89caf25c-f698-83e5-9a3e-01e0495a63ce",
+      "col_1": "Android Studio Memory Profiler",
+      "col_2": "https://developer.android.com/studio/profile/memory-profiler",
+      "col_3": "Visualizes memory allocation and heap behavior to help identify excessive allocations, unexpected memory growth, and potential memory-related performance problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb9af25c-f698-836e-9019-818b83744d6e",
+      "col_1": "Android Studio CPU Profiler",
+      "col_2": "https://developer.android.com/studio/profile/cpu-profiler",
+      "col_3": "Records CPU traces to help locate expensive methods, understand call stacks, inspect thread execution, and investigate slow code paths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f61af25c-f698-8239-8d44-81f02e283ecf",
+      "col_1": "Perfetto",
+      "col_2": "https://perfetto.dev/",
+      "col_3": "Open-source system tracing and performance analysis platform. Lets developers inspect detailed traces across processes, threads, scheduling, graphics, and other system activity through a timeline-based interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "267af25c-f698-827c-a751-012deeb0c403",
+      "col_1": "Android Studio System Trace",
+      "col_2": "https://developer.android.com/studio/profile/cpu-profiler#system-trace",
+      "col_3": "Analyzes system and application activity on a shared timeline, helping developers understand thread scheduling, synchronization delays, and interactions between app code and the operating system.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "apidevelopment",
+  "notionId": "55faf25c-f698-8356-9c52-81c48321a114",
+  "dbId": "72baf25c-f698-82bc-9e19-0189c9ab550e",
+  "pageId": "dbe9c6e9-2295-4107-b5bf-98781b27f2df",
+  "pageTitle": "API Development & Documentation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bb7af25c-f698-83df-9cc5-014b87dc50ee",
+      "col_1": "Kiota",
+      "col_2": "https://learn.microsoft.com/en-us/openapi/kiota/",
+      "col_3": "Generates API client libraries from OpenAPI descriptions for supported programming languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-8282-b781-01a6ca972dd7",
+      "col_1": "GraphQL",
+      "col_2": "https://graphql.org/",
+      "col_3": "API query language and runtime that lets clients request specific data fields from a backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bcaf25c-f698-8372-ba33-01379f88f3f8",
+      "col_1": "Orval",
+      "col_2": "https://orval.dev/",
+      "col_3": "Generates TypeScript API clients and optional query integrations from OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e01af25c-f698-827b-8e1b-01ffcbbb1cca",
+      "col_1": "Apidog",
+      "col_2": "https://apidog.com/",
+      "col_3": "API design, debugging, documentation, and testing platform for collaborative development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf7af25c-f698-83d0-aa07-01adf03bf630",
+      "col_1": "Fern",
+      "col_2": "https://fern.com/",
+      "col_3": "Generates API SDKs and developer documentation from API definitions for easier client integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "719af25c-f698-8201-9404-015b6b306739",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Open-source API development platform for sending requests and working with REST, GraphQL, and other protocols.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "486af25c-f698-8246-a638-018b072296bd",
+      "col_1": "OpenAPI Generator",
+      "col_2": "https://openapi-generator.tech/",
+      "col_3": "Generates API client libraries, server stubs, and documentation from OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e7af25c-f698-8258-9848-816463016ef3",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Git-friendly API client that stores request collections as files within a project repository.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf5af25c-f698-825d-ba8b-8167206c499b",
+      "col_1": "Spectral",
+      "col_2": "https://github.com/stoplightio/spectral",
+      "col_3": "API description linter for validating OpenAPI, AsyncAPI, and other structured specifications against rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b24af25c-f698-82a6-972c-819e49f8acd1",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client with support for HTTP requests, API specifications, and request collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4eaf25c-f698-835b-8149-8149079bb8ca",
+      "col_1": "Stoplight Elements",
+      "col_2": "https://github.com/stoplightio/elements",
+      "col_3": "Embeddable components for rendering interactive API documentation from OpenAPI definitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eeaf25c-f698-832a-9a3b-81350da37a80",
+      "col_1": "Scalar",
+      "col_2": "https://scalar.com/",
+      "col_3": "Modern interactive API reference documentation generated from OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76caf25c-f698-829f-b41c-81e818dcb9f7",
+      "col_1": "AsyncAPI",
+      "col_2": "https://www.asyncapi.com/",
+      "col_3": "Specification and tooling for documenting event-driven APIs and message-based integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "198af25c-f698-8274-8091-81af85b9eb6e",
+      "col_1": "Redocly",
+      "col_2": "https://redocly.com/",
+      "col_3": "API documentation and governance tools built around OpenAPI specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "014af25c-f698-829f-8799-81ee87204d56",
+      "col_1": "Hasura",
+      "col_2": "https://hasura.io/",
+      "col_3": "Generates GraphQL and REST APIs from connected data sources with configurable access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae3af25c-f698-8396-a3d0-014beee598db",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "API design platform for creating OpenAPI specifications, modeling endpoints, and publishing documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5aeaf25c-f698-8390-b3d1-81dc1b904833",
+      "col_1": "GraphiQL",
+      "col_2": "https://github.com/graphql/graphiql",
+      "col_3": "In-browser IDE for exploring GraphQL schemas and composing and executing queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d63af25c-f698-83cc-aecf-01b4b117b03d",
+      "col_1": "Swagger / OpenAPI",
+      "col_2": "https://swagger.io/",
+      "col_3": "Tools and specifications for describing REST APIs and generating interactive API documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-83a2-8a07-01090fd88696",
+      "col_1": "Apollo GraphQL",
+      "col_2": "https://www.apollographql.com/",
+      "col_3": "GraphQL tooling for building, operating, and consuming APIs across client and server applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a21af25c-f698-82ac-adf8-0158e38bb56e",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "Design, send, test, document, and collaborate on API requests and collections.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "orchestration",
+  "notionId": "4ebaf25c-f698-8226-8e2c-81b0e33ca0f0",
+  "dbId": "1aaaf25c-f698-8257-9ee7-01ecad03b1dd",
+  "pageId": "00bdcf6b-3549-4433-8707-5e0a10334e4e",
+  "pageTitle": "Workflow Orchestration",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "118af25c-f698-833e-824a-813b8e032eb2",
+      "col_1": "Argo Workflows",
+      "col_2": "https://argoproj.github.io/workflows/",
+      "col_3": "Kubernetes-native workflow engine for running containerized jobs with dependencies, parallel steps, and retry policies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad3af25c-f698-8350-885c-01238bfe891e",
+      "col_1": "Prefect",
+      "col_2": "https://www.prefect.io/",
+      "col_3": "Python-based orchestration platform for executing, scheduling, retrying, and monitoring data workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "540af25c-f698-82f7-8eb1-81db37535c70",
+      "col_1": "Flyte",
+      "col_2": "https://flyte.org/",
+      "col_3": "Workflow orchestration platform for scalable, reproducible data and machine learning workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a2eaf25c-f698-83fd-82c0-015a4c0f439f",
+      "col_1": "Dagster",
+      "col_2": "https://dagster.io/",
+      "col_3": "Data orchestrator with asset-aware dependencies, scheduling, retries, testing, and operational observability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc1af25c-f698-838c-9967-81cb7609f1fd",
+      "col_1": "Apache Airflow",
+      "col_2": "https://airflow.apache.org/",
+      "col_3": "Open-source platform for authoring, scheduling, and monitoring workflows through Python-defined directed acyclic graphs (DAGs).",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "548af25c-f698-8242-8de5-01cdd39aa49f",
+      "col_1": "AWS Step Functions",
+      "col_2": "https://aws.amazon.com/step-functions/",
+      "col_3": "Managed workflow service for coordinating AWS services, serverless functions, and application tasks through state machines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "221af25c-f698-825c-9f47-812c7fef8087",
+      "col_1": "Temporal",
+      "col_2": "https://temporal.io/",
+      "col_3": "Durable execution platform for coordinating long-running, fault-tolerant workflows and distributed application processes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-8317-835b-81eb692ba9e5",
+      "col_1": "Apache DolphinScheduler",
+      "col_2": "https://dolphinscheduler.apache.org/",
+      "col_3": "Distributed workflow scheduler with a visual interface for coordinating data pipelines and batch jobs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4edaf25c-f698-83c7-82a9-01a4e74dd3a3",
+      "col_1": "Kestra",
+      "col_2": "https://kestra.io/",
+      "col_3": "Declarative orchestration engine for scheduling and coordinating workflows across APIs, scripts, databases, and infrastructure.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

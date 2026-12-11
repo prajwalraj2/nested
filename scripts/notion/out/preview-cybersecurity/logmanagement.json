@@ -1,0 +1,98 @@
+{
+  "slug": "logmanagement",
+  "notionId": "005af25c-f698-834c-bdc3-8177918a53e2",
+  "dbId": "75eaf25c-f698-824e-a847-81fe2cff1040",
+  "pageId": "cfdb5b97-7ab4-4ef0-8dc8-24edd6665575",
+  "pageTitle": "Security Log Management & Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "76baf25c-f698-8203-b029-0195a06bc376",
+      "col_1": "Fluentd",
+      "col_2": "https://www.fluentd.org/",
+      "col_3": "Open-source data collection tool that unifies log collection and routing from different sources through a flexible plugin ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a9af25c-f698-83a0-b0bf-01d3b5fb983a",
+      "col_1": "Grafana Loki",
+      "col_2": "https://grafana.com/oss/loki/",
+      "col_3": "Log aggregation system that indexes log labels rather than the full log content, making it a useful option for containerized environments and Grafana-based observability.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69eaf25c-f698-82c3-aa8d-0177794ea0b8",
+      "col_1": "Graylog",
+      "col_2": "https://graylog.org/",
+      "col_3": "Centralized log management platform for collecting, searching, and analyzing logs from servers, applications, and infrastructure. Useful for investigating operational and security events.\n\nSIEM & Enterprise Log Management",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adeaf25c-f698-83bd-9505-8177ff4e1bde",
+      "col_1": "Fluent Bit",
+      "col_2": "https://fluentbit.io/",
+      "col_3": "Lightweight log collection and processing agent that parses, enriches, and forwards logs to centralized storage and analytics systems.\n\nfluentbit.io\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d30af25c-f698-8353-88b5-81526a1da8ff",
+      "col_1": "OpenSearch",
+      "col_2": "https://opensearch.org/",
+      "col_3": "Open-source search and analytics suite for ingesting, querying, visualizing, and investigating large volumes of log data.\n\nOpenSearch Documentation\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

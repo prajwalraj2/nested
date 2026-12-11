@@ -1,0 +1,152 @@
+{
+  "slug": "helpdesk",
+  "notionId": "41caf25c-f698-8087-8e0e-c0425555ca4e",
+  "dbId": "3beaf25c-f698-829f-b058-8190fe74498b",
+  "pageId": "dcc594f5-b173-4187-a9cf-7aab4c6c93b5",
+  "pageTitle": "Customer support and helpdesk systems",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "606af25c-f698-8319-81cc-81a3e526471a",
+      "col_1": "UVdesk",
+      "col_2": "https://www.uvdesk.com/",
+      "col_3": "Helpdesk platform with ticket management, automation and integrations, including open-source options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b5af25c-f698-823f-8699-01eda19dbb13",
+      "col_1": "Hiver",
+      "col_2": "https://hiverhq.com/",
+      "col_3": "Shared inbox and helpdesk platform that helps teams manage customer support directly from Gmail.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e6af25c-f698-8373-96db-81f219bdb2ae",
+      "col_1": "HappyFox",
+      "col_2": "https://www.happyfox.com/",
+      "col_3": "Helpdesk and customer support platform with ticket management, automation and reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03faf25c-f698-831b-820f-81f998ac3d79",
+      "col_1": "LiveAgent",
+      "col_2": "https://www.liveagent.com/",
+      "col_3": "Helpdesk software combining ticketing, live chat, call centre and social media support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23caf25c-f698-831b-9c50-01f7f6f80c79",
+      "col_1": "Intercom",
+      "col_2": "https://www.intercom.com/",
+      "col_3": "Customer service platform combining support inboxes, messaging, automation and AI-powered customer assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfbaf25c-f698-8261-b742-0127b085acb9",
+      "col_1": "HubSpot Service Hub",
+      "col_2": "https://www.hubspot.com/products/service",
+      "col_3": "Customer service platform with ticketing, customer feedback, service automation and CRM integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "193af25c-f698-8288-95ae-813a964d4ca3",
+      "col_1": "Help Scout",
+      "col_2": "https://www.helpscout.com/",
+      "col_3": "Customer support platform combining shared inboxes, customer conversations and help centre functionality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27daf25c-f698-836a-98cb-81b83edc0903",
+      "col_1": "Zendesk",
+      "col_2": "https://www.zendesk.com/",
+      "col_3": "Comprehensive customer service platform for managing tickets, conversations, workflows and support operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "163af25c-f698-83ce-a7cc-017ac78956f8",
+      "col_1": "Zoho Desk",
+      "col_2": "https://www.zoho.com/desk/",
+      "col_3": "Context-aware helpdesk with ticket management, automation, SLAs and integration with Zoho CRM.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e5af25c-f698-8343-ab35-01a3ea80c90c",
+      "col_1": "Jira Service Management",
+      "col_2": "https://www.atlassian.com/software/jira/service-management",
+      "col_3": "Service management and ticketing platform for technical support, IT service desks and internal service teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "310af25c-f698-8281-aa9c-01a176f26d28",
+      "col_1": "Freshdesk",
+      "col_2": "https://www.freshworks.com/freshdesk/",
+      "col_3": "Customer support helpdesk with ticketing, automation, multichannel support and reporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "187af25c-f698-82e9-92fe-01e1ef05812f",
+      "col_1": "osTicket",
+      "col_2": "https://osticket.com/",
+      "col_3": "Open-source ticketing system for managing customer enquiries and internal support requests.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

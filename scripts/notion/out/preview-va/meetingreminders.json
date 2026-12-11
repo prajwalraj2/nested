@@ -1,0 +1,138 @@
+{
+  "slug": "meetingreminders",
+  "notionId": "7a1af25c-f698-8213-8598-816984b911fb",
+  "dbId": "1b7af25c-f698-825a-8ab3-012dd9a87349",
+  "pageId": "764c5c91-c659-405f-ba9a-d312576ef991",
+  "pageTitle": "Meeting reminders and confirmation tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "962af25c-f698-836b-ad51-81e565d4e337",
+      "col_1": "Acuity Scheduling",
+      "col_2": "https://acuityscheduling.com/",
+      "col_3": "Sends appointment confirmations and configurable reminders for service bookings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "828af25c-f698-838f-86c7-815f07152b35",
+      "col_1": "Zapier",
+      "col_2": "https://zapier.com/",
+      "col_3": "Can connect booking events to follow-up messages, task creation, and other reminder workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8aaf25c-f698-82c8-91bb-812b7e333252",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Automates booking confirmations, reminders, and rescheduling workflows according to plan features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b78af25c-f698-82aa-abc0-81419d0d61d4",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Sends event invitations and configurable notifications for calendar events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-82bf-805b-01614e0a96fa",
+      "col_1": "SimplyBook.me",
+      "col_2": "https://simplybook.me/",
+      "col_3": "Supports appointment notifications and reminder workflows for service businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a6af25c-f698-8299-8367-81d833967bd7",
+      "col_1": "Setmore",
+      "col_2": "https://www.setmore.com/",
+      "col_3": "Provides appointment confirmations and reminders for customers and staff.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-8390-b0ca-0186391851ad",
+      "col_1": "Microsoft Outlook Calendar",
+      "col_2": "https://outlook.office.com/calendar/",
+      "col_3": "Uses calendar invitations, event notifications, and reminders to keep attendees informed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29aaf25c-f698-821a-8664-81bb40d41782",
+      "col_1": "Zoho Bookings",
+      "col_2": "https://www.zoho.com/bookings/",
+      "col_3": "Manages appointment notifications and scheduling communications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f89af25c-f698-8258-8f83-81f334eca78a",
+      "col_1": "YouCanBookMe",
+      "col_2": "https://youcanbook.me/",
+      "col_3": "Customizes booking confirmations, reminders, and follow-up notifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a3af25c-f698-83cf-a19c-81e0a571cbbc",
+      "col_1": "Doodle",
+      "col_2": "https://doodle.com/",
+      "col_3": "Helps coordinate meeting times and communicate scheduling outcomes to participants.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

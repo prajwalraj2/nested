@@ -1,0 +1,110 @@
+{
+  "slug": "networking",
+  "notionId": "41faf25c-f698-8090-bf48-ec6964f3cc7b",
+  "dbId": "c9caf25c-f698-8295-bc64-81f454f6772e",
+  "pageId": "afac9249-504f-4f06-8469-48f55cc80cf8",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "baaaf25c-f698-830f-8d06-810dec38002f",
+      "col_1": "AllEvents",
+      "col_2": "https://allevents.in/",
+      "col_3": "Local events listing site with strong India coverage, showing concerts, workshops, and networking events near you.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1c6af25c-f698-82eb-8647-81236d4a653a",
+      "col_1": "10times",
+      "col_2": "https://10times.com/",
+      "col_3": "Worldwide directory of trade shows, expos, and conferences that you can filter by industry, city, and date.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2aaf25c-f698-82eb-8c31-0160a79c678e",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "India-founded ticketing service for listing and booking workshops, conferences, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d99af25c-f698-82c6-b372-816960c8f0cd",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Event hosting and discovery tool popular with startup, tech, and creator communities, with easy RSVPs and calendars.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7baf25c-f698-82d2-96fb-8180ce7f7401",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com",
+      "col_3": "Group-based networking site for finding recurring local meetups across business, tech, and hobby interests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb1af25c-f698-8284-8699-81f55f92584e",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Ticketing and discovery platform where organizers list workshops, conferences, and meetups, searchable by location and topic.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

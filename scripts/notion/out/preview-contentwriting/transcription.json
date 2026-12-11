@@ -1,0 +1,117 @@
+{
+  "slug": "transcription",
+  "notionId": "98caf25c-f698-8252-9111-0164fc1fc155",
+  "dbId": "f35af25c-f698-8289-ae01-01b29235d219",
+  "pageId": "c76bd0a1-c7ec-4962-b12e-c3a43b60cc77",
+  "pageTitle": "Transcription Tools (Audio to Text)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "958af25c-f698-8286-91c2-816c9ec4a25e",
+      "col_1": "Whisper",
+      "col_2": "https://openai.com/index/whisper/",
+      "col_3": "Open-source speech recognition model for converting spoken audio into text across languages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d5baf25c-f698-82bd-812a-0113b3f7a4e2",
+      "col_1": "Happy Scribe",
+      "col_2": "https://www.happyscribe.com/audio-to-text",
+      "col_3": "Converts audio recordings into text, useful for interviews, podcasts, and research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d75af25c-f698-8395-a442-0110d3a466a1",
+      "col_1": "UniScribe",
+      "col_2": "https://www.uniscribe.co/",
+      "col_3": "AI transcription tool for turning audio and video into searchable, editable text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27faf25c-f698-82c2-857e-8154095b415a",
+      "col_1": "Otter.ai",
+      "col_2": "https://otter.ai/",
+      "col_3": "AI transcription tool for converting meetings, interviews, and recordings into text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d51af25c-f698-83f1-80c1-01328239ff01",
+      "col_1": "Fireflies.ai",
+      "col_2": "https://fireflies.ai/",
+      "col_3": "AI meeting assistant that records, transcribes, and summarizes conversations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22faf25c-f698-83e8-9d6f-8136d9d0512a",
+      "col_1": "Descript",
+      "col_2": "https://www.descript.com/",
+      "col_3": "Audio and video editor that automatically transcribes recordings into editable text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "551af25c-f698-8319-971d-01939bdfc882",
+      "col_1": "SpeechNotes",
+      "col_2": "https://speechnotes.co/",
+      "col_3": "Simple speech-to-text tool for quickly dictating ideas, notes, and written content.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

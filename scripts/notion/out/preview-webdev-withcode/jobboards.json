@@ -1,0 +1,250 @@
+{
+  "slug": "jobboards",
+  "notionId": "ef2af25c-f698-8219-aee4-01b6c18eb51f",
+  "dbId": "da6af25c-f698-8250-8503-81c05bba9ba4",
+  "pageId": "ee37bbbb-bb3c-49b3-8483-d9cfacb25363",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "383af25c-f698-8213-bd0b-013d3a01985e",
+      "col_1": "Simplyhired",
+      "col_2": "https://www.simplyhired.com/",
+      "col_3": "Job search platform for finding web development, frontend, backend, full-stack, and software engineering opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c1af25c-f698-8384-bb6b-015e79771207",
+      "col_1": "Naukri",
+      "col_2": "https://www.naukri.com/",
+      "col_3": "Indian job board featuring web development, JavaScript, React, Angular, Node.js, and full-stack engineering roles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f82af25c-f698-837d-ae97-018388ab3fef",
+      "col_1": "Reed",
+      "col_2": "https://www.reed.co.uk",
+      "col_3": "UK job board featuring web developers, JavaScript engineers, frontend specialists, and full-stack development roles.",
+      "targetCountries": "GB, US"
+    },
+    {
+      "id": "eabaf25c-f698-839c-87cb-0136e9e255c5",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs",
+      "col_3": "Worldwide job listings for frontend developers, backend engineers, full-stack developers, and software engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e42af25c-f698-838a-83f4-01ca611c4a63",
+      "col_1": "Wellfound (formerly AngelList)",
+      "col_2": "https://wellfound.com",
+      "col_3": "Startup jobs in web development, frontend and backend engineering, and full-stack development, often with remote and equity options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "139af25c-f698-8331-84a1-012cca64e27b",
+      "col_1": "JustRemote",
+      "col_2": "https://justremote.co",
+      "col_3": "Remote opportunities in frontend development, backend engineering, full-stack development, and web application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c7af25c-f698-827e-aacd-81713536179b",
+      "col_1": "Welcome To The Jungle",
+      "col_2": "https://www.welcometothejungle.com/en",
+      "col_3": "International opportunities in web development, frontend and backend engineering, and full-stack software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44eaf25c-f698-82f6-b5b6-010a5a1285bc",
+      "col_1": "JobServe",
+      "col_2": "https://jobserve.com/in/en/Job-Search/",
+      "col_3": "IT job board featuring web development, software engineering, frontend, and backend development opportunities, particularly in the UK.",
+      "targetCountries": "GB"
+    },
+    {
+      "id": "a31af25c-f698-83c2-8b38-01de055475f0",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com",
+      "col_3": "Remote jobs for frontend developers, backend engineers, full-stack developers, and web application engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b41af25c-f698-83da-9902-8181b0b84b38",
+      "col_1": "Instahyre",
+      "col_2": "https://www.instahyre.com/search-jobs",
+      "col_3": "Indian hiring platform for web developers, frontend and backend engineers, and full-stack developers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "71eaf25c-f698-82c8-b0a2-819cb2085f40",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com",
+      "col_3": "Australian job board featuring web developers, frontend and backend engineers, and full-stack software development roles.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "888af25c-f698-8267-9a19-8148f272080d",
+      "col_1": "Indeed",
+      "col_2": "http://www.indeed.com",
+      "col_3": "General job board featuring frontend, backend, full-stack development, and software engineering roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "604af25c-f698-83c8-aa02-0179f15b9812",
+      "col_1": "React Jobs",
+      "col_2": "https://reactjobs.io/",
+      "col_3": "React Jobs is a specialized job portal dedicated to React.js and React Native developers, offering curated job listings, remote opportunities, career openings, and weekly job updates to help developers connect with potential employers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af3af25c-f698-8311-88a2-81e46ea2653c",
+      "col_1": "Remotive",
+      "col_2": "https://remotive.com/remote-jobs",
+      "col_3": "Remote opportunities in web development, JavaScript programming, frontend frameworks, backend systems, and full-stack engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "497af25c-f698-82c1-b799-01a421599d4a",
+      "col_1": "Y Combinator Jobs",
+      "col_2": "https://www.ycombinator.com/jobs",
+      "col_3": "Startup-focused job platform for finding web development, frontend and backend engineering, and full-stack developer roles at early-stage companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c92af25c-f698-82a6-8f30-018e732b0628",
+      "col_1": "Glassdoor",
+      "col_2": "https://www.glassdoor.com/Job/index.htm",
+      "col_3": "Web development and software engineering jobs with company reviews, salary data, and interview insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "125af25c-f698-83c1-b48f-01e22328347b",
+      "col_1": "Remote.co",
+      "col_2": "https://remote.co/remote-jobs",
+      "col_3": "Remote web development and software engineering opportunities across frontend, backend, and full-stack development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-8229-a49b-8159fdc45a95",
+      "col_1": "Jobspresso",
+      "col_2": "https://jobspresso.co/remote-work/",
+      "col_3": "Curated remote job board featuring web developers, software engineers, frontend specialists, and full-stack development opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7caf25c-f698-8360-9c82-815599d795d9",
+      "col_1": "Dice",
+      "col_2": "https://www.dice.com/jobs",
+      "col_3": "Tech job board featuring web development, JavaScript, React, Node.js, and software engineering opportunities.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3ddaf25c-f698-82df-83d3-01523ef18e43",
+      "col_1": "Remote Rocketship",
+      "col_2": "http://remoterocketship.com",
+      "col_3": "Remote web developer jobs covering frontend frameworks, backend technologies, full-stack applications, and software engineering.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cd9af25c-f698-8320-b3a6-01dd771bbea5",
+      "col_1": "FlexJobs",
+      "col_2": "https://www.flexjobs.com/remote-jobs",
+      "col_3": "Job platform for finding remote and flexible web development, frontend engineering, backend programming, and full-stack development positions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "555af25c-f698-839f-a568-01111657a159",
+      "col_1": "BuiltIn",
+      "col_2": "https://builtin.com/jobs",
+      "col_3": "US tech job board featuring frontend, backend, full-stack web development, and software engineering roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3eeaf25c-f698-83f5-b5e3-01aa373486b3",
+      "col_1": "Working Nomads",
+      "col_2": "https://www.workingnomads.com/jobs",
+      "col_3": "Remote job directory featuring web development, JavaScript programming, frontend and backend engineering, and full-stack developer opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19daf25c-f698-82d2-bd37-01582407e4c3",
+      "col_1": "Himalayas",
+      "col_2": "https://himalayas.app/jobs",
+      "col_3": "Remote job platform for discovering frontend development, backend engineering, full-stack development, and web application programming roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec1af25c-f698-8292-aae9-81b4a7037a73",
+      "col_1": "Remote Ok",
+      "col_2": "https://remoteok.com",
+      "col_3": "Remote jobs in frontend development, backend engineering, full-stack development, and web application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3caf25c-f698-8267-9a15-81a382b1df6d",
+      "col_1": "Braintrust",
+      "col_2": "https://app.usebraintrust.com/jobs",
+      "col_3": "Talent network for web developers and software engineers seeking freelance, contract, and project-based development opportunities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

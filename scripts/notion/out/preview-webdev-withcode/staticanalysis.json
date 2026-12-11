@@ -1,0 +1,175 @@
+{
+  "slug": "staticanalysis",
+  "notionId": "548af25c-f698-8300-83a9-818e73f9fcd0",
+  "dbId": "ac3af25c-f698-8367-b419-01c7a4bdbbef",
+  "pageId": "5b073ee3-2e84-4b26-862c-f93e1af6a35d",
+  "pageTitle": "Static Analysis & Code Quality",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3e6af25c-f698-8267-bcef-810fa408949f",
+      "col_1": "DeepSource",
+      "col_2": "https://deepsource.com/",
+      "col_3": "Automated code analysis platform that identifies bugs, anti-patterns, maintainability issues, and selected security risks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a64af25c-f698-829b-b0fa-01330752c81c",
+      "col_1": "CodeQL",
+      "col_2": "https://codeql.github.com/",
+      "col_3": "Semantic code analysis that treats code as a queryable database to discover complex defects and security vulnerabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "987af25c-f698-82d4-a0e4-81321eff6eeb",
+      "col_1": "Semgrep",
+      "col_2": "https://semgrep.dev/",
+      "col_3": "Rule-based static analysis platform for finding code patterns, enforcing custom rules, and detecting security issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e6af25c-f698-83f5-a3aa-017075206ab0",
+      "col_1": "SonarQube",
+      "col_2": "https://www.sonarsource.com/products/sonarqube/",
+      "col_3": "Analyzes bugs, code smells, duplication, maintainability issues, and selected security problems across supported languages. Sonar Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73daf25c-f698-82dc-8018-0186354faf97",
+      "col_1": "Husky",
+      "col_2": "https://typicode.github.io/husky/",
+      "col_3": "Sets up Git hooks to run checks such as linting, formatting, and tests before commits or pushes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e61af25c-f698-8220-b8bf-81b4b99ae58d",
+      "col_1": "Oxlint",
+      "col_2": "https://oxc.rs/docs/guide/usage/linter.html",
+      "col_3": "High-performance JavaScript and TypeScript linter designed for fast feedback in large codebases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f4af25c-f698-831d-aad0-01e68026a605",
+      "col_1": "lint-staged",
+      "col_2": "https://github.com/lint-staged/lint-staged",
+      "col_3": "Runs linters and formatters against staged Git files, helping teams catch issues before commits are created.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfeaf25c-f698-820a-a689-81a46a6031c6",
+      "col_1": "TypeScript Compiler",
+      "col_2": "https://www.typescriptlang.org/",
+      "col_3": "Type checker that detects incompatible types and many potential errors before code runs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c6af25c-f698-83bc-9d83-01bac1079899",
+      "col_1": "EditorConfig",
+      "col_2": "https://editorconfig.org/",
+      "col_3": "Helps maintain consistent basic editor settings—such as indentation, line endings, and trailing whitespace—across developers' environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "743af25c-f698-83f6-a2a8-01a5cc294845",
+      "col_1": "Prettier",
+      "col_2": "https://prettier.io/",
+      "col_3": "Opinionated code formatter that consistently formats JavaScript, TypeScript, CSS, HTML, JSON and other supported file types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "072af25c-f698-837f-8aa4-01f528bc943f",
+      "col_1": "dependency-cruiser",
+      "col_2": "https://github.com/sverweij/dependency-cruiser",
+      "col_3": "Validates module dependency rules and identifies problematic dependency relationships and architectural violations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd8af25c-f698-82f4-aeb2-014dba4f6e0d",
+      "col_1": "Biome",
+      "col_2": "https://biomejs.dev/",
+      "col_3": "Fast JavaScript, TypeScript, JSON and related tooling that combines linting and formatting in one tool.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f94af25c-f698-831d-a471-81c762978d26",
+      "col_1": "Knip",
+      "col_2": "https://knip.dev/",
+      "col_3": "Finds unused files, dependencies, exports, and other dead code in JavaScript and TypeScript projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a0af25c-f698-8223-91d5-010137829b91",
+      "col_1": "typescript-eslint",
+      "col_2": "https://typescript-eslint.io/",
+      "col_3": "Adds TypeScript parsing and lint rules to ESLint, including rules that use type information to catch common mistakes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de4af25c-f698-8372-94f2-017710dc3407",
+      "col_1": "Codacy",
+      "col_2": "https://www.codacy.com/",
+      "col_3": "Automated code quality platform for analyzing repositories and reporting maintainability issues during development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9cbaf25c-f698-83b2-94fb-01f4305cd46a",
+      "col_1": "ESLint",
+      "col_2": "https://eslint.org/",
+      "col_3": "Extensible JavaScript and TypeScript linting ecosystem for detecting suspicious code, enforcing coding conventions, and applying configurable rules.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

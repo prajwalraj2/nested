@@ -1,0 +1,110 @@
+{
+  "slug": "gameanimation",
+  "notionId": "198af25c-f698-826d-a8fd-815137b421f1",
+  "dbId": "815af25c-f698-8332-ad05-81571712d862",
+  "pageId": "3c921bdb-9529-4311-83f0-d2584131dd70",
+  "pageTitle": "Real-Time & Game Animation Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "502af25c-f698-822d-b8c2-01fd2bcacc0b",
+      "col_1": "Stride",
+      "col_2": "https://www.stride3d.net/",
+      "col_3": "Open-source C# game engine supporting 3D animation and real-time interactive projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "901af25c-f698-82e7-a00b-0104c96f9351",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Free, open-source game engine with AnimationPlayer, AnimationTree, skeletal animation, 2D animation, and blend systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "333af25c-f698-8314-9129-8107104969f3",
+      "col_1": "O3DE (Open 3D Engine)",
+      "col_2": "https://o3de.org/",
+      "col_3": "Open-source 3D engine with character animation and real-time game development capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa5af25c-f698-8246-89a5-81b8048475ca",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.unrealengine.com/",
+      "col_3": "Real-time engine with skeletal animation, Control Rig, Animation Blueprints, Sequencer, motion matching, and cinematic tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d19af25c-f698-825b-bc0b-019ada53f41f",
+      "col_1": "Blender",
+      "col_2": "https://www.blender.org/",
+      "col_3": "Create and edit 2D/3D animation, rigs, and motion before exporting assets to game engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-835d-9e35-81193b12eccb",
+      "col_1": "Unity",
+      "col_2": "https://unity.com/",
+      "col_3": "Game engine with Mecanim, Animator Controllers, animation clips, humanoid retargeting, Timeline, and runtime animation systems.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

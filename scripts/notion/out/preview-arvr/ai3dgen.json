@@ -1,0 +1,110 @@
+{
+  "slug": "ai3dgen",
+  "notionId": "420af25c-f698-8020-bf51-c97fc0046e3c",
+  "dbId": "d42af25c-f698-83c5-8f4f-01c0de673162",
+  "pageId": "711be755-dd1d-4536-8cd1-b154989abc49",
+  "pageTitle": "AI-Powered 3D Model Generation",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5e6af25c-f698-8237-98b6-813996c87a82",
+      "col_1": "3D AI Studio",
+      "col_2": "https://www.3daistudio.com/",
+      "col_3": "Browser-based AI 3D creation platform for generating models from text and images, intended to speed up asset creation and prototyping. Check export formats and licensing before production use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b88af25c-f698-8259-8f90-811bb9fb1d87",
+      "col_1": "Luma AI",
+      "col_2": "https://lumalabs.ai/",
+      "col_3": "AI creation platform worth exploring for 3D-related workflows and visual content. Verify current mesh-generation features and export availability before selecting it for a production asset pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-828a-a5cd-01c56305abb0",
+      "col_1": "Sloyd",
+      "col_2": "https://www.sloyd.ai/",
+      "col_3": "AI-assisted 3D asset creation focused on generating and customizing objects for game development and interactive content. Check available export formats and plan limits for your target engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "407af25c-f698-820f-af9b-01cf70fbdcc3",
+      "col_1": "Meshy",
+      "col_2": "https://www.meshy.ai/",
+      "col_3": "Generates 3D models from text prompts and images, with texturing, topology options, and exports suitable for Unity, Unreal Engine, Blender, and web-based 3D workflows.\n\nMeshy\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "285af25c-f698-838b-a4fd-0194f13c6d97",
+      "col_1": "Tripo AI",
+      "col_2": "https://www.tripo3d.ai/",
+      "col_3": "Generates textured 3D assets from text, images, and multi-view references. Also offers APIs and tools for retopology and other asset-processing tasks.\n\ndocs.tripo3d.ai\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8bfaf25c-f698-8260-a9ca-81543a25d419",
+      "col_1": "Hyper3D Rodin",
+      "col_2": "https://hyper3d.ai/",
+      "col_3": "AI-powered 3D generation from text and images, producing textured models with UV mapping and export options for downstream 3D workflows.\n\nAI 3D Model Generator",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

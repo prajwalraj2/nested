@@ -1,0 +1,161 @@
+{
+  "slug": "githosting",
+  "notionId": "794af25c-f698-82a7-9397-81fc896159e2",
+  "dbId": "bc3af25c-f698-8278-9de3-819335ee5ce5",
+  "pageId": "3bb8d702-b3c4-4f8c-adfb-683610577b4c",
+  "pageTitle": "Git Hosting & Code Repositories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "56faf25c-f698-838a-a22c-012658e3f8c5",
+      "col_1": "Gitea",
+      "col_2": "https://about.gitea.com/",
+      "col_3": "Lightweight, self-hostable Git service with repository browsing, issues, pull requests, and automation features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f67af25c-f698-835e-b91f-016917d4a52e",
+      "col_1": "AWS CodeCommit",
+      "col_2": "https://aws.amazon.com/codecommit/",
+      "col_3": "AWS-managed private Git repository service. Check current availability and account eligibility before choosing it for a new project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d3af25c-f698-8297-9dfb-0162b2fce2d3",
+      "col_1": "SourceForge",
+      "col_2": "https://sourceforge.net/",
+      "col_3": "Open-source project hosting and software distribution platform with repository hosting, project pages, release downloads, and project collaboration features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e4af25c-f698-8264-849c-010f15c627a8",
+      "col_1": "Launchpad",
+      "col_2": "https://launchpad.net/",
+      "col_3": "Software collaboration platform used particularly by Ubuntu and related open-source projects for code hosting, bug tracking, package management, and translations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c8af25c-f698-828f-8d35-0188430eba95",
+      "col_1": "SourceHut",
+      "col_2": "https://sourcehut.org/",
+      "col_3": "Developer platform emphasizing Git repositories, mailing-list-based collaboration, patch review, and a lightweight approach to software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b1baf25c-f698-83e9-a34e-81fc184803c7",
+      "col_1": "Codeberg",
+      "col_2": "https://codeberg.org/",
+      "col_3": "Community-driven, nonprofit hosting platform powered by Forgejo, focused on free and open-source software projects.\n\nCodeberg Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "831af25c-f698-827f-8af9-81a5fcf19e48",
+      "col_1": "Azure DevOps Repos",
+      "col_2": "https://azure.microsoft.com/products/devops/repos",
+      "col_3": "Hosted Git repositories with branch policies, pull requests, permissions, and integration with Azure Boards and Azure Pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdbaf25c-f698-832a-9efc-01a72492cffa",
+      "col_1": "Assembla",
+      "col_2": "https://www.assembla.com/",
+      "col_3": "Source code management and collaboration platform offering repository hosting and project management features for development teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a9af25c-f698-830d-916e-01450562524b",
+      "col_1": "Bitbucket",
+      "col_2": "https://bitbucket.org/",
+      "col_3": "Git hosting platform that integrates closely with Jira and other Atlassian tools for software teams managing code and project workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b93af25c-f698-8233-b71f-01d611403625",
+      "col_1": "RhodeCode",
+      "col_2": "https://rhodecode.com/",
+      "col_3": "Repository management and collaboration platform suited to organizations managing Git and other version control systems with centralized access controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77caf25c-f698-837f-af09-8181781734b7",
+      "col_1": "GitLab",
+      "col_2": "https://about.gitlab.com/",
+      "col_3": "Integrated code hosting and DevOps platform combining Git repositories, merge requests, CI/CD pipelines, issue tracking, and security workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "633af25c-f698-8370-91a8-813e57905d7e",
+      "col_1": "OneDev",
+      "col_2": "https://onedev.io/",
+      "col_3": "Self-hostable development platform combining Git repositories, code review, issue tracking, and CI/CD capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "890af25c-f698-83d7-b460-81a3b075a29d",
+      "col_1": "GitHub",
+      "col_2": "https://github.com/",
+      "col_3": "Leading Git hosting platform for open-source and private repositories, with pull requests, issues, discussions, GitHub Actions, and a broad developer ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea4af25c-f698-8290-884c-01a85c86d79e",
+      "col_1": "Forgejo",
+      "col_2": "https://forgejo.org/",
+      "col_3": "Community-governed, self-hostable software forge for Git repositories, pull requests, issues, and collaborative development.\n\nForgejo – Beyond coding. We forge.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

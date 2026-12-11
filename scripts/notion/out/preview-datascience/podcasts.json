@@ -1,0 +1,276 @@
+{
+  "slug": "podcasts",
+  "notionId": "430af25c-f698-82ee-be9c-01fa32fb94b7",
+  "dbId": "5c5af25c-f698-8308-b44f-811fb0ceb63c",
+  "pageId": "f0bee2d3-f0cf-43dc-9086-9ad5ae183ce3",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "262af25c-f698-8348-80e0-01df4b69b952",
+      "col_1": "Leading with Data",
+      "col_2": "https://open.spotify.com/show/4UzgElrC2Nm2RPN22VeFVu",
+      "col_3": "English",
+      "col_4": "Interview series from Analytics Vidhya in which data science and AI leaders discuss their careers, work, and advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "683af25c-f698-82bc-a08e-0156ea22773b",
+      "col_1": "Data Science Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLtqF5YXg7GLl4ZHzda2PKFTwECmMC6ndo&si=7MhHXUptJPxHhVRR",
+      "col_3": "English",
+      "col_4": "Data Science YouTuber Podcast with Chanin Nantasenamat (Data Professor), Ken Jee, Krish Naik and Dhaval Patel (codebasics).",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88baf25c-f698-826a-9451-01153c6b96f6",
+      "col_1": "The Data Exchange",
+      "col_2": "https://thedataexchange.media/",
+      "col_3": "English",
+      "col_4": "Interviews and discussions around machine learning, AI, data infrastructure and emerging technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "90daf25c-f698-83f6-a457-81b298b06385",
+      "col_1": "Ken's Nearest Neighbors",
+      "col_2": "https://podcasts.apple.com/us/podcast/kens-nearest-neighbors/id1538368692",
+      "col_3": "English",
+      "col_4": "The Ken's Nearest Neighbors Podcast is about telling the unique stories of the people in the data and AI space.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b19af25c-f698-8256-8970-81f87e50bd5f",
+      "col_1": "Data Engineering Podcast",
+      "col_2": "https://www.dataengineeringpodcast.com/",
+      "col_3": "English",
+      "col_4": "Technical discussions about data platforms, pipelines, infrastructure, databases and engineering practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-8299-93ac-81829a84c3a3",
+      "col_1": "Podcast Series - Data With Darshil",
+      "col_2": "https://youtube.com/playlist?list=PLBJe2dFI4sgv_XmEDaXF3z1MNib7R3KUY&si=qPMslClE0IMhny90",
+      "col_3": "English",
+      "col_4": "Podcast with Professional who have made a successful career in Data Science Field",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "27faf25c-f698-83ae-9cc4-81cf564d984e",
+      "col_1": "Harvard Data Science Review Podcast",
+      "col_2": "https://hdsr.mitpress.mit.edu/podcast",
+      "col_3": "English",
+      "col_4": "Research-focused discussions about data science, statistics, AI and their real-world applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef8af25c-f698-8278-a2b7-017f68fca976",
+      "col_1": "Super Data Science",
+      "col_2": "https://open.spotify.com/show/1n8P7ZSgfVLVJ3GegxPat1",
+      "col_3": "English",
+      "col_4": "The latest machine learning, A.I., and data career topics from across both academia and industry are brought to you by host Dr. Jon Krohn on the Super Data Science Podcast.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "013af25c-f698-8384-8d45-01b9088127b2",
+      "col_1": "Data Science at Home",
+      "col_2": "https://datascienceathome.com/",
+      "col_3": "English",
+      "col_4": "Discussions about machine learning, AI, algorithms and emerging technical developments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8caf25c-f698-83d7-854b-815608394832",
+      "col_1": "Women in data science",
+      "col_2": "https://open.spotify.com/show/0eaFZXUh8qys3c0Wr3vrA3",
+      "col_3": "English",
+      "col_4": "Leading women in data science share their work, advice, and lessons learned along the way. Hear how data science is being applied and having impact across domains— from healthcare to finance to climate change and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7baf25c-f698-833b-9181-01416dc2e139",
+      "col_1": "The TWIML AI Podcast",
+      "col_2": "https://twimlai.com/",
+      "col_3": "English",
+      "col_4": "Interviews with researchers, engineers and technology leaders about machine learning and artificial intelligence.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e85af25c-f698-83cb-ab65-01e2000ca52b",
+      "col_1": "Towards Data Science",
+      "col_2": "https://open.spotify.com/show/63diy2DtpHzQfeNVxAPZgU",
+      "col_3": "English",
+      "col_4": "Researchers and business leaders at the forefront of the field unpack the most pressing questions around data science and AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03eaf25c-f698-8200-8ba8-81cc943726b7",
+      "col_1": "SuperDataScience",
+      "col_2": "https://www.superdatascience.com/podcast",
+      "col_3": "English",
+      "col_4": "Data science, machine learning, AI, career development and practical industry discussions. The podcast continues to publish new episodes. (SuperDataScience)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b9af25c-f698-835b-b9c9-814f948face8",
+      "col_1": "Data & AI Chief",
+      "col_2": "https://www.thoughtspot.com/data-and-ai-chief",
+      "col_3": "English",
+      "col_4": "ThoughtSpot podcast for data and AI leaders, covering analytics strategy, AI adoption, and leadership.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daaaf25c-f698-83e6-afce-01b0694a7691",
+      "col_1": "Data Analyst Freelancer",
+      "col_2": "https://youtu.be/HBbQ6kkNw-w?si=4RzVW5Tr7ukflXea",
+      "col_3": "Hindi",
+      "col_4": "In this podcast Ankit a Data Engineer Freelancer talks about how he became a freelance developer and how he got freelance clients using sites like fiverr, upwork, and freelancer",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ffeaf25c-f698-822f-9798-01414989d1c9",
+      "col_1": "DataFramed",
+      "col_2": "https://www.datacamp.com/podcast",
+      "col_3": "English",
+      "col_4": "Interviews with data and AI leaders covering technology, careers, industry trends and data-driven organizations. (Apple Podcasts)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b90af25c-f698-8355-bb3e-81ed33889d77",
+      "col_1": "Data Viz Today",
+      "col_2": "https://dataviztoday.com/",
+      "col_3": "English",
+      "col_4": "Interviews and discussions focused on data visualization, visual storytelling and design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1bdaf25c-f698-8277-af1c-811ba47ec2ba",
+      "col_1": "Freelance Data Engineer",
+      "col_2": "https://www.youtube.com/watch?v=MxmytOqZ6SQ",
+      "col_3": "Hindi",
+      "col_4": "In this podcast Darshil Parmar a Data Engineer Freelancer talks about how he became a freelance developer and how he got freelance clients using sites like fiverr, upwork, and freelancer",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "aacaf25c-f698-8308-a6a5-814f9bcc2cde",
+      "col_1": "Data Skeptic",
+      "col_2": "https://dataskeptic.com/podcast/",
+      "col_3": "English",
+      "col_4": "Critical-thinking approach to data science, statistics, machine learning, AI and algorithms. It remains active with 2026 episodes. (Data Skeptic)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c42af25c-f698-820b-b27d-01f96f83ca72",
+      "col_1": "Talk Python To Me",
+      "col_2": "https://talkpython.fm/",
+      "col_3": "English",
+      "col_4": "Weekly podcast on Python and related technologies, with interviews with developers about libraries, tools, and practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "256af25c-f698-83e6-bb55-81f8285570e2",
+      "col_1": "Data analyst freelancer",
+      "col_2": "https://youtu.be/sQnG6XiFfLE?si=d5VdnWFM-fG_Tt0h",
+      "col_3": "English",
+      "col_4": "In this podcast Qasim Bhatti talks about how he became a freelance data analyst and how he got freelance clients using sites like fiverr, upwork, and freelancer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-8272-a2fe-8112f09d5831",
+      "col_1": "Data Scientist Conversations",
+      "col_2": "https://youtube.com/playlist?list=PLeo1K3hjS3utJq1Apv0T4jJgDeD3mWqNE&si=Yns7z2yJDWIopG-Z",
+      "col_3": "English",
+      "col_4": "Conversation between best youtuber who are teaching Data Science.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea8af25c-f698-8312-83e8-019858f05f0d",
+      "col_1": "O'Reilly Data Show",
+      "col_2": "https://www.oreilly.com/radar/topics/oreilly-data-show-podcast/",
+      "col_3": "English",
+      "col_4": "Podcast interviews with data scientists, engineers, and technology leaders about data, machine learning, AI, and emerging trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35faf25c-f698-82e5-b35b-019ad887aca2",
+      "col_1": "Making 3 Lakhs/Month as a Freelance Developer",
+      "col_2": "https://www.youtube.com/watch?v=VV05TUG2zyY&t=31s&ab_channel=IshanSharma",
+      "col_3": "English",
+      "col_4": "In this podcast Ishan talks with Darshil, a Data Engineer Freelancer about how he became a freelance data engineer and how he got freelance clients using sites like fiverr, upwork, and freelancer.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 11
+}

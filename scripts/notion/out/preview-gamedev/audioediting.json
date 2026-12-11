@@ -1,0 +1,124 @@
+{
+  "slug": "audioediting",
+  "notionId": "64eaf25c-f698-82f7-a0b6-81b3d08d3412",
+  "dbId": "64caf25c-f698-833b-92ca-01d20caf324e",
+  "pageId": "3be5878c-096c-4cca-ae25-ff07d6511f61",
+  "pageTitle": "Digital Audio Workstations (DAWs)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "749af25c-f698-838d-b10b-81e0b69c9743",
+      "col_1": "Cubase",
+      "col_2": "https://www.steinberg.net/cubase/",
+      "col_3": "MIDI composition and orchestral soundtrack production",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "047af25c-f698-8222-bfae-01f3de736fa1",
+      "col_1": "FL Studio",
+      "col_2": "https://www.image-line.com/",
+      "col_3": "Beat-making and electronic game music",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9daf25c-f698-824c-87df-8131df5ab325",
+      "col_1": "REAPER",
+      "col_2": "https://www.reaper.fm/",
+      "col_3": "General-purpose audio editing, recording, and sound production",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "261af25c-f698-8224-9e58-81f679fb8a10",
+      "col_1": "Logic Pro",
+      "col_2": "https://www.apple.com/logic-pro/",
+      "col_3": "Full-featured soundtrack production on Apple platforms",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e3af25c-f698-8238-933d-81efbbe9307e",
+      "col_1": "Ableton Live",
+      "col_2": "https://www.ableton.com/live/",
+      "col_3": "Electronic music and experimental sound design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2eaf25c-f698-835f-80ed-818e2239455b",
+      "col_1": "Ardour",
+      "col_2": "https://ardour.org/",
+      "col_3": "Open-source recording and mixing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c68af25c-f698-82d2-b095-01d29a1655b3",
+      "col_1": "Pro Tools",
+      "col_2": "https://www.avid.com/pro-tools",
+      "col_3": "Professional recording and detailed audio editing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b9af25c-f698-82a9-a23a-011d36a2be5e",
+      "col_1": "LMMS",
+      "col_2": "https://lmms.io/",
+      "col_3": "Free electronic music composition",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "networking",
+  "notionId": "e5daf25c-f698-8348-90c4-010b4cf0cebe",
+  "dbId": "dc5af25c-f698-8318-8f0d-813a7587ce97",
+  "pageId": "b4b81fc3-e03f-4576-b9e3-1c11bf45f239",
+  "pageTitle": "Platform to Discover Local Events | Meetups",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "3ffaf25c-f698-82c3-8d9f-01473223eb78",
+      "col_1": "Google Developer Groups (GDG)",
+      "col_2": "https://gdg.community.dev/",
+      "col_3": "Developer community platform for discovering local tech meetups, workshops, and sessions covering Google Cloud, automation, and DevOps-related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a9af25c-f698-832c-a9b6-01fe05f2dccc",
+      "col_1": "10times",
+      "col_2": "https://10times.com/",
+      "col_3": "Event discovery platform for finding technology conferences, IT exhibitions, DevOps events, and professional networking opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "709af25c-f698-822e-a078-019e7c5b2b07",
+      "col_1": "LinkedIn Events",
+      "col_2": "https://www.linkedin.com/events/",
+      "col_3": "Professional networking platform for discovering DevOps webinars, cloud engineering events, technical discussions, and industry meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-837c-b8ca-0152d1171831",
+      "col_1": "AllEvents",
+      "col_2": "https://allevents.in/",
+      "col_3": "Event discovery platform for finding local technology meetups, DevOps workshops, cloud conferences, and developer networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "385af25c-f698-837f-9fdb-014a5a415706",
+      "col_1": "Open Community Groups",
+      "col_2": "https://ocgroups.dev/",
+      "col_3": "Community platform connecting users with Linux Foundation project communities, local meetups, global events, and open-source collaboration opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-83c4-b8fe-0110129cea61",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Event registration and ticketing platform for finding technology conferences, DevOps workshops, meetups, and professional networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c00af25c-f698-82ba-9ab8-81dc96d2abc2",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/events",
+      "col_3": "Indian technology community platform for discovering DevOps events, developer workshops, technical sessions, and networking opportunities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ddeaf25c-f698-8358-b6ac-81eb7809692e",
+      "col_1": "Dev.events",
+      "col_2": "https://dev.events/",
+      "col_3": "A comprehensive, community-curated directory platform that aggregates upcoming tech conferences, meetups, and hackathons worldwide for 2026 and 2027.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "474af25c-f698-8381-8a42-01d2dae8823d",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/",
+      "col_3": "Event platform for discovering and hosting DevOps events, technology conferences, workshops, and developer community gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecaaf25c-f698-83cd-8acd-81d2cfdc1220",
+      "col_1": "AWS Community User Groups",
+      "col_2": "https://builder.aws.com/community/user-groups",
+      "col_3": "Platform for finding AWS user groups and connecting with cloud professionals through local meetups, technical discussions, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb0af25c-f698-8269-8fc9-8193362b472c",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/find/?keywords=devops&location=in--India--Bangalore",
+      "col_3": "Community platform for discovering and joining local DevOps groups, cloud engineering meetups, technical workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99faf25c-f698-824b-ba9e-01e0197f2fb9",
+      "col_1": "AWS Builder Center Events",
+      "col_2": "https://builder.aws.com/connect/events",
+      "col_3": "AWS community event platform for discovering cloud computing sessions, technical workshops, developer events, and DevOps learning opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5caf25c-f698-8222-a4ae-81cd152aafb1",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/d/india--bangalore/devops/",
+      "col_3": "Event discovery and ticketing platform for finding DevOps conferences, cloud workshops, technical meetups, and networking events.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

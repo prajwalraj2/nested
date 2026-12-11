@@ -1,0 +1,548 @@
+{
+  "slug": "ytube",
+  "notionId": "41caf25c-f698-805c-99a0-c614e17bbee3",
+  "dbId": "e6aaf25c-f698-8298-8db2-81892546c0a2",
+  "pageId": "95e0e723-4002-46e2-852c-74d75003e6a5",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 58,
+      "total": 58,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 58,
+      "total": 58,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 58,
+      "total": 58,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 58,
+      "total": 58,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "41eaf25c-f698-809e-9b8b-de050ce3661d",
+      "col_1": "Coldfusion",
+      "col_2": "https://www.youtube.com/@ColdFusion",
+      "col_3": "English",
+      "col_4": "Documentaries and storytelling about technology, business, startups, major companies, innovation, corporate history, and industry-changing events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41eaf25c-f698-800f-aab9-c1b9c3719cb9",
+      "col_1": "YourStory",
+      "col_2": "https://www.youtube.com/@yourstorytv",
+      "col_3": "English",
+      "col_4": "Indian startup stories, founder interviews, entrepreneurial journeys, business innovation, and startup ecosystem developments.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "41eaf25c-f698-806e-b9cd-eb0ab5d9161c",
+      "col_1": "U.S. Small Business Administration (SBA)",
+      "col_2": "https://www.youtube.com/@sbagov",
+      "col_3": "English",
+      "col_4": "Official guidance for small business owners on starting, managing, financing, and growing businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "455af25c-f698-82de-8fde-0133680a074c",
+      "col_1": "All-In Podcast",
+      "col_2": "https://www.youtube.com/@allin",
+      "col_3": "English",
+      "col_4": "Discussions with leading entrepreneurs and investors on startups, technology, venture capital, economics, politics, and business trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c18af25c-f698-82ca-bea9-81321565381f",
+      "col_1": "Google for Startups",
+      "col_2": "https://www.youtube.com/@GoogleforStartups",
+      "col_3": "English",
+      "col_4": "Startup resources, Google tools, founder education, business growth strategies, and insights from the global startup ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aefaf25c-f698-82bd-80c7-015bb9cc5d7a",
+      "col_1": "Raj Shamani",
+      "col_2": "https://www.youtube.com/@rajshamani",
+      "col_3": "English",
+      "col_4": "Figuring Out podcast featuring conversations with startup founders, business owners, investors, and influential industry leaders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "009af25c-f698-82ae-926d-81d1fcfd1315",
+      "col_1": "Harvard Business Review",
+      "col_2": "https://www.youtube.com/@harvardbusinessreview",
+      "col_3": "English",
+      "col_4": "Expert insights on business strategy, leadership, management, decision-making, and organizational growth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "479af25c-f698-8236-965e-81662247dd43",
+      "col_1": "CNBC Make It",
+      "col_2": "https://www.youtube.com/@CNBCMakeIt",
+      "col_3": "English",
+      "col_4": "Stories about successful entrepreneurs, business owners, careers, money, and how people build wealth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "abeaf25c-f698-83f1-bf5e-01bfafb6e4a3",
+      "col_1": "GaryVee",
+      "col_2": "https://www.youtube.com/@garyvee",
+      "col_3": "English",
+      "col_4": "Entrepreneurship, marketing, personal branding, social media, business trends, and practical advice on building businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "124af25c-f698-8240-a14c-01a53148ccca",
+      "col_1": "Nikhil Kamath",
+      "col_2": "https://www.youtube.com/@nikhil.kamath",
+      "col_3": "English",
+      "col_4": "Long-form conversations with startup founders, investors, business leaders, and influential personalities across industries.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "96daf25c-f698-82d5-9ec8-81bf021ebaa2",
+      "col_1": "KaashSeAkash",
+      "col_2": "https://www.youtube.com/@kaashseakash",
+      "col_3": "Hindi",
+      "col_4": "Podcasts with startup founders and investors, featuring startup journeys, business analysis, and company case studies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e0eaf25c-f698-833a-b54c-8118697f2fde",
+      "col_1": "Think School",
+      "col_2": "https://www.youtube.com/ThinkSchool",
+      "col_3": "English",
+      "col_4": "Business case studies, company analysis, startup culture, geopolitics, economics, and corporate strategy explained through storytelling.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "118af25c-f698-838e-b2e3-818ef724aca8",
+      "col_1": "a16z",
+      "col_2": "https://www.youtube.com/@a16z",
+      "col_3": "English",
+      "col_4": "Insights on technology, startups, venture capital, innovation, and building high-growth companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7e6af25c-f698-823c-a3ae-81a2f6745f6e",
+      "col_1": "Founder Thesis with Akshay Datt",
+      "col_2": "https://www.youtube.com/@founderthesis",
+      "col_3": "English",
+      "col_4": "Long-form conversations with startup founders about company-building journeys, business models, challenges, and lessons.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "692af25c-f698-823d-afb9-015adc1c55f8",
+      "col_1": "Noah Kagan",
+      "col_2": "https://www.youtube.com/@noahkagan",
+      "col_3": "English",
+      "col_4": "Actionable entrepreneurship advice, business experiments, marketing strategies, and starting businesses from scratch.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c45af25c-f698-8247-b11a-81d00e5d203c",
+      "col_1": "Indian Silicon Valley by Jivraj Singh Sachar",
+      "col_2": "https://www.youtube.com/@IndianSiliconValley",
+      "col_3": "English",
+      "col_4": "Conversations with visionary founders and industry leaders about entrepreneurial journeys, innovations, challenges, and the startup ecosystem.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e22af25c-f698-83a9-beec-0187587f5d08",
+      "col_1": "Alex Hormozi",
+      "col_2": "https://www.youtube.com/@AlexHormozi",
+      "col_3": "English",
+      "col_4": "Business growth strategies, sales, marketing, customer acquisition, offer creation, and scaling profitable businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "142af25c-f698-831c-90c8-018799978504",
+      "col_1": "Business Today",
+      "col_2": "https://www.youtube.com/@BusinessToday",
+      "col_3": "English",
+      "col_4": "Business news, corporate developments, market trends, economic updates, and interviews with business leaders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "26eaf25c-f698-821f-b219-01bca1f7f49a",
+      "col_1": "Entrepreneur India TV",
+      "col_2": "https://www.youtube.com/@EntrepreneurIndiaTV",
+      "col_3": "English",
+      "col_4": "Entrepreneur interviews, startup stories, business strategies, leadership insights, and success stories.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "196af25c-f698-834c-a662-01717f33723b",
+      "col_1": "My First Million",
+      "col_2": "https://www.youtube.com/@MyFirstMillionPod",
+      "col_3": "English",
+      "col_4": "Explores business ideas, entrepreneurial opportunities, emerging markets, and ways to build profitable businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "573af25c-f698-824b-a241-81b8d19df5b5",
+      "col_1": "Indian School of Business",
+      "col_2": "https://www.youtube.com/@isbindia",
+      "col_3": "English",
+      "col_4": "Business education, management insights, entrepreneurship, leadership, and expert discussions from ISB faculty and industry leaders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "902af25c-f698-8210-ad35-014bc8d8aef6",
+      "col_1": "Startup Archive",
+      "col_2": "https://www.youtube.com/@startuparchive_",
+      "col_3": "English",
+      "col_4": "Startup stories, founder journeys, business models, company breakdowns, and entrepreneurial lessons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd7af25c-f698-829c-9b68-81aab62d7190",
+      "col_1": "Backstage with Millionaires",
+      "col_2": "https://www.youtube.com/@backstagewithmillionaires",
+      "col_3": "English",
+      "col_4": "In-depth conversations with Indian startup founders, entrepreneurs, and investors, exploring their journeys and businesses.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f25af25c-f698-8307-adfb-01c1f96f0a17",
+      "col_1": "Fast Company",
+      "col_2": "https://www.youtube.com/@FastCompany",
+      "col_3": "English",
+      "col_4": "Covers business innovation, leadership, entrepreneurship, workplace trends, and successful companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "fa0af25c-f698-8320-921a-01761439d129",
+      "col_1": "Lapaas Voice",
+      "col_2": "https://www.youtube.com/@lapaasvoice/videos",
+      "col_3": "Hindi",
+      "col_4": "Daily startup and business news, business podcasts, startup stories, and company case studies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "634af25c-f698-829a-98d1-016d3fd9e1c9",
+      "col_1": "Inc42",
+      "col_2": "https://www.youtube.com/@Inc42",
+      "col_3": "English",
+      "col_4": "Indian startup ecosystem news, founder interviews, funding updates, business analysis, and technology trends.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "4e7af25c-f698-82a0-9927-8121cb5d5b6f",
+      "col_1": "Y Combinator",
+      "col_2": "https://www.youtube.com/@ycombinator",
+      "col_3": "English",
+      "col_4": "Videos to help you build a successful startup, covering fundraising, product development, growth, and founder advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf4af25c-f698-822f-bbbd-0166007d8f9d",
+      "col_1": "Aditya Saini",
+      "col_2": "https://www.youtube.com/@theadityasaini",
+      "col_3": "Hindi",
+      "col_4": "Detailed business analysis, startup failures, company breakdowns, and business case studies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cc0af25c-f698-8272-8578-01f762471a2c",
+      "col_1": "Codie Sanchez",
+      "col_2": "https://www.youtube.com/@CodieSanchezCT",
+      "col_3": "English",
+      "col_4": "Practical advice on buying businesses, entrepreneurship, small business ownership, and building wealth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6ebaf25c-f698-83c7-ad35-81522f70edac",
+      "col_1": "Lenny's Podcast",
+      "col_2": "https://www.youtube.com/@LennysPodcast",
+      "col_3": "English",
+      "col_4": "In-depth interviews with product leaders and growth experts covering product management, startups, and business growth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "257af25c-f698-8205-ad2a-81bdb469f854",
+      "col_1": "GrowthX",
+      "col_2": "https://www.youtube.com/@GrowthX",
+      "col_3": "English",
+      "col_4": "Startup case studies, business analysis, growth strategies, company breakdowns, and startup news.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "66faf25c-f698-826a-995b-01d9b6de5191",
+      "col_1": "U.S. Chamber of Commerce",
+      "col_2": "https://www.youtube.com/@USChamber",
+      "col_3": "English",
+      "col_4": "Business insights, policy updates, entrepreneurship resources, and guidance for American businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d6baf25c-f698-83aa-a7ee-0182b637600f",
+      "col_1": "CoolMitra",
+      "col_2": "https://www.youtube.com/@CoolMitra",
+      "col_3": "English",
+      "col_4": "Detailed business analysis, startup failures, company breakdowns, and business case studies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "021af25c-f698-8266-9abc-0180102aa09d",
+      "col_1": "Create Wealth with Sandeep Jethwani",
+      "col_2": "https://www.youtube.com/@CreateWealthwithSandeep",
+      "col_3": "English",
+      "col_4": "Podcasts with startup founders, investors, incubators, and VCs, alongside startup and business case studies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1f0af25c-f698-821a-ba04-81c461d9ba1b",
+      "col_1": "Startup Grind",
+      "col_2": "https://www.youtube.com/@StartupGrind",
+      "col_3": "English",
+      "col_4": "Global startup community featuring founder interviews, podcasts, conferences, networking, and startup-building insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19eaf25c-f698-82fb-96ed-0193f000bffb",
+      "col_1": "Greylock",
+      "col_2": "https://www.youtube.com/c/GreylockVC",
+      "col_3": "English",
+      "col_4": "Conversations with founders, technology leaders, and investors about startups, venture capital, and scaling companies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "823af25c-f698-8396-a436-01c4a98b5228",
+      "col_1": "Tim Ferriss",
+      "col_2": "https://www.youtube.com/@timferriss",
+      "col_3": "English",
+      "col_4": "Interviews with successful entrepreneurs, investors, and high performers about business, productivity, and personal growth.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ce3af25c-f698-83de-b800-017efd0554b6",
+      "col_1": "Garry Tan",
+      "col_2": "https://www.youtube.com/@GarryTan",
+      "col_3": "English",
+      "col_4": "Founder interviews, startup masterclasses, technology, AI, venture capital, and advice on building successful startups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "583af25c-f698-82c9-80cc-81329df31225",
+      "col_1": "The BarberShop with Shantanu",
+      "col_2": "https://www.youtube.com/@thebarbershopwithshantanu6670",
+      "col_3": "English",
+      "col_4": "Conversations with startup founders and business leaders about entrepreneurship, company-building, business models, and industry trends.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "388af25c-f698-8388-bf98-01071af2ea10",
+      "col_1": "SCORE Mentors",
+      "col_2": "https://www.youtube.com/@scorementors",
+      "col_3": "English",
+      "col_4": "Small business education covering business planning, marketing, financing, operations, and mentorship.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b37af25c-f698-830a-8687-01ce79458571",
+      "col_1": "FounderGyaan",
+      "col_2": "https://www.youtube.com/@FounderGyaan/videos",
+      "col_3": "Hindi",
+      "col_4": "Podcasts with startup founders, startup case studies, company analysis, and business breakdowns.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "962af25c-f698-826a-bdb8-01ce28382262",
+      "col_1": "TechCrunch",
+      "col_2": "https://www.youtube.com/@TechCrunch",
+      "col_3": "English",
+      "col_4": "Startup news, founder interviews, technology trends, venture capital, and emerging businesses.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "815af25c-f698-820f-8ef9-819de7e25529",
+      "col_1": "CA Rahul Malodia",
+      "col_2": "https://www.youtube.com/@rahulmalodiaofficial",
+      "col_3": "Hindi",
+      "col_4": "Business growth strategies, entrepreneurship, financial management, and practical advice for business owners.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "daaaf25c-f698-83bb-b141-810119d09794",
+      "col_1": "StartupGyaan",
+      "col_2": "https://www.youtube.com/@StartupGyaan",
+      "col_3": "Hindi",
+      "col_4": "Startup news, founder podcasts, business case studies, company analysis, and entrepreneurship insights.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "da9af25c-f698-836c-a1e8-816c41c318ee",
+      "col_1": "Stanford Graduate School of Business",
+      "col_2": "https://www.youtube.com/@stanfordgsb",
+      "col_3": "English",
+      "col_4": "Business education, leadership, management, entrepreneurship, and insights from Stanford faculty and industry leaders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "355af25c-f698-836c-8ee2-81a1e2a4dcb4",
+      "col_1": "First Round Capital",
+      "col_2": "https://www.youtube.com/@FirstRoundCapital",
+      "col_3": "English",
+      "col_4": "Startup advice, founder interviews, company-building strategies, and insights from experienced operators and investors.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5e8af25c-f698-838c-ae25-01526bff8ccf",
+      "col_1": "Valuetainment",
+      "col_2": "https://www.youtube.com/@VALUETAINMENT",
+      "col_3": "English",
+      "col_4": "Entrepreneurship, capitalism, business education, leadership, finance, and interviews with successful entrepreneurs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "718af25c-f698-82fd-a2fe-81d3dc42bd6f",
+      "col_1": "Startup Savant",
+      "col_2": "https://www.youtube.com/@StartupSavantTRUiC",
+      "col_3": "English",
+      "col_4": "Educational content for aspiring entrepreneurs covering startup ideas, business formation, planning, and launching.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ebfaf25c-f698-820d-958a-81cf41e74df6",
+      "col_1": "Entrepreneur",
+      "col_2": "https://www.youtube.com/@entrepreneur",
+      "col_3": "English",
+      "col_4": "Business ideas, entrepreneurship trends, expert advice, startup guidance, and growth strategies for small business owners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d32af25c-f698-833a-bb04-01aaa324da0e",
+      "col_1": "Startup Stories",
+      "col_2": "https://www.youtube.com/@StartupStoriesTV",
+      "col_3": "English",
+      "col_4": "Stories of entrepreneurs and startups, covering business journeys, challenges, growth strategies, and success stories.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f84af25c-f698-8248-b7e9-0107edd3abf0",
+      "col_1": "NPR",
+      "col_2": "https://www.youtube.com/@NPR",
+      "col_3": "English",
+      "col_4": "News, interviews, and stories covering business, economics, innovation, technology, and entrepreneurs.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d5caf25c-f698-8399-bc7a-01dd7f46816f",
+      "col_1": "Startup India",
+      "col_2": "https://www.youtube.com/@startupindiaofficial",
+      "col_3": "English",
+      "col_4": "Government-backed startup ecosystem updates, entrepreneurship initiatives, funding schemes, startup programs, and founder resources.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0c8af25c-f698-8271-8250-81f289902115",
+      "col_1": "Slidebean",
+      "col_2": "https://www.youtube.com/@slidebean",
+      "col_3": "English",
+      "col_4": "Startup news, founder interviews, business case studies, company analysis, and pitch deck and fundraising guidance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aeaf25c-f698-8311-8fb2-81f51a63a891",
+      "col_1": "Stanford eCorner",
+      "col_2": "https://www.youtube.com/@ecorner",
+      "col_3": "English",
+      "col_4": "Founder stories and expert talks on entrepreneurship, startup innovation, leadership, and business strategy.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9c8af25c-f698-8338-959a-81c7805478be",
+      "col_1": "Startup Authority",
+      "col_2": "https://www.youtube.com/@Startupauthority",
+      "col_3": "Hindi",
+      "col_4": "Entrepreneurship education, startup guidance, business ideas, funding insights, and company-building advice.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c86af25c-f698-82c3-bd4f-81e26cba919f",
+      "col_1": "This Week in Startups",
+      "col_2": "https://www.youtube.com/@startups",
+      "col_3": "English",
+      "col_4": "Jason Calacanis covers startups, technology, venture capital, markets, media, and emerging business trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "716af25c-f698-82c9-a6da-81295c27f37d",
+      "col_1": "Sahil Khanna",
+      "col_2": "https://www.youtube.com/@IntellectualIndies",
+      "col_3": "Hindi",
+      "col_4": "Startup and business case studies, company analysis, entrepreneurship lessons, and founder conversations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c81af25c-f698-822c-9263-8103c11910e1",
+      "col_1": "Young Entrepreneurs Forum",
+      "col_2": "https://www.youtube.com/@Youngentrepreneursforum",
+      "col_3": "English",
+      "col_4": "Entrepreneur interviews, business education, startup advice, and practical lessons for aspiring business owners.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

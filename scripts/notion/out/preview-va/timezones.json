@@ -1,0 +1,124 @@
+{
+  "slug": "timezones",
+  "notionId": "608af25c-f698-8306-a04e-81ec924f2625",
+  "dbId": "4bbaf25c-f698-8224-be2b-819a2f000142",
+  "pageId": "d6b1c2de-5ce8-491f-9a7a-7b729c711081",
+  "pageTitle": "International time zone converters",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "36aaf25c-f698-827f-a44f-8195793fdc23",
+      "col_1": "timeanddate Time Zone Converter",
+      "col_2": "https://www.timeanddate.com/worldclock/converter.html",
+      "col_3": "Converts a selected date and time across multiple cities while accounting for daylight-saving changes. Time and Date",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a6af25c-f698-8265-8b26-816565d1ae05",
+      "col_1": "Savvy Time",
+      "col_2": "https://savvytime.com/converter",
+      "col_3": "Converts times between cities and time zones.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d07af25c-f698-83d1-b818-81dfe0cb0853",
+      "col_1": "24timezones",
+      "col_2": "https://24timezones.com/",
+      "col_3": "Provides world clocks, time-zone maps, and location-based time information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4aaf25c-f698-82f9-9f33-013d02d8a27f",
+      "col_1": "Every Time Zone",
+      "col_2": "https://everytimezone.com/",
+      "col_3": "Visualizes time differences across regions to make scheduling easier.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce6af25c-f698-832b-b87c-0112a1478175",
+      "col_1": "Time.is",
+      "col_2": "https://time.is/",
+      "col_3": "Displays local time and time differences for locations worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5bdaf25c-f698-83d0-9a15-813523ad660f",
+      "col_1": "World Time Buddy",
+      "col_2": "https://www.worldtimebuddy.com/",
+      "col_3": "Compares working hours across locations and helps identify overlapping time slots.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c5af25c-f698-839f-bab5-01ec8e0fb8f3",
+      "col_1": "Google Search time converter",
+      "col_2": "https://www.google.com/search?q=time+zone+converter",
+      "col_3": "Quick way to check time differences and convert times between locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-822f-af34-819ee8b41bd5",
+      "col_1": "WorldTimeServer",
+      "col_2": "https://www.worldtimeserver.com/",
+      "col_3": "Provides world clocks, time-zone information, and time conversions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

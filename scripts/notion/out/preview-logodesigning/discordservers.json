@@ -1,0 +1,110 @@
+{
+  "slug": "discordservers",
+  "notionId": "eadaf25c-f698-83ca-9261-81eb16d07630",
+  "dbId": "28baf25c-f698-82ea-93c1-8120445896af",
+  "pageId": "1ad053a7-a5ad-4fe7-b11c-09eac179d004",
+  "pageTitle": "Discord Servers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e77af25c-f698-8314-80c6-016af99c59fe",
+      "col_1": "Creative Hub",
+      "col_2": "https://discord.com/invite/edit-hub-755834899537199184",
+      "col_3": "Covers graphic design, video editing, branding, logos, and other creative fields, with feedback, portfolios, jobs, and events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "543af25c-f698-8365-a969-8139d8a6ab11",
+      "col_1": "SuperHi",
+      "col_2": "https://discord.com/invite/superhi",
+      "col_3": "Focuses on web design, creative coding, and digital creativity, with useful discussions around visual design, typography, and creative careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ddaf25c-f698-83d1-ad6b-81397cb6dd71",
+      "col_1": "Friends of Figma",
+      "col_2": "https://discord.com/invite/figma",
+      "col_3": "Figma-focused community covering visual design, UI, typography, design workflows, networking, and community events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f1af25c-f698-8340-adea-814383f1619b",
+      "col_1": "Adobe Creative Career",
+      "col_2": "https://discord.com/invite/acc",
+      "col_3": "Events, networking, career advice, and opportunities for graphic, logo, typography, and other creative professionals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e61af25c-f698-8232-ba19-8181697a5448",
+      "col_1": "Design Buddies",
+      "col_2": "https://discord.com/invite/designbuddies",
+      "col_3": "Design challenges, portfolio reviews, mentorship, and networking for logo, graphic, typography, and UI designers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-825c-bf55-017f486683f5",
+      "col_1": "Nitro Design",
+      "col_2": "https://discord.com/invite/TXYvhq8",
+      "col_3": "A large digital creativity community for sharing logos, graphic work, visual assets, resources, feedback, and networking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,324 @@
+{
+  "slug": "ytube",
+  "notionId": "375af25c-f698-827a-a940-8111248b87da",
+  "dbId": "f58af25c-f698-8242-b387-811d060542b6",
+  "pageId": "b38c6efb-5242-48e4-aafc-2e9d92c06398",
+  "pageTitle": "YouTube Channel",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 30,
+      "total": 30,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b7faf25c-f698-8304-a69f-8119a737dc40",
+      "col_1": "Programming with Mosh",
+      "col_2": "https://www.youtube.com/@programmingwithmosh",
+      "col_3": "English",
+      "col_4": "Programming courses covering JavaScript, React, C#, and development fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "124af25c-f698-835e-8b1d-8167cac08b01",
+      "col_1": "Academind",
+      "col_2": "https://www.youtube.com/@academind",
+      "col_3": "English",
+      "col_4": "Web, JavaScript, React, and cross-platform development courses and tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cdaf25c-f698-8333-9a31-81dabdf7ca3f",
+      "col_1": "Traversy Media",
+      "col_2": "https://www.youtube.com/@TraversyMedia",
+      "col_3": "English",
+      "col_4": "Web and JavaScript development tutorials relevant to hybrid and cross-platform apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "665af25c-f698-83c4-93b2-815e087b4d9f",
+      "col_1": "Ionic",
+      "col_2": "https://www.youtube.com/@Ionicframework",
+      "col_3": "English",
+      "col_4": "Official Ionic channel covering cross-platform app development and framework tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "575af25c-f698-82d8-99c8-8173bd38aac6",
+      "col_1": "Kodeco",
+      "col_2": "https://www.youtube.com/@Kodeco",
+      "col_3": "English",
+      "col_4": "Mobile development education covering iOS, Android, Flutter, and software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c47af25c-f698-83be-927c-01279ca50d8a",
+      "col_1": "JavaScript Mastery",
+      "col_2": "https://www.youtube.com/@javascriptmastery",
+      "col_3": "English",
+      "col_4": "Full-stack and React-based development tutorials including mobile development projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d6af25c-f698-820b-9e42-0114d209af3e",
+      "col_1": "CodeWithMitch",
+      "col_2": "https://www.youtube.com/@CodingWithMitch",
+      "col_3": "English",
+      "col_4": "Mobile development tutorials covering Android, Kotlin, and related technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "271af25c-f698-83ef-9557-81c57b3092d8",
+      "col_1": "Catalin Miron",
+      "col_2": "https://www.youtube.com/@catalinmiron",
+      "col_3": "English",
+      "col_4": "React Native tutorials focused on UI, animations, and interactive mobile experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b1af25c-f698-826c-bbe7-81e67ddcf109",
+      "col_1": "CodeWithChris",
+      "col_2": "https://www.youtube.com/@CodeWithChris",
+      "col_3": "English",
+      "col_4": "Mobile app development tutorials covering iOS, Swift, and app development fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "105af25c-f698-83f8-9ce7-81a3951e9e4d",
+      "col_1": "notJust.dev",
+      "col_2": "https://www.youtube.com/@notjustdev",
+      "col_3": "English",
+      "col_4": "React Native and Expo tutorials with complete mobile application projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f7af25c-f698-82ea-8cad-817b97d8631f",
+      "col_1": "James Montemagno",
+      "col_2": "https://www.youtube.com/@JamesMontemagno",
+      "col_3": "English",
+      "col_4": "Mobile and cross-platform development tutorials focused on .NET MAUI and Xamarin.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02baf25c-f698-82e7-afc6-0178611bcfe0",
+      "col_1": "William Candillon",
+      "col_2": "https://www.youtube.com/@wcandillon",
+      "col_3": "English",
+      "col_4": "Advanced React Native tutorials focused on animations, UI, and mobile experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "803af25c-f698-82b7-a116-01bbb4b002df",
+      "col_1": ".NET",
+      "col_2": "https://www.youtube.com/@dotnet",
+      "col_3": "English",
+      "col_4": "Official Microsoft .NET channel covering .NET development and cross-platform technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97caf25c-f698-8257-8751-01453fe2c162",
+      "col_1": "Expo",
+      "col_2": "https://www.youtube.com/@ExpoDevelopers",
+      "col_3": "English",
+      "col_4": "Expo and React Native tutorials, announcements, and developer education.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb5af25c-f698-83f8-8ac9-01791964eaff",
+      "col_1": "Philipp Lackner",
+      "col_2": "https://www.youtube.com/@PhilippLackner",
+      "col_3": "English",
+      "col_4": "Android, Kotlin, Jetpack Compose, and Kotlin Multiplatform development tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b4af25c-f698-82cb-a9fc-01ab03fb4281",
+      "col_1": "Vandad Nahavandipoor",
+      "col_2": "https://www.youtube.com/@VandadNP",
+      "col_3": "English",
+      "col_4": "Mobile development tutorials covering Flutter, Dart, Swift, and cross-platform concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e5daf25c-f698-8241-8b8c-01ce3ca25daa",
+      "col_1": "Kotlin",
+      "col_2": "https://www.youtube.com/@Kotlin",
+      "col_3": "English",
+      "col_4": "Official Kotlin channel covering Kotlin, Kotlin Multiplatform, and developer technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b7af25c-f698-8219-8ae4-01c2f44731e6",
+      "col_1": "Reso Coder",
+      "col_2": "https://www.youtube.com/@ResoCoder",
+      "col_3": "English",
+      "col_4": "Flutter and Dart tutorials focused on clean architecture and advanced development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f7af25c-f698-8311-b363-81ca906f5b43",
+      "col_1": "Fireship",
+      "col_2": "https://www.youtube.com/@Fireship",
+      "col_3": "English",
+      "col_4": "Concise videos covering modern development technologies, frameworks, and platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f59af25c-f698-8207-9338-01d8e925613f",
+      "col_1": "FilledStacks",
+      "col_2": "https://www.youtube.com/@FilledStacks",
+      "col_3": "English",
+      "col_4": "Flutter tutorials covering architecture, state management, and production app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "53caf25c-f698-83bf-bc55-01bc5077cf17",
+      "col_1": "Code With Andrea",
+      "col_2": "https://www.youtube.com/@CodeWithAndrea",
+      "col_3": "English",
+      "col_4": "Flutter and Dart tutorials focused on practical app development and architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58aaf25c-f698-828e-b409-014a6cde8069",
+      "col_1": "Rivaan Ranawat",
+      "col_2": "https://www.youtube.com/@RivaanRanawat",
+      "col_3": "English",
+      "col_4": "Flutter Video Tutorials | Design Pattern | State Management",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26daf25c-f698-83d9-9adb-8114935ff374",
+      "col_1": "William Candillon",
+      "col_2": "https://www.youtube.com/@wcandillon",
+      "col_3": "English",
+      "col_4": "Full React Native Tutorials | Podcast | Projects |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "452af25c-f698-8297-8d05-012492406fa6",
+      "col_1": "Flutter Mapp",
+      "col_2": "https://www.youtube.com/@FlutterMapp",
+      "col_3": "English",
+      "col_4": "This YouTube Channel has videos on Flutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f54af25c-f698-8253-9a99-81f6d737e678",
+      "col_1": "The Flutter Way",
+      "col_2": "https://www.youtube.com/@TheFlutterWay",
+      "col_3": "Only Music",
+      "col_4": "Learn how to become an expert flutter developer and land your next dream job",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adeaf25c-f698-8301-ba95-81cb98baf3e1",
+      "col_1": "Flutter",
+      "col_2": "https://www.youtube.com/@flutterdev",
+      "col_3": "English",
+      "col_4": "Official Flutter YouTube channel | Best practices about the Flutter SDK",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfbaf25c-f698-82cd-a97b-011ee691d025",
+      "col_1": "Net Ninja",
+      "col_2": "https://www.youtube.com/@NetNinja",
+      "col_3": "English",
+      "col_4": "Node.js | React | Vue.js | Firebase | MongoDB | HTML & CSS | PHP & MySQL | React Native | Flutter | Open AI | SolidJS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71caf25c-f698-8251-9ad6-018bda376ca2",
+      "col_1": "Dbestech",
+      "col_2": "https://www.youtube.com/@dbestech",
+      "col_3": "English",
+      "col_4": "Dbestech is a YouTube channel that focuses on cross-platform app development using frameworks like React Native and Flutter.\nThe tutorials provide insights into building mobile apps that can run on both Android and iOS platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26faf25c-f698-838f-8956-013662b19535",
+      "col_1": "Smartherd",
+      "col_2": "https://www.youtube.com/@smartherd",
+      "col_3": "English",
+      "col_4": "Tutorials Videos on Android | Kotline | Dart | Flutter | Typescript | Jetpack",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c0af25c-f698-83fc-9f9e-81b048bb66f4",
+      "col_1": "Reso Coder",
+      "col_2": "https://www.youtube.com/@ResoCoder",
+      "col_3": "English",
+      "col_4": "Learn how to develop for cross-platform mobile & web. | On Reso Coder, you can find structured Flutter tutorials built to convey the message. Every video tutorial is supported with a written blog post, so that you can also learn on your own pace.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

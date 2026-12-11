@@ -1,0 +1,131 @@
+{
+  "slug": "apiclients",
+  "notionId": "ff6af25c-f698-83e3-bd63-01172d37da10",
+  "dbId": "29daf25c-f698-8233-a51d-811027c812bd",
+  "pageId": "9a2cbbfe-2e68-4004-8c89-28b07895e805",
+  "pageTitle": "REST API Clients & Networking Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "aefaf25c-f698-82c5-9e16-0126292cbcb6",
+      "col_1": "Moshi",
+      "col_2": "https://github.com/square/moshi",
+      "col_3": "JSON serialization and deserialization library for Java and Kotlin. Commonly used with Retrofit to convert API responses into application models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c02af25c-f698-82c0-8934-81a5becc0794",
+      "col_1": "Ktor Client",
+      "col_2": "https://ktor.io/docs/client-create-and-configure.html",
+      "col_3": "Kotlin-first asynchronous HTTP client built around coroutines and configurable plugins. Supports JSON serialization and multiple engines, making it useful for Kotlin Multiplatform projects too.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9fdaf25c-f698-8259-a6a1-816bf8d63f8d",
+      "col_1": "Retrofit Kotlin Serialization Converter",
+      "col_2": "https://github.com/JakeWharton/retrofit2-kotlinx-serialization-converter",
+      "col_3": "Connects Retrofit to kotlinx.serialization for Kotlin-based JSON parsing. Useful if your project already uses Kotlin serialization rather than another JSON converter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d78af25c-f698-8302-8446-018846cd233c",
+      "col_1": "Jackson",
+      "col_2": "https://github.com/FasterXML/jackson",
+      "col_3": "Widely used JSON processing ecosystem supporting data binding and multiple data formats. An option for projects that already use Jackson-compatible models or serialization conventions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c45af25c-f698-836f-8211-81d272e3f2d0",
+      "col_1": "OkHttp",
+      "col_2": "https://square.github.io/okhttp/",
+      "col_3": "HTTP client with connection pooling, caching, TLS, interceptors, and WebSocket support. Works independently or underneath Retrofit when you need detailed control over HTTP behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a0af25c-f698-83b2-b3c7-81469b5062ef",
+      "col_1": "Android HttpsURLConnection",
+      "col_2": "https://developer.android.com/develop/connectivity/network-ops/connecting",
+      "col_3": "Built-in platform API for HTTPS requests, streaming, timeouts, and connection management. Useful when you want platform-provided networking without adding a third-party HTTP client.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-82a4-8bab-81c35af556bd",
+      "col_1": "Retrofit",
+      "col_2": "https://square.github.io/retrofit/",
+      "col_3": "Type-safe HTTP client built on OkHttp. Defines API endpoints using Kotlin or Java interfaces and supports converters for JSON and other formats. A leading choice for conventional Android REST APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd2af25c-f698-8319-9d6e-810f34e0c676",
+      "col_1": "kotlinx.serialization",
+      "col_2": "https://kotlinlang.org/docs/serialization.html",
+      "col_3": "Kotlin serialization framework with JSON support and compile-time serialization code generation. A good fit for Kotlin-first apps and Ktor Client integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ebaf25c-f698-829b-a7c5-01c7ac99ddcb",
+      "col_1": "Volley",
+      "col_2": "https://google.github.io/volley/",
+      "col_3": "Android networking library with request queuing, prioritization, caching, and cancellation. Suitable for apps that need centralized management of multiple network requests.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

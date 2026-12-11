@@ -1,0 +1,138 @@
+{
+  "slug": "cataloging",
+  "notionId": "750af25c-f698-83f8-a911-81b556388145",
+  "dbId": "3b8af25c-f698-83a5-83da-818b1207683c",
+  "pageId": "d8fcd3da-1ba2-4af6-b7cf-c55f375758fb",
+  "pageTitle": "Photo catalog and library management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f89af25c-f698-8230-93f9-011dfe8f031b",
+      "col_1": "Photo Supreme",
+      "col_2": "https://www.idimager.com/",
+      "col_3": "Dedicated digital asset catalog for large, long-term photo archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57caf25c-f698-8265-862b-81f1327eea05",
+      "col_1": "Excire Foto",
+      "col_2": "https://excire.com/en/excire-foto/",
+      "col_3": "Desktop photo management with AI-powered content search and automatic keywording. Excire",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47faf25c-f698-836b-bb39-0167c0ac31fc",
+      "col_1": "darktable",
+      "col_2": "https://www.darktable.org/",
+      "col_3": "Open-source RAW workflow with image organization, tagging, and collection tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d53af25c-f698-83a9-a8e6-01e6a46ea3e6",
+      "col_1": "Capture One",
+      "col_2": "https://www.captureone.com/",
+      "col_3": "Organizes work through catalogs and project-based sessions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c7af25c-f698-82d7-84e1-815b2075095e",
+      "col_1": "Mylio Photos",
+      "col_2": "https://mylio.com/",
+      "col_3": "Organizes photo libraries across devices with local-first storage and optional syncing. support.mylio.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5faf25c-f698-82d1-b94b-01bd6c677999",
+      "col_1": "XnView MP",
+      "col_2": "https://www.xnview.com/en/xnview/",
+      "col_3": "Cross-platform image browser and organizer with extensive format and metadata support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c0af25c-f698-8366-84e8-8171db9e66b1",
+      "col_1": "ACDSee Photo Studio",
+      "col_2": "https://www.acdsee.com/",
+      "col_3": "Combines photo browsing, cataloging, keywording, and image management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "04baf25c-f698-838c-83ef-81d2397b9f64",
+      "col_1": "digiKam",
+      "col_2": "https://www.digikam.org/",
+      "col_3": "Free, open-source photo manager with albums, tags, metadata, and advanced search. About+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cdaf25c-f698-82c5-97e8-0109c4e0d3a1",
+      "col_1": "Adobe Lightroom Classic",
+      "col_2": "https://www.adobe.com/products/photoshop-lightroom-classic.html",
+      "col_3": "Catalogs large photo libraries with collections, ratings, keywords, and metadata filters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-83fe-85a6-8194568df9b2",
+      "col_1": "Adobe Bridge",
+      "col_2": "https://www.adobe.com/products/bridge.html",
+      "col_3": "Browses and organizes files across folders, with metadata panels and batch tools.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "domains",
+  "notionId": "050af25c-f698-8246-9141-01e635ca8e8b",
+  "dbId": "7afaf25c-f698-8266-87a7-01a531aeac1b",
+  "pageId": "1effcb9a-15ab-41a4-ad59-4895a527a720",
+  "pageTitle": "Domains & DNS Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eb0af25c-f698-8284-937e-81a7333bf6de",
+      "col_1": "Google Cloud DNS",
+      "col_2": "https://cloud.google.com/dns",
+      "col_3": "Managed DNS service for connecting domains to websites and cloud infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c4af25c-f698-8323-85cd-011b27d545bb",
+      "col_1": "Azure DNS",
+      "col_2": "https://azure.microsoft.com/en-us/products/dns",
+      "col_3": "Managed DNS hosting for domains and applications running on Microsoft Azure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2abaf25c-f698-8375-9b3d-8172faff6495",
+      "col_1": "Amazon Route 53",
+      "col_2": "https://aws.amazon.com/route53/",
+      "col_3": "Scalable DNS hosting and domain registration services for websites using AWS infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03eaf25c-f698-83ba-bb02-01081229d380",
+      "col_1": "Gandi",
+      "col_2": "https://www.gandi.net/",
+      "col_3": "Domain registration and DNS management for websites and online businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a83af25c-f698-8385-8867-818a3cb6a5d9",
+      "col_1": "Dynadot",
+      "col_2": "https://www.dynadot.com/",
+      "col_3": "Domain registration, bulk domain management, DNS settings, and domain marketplace features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8daf25c-f698-82ad-9557-014c13ad91fe",
+      "col_1": "GoDaddy",
+      "col_2": "https://www.godaddy.com/",
+      "col_3": "Domain registration, DNS settings, domain transfers, and related website services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "331af25c-f698-825c-96f9-019c8e402de4",
+      "col_1": "IntoDNS",
+      "col_2": "https://intodns.com/",
+      "col_3": "Diagnoses common DNS configuration issues, including nameserver and mail-record problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e5af25c-f698-83cd-9781-815b2aa4d90d",
+      "col_1": "Spaceship",
+      "col_2": "https://www.spaceship.com/",
+      "col_3": "Domain registration and management with DNS and website connection tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "112af25c-f698-82c1-881b-81b25b219898",
+      "col_1": "DNSChecker",
+      "col_2": "https://dnschecker.org/",
+      "col_3": "Checks DNS record propagation across locations and helps troubleshoot domain configuration changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "309af25c-f698-82f2-9d9c-016f1c33d7f0",
+      "col_1": "Porkbun",
+      "col_2": "https://porkbun.com/",
+      "col_3": "Domain registration with DNS management, URL forwarding, and email-related services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed9af25c-f698-825f-bb73-01e2356c2057",
+      "col_1": "Hurricane Electric Free DNS",
+      "col_2": "https://dns.he.net/",
+      "col_3": "Free DNS hosting for managing DNS records across supported domains.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42caf25c-f698-831a-9582-0194cd7f0215",
+      "col_1": "Namecheap",
+      "col_2": "https://www.namecheap.com/",
+      "col_3": "Domain registration, DNS configuration, domain privacy options, and renewals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "689af25c-f698-827a-bf46-012ee7050fd8",
+      "col_1": "DNS Made Easy",
+      "col_2": "https://dnsmadeeasy.com/",
+      "col_3": "Managed DNS services focused on DNS reliability, performance, and monitoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcdaf25c-f698-82ab-9f2e-01be510e8000",
+      "col_1": "Cloudflare Registrar",
+      "col_2": "https://www.cloudflare.com/products/registrar/",
+      "col_3": "Domain registration with DNS management and domain security features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 14
+}

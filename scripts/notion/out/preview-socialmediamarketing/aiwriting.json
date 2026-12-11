@@ -1,0 +1,138 @@
+{
+  "slug": "aiwriting",
+  "notionId": "d6daf25c-f698-837f-985a-01c2da4544a2",
+  "dbId": "e1baf25c-f698-835b-84b7-81a3d821c5e8",
+  "pageId": "d0ab8fbe-665c-4063-af8e-32622bd5a25b",
+  "pageTitle": "AI writing assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fe0af25c-f698-82f0-9128-010042d0a03d",
+      "col_1": "ChatGPT",
+      "col_2": "https://chatgpt.com/",
+      "col_3": "Brainstorm campaigns, generate captions, rewrite copy, develop content angles, and adapt messages to specific audiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-8279-8755-0171387c7b85",
+      "col_1": "Claude",
+      "col_2": "https://claude.ai/",
+      "col_3": "Assist with long-form briefs, tone-sensitive copy, editing, and transforming source material into social posts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f77af25c-f698-83ce-be22-011386f2554e",
+      "col_1": "Google Gemini",
+      "col_2": "https://gemini.google.com/",
+      "col_3": "Generate ideas, draft captions, rewrite text, and assist with marketing copy and content planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b37af25c-f698-82ef-b2b8-814ee469479a",
+      "col_1": "Grammarly",
+      "col_2": "https://www.grammarly.com/",
+      "col_3": "Combine writing assistance with proofreading, tone suggestions, and rewriting features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "337af25c-f698-831a-8add-016bc755c74f",
+      "col_1": "Rytr",
+      "col_2": "https://rytr.me/",
+      "col_3": "Lightweight AI writing assistant for captions, short posts, and other marketing copy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-83d2-a422-816f71ce4f8a",
+      "col_1": "Writesonic",
+      "col_2": "https://writesonic.com/",
+      "col_3": "Generate and refine marketing copy, social posts, and other content with AI assistance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c11af25c-f698-83de-a0ea-01ce783a66e0",
+      "col_1": "Writer",
+      "col_2": "https://writer.com/",
+      "col_3": "Enterprise-oriented AI writing and brand-governance platform for consistent messaging across teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8baf25c-f698-8356-9e9c-81ddffe787b7",
+      "col_1": "Anyword",
+      "col_2": "https://anyword.com/",
+      "col_3": "Create marketing copy variations and support audience-focused messaging decisions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95faf25c-f698-8226-8bb6-81f04b0e8ba7",
+      "col_1": "Jasper",
+      "col_2": "https://www.jasper.ai/",
+      "col_3": "Marketing-focused AI writing with brand voice and campaign-oriented features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "047af25c-f698-83a0-aa0d-81ae41bd3d48",
+      "col_1": "Copy.ai",
+      "col_2": "https://www.copy.ai/",
+      "col_3": "AI copywriting and repeatable workflows for producing marketing and social content.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

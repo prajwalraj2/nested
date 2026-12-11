@@ -1,0 +1,124 @@
+{
+  "slug": "classicalforecasting",
+  "notionId": "205af25c-f698-83cd-b009-0171f4f753ab",
+  "dbId": "426af25c-f698-8215-9fde-8103cb7aa523",
+  "pageId": "95282b4d-60d9-42d9-8497-26e70c0198f2",
+  "pageTitle": "Classical Forecasting Models",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "adeaf25c-f698-83d2-9656-01777eec1707",
+      "col_1": "pmdarima",
+      "col_2": "https://alkaline-ml.com/pmdarima/",
+      "col_3": "Automated ARIMA order selection and seasonal ARIMA workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "710af25c-f698-8377-aa54-01c6aaa6cec7",
+      "col_1": "statsmodels",
+      "col_2": "https://www.statsmodels.org/",
+      "col_3": "Implements ARIMA, SARIMAX, exponential smoothing, state-space models, and related statistical methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b82af25c-f698-83c6-9788-818324a5a65f",
+      "col_1": "sktime",
+      "col_2": "https://www.sktime.net/",
+      "col_3": "Provides a common interface to many classical forecasting estimators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de6af25c-f698-83e6-ba7e-014b51b6a142",
+      "col_1": "R forecast",
+      "col_2": "https://pkg.robjhyndman.com/forecast/",
+      "col_3": "ARIMA, ETS, TBATS, Theta, and other established forecasting methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ebaf25c-f698-83e4-8a2d-81df35cb77f9",
+      "col_1": "fable",
+      "col_2": "https://fable.tidyverts.org/",
+      "col_3": "Tidy R framework for statistical time-series forecasting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "152af25c-f698-824c-b5c3-8130549f94dc",
+      "col_1": "smooth",
+      "col_2": "https://cran.r-project.org/package=smooth",
+      "col_3": "R package for state-space exponential smoothing and related forecasting models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3faf25c-f698-825b-abd5-819b4b844b07",
+      "col_1": "Prophet",
+      "col_2": "https://github.com/facebook/prophet",
+      "col_3": "Additive trend and seasonality models, suitable for many business forecasting tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bf4af25c-f698-83ef-a2aa-013a741a6c38",
+      "col_1": "Nixtla StatsForecast",
+      "col_2": "https://github.com/Nixtla/statsforecast",
+      "col_3": "Efficient AutoARIMA, ETS, Theta, seasonal-naive, and other statistical forecasting models.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

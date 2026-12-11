@@ -1,0 +1,229 @@
+{
+  "slug": "competitorproducts",
+  "notionId": "41faf25c-f698-805e-bee5-d0b96c4b4570",
+  "dbId": "b71af25c-f698-821f-b138-01da60c5115d",
+  "pageId": "2633ff4e-9454-4f61-b521-aa9258b3e7f2",
+  "pageTitle": "Best-Selling Product & Competitor Product Research",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 23 values are URLs",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "316af25c-f698-8349-813e-016676082579",
+      "col_1": "Google Shopping",
+      "col_2": "https://shopping.google.com/",
+      "col_3": "Compare retail offers and product positioning across sellers in supported markets.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9daaf25c-f698-8223-a703-012edbc2a8a1",
+      "col_1": "eBay",
+      "col_2": "https://www.ebay.com/",
+      "col_3": "Explore product listings, niche collectibles, pricing, and completed or sold-item research where available.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1baaf25c-f698-8238-b629-812a5cf199b0",
+      "col_1": "Etsy",
+      "col_2": "https://www.etsy.com/",
+      "col_3": "Research handmade, personalized, craft, and niche lifestyle products. Its usefulness depends on your intended market and fulfillment model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "763af25c-f698-8241-a788-016ff2647fa2",
+      "col_1": "AJIO",
+      "col_2": "https://www.ajio.com/",
+      "col_3": "Investigate fashion and lifestyle assortments, price positioning, and product presentation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "13baf25c-f698-8256-b026-017301d0340e",
+      "col_1": "TikTok Shop US",
+      "col_2": "https://shop.tiktok.com/us",
+      "col_3": "Browse products, categories, reviews, and creator-led shopping content to identify items gaining visibility on TikTok Shop. Useful for comparing product positioning and presentation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a2baf25c-f698-820f-aa32-81d9afec173d",
+      "col_1": "Myntra",
+      "col_2": "https://www.myntra.com/",
+      "col_3": "Research fashion, apparel, footwear, accessories, and related product trends.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "755af25c-f698-8310-a828-01556c13d978",
+      "col_1": "AliExpress",
+      "col_2": "https://www.aliexpress.com/",
+      "col_3": "Search products and sort or filter listings where available to examine order counts, reviews, supplier offers, and competing product variations. Treat order counts as a signal, not proof of current US demand.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "936af25c-f698-82bd-8492-817787e32c4c",
+      "col_1": "Meesho",
+      "col_2": "https://www.meesho.com/",
+      "col_3": "Explore price-sensitive product categories, catalog presentation, and consumer-oriented product trends in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "57eaf25c-f698-8225-8291-81dfea12d4a9",
+      "col_1": "Google Shopping",
+      "col_2": "https://www.google.com/shopping",
+      "col_3": "Compare products, retailers, prices, and offers across online stores. Helps assess competing offers and the price range customers may encounter when shopping for a product.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "315af25c-f698-834f-af97-0146b795ce6a",
+      "col_1": "Flipkart",
+      "col_2": "https://www.flipkart.com/",
+      "col_3": "Research Indian product categories, price ranges, competing listings, product reviews, and customer expectations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9abaf25c-f698-83f5-93ba-817884c6198d",
+      "col_1": "Etsy Bestsellers & Popular Items",
+      "col_2": "https://www.etsy.com/",
+      "col_3": "Search relevant product niches and inspect popular listings, pricing, reviews, and product presentation. Most useful for personalized goods, gifts, crafts, décor, and distinctive product niches.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9a9af25c-f698-823b-8c32-01357903afa8",
+      "col_1": "Amazon India Most Wished For",
+      "col_2": "https://www.amazon.in/gp/most-wished-for",
+      "col_3": "Explore products frequently added to wish lists as an additional interest signal.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ff8af25c-f698-823c-be63-01a0aa79d125",
+      "col_1": "Walmart Best Sellers",
+      "col_2": "https://www.walmart.com/browse/best-sellers/0",
+      "col_3": "Explore popular products on Walmart's US marketplace to compare category demand, competing offers, and retail price positioning.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "93aaf25c-f698-831d-9ca2-01ce1803251f",
+      "col_1": "Amazon India New Releases",
+      "col_2": "https://www.amazon.in/gp/new-releases",
+      "col_3": "Discover newly released products and observe new entries in different categories.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "608af25c-f698-83a2-a4b0-817e8f539ae3",
+      "col_1": "eBay Product Research (formerly Terapeak)",
+      "col_2": "https://www.ebay.com/sellercenter/growth/ebay-research-tools",
+      "col_3": "Analyzes historical eBay sales, sold prices, shipping costs, sell-through rates, and seller competition. Particularly useful for checking whether products have demonstrated actual marketplace sales. eBay+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "693af25c-f698-8235-8324-81cbca7c8536",
+      "col_1": "Amazon India Movers & Shakers",
+      "col_2": "https://www.amazon.in/gp/movers-and-shakers",
+      "col_3": "Find products with notable changes in sales rank, where the relevant pages and categories are available.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c78af25c-f698-8221-be27-8148067df680",
+      "col_1": "Amazon Product Opportunity Explorer",
+      "col_2": "https://sell.amazon.com/tools/product-opportunity-explorer",
+      "col_3": "Provides Amazon marketplace insights into product niches, customer searches, purchasing behavior, and competition. Access and available features may depend on seller eligibility.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6c4af25c-f698-82fc-8b5f-01d7ef10b94f",
+      "col_1": "Amazon India Best Sellers",
+      "col_2": "https://www.amazon.in/gp/bestsellers",
+      "col_3": "Explore popular products and category rankings across Amazon.in.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "294af25c-f698-825f-9b6b-01d3cf509a33",
+      "col_1": "Amazon Hot New Releases",
+      "col_2": "https://www.amazon.com/gp/new-releases",
+      "col_3": "Shows popular new releases across product categories. Helps identify recently launched products gaining traction.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c7eaf25c-f698-83ba-acff-815c17ddcfff",
+      "col_1": "Amazon Movers & Shakers",
+      "col_2": "https://www.amazon.com/gp/movers-and-shakers",
+      "col_3": "Highlights products with significant gains in sales rank. Useful for identifying products receiving a sudden increase in marketplace attention.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "983af25c-f698-8379-8b1f-811ee127410a",
+      "col_1": "Google Search",
+      "col_2": "https://www.google.com/",
+      "col_3": "Search a product name alongside terms such as “best seller,” “reviews,” “alternative,” or “buy.” Helps uncover competing stores, product variants, price differences, and customer-facing claims.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8b2af25c-f698-83dc-85f3-81f1560501f5",
+      "col_1": "Amazon Best Sellers",
+      "col_2": "https://www.amazon.com/Best-Sellers/zgbs",
+      "col_3": "Browse best-selling products across Amazon US categories. Useful for discovering popular product types, brands, price points, and customer-facing product features.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "c62af25c-f698-83df-8672-81e9c14dddd5",
+      "col_1": "Meta Ad Library",
+      "col_2": "https://www.facebook.com/ads/library/",
+      "col_3": "Search active advertisements from competing brands and stores. Review the products they promote, their creative approaches, and landing pages. Active ads do not establish profitability.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,208 @@
+{
+  "slug": "documentation",
+  "notionId": "fdcaf25c-f698-8351-b751-01f2af7494ff",
+  "dbId": "38faf25c-f698-821f-8f0f-81a1a74d5b69",
+  "pageId": "ad811e9b-6a34-40bb-9f37-708c8ea39614",
+  "pageTitle": "Documentation & Knowledge Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "de6af25c-f698-821a-b4f4-015a32470426",
+      "col_1": "ADR Tools",
+      "col_2": "https://github.com/npryce/adr-tools",
+      "col_3": "Command-line tooling for recording Architecture Decision Records in a repository alongside the code they document.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f8af25c-f698-82fc-ba68-81fb4482155c",
+      "col_1": "Swagger UI",
+      "col_2": "https://swagger.io/tools/swagger-ui/",
+      "col_3": "Generates interactive API documentation from OpenAPI specifications, allowing developers to explore and test endpoints.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "515af25c-f698-83f2-b779-010a51433264",
+      "col_1": "Stoplight",
+      "col_2": "https://stoplight.io/",
+      "col_3": "API design and documentation platform for organizing API specifications and developer reference materials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b28af25c-f698-83e2-9ae1-8147c7b03290",
+      "col_1": "Mintlify",
+      "col_2": "https://mintlify.com/",
+      "col_3": "Developer documentation platform for publishing polished documentation websites with search and AI-assisted features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e47af25c-f698-833c-8238-817d8bd58343",
+      "col_1": "Archbee",
+      "col_2": "https://www.archbee.com/",
+      "col_3": "Documentation platform for product documentation, API references, and collaborative technical writing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ccaf25c-f698-83c7-8b5d-81c7412d8c32",
+      "col_1": "Slab",
+      "col_2": "https://slab.com/",
+      "col_3": "Team knowledge base for organizing internal documentation, procedures, and technical reference material.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "413af25c-f698-83c7-ba7a-019162c875e4",
+      "col_1": "Logseq",
+      "col_2": "https://logseq.com/",
+      "col_3": "Open-source, local-first knowledge management tool for linked notes, outlines, and technical research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "123af25c-f698-8304-9a41-01795150272a",
+      "col_1": "Obsidian",
+      "col_2": "https://obsidian.md/",
+      "col_3": "Markdown-based knowledge management application with linked notes and graph-based navigation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84caf25c-f698-83ea-b3e1-0122008ac9f2",
+      "col_1": "Wiki.js",
+      "col_2": "https://js.wiki/",
+      "col_3": "Open-source wiki platform for maintaining technical documentation and team knowledge in a web interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddcaf25c-f698-8356-8c1a-812dc2150fd7",
+      "col_1": "BookStack",
+      "col_2": "https://www.bookstackapp.com/",
+      "col_3": "Open-source, self-hosted documentation platform organized into books, chapters, and pages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "836af25c-f698-830c-a2f9-01597363d8bc",
+      "col_1": "Outline",
+      "col_2": "https://www.getoutline.com/",
+      "col_3": "Collaborative knowledge base for internal documentation, team guides, and searchable organizational knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a0af25c-f698-8235-86e2-0136bcf6251b",
+      "col_1": "Sphinx",
+      "col_2": "https://www.sphinx-doc.org/",
+      "col_3": "Documentation generator supporting structured technical documentation, cross-references, and multiple output formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddfaf25c-f698-8380-85f5-8138aaa73593",
+      "col_1": "Material for MkDocs",
+      "col_2": "https://squidfunk.github.io/mkdocs-material/",
+      "col_3": "Provides a feature-rich documentation theme for MkDocs, with navigation, search, code presentation, and customization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26caf25c-f698-837b-99ef-81ce07386fdc",
+      "col_1": "VitePress",
+      "col_2": "https://vitepress.dev/",
+      "col_3": "Static site generator for fast documentation websites using Markdown and Vue-powered components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc0af25c-f698-83a2-a59e-817119ec6141",
+      "col_1": "Docusaurus",
+      "col_2": "https://docusaurus.io/",
+      "col_3": "Builds documentation websites with versioning, search integrations, and Markdown or MDX content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1aaaf25c-f698-82b8-a67f-0189e029d81a",
+      "col_1": "MkDocs",
+      "col_2": "https://www.mkdocs.org/",
+      "col_3": "Generates project documentation websites from Markdown files and configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "695af25c-f698-8312-a8ed-8170978c99b4",
+      "col_1": "Read the Docs",
+      "col_2": "https://about.readthedocs.com/",
+      "col_3": "Hosts and builds version-controlled documentation, commonly using Sphinx or MkDocs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "425af25c-f698-8238-8474-0153db1e04c5",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Creates structured technical documentation, product guides, and developer-facing documentation sites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d1af25c-f698-83a6-ac41-814c5d173221",
+      "col_1": "Confluence",
+      "col_2": "https://www.atlassian.com/software/confluence",
+      "col_3": "Team documentation platform for technical specifications, architecture decisions, meeting notes, and internal knowledge bases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd5af25c-f698-8288-92a7-01758a07929d",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Flexible workspace for technical documentation, project notes, onboarding guides, specifications, and team knowledge bases.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

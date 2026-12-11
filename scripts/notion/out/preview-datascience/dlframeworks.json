@@ -1,0 +1,138 @@
+{
+  "slug": "dlframeworks",
+  "notionId": "717af25c-f698-82f8-ad76-8106413c2c25",
+  "dbId": "c74af25c-f698-825b-ab57-811a2e8021f5",
+  "pageId": "d1d9bb5a-ec8c-4106-bb69-b5e5f46e1a10",
+  "pageTitle": "Deep Learning Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b7daf25c-f698-8391-a2b2-8132e78e1f6d",
+      "col_1": "PaddlePaddle",
+      "col_2": "https://www.paddlepaddle.org.cn/en",
+      "col_3": "Deep learning platform with model development and deployment capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "202af25c-f698-83aa-a9c8-811f9bf3a4bf",
+      "col_1": "tinygrad",
+      "col_2": "https://tinygrad.org/",
+      "col_3": "Lightweight framework useful for learning about neural network computation and lower-level execution.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "306af25c-f698-82a1-90a5-01aea86acbe3",
+      "col_1": "Keras",
+      "col_2": "https://keras.io/",
+      "col_3": "High-level API for building and training neural networks with a streamlined workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-826e-8161-0125ee3a6b82",
+      "col_1": "JAX",
+      "col_2": "https://docs.jax.dev/",
+      "col_3": "High-performance numerical computing with automatic differentiation and compilation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c16af25c-f698-829c-a22a-01e9d82be693",
+      "col_1": "ONNX",
+      "col_2": "https://onnx.ai/",
+      "col_3": "Open model representation for interoperability between deep learning frameworks and runtimes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "066af25c-f698-83be-94d9-81cbafdf54f5",
+      "col_1": "TensorFlow",
+      "col_2": "https://www.tensorflow.org/",
+      "col_3": "End-to-end framework for building and deploying deep learning models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b03af25c-f698-8272-8847-81b75fcd2339",
+      "col_1": "Flax",
+      "col_2": "https://flax.readthedocs.io/",
+      "col_3": "Neural network libraries built around JAX.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a91af25c-f698-83bb-825e-81130e266fd9",
+      "col_1": "MindSpore",
+      "col_2": "https://www.mindspore.cn/en",
+      "col_3": "Deep learning framework supporting training and inference across different hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd7af25c-f698-8318-ba97-01868d1f7ba9",
+      "col_1": "MXNet",
+      "col_2": "https://mxnet.apache.org/",
+      "col_3": "Deep learning framework with symbolic and imperative programming APIs; now an older, retired Apache project, so not a first choice for new projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c8af25c-f698-83cf-989c-815e6d3462a2",
+      "col_1": "PyTorch",
+      "col_2": "https://pytorch.org/",
+      "col_3": "Flexible, widely used framework for neural networks, research, and production training.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

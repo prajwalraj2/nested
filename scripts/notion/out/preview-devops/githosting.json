@@ -1,0 +1,131 @@
+{
+  "slug": "githosting",
+  "notionId": "23eaf25c-f698-83b4-bc96-012aec684f3e",
+  "dbId": "a96af25c-f698-83f2-a0b5-81daf791d556",
+  "pageId": "55310181-25e6-4340-ba75-3022014ba6bb",
+  "pageTitle": "Git Hosting & Code Repositories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5a1af25c-f698-820d-804b-812e47b23d2a",
+      "col_1": "Gitea",
+      "col_2": "https://about.gitea.com/",
+      "col_3": "Lightweight, self-hosted Git service for repositories, code collaboration, issues, pull requests, and organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d75af25c-f698-83b6-be46-0153f3aaa5c3",
+      "col_1": "GitHub",
+      "col_2": "https://github.com/",
+      "col_3": "Git-based development platform for source-code hosting, pull requests, code review, issues, and collaborative software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c4af25c-f698-83bd-acaf-819c894b2fe2",
+      "col_1": "Codeberg",
+      "col_2": "https://codeberg.org/",
+      "col_3": "Non-profit Git hosting platform based on Forgejo, offering repositories, issues, pull requests, and collaborative open-source development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb4af25c-f698-8347-a309-8180cfb1242e",
+      "col_1": "AWS CodeCommit",
+      "col_2": "https://aws.amazon.com/codecommit/",
+      "col_3": "Managed private Git repository service integrated with AWS development and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05eaf25c-f698-82ef-96b6-81ce09d2502f",
+      "col_1": "Bitbucket",
+      "col_2": "https://bitbucket.org/",
+      "col_3": "Git repository hosting platform with pull requests, code review, and strong integration with Atlassian development tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "701af25c-f698-83f7-881f-81dfdc73a202",
+      "col_1": "SourceHut",
+      "col_2": "https://sourcehut.org/",
+      "col_3": "Developer platform providing Git and Mercurial repositories with mailing-list-based collaboration and lightweight development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6eaf25c-f698-83f5-b842-01cf4892d609",
+      "col_1": "Forgejo",
+      "col_2": "https://forgejo.org/",
+      "col_3": "Community-driven, self-hosted Git forge for repositories, collaboration, pull requests, issues, and project management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb1af25c-f698-8383-b568-01a391d69027",
+      "col_1": "GitLab",
+      "col_2": "https://gitlab.com/",
+      "col_3": "DevSecOps platform providing Git repositories, merge requests, project management, CI/CD, and security capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40eaf25c-f698-834a-b61c-8179980bf655",
+      "col_1": "Azure Repos",
+      "col_2": "https://azure.microsoft.com/products/devops/repos/",
+      "col_3": "Microsoft-hosted Git repositories integrated with Azure DevOps for source control, code review, and enterprise development workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

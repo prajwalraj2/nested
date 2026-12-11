@@ -1,0 +1,271 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "41caf25c-f698-8059-9f26-eda2be4c4847",
+  "dbId": "e40af25c-f698-836b-9c39-814803c1f044",
+  "pageId": "d7a659ad-4b1a-4c9d-b220-e89b1fd5ea33",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 42 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "46daf25c-f698-8326-8f7e-81132e6e9696",
+      "col_1": "Entrepreneurship Courses, Taining & Programs",
+      "col_2": "https://youtube.com/playlist?list=PL1O57nCUQ-e8BLxsI8aPOqULptnwtSYOM&si=IdlEGbNqxuBP-B4D",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Curated collection of training videos and programs exploring business creation, founder skills, and entrepreneurial growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82aaf25c-f698-8315-a526-814687407218",
+      "col_1": "How To Start A Business (Full Course)",
+      "col_2": "https://www.youtube.com/watch?v=IG3b6RrnkzI",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Practical execution steps from Entrepreneurs Circle cover turning a raw concept into paying customers while avoiding common early launch mistakes.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4d6af25c-f698-8210-b81d-81a26fb4fe72",
+      "col_1": "How to Build a Successful Business- FULL COURSE",
+      "col_2": "https://youtu.be/qG3FsV6eXN8?si=cDnrsXnl7CLRnynd",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "The Complete FREE Business Masterclass: University-Level Entrepreneurship Course presented to you by Shopify Official. 💚",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b5af25c-f698-823a-8b66-01657ca48716",
+      "col_1": "33Yrs of Business Experience in 4hrs FULL COURSE",
+      "col_2": "https://www.youtube.com/watch?v=xQuKdFNK7tk",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Business systems, scaling stages, operational structures, and leadership habits are packed into this four-hour masterclass from CEO Entrepreneur.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "737af25c-f698-83f1-ab41-013a782495f9",
+      "col_1": "20 Easy Business Lessons You Can Do to Start Smarter Today",
+      "col_2": "https://youtu.be/RGT7nNrvSek?si=Bo0y834hRVFyhbtE",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Actionable habits and early-stage moves designed to help new founders make sharper decisions from day one.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2beaf25c-f698-8343-b9fd-814693502bd8",
+      "col_1": "The Foundations of Entrepreneurship - Full Course",
+      "col_2": "https://www.youtube.com/watch?v=UEngvxZ11sw",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "This entrepreneurship course will teach you the important lessons that they don't teach you in business school. You will learn about topics such as how to network, how to find customers, and how to get a job.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c34af25c-f698-8232-a565-01897dd1e71b",
+      "col_1": "Start a Business With No Money | Eric Ries’ Guide for First-Time Founders",
+      "col_2": "https://youtu.be/eErcrQQHzg4?si=5wRbPd4xwZ2fJJpg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Eric Ries joins The Indian Business Podcast to discuss validating demand before building, avoiding vanity metrics, and spotting real product-market fit.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9cbaf25c-f698-8376-892c-81c5252f8c6a",
+      "col_1": "Entrepreneurial Thought Leaders",
+      "col_2": "https://youtube.com/playlist?list=PLoROMvodv4rPE-kcGtKBgYtSMqEJKbESC&si=quvkuyDarz5MiNIY",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "In this seminar, entrepreneurial leaders share lessons from real-world experiences across entrepreneurial settings. Speakers include entrepreneurs, leaders from global technology companies, venture capitalists, and best-selling authors. Half-hour talks are followed by a half hour of class interaction.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d3af25c-f698-83bf-bf1e-816dad10c809",
+      "col_1": "Start a 1-Person Business with Claude (4 HOUR COURSE 2026)",
+      "col_2": "https://www.youtube.com/watch?v=mKyaNr3jK-E",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Four-hour walkthrough from Albert Olgaard demonstrating how to run a solo service or AI-assisted business with Claude Code, outreach workflows, and client systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "641af25c-f698-82e3-87df-01997f0d2940",
+      "col_1": "Y Combinator Podcast",
+      "col_2": "https://youtube.com/playlist?list=PLQ-uHSnFig5PACZiyiDk1O24Zm9wxAEUi&si=jPQ1BvYJMKGzUjY3",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Full playlist with various startup founders / Investors / Educators / VC",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f83af25c-f698-829c-95c1-8109944204d7",
+      "col_1": "How I Would Build a Business in 2026 (If I Had to Start Over)",
+      "col_2": "https://youtu.be/i7bLRKwKSms?si=UtDUldrKpWRWYNHu",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Alex Hormozi outlines modern offer creation, lead generation, and scaling lessons drawn from his experience building and acquiring companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59daf25c-f698-829c-881b-01b72fa68e9e",
+      "col_1": "YC Founder Stories",
+      "col_2": "https://www.youtube.com/playlist?list=PLQ-uHSnFig5PKuWlh15m5ZF3rBk79Tfen",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Early stage startup pitches | Interview Startup founders | Doordash startup stories",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb8af25c-f698-830e-abfb-81459627adc0",
+      "col_1": "How To Build A Business That Works | Brian Tracy",
+      "col_2": "https://youtu.be/MN7yfV4UuCI?si=KmKVNpzX7aJ-GsIT",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Brian Tracy shares practical principles on crisis composure, customer service, hiring, and disciplined decision-making for sustainable businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "393af25c-f698-828d-9104-81fab13ef2d8",
+      "col_1": "Startup School",
+      "col_2": "https://youtube.com/playlist?list=PLQ-uHSnFig5M9fW16o2l35jrfdsxGknNB&si=4OzP_y0BlQiNkAno",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A full fledge course on how to start a startup by Y Combinator. | Getting & Validating Ideas | Getting Co-founder | Business Model & Pitching",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4bfaf25c-f698-83fb-a3e5-0153bf0a5c90",
+      "col_1": "How to Build a Product that Scales into a Company",
+      "col_2": "https://www.youtube.com/watch?v=r-98YRAF1dY",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Harvard Innovation Labs session examining why strong products alone do not guarantee a scalable company and how to build operational execution around them.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8feaf25c-f698-820c-8d61-816cb2ce4850",
+      "col_1": "How to Start a Startup",
+      "col_2": "https://youtube.com/playlist?list=PL5q_lef6zVkaTY_cT1k7qFNF2TidHCe-1&si=kDEReg6JbTrK3NdX",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Learn how to start a startup with this lecture series from Paul Graham, Sam Altman and the early YC founders and team.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efcaf25c-f698-8393-8a7f-81447ddee586",
+      "col_1": "\"Best of Startup Secrets\" - featuring Michael Skok",
+      "col_2": "https://youtube.com/playlist?list=PLxpB5Hi17Tp2cAs_OoRZSHqohHJhy9AWo&si=2tY5rXdnZXm3UsFf",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Startup frameworks, fundraising tactics, and go-to-market lessons curated from Michael Skok's talks and guides.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e16af25c-f698-82e8-9e5a-81d6f3194088",
+      "col_1": "TED Talks for Entrepreneurs",
+      "col_2": "https://youtube.com/playlist?list=PLSBZW7tqHSXz2S91QhtVlykn9Ykx3ksny&si=SihKDZeT87L6hCJp",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Various TED talks on Entrepreneurship | Leadership | Mindset | Challenges",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41caf25c-f698-83df-b23f-81b3b28e3d79",
+      "col_1": "How to Start Business with Zero Investment",
+      "col_2": "https://youtu.be/QUpxH943bks?si=79rqIoomjIxdii70",
+      "col_3": "Video",
+      "col_4": "Hindi",
+      "col_5": "Keshav Dimri breaks down low-cost business models, buyer outreach, and startup fundamentals in Hindi for aspiring founders.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

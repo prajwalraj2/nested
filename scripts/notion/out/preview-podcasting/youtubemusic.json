@@ -1,0 +1,138 @@
+{
+  "slug": "youtubemusic",
+  "notionId": "cc9af25c-f698-827d-b992-0135bab50895",
+  "dbId": "af3af25c-f698-8228-87d9-812e73c88800",
+  "pageId": "01d08416-b195-435e-b148-44240a7c35d6",
+  "pageTitle": "YouTube and YouTube Music distribution",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d61af25c-f698-8392-88de-0171ca2a1ef7",
+      "col_1": "Ausha",
+      "col_2": "https://www.ausha.co/",
+      "col_3": "Podcast hosting and distribution; YouTube publishing support depends on the plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "341af25c-f698-8229-b43a-0164cd2f11b0",
+      "col_1": "YouTube Music",
+      "col_2": "https://music.youtube.com/",
+      "col_3": "Listening destination for podcasts available through YouTube's podcast ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8faf25c-f698-8256-912a-8142a34f41d7",
+      "col_1": "Transistor",
+      "col_2": "https://transistor.fm/",
+      "col_3": "Podcast hosting with distribution assistance for YouTube and other listening platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b92af25c-f698-83a3-94c3-81a7a30892d1",
+      "col_1": "YouTube RSS Feed Delivery Guide",
+      "col_2": "https://support.google.com/youtube/answer/13525207",
+      "col_3": "Official instructions for connecting an RSS feed and delivering audio-first episodes to YouTube.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b3af25c-f698-82dd-98c6-8145fc3d9af9",
+      "col_1": "YouTube Analytics",
+      "col_2": "https://studio.youtube.com/",
+      "col_3": "View podcast video views, watch time, audience retention, and other available channel metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b7af25c-f698-83d0-9bb3-816152adf79f",
+      "col_1": "YouTube Podcasts",
+      "col_2": "https://www.youtube.com/podcasts",
+      "col_3": "YouTube's podcast discovery destination for eligible podcast content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05caf25c-f698-8273-8c05-81a942748810",
+      "col_1": "YouTube Help Center",
+      "col_2": "https://support.google.com/youtube/",
+      "col_3": "Troubleshooting for podcast setup, copyright checks, visibility, and publishing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4caf25c-f698-8277-8c57-814ee1b073c2",
+      "col_1": "Buzzsprout",
+      "col_2": "https://www.buzzsprout.com/features/distribution",
+      "col_3": "Hosting and distribution workflows that include YouTube among supported destinations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "963af25c-f698-829e-85df-81ed6c9f1ccc",
+      "col_1": "YouTube Creator Academy",
+      "col_2": "https://creatoracademy.youtube.com/",
+      "col_3": "Learning resources for developing and managing a YouTube channel.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "153af25c-f698-83ed-b8ba-814e754cfdbe",
+      "col_1": "YouTube Studio",
+      "col_2": "https://studio.youtube.com/",
+      "col_3": "Main dashboard for creating podcast playlists, uploading episodes, managing metadata, and checking video status.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,308 @@
+{
+  "slug": "xaccounts",
+  "notionId": "237af25c-f698-83f7-97bc-0128d6fed45d",
+  "dbId": "00aaf25c-f698-8272-a4ed-01c6df6dae15",
+  "pageId": "16f6abe5-2894-4bc7-8ed0-74a1bf14888f",
+  "pageTitle": "X Accounts & Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 28,
+      "total": 28,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 28,
+      "total": 28,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 28,
+      "total": 28,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 28,
+      "total": 28,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "73daf25c-f698-8276-8179-011c035dc2be",
+      "col_1": "the grugq",
+      "col_2": "https://x.com/thegrugq",
+      "col_3": "Account",
+      "col_4": "Operational security, cyber tradecraft, intelligence, and attacker behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78caf25c-f698-8275-a54f-01cde9ece3ad",
+      "col_1": "Troy Hunt",
+      "col_2": "https://x.com/troyhunt",
+      "col_3": "Account",
+      "col_4": "Data breaches, web security, passwords, privacy, and Have I Been Pwned.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19caf25c-f698-8384-9bf3-012a6075f58a",
+      "col_1": "Katie Nickels",
+      "col_2": "https://x.com/likethecoins",
+      "col_3": "Account",
+      "col_4": "Threat intelligence, adversary tracking, ATT&CK, and detection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0baf25c-f698-83f8-beb3-018a6efbfdfc",
+      "col_1": "Cybersecurity enthusiasts",
+      "col_2": "https://x.com/i/communities/1941433913701753219",
+      "col_3": "Community",
+      "col_4": "Community for people interested in cybersecurity to learn, share, and discuss topics informally.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2b2af25c-f698-83df-b334-8181efd4ab94",
+      "col_1": "Hacker Fantastic",
+      "col_2": "https://x.com/hackerfantastic",
+      "col_3": "Account",
+      "col_4": "Security research, hacking, penetration testing, and technical security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b2caf25c-f698-83bc-9ebb-817311175fa0",
+      "col_1": "100xSecurity",
+      "col_2": "https://x.com/i/communities/1911515729582543115",
+      "col_3": "Community",
+      "col_4": "Community for cybersecurity learners focused on building skills and growing in security. The focus isn't clear from the name, so please check.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f5af25c-f698-8317-8aa1-01a2210c62f7",
+      "col_1": "Jayson E. Street",
+      "col_2": "https://x.com/JaysonEStreet",
+      "col_3": "Account",
+      "col_4": "Penetration testing, social engineering, physical security, and security consulting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bcaf25c-f698-82aa-a635-01209bf5c93c",
+      "col_1": "Cybersecurity Hacking Content",
+      "col_2": "https://x.com/i/communities/1718403520645206398",
+      "col_3": "Community",
+      "col_4": "Community for sharing hacking and security content, such as tutorials, write-ups, and tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a32af25c-f698-8279-99e6-819689965556",
+      "col_1": "LiveOverflow",
+      "col_2": "https://x.com/LiveOverflow",
+      "col_3": "Account",
+      "col_4": "Technical hacking, exploit development, binary exploitation, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b2af25c-f698-8371-9db6-810fde55d56f",
+      "col_1": "Cybersecurity Professionals",
+      "col_2": "https://x.com/i/communities/1509138099112140801",
+      "col_3": "Community",
+      "col_4": "Networking community for working cybersecurity professionals to share insights and experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c5af25c-f698-8341-b936-816d06617d5d",
+      "col_1": "John Hammond",
+      "col_2": "https://x.com/_JohnHammond",
+      "col_3": "Account",
+      "col_4": "Malware analysis, CTFs, reverse engineering, and cybersecurity education.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dfaf25c-f698-82ac-9881-81a078deef9a",
+      "col_1": "Cybersecurity",
+      "col_2": "https://x.com/i/communities/1498691895484203009",
+      "col_3": "Community",
+      "col_4": "General cybersecurity community for discussing threats, tools, news, and best practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e1af25c-f698-8237-8811-014587495e62",
+      "col_1": "Mikko Hypponen",
+      "col_2": "https://x.com/mikko",
+      "col_3": "Account",
+      "col_4": "Malware, cybercrime, cybersecurity history, and emerging threats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d6af25c-f698-8252-9345-0182ef6174cd",
+      "col_1": "Cyber-Security Trybe",
+      "col_2": "https://x.com/i/communities/1882071206947398100",
+      "col_3": "Community",
+      "col_4": "Community for cybersecurity learners and professionals to network, share tips, and support each other. The focus isn't clear from the name, so please check.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dfbaf25c-f698-8257-ab24-81bac25a8731",
+      "col_1": "Kevin Beaumont",
+      "col_2": "https://x.com/GossiTheDog",
+      "col_3": "Account",
+      "col_4": "Vulnerability research, Microsoft security, active exploitation, and threat analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "091af25c-f698-8272-abc6-81a7a86c31bc",
+      "col_1": "HackerOne",
+      "col_2": "https://x.com/Hacker0x01",
+      "col_3": "Account",
+      "col_4": "Bug bounty, vulnerability disclosure, and hacker community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e75af25c-f698-834b-b42e-81cb3c738690",
+      "col_1": "Cyber Security Resources",
+      "col_2": "https://x.com/i/communities/1766803187636592652",
+      "col_3": "Community",
+      "col_4": "Community for sharing cybersecurity learning resources, tools, guides, and references.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "490af25c-f698-83f9-9ec0-01c7c3a8d95f",
+      "col_1": "ProjectDiscovery",
+      "col_2": "https://x.com/pdiscoveryio",
+      "col_3": "Account",
+      "col_4": "Reconnaissance, vulnerability discovery, Nuclei, and offensive-security tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d3af25c-f698-82c2-89ed-0106241100cf",
+      "col_1": "Intigriti",
+      "col_2": "https://x.com/intigriti",
+      "col_3": "Account",
+      "col_4": "Bug bounty, ethical hacking, application security, and researcher community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "736af25c-f698-8270-8182-81629bcc3cee",
+      "col_1": "Lesley Carhart",
+      "col_2": "https://x.com/hacks4pancakes",
+      "col_3": "Account",
+      "col_4": "DFIR, ICS/OT security, incident response, and critical infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-82aa-9bb1-81138b9e124a",
+      "col_1": "YesWeHack",
+      "col_2": "https://x.com/yeswehack",
+      "col_3": "Account",
+      "col_4": "Bug bounty, vulnerability disclosure, and ethical hacking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78caf25c-f698-826f-b754-0103da347998",
+      "col_1": "Cyber Security Career",
+      "col_2": "https://x.com/i/communities/1498994377125146630",
+      "col_3": "Community",
+      "col_4": "Community for cybersecurity careers, covering jobs, certifications, learning paths, and advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f3af25c-f698-838c-9522-816e6e6506e2",
+      "col_1": "zseano",
+      "col_2": "https://x.com/zseano",
+      "col_3": "Account",
+      "col_4": "Bug bounty and web application security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69caf25c-f698-8299-8893-01c78e2cc56e",
+      "col_1": "InsiderPhD",
+      "col_2": "https://x.com/InsiderPhD",
+      "col_3": "Account",
+      "col_4": "Bug bounty education, web security, and vulnerability research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6feaf25c-f698-8386-bc65-816bc4007f0f",
+      "col_1": "Jhaddix",
+      "col_2": "https://x.com/Jhaddix",
+      "col_3": "Account",
+      "col_4": "Bug bounty, reconnaissance, penetration testing, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c13af25c-f698-83e5-b570-010eac16db84",
+      "col_1": "Bruce Schneier",
+      "col_2": "https://x.com/schneierblog",
+      "col_3": "Account",
+      "col_4": "Security technology, cryptography, privacy, policy, and security analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5baf25c-f698-83a3-8e78-0124f6b61751",
+      "col_1": "Cyber Security Twitter",
+      "col_2": "https://x.com/i/communities/1497696792594558978",
+      "col_3": "Community",
+      "col_4": "General community for cybersecurity discussion on X, covering news, tools, threats, and careers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc4af25c-f698-822f-a1a1-017d4fd6b858",
+      "col_1": "Bugcrowd",
+      "col_2": "https://x.com/Bugcrowd",
+      "col_3": "Account",
+      "col_4": "Crowdsourced security, bug bounty programs, and vulnerability research.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

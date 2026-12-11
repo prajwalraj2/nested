@@ -1,0 +1,140 @@
+{
+  "slug": "surveytools",
+  "notionId": "39baf25c-f698-82ab-815f-81def0224c98",
+  "dbId": "7fbaf25c-f698-83d2-9612-81555170b6dc",
+  "pageId": "0665c5a5-54b4-4a27-b820-94d310e06a21",
+  "pageTitle": "Form & Market Survey Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3bbaf25c-f698-832e-aae2-81871e7d3e4c",
+      "col_1": "Google Forms",
+      "col_2": "https://forms.google.com/",
+      "col_3": "Available for Free",
+      "col_4": "Create forms, surveys, and quizzes, collect responses, and analyze results in real time. (Google Help)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f5af25c-f698-824c-9eff-811e23a68095",
+      "col_1": "Tally",
+      "col_2": "https://tally.so/",
+      "col_3": "Available for Free",
+      "col_4": "Build flexible forms and surveys with conditional logic, calculations, payments, and integrations. (tally.so)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-838e-a528-813549821ced",
+      "col_1": "SurveyMonkey",
+      "col_2": "https://www.surveymonkey.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Create surveys and forms with templates, question logic, response collection, and analysis tools. (SurveyMonkey)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9caf25c-f698-8202-8893-81334ffae76d",
+      "col_1": "Microsoft Forms",
+      "col_2": "https://forms.cloud.microsoft/",
+      "col_3": "Available for Free",
+      "col_4": "Create surveys, polls, quizzes, and forms with real-time responses and analytics. (Microsoft Forms)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33baf25c-f698-839b-b8f4-0102e3095844",
+      "col_1": "Jotform",
+      "col_2": "https://www.jotform.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Build customizable online forms for data collection, payments, workflows, and automation. (Jotform)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "749af25c-f698-8390-8c40-81eaa7836c5d",
+      "col_1": "Typeform",
+      "col_2": "https://www.typeform.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Create interactive, conversational forms and surveys with customization, logic, and branding. (Typeform)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "178af25c-f698-82b5-bd14-010536b9ac1c",
+      "col_1": "Fillout",
+      "col_2": "https://www.fillout.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Create customizable forms for surveys, lead capture, scheduling, payments, signatures, and workflows. (fillout.com)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

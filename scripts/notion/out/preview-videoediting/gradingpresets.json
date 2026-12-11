@@ -1,0 +1,124 @@
+{
+  "slug": "gradingpresets",
+  "notionId": "dcfaf25c-f698-8280-bad5-8193be54efd2",
+  "dbId": "a07af25c-f698-82d4-b998-810da9895194",
+  "pageId": "61322053-5f7d-40b1-b738-8a7b34a73645",
+  "pageTitle": "Grading Presets",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3faaf25c-f698-8338-8411-01544128047d",
+      "col_1": "Tropic Colour",
+      "col_2": "https://www.tropiccolour.com/",
+      "col_3": "Creator-focused assets and post-production packs, including color looks and LUT products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d87af25c-f698-8211-8259-01cf631ab6a7",
+      "col_1": "IWLTBAP LUTs",
+      "col_2": "https://luts.iwltbap.com/",
+      "col_3": "Large collection of creative and technical LUTs for cinematic grading and camera-profile workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62aaf25c-f698-82a5-a55a-81cf10e62cca",
+      "col_1": "Lutify.me",
+      "col_2": "https://lutify.me/",
+      "col_3": "Creative LUT collections designed to apply consistent color styles across compatible footage.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c76af25c-f698-8314-965c-81b598d31306",
+      "col_1": "Dehancer",
+      "col_2": "https://www.dehancer.com/",
+      "col_3": "Film-inspired profiles and adjustable looks for achieving analog-style grading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "558af25c-f698-83ab-86c2-81ab7b9d8dbb",
+      "col_1": "Rocket Rooster",
+      "col_2": "https://www.rocketstock.com/",
+      "col_3": "Video-production assets and effects, including color-related resources and creative packs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "246af25c-f698-8255-9e86-8197299a8e53",
+      "col_1": "MotionVFX",
+      "col_2": "https://www.motionvfx.com/",
+      "col_3": "Premium creative plugins, templates, and color-related presets for supported editing applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63caf25c-f698-8213-a922-018afc24eaf2",
+      "col_1": "CinePacks",
+      "col_2": "https://cinepacks.store/",
+      "col_3": "Creative packs including LUTs and visual effects for video editors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-83f2-af55-01feaf323da5",
+      "col_1": "FilmConvert",
+      "col_2": "https://www.filmconvert.com/",
+      "col_3": "Film-stock emulation tools and camera profiles for creating repeatable film-inspired grades.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

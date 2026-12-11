@@ -1,0 +1,145 @@
+{
+  "slug": "mobilebackup",
+  "notionId": "2d9af25c-f698-837b-af22-01270969fb0f",
+  "dbId": "f0daf25c-f698-8376-b697-81acda4a6fcd",
+  "pageId": "ef8cb68a-b03a-4477-9282-6f22bb5e4fb0",
+  "pageTitle": "Mobile photo organization and backup",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 11 values are URLs",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e7baf25c-f698-8233-a256-81cf4b2e0a3c",
+      "col_1": "Proton Drive",
+      "col_2": "https://proton.me/drive",
+      "col_3": "Encrypted cloud storage for backing up and sharing photo files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "616af25c-f698-8296-b3d4-013b74b7e86c",
+      "col_1": "Ente Photos",
+      "col_2": "https://ente.io/",
+      "col_3": "Encrypted photo backup and library organization across supported devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d7af25c-f698-833f-a91d-810559852703",
+      "col_1": "Immich",
+      "col_2": "https://immich.app/",
+      "col_3": "Self-hosted photo library with mobile backup and browsing features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a87af25c-f698-821f-9e1c-81fb3bcdaff6",
+      "col_1": "Synology Photos",
+      "col_2": "https://www.synology.com/en-global/dsm/feature/photos",
+      "col_3": "Mobile photo backup and organization for users with a compatible Synology NAS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5deaf25c-f698-83b6-9d8b-819565c83cf4",
+      "col_1": "Amazon Photos",
+      "col_2": "https://www.amazon.com/photos",
+      "col_3": "Cloud photo storage and organization; storage benefits and availability depend on the plan and region.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "134af25c-f698-82ac-bc97-01f9430a7291",
+      "col_1": "PhotoSync",
+      "col_2": "https://www.photosync-app.com/",
+      "col_3": "Transfers and synchronizes photos between phones, computers, NAS devices, and supported cloud services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25aaf25c-f698-824b-bd49-0142dd36aa91",
+      "col_1": "Mylio Photos",
+      "col_2": "https://mylio.com/",
+      "col_3": "Organizes photo libraries across devices and storage locations, with privacy-oriented library management features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a4af25c-f698-83b1-92d4-8130ccc220b2",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "File storage and synchronization for moving images and working with project folders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14daf25c-f698-8247-a76c-01958dccc28e",
+      "col_1": "Microsoft OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Cloud storage with mobile photo upload and access across devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "772af25c-f698-83f5-9d56-81697dd52eab",
+      "col_1": "Apple Photos and iCloud Photos",
+      "col_2": "https://www.apple.com/icloud/photos/",
+      "col_3": "Syncs an iPhone photo library across supported Apple devices and iCloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ac0af25c-f698-8214-b7b9-81326a22c24c",
+      "col_1": "Google Photos",
+      "col_2": "https://photos.google.com/",
+      "col_3": "Cloud photo backup, search, albums, and library organization on iOS and Android.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

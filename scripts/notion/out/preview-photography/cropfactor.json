@@ -1,0 +1,117 @@
+{
+  "slug": "cropfactor",
+  "notionId": "61daf25c-f698-827b-bfd6-8180c55351d3",
+  "dbId": "a09af25c-f698-82d5-81c3-013f23b90c34",
+  "pageId": "b02daa62-56ff-4a19-9560-712b92fe033f",
+  "pageTitle": "Camera sensor and crop-factor calculators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 27 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, all 7 values are bare domains",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e58af25c-f698-8354-a5dc-8136b9ae3153",
+      "col_1": "CameraSize",
+      "col_2": "https://camerasize.com",
+      "col_3": "Supplement sensor and camera research with physical camera dimensions and equipment comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cdaf25c-f698-83c5-b763-01fb43e5233b",
+      "col_1": "Camera Decision Photography Tools",
+      "col_2": "https://cameradecision.com/tools",
+      "col_3": "Calculate crop factor and equivalent focal length for supported cameras and lenses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "114af25c-f698-83dc-aa7d-81ab1ceba238",
+      "col_1": "Nick Kubeck Sensor Comparator",
+      "col_2": "https://nickkubeck.com/tools",
+      "col_3": "Compare sensor dimensions, aspect ratios, resolution, crop factors, and pixel density.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-8299-88ba-814df2d84132",
+      "col_1": "CineD Lens Coverage Tool",
+      "col_2": "https://cined.com/lens-coverage-tool",
+      "col_3": "Compare sensor formats and see how lenses cover different image areas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31caf25c-f698-82c9-92a9-01112eeca018",
+      "col_1": "StingPhotography Crop Factor Calculator",
+      "col_2": "https://stingphotography.com",
+      "col_3": "Calculate crop factor and full-frame-equivalent focal lengths using camera sensor specifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "442af25c-f698-828d-8c65-8144df9d421f",
+      "col_1": "PHFX Format Compare",
+      "col_2": "https://phfx.com/tools",
+      "col_3": "Compare sensor and film formats, crop factors, framing, and equivalent fields of view.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da8af25c-f698-82fe-aef7-012bdf76e732",
+      "col_1": "Cambridge in Colour — Sensor Size",
+      "col_2": "https://cambridgeincolour.com",
+      "col_3": "Understand how sensor size relates to field of view, depth of field, and image quality.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

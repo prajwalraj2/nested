@@ -1,0 +1,112 @@
+{
+  "slug": "adbtools",
+  "notionId": "ce6af25c-f698-835d-9ba5-012af61293d9",
+  "dbId": "e24af25c-f698-83f1-9722-813bdebae471",
+  "pageId": "4e7f35c9-2d8f-4343-b9d2-4fb6d9ccc1c2",
+  "pageTitle": "Android Device Management & ADB Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9f2af25c-f698-838e-b61c-811c9da1efbc",
+      "col_1": "WiFi ADB",
+      "col_2": "https://github.com/pedromassango/wifi-adb",
+      "col_3": "Open-source Android application intended to simplify wireless ADB connections, allowing developers to connect to devices without repeatedly relying on a USB cable. Check compatibility with your Android version and wireless debugging configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ea5af25c-f698-8213-bb70-010233ce23ac",
+      "col_1": "Android SDK Platform Tools",
+      "col_2": "https://developer.android.com/tools/releases/platform-tools",
+      "col_3": "Official package containing ADB and other device communication utilities. Essential for connecting physical Android devices, managing debugging sessions, and automating device interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "033af25c-f698-8297-94b6-815537c74765",
+      "col_1": "QtADB",
+      "col_2": "https://github.com/QtADB/QtADB",
+      "col_3": "Desktop graphical interface for ADB that provides device interaction and file-management functions. An older project, so check maintenance status and compatibility before using it in a modern workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b0af25c-f698-835c-ab73-8109cb927ecb",
+      "col_1": "Vysor",
+      "col_2": "https://www.vysor.io/",
+      "col_3": "Desktop and browser-oriented utility for viewing and controlling Android devices from a computer. Useful for interacting with apps, demonstrating workflows, and testing on physical devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62eaf25c-f698-83a4-886a-818a7ec666fa",
+      "col_1": "Android Debug Bridge (ADB)",
+      "col_2": "https://developer.android.com/tools/adb",
+      "col_3": "Official command-line tool for communicating with Android devices and emulators. Supports app installation, shell commands, file transfers, port forwarding, device rebooting, and debugging workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "78faf25c-f698-8351-8584-01f84c63da89",
+      "col_1": "scrcpy",
+      "col_2": "https://github.com/Genymobile/scrcpy",
+      "col_3": "Free, open-source utility for mirroring and controlling Android devices from Windows, macOS, or Linux using a keyboard and mouse. Supports USB and TCP/IP connections, recording, and clipboard synchronization. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec3af25c-f698-8204-8698-817d022453ef",
+      "col_1": "Android Device Monitor Alternatives — QtScrcpy",
+      "col_2": "https://github.com/barry-ran/QtScrcpy",
+      "col_3": "Desktop utility for controlling and mirroring Android devices, with screen projection, keyboard and mouse control, and file-transfer features. Useful for managing devices during development and demonstrations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

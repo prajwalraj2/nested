@@ -1,0 +1,117 @@
+{
+  "slug": "visionos",
+  "notionId": "420af25c-f698-8073-aa75-fa8eee66205c",
+  "dbId": "b1aaf25c-f698-826f-9855-812614ffb475",
+  "pageId": "dfc07b52-6e91-4b31-a09e-00481bfcd47c",
+  "pageTitle": "Apple visionOS & RealityKit Development",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "498af25c-f698-83e8-b514-818c4c8dbe72",
+      "col_1": "RealityKit",
+      "col_2": "https://developer.apple.com/documentation/realitykit",
+      "col_3": "3D rendering and simulation framework for spatial apps, with support for animations, physics, interactive objects, and spatial audio. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "393af25c-f698-8332-9626-819773f48dbf",
+      "col_1": "ARKit for visionOS",
+      "col_2": "https://developer.apple.com/documentation/arkit",
+      "col_3": "Enables supported spatial capabilities such as world tracking, plane estimation, image anchoring, scene reconstruction, and hand tracking, subject to permissions and device support. Apple Developer",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d26af25c-f698-821f-84f0-81f1f57128a1",
+      "col_1": "Metal",
+      "col_2": "https://developer.apple.com/metal/",
+      "col_3": "Low-level graphics and GPU-computing API for custom rendering, shaders, and advanced visual effects beyond higher-level frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38caf25c-f698-83a6-a537-81192647b991",
+      "col_1": "RealityKit sample projects",
+      "col_2": "https://developer.apple.com/documentation/visionos/introductory-visionos-samples",
+      "col_3": "Official sample projects covering interactive 3D models, immersive spaces, spatial interfaces, hand tracking, portals, and procedural textures. Apple Developer Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "84baf25c-f698-8354-93e4-0139ab298654",
+      "col_1": "Xcode + visionOS SDK",
+      "col_2": "https://developer.apple.com/visionos/",
+      "col_3": "Apple's primary environment for building, debugging, and testing visionOS apps using Xcode, the visionOS SDK, and Simulator. Requires a Mac with Apple silicon. Apple Developer+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "640af25c-f698-836c-8963-814bd8adc524",
+      "col_1": "Reality Composer Pro",
+      "col_2": "https://developer.apple.com/documentation/realitycomposerpro",
+      "col_3": "Visual environment for creating 3D scenes, materials, animations, and spatial assets, with integration into Xcode and RealityKit. Apple Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "666af25c-f698-839b-a313-81544ed15d1c",
+      "col_1": "SwiftUI for visionOS",
+      "col_2": "https://developer.apple.com/documentation/swiftui",
+      "col_3": "Build spatial interfaces with windows, volumes, ornaments, and immersive spaces, combining SwiftUI views with RealityKit 3D content. Apple Developer Documentation+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

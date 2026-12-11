@@ -1,0 +1,156 @@
+{
+  "slug": "podcasts",
+  "notionId": "d15af25c-f698-8229-a592-0178729fb8bb",
+  "dbId": "2c6af25c-f698-82c5-908a-01ea5c45eefd",
+  "pageId": "36d2127a-aac3-42ec-ab41-4a2595017a7b",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "913af25c-f698-82e2-b3b5-01ef5b430306",
+      "col_1": "The React Native Show Podcast",
+      "col_2": "https://www.callstack.com/podcast",
+      "col_3": "English",
+      "col_4": "Curated content for developers and tech leaders at the intersection of business and technology.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9c3af25c-f698-83a3-8015-8143e34def5d",
+      "col_1": "The App Developer Podcast",
+      "col_2": "https://coffeeandcodingpod.com/",
+      "col_3": "English",
+      "col_4": "Interviews & insights with experienced developer's across all aspects of app development from iOS, Android to Flutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b56af25c-f698-826b-9181-01998664f369",
+      "col_1": "The podcast for Flutter developers",
+      "col_2": "https://itsallwidgets.com/podcast",
+      "col_3": "English",
+      "col_4": "Stories from Flutter contributors and practitioners",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa1af25c-f698-8364-ab4e-016b0f9e0a60",
+      "col_1": "Flutter 101",
+      "col_2": "https://flutter101.dev/",
+      "col_3": "English",
+      "col_4": "Weekly podcast focusing on software development with Flutter and Dart. Hosted by Vince Varga.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0bfaf25c-f698-8208-b045-81d5fe29fa66",
+      "col_1": "React Native Radio",
+      "col_2": "https://reactnativeradio.com/",
+      "col_3": "English",
+      "col_4": "Published by the team behind Devchat.tv, each of the episodes is interesting in terms of content, industry experts sharing their pragmatic approaches on using a particular library or a framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "519af25c-f698-83f5-b588-01db3ebe3e28",
+      "col_1": "Merge Conflict",
+      "col_2": "https://www.mergeconflict.fm/",
+      "col_3": "English",
+      "col_4": "Developer podcast covering mobile, .NET, Xamarin, .NET MAUI, and cross-platform development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eeaaf25c-f698-8316-8e41-81774693595c",
+      "col_1": "Syntax",
+      "col_2": "https://syntax.fm/",
+      "col_3": "English",
+      "col_4": "Web development podcast covering JavaScript, React, tooling, and technologies used in hybrid apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12daf25c-f698-8377-9aa3-0160cb041482",
+      "col_1": "The Changelog",
+      "col_2": "https://changelog.com/podcast",
+      "col_3": "English",
+      "col_4": "Software development podcast covering open source, programming, developer tools, and technologies relevant to Android engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fbaf25c-f698-83ae-8a03-019923960860",
+      "col_1": "JS Party",
+      "col_2": "https://changelog.com/jsparty",
+      "col_3": "English",
+      "col_4": "JavaScript-focused podcast covering React, tooling, frameworks, and modern application development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 5
+}

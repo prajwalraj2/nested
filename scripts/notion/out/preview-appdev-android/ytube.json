@@ -1,0 +1,220 @@
+{
+  "slug": "ytube",
+  "notionId": "a21af25c-f698-835c-a58c-019550c6e0a2",
+  "dbId": "21daf25c-f698-826e-b8ed-015023f64c57",
+  "pageId": "5650cc4c-00d1-42c3-a8eb-5237650a9c61",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "8c2af25c-f698-821b-9efb-81abf067f96b",
+      "col_1": "Philipp Lackner",
+      "col_2": "https://www.youtube.com/@PhilippLackner",
+      "col_3": "English",
+      "col_4": "Practical Android development tutorials covering Kotlin, Jetpack Compose, architecture, Firebase, and modern Android technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75caf25c-f698-82d2-941f-018bffd989dc",
+      "col_1": "Stevdza-San",
+      "col_2": "https://www.youtube.com/@StevdzaSan",
+      "col_3": "English",
+      "col_4": "Android and Kotlin tutorials covering Jetpack Compose, Firebase, APIs, databases, and complete app projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e23af25c-f698-8315-a4d9-01bb93e70cd0",
+      "col_1": "Traversy Media",
+      "col_2": "https://www.youtube.com/@TraversyMedia",
+      "col_3": "English",
+      "col_4": "Broad software development channel with mobile, Kotlin, Android, programming, and application-development content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d59af25c-f698-821f-bf05-01afd3e5ad65",
+      "col_1": "freeCodeCamp.org",
+      "col_2": "https://www.youtube.com/@freecodecamp",
+      "col_3": "English",
+      "col_4": "Long-form programming courses including Android, Kotlin, mobile development, and software engineering fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "70eaf25c-f698-82d9-a6dd-01f94cdb8482",
+      "col_1": "Smartherd",
+      "col_2": "https://www.youtube.com/@Smartherd",
+      "col_3": "English",
+      "col_4": "Android development tutorials covering Kotlin, Java, Android Studio, UI development, and application projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c80af25c-f698-82fb-bcfa-81ae2e75ec76",
+      "col_1": "Android Developers Backstage",
+      "col_2": "https://www.youtube.com/@AndroidDevelopers",
+      "col_3": "English",
+      "col_4": "Android developer-focused discussions, interviews, technical sessions, and platform insights from Google.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "451af25c-f698-826d-a417-01a14a580e9c",
+      "col_1": "Kotlin by JetBrains",
+      "col_2": "https://www.youtube.com/@Kotlin",
+      "col_3": "English",
+      "col_4": "Official Kotlin channel covering Kotlin language features, multiplatform development, Android, and ecosystem updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "507af25c-f698-8396-bfa6-817712e53d02",
+      "col_1": "Google for Developers",
+      "col_2": "https://www.youtube.com/@GoogleDevelopers",
+      "col_3": "English",
+      "col_4": "Google developer content covering Android, Firebase, APIs, cloud technologies, and developer tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd9af25c-f698-8291-9c31-8145222f8b10",
+      "col_1": "Rahul Pandey",
+      "col_2": "https://www.youtube.com/@RahulPandeyrkp",
+      "col_3": "English",
+      "col_4": "CS194A Android Development | Kotlin",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c30af25c-f698-82ee-a361-01e6b485f855",
+      "col_1": "Simplified Coding",
+      "col_2": "https://www.youtube.com/@SimplifiedCoding",
+      "col_3": "English",
+      "col_4": "Android Game Development | Kotlin for Android | Android App Development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a57af25c-f698-836b-ad94-81ac78faec98",
+      "col_1": "CodingWithMitch",
+      "col_2": "https://www.youtube.com/@codingwithmitch",
+      "col_3": "English",
+      "col_4": "Android Projects | Kotlin Multi-Platform | Podcast in App Development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10baf25c-f698-8279-ba9f-81b23784dacb",
+      "col_1": "Android Developers",
+      "col_2": "https://www.youtube.com/@AndroidDevelopers",
+      "col_3": "English",
+      "col_4": "Official Android Developers YouTube channel | Get the latest Android news, best practices, live videos, demonstrations, tutorials, and more!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-83bb-a612-813a856f6cfd",
+      "col_1": "Stevdza-San",
+      "col_2": "https://www.youtube.com/@StevdzaSan",
+      "col_3": "English",
+      "col_4": "Android App Development | Kotlin | Android Studio Tutorial | UI / UX Design of App",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4caaf25c-f698-8278-adeb-818718a80042",
+      "col_1": "CodeWithHarry",
+      "col_2": "https://www.youtube.com/@CodeWithHarry",
+      "col_3": "Hindi",
+      "col_4": "Playlist on Android Development | Roadmap | Java Course",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e11af25c-f698-8321-bf97-814cc0a5f737",
+      "col_1": "Cheezy Code",
+      "col_2": "https://www.youtube.com/@CheezyCode",
+      "col_3": "Hindi",
+      "col_4": "Tutorials on Kotlin for Beginner | Android Architecture Components and Jetpack",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e44af25c-f698-82a3-9083-810f67b0bc98",
+      "col_1": "Neat Roots",
+      "col_2": "https://www.youtube.com/@NeatRoots",
+      "col_3": "Hindi",
+      "col_4": "Android App Development | Flutter | Java Development Course",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6e1af25c-f698-83cc-90ee-0119b1ddc20e",
+      "col_1": "Coding in Flow",
+      "col_2": "https://www.youtube.com/@codinginflow",
+      "col_3": "English",
+      "col_4": "Android App Development | Android Studio | Kotlin | MERN Stack Development",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 9
+}

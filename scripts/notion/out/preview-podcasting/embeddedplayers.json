@@ -1,0 +1,152 @@
+{
+  "slug": "embeddedplayers",
+  "notionId": "8b1af25c-f698-83f7-9184-012b8d1f4296",
+  "dbId": "886af25c-f698-835a-91c8-8189048c35f7",
+  "pageId": "defeb219-8981-4f52-8904-10eba17f0e66",
+  "pageTitle": "Embedded Podcast Players",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 21 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d42af25c-f698-82e8-9f9d-01866ffb0645",
+      "col_1": "YouTube Embed",
+      "col_2": "https://support.google.com/youtube/answer/171780",
+      "col_3": "Embeds video podcast episodes and playlists from YouTube.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab3af25c-f698-8218-9a1e-8108e481c5cd",
+      "col_1": "SoundCloud Embed Player",
+      "col_2": "https://help.soundcloud.com/hc/en-us/articles/115003568008-Embedding-a-player",
+      "col_3": "Embeds supported SoundCloud audio and podcast content into webpages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "270af25c-f698-8247-a9ea-81078969cd30",
+      "col_1": "Seriously Simple Podcasting",
+      "col_2": "https://wordpress.org/plugins/seriously-simple-podcasting/",
+      "col_3": "WordPress plugin with episode players, lists, and podcast publishing features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13baf25c-f698-8302-a6b5-816a852b7c72",
+      "col_1": "Castos Player",
+      "col_2": "https://castos.com/",
+      "col_3": "Podcast player and WordPress integrations for displaying episodes on a website.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "172af25c-f698-83c8-9374-81140d342014",
+      "col_1": "Podlove Web Player",
+      "col_2": "https://docs.podlove.org/podlove-web-player/",
+      "col_3": "Customizable open-source player for WordPress and other compatible setups, with chapter and transcript support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f00af25c-f698-830d-bdab-018520b7303f",
+      "col_1": "Libsyn Media Player",
+      "col_2": "https://help.libsynsupport.com/hc/en-us/articles/360040795772-Media-Player-for-Episodes",
+      "col_3": "Provides an HTML5 player for published audio and video episodes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "43aaf25c-f698-82e8-bcc3-8121ff145d76",
+      "col_1": "Podbean Embedded Player",
+      "col_2": "https://help.podbean.com/support/solutions/articles/25000004800-embed-your-podcast-player-elsewhere",
+      "col_3": "Embeds individual episodes or a multi-episode player.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "367af25c-f698-8204-b38b-811235d846c6",
+      "col_1": "Simplecast Web Players",
+      "col_2": "https://help.simplecast.com/hc/en-us/articles/21960653698973-How-to-Embed-Your-Podcast-and-Episodes",
+      "col_3": "Provides responsive episode and show players with customizable display options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f37af25c-f698-82f0-9915-0164f15c8c58",
+      "col_1": "Buzzsprout Embed Player",
+      "col_2": "https://app.buzzsprout.com/help/16-placing-embed-code",
+      "col_3": "Embeds a single episode or a playlist of episodes on a website.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03faf25c-f698-8336-963e-01a954b90d17",
+      "col_1": "Transistor Embed Players",
+      "col_2": "https://support.transistor.fm/en/article/how-do-i-embed-my-podcast-1dquric/",
+      "col_3": "Offers single-episode, latest-episode, and multi-episode players.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e1af25c-f698-83af-923a-01f8001263ee",
+      "col_1": "Spotify Embeds",
+      "col_2": "https://developer.spotify.com/documentation/embeds",
+      "col_3": "Embeds Spotify podcast shows and episodes with interactive playback controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e1af25c-f698-8292-837f-81e6251fdbb2",
+      "col_1": "Apple Podcasts Embed Player",
+      "col_2": "https://podcasters.apple.com/support/5619-apple-podcasts-embed-player",
+      "col_3": "Embeds a show or individual episode; supports video playback for eligible video episodes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

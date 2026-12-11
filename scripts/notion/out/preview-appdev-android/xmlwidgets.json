@@ -1,0 +1,119 @@
+{
+  "slug": "xmlwidgets",
+  "notionId": "b3caf25c-f698-8319-b240-0151a4b4b7c9",
+  "dbId": "c00af25c-f698-83a2-adb5-01366b6570cc",
+  "pageId": "3f5e7855-403e-4eea-8be1-b29d31382f3d",
+  "pageTitle": "Android Views & XML Widget Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "22aaf25c-f698-82ac-8e2a-81974e5ed7ea",
+      "col_1": "AndroidX Core",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/core",
+      "col_3": "Foundational AndroidX APIs and compatibility utilities that support View-based development and common Android UI behaviors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "adbaf25c-f698-8241-a9e1-010d92a6e7b5",
+      "col_1": "ConstraintLayout",
+      "col_2": "https://developer.android.com/reference/androidx/constraintlayout/widget/ConstraintLayout",
+      "col_3": "Flexible layout container that positions XML-based Views using constraints, chains, guidelines, barriers, and dimension rules. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d6af25c-f698-8223-a394-8176e17f3f03",
+      "col_1": "Epoxy",
+      "col_2": "https://github.com/airbnb/epoxy",
+      "col_3": "Airbnb's library for constructing complex RecyclerView screens with multiple item types, model abstractions, automatic diffing, and generated models. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff8af25c-f698-835f-b301-8159c048febf",
+      "col_1": "Groupie",
+      "col_2": "https://github.com/lisawray/groupie",
+      "col_3": "Simplifies complex RecyclerView layouts using logical groups, headers, footers, expandable sections, and ViewBinding or Data Binding integration. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "036af25c-f698-836c-a582-81cd2870cd51",
+      "col_1": "AndroidX AppCompat",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/appcompat",
+      "col_3": "Compatibility library for traditional Android Views, providing components such as AppCompatActivity, compatible widgets, and theme support across Android versions. Android Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "295af25c-f698-83a7-a2df-81f6a38911c4",
+      "col_1": "Material Components for Android",
+      "col_2": "https://github.com/material-components/material-components-android",
+      "col_3": "View-based Material Design components for XML interfaces, including text fields, buttons, cards, and navigation widgets. The project is now in maintenance mode, so consider Compose Material 3 for new development. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4feaf25c-f698-8251-9c64-01cfd2e3d361",
+      "col_1": "AndroidX CustomView",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/customview",
+      "col_3": "Utilities for building custom Android Views and ViewGroups, including helpers for custom widget behavior and accessibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aeaf25c-f698-8288-bbc3-810f031f9030",
+      "col_1": "Google Flexbox Layout",
+      "col_2": "https://github.com/google/flexbox-layout",
+      "col_3": "Adds CSS Flexbox-inspired layouts to Android Views, supporting wrapping, alignment, ordering, and flexible sizing. Also offers a FlexboxLayoutManager for RecyclerView. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

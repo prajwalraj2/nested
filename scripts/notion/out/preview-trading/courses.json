@@ -1,0 +1,292 @@
+{
+  "slug": "courses",
+  "notionId": "a52af25c-f698-83ac-a6ee-0179c7da0706",
+  "dbId": "4a6af25c-f698-83cb-9db3-018a6ba978b1",
+  "pageId": "e6548c06-5207-4b77-821a-6ef34f94e74b",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 25,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 136 chars",
+      "filled": 26,
+      "total": 26,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "453af25c-f698-839c-863d-014364e28b44",
+      "col_1": "Master the Trade: Futures",
+      "col_2": "https://www.cmegroup.com/education/courses/master-the-trade-futures",
+      "col_3": "Free Course",
+      "col_4": "CME Institute's futures course introduces futures contracts, trading strategies, risk management, trade planning, and practical trading through a simulator.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "322af25c-f698-82ee-b6f0-019eeb10e89b",
+      "col_1": "DCF Valuation Modeling Fundamentals",
+      "col_2": "https://corporatefinanceinstitute.com/course/dcf-valuation-modeling/",
+      "col_3": "Paid Course",
+      "col_4": "A practical course on building DCF models, forecasting cash flows, valuing companies, performing sensitivity analysis, and interpreting valuation outputs.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "92daf25c-f698-82bb-9f48-81c88e069980",
+      "col_1": "Capital Markets",
+      "col_2": "https://www.edx.org/learn/economics-finance/new-york-institute-of-finance-capital-markets",
+      "col_3": "Paid Course",
+      "col_4": "NYIF's Capital Markets course introduces stocks, bonds, derivatives, market structures, risk management, investment strategies, and how capital markets influence the economy.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "44eaf25c-f698-83ae-a011-010dfb5ab303",
+      "col_1": "Investing for Beginners",
+      "col_2": "https://www.fidelity.com/learning-center/trading-investing/investing-for-beginners",
+      "col_3": "",
+      "col_4": "Beginner lessons on investment goals, diversification, asset allocation, and getting started with investing.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e18af25c-f698-832b-9550-8100aa8ce2b3",
+      "col_1": "Introduction to Business Valuation",
+      "col_2": "https://corporatefinanceinstitute.com/course/intro-business-valuation/",
+      "col_3": "Paid Course",
+      "col_4": "CFI's valuation course teaches comparable company analysis, precedent transactions, and DCF valuation with practical exercises and Excel-based case studies.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "087af25c-f698-82b7-8046-0190daf00173",
+      "col_1": "Elearn Markets",
+      "col_2": "https://www.elearnmarkets.com/",
+      "col_3": "Paid Course",
+      "col_4": "Masterclass on Short-term Trading Strategies | Momentum Trading | Price Action | Trading Course",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "15daf25c-f698-8272-b65f-01e09fb4d150",
+      "col_1": "Equity Markets Fundamentals",
+      "col_2": "https://www.edx.org/learn/economics-finance/cfi-education-cfi-template",
+      "col_3": "Paid Course",
+      "col_4": "Equity Markets Fundamentals provides an overview of equities, stock exchanges, funds, valuation methods, trading techniques, investment styles, and equity market analysis",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0beaf25c-f698-8315-9170-0124c6241f73",
+      "col_1": "Yale – Financial Markets",
+      "col_2": "https://www.coursera.org/learn/financial-markets-global",
+      "col_3": "Free Course",
+      "col_4": "Yale's Financial Markets course provides a beginner-friendly introduction to financial markets, investing, risk management, behavioral finance, securities, and the role of financial institutions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2a9af25c-f698-829d-abb4-016bdb10001e",
+      "col_1": "Angle One",
+      "col_2": "https://www.angelone.in/smart-money/stock-market-courses",
+      "col_3": "Free Course",
+      "col_4": "Stock Market course | Trading Course | Mutual Funds course | Investing |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "902af25c-f698-82cd-bad3-01ed1a55f514",
+      "col_1": "Finance Theory I - MIT OpenCourseWare",
+      "col_2": "https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/",
+      "col_3": "Free Course",
+      "col_4": "MIT's Finance Theory course covers capital markets, asset valuation, fixed income, common stocks, diversification, portfolio selection, efficient markets, derivatives, and options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "5ccaf25c-f698-8338-9374-8169b6abbeff",
+      "col_1": "FinnovationZ Courses",
+      "col_2": "https://www.finnovationz.com/courses",
+      "col_3": "Paid Course",
+      "col_4": "Detailed Fundamental Analysis | Personal Course | Mutual Funds | Stock Market | Option Courses |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "518af25c-f698-8283-9f0a-817e6af652b7",
+      "col_1": "Options Essentials",
+      "col_2": "https://www.interactivebrokers.com/campus/trading-course/options-essentials/",
+      "col_3": "Free Course",
+      "col_4": "Options Essentials covers open interest, options for hedging and speculation, exercise and assignment, option combinations, and generating income through options.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ca7af25c-f698-83a7-ac6b-01aabe680394",
+      "col_1": "Options on Futures for Equity Traders",
+      "col_2": "https://www.cmegroup.com/education/courses/options-on-futures-for-equity-traders",
+      "col_3": "Free Course",
+      "col_4": "A course for equity options traders covering options on futures, pricing, diversification, trading strategies, and opportunities around major economic events.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "cdaaf25c-f698-8337-a046-01eb94bfc1a0",
+      "col_1": "Rachna Ranade",
+      "col_2": "https://www.rachanaranade.com/products",
+      "col_3": "Paid Course",
+      "col_4": "Mutual Funds | Money Management course | Basic of Stock Market | Technical Analysis | Fundamental Analysis",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cf0af25c-f698-82d2-8f1f-8159bc6f1056",
+      "col_1": "MIT OpenCourseWare -Investments",
+      "col_2": "https://ocw.mit.edu/courses/15-433-investments-spring-2003/",
+      "col_3": "Free Course",
+      "col_4": "MIT's Investments course covers portfolio theory, CAPM, security pricing, market efficiency, equity and options markets, performance evaluation, and behavioral finance.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "edbaf25c-f698-8370-aef3-81033f9db4ef",
+      "col_1": "Fidelity Learn",
+      "col_2": "https://www.fidelity.com/learning-center/overview",
+      "col_3": "Free Course",
+      "col_4": "Educational lessons on investing, stocks, ETFs, fundamental analysis, technical analysis, and trading.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f47af25c-f698-83bc-8bb1-81fdf2250566",
+      "col_1": "Stock Edge Courses",
+      "col_2": "https://web.stockedge.com/learn",
+      "col_3": "Paid Course",
+      "col_4": "Technical Analysis | Fundamental Analysis | Derivatives Analysis | Mutual Funds |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d55af25c-f698-8394-a9df-01bde5c9423b",
+      "col_1": "Introduction to Options",
+      "col_2": "https://www.interactivebrokers.com/campus/trading-course/introduction-to-options/",
+      "col_3": "Free Course",
+      "col_4": "An introductory options course covering calls, puts, spreads, risk management, and put-call parity, with practical examples for options traders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "594af25c-f698-8335-82a8-0167fc607ce1",
+      "col_1": "Introduction to Investing",
+      "col_2": "https://www.investor.gov/introduction-investing",
+      "col_3": "Free Course",
+      "col_4": "Investor.gov is an educational platform by the U.S. Securities and Exchange Commission (SEC) that provides investment guidance, financial literacy resources, and information to help individuals make informed investment decisions.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b5caf25c-f698-82f0-8058-01adabfe0939",
+      "col_1": "LearnApp",
+      "col_2": "https://www.learnapp.com/home",
+      "col_3": "Paid Course",
+      "col_4": "Courses on Scalping | Sectorial valuation | Volatility | Taxes | IPO | Types on Investing | Intraday",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f7caf25c-f698-836f-b381-01011269deb9",
+      "col_1": "BSE Institute",
+      "col_2": "https://www.bsebti.com/",
+      "col_3": "Free Course",
+      "col_4": "Financial market education and training covering capital markets, trading, investment analysis, and financial services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cfeaf25c-f698-821c-b7a4-81897c0cba1c",
+      "col_1": "Zerodha Varsity",
+      "col_2": "https://zerodha.com/varsity/",
+      "col_3": "Free Course",
+      "col_4": "A free resource offering detailed chapters on stock market basics, technical analysis, options trading, and more.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "130af25c-f698-8237-993f-819823c26d7f",
+      "col_1": "SEBI Investor Education",
+      "col_2": "https://investor.sebi.gov.in/",
+      "col_3": "Free Course",
+      "col_4": "Free investor education resources on securities markets, investment products, investor rights, and fraud awareness.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f0aaf25c-f698-83b7-b4d7-011dfd7a3fba",
+      "col_1": "NSE Academy",
+      "col_2": "https://nseindia.com/learn/overview-about-nse-academy",
+      "col_3": "Paid Course",
+      "col_4": "NSE Academy offers free courses and certifications on various aspects of trading and investment.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dfbaf25c-f698-830b-a95d-81ec6fa83ee0",
+      "col_1": "Schwab Investing Education",
+      "col_2": "https://www.schwab.com/learn/new-to-investing",
+      "col_3": "Free Course",
+      "col_4": "Beginner-friendly investing education covering stocks, ETFs, diversification, and getting started with investing.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a95af25c-f698-83a0-8e20-0118e4b8b4d7",
+      "col_1": "Stock Trading Professional Certificate",
+      "col_2": "https://www.nyif.com/stock-trading-professional-certificate-online.html",
+      "col_3": "Paid Course",
+      "col_4": "New York Institute of Finance provides practical training in stock and options trading, technical analysis, risk management, and strategies for navigating volatile equity markets.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

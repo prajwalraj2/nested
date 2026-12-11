@@ -1,0 +1,138 @@
+{
+  "slug": "configmanagement",
+  "notionId": "ac0af25c-f698-8207-89cd-019493265021",
+  "dbId": "c62af25c-f698-8283-862b-810d8324cec0",
+  "pageId": "1abf173f-4dfa-485b-92bb-d2fa96423e6d",
+  "pageTitle": "Configuration Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "8e0af25c-f698-82a1-a148-01e255aefb31",
+      "col_1": "NixOS",
+      "col_2": "https://nixos.org/",
+      "col_3": "Declarative operating system and package ecosystem for reproducible system configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edaaf25c-f698-8303-a1ad-01f5cae135c0",
+      "col_1": "Augeas",
+      "col_2": "https://augeas.net/",
+      "col_3": "Configuration editing library and tool for safely modifying system configuration files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "75caf25c-f698-82d1-961d-815a059eaef9",
+      "col_1": "cdist",
+      "col_2": "https://www.nico.schottelius.org/software/cdist/",
+      "col_3": "Lightweight agentless configuration management system based on shell scripts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbcaf25c-f698-83af-9fd6-01d1b98902c9",
+      "col_1": "Ansible",
+      "col_2": "https://www.ansible.com/",
+      "col_3": "Agentless automation platform for configuring and maintaining servers and applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "137af25c-f698-83a9-bab2-81097a35ed62",
+      "col_1": "Juju",
+      "col_2": "https://juju.is/",
+      "col_3": "Model-driven application and infrastructure management tool for deploying and configuring services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd0af25c-f698-82d6-adcf-818e28b8de69",
+      "col_1": "Salt Project",
+      "col_2": "https://saltproject.io/",
+      "col_3": "Automation and configuration management platform for managing infrastructure at scale.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "800af25c-f698-8227-8899-0109bee7e365",
+      "col_1": "Puppet",
+      "col_2": "https://www.puppet.com/",
+      "col_3": "Configuration management platform for enforcing desired system state across infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f6af25c-f698-83e4-9977-81133e613c10",
+      "col_1": "CFEngine",
+      "col_2": "https://cfengine.com/",
+      "col_3": "Policy-based configuration management tool for maintaining consistent system states.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca4af25c-f698-839b-9cd4-01fa5dea39fc",
+      "col_1": "Rudder",
+      "col_2": "https://www.rudder.io/",
+      "col_3": "Policy-driven configuration and compliance automation platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0edaf25c-f698-830f-8f08-812ff5072a7e",
+      "col_1": "Chef",
+      "col_2": "https://www.chef.io/",
+      "col_3": "Infrastructure automation platform for defining and managing system configurations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

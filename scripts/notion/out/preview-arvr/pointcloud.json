@@ -1,0 +1,124 @@
+{
+  "slug": "pointcloud",
+  "notionId": "420af25c-f698-8085-b8d1-f8741162bca9",
+  "dbId": "8f8af25c-f698-82bf-90c0-81f57b632004",
+  "pageId": "b8620bc9-85b4-47dc-a7e6-37f3a42372e8",
+  "pageTitle": "Point Cloud Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7e8af25c-f698-82e9-8ff1-01c0402cf8c2",
+      "col_1": "Potree",
+      "col_2": "https://potree.org/",
+      "col_3": "Web-based point-cloud renderer for interactively viewing large datasets in a browser. Useful for browser-based spatial visualization and digital-twin viewers.\n\nPoint Data Abstraction Library (PDAL)\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0eaaf25c-f698-82c1-ab02-01e7b076c921",
+      "col_1": "MeshLab",
+      "col_2": "https://www.meshlab.net/",
+      "col_3": "Open-source 3D processing software for cleaning, filtering, and converting point clouds and meshes. Useful when scan data needs additional cleanup or surface preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "024af25c-f698-8289-b1c5-8120acd011b6",
+      "col_1": "PDAL (Point Data Abstraction Library)",
+      "col_2": "https://pdal.org/",
+      "col_3": "Open-source toolkit for scripted point-cloud processing, format conversion, filtering, and coordinate transformations. Ideal for automating large scan-processing pipelines.\n\nPoint Data Abstraction Library (PDAL)\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "432af25c-f698-82ad-bb2a-015eea63a675",
+      "col_1": "ParaView",
+      "col_2": "https://www.paraview.org/",
+      "col_3": "Open-source scientific visualization platform for exploring and analyzing large 3D datasets, including point-based data. Better suited to technical visualization and analysis than everyday XR asset editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28aaf25c-f698-8293-b90e-81e77808983d",
+      "col_1": "Entwine",
+      "col_2": "https://entwine.io/",
+      "col_3": "Organizes massive point-cloud datasets into a hierarchical structure for efficient storage, querying, and web streaming. Commonly paired with Potree for large-scale visualization.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1efaf25c-f698-8206-a0de-815a45034fba",
+      "col_1": "Point Cloud Library (PCL)",
+      "col_2": "https://pointclouds.org/",
+      "col_3": "C++ library for point-cloud processing, including filtering, feature estimation, segmentation, registration, and 3D perception. Useful for advanced XR, robotics, and spatial-computing projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "463af25c-f698-8339-b95e-017597a9ab4e",
+      "col_1": "CloudCompare",
+      "col_2": "https://www.cloudcompare.org/",
+      "col_3": "Free, open-source desktop tool for cleaning, aligning, segmenting, measuring, and comparing point clouds. A strong starting point for processing scans before using them in XR.\n\nPresentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d79af25c-f698-83e6-add5-8122c8b1a913",
+      "col_1": "Open3D",
+      "col_2": "https://www.open3d.org/",
+      "col_3": "Open-source library for 3D data processing with Python and C++. Supports point-cloud filtering, registration, voxelization, geometry operations, and surface reconstruction.\n\nOpen3D",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

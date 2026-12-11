@@ -1,0 +1,82 @@
+{
+  "slug": "realtime3d",
+  "notionId": "420af25c-f698-80c8-ab6e-eb5c72ba0d19",
+  "dbId": "733af25c-f698-82c8-9598-016837bb3092",
+  "pageId": "927089af-14ba-4083-9ced-4f0c442e6eff",
+  "pageTitle": "Real-Time 3D Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 2 values are URLs",
+      "filled": 2,
+      "total": 2,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 2,
+      "total": 2,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 2,
+      "total": 2,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4caaf25c-f698-8245-a657-81e602cfd6de",
+      "col_1": "https://www.nvidia.com/en-us/omniverse/",
+      "col_2": "NVIDIA Omniverse",
+      "col_3": "Real-time 3D development platform built around OpenUSD, with rendering, physics, simulation, and application-building capabilities. Useful for industrial digital twins, immersive visualization, and spatial-computing workflows. Docs: https://docs.omniverse.nvidia.com/",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "13eaf25c-f698-82a7-8a63-81bd08def2e6",
+      "col_1": "https://www.3dverse.com/",
+      "col_2": "3dverse",
+      "col_3": "Cloud-native real-time 3D platform for building interactive 3D applications and digital twins, with collaborative experiences and web-based delivery.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

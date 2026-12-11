@@ -1,0 +1,110 @@
+{
+  "slug": "nles",
+  "notionId": "1ccaf25c-f698-82ac-a96a-011babb2a768",
+  "dbId": "22eaf25c-f698-820a-b46e-01647c475551",
+  "pageId": "874df647-2d57-493b-bd68-049f69657027",
+  "pageTitle": "Professional Non-Linear Editors (NLEs)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "234af25c-f698-8278-b28d-8119e7da1f50",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Professional editing combined with advanced grading, compositing, and audio post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03eaf25c-f698-8297-aa73-01a516b17b34",
+      "col_1": "Lightworks",
+      "col_2": "https://lwks.com/",
+      "col_3": "Non-linear editing software for professional and independent video production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa0af25c-f698-82a4-a39e-01c1fa3dd762",
+      "col_1": "EDIUS",
+      "col_2": "https://www.edius.net/",
+      "col_3": "Professional editing software for broadcast, news, and video production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e2af25c-f698-8295-a870-01358ae9d13c",
+      "col_1": "Avid Media Composer",
+      "col_2": "https://www.avid.com/media-composer",
+      "col_3": "Established professional editor for film and television production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72aaf25c-f698-83ff-8068-81c385ec3a89",
+      "col_1": "Final Cut Pro",
+      "col_2": "https://www.apple.com/final-cut-pro/",
+      "col_3": "Professional non-linear editor for macOS workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3daaf25c-f698-8229-a428-0184f80a198b",
+      "col_1": "Adobe Premiere",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Professional non-linear editor for commercial, broadcast, and creator workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

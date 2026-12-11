@@ -1,0 +1,154 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "6d2af25c-f698-82a7-94eb-01c376c9a75e",
+  "dbId": "f6faf25c-f698-8242-a91f-8122b8aaae39",
+  "pageId": "9beed9ec-df15-4f0d-b183-99a70cac660f",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 50 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Playlist / Video ",
+      "notionName": "Playlist / Video ",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "947af25c-f698-83b0-8f55-01418b4be513",
+      "col_1": "Social Media Management Course Urdu Hindi",
+      "col_2": "https://youtube.com/playlist?list=PLZJ5LZdsgEB0Zqt-To8gjEdAtFD_UawCp&si=CsMD-znZZNP8dlnZ",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "Full Social Media Management Course | Calender Cration | Conten Scheduling",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e35af25c-f698-83ca-98a7-8169141de5b5",
+      "col_1": "Social Media Management for Beginners",
+      "col_2": "https://youtube.com/playlist?list=PLUllurxaY2k4mZP7LPwwJhfK6kXqQfGqn&si=KU2gq9YvVPCExjaf",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Skills & Tools | Getting Clients | Social media",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "483af25c-f698-8245-815f-819296fe6e95",
+      "col_1": "Social Media Management - Free Full Course",
+      "col_2": "https://youtube.com/playlist?list=PLfAJSU55p-wvUrbuwkkSmvhkIFYiRY6tj&si=eAbGIvmDiVq95SD1",
+      "col_3": "Playlist",
+      "col_4": "Hindi",
+      "col_5": "This FREE Social Media Management Course consists of 13 Videos and is about 1 and a half hours long",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6c4af25c-f698-8333-bd39-81d984ddd079",
+      "col_1": "Social Media Management - Freelancing 101",
+      "col_2": "https://youtu.be/rhIT5GZP4C4?si=k88INle8MtwvpcSg",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Basics of Social Media Management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f06af25c-f698-82ee-a7e7-01a3d33342aa",
+      "col_1": "2026 Social Media Management Course (11 Hour SMMA Course)",
+      "col_2": "https://youtu.be/sdi8ayGfzHo?si=G9fJqT0XwdL6NNA4",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "This video is a comprehensive guide to starting and scaling a Social Media Marketing Agency (SMMA) by selling high-demand services like content creation, paid advertising, and campaign management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7acaf25c-f698-82dd-95ce-01203bed4bca",
+      "col_1": "Free Social Media Management Full Course: Social Media Management for Beginners 2026",
+      "col_2": "https://www.youtube.com/watch?v=bgrA3kuZpWk",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "In this comprehensive course, explore the essentials of social media management. Practical tips on creating content calendars, conducting social media audits, generating leads, and running effective client discovery calls are featured. Gain insights into building service packages, pricing strategies, and crafting detailed social media reports.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

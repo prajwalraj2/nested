@@ -1,0 +1,166 @@
+{
+  "slug": "paymentreminders",
+  "notionId": "f56af25c-f698-83c6-ad3a-01bf81aa807d",
+  "dbId": "6d2af25c-f698-82da-b15f-017ee6e52c3b",
+  "pageId": "27f4dc1b-a761-4810-9206-53ffa556b31b",
+  "pageTitle": "Payment reminder and overdue invoice tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2fcaf25c-f698-822c-aef5-81e91e9ec4ec",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Track payment follow-up workflows and assign internal actions where needed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2adaf25c-f698-8230-9755-01a3d2cac807",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Maintain a receivables board with invoice dates, due dates, client owners, and follow-up status.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "561af25c-f698-8234-9ebd-0196324b6904",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Schedule invoice follow-up tasks with due dates and recurring reminders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "140af25c-f698-8205-8f31-81da094b623a",
+      "col_1": "Microsoft Outlook",
+      "col_2": "https://outlook.office.com/",
+      "col_3": "Use email templates, flags, reminders, and calendar tasks to track follow-ups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "408af25c-f698-83de-88f3-8131b16bcb51",
+      "col_1": "Gmail",
+      "col_2": "https://mail.google.com/",
+      "col_3": "Create reusable payment-follow-up emails and schedule messages where supported.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a8faf25c-f698-83d0-af57-01e536b713af",
+      "col_1": "Stripe Invoicing",
+      "col_2": "https://stripe.com/invoicing",
+      "col_3": "Invoice and payment collection workflows for eligible Stripe accounts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ffaf25c-f698-8339-b480-8132b6ab6e6e",
+      "col_1": "PayPal Invoicing",
+      "col_2": "https://www.paypal.com/",
+      "col_3": "Allows eligible users to send invoices and track payment status.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d5af25c-f698-825b-929c-8166ebe465f2",
+      "col_1": "Xero",
+      "col_2": "https://www.xero.com/",
+      "col_3": "Invoice follow-up and receivables workflows, depending on plan and configuration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d8af25c-f698-83af-93e1-01bd7137575c",
+      "col_1": "QuickBooks",
+      "col_2": "https://quickbooks.intuit.com/",
+      "col_3": "Offers invoicing and reminder features in supported markets; not available to new users in India.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "065af25c-f698-834e-ba90-814b9d1c0fa7",
+      "col_1": "Invoice Ninja",
+      "col_2": "https://invoiceninja.com/",
+      "col_3": "Invoice delivery, payment tracking, and recurring billing workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "213af25c-f698-8272-9f4e-01ca33c024f9",
+      "col_1": "FreshBooks",
+      "col_2": "https://www.freshbooks.com/",
+      "col_3": "Invoice reminders and outstanding-payment tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c97af25c-f698-8282-8273-0157aa847259",
+      "col_1": "Refrens",
+      "col_2": "https://www.refrens.com/",
+      "col_3": "Invoice management and payment follow-up features for freelancers and businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "554af25c-f698-82c1-b8a3-014d6c09b282",
+      "col_1": "Zoho Books",
+      "col_2": "https://www.zoho.com/in/books/",
+      "col_3": "Receivables tracking and reminder workflows within accounting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "019af25c-f698-83df-9479-81b86c694d88",
+      "col_1": "Zoho Invoice",
+      "col_2": "https://www.zoho.com/in/invoice/",
+      "col_3": "Automated payment reminders and invoice status tracking.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

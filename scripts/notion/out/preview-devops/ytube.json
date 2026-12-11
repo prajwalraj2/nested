@@ -1,0 +1,300 @@
+{
+  "slug": "ytube",
+  "notionId": "d94af25c-f698-8237-bf28-01151ba9fe69",
+  "dbId": "353af25c-f698-828f-b9dc-01d550a13b67",
+  "pageId": "4e540299-199d-409a-ad42-78dd8ec0b22c",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Channel Link",
+      "notionName": "Channel Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Speaking Language",
+      "notionName": "Speaking Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "58eaf25c-f698-8222-98d3-81f21e0c8bdb",
+      "col_1": "Mischa van den Burg",
+      "col_2": "https://www.youtube.com/@mischavandenburg",
+      "col_3": "English",
+      "col_4": "Explores Platform Engineering, Go programming, and improving the developer experience (DevEx).",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dcaf25c-f698-83cc-a48a-01f662cf78ba",
+      "col_1": "Microsoft Azure",
+      "col_2": "https://www.youtube.com/@MicrosoftAzure",
+      "col_3": "English",
+      "col_4": "Azure technical content covering cloud infrastructure, DevOps, Kubernetes, security, development, and platform services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-8263-9d0d-81bf981bf50b",
+      "col_1": "DevOps & AI Toolkit",
+      "col_2": "https://www.youtube.com/@DevOpsToolkit",
+      "col_3": "English",
+      "col_4": "Led by Viktor Farcic; covers advanced GitOps, Kubernetes, and the integration of AI in DevOps workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "27baf25c-f698-821c-ae18-01e3f9f523c9",
+      "col_1": "M Prashant",
+      "col_2": "https://www.youtube.com/@MPrashant",
+      "col_3": "Hindi",
+      "col_4": "Focused on AWS cloud engineering, DevOps project walkthroughs, and technical interview strategies.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "521af25c-f698-8394-b94d-01cfb881e896",
+      "col_1": "Cloud With Raj",
+      "col_2": "https://www.youtube.com/@CloudWithRaj",
+      "col_3": "English",
+      "col_4": "DevOps and cloud tutorials covering AWS, Azure, Kubernetes, Docker, Terraform, Jenkins, and infrastructure automation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26daf25c-f698-82aa-a72d-01d002bd1e19",
+      "col_1": "Learn Linux TV",
+      "col_2": "https://www.youtube.com/@LearnLinuxTV",
+      "col_3": "English",
+      "col_4": "An exhaustive resource for Linux enthusiasts, covering server administration, desktop distros, and SSH.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f0af25c-f698-8235-923b-8147253770c4",
+      "col_1": "Cloud Champ",
+      "col_2": "https://www.youtube.com/@cloudchamp",
+      "col_3": "English",
+      "col_4": "Offers beginner-friendly tutorials on Cloud platforms (AWS/Azure) and fundamental DevOps tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-83a6-be6e-819d83e0b652",
+      "col_1": "Kunal Kushwaha",
+      "col_2": "https://www.youtube.com/@KunalKushwaha",
+      "col_3": "English",
+      "col_4": "Emphasizes \"learning in public,\" Git, Open Source contribution, and Cloud Native fundamentals",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aeeaf25c-f698-82aa-b483-81825f8dff1b",
+      "col_1": "Christian Lempa",
+      "col_2": "https://www.youtube.com/@ChristianLempa",
+      "col_3": "English",
+      "col_4": "Focuses on Home Labs, self-hosting, Linux administration, and Infrastructure as Code (IaC).",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e4af25c-f698-83b1-a09c-0174018ed685",
+      "col_1": "Kubernetes",
+      "col_2": "https://www.youtube.com/@KubernetesCommunity",
+      "col_3": "English",
+      "col_4": "Official Kubernetes channel featuring project updates, technical talks, tutorials, community sessions, and conference content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b1af25c-f698-8283-9a47-01233a31b83a",
+      "col_1": "ByteByteGo",
+      "col_2": "https://www.youtube.com/@ByteByteGo",
+      "col_3": "English",
+      "col_4": "Simplifies complex system design concepts and high-level architecture through clear visual animations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a8af25c-f698-8212-8efc-01cea846fa0a",
+      "col_1": "KodeKloud",
+      "col_2": "https://www.youtube.com/@KodeKloud",
+      "col_3": "English",
+      "col_4": "High-quality educational content focused on hands-on labs for Kubernetes, Docker, and Linux certifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "982af25c-f698-8217-92e0-01c4cef729e2",
+      "col_1": "Bret Fisher",
+      "col_2": "https://www.youtube.com/@BretFisher",
+      "col_3": "English",
+      "col_4": "A go-to resource for Docker, Kubernetes, and containerization best practices from a Docker Captain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "608af25c-f698-820f-a2f9-01d5d5f7f657",
+      "col_1": "Google Cloud Tech",
+      "col_2": "https://www.youtube.com/@googlecloudtech",
+      "col_3": "English",
+      "col_4": "Google Cloud technical content covering Kubernetes, cloud infrastructure, DevOps, security, data, and developer technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff7af25c-f698-82c1-8566-011741f5839b",
+      "col_1": "Be A Better Dev",
+      "col_2": "https://www.youtube.com/@BeABetterDev",
+      "col_3": "English",
+      "col_4": "Specializes in AWS ecosystem deep-dives, software architecture patterns, and developer productivity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "562af25c-f698-820a-92dd-81e884aaf57c",
+      "col_1": "DevOps Journey",
+      "col_2": "https://www.youtube.com/@DevOpsJourney",
+      "col_3": "English",
+      "col_4": "Practical, tutorial-based content focused on CI/CD pipelines, automation, and monitoring tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e7af25c-f698-829e-9988-01d8bafee81e",
+      "col_1": "AWS Developers",
+      "col_2": "https://www.youtube.com/@AWSDevelopers",
+      "col_3": "English",
+      "col_4": "AWS developer and cloud engineering content covering infrastructure, DevOps, serverless, containers, automation, and cloud-native development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e97af25c-f698-8212-b1fb-012336d4297d",
+      "col_1": "DevOps Directive",
+      "col_2": "https://www.youtube.com/@DevOpsDirective",
+      "col_3": "English",
+      "col_4": "Deep dives into Infrastructure as Code (Terraform), cloud migrations, and DevOps career roadmaps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "533af25c-f698-8351-a8c6-8114851e0ad9",
+      "col_1": "Amazon Web Services",
+      "col_2": "https://www.youtube.com/@amazonwebservices",
+      "col_3": "English",
+      "col_4": "Broad AWS technical channel covering cloud architecture, DevOps, infrastructure, security, containers, and AWS services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc7af25c-f698-83d9-b87f-819c062c7e07",
+      "col_1": "Abhishek.Veeramalla",
+      "col_2": "https://www.youtube.com/@AbhishekVeeramalla",
+      "col_3": "English",
+      "col_4": "Focused on end-to-end real-time DevOps projects, AWS, and comprehensive interview preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "087af25c-f698-82a9-9957-01856f19167e",
+      "col_1": "Vishakha Sadhwani",
+      "col_2": "https://www.youtube.com/@vishakha.sadhwani",
+      "col_3": "English",
+      "col_4": "Combines technical DevOps insights with career coaching, hiring trends, and interview soft skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-8302-b5af-813af2676a2b",
+      "col_1": "TrainWithShubham",
+      "col_2": "https://www.youtube.com/@TrainWithShubham",
+      "col_3": "Hindi",
+      "col_4": "Provides hands-on DevOps bootcamps, Python for DevOps, and Linux automation tutorials.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "988af25c-f698-8242-8056-812c978aac1b",
+      "col_1": "TechWorld with Nana",
+      "col_2": "https://www.youtube.com/@TechWorldwithNana",
+      "col_3": "English",
+      "col_4": "Renowned for highly visual and easy-to-understand explanations of Kubernetes, Prometheus, and CI/CD.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "621af25c-f698-821c-b6f4-81df49d42e02",
+      "col_1": "Techno Tim",
+      "col_2": "https://www.youtube.com/@TechnoTim",
+      "col_3": "English",
+      "col_4": "Hands-on DevOps, Kubernetes, Docker, self-hosting, infrastructure, automation, and homelab projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "81caf25c-f698-83ff-932a-017c0a405baa",
+      "col_1": "Tech With Soleyman",
+      "col_2": "https://www.youtube.com/@techwithsoleyman",
+      "col_3": "English",
+      "col_4": "Covers software engineering principles, cloud infrastructure, and modern developer workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e82af25c-f698-8290-8fd8-8190b2d84848",
+      "col_1": "Tech Tutorials with Piyush",
+      "col_2": "https://www.youtube.com/@TechTutorialswithPiyush",
+      "col_3": "English",
+      "col_4": "Step-by-step guides on Jenkins, Terraform, and AWS with a focus on practical implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "409af25c-f698-8387-801f-01eeb1d9f847",
+      "col_1": "Savinder Puri",
+      "col_2": "https://www.youtube.com/@savinderpuri",
+      "col_3": "Hindi",
+      "col_4": "Focuses on DevOps culture, Site Reliability Engineering (SRE), and enterprise-level digital transformation.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 20
+}

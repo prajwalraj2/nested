@@ -1,0 +1,257 @@
+{
+  "slug": "datasources",
+  "notionId": "beeaf25c-f698-83bb-baf2-01357fd7869f",
+  "dbId": "bf0af25c-f698-82ce-ac2b-81a699b896e4",
+  "pageId": "6e85bc86-636b-46d3-8abf-6ce39be98ddc",
+  "pageTitle": "Data Sources & Providers",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 27 values are URLs",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9ceaf25c-f698-82f9-afc0-81f944a825c5",
+      "col_1": "Data Commons",
+      "col_2": "https://datacommons.org/",
+      "col_3": "Open data platform integrating datasets from governments and public organizations into a common knowledge graph.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2baf25c-f698-82c3-b258-81cadf52c0af",
+      "col_1": "WHO Data",
+      "col_2": "https://data.who.int/",
+      "col_3": "Global health, disease, mortality, population, and public-health datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d1af25c-f698-8371-84b4-81bb1685ebaa",
+      "col_1": "Datarade",
+      "col_2": "https://datarade.ai/",
+      "col_3": "Marketplace and discovery platform for commercial data providers and datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "324af25c-f698-822d-8db7-81ac0917894f",
+      "col_1": "World Bank Open Data",
+      "col_2": "https://data.worldbank.org/",
+      "col_3": "Global economic, social, demographic, and development datasets from the World Bank.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a28af25c-f698-83cc-b7ac-01d1ac1ba692",
+      "col_1": "AWS Data Exchange",
+      "col_2": "https://aws.amazon.com/data-exchange/",
+      "col_3": "Marketplace for discovering and accessing third-party commercial and free data products. (Amazon Web Services, Inc.)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77eaf25c-f698-823d-8479-014c00f4b6c6",
+      "col_1": "Data.gov.in",
+      "col_2": "https://data.gov.in/",
+      "col_3": "Government of India's open-data platform with datasets and APIs across government sectors. (Data.gov India)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "300af25c-f698-83c9-bdb9-81fb1dce7c98",
+      "col_1": "Google Dataset Search",
+      "col_2": "https://datasetsearch.research.google.com/",
+      "col_3": "Search engine for discovering datasets hosted across the web.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a2af25c-f698-822a-926a-813dd2ff2a54",
+      "col_1": "Data.gov",
+      "col_2": "https://www.data.gov/",
+      "col_3": "U.S. government data portal providing datasets from federal agencies and public institutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02faf25c-f698-830f-b771-8153ef669f5e",
+      "col_1": "U.S. Census Bureau Data",
+      "col_2": "https://data.census.gov/",
+      "col_3": "U.S. demographic, geographic, economic, housing, and population datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb2af25c-f698-8262-ad7d-01b865e67067",
+      "col_1": "Google Cloud Public Datasets",
+      "col_2": "https://cloud.google.com/public-datasets",
+      "col_3": "Public datasets designed for analysis using Google Cloud and BigQuery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "49eaf25c-f698-82db-b6b5-8133ca6fae18",
+      "col_1": "re3data",
+      "col_2": "https://www.re3data.org/",
+      "col_3": "Global registry for discovering research data repositories across disciplines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4faf25c-f698-837e-ab06-01e48e4035f3",
+      "col_1": "NOAA Data",
+      "col_2": "https://www.noaa.gov/data",
+      "col_3": "Weather, climate, oceanographic, atmospheric, and environmental data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d02af25c-f698-82f8-af84-812fda7308a5",
+      "col_1": "AWS Open Data",
+      "col_2": "https://registry.opendata.aws/",
+      "col_3": "Large public datasets hosted through AWS for research, analytics, and machine learning. (Amazon Web Services, Inc.)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73aaf25c-f698-826a-a921-81f3d988a471",
+      "col_1": "Open Data Inception",
+      "col_2": "https://opendatainception.io/",
+      "col_3": "Directory for discovering open-data portals and datasets worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e01af25c-f698-83fc-b528-81b230737524",
+      "col_1": "NASA Open Data",
+      "col_2": "https://data.nasa.gov/",
+      "col_3": "NASA datasets covering space, Earth science, climate, astronomy, and scientific research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41daf25c-f698-8216-83b5-811543bd0987",
+      "col_1": "OpenML",
+      "col_2": "https://www.openml.org/",
+      "col_3": "Machine-learning dataset and experiment platform with searchable datasets, metadata, tasks, and benchmarks. (OpenML)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a1af25c-f698-822f-b2d0-018818ff9c6a",
+      "col_1": "OECD Data Explorer",
+      "col_2": "https://data-explorer.oecd.org/",
+      "col_3": "International economic, social, environmental, and policy datasets from OECD countries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6eaf25c-f698-8319-922c-81007d36fa13",
+      "col_1": "UCI Machine Learning Repository",
+      "col_2": "https://archive.ics.uci.edu/",
+      "col_3": "Classic repository of datasets widely used for machine learning research and education.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9eaf25c-f698-8218-85b1-81aa4b6c8280",
+      "col_1": "Google Research Datasets",
+      "col_2": "https://research.google/resources/",
+      "col_3": "Research datasets and resources from Google covering AI, science, and geospatial applications. (Google Research)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f02af25c-f698-830b-b33f-816c57cfcb7a",
+      "col_1": "Hugging Face Datasets",
+      "col_2": "https://huggingface.co/datasets",
+      "col_3": "Dataset hub focused heavily on NLP, computer vision, audio, and AI/ML datasets. (Hugging Face)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f74af25c-f698-838d-a6dd-01600447b6e1",
+      "col_1": "Eurostat",
+      "col_2": "https://ec.europa.eu/eurostat/",
+      "col_3": "Official statistical data from the European Union covering economics, population, business, and society.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17baf25c-f698-831b-8908-012cd0314ec1",
+      "col_1": "Harvard Dataverse",
+      "col_2": "https://dataverse.harvard.edu/",
+      "col_3": "Research data repository operated by Harvard with datasets across many academic disciplines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a3af25c-f698-82a4-955f-01f3cdee0edc",
+      "col_1": "Kaggle Datasets",
+      "col_2": "https://www.kaggle.com/datasets",
+      "col_3": "Large community-driven collection of datasets for data science, analytics, and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88eaf25c-f698-831c-bba0-01d02c656ad3",
+      "col_1": "UN Data",
+      "col_2": "https://data.un.org/",
+      "col_3": "Statistical datasets covering demographics, economics, trade, health, and international development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16baf25c-f698-8220-8b97-01c629d50d29",
+      "col_1": "Figshare",
+      "col_2": "https://figshare.com/",
+      "col_3": "Repository for sharing and discovering research datasets and other scholarly outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2acaf25c-f698-820f-80ac-81e79098a1cd",
+      "col_1": "Zenodo",
+      "col_2": "https://zenodo.org/",
+      "col_3": "Research repository for datasets, software, publications, and other research outputs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4edaf25c-f698-836a-ba2e-8150f6711f9a",
+      "col_1": "Dataverse",
+      "col_2": "https://dataverse.org/",
+      "col_3": "Open-source platform for publishing, sharing, discovering, and preserving research datasets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 17
+}

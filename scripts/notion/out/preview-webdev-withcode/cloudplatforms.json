@@ -1,0 +1,166 @@
+{
+  "slug": "cloudplatforms",
+  "notionId": "421af25c-f698-80ef-b49a-df1e65e04316",
+  "dbId": "1adaf25c-f698-835e-b140-81a33ea98cd1",
+  "pageId": "2e931a6b-b708-45c4-9b45-04c51f436cc7",
+  "pageTitle": "Cloud Platforms & Infrastructure",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "983af25c-f698-837a-9dd1-81d81710a946",
+      "col_1": "Cloudflare",
+      "col_2": "https://www.cloudflare.com/",
+      "col_3": "Network and application platform providing CDN, DNS, DDoS protection, traffic management, and edge application capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5dfaf25c-f698-83c0-901c-815c0a689b0c",
+      "col_1": "Tencent Cloud",
+      "col_2": "https://www.tencentcloud.com/",
+      "col_3": "Cloud platform offering compute, storage, networking, databases, CDN, and other services for web and mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f49af25c-f698-82c3-baf6-81804cdd34c8",
+      "col_1": "Alibaba Cloud",
+      "col_2": "https://www.alibabacloud.com/",
+      "col_3": "Cloud infrastructure provider with compute, storage, networking, databases, and services suited to applications serving Asian markets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5fcaf25c-f698-8395-8c1d-012e931f4b38",
+      "col_1": "Scaleway",
+      "col_2": "https://www.scaleway.com/",
+      "col_3": "European cloud provider with virtual instances, managed Kubernetes, object storage, databases, and serverless services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c6af25c-f698-8295-8144-01f55bf3bf18",
+      "col_1": "OVHcloud",
+      "col_2": "https://www.ovhcloud.com/",
+      "col_3": "Infrastructure provider offering public cloud, dedicated servers, private cloud, storage, and networking services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18caf25c-f698-82be-bdf8-011b1613fe83",
+      "col_1": "Vultr",
+      "col_2": "https://www.vultr.com/",
+      "col_3": "Cloud infrastructure provider offering virtual machines, bare-metal servers, managed databases, and other deployment services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e5af25c-f698-8277-b642-811655f5c03c",
+      "col_1": "Hetzner Cloud",
+      "col_2": "https://www.hetzner.com/cloud",
+      "col_3": "Virtual servers, networking, volumes, and related infrastructure services often used for cost-conscious deployments and self-hosting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da7af25c-f698-83d2-a5c2-81588d040632",
+      "col_1": "Akamai Cloud",
+      "col_2": "https://www.linode.com/",
+      "col_3": "Cloud computing services, including virtual machines, storage, networking, and Kubernetes, under Akamai's cloud portfolio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a70af25c-f698-8289-8457-017f1e128afc",
+      "col_1": "IBM Cloud",
+      "col_2": "https://www.ibm.com/cloud",
+      "col_3": "Cloud platform with infrastructure, managed services, enterprise integration, and hybrid-cloud capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "001af25c-f698-82b5-ab13-819b6d387372",
+      "col_1": "Oracle Cloud Infrastructure (OCI)",
+      "col_2": "https://www.oracle.com/cloud/",
+      "col_3": "Cloud infrastructure platform offering compute, networking, storage, databases, and enterprise application services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "813af25c-f698-8333-821f-01dc003ad693",
+      "col_1": "DigitalOcean",
+      "col_2": "https://www.digitalocean.com/",
+      "col_3": "Developer-focused cloud provider offering virtual machines, managed databases, object storage, networking, and Kubernetes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b84af25c-f698-8322-ae05-81fc9d4cd50f",
+      "col_1": "Microsoft Azure",
+      "col_2": "https://azure.microsoft.com/",
+      "col_3": "Cloud platform providing virtual machines, networking, storage, managed databases, identity services, and enterprise infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a99af25c-f698-8337-9555-81e88a34d13f",
+      "col_1": "Google Cloud",
+      "col_2": "https://cloud.google.com/",
+      "col_3": "Cloud infrastructure platform with compute, networking, managed databases, analytics, Kubernetes, and AI services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-8387-a504-014408268fa6",
+      "col_1": "Amazon Web Services (AWS)",
+      "col_2": "https://aws.amazon.com/",
+      "col_3": "Broad cloud platform offering compute, storage, networking, databases, security, and infrastructure services for applications of all sizes.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

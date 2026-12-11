@@ -1,0 +1,138 @@
+{
+  "slug": "teamcollab",
+  "notionId": "c43af25c-f698-8273-aa23-0107ce80f400",
+  "dbId": "492af25c-f698-8332-a04f-81b90c564b60",
+  "pageId": "1bb91b96-f4c3-4922-8ed3-81f71cf15dc7",
+  "pageTitle": "Team collaboration and task assignment tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d04af25c-f698-83f3-84e4-010e5243a60b",
+      "col_1": "Microsoft Teams",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-teams/group-chat-software",
+      "col_3": "Team messaging, meetings, file collaboration, and task coordination through Microsoft integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89faf25c-f698-83d8-8122-01c5a678be47",
+      "col_1": "Slack",
+      "col_2": "https://slack.com/",
+      "col_3": "Organizes team communication in channels and connects project updates to other apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbcaf25c-f698-82fb-a859-8196c55254cd",
+      "col_1": "Wrike",
+      "col_2": "https://www.wrike.com/",
+      "col_3": "Coordinates cross-functional projects, assignments, approvals, and shared workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65daf25c-f698-825c-b52f-8184d178039e",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Assigns and tracks work in collaborative database-style project systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df9af25c-f698-83e0-bd3d-01853a13b0ac",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Combines task assignment, comments, docs, goals, and team collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dbaf25c-f698-829b-b2c6-01f25bf53181",
+      "col_1": "Zoho Projects",
+      "col_2": "https://www.zoho.com/projects/",
+      "col_3": "Supports task ownership, project discussions, milestones, and team coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a14af25c-f698-82eb-9356-01be66a817ef",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Shared workspaces for task databases, project documents, and team knowledge.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "926af25c-f698-83dd-8860-01cc016b5cd3",
+      "col_1": "Teamwork.com",
+      "col_2": "https://www.teamwork.com/",
+      "col_3": "Client-service project collaboration with task assignment and project coordination features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76caf25c-f698-8309-b757-815e8eb35b17",
+      "col_1": "Basecamp",
+      "col_2": "https://basecamp.com/",
+      "col_3": "Combines team discussions, to-do lists, schedules, files, and project communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "816af25c-f698-8204-9172-012c3e3fc1b7",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Assigns work to owners, tracks deadlines, and coordinates tasks across teams.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

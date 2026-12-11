@@ -1,0 +1,124 @@
+{
+  "slug": "browserengines",
+  "notionId": "1dbaf25c-f698-82dd-a2b6-81f72eb77fb3",
+  "dbId": "d0daf25c-f698-821d-9dc1-01eb176373c3",
+  "pageId": "adcf1792-73dd-46f1-9cfd-f7c284cef928",
+  "pageTitle": "Browser-Based Game Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best suited for",
+      "notionName": "Best suited for",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6c0af25c-f698-8289-9082-01f60ebfd472",
+      "col_1": "MakeCode Arcade",
+      "col_2": "https://arcade.makecode.com/",
+      "col_3": "Educational and retro-style games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "198af25c-f698-8250-a319-011dd34f2a5d",
+      "col_1": "Babylon.js Playground",
+      "col_2": "https://playground.babylonjs.com/",
+      "col_3": "3D prototyping and experiments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f6daf25c-f698-8370-b613-0149ff3ec4d9",
+      "col_1": "GDevelop",
+      "col_2": "https://gdevelop.io/",
+      "col_3": "Beginner-friendly visual game creation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "175af25c-f698-8302-8e30-01f34054d2ba",
+      "col_1": "Flowlab",
+      "col_2": "https://flowlab.io/",
+      "col_3": "No-code 2D games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7daaf25c-f698-827b-880c-81b3a32f656b",
+      "col_1": "PlayCanvas",
+      "col_2": "https://playcanvas.com/",
+      "col_3": "Browser-based 3D game development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a94af25c-f698-8368-9dca-01746f5b2066",
+      "col_1": "Phaser Editor",
+      "col_2": "https://editor.phaser.io/",
+      "col_3": "Code-based 2D browser games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-8230-b559-819a2bd34e10",
+      "col_1": "Three.js Editor",
+      "col_2": "https://threejs.org/editor/",
+      "col_3": "Lightweight 3D web experiences",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "558af25c-f698-824f-9a9d-0175864a55fa",
+      "col_1": "Construct 3",
+      "col_2": "https://www.construct.net/",
+      "col_3": "Visual 2D game development",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

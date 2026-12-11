@@ -1,0 +1,117 @@
+{
+  "slug": "localevents",
+  "notionId": "41faf25c-f698-801e-a37d-df4a6e70e35a",
+  "dbId": "52caf25c-f698-82ae-936c-013bcc5c0daa",
+  "pageId": "5e593700-972f-412e-8e74-29098669fd0f",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "1b4af25c-f698-82b1-aac8-01a48d67ae02",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com/",
+      "col_3": "Discover local events, workshops, conferences, and networking meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "403af25c-f698-835e-bdf0-81f9b6ff03f7",
+      "col_1": "Commudle",
+      "col_2": "https://www.commudle.com/",
+      "col_3": "Explore developer communities, hackathons, tech meetups, and technology events.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f2daf25c-f698-8336-9f02-81d150c7abff",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Discover community events, tech meetups, startup gatherings, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c9af25c-f698-83a1-bc53-01b0ce36ee6e",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/",
+      "col_3": "Find local communities, professional networking groups, and social gatherings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6daf25c-f698-836d-a1b8-01a00292b5c5",
+      "col_1": "AllEvents",
+      "col_2": "https://allevents.in/",
+      "col_3": "Discover nearby concerts, festivals, workshops, exhibitions, and social events.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "adeaf25c-f698-829f-bb80-81c22ccc849e",
+      "col_1": "10times",
+      "col_2": "https://10times.com/",
+      "col_3": "Find business conferences, trade shows, exhibitions, and professional networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "865af25c-f698-82af-84fc-010f7af777f3",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Find conferences, workshops, business events, and community activities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

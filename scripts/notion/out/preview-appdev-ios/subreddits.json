@@ -1,0 +1,159 @@
+{
+  "slug": "subreddits",
+  "notionId": "5bbaf25c-f698-83e6-b6ff-0100a3a2c78d",
+  "dbId": "930af25c-f698-83da-a8b7-011ad642c71f",
+  "pageId": "ba36c5bb-7fac-4859-b60a-c8fd5a7b67b5",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "20eaf25c-f698-822e-b2cf-812650fbf4bb",
+      "col_1": "r/AppHookup",
+      "col_2": "https://www.reddit.com/r/AppHookup/",
+      "col_3": "Community around discovering discounted and free apps, including iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f8af25c-f698-820e-a564-81c6ee2c85d7",
+      "col_1": "r/macapps",
+      "col_2": "https://www.reddit.com/r/macapps/",
+      "col_3": "Mac application community; useful for developers working across Apple's software ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35caf25c-f698-83a4-a7e8-01e8fb4b7025",
+      "col_1": "r/Xcode",
+      "col_2": "https://www.reddit.com/r/Xcode/",
+      "col_3": "Discussions around Apple's Xcode IDE, tooling, projects, builds, debugging, and development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "72faf25c-f698-82df-8bd3-014db4b289f4",
+      "col_1": "r/ios",
+      "col_2": "https://www.reddit.com/r/ios/",
+      "col_3": "General iOS community; useful for understanding the broader iOS platform and app ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-820e-b7ad-016d620b006a",
+      "col_1": "r/SideProject",
+      "col_2": "https://www.reddit.com/r/SideProject/",
+      "col_3": "Useful for iOS developers building, launching, and sharing independent apps and side projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "894af25c-f698-82fa-8d7c-0103085311c3",
+      "col_1": "r/learnprogramming",
+      "col_2": "https://www.reddit.com/r/learnprogramming/",
+      "col_3": "General programming-learning community with discussions relevant to beginners learning iOS development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "913af25c-f698-83d9-9b4f-013f5272c800",
+      "col_1": "r/indiehackers",
+      "col_2": "https://www.reddit.com/r/indiehackers/",
+      "col_3": "Community for independent developers and entrepreneurs building and launching software products, including mobile apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "994af25c-f698-833c-a0e4-01e3be736a2f",
+      "col_1": "r/iosapps",
+      "col_2": "https://www.reddit.com/r/iosapps/",
+      "col_3": "Focused on iOS applications, app recommendations, releases, and discussions around the iOS app ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8baf25c-f698-8277-a0ca-013929394628",
+      "col_1": "r/WatchOS",
+      "col_2": "https://www.reddit.com/r/watchOS/",
+      "col_3": "Development and technical discussions related to Apple Watch and watchOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f1af25c-f698-8258-b823-0159b9d49b35",
+      "col_1": "r/iOSDev",
+      "col_2": "https://www.reddit.com/r/iOSDev/",
+      "col_3": "Community covering iOS development, app development practices, and developer discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aebaf25c-f698-8273-8c11-81c6f518fe5f",
+      "col_1": "r/SwiftUI",
+      "col_2": "https://www.reddit.com/r/SwiftUI/",
+      "col_3": "Focused on Apple's SwiftUI framework for building modern iOS and Apple-platform interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab2af25c-f698-83b2-8797-81e23db85865",
+      "col_1": "r/swift",
+      "col_2": "https://www.reddit.com/r/swift/",
+      "col_3": "Community for the Swift programming language used extensively for iOS, macOS, watchOS, and tvOS development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "af4af25c-f698-8257-82af-0116038c678a",
+      "col_1": "r/iOSProgramming",
+      "col_2": "https://www.reddit.com/r/iOSProgramming/",
+      "col_3": "Core community for iOS development, including Swift, UIKit, SwiftUI, Xcode, APIs, debugging, and app development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

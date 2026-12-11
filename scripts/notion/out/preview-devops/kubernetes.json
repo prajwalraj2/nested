@@ -1,0 +1,159 @@
+{
+  "slug": "kubernetes",
+  "notionId": "6f6af25c-f698-831c-9ea1-0188aac27a54",
+  "dbId": "2c6af25c-f698-8399-b816-8116c9be95a0",
+  "pageId": "e51e8c33-fb76-47b9-ad43-de6755dc0dd6",
+  "pageTitle": "Kubernetes Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 13 values are URLs",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "346af25c-f698-83ee-a9d4-016e366c7ab5",
+      "col_1": "K9s",
+      "col_2": "https://k9scli.io/",
+      "col_3": "Terminal-based UI for navigating and managing Kubernetes clusters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "603af25c-f698-82dd-942d-01cd6741ff69",
+      "col_1": "Lens",
+      "col_2": "https://k8slens.dev/",
+      "col_3": "Kubernetes IDE providing a graphical interface for managing clusters and workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1cbaf25c-f698-82d4-8bf8-0160e79c1b9c",
+      "col_1": "VMware Tanzu",
+      "col_2": "https://www.vmware.com/products/app-platform",
+      "col_3": "Enterprise Kubernetes and application platform for managing cloud-native workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47daf25c-f698-8286-b53d-0146868df4e8",
+      "col_1": "Google Kubernetes Engine (GKE)",
+      "col_2": "https://cloud.google.com/kubernetes-engine",
+      "col_3": "Managed Kubernetes service for deploying and operating Kubernetes workloads on Google Cloud.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d3af25c-f698-83ad-b2b3-819e9c80cec9",
+      "col_1": "Azure Kubernetes Service (AKS)",
+      "col_2": "https://azure.microsoft.com/products/kubernetes-service",
+      "col_3": "Managed Kubernetes service integrated with Microsoft Azure infrastructure and services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f66af25c-f698-8285-97a3-014eca060934",
+      "col_1": "Amazon EKS",
+      "col_2": "https://aws.amazon.com/eks/",
+      "col_3": "Managed Kubernetes service for running Kubernetes clusters on AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65daf25c-f698-8342-b5c4-01b2e574d065",
+      "col_1": "Mirantis Kubernetes Engine",
+      "col_2": "https://www.mirantis.com/software/mirantis-kubernetes-engine/",
+      "col_3": "Enterprise platform for managing Kubernetes clusters and containerized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba5af25c-f698-8220-a9a6-81c6e753f08e",
+      "col_1": "Headlamp",
+      "col_2": "https://headlamp.dev/",
+      "col_3": "Kubernetes web UI for inspecting and managing clusters and workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "617af25c-f698-82f9-928d-81740dc9c4ec",
+      "col_1": "Red Hat OpenShift",
+      "col_2": "https://www.redhat.com/en/technologies/cloud-computing/openshift",
+      "col_3": "Enterprise Kubernetes platform with integrated security, developer, and operations capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e4af25c-f698-8289-a27e-817de459af36",
+      "col_1": "Loft",
+      "col_2": "https://loft.sh/",
+      "col_3": "Kubernetes platform for managing virtual clusters, namespaces, and developer environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-83de-84b2-81c21245b7a7",
+      "col_1": "Rancher",
+      "col_2": "https://www.rancher.com/",
+      "col_3": "Multi-cluster Kubernetes management platform with centralized administration and operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f2af25c-f698-838c-8fa1-81b00de5e0ca",
+      "col_1": "OpenLens",
+      "col_2": "https://github.com/MuhammedKalkan/OpenLens",
+      "col_3": "Open-source Kubernetes desktop management interface based on the Lens ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7caf25c-f698-82d7-bb8c-01c1d4a6f635",
+      "col_1": "Kubernetes",
+      "col_2": "https://kubernetes.io/",
+      "col_3": "Open-source platform for deploying, scaling, and managing containerized workloads.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

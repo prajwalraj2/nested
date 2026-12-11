@@ -1,0 +1,173 @@
+{
+  "slug": "cicd",
+  "notionId": "178af25c-f698-8288-94d3-01ca1ff2ec29",
+  "dbId": "ea9af25c-f698-83d8-a254-81726d4a7bcd",
+  "pageId": "588c277c-3fd4-4765-a4eb-88bd281bad4e",
+  "pageTitle": "CI/CD Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b59af25c-f698-825d-b5de-01ebe7f8860d",
+      "col_1": "Travis CI",
+      "col_2": "https://www.travis-ci.com/",
+      "col_3": "Hosted CI/CD platform for automatically building and testing software projects from source repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "184af25c-f698-83ba-b56f-818ab7e29110",
+      "col_1": "Google Cloud Build",
+      "col_2": "https://cloud.google.com/build",
+      "col_3": "Google Cloud service for executing automated builds and integrating build, test, and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "560af25c-f698-829f-9f6b-017ee5c60f01",
+      "col_1": "AWS CodePipeline",
+      "col_2": "https://aws.amazon.com/codepipeline/",
+      "col_3": "Managed AWS continuous delivery service for automating application release workflows across build, test, and deployment stages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26daf25c-f698-828f-8db0-81c33e6139eb",
+      "col_1": "Azure Pipelines",
+      "col_2": "https://azure.microsoft.com/products/devops/pipelines/",
+      "col_3": "Microsoft CI/CD service for automatically building, testing, and deploying applications across cloud and on-premises environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce5af25c-f698-83fe-b331-0100d7b8fae8",
+      "col_1": "TeamCity",
+      "col_2": "https://www.jetbrains.com/teamcity/",
+      "col_3": "CI/CD server from JetBrains providing automated builds, testing, deployment pipelines, and build management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f7af25c-f698-82bd-b051-81f5f24b4a7c",
+      "col_1": "Buildkite",
+      "col_2": "https://buildkite.com/",
+      "col_3": "CI/CD platform designed for scalable, customizable pipelines using self-hosted build agents and cloud-based orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "61daf25c-f698-83f8-b4ba-81c74a0c2351",
+      "col_1": "CircleCI",
+      "col_2": "https://circleci.com/",
+      "col_3": "Cloud and self-hosted CI/CD platform for automating software builds, testing, and deployment pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d23af25c-f698-83a9-a9f9-014db2266e48",
+      "col_1": "Jenkins",
+      "col_2": "https://www.jenkins.io/",
+      "col_3": "Open-source automation server widely used to create CI/CD pipelines and automate software build, test, and deployment workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc4af25c-f698-8204-87bd-81cd194c68d8",
+      "col_1": "Harness CI",
+      "col_2": "https://www.harness.io/products/continuous-integration",
+      "col_3": "Continuous integration platform providing automated builds, testing, caching, and pipeline orchestration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "948af25c-f698-8295-9c83-81faf7f9e3aa",
+      "col_1": "Codefresh",
+      "col_2": "https://codefresh.io/",
+      "col_3": "CI/CD platform designed around cloud-native and Kubernetes workflows with pipeline automation and GitOps capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3cbaf25c-f698-8229-8a4e-01cd14f58a3d",
+      "col_1": "GitLab CI/CD",
+      "col_2": "https://about.gitlab.com/features/continuous-integration/",
+      "col_3": "Integrated CI/CD system for building, testing, scanning, and deploying applications through configurable pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1aaf25c-f698-8326-892a-818df38879ba",
+      "col_1": "Semaphore",
+      "col_2": "https://semaphore.io/",
+      "col_3": "Cloud-based CI/CD platform focused on fast automated testing, deployment pipelines, and scalable development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "190af25c-f698-8333-b225-81d83ee655bd",
+      "col_1": "Woodpecker CI",
+      "col_2": "https://woodpecker-ci.org/",
+      "col_3": "Open-source, container-based CI/CD system designed for simple pipeline automation and repository-driven workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f64af25c-f698-82ec-b89c-816e8e7e3710",
+      "col_1": "GitHub Actions",
+      "col_2": "https://github.com/features/actions",
+      "col_3": "CI/CD platform integrated with GitHub for automating builds, tests, deployments, and software delivery workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-83cd-a237-81b1b8e69cd9",
+      "col_1": "Drone CI",
+      "col_2": "https://www.drone.io/",
+      "col_3": "Container-native CI/CD platform that defines pipelines as code and executes pipeline steps in isolated containers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

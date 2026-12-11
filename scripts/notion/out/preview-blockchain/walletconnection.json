@@ -1,0 +1,89 @@
+{
+  "slug": "walletconnection",
+  "notionId": "820af25c-f698-820d-98bf-81f6f75a9099",
+  "dbId": "197af25c-f698-8255-b547-015dd8cd5e19",
+  "pageId": "877c9d46-1bc3-49d9-9def-a7bb1983e16c",
+  "pageTitle": "Wallet Connection & Session Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eecaf25c-f698-8390-9498-012e4fd551a2",
+      "col_1": "WalletConnect Sign SDK",
+      "col_2": "https://docs.walletconnect.network/wallet-sdk",
+      "col_3": "Establishes wallet-to-dApp connections and manages approved sessions, including supported chains, permissions, session updates, and disconnections. Useful for developers building custom wallet connection flows.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7aaf25c-f698-8385-819c-0140b0074592",
+      "col_1": "Reown AppKit",
+      "col_2": "https://docs.reown.com/appkit/overview",
+      "col_3": "Provides wallet connection interfaces and manages connection state across supported networks. Useful for applications that need a polished connect-wallet experience with multi-chain support.\n\nReown Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "311af25c-f698-83d9-b4d9-0130b32a237a",
+      "col_1": "WalletConnect WalletKit",
+      "col_2": "https://docs.reown.com/walletkit/overview",
+      "col_3": "SDK for wallet developers to handle connection proposals, approve sessions, process signing requests, and manage active connections with dApps. Best suited to teams building wallet applications rather than ordinary dApps.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

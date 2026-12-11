@@ -1,0 +1,124 @@
+{
+  "slug": "ides",
+  "notionId": "04eaf25c-f698-83b3-a63b-01717c6a6b46",
+  "dbId": "531af25c-f698-8220-82a8-01c23aff4221",
+  "pageId": "e3f4f88c-0d56-4eff-9620-06dbe6f470aa",
+  "pageTitle": "IDEs & Code Editors",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Tool",
+      "notionName": "Tool",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best suited for",
+      "notionName": "Best suited for",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "fa9af25c-f698-820d-845e-01eeda1c76f2",
+      "col_1": "JetBrains CLion",
+      "col_2": "https://www.jetbrains.com/clion/",
+      "col_3": "Native C++ and custom engine development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c04af25c-f698-8263-802b-01ec50e54afa",
+      "col_1": "JetBrains Rider",
+      "col_2": "https://www.jetbrains.com/rider/",
+      "col_3": "C#, Unity, and game-specific IDE workflows",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcbaf25c-f698-8203-bf33-81116287edb3",
+      "col_1": "Xcode",
+      "col_2": "https://developer.apple.com/xcode/",
+      "col_3": "Apple platform development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b7af25c-f698-8289-911a-015c3cd89ecf",
+      "col_1": "Visual Studio",
+      "col_2": "https://visualstudio.microsoft.com/",
+      "col_3": "Unity, Unreal Engine, C++, and C#",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b8af25c-f698-8314-9fad-011e8bb0d10f",
+      "col_1": "Neovim",
+      "col_2": "https://neovim.io/",
+      "col_3": "Customizable, keyboard-driven coding",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd3af25c-f698-83cf-8125-01aa84d5034e",
+      "col_1": "Visual Studio Code",
+      "col_2": "https://code.visualstudio.com/",
+      "col_3": "Lightweight, multi-language development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "358af25c-f698-8339-a2d3-014334de3efb",
+      "col_1": "Android Studio",
+      "col_2": "https://developer.android.com/studio",
+      "col_3": "Native Android development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-83e2-a977-011ffd8aed54",
+      "col_1": "Godot Script Editor",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Integrated Godot scripting",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

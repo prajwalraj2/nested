@@ -1,0 +1,96 @@
+{
+  "slug": "multichaindev",
+  "notionId": "5edaf25c-f698-824d-ad1b-01a3e36e74d9",
+  "dbId": "9e2af25c-f698-8274-94b5-010a56bc1362",
+  "pageId": "89b6abda-f8f6-44f1-9a1c-18db671bebc7",
+  "pageTitle": "Multi-Chain Development Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a6eaf25c-f698-8343-a61f-012063eebaf6",
+      "col_1": "Alchemy",
+      "col_2": "https://www.alchemy.com/docs/chains",
+      "col_3": "Unified developer platform for accessing many blockchain networks through APIs and related development services. Useful for building applications that interact with multiple chains from one provider.\n\nAlchemy Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab9af25c-f698-82ae-8484-012ee1d04a1b",
+      "col_1": "thirdweb",
+      "col_2": "https://thirdweb.com/",
+      "col_3": "Development platform with tools and SDKs for building blockchain applications across supported EVM networks and other supported ecosystems. Useful for developers who want integrated contract, wallet, and application tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "54daf25c-f698-82a0-ad22-81bca6a6da01",
+      "col_1": "Chainstack",
+      "col_2": "https://docs.chainstack.com/",
+      "col_3": "Multi-chain infrastructure platform that provides managed blockchain nodes and developer access to supported networks. Useful for building and testing applications across different chains without operating every node yourself.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbeaf25c-f698-8236-8708-014978332aa3",
+      "col_1": "Tenderly",
+      "col_2": "https://docs.tenderly.co/",
+      "col_3": "EVM development platform offering network forks, virtual testnets, transaction simulation, and debugging workflows for supported networks. Useful for developing and testing contract behavior across EVM environments.\n\nGitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

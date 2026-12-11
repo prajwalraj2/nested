@@ -1,0 +1,148 @@
+{
+  "slug": "books",
+  "notionId": "a7baf25c-f698-823e-a3d5-01962261629a",
+  "dbId": "5adaf25c-f698-837c-9ba8-8139037543c2",
+  "pageId": "9f9ac648-9605-4158-abcc-c9ca244dd1b2",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 22 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "428af25c-f698-8013-980d-f6db893d2901",
+      "col_1": "React Native in Action",
+      "col_2": "https://amzn.in/d/0fnZcQqr",
+      "col_3": "Nader Dabit",
+      "col_4": "Practical tutorial for JavaScript and React developers building cross-platform iOS and Android apps with core components, styling, navigation, and data APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c51af25c-f698-83f5-979d-01ba4e918c86",
+      "col_1": "React Native Cookbook",
+      "col_2": "https://amzn.in/d/0fAnptKk",
+      "col_3": "Jonathan Lebensold (2nd ed. by Daniel Ward)",
+      "col_4": "Recipe-based reference addressing common React Native challenges across UI layout, navigation, native device features, performance, and app architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4eaf25c-f698-82cb-a3bf-814a4a1cbc12",
+      "col_1": "Kotlin Multiplatform by Tutorials",
+      "col_2": "https://amzn.asia/d/0f4m2Nbo",
+      "col_3": "Saeed Taheri, Kevin D Moore & Carlos Mota (with Kodeco contributors)",
+      "col_4": "Practical guide to sharing Kotlin business logic, networking, serialization, and concurrency across Android, iOS, and desktop while building native UIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a68af25c-f698-8208-931e-819ba1cbc0d9",
+      "col_1": "Head First Design Patterns",
+      "col_2": "https://amzn.in/d/0aqI9jRK",
+      "col_3": "Eric Freeman, Elisabeth Robson, Bert Bates & Kathy Sierra",
+      "col_4": "Visual, example-driven guide to core object-oriented design patterns and software design principles for writing flexible, maintainable code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4aaf25c-f698-82e6-a53e-01e79268e18b",
+      "col_1": "Fullstack React Native",
+      "col_2": "https://amzn.in/d/0hVvzZSY",
+      "col_3": "Devin Abbott, Houssein Djirdeh & Anthony Accomazzo",
+      "col_4": "Project-driven book on building end-to-end mobile applications with React Native, covering UI components, navigation, state, and backend API integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf4af25c-f698-838f-bffc-81b423ff3bad",
+      "col_1": "Flutter in Action",
+      "col_2": "https://amzn.in/d/0aTtvZya",
+      "col_3": "Eric Windmill",
+      "col_4": "Practical guide to Flutter and Dart covering reactive UI, custom animations, routing, state management, asynchronous programming, networking, and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6baf25c-f698-820e-bf34-814b081a6290",
+      "col_1": "Beginning Flutter",
+      "col_2": "https://amzn.in/d/06nvaz37",
+      "col_3": "Marco L. Napoli",
+      "col_4": "Step-by-step introduction to Dart and Flutter covering widget trees, layouts, animations, navigation, platform channels, and Firebase integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "685af25c-f698-83f6-aa79-0193e8373e7b",
+      "col_1": ".NET MAUI in Action",
+      "col_2": "https://amzn.in/d/006VOuqJ",
+      "col_3": "Matt Goldman",
+      "col_4": "Hands-on guide for .NET developers building cross-platform mobile and desktop apps in C# and XAML across iOS, Android, Windows, and macOS using MVVM and CI/CD workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

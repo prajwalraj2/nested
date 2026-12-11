@@ -1,0 +1,436 @@
+{
+  "slug": "ytube",
+  "notionId": "deeaf25c-f698-824b-b85f-0110b844e905",
+  "dbId": "fb2af25c-f698-8339-a14e-010cbe21b313",
+  "pageId": "d25bb88d-e050-4990-a9a5-3fa93907bfab",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "67faf25c-f698-83e4-9791-81d357207656",
+      "col_1": "Adam Millard - The Architect of Games",
+      "col_2": "https://www.youtube.com/@ArchitectofGames",
+      "col_3": "English",
+      "col_4": "Game development tutorials and devlogs on building games and game systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed5af25c-f698-8295-b501-81204f8215ff",
+      "col_1": "Design Doc",
+      "col_2": "https://www.youtube.com/@DesignDoc",
+      "col_3": "English",
+      "col_4": "Videos on game design, analyzing the mechanics, level design, and ideas behind well-known games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c1af25c-f698-8343-b6d8-8180891e4825",
+      "col_1": "Jonas Tyroller",
+      "col_2": "https://www.youtube.com/@JonasTyroller",
+      "col_3": "English",
+      "col_4": "Indie game development videos covering devlogs, game design lessons, and the business of making and selling games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e9aaf25c-f698-8255-9604-816d463bad35",
+      "col_1": "DevDuck",
+      "col_2": "https://www.youtube.com/@DevDuck",
+      "col_3": "English",
+      "col_4": "Game development tutorials and devlogs, mainly on making games in Unity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "553af25c-f698-822e-adf3-8137f94cc888",
+      "col_1": "GameDev.tv",
+      "col_2": "https://www.youtube.com/@Gdevtv",
+      "col_3": "English",
+      "col_4": "Game development tutorials and course previews covering Unity, Unreal Engine, Godot, and Blender.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4faf25c-f698-8247-8103-013c8b166073",
+      "col_1": "Vikings Devlogs",
+      "col_2": "https://www.youtube.com/@VikingsDevlogs",
+      "col_3": "English",
+      "col_4": "Videos on Games and Augmented Reality applications | Blockchain | Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e75af25c-f698-8334-bfe6-0102d837b96c",
+      "col_1": "Heartbeast",
+      "col_2": "https://www.youtube.com/@uheartbeast",
+      "col_3": "English",
+      "col_4": "Tutorials on making 2D games, mainly with Godot and GameMaker.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f13af25c-f698-8320-a9d8-811fba0aada3",
+      "col_1": "Unreal Sensei",
+      "col_2": "https://www.youtube.com/@UnrealSensei",
+      "col_3": "English",
+      "col_4": "Unreal Engine tutorials, including Blueprints, visual effects, and game development techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c46af25c-f698-8343-8c57-01bca2c57c63",
+      "col_1": "Smart Poly",
+      "col_2": "https://www.youtube.com/@SmartPoly",
+      "col_3": "English",
+      "col_4": "Game development tutorials covering Unity and related tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eecaf25c-f698-8312-b4e2-01d3a5565e6f",
+      "col_1": "git-amend",
+      "col_2": "https://www.youtube.com/@git-amend",
+      "col_3": "English",
+      "col_4": "Unity and C# tutorials on game programming, code architecture, and design patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e8af25c-f698-82b3-af30-8193257f9b3c",
+      "col_1": "Ryan Laley",
+      "col_2": "https://www.youtube.com/@RyanLaley",
+      "col_3": "English",
+      "col_4": "Unity tutorials on building game mechanics and systems with C#.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f4af25c-f698-82f7-8a92-014d967b5580",
+      "col_1": "Tarodev",
+      "col_2": "https://www.youtube.com/@Tarodev",
+      "col_3": "English",
+      "col_4": "Unity tutorials and tips on C# game programming and building polished game features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8faf25c-f698-82c4-8f21-818fca919290",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.youtube.com/@UnrealEngine",
+      "col_3": "English",
+      "col_4": "Official Epic Games channel for Unreal Engine, with feature updates, tutorials, showcases, and event talks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "076af25c-f698-83a0-841a-81952f5eb8e4",
+      "col_1": "iHeartGameDev",
+      "col_2": "https://www.youtube.com/@iHeartGameDev",
+      "col_3": "English",
+      "col_4": "Unity tutorials on game programming and animation, such as character controllers and animation systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "909af25c-f698-837a-b41e-017e0caf6493",
+      "col_1": "Video Game Animation Study",
+      "col_2": "https://www.youtube.com/@VideoGameAnimationStudy",
+      "col_3": "English",
+      "col_4": "Case study on Animated Video Games | Animation Principle |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdfaf25c-f698-83f4-acf2-0158036639d5",
+      "col_1": "Unity",
+      "col_2": "https://www.youtube.com/@unity",
+      "col_3": "English",
+      "col_4": "Unity Official Youtube channel. | Unity Updates | Tips & Trick on the same",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e7af25c-f698-82fd-8a0f-0136b2476f5a",
+      "col_1": "UNF Games",
+      "col_2": "https://www.youtube.com/@unfgames",
+      "col_3": "English",
+      "col_4": "Videos on making a videogame in Unreal Engine | Unreal Engine Full Tutorial | Game Dev Podcast",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dfaf25c-f698-82cc-919e-81f51f4b6a02",
+      "col_1": "Thomas Brush",
+      "col_2": "https://www.youtube.com/@thomasbrush",
+      "col_3": "English",
+      "col_4": "Indie Game Development | Game Industry News | Gaming Podcast | Live Stream",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b5af25c-f698-83e4-94d4-812fd1239349",
+      "col_1": "Sykoo",
+      "col_2": "https://www.youtube.com/@sykoo",
+      "col_3": "English",
+      "col_4": "Game Development in Unity | Indie Game | Tips & Tricks in Unity",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "445af25c-f698-8239-afa9-81ab204eabff",
+      "col_1": "Sunny Valley Studio",
+      "col_2": "https://www.youtube.com/@SunnyValleyStudio",
+      "col_3": "English",
+      "col_4": "Videos on how to make games in Unity and how to create maintainable C# code architecture for your games",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edfaf25c-f698-82b6-9a67-016471c85413",
+      "col_1": "SpeedTutor",
+      "col_2": "https://www.youtube.com/@SpeedTutor",
+      "col_3": "English",
+      "col_4": "Best Unity Assets | Unity Tutorials | Character Designing for Game | Unity Shaders |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83baf25c-f698-8383-9bda-01d1934eb63b",
+      "col_1": "Riot Games",
+      "col_2": "https://www.youtube.com/@riotgames/",
+      "col_3": "English",
+      "col_4": "Riot Games was founded in 2006 to develop, publish, and support the most player-focused games in the world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6dbaf25c-f698-8227-ac4c-81f780e40e59",
+      "col_1": "Nikhil Malankar",
+      "col_2": "https://www.youtube.com/@nikmlnkr",
+      "col_3": "Hindi",
+      "col_4": "Game Development | Unity Tutorial | Game Review | Live Steam |",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d60af25c-f698-833b-b4ce-8145931519db",
+      "col_1": "Makin' Stuff Look Good",
+      "col_2": "https://www.youtube.com/@DanMoranGameDev",
+      "col_3": "English",
+      "col_4": "This channel is all about techniques for getting the most out of your games. Particles, shaders, image effects, juicy effects, and any other tricks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "214af25c-f698-833c-8344-81655e6b0cce",
+      "col_1": "Dilmer Valecillos",
+      "col_2": "https://www.youtube.com/@dilmerv",
+      "col_3": "English",
+      "col_4": "Tutorial Videos on Unity Fundamentals | Augmented Reality | Unity Machine Learning",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ebaf25c-f698-83c7-bde9-81111464634e",
+      "col_1": "Jayanam",
+      "col_2": "https://www.youtube.com/@JayAnAm",
+      "col_3": "English",
+      "col_4": "Blender, ZBrush, 3D-Coat, Unity-3D, Unreal Engine (UE4), iClone, Photoshop and Krita - C++, C# or Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "136af25c-f698-83f7-aa61-8172e932f4fc",
+      "col_1": "Dani",
+      "col_2": "https://www.youtube.com/@Danidev",
+      "col_3": "English",
+      "col_4": "3D Game in Unity | Game Development | Game Design",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3f5af25c-f698-83ce-85be-01b18e58bb78",
+      "col_1": "Jason Weimann (GameDev)",
+      "col_2": "https://www.youtube.com/@Unity3dCollege",
+      "col_3": "English",
+      "col_4": "The #1 place for Unity3D Tutorials, News, & Tips! | This channel is dedicated to helping game developers be better at game development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b9caf25c-f698-8366-8ce7-011b7825f9b5",
+      "col_1": "Dan Pos",
+      "col_2": "https://www.youtube.com/@DanPos",
+      "col_3": "English",
+      "col_4": "Videos on variety of game dev content such as collab challenges, game jams and tutorials covering Unreal Engine, Unity and Blender.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f8af25c-f698-836b-8a84-013fabdbac6f",
+      "col_1": "Infallible Code",
+      "col_2": "https://www.youtube.com/@InfallibleCode",
+      "col_3": "English",
+      "col_4": "C# and Unity Skills | Practical Game Development | Game Development Podcast",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ebaf25c-f698-8351-8cfc-815fbb65cd5f",
+      "col_1": "Code Monkey",
+      "col_2": "https://www.youtube.com/@CodeMonkeyUnity",
+      "col_3": "English",
+      "col_4": "Learn everything about Game Development in Unity using C# taught by a Professional Indie Game Developer.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "335af25c-f698-82ab-be8e-01b6f35d2346",
+      "col_1": "Immersive Limit",
+      "col_2": "https://www.youtube.com/@ImmersiveLimit",
+      "col_3": "English",
+      "col_4": "Projects and tutorials on Deep Learning, Game Engines, and 3D Development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "392af25c-f698-83e4-a136-01b294cc4780",
+      "col_1": "Brackeys",
+      "col_2": "https://www.youtube.com/@Brackeys",
+      "col_3": "English",
+      "col_4": "Top-quality game development tutorials on everything from Unity and programming to game design. If you want to become a developer this channel will help guide you through it!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d1af25c-f698-82fc-a4ef-01b40d968256",
+      "col_1": "Grant Abbitt",
+      "col_2": "https://www.youtube.com/@grabbitt",
+      "col_3": "English",
+      "col_4": "This channel is about games design and game art.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "161af25c-f698-825a-ba01-013f4f014ed2",
+      "col_1": "Blender Guru",
+      "col_2": "https://www.youtube.com/@blenderguru",
+      "col_3": "English",
+      "col_4": "In depth tutorial on Blender 3D | Projects | Challenges |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a93af25c-f698-8269-ac98-812321e5a8f0",
+      "col_1": "GDQuest",
+      "col_2": "https://www.youtube.com/@Gdquest",
+      "col_3": "English",
+      "col_4": "Become a game developer, with Godot! | Godot Full Tutorial | 2D game development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "965af25c-f698-832f-962a-810e9e35184a",
+      "col_1": "Blackthornprod",
+      "col_2": "https://www.youtube.com/@Blackthornprod",
+      "col_3": "English",
+      "col_4": "Learn how to make video games | Unity Game Development | Character Animation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "253af25c-f698-834b-8373-812da5298a38",
+      "col_1": "GDC ( Game Developer Conference )",
+      "col_2": "https://www.youtube.com/@Gdconf",
+      "col_3": "English",
+      "col_4": "GDC talks cover a range of developmental topics including game design, programming, audio, visual arts, business management, production, online games, and much more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e87af25c-f698-839a-8b35-813d4c406e3c",
+      "col_1": "Awesome Tuts",
+      "col_2": "https://www.youtube.com/@awesometuts",
+      "col_3": "English",
+      "col_4": "Videos about video game development | Unity | Unreal Engine | Game Development LiveStream | Blender Tutorial",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "962af25c-f698-8281-91f9-8155525564fe",
+      "col_1": "Games Of Vaibhav",
+      "col_2": "https://www.youtube.com/@GamesOfVaibhav",
+      "col_3": "Hindi",
+      "col_4": "All about making career in Gaming Industry",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "959af25c-f698-8283-9c29-81ed9572c2c0",
+      "col_1": "AsasinoManik",
+      "col_2": "https://www.youtube.com/@AsasinoManik",
+      "col_3": "Hindi",
+      "col_4": "Games, Game Development, Analysis , Reviews",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e81af25c-f698-838c-86ed-01c29bd739ec",
+      "col_1": "GameDevHQ",
+      "col_2": "https://www.youtube.com/@GameDevHQ",
+      "col_3": "English",
+      "col_4": "C# for Unity | Unity full Tutorial | Unity Level Design |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dffaf25c-f698-8264-85b0-8151e3d19839",
+      "col_1": "AdamCYounis",
+      "col_2": "https://www.youtube.com/@AdamCYounis",
+      "col_3": "English",
+      "col_4": "Indie Game Development | Pixel Art Game | Unity Tutorials",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b62af25c-f698-8266-a5df-01e74f426b79",
+      "col_1": "Game Maker's Toolkit",
+      "col_2": "https://www.youtube.com/@GMTK",
+      "col_3": "English",
+      "col_4": "Tools & Resources for Game Developers | Video Game Accessibility",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 31
+}

@@ -1,0 +1,166 @@
+{
+  "slug": "codereview",
+  "notionId": "0eaaf25c-f698-8326-9dc7-81577c915516",
+  "dbId": "5c7af25c-f698-82a4-b6b8-817ad6b245d2",
+  "pageId": "96ae0ee4-d656-4a9a-90dc-77b3700c98f9",
+  "pageTitle": "Code Review & Pull Request Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "887af25c-f698-83b2-80be-015332477497",
+      "col_1": "Reviewpad",
+      "col_2": "https://reviewpad.com/",
+      "col_3": "Automates pull request policies and review workflows through configurable rules and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "901af25c-f698-821d-93b3-81109edd18ff",
+      "col_1": "Mergify",
+      "col_2": "https://mergify.com/",
+      "col_3": "Automates pull request management with rules for merging, labeling, prioritization, and repository workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25faf25c-f698-8249-aac1-01f9d48ba759",
+      "col_1": "Danger JS",
+      "col_2": "https://danger.systems/js/",
+      "col_3": "Automates code review guidelines by checking pull requests for missing changelog entries, oversized changes, and other team-defined requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f65af25c-f698-83e6-8d6d-01c624379a36",
+      "col_1": "Codacy",
+      "col_2": "https://www.codacy.com/",
+      "col_3": "Automates code-quality checks and static analysis within pull request workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "147af25c-f698-838e-8103-016dd15076f5",
+      "col_1": "SonarQube Cloud",
+      "col_2": "https://www.sonarsource.com/products/sonarcloud/",
+      "col_3": "Adds automated code-quality and security analysis to pull requests so teams can identify issues before merging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a6af25c-f698-821c-9dc8-0150f9ec7d9f",
+      "col_1": "CodeRabbit",
+      "col_2": "https://www.coderabbit.ai/",
+      "col_3": "AI code review tool that analyzes pull requests and provides contextual feedback and suggested improvements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f6af25c-f698-8353-87e3-013c2009644a",
+      "col_1": "Qodo",
+      "col_2": "https://www.qodo.ai/ai-code-review-platform/",
+      "col_3": "Uses AI-assisted code review to identify potential defects, apply team standards, and review changes with broader codebase context. Qodo",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b9af25c-f698-82c6-845b-8128df069ed4",
+      "col_1": "Reviewable",
+      "col_2": "https://reviewable.io/",
+      "col_3": "Adds detailed, configurable code review workflows to GitHub pull requests, including persistent discussion tracking. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c07af25c-f698-82d4-a5e8-01126751e6b8",
+      "col_1": "Graphite",
+      "col_2": "https://www.graphite.com/",
+      "col_3": "Enhances GitHub pull request workflows with stacked PRs, AI-assisted reviews, review management, and merge queues. Graphite+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a21af25c-f698-8338-b415-016618a9d75f",
+      "col_1": "Gerrit Code Review",
+      "col_2": "https://www.gerritcodereview.com/",
+      "col_3": "Provides a dedicated Git-based review workflow with change approvals and detailed patch discussions. gerrit-review.googlesource.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e84af25c-f698-824a-8d9b-818cdbe7b3a0",
+      "col_1": "Azure Repos Pull Requests",
+      "col_2": "https://learn.microsoft.com/en-us/azure/devops/repos/git/pull-requests",
+      "col_3": "Supports reviewer workflows, branch policies, inline feedback, and controlled merging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6abaf25c-f698-837e-892c-81ce80d88931",
+      "col_1": "Bitbucket Pull Requests",
+      "col_2": "https://bitbucket.org/product/features/pull-requests",
+      "col_3": "Provides code review, inline comments, approvals, and merge checks for Git repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "183af25c-f698-8335-94be-819a880c1d6d",
+      "col_1": "GitLab Merge Requests",
+      "col_2": "https://docs.gitlab.com/user/project/merge_requests/",
+      "col_3": "Supports inline code discussions, reviewer assignments, approval rules, and merge checks. GitLab Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "501af25c-f698-837f-82d0-81766a42edac",
+      "col_1": "GitHub Pull Requests",
+      "col_2": "https://github.com/features/code-review",
+      "col_3": "Reviews code changes through inline comments, approvals, branch protection, and merge queues. GitHub Docs+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

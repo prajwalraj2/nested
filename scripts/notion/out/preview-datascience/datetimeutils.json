@@ -1,0 +1,138 @@
+{
+  "slug": "datetimeutils",
+  "notionId": "dc4af25c-f698-830c-bca9-8155db1fcdcf",
+  "dbId": "c47af25c-f698-8266-9412-012ab985e310",
+  "pageId": "b7e7c0ec-b061-477d-b6ec-3599ed0c17aa",
+  "pageTitle": "Date & Time Utilities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ee1af25c-f698-8252-9d98-01e1df03ec80",
+      "col_1": "WorldTimeAPI",
+      "col_2": "https://worldtimeapi.org/",
+      "col_3": "Provides current time and time-zone information through a web API.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a25af25c-f698-834e-9fc5-010855da7027",
+      "col_1": "IANA Time Zone Database",
+      "col_2": "https://www.iana.org/time-zones",
+      "col_3": "Authoritative database of time-zone rules and historical changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "728af25c-f698-83a8-a654-810d582320e3",
+      "col_1": "Python datetime",
+      "col_2": "https://docs.python.org/3/library/datetime.html",
+      "col_3": "Official reference for Python date, time, timezone, and duration operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8fbaf25c-f698-82db-a13b-81c5a646b74c",
+      "col_1": "date-fns",
+      "col_2": "https://date-fns.org/",
+      "col_3": "JavaScript utilities for date parsing, manipulation, formatting, and comparison.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97daf25c-f698-83ce-a985-812fba63ed7f",
+      "col_1": "ISO 8601",
+      "col_2": "https://www.iso.org/iso-8601-date-and-time-format.html",
+      "col_3": "Reference for the international standard used to represent dates and times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-83fb-977e-818615ad41ce",
+      "col_1": "Epoch Converter",
+      "col_2": "https://www.epochconverter.com/",
+      "col_3": "Converts Unix timestamps to readable dates and back.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50caf25c-f698-83a6-9c0f-814aef6cb1a2",
+      "col_1": "Timeanddate",
+      "col_2": "https://www.timeanddate.com/",
+      "col_3": "Time-zone conversion, calendar calculations, and date/time reference tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "245af25c-f698-8302-8067-019e4abbac51",
+      "col_1": "Moment.js",
+      "col_2": "https://momentjs.com/",
+      "col_3": "Legacy JavaScript date/time library with extensive documentation; for new projects, consider modern alternatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "87caf25c-f698-83b3-80b2-0162c92981f7",
+      "col_1": "Pendulum",
+      "col_2": "https://pendulum.eustace.io/",
+      "col_3": "Python library for clearer date/time handling, time zones, and durations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f8af25c-f698-83c5-8d81-813ba07c0264",
+      "col_1": "Python zoneinfo",
+      "col_2": "https://docs.python.org/3/library/zoneinfo.html",
+      "col_3": "Python's standard-library support for IANA time zones.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

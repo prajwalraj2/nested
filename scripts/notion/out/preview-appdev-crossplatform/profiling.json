@@ -1,0 +1,203 @@
+{
+  "slug": "profiling",
+  "notionId": "976af25c-f698-832d-966f-01defb5625cb",
+  "dbId": "a28af25c-f698-8355-bbd5-81c552648d6e",
+  "pageId": "57e7b959-663b-48a1-b03f-fe6870726fe1",
+  "pageTitle": "Performance, Memory & Battery Profiling",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "440af25c-f698-8203-945a-0105cae94c53",
+      "col_1": "Memray",
+      "col_2": "https://github.com/bloomberg/memray",
+      "col_3": "Profiles memory allocations in Python services and tools that support a cross-platform app's backend.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd9af25c-f698-82d3-bc74-016aede32a7d",
+      "col_1": "LeakCanary",
+      "col_2": "https://github.com/square/leakcanary",
+      "col_3": "Detects memory leaks in Android applications and helps identify objects retained after they should have been released.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad4af25c-f698-83e9-9621-8143369f80ea",
+      "col_1": "Clinic.js",
+      "col_2": "https://clinicjs.org/",
+      "col_3": "Profiles Node.js applications to diagnose CPU bottlenecks, event-loop delays, and memory-related issues in JavaScript backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40baf25c-f698-8254-81d4-819aa7ef8b92",
+      "col_1": "Benchmark.js",
+      "col_2": "https://benchmarkjs.com/",
+      "col_3": "Measures JavaScript execution performance for repeatable comparisons of functions and code paths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0c9af25c-f698-82b1-b755-01609da27262",
+      "col_1": "Sentry Profiling",
+      "col_2": "https://sentry.io/for/profiling/",
+      "col_3": "Connects performance profiles with application errors and transactions to help identify expensive code paths.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22caf25c-f698-8326-9968-81ca72cdd5aa",
+      "col_1": "Chrome DevTools Memory",
+      "col_2": "https://developer.chrome.com/docs/devtools/memory",
+      "col_3": "Investigates JavaScript heap usage, memory leaks, detached elements, and allocation patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a7af25c-f698-83cf-a03c-81462f006665",
+      "col_1": "Android Microbenchmark",
+      "col_2": "https://developer.android.com/topic/performance/benchmarking/microbenchmark-overview",
+      "col_3": "Benchmarks small Android code sections to measure execution time and compare optimizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6e6af25c-f698-832a-8576-0184501a8bd4",
+      "col_1": "Chrome DevTools Performance",
+      "col_2": "https://developer.chrome.com/docs/devtools/performance",
+      "col_3": "Analyzes JavaScript execution, rendering, layout, and main-thread activity in web applications and hybrid app interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "522af25c-f698-82de-8acf-0191a8fe1a3f",
+      "col_1": "Android Macrobenchmark",
+      "col_2": "https://developer.android.com/topic/performance/benchmarking/macrobenchmark-overview",
+      "col_3": "Measures end-to-end Android performance metrics such as startup time, scrolling, and frame timing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38eaf25c-f698-8274-bf6b-81adaaaedc17",
+      "col_1": "Hermes Sampling Profiler",
+      "col_2": "https://reactnative.dev/docs/profile-hermes",
+      "col_3": "Captures JavaScript execution profiles for React Native apps using the Hermes JavaScript engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d02af25c-f698-8211-8599-013792c7d11c",
+      "col_1": "React Native Performance Monitor",
+      "col_2": "https://reactnative.dev/docs/performance",
+      "col_3": "Helps diagnose frame-rate drops and distinguish JavaScript-thread bottlenecks from native UI performance issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8faf25c-f698-8325-80b3-01c7a28f5bef",
+      "col_1": "Android Memory Profiler",
+      "col_2": "https://developer.android.com/studio/profile/memory-profiler",
+      "col_3": "Inspects heap allocations, garbage collection, and memory usage to help locate leaks and excessive allocations in Android apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "344af25c-f698-820c-b14b-819f1f361285",
+      "col_1": "Flutter & Dart DevTools",
+      "col_2": "https://docs.flutter.dev/tools/devtools",
+      "col_3": "Profiles Flutter and Dart apps with performance timelines, CPU profiling, memory inspection, and network diagnostics. Flutter Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "475af25c-f698-8386-99c7-01fa84126cc2",
+      "col_1": "Perfetto",
+      "col_2": "https://perfetto.dev/",
+      "col_3": "System-wide tracing and visualization toolkit for investigating CPU scheduling, frame timing, memory, and other performance events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb3af25c-f698-83d1-a019-8172fcdfc93d",
+      "col_1": "Xcode Debug Gauges",
+      "col_2": "https://help.apple.com/xcode/mac/current/en.lproj/dev94c128b7b.html",
+      "col_3": "Monitors CPU, memory, energy, disk and network I/O, and other runtime resource indicators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5adaf25c-f698-828c-aad3-81478b1fdac0",
+      "col_1": "Xcode Instruments",
+      "col_2": "https://developer.apple.com/tutorials/instruments",
+      "col_3": "Apple's profiling suite for investigating CPU usage, memory allocations, leaks, energy consumption, and app responsiveness.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f7af25c-f698-8364-b4d6-8129ff06df30",
+      "col_1": "Firebase Performance Monitoring",
+      "col_2": "https://firebase.google.com/docs/perf-mon",
+      "col_3": "Measures app startup, screen rendering, network requests, and performance trends in production mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "586af25c-f698-8231-86a3-010236f47b71",
+      "col_1": "Android GPU Inspector",
+      "col_2": "https://gpuinspector.dev/",
+      "col_3": "Analyzes Android GPU workloads, rendering performance, and graphics bottlenecks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "deaaf25c-f698-82b9-a94e-813eeb075e56",
+      "col_1": "Embrace",
+      "col_2": "https://embrace.io/",
+      "col_3": "Mobile observability platform for investigating app performance, session behavior, resource usage, and user-experienced issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c27af25c-f698-823c-a443-81ffcbab8259",
+      "col_1": "Android Studio Profiler",
+      "col_2": "https://developer.android.com/studio/profile",
+      "col_3": "Profiles CPU, memory, network activity, and power-related behavior in Android applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

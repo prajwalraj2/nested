@@ -1,0 +1,138 @@
+{
+  "slug": "audioeditingtools",
+  "notionId": "bbfaf25c-f698-83bc-809a-01aa9b1a52be",
+  "dbId": "c8aaf25c-f698-8347-b8ba-814ce10088c9",
+  "pageId": "38838b0e-9989-439b-aaf1-ae3e20a51f57",
+  "pageTitle": "Audio Editing & Digital Audio Workstations (DAWs)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "867af25c-f698-822f-b241-014459242ccd",
+      "col_1": "DaVinci Resolve Fairlight",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve/fairlight",
+      "col_3": "Integrated audio post-production environment for editing, ADR, sound design, mixing, and delivery alongside picture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b57af25c-f698-8315-856b-810932c19d08",
+      "col_1": "Ardour",
+      "col_2": "https://ardour.org/",
+      "col_3": "Open-source multitrack recording and editing workstation for audio production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1edaf25c-f698-8264-bd14-817887660e76",
+      "col_1": "Ableton Live",
+      "col_2": "https://www.ableton.com/live/",
+      "col_3": "Music production and creative sound design, useful for rhythmic edits, electronic scores, and experimental audio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "672af25c-f698-820f-b4fa-819515e9f02a",
+      "col_1": "Apple Logic Pro",
+      "col_2": "https://www.apple.com/logic-pro/",
+      "col_3": "Music composition, arrangement, recording, and sound design, especially useful for filmmakers creating original scores.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3caf25c-f698-827a-ba18-019b4ce71446",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Multitrack editing, waveform repair, dialogue cleanup, and audio finishing for video projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1caf25c-f698-82b4-80a2-01ac4f57f119",
+      "col_1": "Steinberg Nuendo",
+      "col_2": "https://www.steinberg.net/nuendo/",
+      "col_3": "Professional DAW with extensive post-production, surround, immersive audio, and film workflow features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ddeaf25c-f698-8321-bdc5-0154262f00a2",
+      "col_1": "MOTU Digital Performer",
+      "col_2": "https://motu.com/products/software/dp/",
+      "col_3": "DAW with music scoring, synchronization, and post-production capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dbaf25c-f698-825d-b3da-01c90c448899",
+      "col_1": "PreSonus Studio One",
+      "col_2": "https://www.presonus.com/products/studio-one",
+      "col_3": "Recording, editing, arranging, and mixing music and audio projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d0af25c-f698-83e6-94f7-01291897b54c",
+      "col_1": "REAPER",
+      "col_2": "https://www.reaper.fm/",
+      "col_3": "Flexible, comparatively affordable DAW suitable for editing, routing, sound design, and custom post-production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "953af25c-f698-83e1-ac75-811eec0040bd",
+      "col_1": "Avid Pro Tools",
+      "col_2": "https://www.avid.com/pro-tools",
+      "col_3": "Industry-standard audio workstation widely used for film dialogue editing, sound design, and mixing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 9
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "shotlists",
+  "notionId": "ff5af25c-f698-8236-898d-0192394e36e1",
+  "dbId": "eeaaf25c-f698-832b-aafb-810a763544fb",
+  "pageId": "eea0fa76-5d9e-4c84-86d4-90a670e0d807",
+  "pageTitle": "Shot List Creation & Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e55af25c-f698-8275-a5ca-813d6b3aaf1d",
+      "col_1": "Microsoft Excel",
+      "col_2": "https://www.microsoft.com/microsoft-365/excel",
+      "col_3": "Spreadsheet-based shot tracking, sorting, filtering, and printable production lists.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f1af25c-f698-82c4-a6bc-81b7e4e4f33d",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Freeform spreadsheet option for shot numbers, lens choices, movement, notes, and completion tracking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e0af25c-f698-8380-8af4-81b677ca29b4",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Flexible shot-list templates and databases for small productions and solo videographers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6aaf25c-f698-821e-9fd5-014c77228029",
+      "col_1": "Airtable",
+      "col_2": "https://airtable.com/",
+      "col_3": "Customizable shot database with filters for scene, location, camera setup, status, and assigned crew.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b18af25c-f698-832e-9e77-019731591deb",
+      "col_1": "Previs Pro",
+      "col_2": "https://previspro.com/",
+      "col_3": "Supports shot planning from script breakdown through storyboard frames and 3D scene visualization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4aaaf25c-f698-8347-bc5c-810beb30225f",
+      "col_1": "SetHero",
+      "col_2": "https://sethero.com/",
+      "col_3": "Production-planning tools that connect scheduling and call sheets with practical shoot preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "499af25c-f698-8308-8727-81e53563fc00",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Production-management platform for organizing scripts, scenes, shooting information, and team workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "872af25c-f698-83c6-a880-0174e615d59b",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/",
+      "col_3": "Connects script-based pre-production planning with production documents and shot planning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33caf25c-f698-826d-9991-011698645f4c",
+      "col_1": "Boords",
+      "col_2": "https://boords.com/",
+      "col_3": "Turns storyboard panels into organized shot lists with notes and production details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db5af25c-f698-82f6-b7f0-0147e642453e",
+      "col_1": "Shot Designer",
+      "col_2": "https://www.hollywoodcamerawork.com/shot-designer.html",
+      "col_3": "Links camera diagrams with a shot list and animated blocking for a scene.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "588af25c-f698-82f7-8057-81366b9d6646",
+      "col_1": "Shot Lister",
+      "col_2": "https://www.shotlister.com/",
+      "col_3": "Shot-list planning for filmmakers, including organizing shots and managing a shooting plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "776af25c-f698-8370-a17a-81decc72c0f6",
+      "col_1": "StudioBinder Shot Lists",
+      "col_2": "https://www.studiobinder.com/shot-list/",
+      "col_3": "Creates structured shot lists and connects them to storyboards and production planning.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

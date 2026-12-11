@@ -1,0 +1,268 @@
+{
+  "slug": "courses",
+  "notionId": "41caf25c-f698-80ba-8590-e385e3663c4c",
+  "dbId": "830af25c-f698-83b4-ac9a-01cbb9e41303",
+  "pageId": "b808a981-8c16-4879-bfcc-5ea5cccdd4b9",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 40 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Course Description",
+      "notionName": "Course Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "rich_text, mean 148 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Name &Description ",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "d29af25c-f698-83ff-87c9-01470656669d",
+      "col_1": "SWAYAM: Entrepreneurship Courses",
+      "col_2": "https://swayam.gov.in/search_courses?searchText=Entrepreneurship",
+      "col_3": "Free Course",
+      "col_4": "Search results page listing entrepreneurship courses on SWAYAM, India's government MOOC platform.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1edaf25c-f698-8337-9154-018848f1e618",
+      "col_1": "Masters' Union",
+      "col_2": "https://mastersunion.org/",
+      "col_3": "Paid Course",
+      "col_4": "Masters' Union offers courses focused on entrepreneurship and business through hands-on learning. The curriculum emphasizes practical skills, enabling students to learn by actively running businesses, managing live projects, and working closely with industry leaders.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "3acaf25c-f698-8396-abf6-81e8419bd2bf",
+      "col_1": "Essentials of Entrepreneurship: Thinking & Action",
+      "col_2": "https://www.coursera.org/learn/entrepreneurial-thinking",
+      "col_3": "Free to Audit",
+      "col_4": "Course on the entrepreneurial mindset and how to spot opportunities and take action to start a venture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "435af25c-f698-8260-a3c4-015abb97d3ff",
+      "col_1": "Intro to Entrepreneurship: Get started as an Entrepreneur",
+      "col_2": "https://www.udemy.com/course/intro-to-entrepreneurship-get-started-as-an-entrepreneur",
+      "col_3": "Paid Course",
+      "col_4": "Learn everything you need to know to become an Entrepreneur. Master the concepts and coming up with great business ideas",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db3af25c-f698-839c-a48e-81dc6ace2276",
+      "col_1": "Business Foundations Specialization",
+      "col_2": "https://www.coursera.org/specializations/wharton-business-foundations/#enroll",
+      "col_3": "Free to Audit",
+      "col_4": "Wharton specialization covering the core business functions, including marketing, accounting, finance, and operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66caf25c-f698-83cd-9bb0-0183378ed29c",
+      "col_1": "Business Model Innovation: Differentiate & Grow Your Company",
+      "col_2": "https://www.udemy.com/course/disruptive-innovation-business-model-startup",
+      "col_3": "Paid Course",
+      "col_4": "Use these simple Innovation Strategies for your Business Model to Accelerate the Growth of your Business",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "642af25c-f698-83cc-9066-01725a385c59",
+      "col_1": "Innovation: From Creativity to Entrepreneurship Specialization",
+      "col_2": "https://www.coursera.org/specializations/innovation-creativity-entrepreneurship",
+      "col_3": "Free to Audit",
+      "col_4": "Specialization on turning creative ideas into viable ventures, covering idea generation, opportunity testing, and building a business case.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "069af25c-f698-8322-8ec1-8147a4291b12",
+      "col_1": "The Complete Business Plan Course (Includes 50 Templates)",
+      "col_2": "https://www.udemy.com/course/the-complete-business-plan-course",
+      "col_3": "Paid Course",
+      "col_4": "Everything You Need to Make a Great Business Plan by an Award Winning Business School Prof, VC & Successful Entrepreneur",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e0af25c-f698-8369-b6de-018624f101de",
+      "col_1": "Social Entrepreneurship, University of Pennsylvania (Wharton)",
+      "col_2": "https://www.coursera.org/learn/wharton-social-entrepreneurship",
+      "col_3": "Free to Audit",
+      "col_4": "Learn to assess social problems, analyze stakeholders, and design ventures focused on social impact and sustainability. Coursera",
+      "targetCountries": "US"
+    },
+    {
+      "id": "6b9af25c-f698-8263-8e97-818f4676306a",
+      "col_1": "Grow Your Business with Goldman Sachs 10,000 Women",
+      "col_2": "https://www.coursera.org/learn/10k-women-1",
+      "col_3": "Free to Audit",
+      "col_4": "This specific topic covers business growth plans, which can help guide your product's growth and development, but other classes include the fundamentals of funding, competition, and business finance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e7baf25c-f698-83fc-9629-01a4a39f20f5",
+      "col_1": "Babson College - Entrepreneurship Courses on edX",
+      "col_2": "https://www.edx.org/school/babsonx",
+      "col_3": "Free to Audit",
+      "col_4": "Courses include The Entrepreneurial Mindset, Entrepreneurial Operations, and customer-focused marketing for entrepreneurs. edX",
+      "targetCountries": "US"
+    },
+    {
+      "id": "40aaf25c-f698-826c-bf26-812aaad29868",
+      "col_1": "Entrepreneurship: Creating the Business",
+      "col_2": "https://alison.com/course/entrepreneurship-creating-the-business-revised",
+      "col_3": "Free Course",
+      "col_4": "Learn all about the characteristics of a successful entrepreneur and start your own journey with this course.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4aaf25c-f698-82a1-9218-81c1e47d3908",
+      "col_1": "Harvard Business School Online - Entrepreneurship Essentials",
+      "col_2": "https://online.hbs.edu/courses/entrepreneurship-essentials",
+      "col_3": "Paid Course",
+      "col_4": "Structured course on evaluating ideas, testing business concepts, developing business models, and understanding startup financing and investors. HBS Online+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "251af25c-f698-8298-a9b6-813907ab5aff",
+      "col_1": "Startup India Learning Platform",
+      "col_2": "https://www.startupindia.gov.in/content/sih/en/learning-and-development_v2.html",
+      "col_3": "Free Course",
+      "col_4": "Startup India Learning Program is a free online Entrepreneurship program by Startup India, a GOI initiative. Invest India in collaboration with UpGrad has developed this program. The aim is to help entrepreneurs get their ideas and ventures to the next level through structured learning.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "468af25c-f698-82e5-9204-01596b1a9b23",
+      "col_1": "MIT OpenCourseWare: Entrepreneurship",
+      "col_2": "https://ocw.mit.edu/collections/entrepreneurship/",
+      "col_3": "Free Course",
+      "col_4": "University course materials, lectures, and readings on new ventures, innovation, business planning, and entrepreneurial finance. No course credit or certificate. Free Online Course Materials+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "4eaaf25c-f698-82e6-b272-01c57f154685",
+      "col_1": "Startup School",
+      "col_2": "https://www.startupschool.org/",
+      "col_3": "Free Course",
+      "col_4": "Startup School is a free online course on how to start a startup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "075af25c-f698-8298-b3dc-8168e01fc0be",
+      "col_1": "How to come up with killer business ideas",
+      "col_2": "https://www.udemy.com/course/idea-generation-coming-up-with-killer-business-deas/?couponCode=MT261102IN",
+      "col_3": "Paid Course",
+      "col_4": "Udemy course on techniques for generating and evaluating business ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4e6af25c-f698-83a0-a52b-01a8532046fb",
+      "col_1": "Simple Steps for Starting Your Business",
+      "col_2": "https://academy.score.org/courses",
+      "col_3": "Free to Audit",
+      "col_4": "Practical introduction to evaluating a business idea, marketing, financial projections, and funding. academy.score.org+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "04caf25c-f698-8394-9d33-012915750c14",
+      "col_1": "How to Build a Startup",
+      "col_2": "https://www.udacity.com/course/how-to-build-a-startup--ep245",
+      "col_3": "Free to Audit",
+      "col_4": "Learn what it takes to build a successful startup using the Customer Development process, where entrepreneurs \"get out of the building\" to gather and iterate on feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48aaf25c-f698-8393-b3e1-81c979190dee",
+      "col_1": "Technology Entrepreneurship: Lab to Market",
+      "col_2": "https://pll.harvard.edu/course/technology-entrepreneurship-lab-market?delta=1",
+      "col_3": "Free to Audit",
+      "col_4": "Harvard course on taking technology from the lab to the market, covering how to judge a technology's readiness and market fit and how to approach funding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "558af25c-f698-83a4-927c-01a79058ce5a",
+      "col_1": "SBA Learning Platform",
+      "col_2": "https://www.sba.gov/counseling/",
+      "col_3": "Free Course",
+      "col_4": "US Small Business Administration training covering business startup, management, growth, and financing. U.S. Small Business Administration+1",
+      "targetCountries": "US"
+    },
+    {
+      "id": "007af25c-f698-8381-8ed8-0167d577ea00",
+      "col_1": "How to Build a Startup",
+      "col_2": "https://www.udacity.com/course/how-to-build-a-startup--ep245",
+      "col_3": "Free to Audit",
+      "col_4": "Learn what it takes to build a successful startup using the Customer Development process, where entrepreneurs \"get out of the building\" to gather and iterate on feedback.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2baf25c-f698-8282-8ab8-01513c22b18e",
+      "col_1": "Introduction to Entrepreneurship",
+      "col_2": "https://swayamplus.education.gov.in/courses/introduction-to-entrepreneurship",
+      "col_3": "Free Course",
+      "col_4": "Beginner-friendly course covering business planning, marketing, customer identification, competition analysis, funding methods, risk management, and basic business accounting. Offered by Wadhwani Foundation through SWAYAM Plus. SWAYAM Plus",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "events",
+  "notionId": "300af25c-f698-83d9-a84a-0118861a8e6c",
+  "dbId": "9b9af25c-f698-8276-a454-01d8762c9242",
+  "pageId": "2ffdefd6-ab7e-40b2-8d03-40753fc43ef4",
+  "pageTitle": "Events | Meetups | Conferences |Summits | Expo",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "a7daf25c-f698-82f4-bc0e-013ecb15365a",
+      "col_1": "CFA Societies Events Calendar",
+      "col_2": "https://www.cfasociety.org/events/calendar",
+      "col_3": "Local investment events, professional networking, financial education, and investment-industry presentations across CFA Society chapters.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "9e1af25c-f698-8222-a990-01d047757fe2",
+      "col_1": "CFA Institute Events",
+      "col_2": "https://www.cfainstitute.org/insights/events",
+      "col_3": "Investment-industry conferences, professional education, research discussions, and networking events.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "eabaf25c-f698-82e7-b410-817de69a1bac",
+      "col_1": "Cboe Events & Education",
+      "col_2": "https://www.cboe.com/",
+      "col_3": "Options and derivatives education, market structure resources, and events from a major US exchange operator.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "598af25c-f698-8248-8b00-814a655d166d",
+      "col_1": "MoneyShow / TradersEXPO",
+      "col_2": "https://www.moneyshow.com/live-events/",
+      "col_3": "Investor and trader conferences, educational expos, market outlooks, trading strategies, and virtual events across the US.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "706af25c-f698-83be-81e2-0149199e96df",
+      "col_1": "SEBI Investor Events",
+      "col_2": "https://investor.sebi.gov.in/all-events.html",
+      "col_3": "Official investor-focused initiatives and events related to investor awareness, securities-market education, and protection of retail investors.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2bcaf25c-f698-8352-a373-01756a4e5e2b",
+      "col_1": "NSE Investor Awareness Programs",
+      "col_2": "https://www.nseindia.in/static/invest/investors-awareness-programs",
+      "col_3": "Investor education programs and events covering financial literacy, financial planning, capital markets, and active investing. The calendar includes physical programs in different Indian locations.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8bdaf25c-f698-82d1-8195-01b8d3ff9053",
+      "col_1": "National Institute of Securities Markets (NISM) — Conferences",
+      "col_2": "https://www.nism.ac.in/conferences/samvad-a-symposium-on-securities-market-2026",
+      "col_3": "Securities-market conferences and symposiums involving industry experts and market institutions. Useful for understanding capital markets, securities regulation, and developments in India's financial industry.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "799af25c-f698-8239-95cf-011d8e56b820",
+      "col_1": "FYERS Events",
+      "col_2": "https://fyers.in/events",
+      "col_3": "Official events calendar featuring trading workshops, options trading events, trader meetups, commodity market forums, and investing conferences in Indian cities.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ce2af25c-f698-8269-956f-81ceafa8fde6",
+      "col_1": "MoneyShow Masters Symposium",
+      "col_2": "https://www.moneyshow.com/",
+      "col_3": "Investment-focused symposiums featuring market analysts, portfolio managers, and experienced traders.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "32faf25c-f698-8201-bf46-81e8d4d4f2ab",
+      "col_1": "India Retail Investors Expo (IRIE)",
+      "col_2": "https://indiaretailinvestorsexpo.com/",
+      "col_3": "Investor-focused expo featuring investment education, financial products, wealth management, equity markets, mutual funds, and opportunities to interact with financial industry participants. Its 2026–27 season includes events in Chennai, Amaravati, Coimbatore, Hyderabad, and Ahmedabad.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "afaaf25c-f698-83f4-abef-81470547641f",
+      "col_1": "Nasdaq Events",
+      "col_2": "https://www.nasdaq.com/",
+      "col_3": "Company, capital markets, financial technology, and investor-related events and programming.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2f4af25c-f698-820a-b295-01c71c94d002",
+      "col_1": "Money Expo India",
+      "col_2": "https://www.moneyexpoindia.com/?section=Tickets",
+      "col_3": "Trading and investment expo connecting retail traders, investors, financial institutions, brokerages, fintech companies, and trading technology providers. Its 2026 Mumbai edition took place on August 29–30.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7f6af25c-f698-8331-b8e5-015c619d8a74",
+      "col_1": "FIA Events",
+      "col_2": "https://www.fia.org/fia/events",
+      "col_3": "Futures, options, derivatives, and financial-market industry conferences, expos, and professional networking events.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

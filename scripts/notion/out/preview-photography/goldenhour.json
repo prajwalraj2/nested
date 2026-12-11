@@ -1,0 +1,124 @@
+{
+  "slug": "goldenhour",
+  "notionId": "9ebaf25c-f698-832c-a703-01f37e03286d",
+  "dbId": "c7daf25c-f698-837d-a218-01d085c03284",
+  "pageId": "7899d791-2b27-4284-9189-7c2af592f768",
+  "pageTitle": "Sun position and golden-hour calculators",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "626af25c-f698-82ed-b9b4-018e2fb77042",
+      "col_1": "Google Earth",
+      "col_2": "https://earth.google.com/",
+      "col_3": "Inspect terrain, buildings, and sightlines when deciding where sunlight may enter a scene.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12baf25c-f698-8328-8fce-81b2e1470c5a",
+      "col_1": "Sun Surveyor",
+      "col_2": "https://www.sunsurveyor.com/",
+      "col_3": "Mobile tools for visualizing the sun's direction and path during location scouting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de0af25c-f698-8273-b01e-81a55cebba2b",
+      "col_1": "SunCalc",
+      "col_2": "https://www.suncalc.org/",
+      "col_3": "Free web tool showing the sun's path, azimuth, elevation, sunrise, sunset, and sunlight phases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a3af25c-f698-8264-a5e2-01dffe5f42b8",
+      "col_1": "Golden Hour Calculator",
+      "col_2": "https://www.golden-hour.com/",
+      "col_3": "Find approximate golden-hour windows for a selected place and date.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b8af25c-f698-8232-87c9-81a8112c98c6",
+      "col_1": "TPE 3D",
+      "col_2": "https://3d.photoephemeris.com/",
+      "col_3": "Visualize terrain and plan natural-light alignments in supported 3D environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "267af25c-f698-8243-afdb-81c78e1f39d6",
+      "col_1": "PhotoPills",
+      "col_2": "https://www.photopills.com/",
+      "col_3": "Plan sun direction, golden hour, shadows, and precise sun alignments using maps and mobile tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6aaf25c-f698-8382-b8fa-0138b395f54f",
+      "col_1": "The Photographer's Ephemeris",
+      "col_2": "https://photoephemeris.com/en/",
+      "col_3": "Map-based planning for sunlight direction, terrain, shadows, and sunrise or sunset alignments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1faf25c-f698-833e-9b1b-01eedaf211cd",
+      "col_1": "Timeanddate Sun Calculator",
+      "col_2": "https://www.timeanddate.com/sun/",
+      "col_3": "Check sunrise, sunset, solar noon, and daylight duration for locations around the world.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

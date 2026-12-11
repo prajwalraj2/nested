@@ -1,0 +1,436 @@
+{
+  "slug": "xaccounts",
+  "notionId": "fbdaf25c-f698-8338-bdfd-815f6456b28a",
+  "dbId": "ef4af25c-f698-83ac-ac18-017cf61ea0f5",
+  "pageId": "78cca484-5d43-4917-9c7f-e4724a60ef97",
+  "pageTitle": "X Accounts & Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Type",
+      "notionName": "Type",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 44,
+      "total": 44,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "083af25c-f698-82af-b8c1-8194d57d5ea5",
+      "col_1": "GitHub",
+      "col_2": "https://x.com/github",
+      "col_3": "Account",
+      "col_4": "Official GitHub account: platform features, open source, and developer news",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "80daf25c-f698-839e-8dc8-810c04b42ab8",
+      "col_1": "Rust  Developers Community",
+      "col_2": "https://x.com/i/communities/1922156050284679207",
+      "col_3": "Community",
+      "col_4": "Community for Rust developers to share code, crates, and learning resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ceaf25c-f698-8367-98f0-814736ac7050",
+      "col_1": "Wes Bos",
+      "col_2": "https://x.com/wesbos",
+      "col_3": "Account",
+      "col_4": "Developer, educator, and course creator; co-host of the Syntax podcast",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0baf25c-f698-83d0-ad93-81a904eaa713",
+      "col_1": "Stack Overflow",
+      "col_2": "https://x.com/StackOverflow",
+      "col_3": "Account",
+      "col_4": "Q&A platform for programmers: community news and developer content",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "287af25c-f698-82fd-87cb-0123c5673737",
+      "col_1": "Software Developers Community",
+      "col_2": "https://x.com/i/communities/1493603059280355351",
+      "col_3": "Community",
+      "col_4": "Turkish software developer community for local networking and discussion.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "413af25c-f698-8337-96be-01abfe88ed42",
+      "col_1": "Kent C. Dodds",
+      "col_2": "https://x.com/kentcdodds",
+      "col_3": "Account",
+      "col_4": "Educator and creator of Testing Library, teaching React and testing",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46daf25c-f698-8211-9e4a-014caea75e82",
+      "col_1": "OpenJS Foundation",
+      "col_2": "https://x.com/openjsf",
+      "col_3": "Account",
+      "col_4": "Foundation supporting key JS projects such as Node.js, Express, and jQuery",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-82a3-b45c-019e14eeae7e",
+      "col_1": "Software Engineer Community",
+      "col_2": "https://x.com/i/communities/1826457685698441668",
+      "col_3": "Community",
+      "col_4": "Group for software engineers to network, discuss work, and share career advice.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "42aaf25c-f698-83fc-aa78-81119440e42d",
+      "col_1": "Cassidy Williams",
+      "col_2": "https://x.com/cassidoo",
+      "col_3": "Account",
+      "col_4": "Developer, speaker, and author of the popular \"Rendezvous\" newsletter",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "772af25c-f698-8262-aa55-01cb617e59dc",
+      "col_1": "TC39",
+      "col_2": "https://x.com/TC39",
+      "col_3": "Account",
+      "col_4": "The committee that evolves the ECMAScript (JavaScript) specification",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e65af25c-f698-82f3-8e42-81faa0919647",
+      "col_1": "Open Source Software Community",
+      "col_2": "https://x.com/i/communities/1498424846052638726",
+      "col_3": "Community",
+      "col_4": "Community for open source contributors and maintainers to share projects and find collaborators.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "600af25c-f698-8381-a175-016461d86607",
+      "col_1": "Lee Robinson",
+      "col_2": "https://x.com/leerob",
+      "col_3": "Account",
+      "col_4": "Developer educator and engineer, formerly VP of Product at Vercel; Next.js content",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ecaf25c-f698-83e5-968e-01491048666d",
+      "col_1": "WHATWG",
+      "col_2": "https://x.com/WHATWG",
+      "col_3": "Account",
+      "col_4": "Community maintaining web standards such as HTML and DOM",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-825d-a590-0130428463d0",
+      "col_1": "Unhinged Software Devs Community",
+      "col_2": "https://x.com/i/communities/1890436071542190579",
+      "col_3": "Community",
+      "col_4": "Casual, humor-leaning community for developers to share memes, hot takes, and dev life.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-8394-a85c-81091e50da46",
+      "col_1": "Guillermo Rauch",
+      "col_2": "https://x.com/rauchg",
+      "col_3": "Account",
+      "col_4": "Founder and CEO of Vercel, creator of Socket.io and Next.js",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15faf25c-f698-8305-a3fb-815c20a8883b",
+      "col_1": "Addy Osmani",
+      "col_2": "https://x.com/addyosmani",
+      "col_3": "Account",
+      "col_4": "Engineering leader at Google Chrome; web performance and developer experience",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a15af25c-f698-8250-8fd9-017bebd51f88",
+      "col_1": "Node.js",
+      "col_2": "https://x.com/nodejs",
+      "col_3": "Account",
+      "col_4": "Official account for the Node.js runtime: releases, security updates, community news",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00aaf25c-f698-8224-923f-01f5fb5beab1",
+      "col_1": "Startup Community Community",
+      "col_2": "https://x.com/i/communities/1471580197908586507",
+      "col_3": "Community",
+      "col_4": "Community for founders and builders to discuss startups, product building, and growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "146af25c-f698-82fc-9a7b-01e9b13b5ea1",
+      "col_1": "JavaScript (Oracle DevRel)",
+      "col_2": "https://x.com/javascript",
+      "col_3": "Account",
+      "col_4": "Official JavaScript account, run by Oracle's developer relations team; shares JS news and resources",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "755af25c-f698-8376-90ee-014c53b3aef5",
+      "col_1": "Jake Archibald",
+      "col_2": "https://x.com/jaffathecake",
+      "col_3": "Account",
+      "col_4": "Web standards and performance expert, formerly on Chrome; known for service worker work",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e2caf25c-f698-8256-9729-0140edd3fcb5",
+      "col_1": "Software Engineering Community",
+      "col_2": "https://x.com/i/communities/1699807431709041070",
+      "col_3": "Community",
+      "col_4": "Community covering software engineering practices, architecture, and career topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "391af25c-f698-829d-8a44-81b1b7245616",
+      "col_1": "Coders from India Community",
+      "col_2": "https://x.com/i/communities/1898043847751381326",
+      "col_3": "Community",
+      "col_4": "Community for Indian developers to connect, share opportunities, and discuss coding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e30af25c-f698-8259-b958-01277d34a88e",
+      "col_1": "Una Kravets",
+      "col_2": "https://x.com/Una",
+      "col_3": "Account",
+      "col_4": "Web developer and designer focused on CSS, UI, and developer relations",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e3af25c-f698-824b-9781-81312cc4aded",
+      "col_1": "Web Development Community",
+      "col_2": "https://x.com/i/communities/1772554958854127777",
+      "col_3": "Community",
+      "col_4": "Space for front-end and back-end web development discussions, news, and learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e8eaf25c-f698-8334-8b70-81b387e92848",
+      "col_1": "React / NextJS Devs Community",
+      "col_2": "https://x.com/i/communities/1502734040079687681",
+      "col_3": "Community",
+      "col_4": "Community for developers working with React and Next.js to exchange solutions and ideas.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e2af25c-f698-83c1-beb5-8191b92f4711",
+      "col_1": "The Odin Project",
+      "col_2": "https://x.com/TheOdinProject",
+      "col_3": "Account",
+      "col_4": "Free, open-source full-stack web development curriculum",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bcaf25c-f698-83fc-b513-01fad3dfa9b8",
+      "col_1": "JavaScript Daily",
+      "col_2": "https://x.com/JavaScriptDaily",
+      "col_3": "Account",
+      "col_4": "Daily curated JavaScript links, news, and articles",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df6af25c-f698-828e-a765-019fd20928a6",
+      "col_1": "Sara Soueidan",
+      "col_2": "https://x.com/SaraSoueidan",
+      "col_3": "Account",
+      "col_4": "Front-end engineer and author known for SVG, CSS, and accessibility",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b1af25c-f698-8392-8a51-815a1809a488",
+      "col_1": "React Native",
+      "col_2": "https://x.com/reactnative",
+      "col_3": "Account",
+      "col_4": "Official React Native account: cross-platform mobile app development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28baf25c-f698-82a8-a840-81e2de68afa9",
+      "col_1": "TypeScript",
+      "col_2": "https://x.com/typescript",
+      "col_3": "Account",
+      "col_4": "Official TypeScript account: releases, features, and tips",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbdaf25c-f698-8333-a5ef-81e05e48d1ad",
+      "col_1": "Vercel",
+      "col_2": "https://x.com/vercel",
+      "col_3": "Account",
+      "col_4": "Frontend cloud platform and creators of Next.js: product news and updates",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4f4af25c-f698-830f-bf48-01942192a1de",
+      "col_1": "Next.js Community",
+      "col_2": "https://x.com/i/communities/1488663855127535616",
+      "col_3": "Community",
+      "col_4": "Community for Next.js developers to discuss the framework, share updates, and get help.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a35af25c-f698-826e-bd16-01a3b54baea2",
+      "col_1": "Netlify",
+      "col_2": "https://x.com/Netlify",
+      "col_3": "Account",
+      "col_4": "Web hosting and deployment platform: product updates and Jamstack content",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae4af25c-f698-82db-b78f-81f4f80538a9",
+      "col_1": "Level Up Coding Community",
+      "col_2": "https://x.com/i/communities/1532313139810906114",
+      "col_3": "Community",
+      "col_4": "Learning-focused community for coding tutorials, tips, and skill growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e5af25c-f698-8221-9bab-01643bba2603",
+      "col_1": "MDN Web Docs",
+      "col_2": "https://x.com/MozDevNet",
+      "col_3": "Account",
+      "col_4": "Mozilla's web documentation hub: web standards, APIs, and learning content",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "448af25c-f698-83b3-b16c-81432241c7cd",
+      "col_1": "Chris Coyier",
+      "col_2": "https://x.com/chriscoyier",
+      "col_3": "Account",
+      "col_4": "Creator of CSS-Tricks and co-founder of CodePen",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2aaf25c-f698-83bc-bc29-01fc3915ef8b",
+      "col_1": "Cloudflare Developers",
+      "col_2": "https://x.com/CloudflareDev",
+      "col_3": "Account",
+      "col_4": "Cloudflare's developer account: Workers, Pages, and edge platform updates",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11faf25c-f698-835d-b8dd-01fdc3df2eb5",
+      "col_1": "Smashing Magazine",
+      "col_2": "https://x.com/smashingmag",
+      "col_3": "Account",
+      "col_4": "Articles and resources on web design and development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d77af25c-f698-8278-93ea-819cd31f40fe",
+      "col_1": "Web Developers Community",
+      "col_2": "https://x.com/i/communities/1488952693443997701",
+      "col_3": "Community",
+      "col_4": "General community for web developers to share projects, tips, and resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "753af25c-f698-8354-a449-81b12a4d499b",
+      "col_1": "React Community",
+      "col_2": "https://x.com/i/communities/1579498693752938496",
+      "col_3": "Community",
+      "col_4": "Community for React developers to discuss components, hooks, and the ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "100af25c-f698-8388-bd28-810fd5cbbf32",
+      "col_1": "A List Apart",
+      "col_2": "https://x.com/alistapart",
+      "col_3": "Account",
+      "col_4": "Long-running publication on web standards, design, and development practices",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dcaf25c-f698-825c-9f86-01936b2cb356",
+      "col_1": "CSS Weekly",
+      "col_2": "https://x.com/CSSWeekly",
+      "col_3": "Account",
+      "col_4": "Weekly newsletter account curating CSS articles, tools, and news",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38daf25c-f698-825d-b55f-81d1c724b1fd",
+      "col_1": "CSS-Tricks",
+      "col_2": "https://x.com/css",
+      "col_3": "Account",
+      "col_4": "CSS-Tricks: articles, tips, and tutorials on CSS and front-end development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdeaf25c-f698-82f8-add4-810ae4d725ec",
+      "col_1": "freeCodeCamp",
+      "col_2": "https://x.com/freeCodeCamp",
+      "col_3": "Account",
+      "col_4": "Nonprofit offering free coding tutorials, courses, and certifications",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

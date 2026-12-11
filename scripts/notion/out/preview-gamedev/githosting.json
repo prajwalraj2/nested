@@ -1,0 +1,124 @@
+{
+  "slug": "githosting",
+  "notionId": "cccaf25c-f698-8320-bf64-018e5b0cbc16",
+  "dbId": "a89af25c-f698-829b-a63a-816ad783a152",
+  "pageId": "280203cc-dc57-4dde-a9b9-7d95d6643406",
+  "pageTitle": "Git Hosting & Code Repositories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4c4af25c-f698-824f-8c74-8137f734f410",
+      "col_1": "GitHub",
+      "col_2": "https://github.com/",
+      "col_3": "Personal game projects, open-source releases, and broad community collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b8daf25c-f698-828b-aeed-01b6fc45bb92",
+      "col_1": "Forgejo",
+      "col_2": "https://forgejo.org/",
+      "col_3": "Community-oriented, self-hosted code collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e59af25c-f698-8245-adc9-01721dae5faa",
+      "col_1": "Azure Repos",
+      "col_2": "https://azure.microsoft.com/en-us/products/devops/repos",
+      "col_3": "Teams using Microsoft development and DevOps services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfcaf25c-f698-837d-a59d-01a71c3c4b74",
+      "col_1": "Bitbucket",
+      "col_2": "https://bitbucket.org/",
+      "col_3": "Teams working with Jira and Atlassian products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cdaf25c-f698-82d7-aebe-81e479939649",
+      "col_1": "GitLab",
+      "col_2": "https://gitlab.com/",
+      "col_3": "Projects needing repository hosting and integrated CI/CD.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f8af25c-f698-82ad-8c0b-81e8de847ed7",
+      "col_1": "Gitea",
+      "col_2": "https://about.gitea.com/",
+      "col_3": "Lightweight self-hosted Git repositories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a44af25c-f698-831a-a244-817ed5afa1b7",
+      "col_1": "SourceHut",
+      "col_2": "https://sourcehut.org/",
+      "col_3": "Developers who prefer lightweight, patch-oriented collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88faf25c-f698-82fb-991f-010288d997c8",
+      "col_1": "Codeberg",
+      "col_2": "https://codeberg.org/",
+      "col_3": "Public free and open-source game projects.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

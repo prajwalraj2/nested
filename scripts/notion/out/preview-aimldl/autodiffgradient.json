@@ -1,0 +1,166 @@
+{
+  "slug": "autodiffgradient",
+  "notionId": "420af25c-f698-8072-b24d-fabda9cc2a0b",
+  "dbId": "637af25c-f698-83a8-8979-81d0222bdc75",
+  "pageId": "f834813a-4890-43ff-9cd3-04b200471f7d",
+  "pageTitle": "Automatic Differentiation & Gradient Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "477af25c-f698-8223-8467-813812e8daef",
+      "col_1": "CasADi",
+      "col_2": "https://web.casadi.org/",
+      "col_3": "Symbolic framework with algorithmic differentiation and optimization tools for nonlinear systems and optimal control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcbaf25c-f698-8204-8e33-8164d054c7cb",
+      "col_1": "Tapenade",
+      "col_2": "https://tapenade.gitlabpages.inria.fr/",
+      "col_3": "Source-code differentiation tool for supported Fortran and C programs, including scientific and numerical applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "498af25c-f698-83a6-86eb-01cdb6ddae30",
+      "col_1": "ADOL-C",
+      "col_2": "https://github.com/coin-or/ADOL-C",
+      "col_3": "C++ automatic differentiation library supporting forward and reverse differentiation of numerical programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f4af25c-f698-83bb-a347-817ae586abe7",
+      "col_1": "CppAD",
+      "col_2": "https://cppad.readthedocs.io/",
+      "col_3": "C++ library for algorithmic differentiation of numerical functions, particularly useful in optimization and scientific computing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-8387-a165-01144cd5ea0d",
+      "col_1": "ReverseDiff.jl",
+      "col_2": "https://juliadiff.org/ReverseDiff.jl/",
+      "col_3": "Julia reverse-mode automatic differentiation library with support for differentiating numerical programs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "549af25c-f698-8358-963e-81c3e19b83ed",
+      "col_1": "ChainRules.jl",
+      "col_2": "https://juliadiff.org/ChainRulesCore.jl/stable/",
+      "col_3": "Defines reusable derivative rules and interfaces for automatic differentiation in Julia.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73baf25c-f698-827e-a3e7-817096bd31c9",
+      "col_1": "Enzyme",
+      "col_2": "https://enzyme.mit.edu/",
+      "col_3": "Automatic differentiation system that operates on compiler-level representations and supports multiple programming languages and environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c5af25c-f698-8371-be32-81696ade1a21",
+      "col_1": "Zygote.jl",
+      "col_2": "https://fluxml.ai/Zygote.jl/",
+      "col_3": "Source-to-source automatic differentiation for Julia, commonly used with Flux and scientific machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad2af25c-f698-8276-a356-81dc71108b4a",
+      "col_1": "ForwardDiff.jl",
+      "col_2": "https://juliadiff.org/ForwardDiff.jl/",
+      "col_3": "Julia library for efficient forward-mode automatic differentiation of numerical functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d84af25c-f698-834c-8d60-81c843ecd5a7",
+      "col_1": "HIPS Autograd",
+      "col_2": "https://github.com/HIPS/autograd",
+      "col_3": "Research-oriented Python library that differentiates supported NumPy-style code, including higher-order derivatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f5af25c-f698-82df-b3a8-81e580133021",
+      "col_1": "TensorFlow ForwardAccumulator",
+      "col_2": "https://www.tensorflow.org/api_docs/python/tf/autodiff/ForwardAccumulator",
+      "col_3": "Supports forward-mode automatic differentiation, useful for Jacobian-vector products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebfaf25c-f698-8220-947b-81a9fade7cf3",
+      "col_1": "TensorFlow GradientTape",
+      "col_2": "https://www.tensorflow.org/guide/autodiff",
+      "col_3": "Records operations and computes gradients with respect to tensors and trainable variables. TensorFlow",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd9af25c-f698-8342-b3f3-01f23b6facfe",
+      "col_1": "JAX Automatic Differentiation",
+      "col_2": "https://docs.jax.dev/en/latest/automatic-differentiation.html",
+      "col_3": "Provides composable transformations for gradients, Jacobians, Hessians, and higher-order derivatives. JAX documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93eaf25c-f698-8371-be2a-01e4bfc3183d",
+      "col_1": "PyTorch Autograd",
+      "col_2": "https://docs.pytorch.org/docs/stable/autograd.html",
+      "col_3": "Automatically computes gradients through tensor operations using a dynamically recorded computational graph.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

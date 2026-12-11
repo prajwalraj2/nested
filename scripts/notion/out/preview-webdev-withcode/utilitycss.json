@@ -1,0 +1,124 @@
+{
+  "slug": "utilitycss",
+  "notionId": "b21af25c-f698-8272-afe1-01678e2df2d8",
+  "dbId": "2b7af25c-f698-832e-a43b-81081fa31414",
+  "pageId": "25bc5662-7a69-4835-9969-a3c7826e0d75",
+  "pageTitle": "Utility-First CSS",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e01af25c-f698-8215-bafa-01fe4daa9cbe",
+      "col_1": "UnoCSS",
+      "col_2": "https://unocss.dev/",
+      "col_3": "Highly configurable, on-demand atomic CSS engine that generates utility classes from source code and supports custom presets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "092af25c-f698-83e2-8fee-81a465b61d1d",
+      "col_1": "Open Props",
+      "col_2": "https://open-props.style/",
+      "col_3": "Collection of customizable CSS variables and design tokens for colors, spacing, typography, shadows, animations, and other styling foundations. It complements utility CSS rather than replacing Tailwind directly.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76faf25c-f698-8210-bbbf-81a12a2670aa",
+      "col_1": "Master CSS",
+      "col_2": "https://css.master.co/",
+      "col_3": "Atomic CSS framework with a compact styling syntax, responsive rules, and configurable design tokens.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-83ee-ae31-01646b9b9ad2",
+      "col_1": "Tachyons",
+      "col_2": "https://tachyons.io/",
+      "col_3": "Functional CSS toolkit built around small composable classes for typography, spacing, layout, and responsive design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c96af25c-f698-820d-bd37-015dfb8c118e",
+      "col_1": "Tailwind CSS",
+      "col_2": "https://tailwindcss.com/",
+      "col_3": "Popular utility-first CSS framework with responsive variants, state variants, theme customization, and build-time CSS generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3dcaf25c-f698-8223-84cb-81d76c05cdc4",
+      "col_1": "Windi CSS",
+      "col_2": "https://windicss.org/",
+      "col_3": "Utility-first CSS framework inspired by Tailwind CSS, offering on-demand generation and development-time tooling. Its project is sunset, so it is mainly relevant to existing projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a85af25c-f698-8345-9c45-01aca69f5337",
+      "col_1": "Basscss",
+      "col_2": "https://basscss.com/",
+      "col_3": "Lightweight functional CSS toolkit with utility classes for layout, typography, spacing, and responsive interfaces. Best considered for existing projects or developers who prefer its minimal approach.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3eaf25c-f698-8290-b413-016f0be13da8",
+      "col_1": "Windmill CSS",
+      "col_2": "https://windmillui.com/",
+      "col_3": "Utility-class styling resources and component-oriented templates built around Tailwind CSS. Check current project activity and compatibility before adoption.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "patchprioritization",
+  "notionId": "17caf25c-f698-8224-9aa5-81cee0dee6c1",
+  "dbId": "d85af25c-f698-837f-8dc2-81a7164e4184",
+  "pageId": "dbd46dc4-96b9-4d40-856e-ea6006c58b5f",
+  "pageTitle": "Patch & Vulnerability Prioritization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 27 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "df2af25c-f698-82a8-9069-0108c564bd70",
+      "col_1": "FIRST EPSS",
+      "col_2": "https://www.first.org/epss/",
+      "col_3": "Estimates the probability that a published vulnerability will be exploited in the wild within the next 30 days.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fdaf25c-f698-8385-809c-81ac6133506c",
+      "col_1": "Automox",
+      "col_2": "https://www.automox.com/",
+      "col_3": "Cloud-based endpoint management and patching platform that helps teams automate software updates and reduce exposure from missing patches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1aeaf25c-f698-8329-bb16-013b9402662f",
+      "col_1": "Tenable Vulnerability Priority Rating (VPR)",
+      "col_2": "https://www.tenable.com/capabilities/vulnerability-priority-rating",
+      "col_3": "Ranks vulnerabilities using threat intelligence, exploit likelihood, and other risk signals to help teams decide what to remediate first.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "327af25c-f698-8239-9f9c-81c4a2d62604",
+      "col_1": "Action1",
+      "col_2": "https://www.action1.com/patch-management/",
+      "col_3": "Provides endpoint patch management and vulnerability-related insights to help organizations prioritize and deploy updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c44af25c-f698-8278-afe5-0131bcadbb62",
+      "col_1": "Microsoft Defender Vulnerability Management",
+      "col_2": "https://learn.microsoft.com/en-us/microsoft-365/security/defender-endpoint/next-gen-threat-and-vuln-mgt",
+      "col_3": "Prioritizes vulnerabilities using threat intelligence, breach likelihood, and asset context, with remediation guidance for managed devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-8269-9364-01ffc2e354a4",
+      "col_1": "CISA Known Exploited Vulnerabilities (KEV) Catalog",
+      "col_2": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+      "col_3": "Highlights vulnerabilities known to have been exploited in real-world attacks, helping defenders identify urgent patching priorities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

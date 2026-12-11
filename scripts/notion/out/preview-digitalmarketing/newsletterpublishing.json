@@ -1,0 +1,124 @@
+{
+  "slug": "newsletterpublishing",
+  "notionId": "4edaf25c-f698-83d5-b997-8160f5614c34",
+  "dbId": "613af25c-f698-82e9-8368-81048ab4fbc1",
+  "pageId": "4c9afd38-d0f7-442c-b7bd-314328088193",
+  "pageTitle": "Newsletter Creation & Publishing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "632af25c-f698-832e-a716-017d2925024d",
+      "col_1": "Ghost",
+      "col_2": "https://ghost.org/",
+      "col_3": "Publish newsletters and web content with membership and paid subscription capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d36af25c-f698-834e-bc5e-81413a4b35f5",
+      "col_1": "Brevo",
+      "col_2": "https://www.brevo.com/",
+      "col_3": "Design and send newsletters with contact management and campaign analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63aaf25c-f698-8241-b3a7-8113da1ddcde",
+      "col_1": "Buttondown",
+      "col_2": "https://buttondown.com/",
+      "col_3": "Write and send lightweight email newsletters with subscriber management and publishing tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e79af25c-f698-8316-be75-01a8d161b3a3",
+      "col_1": "MailerLite",
+      "col_2": "https://www.mailerlite.com/",
+      "col_3": "Design newsletters, manage subscribers, and publish email campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e0af25c-f698-83a0-8c7f-81da6f1d7317",
+      "col_1": "Beehiiv",
+      "col_2": "https://www.beehiiv.com/",
+      "col_3": "Build, publish, and grow newsletters with subscriber management, analytics, and monetization features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "055af25c-f698-82e6-851f-810c84304c19",
+      "col_1": "Moosend",
+      "col_2": "https://moosend.com/",
+      "col_3": "Build newsletter campaigns using email templates, audience segmentation, and analytics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b7af25c-f698-822b-a9d1-810d7ed004a6",
+      "col_1": "Kit",
+      "col_2": "https://kit.com/",
+      "col_3": "Create and distribute email newsletters for creators, bloggers, and online businesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "583af25c-f698-8383-86b7-010eae91c73a",
+      "col_1": "Substack",
+      "col_2": "https://substack.com/",
+      "col_3": "Create, publish, and distribute email newsletters with optional paid subscriptions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

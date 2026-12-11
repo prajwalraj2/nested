@@ -1,0 +1,156 @@
+{
+  "slug": "courses",
+  "notionId": "8ffaf25c-f698-825e-925c-017fd8190d4c",
+  "dbId": "5f9af25c-f698-8240-96f4-017e3102bf3b",
+  "pageId": "c3704c84-45a4-4465-803e-e9907c5b7215",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 35 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "e2aaf25c-f698-83df-bb95-812620ee9cad",
+      "col_1": "iAnimate",
+      "col_2": "https://www.ianimate.net/",
+      "col_3": "Paid Course",
+      "col_4": "Online training platform focused on professional 3D animation, including character animation, body mechanics, creature animation, and game animation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b2af25c-f698-83a1-b3cd-815a2a7377d2",
+      "col_1": "AnimSchool",
+      "col_2": "https://www.animschool.edu/",
+      "col_3": "Paid Course",
+      "col_4": "Online animation school offering programs and courses in 3D character animation, modeling, rigging, and visual development taught by industry professionals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fceaf25c-f698-828d-a3d0-81162c7cbeae",
+      "col_1": "Animation Mentor",
+      "col_2": "https://www.animationmentor.com/",
+      "col_3": "Paid Course",
+      "col_4": "Specialized online animation school offering structured courses in 3D character animation, acting, body mechanics, storytelling, and professional animation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3a9af25c-f698-83f0-85f2-0192032720ea",
+      "col_1": "The Complete Motion Graphics Course In Hindi",
+      "col_2": "https://www.skillsiya.com/courses/The-Complete-Motion-Graphic-Course-In-Hindi-629ed1150cf216084788c769",
+      "col_3": "Paid Course",
+      "col_4": "Master Animation in After Effects, Graphics Designing, and Video Editing from Scratch and Take Your Skills to New Heights!",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e92af25c-f698-83cc-add6-818d972168e0",
+      "col_1": "Complete 3D Animation Mastery Course in Maya",
+      "col_2": "https://www.skillsiya.com/courses/3D-Animation-Mastery-in-Maya-64200ae1e4b0b9b4b1a8e854",
+      "col_3": "Paid Course",
+      "col_4": "This is one of the most comprehensive 3D Animation online Course available in Hindi. It's an all-in-one package that will take you from the very fundamentals of Animation, to advance level 3D animation in MAYA. You will learn various techniques of modeling, texturing, rigging, and animating 3D objects using Maya.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7d2af25c-f698-8388-b7b3-81889cd44d98",
+      "col_1": "Complete 2D Animation Course in Hindi - One Go",
+      "col_2": "https://www.skillsiya.com/courses/2DAnimation-618ea8400cf2ebf56fb2d4c5",
+      "col_3": "Paid Course",
+      "col_4": "This is one of the most comprehensive 2D Animation online Course available in Hindi. It's an all-in-one package that will take you from the very fundamentals of Animation, to advance level 2D animation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c1eaf25c-f698-83a0-a9dc-81acd945bc68",
+      "col_1": "Complete Blender Creator: Learn 3D Modelling for Beginners",
+      "col_2": "https://www.udemy.com/course/blendertutorial/",
+      "col_3": "Paid Course",
+      "col_4": "Use Blender to Create Beautiful 3D models for Video Games, 3D Printing & More. Beginners Level Course",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7beaf25c-f698-8261-9ff4-814955c7964c",
+      "col_1": "Creating 3D environments in Blender",
+      "col_2": "https://www.udemy.com/course/blender-environments/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Blender 3.2, explore Geometry Nodes and create wonderful 3D environments",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bbaf25c-f698-8240-b01f-01ca6e0eee1b",
+      "col_1": "After Effects CC Masters: VFX, Motion Graphics, Animation+",
+      "col_2": "https://www.udemy.com/course/after-effects-cc/",
+      "col_3": "Paid Course",
+      "col_4": "Learn Beginner to Advanced Adobe After Effects CC: Motion Graphics, Kinetic Typography, Visual Effects VFX, Animation+",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

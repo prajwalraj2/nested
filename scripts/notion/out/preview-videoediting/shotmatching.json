@@ -1,0 +1,110 @@
+{
+  "slug": "shotmatching",
+  "notionId": "667af25c-f698-832c-a8ef-811ea8569649",
+  "dbId": "0d4af25c-f698-8236-a183-0160475f645e",
+  "pageId": "7eb6e900-3d83-496b-b457-734c651e5be9",
+  "pageTitle": "Shot-Matching Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eccaf25c-f698-82d8-8f88-01a6622e67e3",
+      "col_1": "FilmLight Baselight",
+      "col_2": "https://www.filmlight.ltd.uk/products/baselight/",
+      "col_3": "Advanced colorist environment for matching shots and maintaining continuity across scenes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f88af25c-f698-82a8-a4ea-01d5b5bccd5f",
+      "col_1": "Final Cut Pro",
+      "col_2": "https://www.apple.com/final-cut-pro/",
+      "col_3": "Offers Match Color and reference-based workflows to help maintain consistency between clips.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "678af25c-f698-824f-bf33-818d88f6f255",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Provides reference stills, split-screen comparisons, scopes, and manual grading controls for shot matching.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2daf25c-f698-831c-9bbe-011c0ebf4580",
+      "col_1": "Colourlab AI",
+      "col_2": "https://colourlab.ai/",
+      "col_3": "Helps match color and tonal relationships across shots with AI-assisted grading.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0e2af25c-f698-8235-8233-010cfdc01802",
+      "col_1": "Adobe Premiere Pro",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Supports shot comparison and color matching through Lumetri Color.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40caf25c-f698-82bb-bc40-01f848341cbc",
+      "col_1": "CineMatch",
+      "col_2": "https://www.filmconvert.com/cinematch",
+      "col_3": "Designed to align footage from different camera models and picture profiles.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,96 @@
+{
+  "slug": "networking",
+  "notionId": "136af25c-f698-830a-8d61-012f5dd4c928",
+  "dbId": "f69af25c-f698-8372-95b8-81193f7b091f",
+  "pageId": "ec332e44-2277-4c70-844c-af767a028a64",
+  "pageTitle": "Platform to Discover Local Events | Networking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Noting",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "ceaaf25c-f698-822c-bccc-0107fca1dc3a",
+      "col_1": "Townscript",
+      "col_2": "https://www.townscript.com/",
+      "col_3": "Discover and register for video editing workshops, filmmaking conferences, creator events, post-production sessions, and industry meetups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e9af25c-f698-8254-b4ab-813bcab2bdf9",
+      "col_1": "Meetup",
+      "col_2": "https://www.meetup.com/",
+      "col_3": "Find local video editing groups, filmmaking meetups, creator communities, editing workshops, and networking events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "774af25c-f698-8251-acb4-017b3dc7d40e",
+      "col_1": "Luma",
+      "col_2": "https://luma.com/discover",
+      "col_3": "Discover video editing talks, filmmaking workshops, creator meetups, post-production events, and creative networking opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5daf25c-f698-834d-b549-018a10759c6f",
+      "col_1": "Eventbrite",
+      "col_2": "https://www.eventbrite.com",
+      "col_3": "Discover video editing workshops, filmmaking events, post-production conferences, creator meetups, and networking opportunities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

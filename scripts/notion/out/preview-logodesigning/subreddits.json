@@ -1,0 +1,152 @@
+{
+  "slug": "subreddits",
+  "notionId": "c2daf25c-f698-8210-9f0a-815f1fd0ca9e",
+  "dbId": "171af25c-f698-837a-95cf-813eb063a93f",
+  "pageId": "187d13b6-a7cd-482b-a3aa-fc0286388615",
+  "pageTitle": "Subreddits",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ea9af25c-f698-8350-a74a-010fa9348d04",
+      "col_1": "r/canva",
+      "col_2": "https://www.reddit.com/r/canva/",
+      "col_3": "Useful for discovering Canva techniques, workflows, templates, and practical approaches to creating logos and other brand assets, particularly for beginners and non-professional designers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2e4af25c-f698-8353-9b98-815657843d80",
+      "col_1": "r/Illustration",
+      "col_2": "https://www.reddit.com/r/Illustration/",
+      "col_3": "Provides visual inspiration through illustration styles, characters, shapes, and artwork that can influence custom logo marks, mascots, symbols, and illustrative branding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f3af25c-f698-8345-b915-015aef54c027",
+      "col_1": "r/designrequests",
+      "col_2": "https://www.reddit.com/r/designrequests/",
+      "col_3": "Useful for discovering real-world design requests involving logos, graphics, and branding while observing how clients communicate their requirements and design needs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ebaf25c-f698-82ec-bf6b-814204aa43ed",
+      "col_1": "r/GoodDesign",
+      "col_2": "https://www.reddit.com/r/GoodDesign/",
+      "col_3": "Showcases interesting and effective design solutions that can provide inspiration for creating simple, functional, memorable, and visually distinctive logo concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "635af25c-f698-829c-b5a7-81fc64166585",
+      "col_1": "r/graphic_design",
+      "col_2": "https://www.reddit.com/r/graphic_design/",
+      "col_3": "Covers graphic design, branding, visual identity, logos, layouts, and professional design workflows, making it useful for developing logos within a broader brand system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6d9af25c-f698-834d-b378-818865c03d44",
+      "col_1": "r/design",
+      "col_2": "https://www.reddit.com/r/Design/",
+      "col_3": "Offers broader design discussions, ideas, trends, and inspiration that can help logo designers develop stronger visual concepts and understand design principles beyond logo creation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e4af25c-f698-83c7-b8dd-014cb4e62b60",
+      "col_1": "r/typography",
+      "col_2": "https://www.reddit.com/r/typography/",
+      "col_3": "Explore typefaces, lettering, glyphs, and typographic principles that are especially relevant to wordmarks, monograms, letter-based logos, and custom logo typography.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ecaf25c-f698-834f-9e97-017a6272adb6",
+      "col_1": "r/design_critiques",
+      "col_2": "https://www.reddit.com/r/design_critiques/",
+      "col_3": "Ideal for presenting logo concepts and receiving constructive feedback that can help improve composition, typography, visual hierarchy, and overall design decisions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86faf25c-f698-829b-a5de-8124da1d244d",
+      "col_1": "r/designthought",
+      "col_2": "https://www.reddit.com/r/designthought/",
+      "col_3": "Encourages discussion around design ideas, creative thinking, and design perspectives that can help logo designers improve their conceptual thinking and approach branding problems more strategically.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cbaf25c-f698-83bc-841b-81afb3677fdc",
+      "col_1": "r/identifythisfont",
+      "col_2": "https://www.reddit.com/r/identifythisfont/",
+      "col_3": "Helpful when you need to identify a typeface from an existing logo, image, or lettering sample, or find a similar font for a new wordmark.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "daeaf25c-f698-83d7-88b4-01e01115a0a6",
+      "col_1": "r/AdobeIllustrator",
+      "col_2": "https://www.reddit.com/r/AdobeIllustrator/",
+      "col_3": "Focused on Illustrator workflows and techniques for vector design, making it valuable for learning shape construction, path editing, typography, effects, and professional logo-building techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0eaf25c-f698-83fd-a2ae-81e033aa0d6b",
+      "col_1": "r/logodesign",
+      "col_2": "https://www.reddit.com/r/logodesign/",
+      "col_3": "Dedicated to logo creation, with designers sharing concepts, seeking feedback, discussing techniques, and exploring professional approaches to creating effective logos.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

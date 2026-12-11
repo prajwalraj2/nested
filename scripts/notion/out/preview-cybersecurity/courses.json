@@ -1,0 +1,188 @@
+{
+  "slug": "courses",
+  "notionId": "231af25c-f698-8347-98f1-81054e753527",
+  "dbId": "0aeaf25c-f698-83f7-9aaf-81e1b92c50a3",
+  "pageId": "2db26d64-f9ac-43de-ad19-f3f44a7bc363",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 34 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "644af25c-f698-83b9-8280-0199fc376556",
+      "col_1": "Free TryHackMe Training",
+      "col_2": "https://tryhackme.com/r/resources/blog/free_path",
+      "col_3": "Free Course",
+      "col_4": "This is a compiled list of the free hacking training available to you, taking you from a beginner to an intermediate!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5daf25c-f698-8249-b357-81124993d5db",
+      "col_1": "MIS Open Courseware",
+      "col_2": "https://ocw.mit.edu/search/?q=cyber+security&type=course",
+      "col_3": "Free Course",
+      "col_4": "These are open source course by MIT on Cybersecurity, Cybercrime, hacking and network security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db3af25c-f698-83a5-8092-01d2544fa87a",
+      "col_1": "Z-security",
+      "col_2": "https://zsecurity.org/courses/",
+      "col_3": "Paid Course",
+      "col_4": "zSecurity is a leading provider of ethical hacking and cyber security training. Learn the most up to date skills, tools and techniques to hack systems like black-hat hackers and secure them like security experts!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "242af25c-f698-8212-a1f7-01dc717692ad",
+      "col_1": "Cybersecurit",
+      "col_2": "https://online.stanford.edu/topics/cybersecurity",
+      "col_3": "Free Course",
+      "col_4": "Learn Cybersecurity with Stanford Online from anywhere in the world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7aaf25c-f698-8365-a7d0-01137d0419ad",
+      "col_1": "Entry-Level Cybersecurity Training",
+      "col_2": "https://www.cybrary.it/course/entry-level-cybersecurity-training",
+      "col_3": "Free Course",
+      "col_4": "This Entry-Level Cybersecurity Training course will give you the foundational knowledge you need to get started in the cybersecurity world.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fbaf25c-f698-8266-a072-81d21f857afe",
+      "col_1": "Free Cyber Security Training",
+      "col_2": "https://www.sans.org/cyberaces/",
+      "col_3": "Free Course",
+      "col_4": "SEC275 is the best course available to learn the core knowledge and develop practical skills in computers, technology, and security foundations that are needed to kickstart a career in cybersecurity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "819af25c-f698-8269-bfc5-81829cf9b869",
+      "col_1": "Stanford Cryptography I Course",
+      "col_2": "https://www.coursera.org/learn/crypto",
+      "col_3": "Free to Audit",
+      "col_4": "In this course you will learn the inner workings of cryptographic systems and how to correctly use them in real-world applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b81af25c-f698-8396-a172-81acd4ea6fa4",
+      "col_1": "OpenSecrutiyTraining2",
+      "col_2": "https://opensecuritytraining.info/",
+      "col_3": "Free Course",
+      "col_4": "OpenSecurityTraining2's mission is to provide the world's deepest and best cybersecurity training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bc0af25c-f698-8200-b834-812d1af85acc",
+      "col_1": "Cybersecurity for Everyone",
+      "col_2": "https://www.coursera.org/learn/cybersecurity-for-everyone",
+      "col_3": "Free to Audit",
+      "col_4": "An entry level course on Cybersecurity by University of Maryland",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca5af25c-f698-82aa-a994-01b456ae43c5",
+      "col_1": "In this certificate program, you’ll learn in-demand skills that can have you job-ready in less than 6 months. No degree or experience required.",
+      "col_2": "https://www.simplilearn.com/learn-cyber-security-basics-skillup",
+      "col_3": "Free Course",
+      "col_4": "This course is designed for beginners to familiarize them with the current cyber security landscape and provide the knowledge of relevant tools to assess and manage security protocols in information processing systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "770af25c-f698-829e-a813-8100c1ee325a",
+      "col_1": "Freecodecamp Free Training",
+      "col_2": "https://www.freecodecamp.org/news/tag/penetration-testing/",
+      "col_3": "Free Course",
+      "col_4": "A series of free videos on penetration testing, cybersecurity, information security.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "807af25c-f698-827b-93ac-0121ec024ae1",
+      "col_1": "Google Cybersecurity Professional Certificate",
+      "col_2": "https://www.coursera.org/google-certificates/cybersecurity-certificate",
+      "col_3": "Free to Audit",
+      "col_4": "In this certificate program, you’ll learn in-demand skills that can have you job-ready in less than 6 months. No degree or experience required.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc6af25c-f698-82dc-bbf0-0180afe711dd",
+      "col_1": "Hack The Box (HTB) Academy",
+      "col_2": "https://www.hackthebox.com/blog/learn-cybersecurity-for-free",
+      "col_3": "Free Course",
+      "col_4": "The Hack The Box (HTB) Academy is the perfect place for beginners looking to learn cybersecurity for free. Get started today with these five free modules.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 13
+}

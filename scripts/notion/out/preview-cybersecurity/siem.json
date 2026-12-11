@@ -1,0 +1,98 @@
+{
+  "slug": "siem",
+  "notionId": "aeeaf25c-f698-833a-8b2b-01aea453ceea",
+  "dbId": "703af25c-f698-8275-8340-01bed8dacb6d",
+  "pageId": "e8e6deda-6480-4c4c-aa37-f457459f87ce",
+  "pageTitle": "SIEM Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6b5af25c-f698-8388-a2af-010d48f5966e",
+      "col_1": "Wazuh",
+      "col_2": "https://wazuh.com/",
+      "col_3": "Open-source security platform combining log analysis, threat detection, file integrity monitoring, and endpoint security capabilities. A practical option for learning SOC workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07caf25c-f698-8366-999e-81596eb8fd5e",
+      "col_1": "IBM QRadar SIEM",
+      "col_2": "https://www.ibm.com/products/qradar-siem",
+      "col_3": "Enterprise SIEM that centralizes security visibility and uses analytics to help teams identify, investigate, and respond to threats.\n\nIBM",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb9af25c-f698-830b-821b-01b4dd84439b",
+      "col_1": "Splunk Enterprise Security",
+      "col_2": "https://www.splunk.com/en_us/products/enterprise-security.html",
+      "col_3": "Enterprise SIEM that analyzes machine data and security events to help SOC teams detect threats, investigate incidents, and prioritize alerts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "821af25c-f698-8309-bee9-81df68a30a16",
+      "col_1": "Elastic Security",
+      "col_2": "https://www.elastic.co/security",
+      "col_3": "SIEM and security analytics platform for collecting security events, investigating alerts, detecting threats, and hunting across endpoint and infrastructure data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41aaf25c-f698-83d5-bb89-81b8caa56a76",
+      "col_1": "Microsoft Sentinel",
+      "col_2": "https://www.microsoft.com/en-in/security/business/cloud-security/microsoft-sentinel",
+      "col_3": "Cloud-native SIEM for collecting security data from multiple environments, correlating events, investigating incidents, and supporting threat hunting.\n\nMicrosoft Security",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,148 @@
+{
+  "slug": "emailverification",
+  "notionId": "41faf25c-f698-8022-a21d-d23f41225fe5",
+  "dbId": "23aaf25c-f698-8374-9531-815eff070a0a",
+  "pageId": "cc59ba99-c2cb-4e3b-99ef-47cf653393ba",
+  "pageTitle": "Email Verification Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c72af25c-f698-8372-b632-01e4204b38f9",
+      "col_1": "Emailable",
+      "col_2": "https://emailable.com/email-verifier/",
+      "col_3": "Freemium",
+      "col_4": "Email verification platform for bulk validation and real-time API checks, with integrations, risk detection, and form-level email verification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7eaf25c-f698-82d2-9d99-010f3e3d1e52",
+      "col_1": "NeverBounce",
+      "col_2": "https://www.neverbounce.com/email-verifier",
+      "col_3": "Freemium",
+      "col_4": "Email verification and list-cleaning platform for bulk validation, real-time API checks, bounce prevention, and automated list hygiene.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "427af25c-f698-83f1-bdea-81d2be2444cd",
+      "col_1": "ZeroBounce",
+      "col_2": "https://www.zerobounce.net/services/email-validation",
+      "col_3": "Freemium",
+      "col_4": "Email verification and deliverability platform for detecting invalid, disposable, spam-trap, abuse, and risky email addresses through bulk uploads and API verification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-826b-8446-016273a794ff",
+      "col_1": "Kickbox",
+      "col_2": "https://kickbox.com/email-list-verification/",
+      "col_3": "Paid",
+      "col_4": "Email verification service providing real-time API validation, bulk list cleaning, deliverability insights, and email quality scoring.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecbaf25c-f698-822c-96d9-8156f61a1f98",
+      "col_1": "Clearout",
+      "col_2": "https://clearout.io/email-verifier/",
+      "col_3": "Freemium",
+      "col_4": "Email verification and validation platform supporting bulk list cleaning, real-time API verification, disposable-email detection, and risk analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6eaaf25c-f698-82df-95c6-818d069a2efc",
+      "col_1": "Bouncer",
+      "col_2": "https://www.usebouncer.com/email-verification/",
+      "col_3": "Freemium",
+      "col_4": "Email verification platform for bulk list cleaning, real-time API validation, disposable-email detection, toxicity checks, and deliverability protection.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f9af25c-f698-830d-ba23-81690eab3651",
+      "col_1": "MillionVerifier",
+      "col_2": "https://www.millionverifier.com/solutions/verify-new-emails-in-real-time/",
+      "col_3": "Freemium",
+      "col_4": "High-volume email verification service for bulk list cleaning and API-based validation, designed around pay-as-you-go verification.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef6af25c-f698-83be-892d-815fc9d28926",
+      "col_1": "BriteVerify",
+      "col_2": "https://www.validity.com/capabilities/engage-contact-data-quality/",
+      "col_3": "Paid",
+      "col_4": "Email verification service from Validity for real-time validation, bulk list cleaning, and reducing invalid addresses and email bounces.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

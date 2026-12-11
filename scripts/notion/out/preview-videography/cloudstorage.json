@@ -1,0 +1,166 @@
+{
+  "slug": "cloudstorage",
+  "notionId": "8c5af25c-f698-82ab-8a1b-01357c62ec77",
+  "dbId": "377af25c-f698-837d-85c4-8124b7e7787c",
+  "pageId": "04983279-7378-4185-8271-73dccbc781a0",
+  "pageTitle": "Cloud Storage for Video Production",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 14 values are URLs",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f3caf25c-f698-831d-9935-01316b4a6eb3",
+      "col_1": "Cloudflare R2",
+      "col_2": "https://www.cloudflare.com/developer-platform/products/r2/",
+      "col_3": "S3-compatible object storage useful for media assets and custom delivery systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "93faf25c-f698-832d-92c6-018ac5ebed97",
+      "col_1": "IBM Cloud Object Storage",
+      "col_2": "https://www.ibm.com/products/cloud-object-storage",
+      "col_3": "Object storage for large datasets, media collections, and retention-oriented storage workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e77af25c-f698-82c0-912c-018b23028ada",
+      "col_1": "Amazon S3 Glacier",
+      "col_2": "https://aws.amazon.com/s3/storage-classes/glacier/",
+      "col_3": "Lower-cost archival storage classes for data that can tolerate longer retrieval times.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b9af25c-f698-82bc-857f-01a75a55d22e",
+      "col_1": "Wasabi + media workflow integrations",
+      "col_2": "https://wasabi.com/partners/",
+      "col_3": "Partner ecosystem for connecting cloud object storage to backup, media management, and production tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "928af25c-f698-8296-885b-81bfb4896e1c",
+      "col_1": "LucidLink",
+      "col_2": "https://www.lucidlink.com/",
+      "col_3": "Shared cloud filespace that supports access to large files from remote workstations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d39af25c-f698-823c-8ebd-81e51546b0a4",
+      "col_1": "Microsoft Azure Blob Storage",
+      "col_2": "https://azure.microsoft.com/products/storage/blobs",
+      "col_3": "Object storage for large media libraries, backups, and data lifecycle management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "720af25c-f698-8390-943d-01dc6778337d",
+      "col_1": "Google Cloud Storage",
+      "col_2": "https://cloud.google.com/storage",
+      "col_3": "Object storage with different storage classes for active data, backups, and archival use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c8af25c-f698-8359-9c70-01dfb4d3527c",
+      "col_1": "Amazon S3",
+      "col_2": "https://aws.amazon.com/s3/",
+      "col_3": "Scalable object storage for media libraries, backups, archives, and custom production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f8faf25c-f698-82c5-8301-81d441d7bff2",
+      "col_1": "Wasabi Hot Cloud Storage",
+      "col_2": "https://wasabi.com/",
+      "col_3": "Object storage for backup and archive workflows involving large media collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "675af25c-f698-826c-9513-81875d4f6d6a",
+      "col_1": "Backblaze B2 Cloud Storage",
+      "col_2": "https://www.backblaze.com/cloud-storage",
+      "col_3": "Object storage for off-site media copies, backups, and long-term footage archives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6fcaf25c-f698-8322-be5c-01ba2dcb68ac",
+      "col_1": "Box",
+      "col_2": "https://www.box.com/",
+      "col_3": "Cloud content management, sharing, and permissions for creative and business teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "453af25c-f698-83ad-a608-8177fd823988",
+      "col_1": "Microsoft OneDrive",
+      "col_2": "https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage",
+      "col_3": "Cloud file storage and synchronization for individual creators and production teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63baf25c-f698-82e5-ae09-01b2d7e5eec0",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Cloud storage and sharing for production files, documents, and deliverables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "491af25c-f698-82fd-84aa-01a443553061",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Cloud file storage and synchronization for footage, project files, exports, and production documents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

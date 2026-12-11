@@ -1,0 +1,476 @@
+{
+  "slug": "yutbe",
+  "notionId": "a08af25c-f698-8319-94ae-01917b993064",
+  "dbId": "21daf25c-f698-83ec-b8d2-81d05f2f75f8",
+  "pageId": "554e49b7-90f6-4612-a655-bdd7bbb06b3b",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 49,
+      "total": 49,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 49,
+      "total": 49,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": " Language",
+      "notionName": " Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 49,
+      "total": 49,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 49,
+      "total": 49,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "f9daf25c-f698-831e-9d37-8194fed02f46",
+      "col_1": "Duade Paton",
+      "col_2": "https://www.youtube.com/@Duade",
+      "col_3": "English",
+      "col_4": "Wildlife and bird photography channel covering field techniques, camera settings, lenses, editing, and real-world photography experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "614af25c-f698-8358-82b3-010eaff37b67",
+      "col_1": "Sachinphotography9",
+      "col_2": "https://www.youtube.com/sachinphotography9",
+      "col_3": "Hindi",
+      "col_4": "Photography | Camera & Lens Reviews | Street Photography",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6afaf25c-f698-8314-8ed0-8147997565e9",
+      "col_1": "David Manning",
+      "col_2": "https://www.youtube.com/@DavidManningvlog",
+      "col_3": "English",
+      "col_4": "Pro Photographer | Meh Filmmaker | Wanna Be Vlogger",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbdaf25c-f698-82b6-930b-010e0f61674a",
+      "col_1": "Rafy A",
+      "col_2": "https://www.youtube.com/@rafya",
+      "col_3": "Only Music",
+      "col_4": "Photo Manipulation | Art Photography | Blend & Retouch | Photo Effects | Color Effects | Vector Art",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d08af25c-f698-830e-acfa-01f15a0534d0",
+      "col_1": "Lizzie Peirce",
+      "col_2": "https://www.youtube.com/@LizziePeirce",
+      "col_3": "English",
+      "col_4": "Video Producer & Photographer from Toronto Ontario.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9edaf25c-f698-83d3-8efa-01dd71393c50",
+      "col_1": "CreativeLive",
+      "col_2": "https://www.youtube.com/@CreativeLive",
+      "col_3": "English",
+      "col_4": "Creative education channel featuring photography classes, interviews, business advice, lighting, portraiture, and professional development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bbeaf25c-f698-8315-9099-0140feaa5b79",
+      "col_1": "Laura BC",
+      "col_2": "https://www.youtube.com/@LauraBC",
+      "col_3": "English",
+      "col_4": "Videos on Photography | Making Career in Photography | Stock Photography | Photoediting",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "226af25c-f698-83e1-bbf3-81d0a704799a",
+      "col_1": "Raaz Photography",
+      "col_2": "https://www.youtube.com/@RaazPhotography",
+      "col_3": "Hindi",
+      "col_4": "Photography Tip's, Photoshoot Vlog, Editing Tutorials & Behind the Scenes.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6ccaf25c-f698-8259-96d8-0177833b961e",
+      "col_1": "Kunal Malhotra",
+      "col_2": "https://www.youtube.com/@KunalMalhotraKM",
+      "col_3": "Hindi",
+      "col_4": "Basics of photography, Photography tips and tricks, Mobile photography, and Digital and smartphone camera reviews.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ceaaf25c-f698-8387-851c-8143506b1fd4",
+      "col_1": "Phlearn",
+      "col_2": "https://www.youtube.com/@Phlearn",
+      "col_3": "English",
+      "col_4": "Photography and Photoshop education covering retouching, compositing, color, lighting, Lightroom, and professional post-production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d7af25c-f698-83db-8758-81906dc96b48",
+      "col_1": "Chris Hau",
+      "col_2": "https://www.youtube.com/@thechrishau",
+      "col_3": "English",
+      "col_4": "Camera Review | Photoshoot | Stock  Photo selling",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "452af25c-f698-8259-9c3e-01b26fba7a69",
+      "col_1": "Wolf Amri",
+      "col_2": "https://www.youtube.com/@wolfamri",
+      "col_3": "English",
+      "col_4": "Free Photography Course | Camera Lens Reviews | Macro Photography | Lightroom",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f9af25c-f698-82df-8026-01679ad44cfe",
+      "col_1": "Joe McNally",
+      "col_2": "https://www.youtube.com/@JoeMcNally",
+      "col_3": "English",
+      "col_4": "Professional photography education from a renowned photographer, with emphasis on lighting, portraits, editorial work, location shooting, and creative problem-solving.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffdaf25c-f698-8306-a0da-810c220929af",
+      "col_1": "PiXimperfect",
+      "col_2": "https://www.youtube.com/@PiXimperfect",
+      "col_3": "English",
+      "col_4": "Photoshop-focused education covering photo retouching, compositing, color correction, masking, effects, and professional image manipulation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dafaf25c-f698-82e3-9559-0188363d7c8e",
+      "col_1": "Peter McKinnon",
+      "col_2": "https://www.youtube.com/@PeterMcKinnon",
+      "col_3": "English",
+      "col_4": "High Quality & Advance Videos on photography and cinematography.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5aaf25c-f698-8236-9d02-81b20ebcf43e",
+      "col_1": "Jamie Windsor",
+      "col_2": "https://www.youtube.com/@JamieWindsor",
+      "col_3": "English",
+      "col_4": "Photography channel exploring composition, creativity, visual storytelling, photographic history, and the ideas behind compelling images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e9af25c-f698-83e0-83e5-01e809b25399",
+      "col_1": "Brandon Woelfel",
+      "col_2": "https://www.youtube.com/@BrandonWoelfel",
+      "col_3": "English",
+      "col_4": "Portrait and creative photography channel covering shooting techniques, editing, lighting, creative concepts, and behind-the-scenes work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71aaf25c-f698-830e-900d-815e0d07e753",
+      "col_1": "Visual Education",
+      "col_2": "https://www.youtube.com/@VisualEducationStudio",
+      "col_3": "English",
+      "col_4": "Professional photography education covering studio lighting, product photography, portraits, commercial photography, equipment, and post-processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "331af25c-f698-8289-8893-811e57766fae",
+      "col_1": "Pierre T. Lambert",
+      "col_2": "https://www.youtube.com/@Pierretlambert",
+      "col_3": "English",
+      "col_4": "Travel Photography | Street Photography Tutorial | Tutorial on Camera",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "badaf25c-f698-8284-b472-0199ff0c2c30",
+      "col_1": "NSB Pictures",
+      "col_2": "https://www.youtube.com/@nsbpictures",
+      "col_3": "Hindi",
+      "col_4": "Official YouTube Handle of NSB Pictures | Mobile Photography",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "dc6af25c-f698-83f3-8039-012f3ac928c7",
+      "col_1": "James Popsys",
+      "col_2": "https://www.youtube.com/@JamesPopsys",
+      "col_3": "English",
+      "col_4": "Landscape photography channel focused on creative composition, photographic journeys, locations, gear, and developing a personal photographic style.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a3af25c-f698-822f-966f-010c7358931d",
+      "col_1": "Balaram Photography",
+      "col_2": "https://www.youtube.com/@balaram_47",
+      "col_3": "Hindi",
+      "col_4": "Videos related to Photography, Editing & Cinematography",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "079af25c-f698-821a-980d-81fe90011be3",
+      "col_1": "Tony & Chelsea Northrup",
+      "col_2": "https://www.youtube.com/@TonyAndChelsea",
+      "col_3": "English",
+      "col_4": "All latest Photography Techniques | Camera Reviews | Softwares for Photographers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f82af25c-f698-83f7-8fcb-01347ff71c75",
+      "col_1": "Gavin Hoey",
+      "col_2": "https://www.youtube.com/@GavinHoey",
+      "col_3": "English",
+      "col_4": "Photography education focused on studio lighting, portraits, creative shoots, camera techniques, Photoshop, and practical home-studio setups.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa0af25c-f698-822a-be9e-0131370bec4b",
+      "col_1": "Photography Educators",
+      "col_2": "https://www.youtube.com/@PhotographyEducators",
+      "col_3": "Hindi",
+      "col_4": "Career in Photography | Photo Editing |  Wedding Photography",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "db3af25c-f698-8337-b073-817ff4c03795",
+      "col_1": "Nigel Danson",
+      "col_2": "https://www.youtube.com/@NigelDanson",
+      "col_3": "English",
+      "col_4": "Landscape photography education focused on composition, locations, camera techniques, creative process, and outdoor photography.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "154af25c-f698-8227-98c6-81868c3adbed",
+      "col_1": "Fstoppers",
+      "col_2": "https://www.youtube.com/@Fstoppers",
+      "col_3": "English",
+      "col_4": "Photography and filmmaking education covering lighting, cameras, lenses, business, tutorials, reviews, and professional workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9baf25c-f698-8344-ac93-0138e006c0b2",
+      "col_1": "Tin House Studio",
+      "col_2": "https://www.youtube.com/@TinHouseStudioUK",
+      "col_3": "English",
+      "col_4": "Photography channel focused on portraiture, lighting, creative shoots, studio techniques, and photographic projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f8af25c-f698-8352-add9-01a85f3a4126",
+      "col_1": "B&H Photo Video",
+      "col_2": "https://www.youtube.com/@BandH",
+      "col_3": "English",
+      "col_4": "Photography and video education covering equipment, tutorials, interviews, industry discussions, and hands-on gear information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "905af25c-f698-8270-a0a5-015bea7bca16",
+      "col_1": "Mike Browne",
+      "col_2": "https://www.youtube.com/@MikeBrowne",
+      "col_3": "English",
+      "col_4": "Photography education focused on composition, visual storytelling, camera techniques, creative exercises, and developing photographic vision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f39af25c-f698-832b-8270-811c309fdd70",
+      "col_1": "SoloPhotographer",
+      "col_2": "https://www.youtube.com/@SoloPhotographer",
+      "col_3": "Hindi",
+      "col_4": "Career Making in Photography | Travel Photography",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8cdaf25c-f698-829b-b57b-016cf9b8353e",
+      "col_1": "Thomas Heaton",
+      "col_2": "https://www.youtube.com/@ThomasHeatonPhoto",
+      "col_3": "English",
+      "col_4": "Landscape photography channel covering outdoor photography, composition, locations, planning, camera equipment, and photographic projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3faf25c-f698-8294-b868-01ca7613cea6",
+      "col_1": "Evan Ranft",
+      "col_2": "https://www.youtube.com/@RanftEvan",
+      "col_3": "English",
+      "col_4": "Tutorials on Photography | Creative Business",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2daf25c-f698-8366-a2e4-01654fd85613",
+      "col_1": "Matt Granger",
+      "col_2": "https://www.youtube.com/@thatnikonguy",
+      "col_3": "English",
+      "col_4": "Photography channel covering cameras, lenses, gear reviews, photography techniques, travel photography, and professional experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed2af25c-f698-82be-94ca-0164541620de",
+      "col_1": "The Photographic Eye",
+      "col_2": "https://www.youtube.com/@ThePhotographicEye",
+      "col_3": "English",
+      "col_4": "Photography channel focused on composition, visual language, creativity, photographic analysis, and developing a stronger artistic eye.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91aaf25c-f698-824a-b9e6-01db467a3638",
+      "col_1": "Anthony Morganti",
+      "col_2": "https://www.youtube.com/@AnthonyMorganti",
+      "col_3": "English",
+      "col_4": "Photography and Lightroom education covering photo editing, camera techniques, workflow, troubleshooting, and post-processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbcaf25c-f698-83dc-b406-81e32fb0184f",
+      "col_1": "Eric Floberg",
+      "col_2": "https://www.youtube.com/@EricFloberg",
+      "col_3": "English",
+      "col_4": "Chicago-based photographer + filmmaker who loves teaching his craft and documenting his adventures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c61af25c-f698-824b-87f9-0180e2f08da1",
+      "col_1": "Mark Denney",
+      "col_2": "https://www.youtube.com/@MarkDenneyPhoto",
+      "col_3": "English",
+      "col_4": "Landscape Photography | Photoshop | Lightroom |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3eaaf25c-f698-826c-9640-019edf2554de",
+      "col_1": "SLR Lounge",
+      "col_2": "https://www.youtube.com/@SLRLounge",
+      "col_3": "English",
+      "col_4": "Professional photography education covering portraits, weddings, lighting, posing, business, editing, and studio workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "02daf25c-f698-821b-ba15-01f32a1d9a32",
+      "col_1": "The Art of Photography",
+      "col_2": "https://www.youtube.com/@theartofphotography",
+      "col_3": "English",
+      "col_4": "In-depth photography channel exploring photographic history, photographers, composition, visual storytelling, techniques, and photographic philosophy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37eaf25c-f698-8257-9bf3-81ad2a86cd39",
+      "col_1": "Mango Street",
+      "col_2": "https://www.youtube.com/@MangoStreet",
+      "col_3": "English",
+      "col_4": "Photography education channel focused on creative techniques, composition, portraits, lighting, gear, and practical photography challenges.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec3af25c-f698-833a-a90d-81f2282fd8da",
+      "col_1": "Adorama",
+      "col_2": "https://www.youtube.com/@Adorama",
+      "col_3": "English",
+      "col_4": "Photography education and gear channel featuring tutorials, lighting demonstrations, interviews, product information, and creative techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfeaf25c-f698-827d-bfd0-8103ccf3b364",
+      "col_1": "Simon d'Entremont",
+      "col_2": "https://www.youtube.com/@simon_dentremont",
+      "col_3": "English",
+      "col_4": "Nature, Astrophotography and Wildlife photography",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cf5af25c-f698-831d-9e26-813981b4cea8",
+      "col_1": "Steve Perry",
+      "col_2": "https://www.youtube.com/@backcountrygallery",
+      "col_3": "English",
+      "col_4": "Wildlife and nature photography education covering camera settings, autofocus, lenses, field techniques, and wildlife shooting strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd5af25c-f698-83a7-a866-0158bdf0fb32",
+      "col_1": "Maneesh Saxena",
+      "col_2": "https://www.youtube.com/@ManeeshSaxena",
+      "col_3": "Hindi",
+      "col_4": "Learn Photography | Fashion & Portrait Photography Tutorial | Photography Gear Reviews",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "104af25c-f698-82bf-890f-01cded565a23",
+      "col_1": "Academy of Photography",
+      "col_2": "https://www.youtube.com/@Academy-of-photography",
+      "col_3": "English",
+      "col_4": "Photography tutorials, video, creativity.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e8af25c-f698-83eb-be0d-81d142a62362",
+      "col_1": "Sean Tucker",
+      "col_2": "https://www.youtube.com/@seantuck",
+      "col_3": "English",
+      "col_4": "Photography channel exploring street and documentary photography, visual storytelling, creative practice, composition, and the philosophy of photography.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b57af25c-f698-83ec-9eab-81a1b82d06ec",
+      "col_1": "Stefano Lombardo",
+      "col_2": "https://www.youtube.com/@StefanoLombardoYT",
+      "col_3": "English",
+      "col_4": "Photography Hacks | Making Career in Photography",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8aaf25c-f698-8357-9c6a-81c03d429f62",
+      "col_1": "Mads Peter Iversen",
+      "col_2": "https://www.youtube.com/@MadsPeterIversen",
+      "col_3": "English",
+      "col_4": "Landscape photography channel covering composition, locations, creative decision-making, field techniques, and photographic philosophy.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 23
+}

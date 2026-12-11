@@ -1,0 +1,173 @@
+{
+  "slug": "nosqldb",
+  "notionId": "c78af25c-f698-82f6-be89-814131493a29",
+  "dbId": "a83af25c-f698-8389-9ada-0158d82927cd",
+  "pageId": "d223ad81-b00f-4b87-87ca-393a4d13bd1f",
+  "pageTitle": "NoSQL & Document Databases",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c52af25c-f698-821f-ba98-817293e7061c",
+      "col_1": "ArangoDB",
+      "col_2": "https://arangodb.com/",
+      "col_3": "Multi-model database supporting document, graph, and key-value data with a common query language.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d64af25c-f698-8225-8d23-01e20c7152bd",
+      "col_1": "RavenDB",
+      "col_2": "https://ravendb.net/",
+      "col_3": "Document database with JSON storage, indexing, querying, replication, and transactional features for application backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "807af25c-f698-835a-a883-01f9566df593",
+      "col_1": "HBase",
+      "col_2": "https://hbase.apache.org/",
+      "col_3": "Distributed wide-column NoSQL database built on Hadoop technologies, suitable for large sparse datasets and high-volume data access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8bbaf25c-f698-8296-a77c-8155d4659d30",
+      "col_1": "ScyllaDB",
+      "col_2": "https://www.scylladb.com/",
+      "col_3": "High-performance distributed wide-column database compatible with the Apache Cassandra ecosystem, designed for demanding, low-latency workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "816af25c-f698-829a-b620-0116d758099a",
+      "col_1": "Apache Cassandra",
+      "col_2": "https://cassandra.apache.org/",
+      "col_3": "Distributed wide-column database designed for high availability, large data volumes, and workloads spread across multiple nodes or data centers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a44af25c-f698-82ef-81d1-8157a00abb2d",
+      "col_1": "FerretDB",
+      "col_2": "https://www.ferretdb.com/",
+      "col_3": "Open-source document database alternative designed to provide MongoDB-compatible interfaces using PostgreSQL as its storage engine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7baf25c-f698-83cf-b7e3-01a7ab3798b8",
+      "col_1": "Google Cloud Firestore",
+      "col_2": "https://firebase.google.com/docs/firestore",
+      "col_3": "Managed document database with real-time listeners, offline support, and SDKs for web and mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "00eaf25c-f698-827b-9a9d-81afb1a2ec8b",
+      "col_1": "OrientDB",
+      "col_2": "https://orientdb.org/",
+      "col_3": "Multi-model database combining graph and document models. Evaluate its current maintenance and ecosystem suitability before choosing it for a new production project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "428af25c-f698-82c6-8d18-0115f4104f8a",
+      "col_1": "Amazon DynamoDB",
+      "col_2": "https://aws.amazon.com/dynamodb/",
+      "col_3": "Fully managed key-value and document database designed for low-latency access, automatic scaling, and applications running on AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-833c-b6d2-012fc9b6820e",
+      "col_1": "Amazon Neptune",
+      "col_2": "https://aws.amazon.com/neptune/",
+      "col_3": "Managed graph database service for applications that need to explore relationships using graph query models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdeaf25c-f698-828c-a1c5-81a36638a1af",
+      "col_1": "Couchbase",
+      "col_2": "https://www.couchbase.com/",
+      "col_3": "Document-oriented database platform combining JSON document storage, SQL-like querying, distributed architecture, and application data services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "814af25c-f698-8219-b466-0129054a2820",
+      "col_1": "Neo4j",
+      "col_2": "https://neo4j.com/",
+      "col_3": "Graph database designed to represent and query connected data, such as social networks, recommendations, access relationships, and fraud patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcaaf25c-f698-830b-8334-01fabc69a11b",
+      "col_1": "Apache CouchDB",
+      "col_2": "https://couchdb.apache.org/",
+      "col_3": "Open-source document database using JSON documents and an HTTP API, with replication features useful for distributed and occasionally connected applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6aaf25c-f698-8374-8bdf-81851f2374c2",
+      "col_1": "SurrealDB",
+      "col_2": "https://surrealdb.com/",
+      "col_3": "Multi-model database combining document storage, relational-style querying, graph relationships, and real-time capabilities in one system.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bcaf25c-f698-8261-9ea2-81ed4be684da",
+      "col_1": "MongoDB",
+      "col_2": "https://www.mongodb.com/",
+      "col_3": "Popular document database that stores data in flexible BSON documents, with indexing, aggregation, and horizontal scaling features for modern web applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "missingdata",
+  "notionId": "e69af25c-f698-8204-84fa-016ce3674bc9",
+  "dbId": "227af25c-f698-826e-81d2-811632cee1bf",
+  "pageId": "85b6ccd1-d81b-43b1-a575-8bd353ca4c44",
+  "pageTitle": "Missing Data Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "02aaf25c-f698-838c-8a03-81800b274bc6",
+      "col_1": "Amelia",
+      "col_2": "https://cran.r-project.org/package=Amelia",
+      "col_3": "Perform multiple imputation for incomplete multivariate data, with tools for diagnostics and assessing imputation quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5cbaf25c-f698-8365-815a-013c1d4735aa",
+      "col_1": "statsmodels — Missing Data",
+      "col_2": "https://www.statsmodels.org/stable/missing.html",
+      "col_3": "Understand how missing observations are handled in statistical models and examine missing-data-related behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a21af25c-f698-82c9-b47a-81fad75f1282",
+      "col_1": "pyampute",
+      "col_2": "https://github.com/RianneSchouten/pyampute",
+      "col_3": "Generate and work with simulated missing-data mechanisms, useful for studying missingness and evaluating imputation methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dfaf25c-f698-831a-99b8-01342eaf6fdd",
+      "col_1": "scikit-learn — Imputation",
+      "col_2": "https://scikit-learn.org/stable/modules/impute.html",
+      "col_3": "Inspect and handle missing data with simple, iterative, and nearest-neighbor imputation methods.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d21af25c-f698-8229-95f8-01d4abf959cf",
+      "col_1": "fancyimpute",
+      "col_2": "https://github.com/iskandr/fancyimpute",
+      "col_3": "Explore matrix-completion and imputation techniques, including low-rank and nearest-neighbor approaches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cdbaf25c-f698-8310-944b-816494a47ba8",
+      "col_1": "missForest",
+      "col_2": "https://cran.r-project.org/package=missForest",
+      "col_3": "Handle missing values in mixed-type datasets through random-forest-based imputation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "644af25c-f698-83cd-a95e-01750a409a77",
+      "col_1": "mice",
+      "col_2": "https://amices.org/mice/",
+      "col_3": "Analyze incomplete datasets and perform multiple imputation using chained equations in R.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8afaf25c-f698-832e-b729-81e9e9aed2e5",
+      "col_1": "VIM",
+      "col_2": "https://cran.r-project.org/package=VIM",
+      "col_3": "Visualize and analyze missing values with tools such as aggregation plots, mosaic displays, and missingness diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c71af25c-f698-83ed-9cba-01b8d10182ae",
+      "col_1": "naniar",
+      "col_2": "https://naniar.njtierney.com/",
+      "col_3": "Explore missing data in R using visualizations, summaries, and statistical methods for understanding missingness patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f38af25c-f698-833a-a5a3-015736a4633b",
+      "col_1": "Data Quality (Great Expectations)",
+      "col_2": "https://greatexpectations.io/",
+      "col_3": "Define and validate data-quality expectations, including checks that specified columns do not contain missing values.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a54af25c-f698-824a-bd64-81938f2f4f11",
+      "col_1": "missingno",
+      "col_2": "https://github.com/ResidentMario/missingno",
+      "col_3": "Visualize missing values through matrix plots, bar charts, heatmaps, and dendrograms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "575af25c-f698-8378-809a-8103ec6b4bd6",
+      "col_1": "DataExplorer",
+      "col_2": "https://github.com/boxuancui/DataExplorer",
+      "col_3": "Generate dataset summaries and visualizations that include missing-value counts and proportions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

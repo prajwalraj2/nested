@@ -1,0 +1,103 @@
+{
+  "slug": "smartwallets",
+  "notionId": "fd6af25c-f698-828a-a63f-013e0972b82a",
+  "dbId": "0d8af25c-f698-829f-9c53-812a647073aa",
+  "pageId": "d2da9367-1e28-4b37-8284-039448b0a554",
+  "pageTitle": "Smart Wallets & Account Abstraction",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bc7af25c-f698-820d-8418-812503cc5268",
+      "col_1": "ZeroDev Kernel",
+      "col_2": "https://docs.zerodev.app/smart-accounts",
+      "col_3": "Modular smart-account infrastructure supporting programmable permissions, transaction batching, gas sponsorship, and session keys. A strong option for developers building feature-rich EVM smart wallets.\n\nZeroDev\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dcaaf25c-f698-83c4-9e3e-0198b109d5d4",
+      "col_1": "Alchemy Modular Account",
+      "col_2": "https://www.alchemy.com/docs/wallets/smart-contracts/choosing-a-smart-account",
+      "col_3": "Provides smart-account implementations with modular authorization and support for features such as passkey validation and programmable permissions. Useful for applications building on Alchemy's account infrastructure.\n\nAlchemy Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "24caf25c-f698-82a8-9bec-01174cee59ad",
+      "col_1": "Biconomy Smart Accounts",
+      "col_2": "https://account-abstraction-docs.biconomy.io/smartAccountsV2/account/",
+      "col_3": "ERC-4337-compatible smart accounts with modular validation, session-key support, and integration with bundler and paymaster infrastructure. Useful for dApps that want to simplify transaction execution and user onboarding.\n\nBiconomy Docs\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b8af25c-f698-8338-8d63-81211b302b96",
+      "col_1": "ERC-4337 Documentation",
+      "col_2": "https://docs.erc4337.io/",
+      "col_3": "Explains the architecture and implementation of account abstraction, including smart accounts, UserOperations, bundlers, and EntryPoint contracts. A useful learning resource before choosing an account-abstraction provider.\n\nERC-4337 Documentation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-8278-84f0-01baf0f793dc",
+      "col_1": "Safe Smart Accounts",
+      "col_2": "https://docs.safe.global/advanced/smart-account-overview",
+      "col_3": "Programmable smart-contract accounts with configurable ownership and execution rules, transaction batching, and modular extensions. Particularly useful for applications needing flexible account control; its multisignature features are covered separately in the next category.\n\nSafe Docs",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

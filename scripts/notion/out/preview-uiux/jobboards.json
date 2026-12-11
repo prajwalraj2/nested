@@ -1,0 +1,180 @@
+{
+  "slug": "jobboards",
+  "notionId": "30eaf25c-f698-82a1-89c6-811844335c97",
+  "dbId": "f6faf25c-f698-83e8-a8ce-81b6225b961c",
+  "pageId": "dc804664-364f-4550-9d46-4f2b835769e1",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Counties",
+  "rows": [
+    {
+      "id": "c1baf25c-f698-82b4-9ebb-818e44c965de",
+      "col_1": "Open Doors",
+      "col_2": "https://opendoorscareers.com/jobs",
+      "col_3": "A career platform featuring entry-level and early-career opportunities, including positions for aspiring UI/UX, product, and digital designers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "05caf25c-f698-8200-9053-81d038b4ad93",
+      "col_1": "UI/UX Job Board",
+      "col_2": "https://uiuxjobsboard.com/",
+      "col_3": "A dedicated job board for UI/UX and product designers, featuring opportunities from startups, technology companies, and established organizations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-82d7-bd58-8174096c307a",
+      "col_1": "Authentic Jobs",
+      "col_2": "https://authenticjobs.com/",
+      "col_3": "A job board for creative and digital professionals featuring UI/UX, product design, web design, and other design-focused roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a8af25c-f698-838b-b428-0102ba8a10b3",
+      "col_1": "If You Could Jobs",
+      "col_2": "https://www.ifyoucouldjobs.com/",
+      "col_3": "A curated creative job board featuring UI/UX, digital design, product design, and other opportunities across creative studios, agencies, and brands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1faaf25c-f698-8225-863a-81ce125b7684",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs/search-results/?currentJobId=4454938841&keywords=UI%20UX%20Design&origin=SEMANTIC_SEARCH_LANDING_PAGE",
+      "col_3": "A professional job platform for discovering UI/UX, product design, UX research, interaction design, and other design roles across companies and locations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25faf25c-f698-82e3-9952-01246d144255",
+      "col_1": "Reed.co.uk",
+      "col_2": "https://www.reed.co.uk/jobs/design-jobs?q=design",
+      "col_3": "A UK-based job platform where UI/UX designers can search for UX, web, digital, graphic, and other design-related roles.",
+      "targetCountries": "GB, US"
+    },
+    {
+      "id": "3a3af25c-f698-834e-8286-811961c0796b",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com/ui-ux-designer-jobs/in-All-Sydney-NSW",
+      "col_3": "An Australian job platform where UI/UX designers can find UX, UI, product, web, and other digital design opportunities.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "a38af25c-f698-82b5-baad-01f50edd5380",
+      "col_1": "AIGA Design Jobs",
+      "col_2": "https://designcareers.aiga.org/jobs",
+      "col_3": "A professional design job board featuring UI/UX, product, graphic, and other design opportunities from organizations and design teams.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b14af25c-f698-82fd-85c5-01f6889b3288",
+      "col_1": "Coroflot",
+      "col_2": "https://www.coroflot.com/design-jobs/Product-Designer",
+      "col_3": "A design career platform featuring product design, UI/UX, graphic, industrial, and other creative design job opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "560af25c-f698-82bc-b9ed-8126ee74dd1b",
+      "col_1": "Behance Job Board",
+      "col_2": "https://www.behance.net/joblist",
+      "col_3": "A creative job board where UI/UX and product designers can discover design opportunities from companies, agencies, and creative teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39caf25c-f698-8299-8789-01b0d74a7632",
+      "col_1": "We Love Product",
+      "col_2": "https://weloveproduct.co/",
+      "col_3": "A job platform focused on product careers, helping UI/UX and product designers discover opportunities within technology and product teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a8af25c-f698-827e-b30c-010ac47fc265",
+      "col_1": "Design Job Board",
+      "col_2": "https://www.designjobsboard.com/",
+      "col_3": "A dedicated design job board featuring UI/UX, product design, graphic design, and other creative design opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f2af25c-f698-8268-90b2-8190dd7f3fc8",
+      "col_1": "Design jobs careers",
+      "col_2": "https://designjobs.careers/jobs/ui-ux-design",
+      "col_3": "A design-focused job board featuring UI/UX design opportunities for designers looking for roles across different companies and industries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "abbaf25c-f698-820d-8dc4-012a6409e8fe",
+      "col_1": "Remote OK",
+      "col_2": "https://remoteok.com/remote-design-jobs",
+      "col_3": "A remote job board with a dedicated design section featuring remote UI/UX, product, web, and other design opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fbaf25c-f698-8363-bcce-81100ecfd854",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com/categories/remote-design-jobs",
+      "col_3": "A remote job platform with a dedicated design category for UI/UX, product, web, graphic, and digital design roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "841af25c-f698-82d5-8e81-01cd997ba07e",
+      "col_1": "Dribble Job Board",
+      "col_2": "https://dribbble.com/jobs",
+      "col_3": "A design-focused job board for finding UI/UX, product design, web design, and other creative roles from companies hiring designers.",
+      "targetCountries": "ALL, US"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,117 @@
+{
+  "slug": "backgroundremoval",
+  "notionId": "78eaf25c-f698-8301-b2df-81d1c6e52cce",
+  "dbId": "5dbaf25c-f698-83db-9897-015acad6d304",
+  "pageId": "ba1a9ff8-ceaa-4478-be6a-8c0c20fa103f",
+  "pageTitle": "Background Removal & Automatic Cutouts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "282af25c-f698-82d4-a976-81794b14fef9",
+      "col_1": "Adobe Photoshop",
+      "col_2": "https://www.adobe.com/products/photoshop.html",
+      "col_3": "Background-removal and subject-selection tools for still images and asset preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5f0af25c-f698-83f1-847f-013ceedd055d",
+      "col_1": "Runway",
+      "col_2": "https://runwayml.com/",
+      "col_3": "AI video editing tools for subject isolation and background removal in supported workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "672af25c-f698-82e0-9d11-010c258b27c5",
+      "col_1": "Clipdrop",
+      "col_2": "https://clipdrop.co/",
+      "col_3": "Image editing tools including background removal and object cleanup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1dfaf25c-f698-836e-903d-819c33ed5265",
+      "col_1": "PhotoRoom",
+      "col_2": "https://www.photoroom.com/",
+      "col_3": "AI-powered background removal and image editing for product photos and other still-image workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0aaaf25c-f698-8388-a362-01bd4914b508",
+      "col_1": "remove.bg",
+      "col_2": "https://www.remove.bg/",
+      "col_3": "Online background removal for people, products, and other image subjects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1c0af25c-f698-8236-a90f-01219c34e446",
+      "col_1": "Canva Background Remover",
+      "col_2": "https://www.canva.com/features/background-remover/",
+      "col_3": "Background removal for still images within Canva's design workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "debaf25c-f698-821f-98e6-01444587c71c",
+      "col_1": "BRIA AI",
+      "col_2": "https://bria.ai/",
+      "col_3": "Generative visual AI platform with image editing and background-removal capabilities.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

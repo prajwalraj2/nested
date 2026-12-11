@@ -1,0 +1,138 @@
+{
+  "slug": "factoryaudit",
+  "notionId": "4f0af25c-f698-8302-814f-812a65d42a56",
+  "dbId": "0f6af25c-f698-836b-92b4-01e4ef79c5fe",
+  "pageId": "22392234-48bc-4f82-ac1e-09583fc37f11",
+  "pageTitle": "Factory & Manufacturer Verification",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 35 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "932af25c-f698-83da-ac16-013f148cca41",
+      "col_1": "DNV — Supplier Audits & Assessments",
+      "col_2": "https://www.dnv.com/",
+      "col_3": "Independent assurance and supply-chain assessment services, including management systems, operational risk and supplier-related assessments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9eaf25c-f698-825f-bb7c-0128925de86d",
+      "col_1": "TÜV SÜD — Factory Audits",
+      "col_2": "https://www.tuvsud.com/en-us/services/inspection/factory-audits",
+      "col_3": "On-site audits of factory quality systems, workplace conditions and production capabilities, with gap assessments and recommendations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "396af25c-f698-826d-b086-814855f2fc7c",
+      "col_1": "Cotecna — Inspection & Audit Services",
+      "col_2": "https://www.cotecna.com/",
+      "col_3": "International inspection, testing, certification and supplier-assessment services. Ask for a factory audit scope appropriate to the product and country.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "769af25c-f698-8252-bfe8-01198cba5202",
+      "col_1": "Intertek — Factory Evaluations",
+      "col_2": "https://www.intertek.com/appliances/factory-evaluations/",
+      "col_3": "Evaluates manufacturing facilities, production capability, equipment, quality-control systems, raw-material management, workforce practices and operating procedures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2faf25c-f698-839c-a5f0-811f980a76d1",
+      "col_1": "Intertek — International Supplier Verification",
+      "col_2": "https://www.intertek.com/government/export-import/trade-supplier-verification/",
+      "col_3": "Verifies overseas suppliers and their ability to meet production, capacity, quality and delivery requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b6af25c-f698-837a-ace0-818cccbbce50",
+      "col_1": "TÜV Rheinland — Supplier Audits",
+      "col_2": "https://www.tuv.com/",
+      "col_3": "International testing, inspection and certification provider offering supplier and factory audit services. Contact the relevant regional team for the applicable audit programme.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef8af25c-f698-8230-a621-0173e2a53629",
+      "col_1": "SGS India — Vendor Assessment & Technical Audit",
+      "col_2": "https://www.sgs.com/en-in/services/vendor-assessment-and-technical-audit",
+      "col_3": "Independent assessment of supplier premises, machinery, production capacity, manufacturing processes, quality systems, workforce resources and technical capabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5aaf25c-f698-8277-8737-81f444ea6207",
+      "col_1": "QIMA — Manufacturing Audits",
+      "col_2": "https://www.qima.com/consumer-products/manufacturing-audit",
+      "col_3": "On-site factory audits covering facilities, production capacity, equipment, workflows and quality systems, with optional social, environmental and safety modules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4fdaf25c-f698-8215-a905-814ff2d46ce3",
+      "col_1": "SGS — Factory Quality Assessments",
+      "col_2": "https://www.sgs.com/en-in/service-groups/quality-audits",
+      "col_3": "Factory quality-system assessments to evaluate production processes, quality controls and manufacturing-site performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-8248-b54f-810efffaa7eb",
+      "col_1": "Bureau Veritas India — Assessment Services",
+      "col_2": "https://www.bureauveritas.co.in/assessment-services",
+      "col_3": "Customised supplier and operational assessments across industries, including engineering, automotive, agriculture, food, healthcare and retail.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

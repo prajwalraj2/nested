@@ -1,0 +1,180 @@
+{
+  "slug": "containers",
+  "notionId": "421af25c-f698-80e8-9c92-d2a0c408fbae",
+  "dbId": "f44af25c-f698-823a-80ca-818dcd68a6bb",
+  "pageId": "70dbdeef-4a72-4198-95cb-de96d7e97f4c",
+  "pageTitle": "Containers & Local Development Environments",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "14daf25c-f698-8311-aabb-01f1a9d6fb14",
+      "col_1": "Vagrant",
+      "col_2": "https://developer.hashicorp.com/vagrant",
+      "col_3": "Creates reproducible virtual-machine development environments for projects that require a full operating system rather than just containers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "324af25c-f698-83c5-9d3c-814c2e8c379e",
+      "col_1": "Nix",
+      "col_2": "https://nixos.org/",
+      "col_3": "Provides reproducible development environments and declarative package management without requiring every dependency to run in a container.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "708af25c-f698-8332-9669-0173d41755a1",
+      "col_1": "GitHub Codespaces",
+      "col_2": "https://github.com/features/codespaces",
+      "col_3": "Cloud-hosted development environments configured for repositories, with browser-based or local VS Code access.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc2af25c-f698-8326-8f36-81f4ba6f3fd4",
+      "col_1": "VS Code Dev Containers",
+      "col_2": "https://code.visualstudio.com/docs/devcontainers/containers",
+      "col_3": "Opens projects inside configured containers with consistent tools, runtimes, extensions, and dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "007af25c-f698-8365-9ac5-01fe8946d97d",
+      "col_1": "Dev Containers",
+      "col_2": "https://containers.dev/",
+      "col_3": "Specification and ecosystem for defining consistent development environments using container configuration files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8aaf25c-f698-8288-a10a-01ba488bbe54",
+      "col_1": "k3d",
+      "col_2": "https://k3d.io/",
+      "col_3": "Runs lightweight k3s Kubernetes clusters inside Docker, making it useful for local development and cluster testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fdaaf25c-f698-8374-aacd-01483490df2b",
+      "col_1": "kind",
+      "col_2": "https://kind.sigs.k8s.io/",
+      "col_3": "Runs Kubernetes clusters using Docker containers, particularly useful for local development and automated testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9eeaf25c-f698-8336-ad92-81eba15a4479",
+      "col_1": "Minikube",
+      "col_2": "https://minikube.sigs.k8s.io/",
+      "col_3": "Runs a local Kubernetes cluster for learning, developing, and testing Kubernetes workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "191af25c-f698-8224-895e-81489a4e3bb9",
+      "col_1": "Kubernetes",
+      "col_2": "https://kubernetes.io/",
+      "col_3": "Container orchestration platform for deploying, scaling, and managing containerized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "272af25c-f698-83f6-87c5-01042d89f381",
+      "col_1": "Colima",
+      "col_2": "https://github.com/abiosoft/colima",
+      "col_3": "Runs container workloads and optional Kubernetes locally on macOS and Linux using a lightweight virtual machine.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f90af25c-f698-83dd-8951-01ba3646658f",
+      "col_1": "OrbStack",
+      "col_2": "https://orbstack.dev/",
+      "col_3": "Lightweight container and Linux machine environment for macOS, designed as an alternative to Docker Desktop.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8daaf25c-f698-83a5-bf05-8145879b7331",
+      "col_1": "Rancher Desktop",
+      "col_2": "https://rancherdesktop.io/",
+      "col_3": "Desktop application providing local container management and Kubernetes on Windows, macOS, and Linux.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a94af25c-f698-837b-ba39-810e531efdb7",
+      "col_1": "containerd",
+      "col_2": "https://containerd.io/",
+      "col_3": "Industry-standard container runtime used by container platforms and Kubernetes environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07daf25c-f698-835e-854e-81127fdec172",
+      "col_1": "Podman",
+      "col_2": "https://podman.io/",
+      "col_3": "Daemonless container engine for building and running containers, with support for rootless workflows and Docker-compatible commands.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83eaf25c-f698-82ea-b855-01ad235dd8c1",
+      "col_1": "Docker Compose",
+      "col_2": "https://docs.docker.com/compose/",
+      "col_3": "Defines and runs multi-container environments, such as a web application, PostgreSQL database, Redis cache, and supporting services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d12af25c-f698-8325-bddb-017bca6bec7c",
+      "col_1": "Docker Desktop",
+      "col_2": "https://www.docker.com/",
+      "col_3": "The most widely used container platform for building, running, and distributing applications in portable containers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

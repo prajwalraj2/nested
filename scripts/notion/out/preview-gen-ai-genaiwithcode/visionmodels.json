@@ -1,0 +1,187 @@
+{
+  "slug": "visionmodels",
+  "notionId": "37aaf25c-f698-8391-8189-01e57c78d41f",
+  "dbId": "8ddaf25c-f698-83f9-9d1b-01a8a6c34c56",
+  "pageId": "7d71b2e8-7e7b-46af-afab-991a434da246",
+  "pageTitle": "Image & Video Understanding",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 17,
+      "total": 17,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "46faf25c-f698-8376-9eaa-8121d8dbe62a",
+      "col_1": "Replicate",
+      "col_2": "https://replicate.com/",
+      "col_3": "Run supported hosted vision-language and computer-vision models through APIs without managing serving infrastructure yourself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "314af25c-f698-822c-ae68-812dd1a7e5f7",
+      "col_1": "FFmpeg",
+      "col_2": "https://ffmpeg.org/",
+      "col_3": "Decode, transcode, resize, and extract frames or audio from videos before sending selected inputs to a vision-language model.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a69af25c-f698-821f-b444-0169f0769821",
+      "col_1": "PySceneDetect",
+      "col_2": "https://www.scenedetect.com/",
+      "col_3": "Detect scene changes in videos and split footage into segments for summarization, indexing, and downstream multimodal analysis.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6eaf25c-f698-82bb-9f1a-01ee734af682",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Perform image processing, video decoding, transformations, frame extraction, and conventional computer-vision operations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0faaf25c-f698-82e4-a806-0164d0eca5df",
+      "col_1": "Segment Anything 2",
+      "col_2": "https://github.com/facebookresearch/sam2",
+      "col_3": "Segment objects in images and videos using prompts such as points or masks, useful for visual extraction and tracking workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "733af25c-f698-839a-825d-0190c1c484a6",
+      "col_1": "Ultralytics",
+      "col_2": "https://github.com/ultralytics/ultralytics",
+      "col_3": "Work with supported YOLO models for object detection, image segmentation, classification, and related vision tasks. Review model and licensing requirements before commercial use.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "888af25c-f698-827e-9854-81d10a564735",
+      "col_1": "docTR",
+      "col_2": "https://github.com/mindee/doctr",
+      "col_3": "Python toolkit for OCR pipelines that detect text regions and recognize their contents in document images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ebaf25c-f698-83d9-9ec1-8173fac61b95",
+      "col_1": "PaddleOCR",
+      "col_2": "https://github.com/PaddlePaddle/PaddleOCR",
+      "col_3": "Extract text from images and documents, with capabilities for document parsing and structured text recognition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4faf25c-f698-83cc-a753-01a8baa35e73",
+      "col_1": "vLLM",
+      "col_2": "https://docs.vllm.ai/",
+      "col_3": "Serve supported vision-language models with an inference engine designed for efficient model serving and high-throughput workloads. Verify multimodal support for the chosen model and version.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "097af25c-f698-8347-a471-81758c29f981",
+      "col_1": "Hugging Face — Vision Tasks",
+      "col_2": "https://huggingface.co/tasks",
+      "col_3": "Explore model-backed tasks such as image classification, object detection, image segmentation, and image-to-text.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b6af25c-f698-82ea-9c23-816d5121bead",
+      "col_1": "Hugging Face Transformers",
+      "col_2": "https://huggingface.co/docs/transformers/index",
+      "col_3": "Load and run supported vision-language models and computer-vision architectures using a consistent Python interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f96af25c-f698-82d5-abb3-0176963b91d9",
+      "col_1": "Video-LLaVA",
+      "col_2": "https://huggingface.co/docs/transformers/en/model_doc/video_llava",
+      "col_3": "Explore an open multimodal model that supports both image and video understanding through the Transformers library. Hugging Face",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2dfaf25c-f698-8255-a8ae-01cf7ebf2d86",
+      "col_1": "LLaVA-NeXT / LLaVA-Video",
+      "col_2": "https://github.com/LLaVA-VL/LLaVA-NeXT",
+      "col_3": "Open research and implementation resources for visual question answering and video understanding with multimodal language models. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca5af25c-f698-83fb-9788-0114922ad5e8",
+      "col_1": "Qwen2.5-VL",
+      "col_2": "https://huggingface.co/Qwen",
+      "col_3": "Explore vision-language models for image understanding, document and text recognition, visual reasoning, and video inputs. Check individual checkpoints for current capabilities and licensing. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "149af25c-f698-832c-afec-81c62d3c49ec",
+      "col_1": "Google Gemini — Video Understanding",
+      "col_2": "https://ai.google.dev/gemini-api/docs/video-understanding",
+      "col_3": "Analyze videos, summarize events, answer questions about clips, and reference relevant timestamps. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ebaf25c-f698-8200-b308-01c53a1b9c10",
+      "col_1": "Google Gemini — Image Understanding",
+      "col_2": "https://ai.google.dev/gemini-api/docs/image-understanding",
+      "col_3": "Analyze images for captioning, classification, visual question answering, object detection, and supported segmentation tasks. Google AI for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca9af25c-f698-8386-a115-015caf332e38",
+      "col_1": "OpenAI — Images & Vision",
+      "col_2": "https://developers.openai.com/api/docs/guides/images-vision",
+      "col_3": "Analyze images, answer visual questions, describe scenes, interpret screenshots, and extract information using vision-capable models. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,131 @@
+{
+  "slug": "webanalytics",
+  "notionId": "25caf25c-f698-82b2-b07c-014a44a0f120",
+  "dbId": "5f8af25c-f698-8222-9521-81d346df94b5",
+  "pageId": "d49a88e5-3a1b-4a26-8441-65d20f329439",
+  "pageTitle": "Website analytics and visitor Behavior",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "052af25c-f698-83dd-9c69-013f62cec53b",
+      "col_1": "Matomo",
+      "col_2": "https://matomo.org/",
+      "col_3": "Web analytics with self-hosted and cloud options for businesses wanting more control over their analytics data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8aaf25c-f698-8322-8b0c-01df933feaf8",
+      "col_1": "Adobe Analytics",
+      "col_2": "https://business.adobe.com/products/analytics/adobe-analytics.html",
+      "col_3": "Advanced digital analytics for larger businesses with complex reporting and customer journeys.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a74af25c-f698-83d2-9f3a-8199b301b669",
+      "col_1": "Jetpack Stats",
+      "col_2": "https://jetpack.com/stats/",
+      "col_3": "Straightforward WordPress site statistics for publishers and store owners using Jetpack.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e68af25c-f698-8369-84be-01c3c932c5e7",
+      "col_1": "Microsoft Clarity",
+      "col_2": "https://clarity.microsoft.com/",
+      "col_3": "Free visitor-behavior analytics with session recordings, heatmaps and interaction insights.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3aaf25c-f698-827f-bf2c-81c9578f49ec",
+      "col_1": "MonsterInsights",
+      "col_2": "https://www.monsterinsights.com/",
+      "col_3": "WordPress plugin that makes Google Analytics reports easier to view inside WordPress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "155af25c-f698-8241-91f4-0145638c1246",
+      "col_1": "Google Analytics 4 (GA4)",
+      "col_2": "https://analytics.google.com/",
+      "col_3": "General-purpose website and app analytics for traffic sources, engagement, conversions and configured ecommerce events.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-8365-8057-0121f50f73cb",
+      "col_1": "Google Search Console",
+      "col_2": "https://search.google.com/search-console/",
+      "col_3": "Shows how a store performs in Google Search, including search queries, impressions, clicks, indexing issues, and organic search visibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66aaf25c-f698-8266-9f61-01dc47324741",
+      "col_1": "Plausible Analytics",
+      "col_2": "https://plausible.io/",
+      "col_3": "Lightweight, privacy-focused website analytics with a simpler dashboard than many full analytics suites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a03af25c-f698-824c-82de-813aeeedc20e",
+      "col_1": "Google Search Console",
+      "col_2": "https://search.google.com/search-console/",
+      "col_3": "Monitor Google organic search clicks, impressions, queries, indexing and search performance.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,271 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "62daf25c-f698-8291-9f64-012163631f16",
+  "dbId": "25caf25c-f698-830f-a8b2-81ff160536ef",
+  "pageId": "7899c74a-1d0e-4d0d-ac24-46bdf9eacdc5",
+  "pageTitle": "Specific YouTube Playlists / Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 49 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Playlist / Video",
+      "notionName": "Playlist / Video",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "275af25c-f698-837b-bb16-01d872cbd4a1",
+      "col_1": "DaVinci Resolve Masterclass (Basic to Intermediate) | Complete Tutorial for Beginners",
+      "col_2": "https://youtu.be/VI3SXl5RYfc?si=7B2MiPZi8odEHUB8",
+      "col_3": "Hindi",
+      "col_4": "Video",
+      "col_5": "Hindi DaVinci Resolve masterclass from basic to intermediate level, covering editing, color, and effects.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f28af25c-f698-8372-a45f-01a6f927e6db",
+      "col_1": "Premiere Pro For Beginners | 2025 Edition | Valentina Vee x Adobe Video",
+      "col_2": "https://youtu.be/48Fn-PQILIY?si=BURHqoaxRMYHi4Z9",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Beginner Premiere Pro tutorial by Valentina Vee in partnership with Adobe, covering the basics of editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc3af25c-f698-821c-9e40-012e4518f801",
+      "col_1": "Master Final Cut Pro FAST — Complete Quickstart Walkthrough (2025",
+      "col_2": "https://youtu.be/sn_h55j2mrQ?si=1OpDPXkysfs8DFpR",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Quickstart walkthrough of Final Cut Pro's main tools and workflow for new editors.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "23faf25c-f698-83d0-8ae3-01218884d7d3",
+      "col_1": "Learn Final Cut Pro in 60 Minutes (Beginners Guide)",
+      "col_2": "https://youtu.be/xmeVhetSzxg?si=J-1rprdXNzcrxw8P",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "One-hour beginner walkthrough of Final Cut Pro, covering the interface, basic editing, and exporting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c47af25c-f698-8274-9d83-8171709ed863",
+      "col_1": "How to Edit High-Quality Reels in 2026 (Full Adobe Tutorial)",
+      "col_2": "https://youtu.be/x3vxD_Dgt5M?si=iZzP8yyp-iZHEtJj",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Tutorial on editing short vertical reels with Adobe tools, including cuts, captions, effects, and export settings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d71af25c-f698-8279-91af-01b5b8b7506f",
+      "col_1": "Full Video Editing Course for YouTube (4+ Hours)",
+      "col_2": "https://www.youtube.com/watch?v=sNjyOSADDxE",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Long-form course on editing YouTube videos, covering cutting, pacing, audio, graphics, and export.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "988af25c-f698-8245-8d7d-81594df06248",
+      "col_1": "CapCut Video Editing Course: From Beginner to Pro",
+      "col_2": "https://youtube.com/playlist?list=PLlKpQrBME6xKJr2uf2UGcStf9EgNV-AUU&si=Vd3cTpcFtc9AkCoF",
+      "col_3": "English",
+      "col_4": "Playlist",
+      "col_5": "Learn how to create professional, eye-catching YouTube videos with CapCut. This course walks you through the essentials—from trimming and transitions to effects, captions, and sound design—so you can edit faster and grow your channel with engaging content.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "661af25c-f698-8381-bd61-81053c8f4e5e",
+      "col_1": "Davinci Resolve Full Course (Hindi/Urdu)",
+      "col_2": "https://youtu.be/0ghSww18gWk?si=jc3USzvsD9H59_FF",
+      "col_3": "Hindi",
+      "col_4": "Video",
+      "col_5": "Full DaVinci Resolve course in Hindi/Urdu, covering the interface, editing, color grading, and exporting.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "765af25c-f698-82f3-866b-819644714af3",
+      "col_1": "Filmora 12 - Complete Video Editing Course in Hindi",
+      "col_2": "https://www.youtube.com/watch?v=n4N2jivv96Q",
+      "col_3": "Hindi",
+      "col_4": "Video",
+      "col_5": "Full tutorial on Filmora 12 video editing",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "de8af25c-f698-830d-b2b1-01dee9ffeb7a",
+      "col_1": "Final Cut Pro X - Full Class with Free PDF Guide",
+      "col_2": "https://www.youtube.com/watch?v=rni30Scz3ek",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "90 min class on everything you need to know about final cut pro",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f53af25c-f698-823b-b6a2-0165d02de0a8",
+      "col_1": "12 Most Used CUTS & Transitions in Hollywood",
+      "col_2": "https://www.youtube.com/watch?v=VVTZNg-IgGI&t=28s",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Video on best cuts & transitions used in Hollywood by Flimmakers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52caf25c-f698-822b-abfd-01bd1bcc1f11",
+      "col_1": "Learn Adobe After Effects | 48 Episode FREE Course",
+      "col_2": "https://youtube.com/playlist?list=PLYfCBK8IplO77FDDLnS06qEMoVLD7Qyib&si=n5wyyYrAC2RRh4N5",
+      "col_3": "English",
+      "col_4": "Playlist",
+      "col_5": "Full Course on Adobe After Effect | Transitions to video | Create animated logos | illustrations | infographics",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b4faf25c-f698-8202-bdf2-810a35d3440c",
+      "col_1": "Final Cut Pro Tutorial: Complete Beginners Guide to Editing",
+      "col_2": "https://youtu.be/MotoguQBDHY?si=t-oJi0w80Jax8EYP",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Watch this Full Final Cut Tutorial Masterclass to become an amazing editor |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b0af25c-f698-8311-8c52-01ad5ffd9ad5",
+      "col_1": "DAVINCI RESOLVE 18 (FREE COURSE)",
+      "col_2": "https://youtube.com/playlist?list=PLANur_n6I_vAvzkoo2dsCsgB_uO1wU-ty&si=sXL553bzAmYnX6MI",
+      "col_3": "English",
+      "col_4": "Playlist",
+      "col_5": "Learn how to make different effects and use the Davinci Resolve. Color Grading | Transition | Video effects | in Davinci Resolve",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b8af25c-f698-82b0-a5b9-01dbf8232977",
+      "col_1": "Learn EVERYTHING about Premiere Pro | TUTORIAL",
+      "col_2": "https://youtu.be/1-sNJs-MFYo?si=bRPrfdRJJnvyJToU",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "Massive 9+ hour free master class course on Adobe Premiere Pro, starting with the absolute basics and building up to the most advanced features available to use in Adobe Premiere Pro.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5e2af25c-f698-83db-a166-01ca7e98755f",
+      "col_1": "DaVinci RESOLVE 18 CRASH COURSE",
+      "col_2": "https://youtu.be/h9MrEaELl2M?si=3nujicmQ6WrilisS",
+      "col_3": "English",
+      "col_4": "Video",
+      "col_5": "The best video course on DaVinci Resolve by Casey Faris",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36baf25c-f698-83da-8732-81bb96a75ea7",
+      "col_1": "Final Cut Pro X Editing Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLgc0GNip2uYWepaE7eU8Pu37n6pePnK16&si=NhKmWADo-A3gqwW5",
+      "col_3": "English",
+      "col_4": "Playlist",
+      "col_5": "Full Playlist on Final Cut Pro X Editing Tutorials by Think Media",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad7af25c-f698-82af-8c90-819188e0ddfd",
+      "col_1": "Davinci Resolve Full Crash Course",
+      "col_2": "https://youtube.com/playlist?list=PLNvtkhStRIgj3wCQ15ufHo_HBFeE9hDSt&si=CiuHGztRmV06nkVE",
+      "col_3": "Hindi",
+      "col_4": "Playlist",
+      "col_5": "Full Davinci Resolve Courses Playlist from absolute basic to advance level",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f04af25c-f698-83a0-9038-01d6ea54c5fc",
+      "col_1": "Adobe Premiere Pro CC Course",
+      "col_2": "https://youtube.com/playlist?list=PLW-zSkCnZ-gABGZU8--ISUauyewG40Yex&si=6Yuc3-tSR1KoSySG",
+      "col_3": "Hindi",
+      "col_4": "Playlist",
+      "col_5": "Learn Adobe Premiere Pro CC. All classes in sequence.",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 11
+}

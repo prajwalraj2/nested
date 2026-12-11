@@ -1,0 +1,96 @@
+{
+  "slug": "cpugpu",
+  "notionId": "78caf25c-f698-8282-a93a-81e77e9bc468",
+  "dbId": "7c9af25c-f698-8272-aaad-018327c1deb3",
+  "pageId": "1a711edb-d367-4b47-a1e5-129eefb3de6d",
+  "pageTitle": "CPUs, GPUs & Hardware Upgrades",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "86aaf25c-f698-8238-91d6-013911beef04",
+      "col_1": "Lenovo Creator PCs",
+      "col_2": "https://www.lenovo.com/in/en/creator/pcs-for-digital-content-creators",
+      "col_3": "Laptops and desktops for video editing and other creative workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39baf25c-f698-82e4-8494-810365b7f7d6",
+      "col_1": "Apple MacBook Pro",
+      "col_2": "https://www.apple.com/in/macbook-pro/",
+      "col_3": "Mac laptops for professional editing, motion graphics, and demanding creative projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ceaf25c-f698-8381-943d-81373d1f9059",
+      "col_1": "HP Workstations",
+      "col_2": "https://www.hp.com/in-en/workstations/overview.html",
+      "col_3": "Workstation options for demanding professional video and graphics workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10daf25c-f698-8395-a592-818eadc16b3a",
+      "col_1": "ASUS ProArt PCs & Laptops",
+      "col_2": "https://www.asus.com/in/proart",
+      "col_3": "Creator-focused computers and laptops designed for visual production.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

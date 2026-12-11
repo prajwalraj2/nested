@@ -1,0 +1,138 @@
+{
+  "slug": "imageprocessing",
+  "notionId": "797af25c-f698-8290-b077-01a4a107f532",
+  "dbId": "2a1af25c-f698-83e1-9058-01a93fe45f26",
+  "pageId": "1b01fc40-e51a-4a48-9ec9-43b6445aa2ee",
+  "pageTitle": "Image Processing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c60af25c-f698-8243-9029-8165871b94c8",
+      "col_1": "imgaug",
+      "col_2": "https://github.com/aleju/imgaug",
+      "col_3": "Image augmentation library for computer vision experiments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa3af25c-f698-83f5-b1ea-0139596bf449",
+      "col_1": "Pillow",
+      "col_2": "https://python-pillow.org/",
+      "col_3": "Python library for opening, editing, resizing, and converting images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "443af25c-f698-832e-b74d-01813b20b0d2",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Widely used library for image transformations, filtering, feature extraction, and traditional computer vision.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4faf25c-f698-83ce-81e9-013e3eabc50e",
+      "col_1": "scikit-image",
+      "col_2": "https://scikit-image.org/",
+      "col_3": "Python toolkit for image filtering, segmentation, morphology, and measurement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d2af25c-f698-82bc-8a33-8141f6c3d909",
+      "col_1": "SimpleITK",
+      "col_2": "https://simpleitk.org/",
+      "col_3": "Image processing and registration, particularly useful for medical imaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73baf25c-f698-829d-b9a7-01f8a8df761c",
+      "col_1": "Kornia",
+      "col_2": "https://kornia.org/",
+      "col_3": "Differentiable computer vision operations and image augmentations built around PyTorch.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8eaaf25c-f698-8398-899c-018f385bbef0",
+      "col_1": "Albumentations",
+      "col_2": "https://albumentations.ai/",
+      "col_3": "Fast image augmentation library for training robust vision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d44af25c-f698-8282-a2b3-0110663fcb46",
+      "col_1": "NVIDIA DALI",
+      "col_2": "https://developer.nvidia.com/DALI",
+      "col_3": "Accelerates image and video preprocessing pipelines for deep learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "572af25c-f698-82cb-ac63-01669b426321",
+      "col_1": "ImageMagick",
+      "col_2": "https://imagemagick.org/",
+      "col_3": "Command-line and library tools for image conversion, compositing, resizing, and manipulation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48caf25c-f698-8325-a1af-01929ac1f069",
+      "col_1": "libvips",
+      "col_2": "https://www.libvips.org/",
+      "col_3": "High-performance image processing for large images and production pipelines.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

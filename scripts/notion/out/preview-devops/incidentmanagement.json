@@ -1,0 +1,131 @@
+{
+  "slug": "incidentmanagement",
+  "notionId": "f10af25c-f698-828f-8475-01f2378cdd0e",
+  "dbId": "342af25c-f698-8273-9066-810712991e34",
+  "pageId": "031b8108-4906-4cc1-8af1-db49d7b84fee",
+  "pageTitle": "Incident Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1fcaf25c-f698-8211-8b34-014a97fc7311",
+      "col_1": "Atlassian Jira Service Management",
+      "col_2": "https://www.atlassian.com/software/jira/service-management",
+      "col_3": "IT service management platform with incident tracking, response, and operational workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3deaf25c-f698-8331-9f1a-0140ce150317",
+      "col_1": "Solarwinds",
+      "col_2": "https://www.solarwinds.com/",
+      "col_3": "Incident management platform for response coordination, escalation, and reliability workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60faf25c-f698-83c8-a466-01085f626e79",
+      "col_1": "Incident.io",
+      "col_2": "https://incident.io/",
+      "col_3": "Incident management platform for coordinating response, communication, and post-incident workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c0af25c-f698-82ab-95ba-013e3f9867b7",
+      "col_1": "FireHydrant",
+      "col_2": "https://firehydrant.com/",
+      "col_3": "Incident management platform for response coordination, runbooks, and retrospectives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "111af25c-f698-83be-9f5e-0154836081ae",
+      "col_1": "Rootly",
+      "col_2": "https://rootly.com/",
+      "col_3": "Incident management platform integrated with engineering collaboration and communication workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bbaf25c-f698-8243-8614-01a89d8fb3cf",
+      "col_1": "Better Stack Incident Management",
+      "col_2": "https://betterstack.com/incident-management",
+      "col_3": "Incident response platform combining alerting, escalation, incident timelines, and collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76baf25c-f698-839d-9c48-01c2e27831eb",
+      "col_1": "Splunk On-Call",
+      "col_2": "https://www.splunk.com/en_us/products/on-call.html",
+      "col_3": "Incident response platform for alerting, escalation, and operational collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "902af25c-f698-82e1-b82b-8164807aa766",
+      "col_1": "ServiceNow ITSM",
+      "col_2": "https://www.servicenow.com/products/itsm.html",
+      "col_3": "Enterprise IT service management with structured incident management workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "090af25c-f698-8320-96f0-81984d2a0547",
+      "col_1": "PagerDuty Incident Management",
+      "col_2": "https://www.pagerduty.com/platform/incident-management/",
+      "col_3": "Incident response platform for detecting, coordinating, and resolving operational incidents.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

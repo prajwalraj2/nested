@@ -1,0 +1,96 @@
+{
+  "slug": "keyvaluestorage",
+  "notionId": "328af25c-f698-83b3-9203-0131002a6b22",
+  "dbId": "e01af25c-f698-8395-87c6-01b204d0bea3",
+  "pageId": "ce3a7ebc-5c14-4e81-b8bd-600a7189a1a0",
+  "pageTitle": "Key-Value Storage & Preferences",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "928af25c-f698-828d-852d-81cdad03a608",
+      "col_1": "PufferDB",
+      "col_2": "https://github.com/adrielcafe/pufferdb",
+      "col_3": "Kotlin-friendly key-value storage for Android and JVM, using Protocol Buffers and offering coroutine integration. A smaller, more specialized alternative worth evaluating for Kotlin-centric projects. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db1af25c-f698-8230-8505-8190be77a4be",
+      "col_1": "MMKV",
+      "col_2": "https://github.com/Tencent/MMKV",
+      "col_3": "High-performance key-value storage developed by WeChat. Supports primitive values, strings, and other supported types, with multi-process access and migration support from SharedPreferences. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c34af25c-f698-8257-a396-01f3eedb528c",
+      "col_1": "AndroidX Preference Library",
+      "col_2": "https://developer.android.com/develop/ui/views/components/settings",
+      "col_3": "Components for building Android settings screens backed by preferences. Useful for presenting user-configurable options in XML-based applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2fbaf25c-f698-824e-91d1-0103c9de1414",
+      "col_1": "Android SharedPreferences",
+      "col_2": "https://developer.android.com/training/data-storage/shared-preferences",
+      "col_3": "Built-in key-value storage for primitive values such as booleans, strings, integers, and sets of strings. Commonly found in existing Android applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

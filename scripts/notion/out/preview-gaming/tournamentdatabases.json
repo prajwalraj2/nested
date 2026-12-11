@@ -1,0 +1,159 @@
+{
+  "slug": "tournamentdatabases",
+  "notionId": "1edaf25c-f698-82d5-be3e-0181944723c8",
+  "dbId": "cfbaf25c-f698-8207-8185-819bb9ad9bfc",
+  "pageId": "ec564bbf-37d0-4763-9df0-be655a035e4d",
+  "pageTitle": "Tournament Databases and Historical Results",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ba3af25c-f698-83ed-939b-815a9a3ad447",
+      "col_1": "PlayAware",
+      "col_2": "https://playaware.gg/tournaments",
+      "col_3": "Cross-game tournament discovery and results platform with brackets, team rosters, prize pools, standings, qualifiers, and watch links. Its coverage aggregates public esports sources, so verify important results against the organizer. PlayAware",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a3af25c-f698-83b9-bbd1-81b043c4c628",
+      "col_1": "TalkEsport",
+      "col_2": "https://www.talkesport.com/",
+      "col_3": "Indian esports publication with event coverage, tournament reporting, results, and regional competitive-scene news. Use its reporting alongside official event records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "40eaf25c-f698-82f1-b4e5-818e9d4c323a",
+      "col_1": "KRAFTON India Esports",
+      "col_2": "https://kraftonindiaesports.com/",
+      "col_3": "Official BGMI esports portal for Indian competition announcements, results, tournament information, and publisher-related records. Prefer official event sources when verifying BGMI results.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "163af25c-f698-825c-bd48-81d7dac58dde",
+      "col_1": "SiegeGG",
+      "col_2": "https://siege.gg/",
+      "col_3": "Rainbow Six Siege esports news, match results, team records, and competitive statistics. Check the dates and scope of any ranking or historical dataset.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f7af25c-f698-8388-8852-81f37a4b8aad",
+      "col_1": "Dotabuff",
+      "col_2": "https://www.dotabuff.com/",
+      "col_3": "Dota 2 statistics and match-history resource for researching players, heroes, and competitive trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fedaf25c-f698-8347-ad4e-81e2f95805d3",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 statistics platform with professional matches, player records, teams, leagues, and match data. Its API is also useful for research and analysis. docs.opendota.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3baf25c-f698-8270-bf1a-8127c332231f",
+      "col_1": "Leaguepedia",
+      "col_2": "https://lol.fandom.com/wiki/League_of_Legends_Esports_Wiki",
+      "col_3": "League of Legends esports wiki with tournament brackets, match histories, team rosters, standings, and competitive records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8afaf25c-f698-8381-9304-8183bab436b8",
+      "col_1": "VLR.gg",
+      "col_2": "https://www.vlr.gg/",
+      "col_3": "VALORANT esports database covering matches, tournaments, team results, rosters, and historical competition records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "865af25c-f698-8248-b8ba-8175ced3038f",
+      "col_1": "HLTV",
+      "col_2": "https://www.hltv.org/",
+      "col_3": "Counter-Strike competitive database with match results, event history, player statistics, team profiles, and rankings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "613af25c-f698-8257-88c3-018489d30f33",
+      "col_1": "Esports Earnings",
+      "col_2": "https://www.esportsearnings.com/",
+      "col_3": "Historical tournament and prize-money database with player, team, game, and event records. Useful for researching competitive achievements and earnings over time. Esports Earnings",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7daf25c-f698-8238-9562-814c7751495c",
+      "col_1": "Esports Charts — Tournaments",
+      "col_2": "https://escharts.com/tournaments",
+      "col_3": "Tournament database combining event histories, prize-pool information, teams, games, and viewership statistics. Some detailed analytics require a paid plan. Esports Charts+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "423af25c-f698-8287-9bb1-015981b78598",
+      "col_1": "GosuGamers",
+      "col_2": "https://www.gosugamers.net/",
+      "col_3": "Esports tournament and match database with schedules, results, standings, and game-specific coverage, particularly useful for games such as Dota 2 and mobile esports.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98faf25c-f698-82d3-a3df-0110306ef0e7",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Extensive community-maintained esports wiki with tournament pages, brackets, results, rosters, prize pools, and historical records across many games. Start with the relevant game's wiki.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

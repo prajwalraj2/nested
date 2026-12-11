@@ -1,0 +1,166 @@
+{
+  "slug": "productionframeworks",
+  "notionId": "501af25c-f698-8339-ab69-818d00bc8e97",
+  "dbId": "868af25c-f698-8213-b1ea-81b90a141517",
+  "pageId": "9a33df46-5462-4edb-8f5f-c4f061c68989",
+  "pageTitle": "Frameworks for production LLM applications",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5afaf25c-f698-83fd-8f3c-81f56abf74ca",
+      "col_1": "RAGFlow",
+      "col_2": "https://ragflow.io/",
+      "col_3": "Open-source RAG-focused platform combining document processing, retrieval, and LLM application capabilities. Useful for document-heavy applications where ingestion and retrieval quality are central.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e74af25c-f698-82a9-865c-817e120b466f",
+      "col_1": "Dify",
+      "col_2": "https://dify.ai/",
+      "col_3": "Open-source platform for developing and operating LLM applications with visual workflows, model integrations, knowledge bases, and API access. Useful for teams that want a visual application-building layer alongside custom code.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-83d9-9907-017b454ff871",
+      "col_1": "OpenAI Agents SDK",
+      "col_2": "https://openai.github.io/openai-agents-python/",
+      "col_3": "SDK for building applications that use agents, tools, handoffs, and tracing. Particularly relevant when an application requires agent behavior; see Section 7 for broader agent frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12faf25c-f698-82c6-bf85-8177f19095f8",
+      "col_1": "LiteLLM",
+      "col_2": "https://docs.litellm.ai/docs/",
+      "col_3": "Unified interface and proxy for accessing multiple model providers. Useful in production when you need centralized provider routing, credentials, budgets, rate limits, or fallbacks across applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6aaf25c-f698-8310-85dd-01064554c8d2",
+      "col_1": "Google Genkit",
+      "col_2": "https://genkit.dev/",
+      "col_3": "Framework for building, testing, and integrating AI-powered features in applications. Provides model integrations and flow-based development, with deployment options for supported environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d9af25c-f698-8247-b1eb-817bb3fca382",
+      "col_1": "LangChain4j",
+      "col_2": "https://docs.langchain4j.dev/",
+      "col_3": "Java library for building LLM-powered applications with model integrations, retrieval, tools, and structured responses. Consider it for Java backends that need AI capabilities without switching to a Python stack.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-8337-b4f3-0107820ada4f",
+      "col_1": "Spring AI",
+      "col_2": "https://spring.io/projects/spring-ai",
+      "col_3": "AI application framework for the Spring ecosystem, providing model integrations and common capabilities such as retrieval and structured output. Well suited to Java and Spring Boot services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c6af25c-f698-82ab-ac09-01cdc7d85741",
+      "col_1": "Semantic Kernel",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/overview/",
+      "col_3": "SDK for integrating AI models with existing applications and enterprise services. A useful choice for teams working in Microsoft-oriented or multi-language software environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a94af25c-f698-8288-8971-811b5a043b16",
+      "col_1": "Pydantic AI",
+      "col_2": "https://ai.pydantic.dev/",
+      "col_3": "Python framework for typed, validated model interactions and structured application logic. Its wider ecosystem includes observability and evaluation tools that support production development. Pydantic Docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "797af25c-f698-8209-8c0a-01c3a188fcac",
+      "col_1": "Vercel AI SDK",
+      "col_2": "https://ai-sdk.dev/",
+      "col_3": "TypeScript toolkit for integrating model providers, streaming responses, structured outputs, and tool calling into web applications. A strong fit for Next.js and React-based products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "60baf25c-f698-8291-aab8-0160dbbbbe16",
+      "col_1": "Haystack",
+      "col_2": "https://haystack.deepset.ai/",
+      "col_3": "Component-based framework for production-oriented search, RAG, and LLM pipelines. Its documentation covers deployment using Docker, Kubernetes, and other hosting options, along with evaluation and tracing. Haystack Documentation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "481af25c-f698-8317-b328-0120c9bc35de",
+      "col_1": "LlamaIndex",
+      "col_2": "https://www.llamaindex.ai/",
+      "col_3": "Framework for data-connected LLM applications, especially retrieval-augmented generation (RAG), document ingestion, indexing, and querying. Useful when application quality depends on private or frequently updated data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15aaf25c-f698-83a1-aa59-8175eaac4c4b",
+      "col_1": "LangSmith",
+      "col_2": "https://www.langchain.com/langsmith",
+      "col_3": "Development and operations platform for tracing, evaluating, debugging, monitoring, and deploying LLM applications and agents. Helps teams investigate failures and improve quality across releases. LangChain+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a47af25c-f698-8257-875e-8148423a3ca4",
+      "col_1": "LangChain",
+      "col_2": "https://www.langchain.com/",
+      "col_3": "General-purpose framework for building LLM applications with model integrations, reusable components, retrieval, and tool connections. Pair it with a deployment and observability solution for production operations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

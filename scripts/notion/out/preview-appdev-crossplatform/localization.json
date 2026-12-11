@@ -1,0 +1,194 @@
+{
+  "slug": "localization",
+  "notionId": "017af25c-f698-8319-b1f3-01cd53a73d6a",
+  "dbId": "6c9af25c-f698-83fe-a438-014f3a7c7b1b",
+  "pageId": "fa79488b-de8c-4601-a732-b5e29cb4647c",
+  "pageTitle": "App Localization & Translation Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "334af25c-f698-8311-9314-016b0d73fb16",
+      "col_1": "Apple String Catalogs",
+      "col_2": "https://developer.apple.com/documentation/xcode/localization",
+      "col_3": "Apple's localization workflow for translating app strings and managing localized resources in Xcode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5abaf25c-f698-836a-84d5-011ad59fd5e3",
+      "col_1": "Android Resource Localization",
+      "col_2": "https://developer.android.com/guide/topics/resources/localization",
+      "col_3": "Official Android guidance for organizing translated strings and locale-specific resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d6af25c-f698-835f-982f-81686dbc8c08",
+      "col_1": "Flutter gen-l10n",
+      "col_2": "https://docs.flutter.dev/ui/internationalization",
+      "col_3": "Official Flutter localization workflow for generating localized application code from ARB resource files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f08af25c-f698-8288-90b8-818817014ac3",
+      "col_1": "FormatJS",
+      "col_2": "https://formatjs.io/",
+      "col_3": "Internationalization libraries for JavaScript and React, supporting locale-aware messages, dates, numbers, and pluralization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a0af25c-f698-8241-8423-013f5c1e1451",
+      "col_1": "i18next",
+      "col_2": "https://www.i18next.com/",
+      "col_3": "Internationalization framework for JavaScript applications, including web and React Native projects, with language switching and translation-resource management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a7caf25c-f698-822f-9466-81e5800ea96a",
+      "col_1": "Translated — MateCat",
+      "col_2": "https://www.matecat.com/",
+      "col_3": "Free, web-based computer-assisted translation environment for professional translators and collaborative translation work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "467af25c-f698-822c-8ac7-81572c58c9c8",
+      "col_1": "Smartling",
+      "col_2": "https://www.smartling.com/",
+      "col_3": "Enterprise translation management platform for coordinating software and broader digital-content localization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dfaf25c-f698-8322-aba4-810cb4500125",
+      "col_1": "Phrase Strings",
+      "col_2": "https://phrase.com/products/strings/",
+      "col_3": "Manages software translation keys and localization workflows with developer tools and integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37baf25c-f698-82d1-9673-01a74dcbe883",
+      "col_1": "Crowdin CLI",
+      "col_2": "https://developer.crowdin.com/crowdin-cli/",
+      "col_3": "Command-line tool for synchronizing source and translated files with Crowdin projects from development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce5af25c-f698-83d8-9fed-01103375c2d2",
+      "col_1": "POEditor",
+      "col_2": "https://poeditor.com/",
+      "col_3": "Online translation management platform for localization files, translation collaboration, and automated project workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fefaf25c-f698-8222-802c-81b21c7c3e87",
+      "col_1": "Weblate",
+      "col_2": "https://weblate.org/",
+      "col_3": "Open-source translation management system with version-control integration and support for collaborative software localization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1daf25c-f698-83e9-b262-81f9437888ab",
+      "col_1": "Tolgee",
+      "col_2": "https://tolgee.io/",
+      "col_3": "Open-source localization platform with in-context translation tools, developer integrations, and self-hosting options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbaaf25c-f698-8384-9da1-01b92e9e5fa5",
+      "col_1": "Localizely",
+      "col_2": "https://localizely.com/",
+      "col_3": "Helps developers manage localization files, collaborate on translations, and integrate multilingual content into software projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76baf25c-f698-8243-a92f-01658756528e",
+      "col_1": "Localazy",
+      "col_2": "https://localazy.com/",
+      "col_3": "Developer-focused localization platform for managing app translation files and automating translation workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59eaf25c-f698-8369-a025-012a8132819c",
+      "col_1": "Transifex",
+      "col_2": "https://www.transifex.com/",
+      "col_3": "Coordinates translations for mobile apps, websites, and other digital products with continuous localization workflows. transifex.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46caf25c-f698-82f6-8f06-816e90f6ff3d",
+      "col_1": "Phrase",
+      "col_2": "https://phrase.com/",
+      "col_3": "Localization platform for managing software translations, terminology, quality checks, and enterprise localization workflows. phrase.com",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d3af25c-f698-8213-b490-8106be535875",
+      "col_1": "Crowdin",
+      "col_2": "https://crowdin.com/",
+      "col_3": "Manages software strings and translation workflows with integrations for development teams and community translators. phrase.com+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f1af25c-f698-82f7-bc04-812d992289b7",
+      "col_1": "Lokalise",
+      "col_2": "https://lokalise.com/",
+      "col_3": "Translation management platform for mobile apps and software, with collaborative workflows, screenshot context, and developer integrations. Lokalise+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

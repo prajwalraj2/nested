@@ -1,0 +1,117 @@
+{
+  "slug": "composetesting",
+  "notionId": "c88af25c-f698-82ab-a465-81d438669ec6",
+  "dbId": "a67af25c-f698-8229-ba2e-01e1fbd2511a",
+  "pageId": "cf12eb7f-a751-49bd-91dd-ce778f581abc",
+  "pageTitle": "Jetpack Compose Testing Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 25 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e81af25c-f698-834f-8956-0105afa9a7f2",
+      "col_1": "Compose Testing v2 APIs",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing/migrate-v2",
+      "col_3": "Updated test-environment APIs that use StandardTestDispatcher by default, improving control over coroutine execution and making test behavior closer to standard coroutine testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77eaf25c-f698-8253-a69a-8144643b3a15",
+      "col_1": "Compose Testing Cheat Sheet",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing/testing-cheatsheet",
+      "col_3": "Quick reference for common finders, assertions, actions, and semantics matchers used when writing Compose UI tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da1af25c-f698-83e5-ba39-81b8bb33a6d1",
+      "col_1": "Compose UI Testing APIs",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing",
+      "col_3": "Core testing APIs for locating composables through the semantics tree, performing clicks and gestures, and asserting UI state. The essential starting point for Compose UI tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1aaf25c-f698-838d-b8d9-0111a23f40fb",
+      "col_1": "Official Jetpack Compose Samples",
+      "col_2": "https://github.com/android/compose-samples",
+      "col_3": "Official sample projects demonstrating Compose UI testing in realistic applications. Useful for learning test organization and practical implementation patterns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "183af25c-f698-831f-8f75-819a9a1b99a5",
+      "col_1": "Compose UI Test Debugging",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing/debug",
+      "col_3": "Explains how to inspect the Compose semantics tree and diagnose why a test cannot find or interact with a UI element.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35caf25c-f698-8252-ba19-819234d94d00",
+      "col_1": "Compose Test Rules",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing/common-patterns",
+      "col_3": "Provides test rules for launching Compose content, controlling the test environment, and testing individual composables or complete screens in isolation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "596af25c-f698-830c-934d-815b9387ad80",
+      "col_1": "Compose UI Test Manifest",
+      "col_2": "https://developer.android.com/develop/ui/compose/testing",
+      "col_3": "Test-only manifest dependency that supplies an appropriate activity for certain Compose test setups, particularly when setting content in an otherwise empty activity.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

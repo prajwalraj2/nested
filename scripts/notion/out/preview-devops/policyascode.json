@@ -1,0 +1,138 @@
+{
+  "slug": "policyascode",
+  "notionId": "b7caf25c-f698-8355-932c-01c547e26654",
+  "dbId": "ab7af25c-f698-83bc-93f0-818535cef41c",
+  "pageId": "840c2d99-dd9c-4ba6-95b3-78c8d7cc6b75",
+  "pageTitle": "Policy as Code",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "7d3af25c-f698-838d-9d31-818866e5bd94",
+      "col_1": "Open Policy Agent (OPA)",
+      "col_2": "https://www.openpolicyagent.org/",
+      "col_3": "General-purpose policy engine for enforcing rules across cloud, Kubernetes, APIs, and applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10faf25c-f698-83eb-a3e4-01976465547d",
+      "col_1": "HashiCorp Sentinel",
+      "col_2": "https://developer.hashicorp.com/sentinel",
+      "col_3": "Policy-as-code framework for enforcing organizational rules across HashiCorp infrastructure workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fcaf25c-f698-8390-b9c4-01ff0b1a079a",
+      "col_1": "InSpec",
+      "col_2": "https://www.chef.io/products/chef-inspec",
+      "col_3": "Compliance-as-code framework for testing infrastructure against security and regulatory requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-8255-9405-01292e4592f3",
+      "col_1": "Regula",
+      "col_2": "https://regula.dev/",
+      "col_3": "Open-source policy engine for testing infrastructure as code against security and compliance rules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a5af25c-f698-82b2-8db9-81ef0b3fef86",
+      "col_1": "Checkov",
+      "col_2": "https://www.checkov.io/",
+      "col_3": "Static analysis tool that checks infrastructure as code against security and compliance policies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5aaf25c-f698-82a6-9c38-01205e41649d",
+      "col_1": "Conftest",
+      "col_2": "https://www.conftest.dev/",
+      "col_3": "Tests configuration files against policies written with Open Policy Agent and Rego.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0caf25c-f698-82b2-8e7a-0110e578a839",
+      "col_1": "Kyverno",
+      "col_2": "https://kyverno.io/",
+      "col_3": "Kubernetes-native policy engine for validating, mutating, and generating Kubernetes resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b9af25c-f698-83e5-94c8-816ae87fcda8",
+      "col_1": "Kubewarden",
+      "col_2": "https://www.kubewarden.io/",
+      "col_3": "Kubernetes admission policy engine supporting policies written in multiple languages and frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29caf25c-f698-821e-a009-812892309c3f",
+      "col_1": "TFLint",
+      "col_2": "https://github.com/terraform-linters/tflint",
+      "col_3": "Terraform linter for detecting configuration issues and enforcing infrastructure coding practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "030af25c-f698-830b-929a-81f0f419acc7",
+      "col_1": "Gatekeeper",
+      "col_2": "https://open-policy-agent.github.io/gatekeeper/website/",
+      "col_3": "Kubernetes admission controller built on Open Policy Agent for enforcing cluster policies.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

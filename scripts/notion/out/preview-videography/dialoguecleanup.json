@@ -1,0 +1,138 @@
+{
+  "slug": "dialoguecleanup",
+  "notionId": "e48af25c-f698-8384-9f5e-01ffee38642c",
+  "dbId": "971af25c-f698-83c6-8fc7-014a3e0f3392",
+  "pageId": "c920296f-1494-4e8a-9698-b51e60177a93",
+  "pageTitle": "Dialogue Editing & Cleanup",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "473af25c-f698-8289-90f9-017a499140e4",
+      "col_1": "DaVinci Resolve Fairlight",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve/fairlight",
+      "col_3": "Includes dialogue editing, equalization, dynamics, automation, and audio track organization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "539af25c-f698-83aa-b255-81c0e1332e87",
+      "col_1": "Waves Clarity Vx",
+      "col_2": "https://www.waves.com/plugins/clarity-vx",
+      "col_3": "Noise-reduction plugin designed to isolate and clean spoken vocals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f1af25c-f698-82db-b169-01b76a1706f0",
+      "col_1": "Supertone Clear",
+      "col_2": "https://www.supertone.ai/clear",
+      "col_3": "Dialogue-focused processing designed to separate speech from noise and reduce reverberation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "810af25c-f698-839f-b958-0132c088ccf5",
+      "col_1": "Acon Digital Dialogue Extract",
+      "col_2": "https://acondigital.com/products/dialogue-extract/",
+      "col_3": "Dialogue separation and enhancement for recordings affected by background noise.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de4af25c-f698-82c4-9eb6-0102c0aacfe0",
+      "col_1": "Adobe Audition",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Provides spectral editing, noise reduction, clip repair, and tools for refining dialogue tracks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "782af25c-f698-836a-9e96-811d8f1834e8",
+      "col_1": "Accentize dxRevive",
+      "col_2": "https://www.accentize.com/dxrevive/",
+      "col_3": "Uses AI processing to improve difficult dialogue and restore speech detail in degraded recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a5aaf25c-f698-82a2-914b-015e94ac5753",
+      "col_1": "VocAlign by Synchro Arts",
+      "col_2": "https://www.synchroarts.com/products/vocalign",
+      "col_3": "Aligns dialogue or vocal performances to a guide, useful for matching ADR and alternate takes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd7af25c-f698-823d-9cf2-81ac7be7a214",
+      "col_1": "Avid Pro Tools",
+      "col_2": "https://www.avid.com/pro-tools",
+      "col_3": "Detailed clip-based editing, fades, automation, track grouping, and dialogue assembly for film post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce3af25c-f698-836c-8da7-0194a702f67a",
+      "col_1": "iZotope RX",
+      "col_2": "https://www.izotope.com/en/products/rx.html",
+      "col_3": "Specialized audio repair suite for dialogue isolation, de-clicking, de-noising, de-reverberation, and other restoration tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d76af25c-f698-8234-ab08-81c2cc976084",
+      "col_1": "Sound Radix Auto-Align Post",
+      "col_2": "https://www.soundradix.com/products/auto-align-post/",
+      "col_3": "Aligns related production audio recordings, such as boom and lavalier tracks, to improve phase coherence.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

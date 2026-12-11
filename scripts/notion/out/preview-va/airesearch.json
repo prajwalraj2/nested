@@ -1,0 +1,152 @@
+{
+  "slug": "airesearch",
+  "notionId": "fa9af25c-f698-8253-bc29-8199e85bf79a",
+  "dbId": "5a0af25c-f698-8228-8ae7-81f872d2ff2a",
+  "pageId": "ab173dc9-ee9e-402b-a0ae-93e37ae4a1a5",
+  "pageTitle": "AI research assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cb7af25c-f698-835b-916e-010e345a2e3b",
+      "col_1": "Exa",
+      "col_2": "https://exa.ai/",
+      "col_3": "Search API and research infrastructure useful for source discovery and AI-based research workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77faf25c-f698-8201-a9cf-011e19d1658a",
+      "col_1": "Google Scholar",
+      "col_2": "https://scholar.google.com/",
+      "col_3": "Searches scholarly literature, citations, and academic publications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "980af25c-f698-8334-9bd2-01f19014d363",
+      "col_1": "Connected Papers",
+      "col_2": "https://www.connectedpapers.com/",
+      "col_3": "Visualizes relationships between academic papers to help discover related work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e30af25c-f698-8374-a95f-813805ac0575",
+      "col_1": "Litmaps",
+      "col_2": "https://www.litmaps.com/",
+      "col_3": "Maps research literature and helps track relevant papers over time.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2faf25c-f698-8285-8ff6-81889f340d86",
+      "col_1": "ResearchRabbit",
+      "col_2": "https://www.researchrabbit.ai/",
+      "col_3": "Discovers related academic papers, authors, and research connections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "861af25c-f698-83a7-9016-817e999033e8",
+      "col_1": "Scite",
+      "col_2": "https://scite.ai/",
+      "col_3": "Helps investigate how academic papers are cited and whether citations support or contrast with a claim.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6eaf25c-f698-8234-8e7e-018f0ba3eb58",
+      "col_1": "Semantic Scholar",
+      "col_2": "https://www.semanticscholar.org/",
+      "col_3": "AI-assisted academic search and discovery of research papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f9caf25c-f698-8316-8f8a-810527a134bc",
+      "col_1": "SciSpace",
+      "col_2": "https://scispace.com/",
+      "col_3": "Helps explore research papers, understand documents, and review technical topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a6caf25c-f698-824c-ac6d-810341bd7bed",
+      "col_1": "Consensus",
+      "col_2": "https://consensus.app/",
+      "col_3": "Searches scientific research and summarizes evidence from published papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d67af25c-f698-821d-8eb5-0180443bfaa3",
+      "col_1": "Elicit",
+      "col_2": "https://elicit.com/",
+      "col_3": "AI-assisted literature search and evidence extraction, especially for research papers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e66af25c-f698-8373-a6c4-01123b02f807",
+      "col_1": "NotebookLM",
+      "col_2": "https://notebooklm.google.com/",
+      "col_3": "Researches and summarizes materials you provide, including documents and supported source types.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c4af25c-f698-82c4-9a50-81effde7de5d",
+      "col_1": "Perplexity",
+      "col_2": "https://www.perplexity.ai/",
+      "col_3": "Web research assistant that provides linked sources for investigating questions and topics.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

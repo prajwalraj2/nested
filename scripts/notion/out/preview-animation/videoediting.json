@@ -1,0 +1,194 @@
+{
+  "slug": "videoediting",
+  "notionId": "2b5af25c-f698-8331-b21d-811387221792",
+  "dbId": "313af25c-f698-834f-a947-81e1ed64a10b",
+  "pageId": "134d7ec9-324c-4419-a817-af1c381efa1c",
+  "pageTitle": "Video Editing & Timeline Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3efaf25c-f698-8295-b55e-81fe67b05ce5",
+      "col_1": "Kdenlive",
+      "col_2": "https://kdenlive.org/",
+      "col_3": "Free, open-source multitrack editor with keyframes, effects, transitions, audio tools, and proxy editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b49af25c-f698-8337-9935-81dcced64c5d",
+      "col_1": "Corel VideoStudio",
+      "col_2": "https://www.videostudiopro.com/",
+      "col_3": "Consumer-oriented video editor with timeline editing, transitions, titles, and creative effects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "99baf25c-f698-8395-a31c-81c725a40bcc",
+      "col_1": "CyberLink PowerDirector",
+      "col_2": "https://www.cyberlink.com/products/powerdirector-video-editing-software/overview_en_US.html",
+      "col_3": "Feature-rich editor for creators who need timeline editing, effects, titles, and quick delivery workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f77af25c-f698-837f-9ec3-015f5eab1f07",
+      "col_1": "Shotcut",
+      "col_2": "https://shotcut.org/",
+      "col_3": "Free, open-source editor supporting many video formats, multitrack timelines, filters, and a wide range of export options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "efcaf25c-f698-83c2-b7af-01f27c39fe2d",
+      "col_1": "EDIUS",
+      "col_2": "https://www.edius.net/",
+      "col_3": "Professional nonlinear editing software for broadcast, documentary, and other video production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "995af25c-f698-834e-bb59-81b88dec243e",
+      "col_1": "OpenShot",
+      "col_2": "https://www.openshot.org/",
+      "col_3": "Beginner-friendly open-source editor for arranging clips, adding titles, transitions, effects, and keyframe animations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "17eaf25c-f698-8266-9896-81b952547afd",
+      "col_1": "Lightworks",
+      "col_2": "https://lwks.com/",
+      "col_3": "Nonlinear editor with precision trimming, multicamera workflows, audio tools, and professional timeline controls.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a7af25c-f698-8340-8075-01d350a2f283",
+      "col_1": "Blender Video Sequence Editor",
+      "col_2": "https://www.blender.org/features/video-editing/",
+      "col_3": "Edit animation renders, combine video and audio, apply transitions, adjust timing, and export sequences without leaving Blender.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6ceaf25c-f698-82f3-b3d9-010ce36a68a7",
+      "col_1": "VEGAS Pro",
+      "col_2": "https://www.vegascreativesoftware.com/vegas-pro/",
+      "col_3": "Timeline-based video and audio editing for creators, filmmakers, and animation post-production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "816af25c-f698-83e1-b0ba-8174e7bbf222",
+      "col_1": "Olive Video Editor",
+      "col_2": "https://www.olivevideoeditor.org/",
+      "col_3": "Open-source nonlinear editing project. Check current release status and stability before using it for important production work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "181af25c-f698-8307-97a0-019f109fbc96",
+      "col_1": "Avid Media Composer",
+      "col_2": "https://www.avid.com/media-composer",
+      "col_3": "Professional editing software designed for feature films, television, collaborative post-production, and complex editorial workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dcaf25c-f698-839e-89b7-0197d1bb593d",
+      "col_1": "LosslessCut",
+      "col_2": "https://github.com/mifi/lossless-cut",
+      "col_3": "Quickly trim, split, and extract sections of video or audio without re-encoding in supported workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "906af25c-f698-83fd-84f8-81a0e5565491",
+      "col_1": "Final Cut Pro",
+      "col_2": "https://www.apple.com/in/final-cut-pro/",
+      "col_3": "Professional video editor for Apple devices, featuring a Magnetic Timeline, multicamera editing, and efficient media workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2abaf25c-f698-82a7-8f90-015833f51c96",
+      "col_1": "Avid Media Composer First",
+      "col_2": "https://www.avid.com/media-composer",
+      "col_3": "Free entry-level option associated with Avid's editing ecosystem; verify the current availability and feature limitations of the free offering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f21af25c-f698-8396-8300-0146a9c32551",
+      "col_1": "Adobe Premiere",
+      "col_2": "https://www.adobe.com/products/premiere.html",
+      "col_3": "Professional timeline editing, dialogue and audio tools, captions, effects, and integration with other Adobe applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "850af25c-f698-835e-bd65-8152cd9df0b4",
+      "col_1": "Flowblade",
+      "col_2": "https://jliljebl.github.io/flowblade/",
+      "col_3": "Free, open-source multitrack editor primarily designed for Linux.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b86af25c-f698-823f-a448-8118c18b5ed4",
+      "col_1": "DaVinci Resolve",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "col_3": "Professional editing, color grading, audio post-production, and visual effects in one application, with a substantial free version.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "babaf25c-f698-8389-9ab6-01a9386acc4e",
+      "col_1": "Pitivi",
+      "col_2": "https://www.pitivi.org/",
+      "col_3": "Free, open-source nonlinear editor for Linux-based video editing.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

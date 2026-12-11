@@ -1,0 +1,138 @@
+{
+  "slug": "formatconversion",
+  "notionId": "0ddaf25c-f698-8377-8bb2-01c6ccc0b433",
+  "dbId": "ca1af25c-f698-8275-9aa4-8143cc285990",
+  "pageId": "fcaf6092-e57d-4ae8-9b56-e6d2779720d8",
+  "pageTitle": "Data Format Conversion",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a96af25c-f698-8327-b744-01fceba6cd9d",
+      "col_1": "DuckDB",
+      "col_2": "https://duckdb.org/",
+      "col_3": "Queries and transforms CSV, JSON, Parquet, and other data sources using SQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d7af25c-f698-822d-83d3-018c4a492484",
+      "col_1": "Apache Arrow",
+      "col_2": "https://arrow.apache.org/",
+      "col_3": "Provides columnar in-memory data structures and tools for interoperable analytics formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a2af25c-f698-83d5-af12-01579c768de5",
+      "col_1": "Frictionless",
+      "col_2": "https://framework.frictionlessdata.io/",
+      "col_3": "Describes, validates, and converts tabular data packages.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d0af25c-f698-8228-8860-013667609e21",
+      "col_1": "jq",
+      "col_2": "https://jqlang.org/",
+      "col_3": "Command-line JSON processor for filtering, transforming, and extracting structured data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b77af25c-f698-8235-9e66-8147ab0dae84",
+      "col_1": "Parquet Tools",
+      "col_2": "https://github.com/apache/parquet-java",
+      "col_3": "Utilities in the Apache Parquet ecosystem for inspecting and working with Parquet files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "605af25c-f698-82c4-a7f6-81b6a0655f35",
+      "col_1": "Polars",
+      "col_2": "https://pola.rs/",
+      "col_3": "Fast DataFrame library for reading, transforming, and exporting structured data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b8af25c-f698-822d-bbb9-01efde80ca6e",
+      "col_1": "Convertio",
+      "col_2": "https://convertio.co/",
+      "col_3": "Online file converter supporting a broad range of document and data formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "630af25c-f698-82c4-936b-0112885a5b97",
+      "col_1": "Pandas",
+      "col_2": "https://pandas.pydata.org/",
+      "col_3": "Reads and writes CSV, JSON, Excel, SQL, Parquet, and other tabular formats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1baf25c-f698-83b4-96a8-8140bf85bd13",
+      "col_1": "Tabulator",
+      "col_2": "https://github.com/frictionlessdata/tabulator-py",
+      "col_3": "Python library for streaming tabular data from formats such as CSV, Excel, and JSON.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "524af25c-f698-8360-b523-015fc01c196e",
+      "col_1": "CloudConvert",
+      "col_2": "https://cloudconvert.com/",
+      "col_3": "Online conversion service for supported file types, including spreadsheets and structured data files.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

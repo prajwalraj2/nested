@@ -1,0 +1,138 @@
+{
+  "slug": "mlforecasting",
+  "notionId": "143af25c-f698-8227-ac3e-018e682d6572",
+  "dbId": "dadaf25c-f698-8289-b798-0122cdd90926",
+  "pageId": "b0a5714f-6d68-4a4d-83f8-020ab43deadd",
+  "pageTitle": "Machine Learning Forecasting",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bf0af25c-f698-83ef-8cb9-81cbf757b8cb",
+      "col_1": "LightGBM",
+      "col_2": "https://lightgbm.readthedocs.io/",
+      "col_3": "Gradient boosting for forecasts built from lag, calendar, and external features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "908af25c-f698-82b5-b6ea-0116fdabc875",
+      "col_1": "CatBoost",
+      "col_2": "https://catboost.ai/",
+      "col_3": "Gradient boosting that can handle categorical predictors and temporal features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "225af25c-f698-82f4-b298-81a6a6514a53",
+      "col_1": "sktime",
+      "col_2": "https://www.sktime.net/",
+      "col_3": "Converts general machine-learning estimators into forecasting workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de9af25c-f698-8266-9dfe-01a33a7f3912",
+      "col_1": "AutoGluon-TimeSeries",
+      "col_2": "https://auto.gluon.ai/stable/tutorials/timeseries/index.html",
+      "col_3": "Automates model selection and supports ML-based forecasting.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "edbaf25c-f698-8200-ae19-812c7cd51794",
+      "col_1": "Featuretools",
+      "col_2": "https://www.featuretools.com/",
+      "col_3": "Automates feature engineering from time-indexed and related datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "016af25c-f698-8240-997a-01ff3f4b8179",
+      "col_1": "Nixtla MLForecast",
+      "col_2": "https://github.com/Nixtla/mlforecast",
+      "col_3": "Applies gradient boosting and other tabular ML models to large-scale forecasting problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6c9af25c-f698-826e-8738-01b68dd4156b",
+      "col_1": "XGBoost",
+      "col_2": "https://xgboost.readthedocs.io/",
+      "col_3": "Gradient-boosted trees for demand, sales, energy, and other forecasting problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f1aaf25c-f698-8260-9c79-0173d3ee1a0a",
+      "col_1": "Darts",
+      "col_2": "https://github.com/unit8co/darts",
+      "col_3": "Supports forecasting with regression models, covariates, and multiple related series.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "127af25c-f698-830a-8e0d-01b2e7450591",
+      "col_1": "skforecast",
+      "col_2": "https://skforecast.org/",
+      "col_3": "Uses scikit-learn-compatible regressors with lagged time-series features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ddaf25c-f698-824b-8ab5-01198a61ac55",
+      "col_1": "scikit-learn",
+      "col_2": "https://scikit-learn.org/",
+      "col_3": "Provides regression estimators, preprocessing, pipelines, and validation utilities for forecasting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

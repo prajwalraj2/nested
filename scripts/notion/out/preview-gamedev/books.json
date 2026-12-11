@@ -1,0 +1,180 @@
+{
+  "slug": "books",
+  "notionId": "08faf25c-f698-837f-b39b-81a52246a7ba",
+  "dbId": "919af25c-f698-8314-957d-01210c0b4584",
+  "pageId": "7e6e0ea1-ffff-440f-990e-4aae806e9841",
+  "pageTitle": "Books & E-books",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Book Name",
+      "notionName": "Book Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 31 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Author",
+      "notionName": "Author",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "4a6af25c-f698-820f-83bf-01af3a317ee9",
+      "col_1": "The Gamer's Brain",
+      "col_2": "https://amzn.in/d/0hjFzLyQ",
+      "col_3": "Celia Hodent",
+      "col_4": "Connects neuroscience, UX, cognitive science, and player psychology to practical game design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "48baf25c-f698-8368-82c0-81322af1b36f",
+      "col_1": "The Art of Game Design: A Book of Lenses",
+      "col_2": "https://amzn.in/d/0eSPAliH",
+      "col_3": "Jesse Schell",
+      "col_4": "Comprehensive guide to game-design thinking, mechanics, player experience, storytelling, balancing, and iteration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0eaf25c-f698-834e-8be4-81677b6e601a",
+      "col_1": "Rules of Play",
+      "col_2": "https://amzn.in/d/0hNVIWQR",
+      "col_3": "Katie Salen Tekinbaş, Eric Zimmerman",
+      "col_4": "Foundational game-design text covering systems, rules, play, meaningful interaction, and game design theory.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26faf25c-f698-8317-a5da-01cfc215543a",
+      "col_1": "Real-Time Rendering",
+      "col_2": "https://amzn.in/d/0gwv8lrm",
+      "col_3": "Tomas Akenine-Möller, Eric Haines, Naty Hoffman, Angelo Pesce, Michał Iwanicki, Sébastien Hillaire",
+      "col_4": "Comprehensive reference for real-time graphics, rendering algorithms, shaders, lighting, visibility, and GPU-based techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f3af25c-f698-831c-b86c-01cf06e189e9",
+      "col_1": "Mathematics for 3D Game Programming and Computer Graphics",
+      "col_2": "https://amzn.in/d/08h1dw9k",
+      "col_3": "Eric Lengyel",
+      "col_4": "Practical mathematics reference covering vectors, matrices, transformations, geometry, physics, and graphics programming.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b7aaf25c-f698-8329-b00a-8174ba8a2707",
+      "col_1": "Level Up! The Guide to Great Video Game Design",
+      "col_2": "https://amzn.in/d/0cJWdYan",
+      "col_3": "Scott Rogers",
+      "col_4": "Practical introduction to game design covering concepts, mechanics, characters, levels, interfaces, storytelling, and production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "195af25c-f698-8276-a98f-017502e82867",
+      "col_1": "Game Programming Patterns",
+      "col_2": "https://amzn.in/d/0bUN2n9T",
+      "col_3": "Robert Nystrom",
+      "col_4": "Free online book explaining reusable programming patterns specifically through practical game-development examples.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46daf25c-f698-82ec-b1f4-81d144ff4222",
+      "col_1": "Game Design Workshop",
+      "col_2": "https://amzn.in/d/0bE2Cx3G",
+      "col_3": "Tracy Fullerton",
+      "col_4": "Play-centric approach to prototyping, playtesting, iteration, mechanics, systems, and game-design development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8dcaf25c-f698-83c5-9184-01fab43a65d0",
+      "col_1": "Crafting Interpreters",
+      "col_2": "https://amzn.in/d/0bKNeokw",
+      "col_3": "Robert Nystrom",
+      "col_4": "Free online book for building a programming language from scratch; excellent for developers interested in scripting systems and game-engine architecture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a9af25c-f698-839d-aad1-810d764cb145",
+      "col_1": "Unity Game Development Cookbook",
+      "col_2": "https://amzn.in/d/00ZtoNAz",
+      "col_3": "Paris Buttfield-Addison, Jon Manning, Tim Nugent",
+      "col_4": "Recipe-based reference for solving common Unity development problems across gameplay, graphics, UI, physics, animation, and systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e49af25c-f698-8285-baf1-81b84f1271a3",
+      "col_1": "A Theory of Fun for Game Design",
+      "col_2": "https://amzn.in/d/0hYoWNrx",
+      "col_3": "Raph Koster",
+      "col_4": "Explores why games are fun and how learning, patterns, challenge, and mastery influence game design.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a60af25c-f698-8293-a361-81766bd850b9",
+      "col_1": "The Ultimate Guide to Video Game Writing and Design",
+      "col_2": "https://amzn.in/d/0ciEkek6",
+      "col_3": "Flint Dille, John Zuur Platten",
+      "col_4": "Covers interactive storytelling, game writing, characters, narrative structures, and collaboration between writers and designers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,138 @@
+{
+  "slug": "knowledgegraphs",
+  "notionId": "a4eaf25c-f698-8324-9292-0139a7608454",
+  "dbId": "71daf25c-f698-8201-87f8-8146024f165d",
+  "pageId": "56dffe6d-128d-4a8d-9190-7fa4bb480c74",
+  "pageTitle": "Knowledge Graphs & Graph-Based Retrieval",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "577af25c-f698-826f-92d1-811f71f40645",
+      "col_1": "TypeDB",
+      "col_2": "https://typedb.com/",
+      "col_3": "Strongly typed knowledge-graph database suited to complex domains where schema, rules, and relationships matter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4cbaf25c-f698-83bc-a06e-813785cdba04",
+      "col_1": "Memgraph",
+      "col_2": "https://memgraph.com/",
+      "col_3": "In-memory graph database for real-time graph analytics, relationship-heavy applications, and graph-based retrieval.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfeaf25c-f698-8201-9e2a-81f722e43f33",
+      "col_1": "FalkorDB",
+      "col_2": "https://www.falkordb.com/",
+      "col_3": "Graph database designed for low-latency graph queries and AI knowledge-graph use cases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d40af25c-f698-827c-9892-8159fb5c2f66",
+      "col_1": "Neo4j",
+      "col_2": "https://neo4j.com/",
+      "col_3": "Popular graph database using nodes, relationships, properties, and Cypher queries; a strong starting point for knowledge graphs and GraphRAG.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "013af25c-f698-831e-8810-816bf46e6aad",
+      "col_1": "Neo4j Aura",
+      "col_2": "https://neo4j.com/product/auradb/",
+      "col_3": "Managed Neo4j database service for building graph-powered AI applications without managing the database infrastructure yourself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f1af25c-f698-830e-8054-0194bc201008",
+      "col_1": "ArangoDB",
+      "col_2": "https://arangodb.com/",
+      "col_3": "Multi-model database combining graph, document, and key-value data models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "408af25c-f698-83e3-9e84-814361fc6a7b",
+      "col_1": "Kuzu",
+      "col_2": "https://github.com/kuzudb/kuzu",
+      "col_3": "Embedded graph database designed for analytical graph workloads and local development. Check its current maintenance and release status before choosing it for a new production project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed2af25c-f698-83c9-9c97-81ed8e5a44dd",
+      "col_1": "GraphDB",
+      "col_2": "https://graphdb.ontotext.com/",
+      "col_3": "RDF knowledge-graph platform with semantic reasoning and SPARQL querying, useful for linked data and enterprise knowledge systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a5af25c-f698-83bc-834f-81697b15732d",
+      "col_1": "Stardog",
+      "col_2": "https://www.stardog.com/",
+      "col_3": "Enterprise knowledge-graph platform focused on connecting data across systems and enabling semantic querying and reasoning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9bcaf25c-f698-8320-959c-017a4b88e390",
+      "col_1": "Amazon Neptune",
+      "col_2": "https://aws.amazon.com/neptune/",
+      "col_3": "Managed graph database supporting property graphs and RDF-based graph workloads on AWS.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

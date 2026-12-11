@@ -1,0 +1,388 @@
+{
+  "slug": "xaccounts",
+  "notionId": "2e5af25c-f698-8337-bcc1-01f8f8b9e010",
+  "dbId": "dd5af25c-f698-8279-941f-81897230f2d5",
+  "pageId": "9fb52197-f8b7-4525-8c36-03ce12cd6234",
+  "pageTitle": "X Accounts & Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 38,
+      "total": 38,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "426af25c-f698-803c-acfa-d5271f0d200b",
+      "col_1": "Paradigm",
+      "col_2": "https://x.com/paradigm",
+      "col_3": "Account",
+      "col_4": "Crypto/Web3 technology and research account with substantial content around protocols, infrastructure, Ethereum, cryptography, and developer ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-805c-b260-df67545ce38d",
+      "col_1": "Solana",
+      "col_2": "https://x.com/i/communities/1552308683924725761",
+      "col_3": "Community",
+      "col_4": "Builders, NFT creators, and DeFi users track network updates and app releases specific to Solana.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8001-a090-e8cd38d5fd4c",
+      "col_1": "DeFi & Crypto Sigmas",
+      "col_2": "https://x.com/i/communities/1500219593847103489",
+      "col_3": "Community",
+      "col_4": "Token narratives, trading setups, and DeFi shifts are debated throughout this active circle.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-800c-af51-c3548846937e",
+      "col_1": "DeFi House",
+      "col_2": "https://x.com/i/communities/1967666736112492857",
+      "col_3": "Community",
+      "col_4": "Liquidity pools, yield mechanics, and onchain financial protocols are dissected by members here.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8004-a7da-fe2c06ad82c0",
+      "col_1": "Crypto, Blockchain & AI",
+      "col_2": "https://x.com/i/communities/1677901237637857281",
+      "col_3": "Community",
+      "col_4": "Crossovers between decentralized networks, token rails, and AI tooling drive conversation in this space.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-80d0-bff8-d3a94ecaffe6",
+      "col_1": "Worldwide Web3 Crypto Network",
+      "col_2": "https://x.com/i/communities/1788099624793960694",
+      "col_3": "Community",
+      "col_4": "Global project launches, market chatter, and ecosystem headlines appear across this international feed.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-80b3-8101-e37c28118222",
+      "col_1": "Web3 developers",
+      "col_2": "https://x.com/i/communities/1494607507213459480",
+      "col_3": "Community",
+      "col_4": "Smart-contract engineering, dApp architecture, and protocol notes are exchanged here by active builders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "426af25c-f698-8098-89ae-f9e8c0a9b281",
+      "col_1": "Web3",
+      "col_2": "https://x.com/i/communities/1473095538211885056",
+      "col_3": "Community",
+      "col_4": "NFTs, metaverse trends, blockchain mechanics, and broader crypto threads come together in this discussion hub.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b35af25c-f698-8207-aae9-01f96e9623ea",
+      "col_1": "Trail of Bits",
+      "col_2": "https://x.com/trailofbits",
+      "col_3": "Account",
+      "col_4": "Security research and engineering account covering smart-contract security, cryptography, blockchain security, auditing, and secure software development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b25af25c-f698-8360-a289-017e1c86fd49",
+      "col_1": "Hardhat",
+      "col_2": "https://x.com/HardhatHQ",
+      "col_3": "Account",
+      "col_4": "Ethereum development-environment account covering smart-contract development, testing, debugging, plugins, and developer tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "760af25c-f698-83af-97f0-013852525f79",
+      "col_1": "Tenderly",
+      "col_2": "https://x.com/TenderlyApp",
+      "col_3": "Account",
+      "col_4": "Developer tooling account covering smart-contract debugging, simulation, transaction tracing, monitoring, and development workflows. Ethereum.org lists Tenderly among its developer frameworks and tools. (ethereum.org)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30eaf25c-f698-82bd-9ade-81c93b2bf1a0",
+      "col_1": "Secureum",
+      "col_2": "https://x.com/TheSecureum",
+      "col_3": "Account",
+      "col_4": "Smart-contract security education community focused on Solidity security, auditing, Ethereum development, and security research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "782af25c-f698-83a8-bd25-81154af076ed",
+      "col_1": "Nomic Foundation",
+      "col_2": "https://x.com/NomicFoundation",
+      "col_3": "Account",
+      "col_4": "Organization behind major Ethereum developer tooling including Hardhat and other infrastructure for smart-contract developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "91aaf25c-f698-83c8-a36a-01869230d215",
+      "col_1": "Blockscout",
+      "col_2": "https://x.com/blockscout",
+      "col_3": "Account",
+      "col_4": "Open-source blockchain explorer and developer infrastructure account covering contract verification, blockchain data, APIs, and EVM networks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "660af25c-f698-83d5-83b7-01fcd0671d9f",
+      "col_1": "Paradigm",
+      "col_2": "https://x.com/paradigm",
+      "col_3": "Account",
+      "col_4": "Crypto/Web3 technology and research account with substantial content around protocols, infrastructure, Ethereum, cryptography, and developer ecosystems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "30eaf25c-f698-8212-82db-01014555f868",
+      "col_1": "Scaffold-ETH",
+      "col_2": "https://x.com/BuidlGuidl",
+      "col_3": "Account",
+      "col_4": "Builder-focused ecosystem around Scaffold-ETH, Ethereum dApp development, smart contracts, frontend integration, and learning by building.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bdcaf25c-f698-82b9-961a-815c6b54a3be",
+      "col_1": "Etherscan",
+      "col_2": "https://x.com/etherscan",
+      "col_3": "Account",
+      "col_4": "Ethereum block-explorer account covering onchain data, smart contracts, transactions, developer tools, APIs, and ecosystem updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3aeaf25c-f698-8317-ab28-01ebac7a8b9b",
+      "col_1": "BuidlGuidl",
+      "col_2": "https://x.com/BuidlGuidl",
+      "col_3": "Account",
+      "col_4": "Community for Ethereum builders learning and shipping dApps, with coding challenges, projects, grants, and developer collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d96af25c-f698-82bf-9520-01a7065b4a1f",
+      "col_1": "Solana",
+      "col_2": "https://x.com/solana",
+      "col_3": "Account",
+      "col_4": "Official Solana account covering the network, ecosystem, developer activity, applications, and protocol updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50aaf25c-f698-82a5-8d20-014adc225b7a",
+      "col_1": "ETHGlobal",
+      "col_2": "https://x.com/ETHGlobal",
+      "col_3": "Account",
+      "col_4": "Major Ethereum builder community covering hackathons, workshops, projects, developer networking, and Web3 innovation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d88af25c-f698-8294-af22-815f70496ca4",
+      "col_1": "Solana Developer",
+      "col_2": "https://x.com/solana_devs",
+      "col_3": "Account",
+      "col_4": "Developer-focused Solana account covering development resources, hackathons, technical content, tooling, and builder opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "76caf25c-f698-823e-a2a7-0190d39f1eb6",
+      "col_1": "Alchemy",
+      "col_2": "https://x.com/AlchemyPlatform",
+      "col_3": "Account",
+      "col_4": "Web3 developer-platform account covering blockchain APIs, node infrastructure, SDKs, developer education, and dApp development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f5daf25c-f698-83ad-8cbf-8151c8230a2f",
+      "col_1": "Polygon",
+      "col_2": "https://x.com/0xPolygon",
+      "col_3": "Account",
+      "col_4": "Polygon ecosystem account covering blockchain infrastructure, scaling, developer initiatives, and Web3 applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd6af25c-f698-820b-8548-81dadb03bb74",
+      "col_1": "thirdweb",
+      "col_2": "https://x.com/thirdweb",
+      "col_3": "Account",
+      "col_4": "Web3 development platform covering smart contracts, SDKs, infrastructure, wallets, and tools for building decentralized applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52eaf25c-f698-8312-8f14-81f8c2bb8df4",
+      "col_1": "Arbitrum",
+      "col_2": "https://x.com/arbitrum",
+      "col_3": "Account",
+      "col_4": "Arbitrum ecosystem account covering Ethereum Layer 2 development, infrastructure, applications, and ecosystem growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7afaf25c-f698-82bc-9fd9-811bc43b099f",
+      "col_1": "QuickNode",
+      "col_2": "https://x.com/QuickNode",
+      "col_3": "Account",
+      "col_4": "Blockchain infrastructure account covering RPC nodes, APIs, developer tooling, blockchain data, and multi-chain development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa7af25c-f698-83f8-aa2b-016af8aa360e",
+      "col_1": "Ethereum Foundation",
+      "col_2": "https://x.com/ethereumfndn",
+      "col_3": "Account",
+      "col_4": "Ethereum Foundation updates covering protocol research, ecosystem initiatives, grants, developer programs, and network development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4daf25c-f698-83cf-88fe-010e8a127e20",
+      "col_1": "RainbowKit",
+      "col_2": "https://x.com/rainbowdotme",
+      "col_3": "Account",
+      "col_4": "Web3 wallet-connection and frontend tooling ecosystem relevant to developers building Ethereum applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "767af25c-f698-83ca-8670-81ce7f6ff0ae",
+      "col_1": "Ethereum Developers",
+      "col_2": "https://x.com/EFDevcon",
+      "col_3": "Account",
+      "col_4": "Developer-oriented Ethereum content covering builders, conferences, protocol development, research, and technical ecosystem updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ee7af25c-f698-8280-bd66-811f3848ef07",
+      "col_1": "Chainstack",
+      "col_2": "https://x.com/ChainstackHQ",
+      "col_3": "Account",
+      "col_4": "Web3 infrastructure and developer-platform account covering nodes, RPC, APIs, blockchain infrastructure, and application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "46baf25c-f698-83df-a9cf-81d1b504574e",
+      "col_1": "Solidity",
+      "col_2": "https://x.com/solidity_lang",
+      "col_3": "Account",
+      "col_4": "Official Solidity programming-language account covering compiler releases, language updates, developer tooling, and Solidity ecosystem news.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0fbaf25c-f698-8338-b4c3-8175eaf95c04",
+      "col_1": "DappRadar",
+      "col_2": "https://x.com/DappRadar",
+      "col_3": "Account",
+      "col_4": "dApp ecosystem and Web3 data account covering decentralized applications, blockchain activity, protocols, and ecosystem trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d88af25c-f698-82f7-8c83-81bfbbf98e6d",
+      "col_1": "OpenZeppelin",
+      "col_2": "https://x.com/OpenZeppelin",
+      "col_3": "Account",
+      "col_4": "Smart-contract security and development account covering Solidity libraries, secure Web3 applications, audits, developer tooling, and blockchain security. OpenZeppelin describes itself as the standard for secure Web3 applications. (Linktree)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08baf25c-f698-82ae-bcb1-811a24137f7c",
+      "col_1": "The Graph",
+      "col_2": "https://x.com/graphprotocol",
+      "col_3": "Account",
+      "col_4": "Decentralized indexing protocol account covering blockchain data indexing, subgraphs, querying, and Web3 data infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a0af25c-f698-82dc-9f01-01f907d9a53c",
+      "col_1": "Cyfrin",
+      "col_2": "https://x.com/cyfrin",
+      "col_3": "Account",
+      "col_4": "Smart-contract security and education account covering Solidity, auditing, security research, testing, and developer education.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a0aaf25c-f698-83ab-a664-01ca0a3a3d7b",
+      "col_1": "Chainlink",
+      "col_2": "https://x.com/chainlink",
+      "col_3": "Account",
+      "col_4": "Official Chainlink account covering decentralized oracles, smart contracts, CCIP, data feeds, automation, and Web3 infrastructure. (X)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d18af25c-f698-83c7-bade-810f6aadb0eb",
+      "col_1": "Chainlink Labs",
+      "col_2": "https://x.com/chainlinklabs",
+      "col_3": "Account",
+      "col_4": "Chainlink Labs account covering protocol development, engineering, research, infrastructure, and ecosystem initiatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7ffaf25c-f698-837e-8875-0107cd7b4b88",
+      "col_1": "Ethereum",
+      "col_2": "https://x.com/ethereum",
+      "col_3": "Account",
+      "col_4": "Official Ethereum ecosystem account covering protocol developments, developer resources, ecosystem news, and the broader Ethereum builder community. (X)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "oceanfreight",
+  "notionId": "80faf25c-f698-82de-b0d0-81b3fff441b6",
+  "dbId": "c7caf25c-f698-8387-83e0-817d5747f95e",
+  "pageId": "ae2361ce-f8b5-4623-be88-b097a3221102",
+  "pageTitle": "Ocean Freight & Container Shipping",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 13,
+      "total": 13,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "b36af25c-f698-82ae-94f2-812c0d983f3e",
+      "col_1": "BookMyVessel",
+      "col_2": "https://www.bookmyvessel.com/",
+      "col_3": "Indian freight marketplace where importers and exporters post FCL or LCL shipment requirements, receive quotes from verified forwarders and compare itemised charges.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d32af25c-f698-837f-9aab-017099c01231",
+      "col_1": "Maersk",
+      "col_2": "https://www.maersk.com/",
+      "col_3": "Shipping line offering ocean freight services, online rate requests, bookings, and shipment management.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "18daf25c-f698-836a-a65c-81600a73639e",
+      "col_1": "Freightwalla",
+      "col_2": "https://www.freightwalla.com/",
+      "col_3": "Digital freight-forwarding platform offering ocean freight quotations, shipment booking, tracking and logistics coordination.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ce6af25c-f698-8227-adfb-013c65f180de",
+      "col_1": "CargoFide",
+      "col_2": "https://www.cargofide.com/",
+      "col_3": "India-focused ocean freight booking app for comparing live FCL rates from India, reviewing carrier options and booking containers.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0b3af25c-f698-821f-ad3e-815595d1ab62",
+      "col_1": "Cogoport",
+      "col_2": "https://www.cogoport.com/en-IN",
+      "col_3": "India-focused digital freight platform for comparing ocean freight rates, schedules and ETAs, and booking FCL and LCL shipments. Supports imports and exports, shipment tracking and document management.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "204af25c-f698-832c-9763-81d140addf20",
+      "col_1": "ZIM",
+      "col_2": "https://www.zim.com/",
+      "col_3": "International container carrier with online rate requests, schedules, and cargo tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "adbaf25c-f698-8386-afcd-0171ff88e4c9",
+      "col_1": "Freightos",
+      "col_2": "https://www.freightos.com/",
+      "col_3": "Online freight marketplace for comparing and booking international ocean freight options where available.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "00aaf25c-f698-8290-a836-812c961ca5bf",
+      "col_1": "Hapag-Lloyd",
+      "col_2": "https://www.hapag-lloyd.com/",
+      "col_3": "Container shipping services with digital tools for quotations, bookings, schedules, and shipment tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1eeaf25c-f698-8238-b7c7-81c1bb42490a",
+      "col_1": "MSC",
+      "col_2": "https://www.msc.com/",
+      "col_3": "Major ocean carrier with global container shipping services and online booking and tracking resources.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "e33af25c-f698-83e6-bd86-013e77fdbcf7",
+      "col_1": "CMA CGM",
+      "col_2": "https://www.cma-cgm.com/",
+      "col_3": "Ocean shipping carrier with online rate requests, schedules, bookings, and cargo tracking.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0e9af25c-f698-8353-bfb5-015cbd4c4fb4",
+      "col_1": "Citrus Freight",
+      "col_2": "https://www.citrusfreight.com/",
+      "col_3": "Specialised Indian reefer-container booking platform for perishable exports, with shipping-line rate comparison, vessel schedules, booking and temperature-monitoring services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "ee9af25c-f698-828f-ac43-815b512cb2a2",
+      "col_1": "Ocean Network Express (ONE)",
+      "col_2": "https://www.one-line.com/",
+      "col_3": "Global container carrier with service schedules and digital customer tools for ocean freight.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "7caaf25c-f698-83a6-b967-01ec68a50b48",
+      "col_1": "SeaRates",
+      "col_2": "https://www.searates.com/",
+      "col_3": "Freight marketplace and logistics tools for exploring shipping rates, routes, schedules, and transport options.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

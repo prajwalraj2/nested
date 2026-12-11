@@ -1,0 +1,208 @@
+{
+  "slug": "pushnotifications",
+  "notionId": "793af25c-f698-835c-b4f0-01dd4da46da5",
+  "dbId": "e28af25c-f698-839f-9ab9-81dbba8d2329",
+  "pageId": "e06efb80-ad3b-43f4-b24e-953d859ef1c2",
+  "pageTitle": "Push Notifications & Messaging",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "5d1af25c-f698-8225-8bc6-014d93c05887",
+      "col_1": "Courier",
+      "col_2": "https://www.courier.com/",
+      "col_3": "Notification API and workflow platform for coordinating messages across push, email, SMS, chat, and in-app channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e82af25c-f698-825c-8953-810fe4b2ce67",
+      "col_1": "Knock",
+      "col_2": "https://knock.app/",
+      "col_3": "Notification infrastructure for orchestrating transactional and user-facing messages across multiple delivery channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a52af25c-f698-82bc-ad22-8107a2a48fd6",
+      "col_1": "WebSocket API",
+      "col_2": "https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API",
+      "col_3": "Web platform API for maintaining bidirectional connections between clients and servers for real-time updates.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc2af25c-f698-83e1-9b72-81bc327acd4f",
+      "col_1": "Novu",
+      "col_2": "https://novu.co/",
+      "col_3": "Notification infrastructure for building multi-channel messaging workflows across email, push, SMS, and in-app notifications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3baf25c-f698-8254-83d2-0166ec3d2599",
+      "col_1": "Matrix",
+      "col_2": "https://matrix.org/",
+      "col_3": "Open communication protocol and ecosystem for decentralized messaging and real-time communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5b2af25c-f698-828f-9c4d-0181719503ea",
+      "col_1": "Expo Notifications",
+      "col_2": "https://docs.expo.dev/versions/latest/sdk/notifications/",
+      "col_3": "Expo SDK for obtaining notification permissions, handling notifications, and integrating push notifications into Expo apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0ccaf25c-f698-834f-ad57-816c61a5a611",
+      "col_1": "Twilio Conversations",
+      "col_2": "https://www.twilio.com/conversations",
+      "col_3": "API for integrating multi-party messaging and conversations into applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "170af25c-f698-8368-bfa1-018959717116",
+      "col_1": "Pushwoosh",
+      "col_2": "https://www.pushwoosh.com/",
+      "col_3": "Messaging and customer engagement platform for mobile push notifications, in-app messages, and automated campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97aaf25c-f698-8263-b0a7-01b9631f31dc",
+      "col_1": "Sendbird",
+      "col_2": "https://sendbird.com/",
+      "col_3": "Chat and messaging platform with SDKs for integrating conversations and related communication features into apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "023af25c-f698-821a-9e31-812020555db3",
+      "col_1": "Stream Chat",
+      "col_2": "https://getstream.io/chat/",
+      "col_3": "SDKs and APIs for building in-app chat, messaging, channels, and conversation interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bb2af25c-f698-8266-9949-8142bd2501c5",
+      "col_1": "Airship",
+      "col_2": "https://www.airship.com/",
+      "col_3": "Customer engagement platform for mobile push notifications, in-app messaging, and user engagement campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d2baf25c-f698-82cc-a2e2-8196b8650dfc",
+      "col_1": "Ably",
+      "col_2": "https://ably.com/",
+      "col_3": "Real-time messaging infrastructure for live updates, pub/sub, presence, and synchronized client experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "14faf25c-f698-828a-8f57-810070d8b052",
+      "col_1": "Azure Notification Hubs",
+      "col_2": "https://azure.microsoft.com/en-us/products/notification-hubs",
+      "col_3": "Scalable push notification service for distributing messages to mobile devices across multiple platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4caf25c-f698-83bf-abe9-81882bb36899",
+      "col_1": "Pusher Channels",
+      "col_2": "https://pusher.com/channels/",
+      "col_3": "Hosted real-time messaging service for broadcasting events and updates to connected clients.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "732af25c-f698-827d-bc20-810f79ac0f2b",
+      "col_1": "Pusher Beams",
+      "col_2": "https://pusher.com/beams/",
+      "col_3": "Push notification API and SDKs for delivering notifications to supported mobile and web clients; check current product availability and terms before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f94af25c-f698-8390-878d-015dbe49cca4",
+      "col_1": "Amazon Simple Notification Service (SNS)",
+      "col_2": "https://aws.amazon.com/sns/",
+      "col_3": "Managed pub/sub messaging service supporting mobile push notifications and application-to-application messaging.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ffbaf25c-f698-82dd-a1c6-01e4bf812db8",
+      "col_1": "Iterable",
+      "col_2": "https://iterable.com/",
+      "col_3": "Customer communication platform for orchestrating personalized messaging and engagement campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa9af25c-f698-83f0-9b31-01828f9c0815",
+      "col_1": "OneSignal",
+      "col_2": "https://onesignal.com/",
+      "col_3": "Customer engagement platform for push notifications, in-app messages, email, and other messaging channels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4c5af25c-f698-83bd-9e8d-8132eb64ea3e",
+      "col_1": "Braze",
+      "col_2": "https://www.braze.com/",
+      "col_3": "Customer engagement platform for personalized push notifications, in-app messaging, and cross-channel campaigns.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "295af25c-f698-8359-af6c-81da8e1a4bc5",
+      "col_1": "Firebase Cloud Messaging (FCM)",
+      "col_2": "https://firebase.google.com/docs/cloud-messaging",
+      "col_3": "Cross-platform messaging service for delivering push notifications and data messages to supported devices.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

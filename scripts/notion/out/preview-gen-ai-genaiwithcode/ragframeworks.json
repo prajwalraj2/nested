@@ -1,0 +1,166 @@
+{
+  "slug": "ragframeworks",
+  "notionId": "9e6af25c-f698-8366-906b-013e0a0828cf",
+  "dbId": "778af25c-f698-83b0-9832-81672291cf2d",
+  "pageId": "a1cad438-cdda-4e63-bd0b-3a7c45d11a6b",
+  "pageTitle": "Retrieval-augmented generation frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "40daf25c-f698-837d-9c93-01c13ad1da7e",
+      "col_1": "Microsoft GraphRAG",
+      "col_2": "https://github.com/microsoft/graphrag",
+      "col_3": "Graph-based approach to retrieval that extracts entities and relationships from a corpus to support questions requiring broader connections across source material. Evaluate current project maintenance and operational requirements before adopting. VDF.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "becaf25c-f698-83e8-9be3-0174bc596114",
+      "col_1": "LlamaCloud",
+      "col_2": "https://cloud.llamaindex.ai/",
+      "col_3": "Managed document-processing and data infrastructure associated with the LlamaIndex ecosystem. Consider it when document ingestion and parsing are major parts of your RAG workload. Developer Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "246af25c-f698-839d-9595-016cfc279040",
+      "col_1": "LightRAG",
+      "col_2": "https://github.com/HKUDS/LightRAG",
+      "col_3": "Open-source RAG implementation that incorporates graph-oriented retrieval to connect entities and relationships across documents. Worth exploring for knowledge-rich corpora. VDF.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ffaf25c-f698-834f-8d36-81384f80d2f6",
+      "col_1": "txtai",
+      "col_2": "https://neuml.github.io/txtai/",
+      "col_3": "Python framework for semantic search, embeddings, retrieval-augmented generation, and related language-processing workflows. Useful for compact, integrated search and RAG systems. VDF.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66baf25c-f698-8354-b224-017a84fe9e3b",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Framework for programming and optimizing LLM pipelines. Useful for experimenting with retrieval and generation strategies and optimizing components against evaluation metrics rather than relying entirely on manual prompt tuning. VDF.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "936af25c-f698-83f0-9e32-8122563469de",
+      "col_1": "Amazon Bedrock Knowledge Bases",
+      "col_2": "https://docs.aws.amazon.com/bedrock/latest/userguide/knowledge-base.html",
+      "col_3": "Managed AWS service for connecting data sources to retrieval and generation workflows. Useful when building within the AWS ecosystem and preferring managed infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "029af25c-f698-82fe-a0c3-814bba1c8c20",
+      "col_1": "Dify",
+      "col_2": "https://docs.dify.ai/",
+      "col_3": "Visual AI application platform with knowledge bases, workflows, model integrations, and retrieval capabilities. Useful for prototyping RAG applications with less custom code. quidproquo.cc",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "326af25c-f698-8243-860c-81d75139f8a2",
+      "col_1": "R2R",
+      "col_2": "https://github.com/SciPhi-AI/R2R",
+      "col_3": "Retrieval-focused backend offering document ingestion, search, RAG, and API-oriented capabilities. Useful when you want a retrieval service that your own application can call. quidproquo.cc",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b15af25c-f698-82ba-8d9c-810030bcec4b",
+      "col_1": "RAGFlow",
+      "col_2": "https://ragflow.io/",
+      "col_3": "Open-source RAG platform with document parsing, knowledge-base management, retrieval, and chat capabilities. Worth evaluating for applications involving complex documents and a ready-to-use interface. quidproquo.cc",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fe1af25c-f698-8278-ab64-01b414a35dc3",
+      "col_1": "Haystack",
+      "col_2": "https://docs.haystack.deepset.ai/",
+      "col_3": "Modular framework for constructing explicit retrieval and generation pipelines from reusable components. Useful when you want inspectable pipelines and control over each stage. ToolHalla+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "553af25c-f698-833a-85d6-019d01a1d956",
+      "col_1": "Kotaemon",
+      "col_2": "https://github.com/Cinnamon/kotaemon",
+      "col_3": "Open-source, user-facing document-question-answering application with a graphical interface. Useful for exploring self-hosted document chat rather than building every interface component yourself. VDF.AI",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "897af25c-f698-82c4-8133-015f0b946e28",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Graph-based orchestration for multi-step and agentic RAG workflows, including conditional retrieval, iterative search, and workflows that need persistent state.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "025af25c-f698-825b-bca3-81717b311a61",
+      "col_1": "LangChain",
+      "col_2": "https://docs.langchain.com/oss/python/langchain/rag",
+      "col_3": "Framework for building RAG pipelines that combine document retrieval, prompts, LLMs, and application logic. Particularly useful when retrieval is one part of a larger AI application. link.sc blog",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0daaf25c-f698-8326-a396-018be1f8d9f5",
+      "col_1": "LlamaIndex",
+      "col_2": "https://developers.llamaindex.ai/python/framework/",
+      "col_3": "Data-focused framework for building RAG applications, document indexing, retrieval pipelines, and agents that work with private or external data. A strong starting point for document-heavy applications. Developer Documentation",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "podcasts",
+  "notionId": "0faaf25c-f698-82e8-b698-814c8bba50ce",
+  "dbId": "812af25c-f698-83cf-b690-81a5023b3c7b",
+  "pageId": "ca7516ce-64b5-4aac-a5d1-bf9b7f6a6507",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "92eaf25c-f698-82a8-a7cd-81dbe14e11a0",
+      "col_1": "The Gradient Podcast",
+      "col_2": "https://thegradientpub.substack.com/s/podcast",
+      "col_3": "English",
+      "col_4": "Interviews and discussions about machine learning research, technical ideas, and the broader research community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44aaf25c-f698-82bc-8081-81425ea02cf9",
+      "col_1": "Lex Fridman Podcast",
+      "col_2": "https://lexfridman.com/podcast/",
+      "col_3": "English",
+      "col_4": "Long-form conversations with AI researchers and computer scientists; select episodes focused on classical AI, robotics, and deep learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f31af25c-f698-83c7-a7b1-010f3a7a4801",
+      "col_1": "Practical AI",
+      "col_2": "https://changelog.com/practicalai",
+      "col_3": "English",
+      "col_4": "Practical discussions about machine learning, neural networks, deployment, and applied AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "529af25c-f698-825e-b6bc-81b431c9e195",
+      "col_1": "Talking Papers",
+      "col_2": "https://itzikbs.com/podcast/",
+      "col_3": "English",
+      "col_4": "Research-paper discussions with paper authors, particularly in computer vision, 3D vision, and machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ab3af25c-f698-82c3-b74b-81186091ffa5",
+      "col_1": "The Data Exchange",
+      "col_2": "https://thedataexchange.media/",
+      "col_3": "English",
+      "col_4": "Interviews and discussions on data science, ML systems, data infrastructure, and applied machine learning.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "85baf25c-f698-82be-80b0-016b3894ed72",
+      "col_1": "Data Science at Home",
+      "col_2": "https://datascienceathome.com/",
+      "col_3": "English",
+      "col_4": "Discussions about machine learning, statistical methods, algorithms, and the technical ideas behind AI systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94daf25c-f698-8278-ab47-011c36f393a3",
+      "col_1": "AI Engineering Podcast",
+      "col_2": "https://www.aiengineeringpodcast.com/",
+      "col_3": "English",
+      "col_4": "This show is your guidebook to building scalable and maintainable AI systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e0faf25c-f698-8314-98fa-01eda0157767",
+      "col_1": "Eye on AI",
+      "col_2": "https://www.eye-on.ai/podcast-archive",
+      "col_3": "English",
+      "col_4": "The Eye on AI podcast focuses on an AI expert in each episode.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "543af25c-f698-83a5-a50a-018abb19b50c",
+      "col_1": "Machine Learning Street Talk",
+      "col_2": "https://open.spotify.com/show/02e6PZeIOdpmBGT9THuzwR?si=c94f4650f47d4ea2",
+      "col_3": "English",
+      "col_4": "Practical insights into ML and AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9e9af25c-f698-826f-8d34-81d57591a65a",
+      "col_1": "Data Skeptic",
+      "col_2": "https://dataskeptic.com/episodes",
+      "col_3": "English",
+      "col_4": "Data science and machine learning news and discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "278af25c-f698-833b-8130-8132e5f8af2b",
+      "col_1": "The AI Podcast",
+      "col_2": "https://blogs.nvidia.com/ai-podcast/",
+      "col_3": "English",
+      "col_4": "Interviews with leading AI researchers and entrepreneurs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "439af25c-f698-833b-94c8-01c1f096e23f",
+      "col_1": "Lex Fridman",
+      "col_2": "https://www.youtube.com/@lexfridman",
+      "col_3": "English",
+      "col_4": "Interviews with leading experts in AI and related fields.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59caf25c-f698-8363-a8e1-818ca5344281",
+      "col_1": "BEST Way To Learn Machine Learning and Actually Get Hired in 2023",
+      "col_2": "https://www.youtube.com/watch?v=kRlXb21EDR4",
+      "col_3": "Hindi",
+      "col_4": "This show you the best way to learn machine learning and actually get hired in 2023",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9aaaf25c-f698-827c-b128-01149f5ba8e0",
+      "col_1": "TWIML AI Podcast",
+      "col_2": "https://open.spotify.com/show/2sp5EL7s7EqxttxwwoJ3i7",
+      "col_3": "English",
+      "col_4": "The TWIML AI Podcast brings the top minds and ideas from the world of ML and AI to a broad and influential community of ML/AI researchers, data scientists, engineers and tech-savvy business and IT leaders.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 8
+}

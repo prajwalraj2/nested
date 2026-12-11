@@ -1,0 +1,138 @@
+{
+  "slug": "projectplanning",
+  "notionId": "bbcaf25c-f698-83a4-9181-01835a495ff2",
+  "dbId": "5a6af25c-f698-82cf-8962-019785d05771",
+  "pageId": "4787cbe7-1278-4ec5-8283-33a5745704c6",
+  "pageTitle": "Project planning and scheduling tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e5baf25c-f698-835e-8dbf-0146363be6e0",
+      "col_1": "GanttPRO",
+      "col_2": "https://ganttpro.com/",
+      "col_3": "Visual project scheduling with Gantt charts, deadlines, dependencies, and workload views.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-832e-a466-012a0365e46d",
+      "col_1": "ProjectLibre",
+      "col_2": "https://www.projectlibre.com/",
+      "col_3": "Desktop project planning software with Gantt charts and scheduling features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "52baf25c-f698-8399-81ac-8190fbd87958",
+      "col_1": "Resource Guru",
+      "col_2": "https://resourceguruapp.com/",
+      "col_3": "Team and resource scheduling for balancing project assignments and availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afcaf25c-f698-8345-ae9e-018c33c3b5c0",
+      "col_1": "Microsoft Project",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/project/project-management-software",
+      "col_3": "Detailed project schedules, dependencies, resources, and timelines for complex projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8e3af25c-f698-8326-b0ae-817188612de3",
+      "col_1": "TeamGantt",
+      "col_2": "https://www.teamgantt.com/",
+      "col_3": "Gantt charts for planning project timelines, milestones, dependencies, and responsibilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "37eaf25c-f698-824a-9d85-016c01bf4736",
+      "col_1": "Smartsheet",
+      "col_2": "https://www.smartsheet.com/",
+      "col_3": "Spreadsheet-style planning with timelines, Gantt views, and project schedules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ebaaf25c-f698-8218-a237-014f7f42bae2",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Timeline and calendar views for coordinating tasks, milestones, and project dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d6eaf25c-f698-83cd-ad90-814d93f1dbbe",
+      "col_1": "Instagantt",
+      "col_2": "https://instagantt.com/",
+      "col_3": "Gantt chart planning and scheduling, including project timelines and task dependencies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0aaf25c-f698-830e-96f9-814d1e962f69",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Timeline, calendar, and Gantt-style planning views within a broader task management workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7fbaf25c-f698-8221-8cdb-01d8798c402b",
+      "col_1": "Float",
+      "col_2": "https://www.float.com/",
+      "col_3": "Resource scheduling to plan who is available to work on which projects and when.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

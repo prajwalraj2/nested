@@ -1,0 +1,119 @@
+{
+  "slug": "practicinghacking",
+  "notionId": "421af25c-f698-8091-8b62-e5c3418e24a5",
+  "dbId": "efdaf25c-f698-8257-8db4-0128bc3f49ca",
+  "pageId": "a016b605-d583-48f6-99c8-db88ff367c58",
+  "pageTitle": "Vulnerable Applications & Practice Systems",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f10af25c-f698-83a3-9e69-0109941b225d",
+      "col_1": "Damn Vulnerable GraphQL Application (DVGA)",
+      "col_2": "https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application",
+      "col_3": "Practice environment for learning GraphQL-specific security issues, including insecure queries, authorization weaknesses, and excessive data exposure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5caaf25c-f698-838e-8af5-8105e62669b1",
+      "col_1": "crAPI (Completely Ridiculous API)",
+      "col_2": "https://github.com/OWASP/crAPI",
+      "col_3": "Intentionally vulnerable API application designed to teach API security testing, including broken object-level authorization and other common API weaknesses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "215af25c-f698-8264-a67d-0158ea0de7bd",
+      "col_1": "Vulhub",
+      "col_2": "https://github.com/vulhub/vulhub",
+      "col_3": "Collection of reproducible vulnerable environments built with Docker Compose, covering real-world software vulnerabilities and CVEs.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b35af25c-f698-83ea-98b0-012d1716e84d",
+      "col_1": "OWASP Security Shepherd",
+      "col_2": "https://owasp.org/www-project-security-shepherd/",
+      "col_3": "Hands-on web and mobile application security training with lessons and challenges for practicing manual testing techniques.\n\nOWASP Foundation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f0baf25c-f698-83e5-a2a5-018eb1a4765e",
+      "col_1": "Damn Vulnerable Web Application (DVWA)",
+      "col_2": "https://github.com/digininja/DVWA",
+      "col_3": "Classic PHP/MySQL web application for practicing vulnerabilities such as SQL injection, cross-site scripting, and command injection at configurable difficulty levels.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3e0af25c-f698-8357-8407-016e6d640bc1",
+      "col_1": "OWASP Juice Shop",
+      "col_2": "https://owasp.org/www-project-juice-shop/",
+      "col_3": "Modern, deliberately insecure web application covering OWASP Top 10 vulnerabilities and additional security challenges. Supports local Docker deployment and includes a challenge scoreboard.\n\nOWASP Foundation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50daf25c-f698-82c7-a3ad-013ddd0ac3b8",
+      "col_1": "OWASP WebGoat",
+      "col_2": "https://owasp.org/www-project-webgoat/",
+      "col_3": "Interactive learning application that explains common web security vulnerabilities through lessons and practical exercises. Particularly useful for learning secure development concepts.\n\nOWASP Foundation\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f4af25c-f698-821a-92bf-81afecb283e0",
+      "col_1": "OWASP NodeGoat",
+      "col_2": "https://github.com/OWASP/NodeGoat",
+      "col_3": "Vulnerable Node.js application designed to demonstrate common application security risks and provide practical lessons on identifying and fixing them.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 4
+}

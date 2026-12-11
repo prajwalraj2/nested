@@ -1,0 +1,166 @@
+{
+  "slug": "orchestration",
+  "notionId": "945af25c-f698-8374-8882-01a95628ddde",
+  "dbId": "d90af25c-f698-8377-9de0-81fe57976a1c",
+  "pageId": "e686e951-ae6f-41a0-8904-2f2b45d30e05",
+  "pageTitle": "Application orchestration libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 17 chars",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 14,
+      "total": 14,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c2caf25c-f698-8389-a98e-81aac0e68014",
+      "col_1": "Temporal",
+      "col_2": "https://temporal.io/",
+      "col_3": "Durable execution for long-running application workflows that must survive crashes, retry failed steps, or wait for external events. Better suited to reliability-critical production processes than simple in-request chains. Temporal Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "464af25c-f698-83b3-84d0-013c6fae4392",
+      "col_1": "LangGraph",
+      "col_2": "https://docs.langchain.com/oss/python/langgraph/overview",
+      "col_3": "Build graph-based execution with state, branching, persistence, and resumability. Powerful for complex processes, but its primary focus is stateful agent orchestration, so it belongs more centrally in Section 8. LangChain Reference",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca2af25c-f698-823a-a4ca-01ae09d572cb",
+      "col_1": "Vercel AI SDK — Core",
+      "col_2": "https://ai-sdk.dev/docs/ai-sdk-core/overview",
+      "col_3": "Provides building blocks for composing model calls, streaming, tool calls, and structured generation in TypeScript applications. Particularly suitable for Next.js and web application backends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c64af25c-f698-833e-b8eb-01e12a654a78",
+      "col_1": "Burr",
+      "col_2": "https://burr.dagworks.io/",
+      "col_3": "Build applications from discrete actions and transitions with state tracking. Helpful for structured, stateful processes; it also overlaps with the workflow and persistence topics in Section 8.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "591af25c-f698-83f1-a4a3-01bd73371920",
+      "col_1": "Pydantic AI — Graphs",
+      "col_2": "https://ai.pydantic.dev/graph/",
+      "col_3": "Model complex application logic as typed nodes and transitions. Useful when a straightforward chain becomes a branching process that benefits from explicit data types and controlled transitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44baf25c-f698-82d3-b6c2-817d64296621",
+      "col_1": "DSPy",
+      "col_2": "https://dspy.ai/",
+      "col_3": "Build modular, programmable LLM pipelines using components such as predictors and signatures. Especially useful when you want to optimize prompts and model behavior systematically rather than manually wiring every prompt.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "013af25c-f698-830b-8f76-01a0e28cbac3",
+      "col_1": "Microsoft Semantic",
+      "col_2": "https://learn.microsoft.com/en-us/semantic-kernel/frameworks/process/process-framework",
+      "col_3": "Coordinate reusable functions and business-process steps in .NET, Python, and Java AI applications. Most relevant for teams integrating LLM features into existing enterprise software.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eccaf25c-f698-8394-ac9c-012ce8d505bd",
+      "col_1": "LlamaIndex Workflows",
+      "col_2": "https://developers.llamaindex.ai/python/workflows/",
+      "col_3": "Organize LLM and data-centric application steps into event-driven workflows. Useful when applications combine retrieval, indexing, and generation; advanced stateful workflows overlap with Section 8.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95daf25c-f698-83b4-a3c1-01c10f59fb75",
+      "col_1": "Google Cloud Orchestration Pipelines",
+      "col_2": "https://docs.cloud.google.com/orchestration-pipelines",
+      "col_3": "Declarative orchestration and deployment for data and AI pipelines on Google Cloud. Most useful for teams already building AI workloads within that ecosystem. Google Cloud Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d2af25c-f698-83eb-8c5e-818fc1cd9928",
+      "col_1": "Dagster",
+      "col_2": "https://docs.dagster.io/",
+      "col_3": "Orchestrate data assets and dependencies for data-intensive AI applications. A good fit when LLM workflows depend on reliable datasets, transformations, evaluation data, and repeatable ingestion pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed3af25c-f698-8221-aa9a-019db9263aab",
+      "col_1": "Haystack Pipelines",
+      "col_2": "https://docs.haystack.deepset.ai/docs/pipelines",
+      "col_3": "Build explicit, component-based pipelines with branching, loops, and parallel execution. Particularly useful for RAG, document processing, search, and multi-step LLM applications. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d1af25c-f698-82d8-8b57-01894947b03d",
+      "col_1": "Apache Airflow",
+      "col_2": "https://airflow.apache.org/docs/",
+      "col_3": "Schedule and coordinate recurring, dependency-driven data pipelines. Useful for batch inference, dataset preparation, embedding refreshes, and scheduled LLM jobs—not usually the first choice for a live chat request.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8d8af25c-f698-821e-b5cf-01de92703300",
+      "col_1": "Prefect",
+      "col_2": "https://docs.prefect.io/",
+      "col_3": "Python workflow orchestration with retries, task dependencies, and execution management. Useful for batch LLM processing, document ingestion, evaluation jobs, and other background workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a5af25c-f698-8202-9b6e-816c6f033251",
+      "col_1": "LangChain Expression Language (LCEL) / Runnables",
+      "col_2": "https://docs.langchain.com/oss/python/langchain/runnables",
+      "col_3": "Compose LLM steps into reusable chains with sequential execution, parallel branches, transformations, and streaming. A strong general-purpose option for Python applications. LangChain Reference",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

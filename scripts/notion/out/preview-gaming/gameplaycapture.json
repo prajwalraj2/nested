@@ -1,0 +1,131 @@
+{
+  "slug": "gameplaycapture",
+  "notionId": "8d3af25c-f698-830a-ad37-816d41527c24",
+  "dbId": "b71af25c-f698-836b-af98-819464f70d4a",
+  "pageId": "adcbdd12-73c0-414e-be0c-7fcd566afd37",
+  "pageTitle": "Screen and gameplay capture",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "617af25c-f698-82d2-8b07-81d50c8ba458",
+      "col_1": "NVIDIA Broadcast",
+      "col_2": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "col_3": "Enhances supported microphones and cameras with effects such as background-noise removal and virtual backgrounds. It complements capture software rather than replacing OBS or a recorder. NVIDIA",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9aeaf25c-f698-83d6-9c1c-01115e6442f7",
+      "col_1": "OBS Studio — Display and Window Capture",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Captures a monitor or selected application window. Useful for desktop-based games, tutorials, strategy analysis, and applications that do not work reliably with direct game capture.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa2af25c-f698-8283-913b-01a7b69b5b01",
+      "col_1": "Medal",
+      "col_2": "https://medal.tv/",
+      "col_3": "Gaming clip capture and sharing platform designed to help players save, organize, and share highlights. Particularly useful for creators collecting moments for later editing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ba4af25c-f698-82af-a2fb-01de4eea0021",
+      "col_1": "NVIDIA App — ShadowPlay",
+      "col_2": "https://www.nvidia.com/en-in/software/nvidia-app/",
+      "col_3": "NVIDIA's gaming application includes gameplay recording, Instant Replay, screenshots, and supported-game highlights. Useful for saving clips with relatively little manual setup on compatible NVIDIA hardware. NVIDIA+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "033af25c-f698-8200-9722-01c160de0f10",
+      "col_1": "Steam Game Recording",
+      "col_2": "https://store.steampowered.com/",
+      "col_3": "Steam's built-in game-recording feature supports recording and reviewing gameplay for compatible Steam games. Availability and supported features depend on the current Steam client and game workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b5aaf25c-f698-8264-9fe0-01b0058b3493",
+      "col_1": "Outplayed",
+      "col_2": "https://outplayed.tv/",
+      "col_3": "Automatic and manual gameplay recording tool that can capture highlights from supported games. Useful for players who want to collect clips before deciding which ones to publish.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aa3af25c-f698-8229-aa6a-01bb80ac6136",
+      "col_1": "OBS Studio — Game Capture",
+      "col_2": "https://obsproject.com/",
+      "col_3": "Captures supported games directly and combines gameplay with microphones, webcams, overlays, and other sources. Best for recordings that need a consistent creator layout or live broadcast. OBS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44eaf25c-f698-8246-90ce-810101433e2d",
+      "col_1": "AMD Software: Adrenalin Edition",
+      "col_2": "https://www.amd.com/en/products/software/adrenalin.html",
+      "col_3": "AMD's graphics software includes supported gameplay capture, recording, and streaming features. Availability depends on compatible hardware and the installed software configuration. AMD+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "154af25c-f698-836b-ae70-81e0765f8939",
+      "col_1": "Xbox Game Bar",
+      "col_2": "https://support.microsoft.com/windows",
+      "col_3": "Built into Windows for capturing gameplay and application clips using keyboard shortcuts. Useful for simple recordings without configuring a full broadcast scene. Microsoft Support",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,154 @@
+{
+  "slug": "ytubeplaylists",
+  "notionId": "7d3af25c-f698-82d6-a26a-0198f5563c16",
+  "dbId": "d2aaf25c-f698-8349-8bd0-01e078c52ffb",
+  "pageId": "26298780-7b1e-4414-8915-3a4fdec87a71",
+  "pageTitle": "Specific YouTube Playlists | Videos",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 46 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Video / Playlist",
+      "notionName": "Video / Playlist",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 1 distinct",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_5",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "c92af25c-f698-8318-8dca-01913b81edbf",
+      "col_1": "Project-Based Augmented Reality Course with Unity Engine and AR Foundation",
+      "col_2": "https://youtu.be/FJAO6jDYljs?si=hEf5DV1GzXhVHRq_",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn Augmented Reality development in this full course for beginners. The course consists of 4 different augmented reality projects which are built on top of Unity Engine and AR Foundation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50daf25c-f698-8304-b440-81b0871f9eac",
+      "col_1": "Intro to AR/VR Development & Design: Industry Workshop",
+      "col_2": "https://www.youtube.com/watch?v=9NmDP8PNCPs",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "A in-depth session on AR / VR tech with industry application.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b30af25c-f698-82b9-a826-012a660ddde6",
+      "col_1": "Unity Oculus Quest 2 Tutorials",
+      "col_2": "https://youtube.com/playlist?list=PLQMQNmwN3FvzN0M5IfS-k4nw4NLgNd7EC&si=wT-2fkNZMO-U5jvF",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "A variety of Unity Oculus Quest tutorials to get you ready for VR development with Oculus.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "549af25c-f698-8233-a3c5-8151024fa875",
+      "col_1": "Augmented Reality for Everyone - Full Course",
+      "col_2": "https://youtu.be/WzfDo2Wpxks?si=LtrNtfMa_ZFqmhmF",
+      "col_3": "Video",
+      "col_4": "English",
+      "col_5": "Learn about Extended Reality / Augmented Reality from both a theoretical and practical perspective in this full course for beginners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "157af25c-f698-8256-81fb-81f9c7cb2468",
+      "col_1": "Oculus Quest Development with Unity",
+      "col_2": "https://youtube.com/playlist?list=PLQMQNmwN3FvxflYmISpIRNWiRFL2pwLY7&si=LmKl46F3H31qfSD5",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "Unity Oculus Quest Development videos |  hardware setup, software setup, and all required to get you going with Unity3d and Oculus.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5adaf25c-f698-8317-a191-013245f67816",
+      "col_1": "VR Development Full Course: Oculus Quest",
+      "col_2": "https://youtube.com/playlist?list=PLi-PVxA9VifcdqzeQ1bkV_T5B-YuLKNII&si=4wmGZimf3KQcr61s",
+      "col_3": "Playlist",
+      "col_4": "English",
+      "col_5": "VR Development full free course for the Oculus Quest! Dive into the metaverse.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

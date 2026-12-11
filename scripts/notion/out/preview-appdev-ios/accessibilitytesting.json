@@ -1,0 +1,124 @@
+{
+  "slug": "accessibilitytesting",
+  "notionId": "953af25c-f698-834e-af30-012b27d31174",
+  "dbId": "d8caf25c-f698-83c8-903b-81e3323a4daf",
+  "pageId": "a8998427-0eb3-4c43-94e5-03b134cddd22",
+  "pageTitle": "Accessibility Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "eb2af25c-f698-8253-9ef7-0126ca271e4c",
+      "col_1": "Accessibility Nutrition Labels",
+      "col_2": "https://developer.apple.com/help/app-store-connect/manage-app-accessibility/accessibility-nutrition-labels/",
+      "col_3": "Apple's App Store Connect feature for communicating supported accessibility features to potential users.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "181af25c-f698-826a-97a6-81af0b4f5f13",
+      "col_1": "axe DevTools Mobile",
+      "col_2": "https://www.deque.com/axe/devtools/mobile/",
+      "col_3": "Mobile accessibility testing solution for identifying accessibility issues in supported app environments; verify its current iOS testing capabilities and plan availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d7faf25c-f698-8327-adf0-81ae13e58ce0",
+      "col_1": "Accessibility Inspector",
+      "col_2": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "col_3": "Apple's inspection tool for evaluating accessibility properties, labels, traits, and common accessibility issues in iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22aaf25c-f698-83a8-81c8-01e234a2655d",
+      "col_1": "WCAG",
+      "col_2": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "col_3": "International accessibility guidelines useful for understanding accessibility principles and evaluating relevant app content and interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b96af25c-f698-82ab-b64c-01749bc3be69",
+      "col_1": "XCTest Accessibility Audits",
+      "col_2": "https://developer.apple.com/documentation/xctest/xcuiapplicationperformaccessibilityaudit()",
+      "col_3": "Automates supported accessibility audits in UI tests to identify potential accessibility problems in app interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57eaf25c-f698-82a3-941a-01ae55704b94",
+      "col_1": "VoiceOver",
+      "col_2": "https://www.apple.com/accessibility/vision/",
+      "col_3": "Apple's screen reader for testing how app content and controls are announced and navigated by users with visual impairments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "494af25c-f698-8288-a827-81ad59799f70",
+      "col_1": "Evinced Mobile",
+      "col_2": "https://evinced.com/",
+      "col_3": "Accessibility testing platform offering automated and developer-focused workflows for identifying accessibility defects in mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cbdaf25c-f698-82b4-bea2-81c7312e95dc",
+      "col_1": "Appt Foundation",
+      "col_2": "https://appt.org/",
+      "col_3": "Provides accessibility guidance and testing resources for making mobile applications more accessible.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

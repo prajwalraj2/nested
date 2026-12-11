@@ -1,0 +1,208 @@
+{
+  "slug": "clientrepos",
+  "notionId": "a0caf25c-f698-835b-99e4-81281486e4e8",
+  "dbId": "f4faf25c-f698-835b-9d00-811d6a1f6e77",
+  "pageId": "2bfae9a9-6765-452b-ab01-80264257f24e",
+  "pageTitle": "Client-specific knowledge repositories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "13caf25c-f698-8241-b790-81c88c8ce1d8",
+      "col_1": "Google Sites",
+      "col_2": "https://sites.google.com/",
+      "col_3": "Simple internal client portal or reference site when a full knowledge base would be excessive.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e0af25c-f698-8207-a7f1-01c1d2dd91b9",
+      "col_1": "Document360",
+      "col_2": "https://document360.com/",
+      "col_3": "Dedicated knowledge base for clients who maintain substantial internal or customer-facing documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "41caf25c-f698-8360-8a0f-81a868280537",
+      "col_1": "GitBook",
+      "col_2": "https://www.gitbook.com/",
+      "col_3": "Useful for clients who need structured documentation or a published knowledge portal.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "381af25c-f698-83e2-91d2-81fc96091c71",
+      "col_1": "Basecamp",
+      "col_2": "https://basecamp.com/",
+      "col_3": "Client-oriented project workspace with messages, documents, schedules, and to-dos.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "052af25c-f698-820d-b4dc-01017cf3c0f4",
+      "col_1": "Zoho WorkDrive",
+      "col_2": "https://www.zoho.com/workdrive/",
+      "col_3": "Team file management and collaboration for client documents and shared business resources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d90af25c-f698-8245-8d48-0186f897ef46",
+      "col_1": "Airtable",
+      "col_2": "https://www.airtable.com/",
+      "col_3": "Structured repositories for client contacts, vendors, products, processes, and other operational records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a7af25c-f698-8380-aa44-01072a38e52e",
+      "col_1": "Box",
+      "col_2": "https://www.box.com/",
+      "col_3": "Business content management and controlled document collaboration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e38af25c-f698-83e3-b4a8-81476b18f737",
+      "col_1": "Dropbox",
+      "col_2": "https://www.dropbox.com/",
+      "col_3": "Client file storage and sharing with permissions and shared folders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "552af25c-f698-8276-82d0-81cae4270564",
+      "col_1": "Dropbox Paper",
+      "col_2": "https://www.dropbox.com/paper",
+      "col_3": "Collaborative documents for project notes, plans, and shared working material; check current product availability and fit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ef9af25c-f698-82b9-bfee-81ac17b917e7",
+      "col_1": "Tettra",
+      "col_2": "https://tettra.com/",
+      "col_3": "Team knowledge base for frequently asked questions, policies, and process documentation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ad9af25c-f698-825c-9575-013eeb9bf5cc",
+      "col_1": "Guru",
+      "col_2": "https://www.getguru.com/",
+      "col_3": "Centralizes verified answers and approved internal knowledge for teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "318af25c-f698-83e4-9cfe-8143002d18dc",
+      "col_1": "Nuclino",
+      "col_2": "https://www.nuclino.com/",
+      "col_3": "Lightweight client wiki and linked reference workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d36af25c-f698-83fe-9a17-0173065ec05b",
+      "col_1": "Slite",
+      "col_2": "https://slite.com/",
+      "col_3": "Searchable team knowledge base for client processes and internal instructions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6a8af25c-f698-8334-9939-015be2098410",
+      "col_1": "ClickUp Docs",
+      "col_2": "https://clickup.com/",
+      "col_3": "Keeps client documentation close to project tasks, recurring workflows, and assigned work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bdaf25c-f698-8397-a680-01da4bd7b74f",
+      "col_1": "Confluence",
+      "col_2": "https://www.atlassian.com/software/confluence",
+      "col_3": "Structured internal documentation and client or project knowledge spaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "015af25c-f698-82bb-bd3c-81c56b809222",
+      "col_1": "Google Docs",
+      "col_2": "https://docs.google.com/",
+      "col_3": "Collaborative client instructions, policies, meeting notes, and process documents.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "33baf25c-f698-8375-9ee3-8139f8fd612c",
+      "col_1": "Google Drive",
+      "col_2": "https://drive.google.com/",
+      "col_3": "Client folders for documents, reference files, procedures, and shared records.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e86af25c-f698-82fd-ac8c-81153e38a66f",
+      "col_1": "Microsoft OneNote",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/onenote",
+      "col_3": "Client notebooks for meeting notes, operating instructions, and reference information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "59caf25c-f698-8280-91dc-81e9eae12a69",
+      "col_1": "Microsoft SharePoint",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration",
+      "col_3": "Client-managed document libraries and team sites with access controls and Microsoft 365 integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7a4af25c-f698-8230-8276-01c1d7ac8c2e",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Create a separate client workspace or controlled set of pages for instructions, SOPs, contacts, and ongoing work.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

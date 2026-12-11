@@ -1,0 +1,124 @@
+{
+  "slug": "compatibility",
+  "notionId": "0f2af25c-f698-829f-92df-0144bacbdaa6",
+  "dbId": "635af25c-f698-8389-962a-01a2cdfef686",
+  "pageId": "812206f7-8c7f-4e26-8b1d-aa416023f94d",
+  "pageTitle": "Android Version & Device Compatibility Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 31 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "986af25c-f698-8296-b0e9-8190fec52222",
+      "col_1": "Android Lint",
+      "col_2": "https://developer.android.com/studio/write/lint",
+      "col_3": "Static analysis tool that identifies potential compatibility problems, deprecated API usage, and other code issues before testing on every target device.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "10eaf25c-f698-8376-9f89-010e1a4fc4e3",
+      "col_1": "Android Platform API Reference",
+      "col_2": "https://developer.android.com/reference",
+      "col_3": "Helps developers check API availability and behavior across Android versions when implementing version-dependent features or maintaining older devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "224af25c-f698-8338-9d4c-81e0f99c5020",
+      "col_1": "Firebase Test Lab — Device Catalog",
+      "col_2": "https://firebase.google.com/docs/test-lab/android/available-testing-devices",
+      "col_3": "Helps select supported physical and virtual devices by model, Android version, and other test dimensions. Useful for identifying compatibility issues across a representative device matrix.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7baaf25c-f698-821b-9efe-8102cd66d770",
+      "col_1": "Android Adaptive Layout Testing",
+      "col_2": "https://developer.android.com/training/testing/different-screens",
+      "col_3": "Guidance for validating layouts across compact, medium, and expanded windows, including rotation, resizing, tablets, and foldable devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "167af25c-f698-83ff-a9d9-0168de29b8f2",
+      "col_1": "Android Large Screen App Quality Guidelines",
+      "col_2": "https://developer.android.com/docs/quality-guidelines/large-screen-app-quality",
+      "col_3": "Provides quality checks for tablets, foldables, and other large-screen devices, covering layout adaptation, multitasking, input methods, and app behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f60af25c-f698-82e6-bbdf-01d9d6a18dbe",
+      "col_1": "Android Compatibility Guidelines",
+      "col_2": "https://developer.android.com/guide/practices/compatibility",
+      "col_3": "Explains Android device compatibility, hardware feature availability, screen configurations, and strategies for supporting a broad range of devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b9af25c-f698-82c6-b068-810c457f6d4f",
+      "col_1": "Android SDK Platform Tools — ADB",
+      "col_2": "https://developer.android.com/tools/adb",
+      "col_3": "Lets developers install and launch apps, inspect devices, collect logs, and run commands against connected devices or emulators. Useful for reproducing OS- and device-specific issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b2af25c-f698-82e2-998c-81ddcfe8d061",
+      "col_1": "Android Emulator & Device Manager",
+      "col_2": "https://developer.android.com/studio/run/managing-avds",
+      "col_3": "Creates virtual devices with different Android API levels, screen dimensions, device profiles, and hardware configurations. Ideal for routine compatibility testing during development.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

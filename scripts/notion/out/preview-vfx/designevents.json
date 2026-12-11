@@ -1,0 +1,152 @@
+{
+  "slug": "designevents",
+  "notionId": "bccaf25c-f698-82ac-9e10-81fd8e32a734",
+  "dbId": "59eaf25c-f698-82ce-9ef4-81acd78b7ff9",
+  "pageId": "86f85097-f256-4054-a90c-34f5af55bc52",
+  "pageTitle": "Events | Meetups | Conferences",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b65af25c-f698-83fc-b5d1-8157018c3f63",
+      "col_1": "Adobe MAX",
+      "col_2": "https://www.adobe.com/max.html",
+      "col_3": "Large creative conference covering After Effects, motion graphics, compositing, video, 3D, AI, and broader digital-creative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a1daf25c-f698-8222-bfb3-81bf7fa31eae",
+      "col_1": "Boris FX Events",
+      "col_2": "https://www.borisfx.com/events/",
+      "col_3": "Workshops, webinars, demonstrations, and educational events covering compositing, tracking, effects, Mocha, Sapphire, Continuum, and other VFX workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "beeaf25c-f698-83bf-84fb-01209dc9ddfa",
+      "col_1": "Foundry Live",
+      "col_2": "https://www.foundry.com/events",
+      "col_3": "Foundry events featuring Nuke, Mari, Katana, and other VFX-production technologies through artist presentations, demonstrations, and industry discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d0af25c-f698-8225-87b0-0140d82be098",
+      "col_1": "Houdini Hive",
+      "col_2": "https://www.sidefx.com/events/calendar/",
+      "col_3": "SideFX's educational event series featuring Houdini artists and technical experts presenting procedural workflows, simulations, FX, and production techniques.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "122af25c-f698-8308-b100-017bc9f9eb1d",
+      "col_1": "Gnomon Live",
+      "col_2": "https://www.gnomon.edu/news-and-events/events",
+      "col_3": "Educational events, lectures, workshops, and demonstrations covering VFX, 3D, animation, concept art, games, and digital production.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a64af25c-f698-822c-af08-8162c16b8baf",
+      "col_1": "VIEW Conference",
+      "col_2": "https://www.viewconference.it/",
+      "col_3": "International computer graphics, VFX, animation, games, and immersive-media conference featuring artists, filmmakers, technical directors, and technology experts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d3caf25c-f698-82cf-962a-81ecd9e273a4",
+      "col_1": "FMX — Film & Media Exchange",
+      "col_2": "https://fmx.de/",
+      "col_3": "International conference for animation, VFX, games, immersive media, and digital entertainment featuring talks, presentations, workshops, and industry networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "055af25c-f698-83e6-b4f6-01b078aeec48",
+      "col_1": "India Game Developer Conference (IGDC)",
+      "col_2": "https://indiagdc.com/",
+      "col_3": "Indian game-development conference covering game art, real-time graphics, technical art, VFX, animation, production, and industry networking.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "361af25c-f698-827a-a41a-81ce48738d7d",
+      "col_1": "FICCI BAF Awards",
+      "col_2": "https://baf.ficci.in/",
+      "col_3": "Indian awards and industry platform covering animation, VFX, gaming, comics, XR, and AI, with opportunities for professionals and students to showcase work. (FICCI BAF Awards 2026)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "268af25c-f698-82a7-bf5e-81a2a1339aa2",
+      "col_1": "Unreal Fest",
+      "col_2": "https://www.unrealengine.com/en-US/events",
+      "col_3": "Epic Games' event series covering Unreal Engine, real-time VFX, virtual production, cinematics, rendering, environments, and interactive experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "331af25c-f698-83bb-b1d9-817c1d8164ea",
+      "col_1": "Visual Effects Society Events",
+      "col_2": "https://vesglobal.org/events-calendar/",
+      "col_3": "VES organizes industry events, meetups, screenings, networking activities, educational sessions, and professional gatherings for the global VFX community. (Vesglobal)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a4af25c-f698-822e-8a7e-01adbbc7bf7a",
+      "col_1": "VFX Forum Berlin",
+      "col_2": "https://www.vfxforum.berlin",
+      "col_3": "VFX Forum is an industry platform based in Berlin that brings together visual effects (VFX) professionals, artists, studios, and creative experts.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

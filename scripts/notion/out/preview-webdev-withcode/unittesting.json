@@ -1,0 +1,180 @@
+{
+  "slug": "unittesting",
+  "notionId": "cbfaf25c-f698-8384-bfe4-811389bd4549",
+  "dbId": "60faf25c-f698-82d7-81c3-814c753ac6bc",
+  "pageId": "8a52f10a-b469-4456-bb6c-24a2626d43f7",
+  "pageTitle": "Unit & Integration Testing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 16 values are URLs",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 16,
+      "total": 16,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9dcaf25c-f698-8371-ab5e-0147ff9260a6",
+      "col_1": "Chai",
+      "col_2": "https://www.chaijs.com/",
+      "col_3": "Assertion library with expressive styles for validating expected outcomes in JavaScript tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d2af25c-f698-838c-b4cd-01e1441cc285",
+      "col_1": "Sinon.JS",
+      "col_2": "https://sinonjs.org/",
+      "col_3": "Provides test spies, stubs, mocks, and fake timers for controlling dependencies and time-dependent behavior during tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b2af25c-f698-822b-a79c-81c58c5f49ca",
+      "col_1": "Jasmine",
+      "col_2": "https://jasmine.github.io/",
+      "col_3": "JavaScript testing framework with built-in assertions, spies, and test organization features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "65aaf25c-f698-820c-af65-81995bc963e3",
+      "col_1": "React Test Renderer",
+      "col_2": "https://react.dev/warnings/react-test-renderer",
+      "col_3": "Historical React rendering test utility; deprecated, so avoid it for new projects and prefer supported alternatives.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3bbaf25c-f698-83b5-b1a6-018c6d674f26",
+      "col_1": "React Testing Library",
+      "col_2": "https://testing-library.com/docs/react-testing-library/intro/",
+      "col_3": "Tests React components through rendered output and user interactions rather than implementation details.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "32daf25c-f698-833a-ad0f-0192618498ec",
+      "col_1": "Cucumber.js",
+      "col_2": "https://cucumber.io/docs/installation/javascript/",
+      "col_3": "Supports behavior-driven development by expressing scenarios in Gherkin and connecting them to executable JavaScript steps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7f3af25c-f698-8305-92b6-015f67d29554",
+      "col_1": "Testing Library",
+      "col_2": "https://testing-library.com/",
+      "col_3": "Collection of testing utilities for checking UI behavior through the same interactions and accessible queries that users rely on.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c28af25c-f698-8323-bea9-012ec9542ed8",
+      "col_1": "Prisma Testing",
+      "col_2": "https://www.prisma.io/docs",
+      "col_3": "Prisma documentation covering approaches to testing database-backed applications, including mocking and integration testing with databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1a3af25c-f698-829b-aa4f-815c3e933e2d",
+      "col_1": "Node.js Test Runner",
+      "col_2": "https://nodejs.org/api/test.html",
+      "col_3": "Built-in test runner for writing and executing JavaScript and TypeScript-compatible tests in supported Node.js environments without a separate test framework.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "297af25c-f698-8375-bb4f-01a2b29cf67d",
+      "col_1": "Testcontainers",
+      "col_2": "https://testcontainers.com/",
+      "col_3": "Runs disposable dependencies such as databases and message brokers in containers for realistic integration tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "20aaf25c-f698-8380-a9ad-818906644781",
+      "col_1": "Mocha",
+      "col_2": "https://mochajs.org/",
+      "col_3": "Flexible JavaScript test framework for Node.js and browsers that works with assertion libraries and mocking tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f0af25c-f698-8391-92d6-816ce89a7193",
+      "col_1": "Nock",
+      "col_2": "https://github.com/nock/nock",
+      "col_3": "HTTP mocking library for Node.js that intercepts outgoing requests so tests can run without calling real external services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce6af25c-f698-8251-a011-815e71d8b2ea",
+      "col_1": "Jest",
+      "col_2": "https://jestjs.io/",
+      "col_3": "JavaScript testing framework offering test runners, assertions, mocks, snapshots, and coverage reporting for frontend and backend projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5adaf25c-f698-8268-8489-815fba6ed944",
+      "col_1": "MSW (Mock Service Worker)",
+      "col_2": "https://mswjs.io/",
+      "col_3": "Intercepts network requests and supplies mock responses, enabling isolated and repeatable frontend and integration tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1ffaf25c-f698-82bd-9abc-8144c5f5eacd",
+      "col_1": "Vitest",
+      "col_2": "https://vitest.dev/",
+      "col_3": "Fast JavaScript and TypeScript testing framework with mocking, coverage, and native integration with modern frontend build tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "977af25c-f698-82ba-9b4b-814d68d825b9",
+      "col_1": "Supertest",
+      "col_2": "https://github.com/ladjs/supertest",
+      "col_3": "Tests HTTP endpoints by making requests to Node.js applications and asserting response status, headers, and content.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

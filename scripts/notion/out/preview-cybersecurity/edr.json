@@ -1,0 +1,103 @@
+{
+  "slug": "edr",
+  "notionId": "79baf25c-f698-8385-a9fe-019f4f57c31f",
+  "dbId": "60eaf25c-f698-831d-82e1-01ca02498925",
+  "pageId": "21f9996e-c1d6-46c2-a54b-5618ef5d72f1",
+  "pageTitle": "EDR & XDR Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 24 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "cbaaf25c-f698-831d-8355-81c69f8cb9c7",
+      "col_1": "CrowdStrike Falcon",
+      "col_2": "https://www.crowdstrike.com/en-us/platform/",
+      "col_3": "Endpoint security platform offering threat detection, investigation, response, and broader security capabilities through its Falcon platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "203af25c-f698-8205-857a-81775be74da1",
+      "col_1": "Sophos Endpoint & XDR",
+      "col_2": "https://www.sophos.com/en-us/products/endpoint-antivirus",
+      "col_3": "Endpoint security and extended detection capabilities for identifying suspicious activity and coordinating threat investigations and response.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "110af25c-f698-8278-bb74-013caedafff2",
+      "col_1": "Microsoft Defender for Endpoint",
+      "col_2": "https://www.microsoft.com/en-us/security/business/endpoint-security/microsoft-defender-endpoint",
+      "col_3": "Endpoint security platform that detects suspicious activity, investigates threats, and supports response actions across Windows, macOS, Linux, and supported mobile environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bcaf25c-f698-825c-a5f7-813fd6e54a8d",
+      "col_1": "Palo Alto Networks Cortex XDR",
+      "col_2": "https://www.paloaltonetworks.com/cortex/cortex-xdr",
+      "col_3": "XDR platform that correlates security data across endpoints and other supported sources to help analysts investigate and respond to threats.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f01af25c-f698-8269-816c-010acdc805b9",
+      "col_1": "SentinelOne Singularity",
+      "col_2": "https://www.sentinelone.com/platform/",
+      "col_3": "Endpoint protection and detection platform with automated investigation and response capabilities, including support for threat hunting.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

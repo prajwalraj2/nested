@@ -1,0 +1,103 @@
+{
+  "slug": "memoryleaks",
+  "notionId": "401af25c-f698-83bd-9f78-81c29dee2b5d",
+  "dbId": "fdbaf25c-f698-839b-93ed-01d36a173930",
+  "pageId": "ede95392-8cc9-4a5e-b329-fd845c611d13",
+  "pageTitle": "Memory Leak Detection & Heap Analysis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 20 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 5 values are URLs",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "627af25c-f698-8230-9bd2-011ae8b8c2d6",
+      "col_1": "Eclipse Memory Analyzer (MAT)",
+      "col_2": "https://eclipse.dev/mat/",
+      "col_3": "A desktop heap-dump analyzer that helps identify large object retainers, memory-heavy collections, and suspicious reference chains. Useful for deeper investigations with compatible HPROF dumps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "183af25c-f698-837e-9d1e-0197825df830",
+      "col_1": "Shark",
+      "col_2": "https://github.com/square/leakcanary/tree/main/shark",
+      "col_3": "LeakCanary's heap-analysis library. Provides programmatic heap-dump parsing and leak analysis, making it useful for developers building custom memory diagnostics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d3af25c-f698-8280-98ba-815e043ad996",
+      "col_1": "Android Studio Memory Profiler",
+      "col_2": "https://developer.android.com/studio/profile/memory-profiler",
+      "col_3": "Inspects heap dumps, object allocations, and memory usage. Helps identify retained objects, inspect references, and investigate unexpected memory growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "281af25c-f698-8341-a686-81c27dc52a60",
+      "col_1": "LeakCanary",
+      "col_2": "https://square.github.io/leakcanary/",
+      "col_3": "A widely used open-source Android library that automatically detects likely memory leaks and provides diagnostic traces showing why an object remains reachable. Particularly useful during development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "38daf25c-f698-82b4-9569-017f3344dccc",
+      "col_1": "Android Heap Dump (HPROF)",
+      "col_2": "https://developer.android.com/studio/profile/capture-heap-dump",
+      "col_3": "Captures a snapshot of objects in the Java or Kotlin managed heap. Use it to inspect object counts, retained instances, and reference paths when investigating memory leaks.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

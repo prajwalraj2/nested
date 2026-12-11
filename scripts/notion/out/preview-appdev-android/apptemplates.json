@@ -1,0 +1,138 @@
+{
+  "slug": "apptemplates",
+  "notionId": "78eaf25c-f698-82ab-950d-01ab0eec18cb",
+  "dbId": "67eaf25c-f698-8395-bb71-0154340d99d5",
+  "pageId": "63f388e5-49d6-4eb3-b7dd-113bf6c1374f",
+  "pageTitle": "Android App Templates & Project Scaffolding",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "9a4af25c-f698-835d-8a4a-814b674ff66d",
+      "col_1": "Cookiecutter",
+      "col_2": "https://cookiecutter.readthedocs.io/",
+      "col_3": "Template-based project generator that creates new projects from configurable repositories. Can be used for custom scripts, backend services, and supporting tools in Android projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "67aaf25c-f698-82b9-bbd7-01b08af5f373",
+      "col_1": "Android Studio Project Templates",
+      "col_2": "https://developer.android.com/studio/projects/templates",
+      "col_3": "Built-in templates in Android Studio for creating Android projects, activities, and starter UI structures using supported languages and UI approaches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "512af25c-f698-825e-a7db-017031659de1",
+      "col_1": "Kotlin Multiplatform Wizard",
+      "col_2": "https://kmp.jetbrains.com/",
+      "col_3": "Generates starter Kotlin Multiplatform projects with configurable targets, helping developers set up shared code and platform-specific application modules.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9dcaf25c-f698-8309-b54c-81f33a643c59",
+      "col_1": "React Native Community CLI",
+      "col_2": "https://github.com/react-native-community/cli",
+      "col_3": "Command-line tooling for creating and managing React Native projects with native Android and iOS project files.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f9af25c-f698-8318-8118-01f99c646113",
+      "col_1": "Now in Android",
+      "col_2": "https://github.com/android/nowinandroid",
+      "col_3": "Google's reference Android application demonstrating modern Android development practices, including Kotlin, Jetpack Compose, architecture, and modularization. Best used as a learning and reference project rather than copied blindly as a starter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c40af25c-f698-821b-8147-01d0e7de5c4a",
+      "col_1": "Expo",
+      "col_2": "https://docs.expo.dev/get-started/create-a-project/",
+      "col_3": "Provides project creation commands and starter templates for React Native applications, simplifying setup and configuration for cross-platform development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ce3af25c-f698-8376-9565-81de1df9c695",
+      "col_1": "Mason",
+      "col_2": "https://masoncli.com/",
+      "col_3": "Code-generation tool that uses reusable templates called bricks to generate project structures, features, files, and boilerplate. Useful for standardizing repeated patterns across Flutter and other projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff3af25c-f698-823b-b53c-01728edace68",
+      "col_1": "Flutter Create Project",
+      "col_2": "https://docs.flutter.dev/reference/flutter-cli",
+      "col_3": "Flutter's command-line tooling creates starter applications and project structures, including sample code and platform-specific folders.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "377af25c-f698-8247-a7e8-81abe6a3248c",
+      "col_1": "Yeoman",
+      "col_2": "https://yeoman.io/",
+      "col_3": "Scaffolding ecosystem that generates application structures through reusable generators. Useful for web-based Android projects and custom development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "085af25c-f698-8209-871c-01eb22a9cce2",
+      "col_1": "Android Architecture Samples",
+      "col_2": "https://github.com/android/architecture-samples",
+      "col_3": "Google's sample repository demonstrating different Android app architectures. Useful as a reference for structuring projects, although it is not a universal project generator.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

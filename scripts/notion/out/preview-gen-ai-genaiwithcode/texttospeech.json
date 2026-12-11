@@ -1,0 +1,145 @@
+{
+  "slug": "texttospeech",
+  "notionId": "6d5af25c-f698-8346-9309-015b08580c72",
+  "dbId": "004af25c-f698-83b1-b3f7-81e197dff63c",
+  "pageId": "00b0c75b-5c03-4391-b0e0-1c4e0abbe668",
+  "pageTitle": "Text-to-Speech & Voice Synthesis",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 14 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "06aaf25c-f698-83dd-b313-81be56aa50a7",
+      "col_1": "Fish Speech",
+      "col_2": "https://github.com/fishaudio/fish-speech",
+      "col_3": "Open model and implementation resources for expressive speech generation; verify the current model version, license, and deployment requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cfdaf25c-f698-8315-babe-81f28a5e36ff",
+      "col_1": "Coqui XTTS",
+      "col_2": "https://github.com/coqui-ai/TTS/blob/dev/docs/source/models/xtts.md",
+      "col_3": "Multilingual synthesis model supporting reference-voice conditioning and voice cloning; review its specific model license and supported languages. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e55af25c-f698-83e8-be20-01e8107fdd3a",
+      "col_1": "Coqui TTS",
+      "col_2": "https://github.com/coqui-ai/TTS",
+      "col_3": "Python toolkit with pretrained TTS models, training utilities, multilingual synthesis, and voice-customization workflows. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f3baf25c-f698-836d-9b39-810ee9ed9f97",
+      "col_1": "Piper",
+      "col_2": "https://github.com/OHF-Voice/piper1-gpl",
+      "col_3": "Local neural TTS engine designed for efficient speech synthesis, including offline and resource-constrained deployments. Check individual voice licenses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "16eaf25c-f698-83de-ad4b-010fe001602a",
+      "col_1": "Kokoro",
+      "col_2": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "col_3": "Compact open-weight TTS model suitable for experimenting with locally run speech synthesis. Review its model card for supported languages and license.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "641af25c-f698-8306-b8ef-018882259c39",
+      "col_1": "Cartesia",
+      "col_2": "https://docs.cartesia.ai/",
+      "col_3": "Developer-focused speech APIs for low-latency synthesis and voice applications. Explore its Sonic model family and streaming options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d1eaf25c-f698-83cc-9a5e-81ffe6f02f6e",
+      "col_1": "Amazon Polly",
+      "col_2": "https://docs.aws.amazon.com/polly/",
+      "col_3": "AWS speech-synthesis service with SDKs and APIs for producing spoken audio in supported languages and voices. AWS Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e85af25c-f698-8317-abec-01fde7265997",
+      "col_1": "Azure AI Speech — Text-to-Speech",
+      "col_2": "https://learn.microsoft.com/en-us/azure/ai-services/speech-service/index-text-to-speech",
+      "col_3": "Neural speech synthesis, voice styles, SSML controls, and batch generation for longer content. Microsoft Learn+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a0af25c-f698-83df-86fb-81eb66224dc2",
+      "col_1": "Google Cloud Text-to-Speech",
+      "col_2": "https://cloud.google.com/text-to-speech/docs",
+      "col_3": "Managed TTS API with multiple voice families, languages, audio formats, and SSML support. Google Cloud Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ecaaf25c-f698-8253-bf4c-01442a9ca5e6",
+      "col_1": "ElevenLabs",
+      "col_2": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech",
+      "col_3": "Expressive speech synthesis with voice selection, multilingual generation, and streaming capabilities. ElevenLabs Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d8caf25c-f698-8295-bf53-01f107cae096",
+      "col_1": "OpenAI Text-to-Speech API",
+      "col_2": "https://developers.openai.com/api/docs/guides/text-to-speech",
+      "col_3": "Generate natural-sounding speech from text, with built-in voices and streaming audio output for application integrations. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

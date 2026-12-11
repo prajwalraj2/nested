@@ -1,0 +1,96 @@
+{
+  "slug": "securityscanners",
+  "notionId": "dcaaf25c-f698-8328-8ae0-01df68fec800",
+  "dbId": "e93af25c-f698-8387-96d9-01355d8ee7c5",
+  "pageId": "fe1cff4b-d7aa-41f2-a5d0-e0c1a9eab7da",
+  "pageTitle": "Automated Smart Contract Security Scanners",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "bd5af25c-f698-8290-a7b1-81a0b30b0bd3",
+      "col_1": "Mythril",
+      "col_2": "https://github.com/Consensys/mythril",
+      "col_3": "Security analysis tool for EVM bytecode that uses symbolic execution and related techniques to identify potentially exploitable contract behavior. Complements static analysis, although complex analyses may require more time and configuration. GitHub+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6f7af25c-f698-8370-ac62-01252e9b7beb",
+      "col_1": "SolidityScan",
+      "col_2": "https://docs.solidityscan.com/",
+      "col_3": "Cloud-based smart contract vulnerability scanner that analyzes Solidity source code and supported deployed contracts. Offers repository scanning, vulnerability reports, and development integrations; verify current plan limits and supported networks before adopting it. docs.solidityscan.com+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0a8af25c-f698-8226-8947-0164d0e657ab",
+      "col_1": "Slither",
+      "col_2": "https://github.com/crytic/slither",
+      "col_3": "Open-source static analysis framework for Solidity and Vyper contracts. Detects vulnerabilities, suspicious code patterns, and contract-structure issues, with support for custom analyses and development workflow integration. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbaaf25c-f698-82c7-86d2-01603dc5eb31",
+      "col_1": "Aderyn",
+      "col_2": "https://cyfrin.gitbook.io/cyfrin-docs",
+      "col_3": "Open-source Solidity static analyzer that identifies potential vulnerabilities and produces Markdown, JSON, and SARIF reports. Supports Foundry and Hardhat projects, making it useful for routine code reviews and CI workflows. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

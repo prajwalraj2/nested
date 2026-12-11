@@ -1,0 +1,138 @@
+{
+  "slug": "multicloud",
+  "notionId": "9bdaf25c-f698-828a-9d4d-81f4f4ba605c",
+  "dbId": "fdaaf25c-f698-820d-b7c0-817459f37c22",
+  "pageId": "3d6ee992-ab8f-4bd9-a02a-95fba6b3366e",
+  "pageTitle": "Multi-Cloud Management",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "07eaf25c-f698-8223-9020-81b14f0187b5",
+      "col_1": "Apptio Cloudability",
+      "col_2": "https://www.apptio.com/products/cloudability/",
+      "col_3": "Multi-cloud management and FinOps platform for visibility, governance, and cloud optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "07faf25c-f698-82dc-9b5c-812b4550d11a",
+      "col_1": "Morpheus",
+      "col_2": "https://www.morpheusdata.com/",
+      "col_3": "Multi-cloud management platform for provisioning, governance, automation, and lifecycle management.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "957af25c-f698-82ae-a01e-0100ee8d706d",
+      "col_1": "CloudBolt",
+      "col_2": "https://www.cloudbolt.io/",
+      "col_3": "Multi-cloud management platform for provisioning, governance, orchestration, and cost control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "12baf25c-f698-83f5-b0aa-01296bd49d9a",
+      "col_1": "Rafay",
+      "col_2": "https://rafay.co/",
+      "col_3": "Platform for centralized management and automation of Kubernetes across multiple cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9ceaf25c-f698-830a-a0b1-015256b0364e",
+      "col_1": "Platform9",
+      "col_2": "https://platform9.com/",
+      "col_3": "Managed Kubernetes and cloud-native management platform for hybrid and multi-cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ec7af25c-f698-8345-920c-01045ebebccf",
+      "col_1": "Spot by NetApp",
+      "col_2": "https://spot.io/",
+      "col_3": "Cloud infrastructure optimization platform supporting automated management across major cloud providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9eeaf25c-f698-835f-82cf-817bc2410b64",
+      "col_1": "Flexera One",
+      "col_2": "https://info.flexera.com/",
+      "col_3": "Cloud management platform providing visibility, governance, optimization, and automation across cloud environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bcbaf25c-f698-8364-86ee-01d506957294",
+      "col_1": "CAST AI",
+      "col_2": "https://cast.ai/",
+      "col_3": "Multi-cloud Kubernetes optimization platform focused on automated resource management and cost optimization.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7dbaf25c-f698-8296-9e11-018093895cca",
+      "col_1": "IBM Turbonomic",
+      "col_2": "https://www.ibm.com/products/turbonomic",
+      "col_3": "Hybrid and multi-cloud resource optimization platform for automated infrastructure decisions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "352af25c-f698-8323-9d0c-0151807516a3",
+      "col_1": "Scalr",
+      "col_2": "https://www.scalr.com/",
+      "col_3": "Enterprise infrastructure orchestration and governance platform supporting multiple cloud environments.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

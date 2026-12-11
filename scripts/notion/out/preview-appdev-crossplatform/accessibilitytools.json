@@ -1,0 +1,194 @@
+{
+  "slug": "accessibilitytools",
+  "notionId": "298af25c-f698-83ca-9ffb-012f0337d4cb",
+  "dbId": "892af25c-f698-8224-991d-8129c9a1fa94",
+  "pageId": "fa3354e8-0633-432a-9a47-b84bf9c0d97c",
+  "pageTitle": "Accessibility Testing & Design Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b14af25c-f698-82dd-9e9b-81446418b204",
+      "col_1": "A11y Project",
+      "col_2": "https://www.a11yproject.com/",
+      "col_3": "Community-maintained accessibility guidance, checklists, and learning resources for designers and developers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cb9af25c-f698-838d-9c20-011d80512c5f",
+      "col_1": "WCAG Guidelines",
+      "col_2": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "col_3": "International guidelines for making digital content more accessible to people with disabilities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e01af25c-f698-832b-aa99-816c9d8735f5",
+      "col_1": "React Native Accessibility",
+      "col_2": "https://reactnative.dev/docs/accessibility",
+      "col_3": "Official React Native documentation covering accessible properties, labels, roles, and assistive technology support.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "770af25c-f698-830f-beb9-013f87ae0f0c",
+      "col_1": "Flutter Accessibility Guidelines",
+      "col_2": "https://docs.flutter.dev/ui/accessibility",
+      "col_3": "Flutter documentation explaining accessible widgets, semantics, text scaling, and accessibility testing practices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "db9af25c-f698-82ac-a3aa-8103d021d227",
+      "col_1": "Figma Contrast",
+      "col_2": "https://www.figma.com/community",
+      "col_3": "Figma Community resource directory where designers can find plugins for contrast checks and accessibility reviews.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "948af25c-f698-839b-973b-0164b2edbc5b",
+      "col_1": "WebAIM Contrast Checker",
+      "col_2": "https://webaim.org/resources/contrastchecker/",
+      "col_3": "Checks foreground and background color combinations against WCAG contrast requirements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b46af25c-f698-83e6-b09d-81afdca4253c",
+      "col_1": "Color Oracle",
+      "col_2": "https://colororacle.org/",
+      "col_3": "Simulates common forms of color-vision deficiency to help designers assess whether interface information relies too heavily on color.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a40af25c-f698-8317-8481-01baae0c04d0",
+      "col_1": "Stark",
+      "col_2": "https://www.getstark.co/",
+      "col_3": "Design and development accessibility toolkit with contrast checking, vision simulation, and workflow support for accessible interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "77baf25c-f698-8396-965e-01a34f754605",
+      "col_1": "IBM Equal Access Accessibility Checker",
+      "col_2": "https://github.com/IBM/Accessibility-Checker",
+      "col_3": "Open-source accessibility checking tools for supported web development workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "295af25c-f698-835b-af8a-013940ab177e",
+      "col_1": "Lighthouse",
+      "col_2": "https://developer.chrome.com/docs/lighthouse/overview",
+      "col_3": "Audits web pages for accessibility and other quality indicators, helping developers identify opportunities for improvement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1b5af25c-f698-8371-a0fe-01533aa8e0d7",
+      "col_1": "WAVE",
+      "col_2": "https://wave.webaim.org/",
+      "col_3": "Web accessibility evaluation tool that highlights potential issues involving structure, labels, contrast, and page semantics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "963af25c-f698-8339-8260-810ab275617e",
+      "col_1": "axe DevTools",
+      "col_2": "https://www.deque.com/axe/devtools/",
+      "col_3": "Accessibility testing tools for identifying WCAG-related issues in web interfaces during development and testing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88baf25c-f698-8317-b6db-0133d9cf25c5",
+      "col_1": "Accessibility Insights",
+      "col_2": "https://accessibilityinsights.io/",
+      "col_3": "Accessibility evaluation tools offering automated checks and guided assessments for supported web and Windows applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d41af25c-f698-823c-a4b3-812f64121747",
+      "col_1": "Accessibility Inspector",
+      "col_2": "https://developer.apple.com/documentation/accessibility/accessibility-inspector",
+      "col_3": "Apple's developer tool for inspecting accessibility properties and identifying issues in application interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d6af25c-f698-8345-88c3-017118f917e4",
+      "col_1": "VoiceOver",
+      "col_2": "https://www.apple.com/accessibility/vision/",
+      "col_3": "Apple's screen reader for testing accessible navigation and spoken descriptions across iOS and other Apple platforms.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "562af25c-f698-8274-b8a8-81d14177a689",
+      "col_1": "TalkBack",
+      "col_2": "https://support.google.com/accessibility/android/answer/6283677",
+      "col_3": "Android screen reader for testing app navigation and content announcements using spoken feedback and gestures.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dadaf25c-f698-831f-bcaf-8140a6ed427d",
+      "col_1": "Android Accessibility Test Framework",
+      "col_2": "https://github.com/google/Accessibility-Test-Framework-for-Android",
+      "col_3": "Provides automated accessibility checks for Android UI elements and helps identify common accessibility issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "29caf25c-f698-82cc-9b8c-816096ec8cf8",
+      "col_1": "Accessibility Scanner",
+      "col_2": "https://support.google.com/accessibility/android/answer/6376570",
+      "col_3": "Android tool that scans app screens and suggests improvements to labels, touch targets, and contrast.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

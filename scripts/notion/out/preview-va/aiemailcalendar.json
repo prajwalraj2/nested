@@ -1,0 +1,152 @@
+{
+  "slug": "aiemailcalendar",
+  "notionId": "870af25c-f698-82a4-b3da-81713d609e4d",
+  "dbId": "9c7af25c-f698-8333-878d-819ecf0d57c9",
+  "pageId": "a764826d-1c9f-4159-b398-c06aae440ca5",
+  "pageTitle": "AI email and calendar assistants",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d25af25c-f698-8254-9e41-81582fa2b4bf",
+      "col_1": "Calendly",
+      "col_2": "https://calendly.com/",
+      "col_3": "Automates meeting booking and scheduling; useful for reducing back-and-forth email.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "270af25c-f698-8224-bee6-01be62a6449b",
+      "col_1": "Mailbutler",
+      "col_2": "https://www.mailbutler.io/",
+      "col_3": "Email productivity extension offering supported AI writing, tracking, and follow-up features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d76af25c-f698-834b-9642-011ce5aa5925",
+      "col_1": "Spark Mail",
+      "col_2": "https://sparkmailapp.com/",
+      "col_3": "Email client with smart inbox organization and AI-assisted email features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "34aaf25c-f698-827d-bf06-01e616f9e790",
+      "col_1": "SaneBox",
+      "col_2": "https://www.sanebox.com/",
+      "col_3": "Organizes email and prioritizes messages to reduce inbox clutter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "62eaf25c-f698-8342-adf9-81b13083a146",
+      "col_1": "Fyxer AI",
+      "col_2": "https://www.fyxer.com/",
+      "col_3": "Assists with inbox organization, email drafting, and meeting preparation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd5af25c-f698-820b-af44-01f9473394d5",
+      "col_1": "Superhuman",
+      "col_2": "https://superhuman.com/",
+      "col_3": "Productivity-focused email client with AI-assisted writing and inbox workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5faaf25c-f698-83af-b41f-01a5aebbe341",
+      "col_1": "Shortwave",
+      "col_2": "https://www.shortwave.com/",
+      "col_3": "AI-powered email client with email search, summarization, and drafting features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f37af25c-f698-83c7-9ccf-018c18d7523d",
+      "col_1": "Clockwise",
+      "col_2": "https://www.getclockwise.com/",
+      "col_3": "Optimizes calendars and focus time for individuals and teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "662af25c-f698-83a0-b7d2-81b72c7fc91b",
+      "col_1": "Reclaim.ai",
+      "col_2": "https://reclaim.ai/",
+      "col_3": "Automatically schedules tasks, habits, focus time, and meetings around calendar commitments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "692af25c-f698-83e1-abe0-01ae457ec444",
+      "col_1": "Motion",
+      "col_2": "https://www.usemotion.com/",
+      "col_3": "AI-assisted scheduling and task planning that organizes work around calendar availability.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6bfaf25c-f698-8281-8e0f-81c8a31b9441",
+      "col_1": "Microsoft 365 Copilot",
+      "col_2": "https://www.microsoft.com/en-us/microsoft-365/copilot",
+      "col_3": "Assists with supported Outlook email and calendar workflows within Microsoft 365.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c0faf25c-f698-82ed-a8bc-0135213908ac",
+      "col_1": "Google Gemini for Gmail",
+      "col_2": "https://workspace.google.com/solutions/ai/",
+      "col_3": "AI assistance for supported Gmail and Google Workspace tasks, depending on plan and settings.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

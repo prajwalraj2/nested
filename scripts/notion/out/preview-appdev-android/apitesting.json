@@ -1,0 +1,131 @@
+{
+  "slug": "apitesting",
+  "notionId": "870af25c-f698-834a-ab66-817890f9d038",
+  "dbId": "2a8af25c-f698-836e-aebb-814074c02374",
+  "pageId": "c05523d4-937b-4497-a4f6-a4c9318db6ca",
+  "pageTitle": "API Testing & Request Inspection",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 9 values are URLs",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "3dcaf25c-f698-8303-a1e8-815290a592f8",
+      "col_1": "Insomnia",
+      "col_2": "https://insomnia.rest/",
+      "col_3": "API client for testing REST and GraphQL endpoints, configuring headers and authentication, and managing environment variables.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "168af25c-f698-82cb-bfcf-81e0375ce3a3",
+      "col_1": "Postman",
+      "col_2": "https://www.postman.com/",
+      "col_3": "API testing platform for sending requests, managing environments and authentication, writing automated tests, and organizing reusable request collections.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c06af25c-f698-82ce-8b55-8104a1331a32",
+      "col_1": "Android Studio Network Inspector",
+      "col_2": "https://developer.android.com/studio/debug/network-profiler",
+      "col_3": "Android Studio tool for inspecting supported app network activity during debugging, helping developers identify requests, responses, and network-related performance issues.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "44faf25c-f698-8285-af93-8169d4f6c8f2",
+      "col_1": "Hoppscotch",
+      "col_2": "https://hoppscotch.io/",
+      "col_3": "Browser-based API testing tool for sending HTTP requests, inspecting responses, and testing REST, GraphQL, and real-time APIs.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb3af25c-f698-83a4-8bd4-012568279189",
+      "col_1": "Bruno",
+      "col_2": "https://www.usebruno.com/",
+      "col_3": "Git-friendly API client that stores request collections as files in a repository. Useful for keeping API tests version-controlled alongside an Android project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9f7af25c-f698-837e-a73e-0114e8f596c1",
+      "col_1": "mitmproxy",
+      "col_2": "https://mitmproxy.org/",
+      "col_3": "Open-source, scriptable intercepting proxy for inspecting and modifying HTTP traffic in authorized development and testing environments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-8376-ab09-01936ae4deee",
+      "col_1": "Charles Proxy",
+      "col_2": "https://www.charlesproxy.com/",
+      "col_3": "HTTP and HTTPS proxy for inspecting app network traffic, debugging API calls, and investigating redirects, headers, and response behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "078af25c-f698-8354-8ed1-011ecc6ac739",
+      "col_1": "Proxyman",
+      "col_2": "https://proxyman.com/",
+      "col_3": "Network debugging proxy with HTTP/HTTPS inspection and tools for examining mobile application traffic. Useful for diagnosing Android API integration problems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "03baf25c-f698-821d-8ddc-8175b8435d60",
+      "col_1": "HTTP Toolkit",
+      "col_2": "https://httptoolkit.com/",
+      "col_3": "HTTP debugging application for inspecting traffic, viewing headers and response bodies, and diagnosing requests made by applications and development tools.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

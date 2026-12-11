@@ -1,0 +1,110 @@
+{
+  "slug": "geoviz",
+  "notionId": "9b7af25c-f698-8233-857f-8153643f425e",
+  "dbId": "19daf25c-f698-8321-8e43-81af22258790",
+  "pageId": "9396b1a5-3b8a-41f1-a37c-a31dd4a270aa",
+  "pageTitle": "Geospatial Visualization",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6c9af25c-f698-8263-b371-01d72b0066bd",
+      "col_1": "Mapbox",
+      "col_2": "https://www.mapbox.com/",
+      "col_3": "Mapping and location visualization tools for web and mobile applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "723af25c-f698-8285-8f7c-81513e94e0ac",
+      "col_1": "deck.gl",
+      "col_2": "https://deck.gl/",
+      "col_3": "GPU-accelerated visualization of large geospatial and multidimensional datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-83e1-a144-01a69c007efe",
+      "col_1": "kepler.gl",
+      "col_2": "https://kepler.gl/",
+      "col_3": "Web-based geospatial visualization for large-scale location datasets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2caf25c-f698-825e-9072-01733ca4c141",
+      "col_1": "GeoPandas",
+      "col_2": "https://geopandas.org/",
+      "col_3": "Adds spatial data structures and mapping capabilities to Python workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "727af25c-f698-8352-9c4b-8105f2fb8e52",
+      "col_1": "Folium",
+      "col_2": "https://python-visualization.github.io/folium/",
+      "col_3": "Builds interactive Leaflet maps from Python.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b33af25c-f698-8310-b6c4-01ccd83fb3d7",
+      "col_1": "QGIS",
+      "col_2": "https://qgis.org/",
+      "col_3": "Desktop GIS for creating maps and exploring spatial datasets.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

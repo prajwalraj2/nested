@@ -1,0 +1,103 @@
+{
+  "slug": "mobiledapp",
+  "notionId": "d99af25c-f698-825f-932a-817319606e04",
+  "dbId": "668af25c-f698-82f9-b051-0143f51daaa4",
+  "pageId": "0da19287-6809-43a3-92e5-58d40b0f019d",
+  "pageTitle": "Mobile dApp Development",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 26 chars",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e9caf25c-f698-83d1-ae22-01ec63092d0c",
+      "col_1": "Reown AppKit for React Native",
+      "col_2": "https://docs.reown.com/appkit/react-native/core/installation",
+      "col_3": "Integrates wallet connections and blockchain interactions into React Native apps. Supports multiple wallet ecosystems and offers a customizable connection experience for iOS and Android.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d82af25c-f698-8229-821a-0169bfe20cc9",
+      "col_1": "thirdweb React Native SDK",
+      "col_2": "https://portal.thirdweb.com/react-native/v5/getting-started",
+      "col_3": "Provides SDK functions and hooks for wallet integration, smart-contract interactions, in-app wallets, and transactions. Works with React Native and Expo development builds.\n\nthirdweb docs",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "456af25c-f698-82d6-8f35-8156573206d2",
+      "col_1": "Solana Mobile Wallet Adapter",
+      "col_2": "https://github.com/solana-mobile/mobile-wallet-adapter",
+      "col_3": "Protocol and SDKs for connecting Solana dApps to mobile wallets and requesting authorization or transaction signatures. Includes Android and React Native integration resources.\n\nsolana-mobile/mobile-wallet-adapter · GitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fbaaf25c-f698-827e-8c63-8174fe3afaf2",
+      "col_1": "Reown React Native Examples",
+      "col_2": "https://github.com/reown-com/react-native-examples",
+      "col_3": "Example applications demonstrating AppKit and WalletKit integrations in React Native. Useful for learning implementation patterns and adapting working examples to a mobile dApp.\n\nGitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "020af25c-f698-83c5-8bf4-8122d9f0786c",
+      "col_1": "thirdweb Expo Starter",
+      "col_2": "https://thirdweb.com/templates/expo-starter",
+      "col_3": "Starter template for on-chain mobile apps built with Expo and thirdweb. Includes examples for in-app wallets, external wallet connections, smart accounts, and contract interactions.\n\nthirdweb.com\n+1",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

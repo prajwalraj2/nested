@@ -1,0 +1,89 @@
+{
+  "slug": "gameengine",
+  "notionId": "420af25c-f698-804d-b33f-c537cfdd375d",
+  "dbId": "8f9af25c-f698-8398-a5b6-8177126d7bf0",
+  "pageId": "4a8c4b25-008b-42cc-8a64-24f44878d0b0",
+  "pageTitle": "Game Engines",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 3 values are URLs",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 3,
+      "total": 3,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "68aaf25c-f698-8225-879d-81ea6d48286d",
+      "col_1": "Unreal Engine",
+      "col_2": "https://www.unrealengine.com/",
+      "col_3": "Powerful real-time 3D engine for high-fidelity VR, AR and MR experiences. Supports C++ and Blueprint visual scripting, with OpenXR support for compatible head-mounted devices. Docs: https://dev.epicgames.com/documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "518af25c-f698-83c3-bbb1-810bd7252f84",
+      "col_1": "Godot Engine",
+      "col_2": "https://godotengine.org/",
+      "col_3": "Free, open-source game engine with XR capabilities through its OpenXR integration. A lightweight alternative for developers exploring VR and immersive applications. Docs: https://docs.godotengine.org/en/stable/",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ccaf25c-f698-83af-8938-8137a846db97",
+      "col_1": "Unity",
+      "col_2": "https://unity.com/",
+      "col_3": "One of the leading choices for XR game development, with workflows for Meta Quest, mobile AR, visionOS and other supported XR platforms. Offers C# scripting, XR Interaction Toolkit and a large asset ecosystem.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 2
+}

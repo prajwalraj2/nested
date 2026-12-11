@@ -1,0 +1,96 @@
+{
+  "slug": "docking",
+  "notionId": "61aaf25c-f698-837b-a9cb-01893b4e9e31",
+  "dbId": "c4faf25c-f698-8276-8576-01890930df72",
+  "pageId": "baa4a068-bbb8-455f-90eb-d6db41e44bdd",
+  "pageTitle": "USB Hubs, Docking Stations & Connectivity",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 6 chars",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 4 values are URLs",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 4,
+      "total": 4,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d7baf25c-f698-838a-80d6-01bbae14b8da",
+      "col_1": "CalDigit",
+      "col_2": "https://www.caldigit.com",
+      "col_3": "Thunderbolt docks for connecting displays, storage, and peripherals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11eaf25c-f698-8227-878d-01c1c68ee180",
+      "col_1": "Belkin",
+      "col_2": "https://www.ugreen.com",
+      "col_3": "Connectivity accessories and docking solutions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d0af25c-f698-8354-8750-018fca04682f",
+      "col_1": "Anker",
+      "col_2": "https://www.anker.com",
+      "col_3": "USB hubs, docks, and connectivity accessories.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fc9af25c-f698-8365-a054-81e45fc15e33",
+      "col_1": "UGREEN",
+      "col_2": "https://www.ugreen.com",
+      "col_3": "USB-C hubs, card readers, adapters, and docking stations.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

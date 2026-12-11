@@ -1,0 +1,164 @@
+{
+  "slug": "adspytools",
+  "notionId": "27daf25c-f698-8309-83e8-015508ba1a30",
+  "dbId": "789af25c-f698-8295-a472-010fb2ca0833",
+  "pageId": "6d9d405c-1e20-4182-8385-3d2258b7063e",
+  "pageTitle": "Spy / Competitor Tools ( Traffic | Ads etc.) intelligence tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Category",
+      "notionName": "Category",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "dcfaf25c-f698-8230-a89d-012ff106d4ae",
+      "col_1": "Similarweb",
+      "col_2": "https://www.similarweb.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Research website traffic, audience behavior, traffic sources, competitors, and industry trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb8af25c-f698-82d7-8ace-0104a7010b65",
+      "col_1": "Ahrefs Webmaster Tools",
+      "col_2": "https://ahrefs.com/webmaster-tools",
+      "col_3": "Available for Free",
+      "col_4": "Analyze your own website's SEO health, backlinks, organic keywords, and search performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a79af25c-f698-83d7-a269-81c7b3c3ac1e",
+      "col_1": "SpyFu",
+      "col_2": "https://www.spyfu.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Research competitors' SEO keywords, rankings, PPC campaigns, backlinks, and search performance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56aaf25c-f698-8299-ba67-014a4e1f52b3",
+      "col_1": "Majestic",
+      "col_2": "https://majestic.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Analyze backlink profiles, referring domains, link quality, and competitors' link-building strategies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9bbaf25c-f698-8310-b031-81b6e7ec2d57",
+      "col_1": "Semrush Traffic Analytics",
+      "col_2": "https://www.semrush.com/analytics/traffic/",
+      "col_3": "Free Plan Available",
+      "col_4": "Analyze competitor website traffic, audience, engagement, traffic sources, and market trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "130af25c-f698-8264-8f28-010b14813219",
+      "col_1": "ProRankTracker",
+      "col_2": "https://proranktracker.com/",
+      "col_3": "Free Trial Available",
+      "col_4": "Track search rankings and compare keyword performance across competitors and search engines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9acaf25c-f698-8251-954d-8198a24eadd5",
+      "col_1": "SE Ranking Competitor Traffic Research",
+      "col_2": "https://seranking.com/competitor-traffic-research.html",
+      "col_3": "Free Trial Available",
+      "col_4": "Analyze competitor traffic, organic and paid search data, keywords, and traffic sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "583af25c-f698-825d-b657-811b8ccbe88c",
+      "col_1": "Sprout Social Competitive Analysis",
+      "col_2": "https://sproutsocial.com/competitive-analysis/",
+      "col_3": "Free Trial Available",
+      "col_4": "Compare competitors' social media performance, engagement, content, and audience metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "aefaf25c-f698-8323-b3c0-011932077d10",
+      "col_1": "Raven Tools Competitor Research",
+      "col_2": "https://raventools.com/seo-competitor-research/",
+      "col_3": "Free Trial Available",
+      "col_4": "Research competitors' SEO performance, keywords, backlinks, rankings, and website metrics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b3af25c-f698-8368-993d-812ff45c86d3",
+      "col_1": "BigSpy",
+      "col_2": "https://bigspy.com/",
+      "col_3": "Free Plan Available",
+      "col_4": "Discover and analyze competitor ads, advertising creatives, campaigns, and marketing strategies across platforms.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

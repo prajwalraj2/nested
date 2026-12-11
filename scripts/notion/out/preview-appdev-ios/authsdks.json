@@ -1,0 +1,124 @@
+{
+  "slug": "authsdks",
+  "notionId": "a47af25c-f698-83ac-9502-01c9dbf1c236",
+  "dbId": "e76af25c-f698-828e-975d-81083a0ecb1a",
+  "pageId": "3391165d-1ce0-4645-bfe8-75c7078e6658",
+  "pageTitle": "Authentication & Social Login SDKs",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "b88af25c-f698-82a8-b438-0147409b774b",
+      "col_1": "Sign in with Apple",
+      "col_2": "https://developer.apple.com/sign-in-with-apple/",
+      "col_3": "Apple's native identity option for letting users sign in to apps using their Apple Account, with privacy-focused identity features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "287af25c-f698-83a5-bc84-8129d58e20ca",
+      "col_1": "Google Sign-In for iOS",
+      "col_2": "https://developers.google.com/identity/sign-in/ios",
+      "col_3": "Google's SDK for enabling users to authenticate with Google accounts in iOS applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a5af25c-f698-83dd-906d-010744538add",
+      "col_1": "Clerk",
+      "col_2": "https://clerk.com/",
+      "col_3": "Authentication platform with SDKs and integration options for adding user sign-in, sign-up, and account management to apps. Check current native iOS support for your chosen integration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff4af25c-f698-825b-8f2d-81c55ea2dd38",
+      "col_1": "AWS Amplify Auth",
+      "col_2": "https://docs.amplify.aws/swift/build-a-backend/auth/",
+      "col_3": "Swift authentication library for integrating Amazon Cognito user sign-in, registration, and identity workflows into iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fceaf25c-f698-825d-8cc9-8176a5e650a1",
+      "col_1": "MSAL for iOS",
+      "col_2": "https://learn.microsoft.com/en-us/entra/msal/ios/",
+      "col_3": "Microsoft's authentication library for integrating Microsoft Entra ID accounts and Microsoft identity services into iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a79af25c-f698-8398-abc9-81e365963692",
+      "col_1": "Auth0 iOS SDK",
+      "col_2": "https://auth0.com/docs/quickstart/native/ios-swift",
+      "col_3": "Integrates Auth0 authentication into iOS apps, supporting hosted login, social identity providers, and standards-based authentication flows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d26af25c-f698-8383-b22f-814afee7746d",
+      "col_1": "Firebase Authentication",
+      "col_2": "https://firebase.google.com/docs/auth/ios/start",
+      "col_3": "Provides authentication for iOS apps with email/password, phone, and supported federated sign-in providers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e22af25c-f698-82cf-a953-81178c56388a",
+      "col_1": "Supabase Auth",
+      "col_2": "https://supabase.com/docs/guides/auth/quickstarts/ios-swiftui",
+      "col_3": "Swift integration for authentication using email, passwordless methods, and supported third-party identity providers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

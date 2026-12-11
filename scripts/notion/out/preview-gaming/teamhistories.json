@@ -1,0 +1,152 @@
+{
+  "slug": "teamhistories",
+  "notionId": "7cdaf25c-f698-82be-b3b9-81693303a326",
+  "dbId": "bb8af25c-f698-83f9-bf27-0171c7662d30",
+  "pageId": "cffbbf3b-7b66-450b-bda9-44a8706e67b0",
+  "pageTitle": "Competitive Rankings and Team Histories",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link (full)",
+      "notionName": "Link (full)",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "N",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "694af25c-f698-82a6-a498-01e2bce2f221",
+      "col_1": "KRAFTON India Esports",
+      "col_2": "https://kraftonindiaesports.com/",
+      "col_3": "Official BGMI competition information and results for researching Indian team histories and tournament achievements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f4daf25c-f698-8321-a99b-016cf772e6a8",
+      "col_1": "Tracker Network",
+      "col_2": "https://tracker.gg/",
+      "col_3": "Game-specific statistics and profile tracking across supported titles. More appropriate for player-level statistics than as a universal professional-team ranking source.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "404af25c-f698-83ab-bbc3-8158ce172581",
+      "col_1": "OpenDota",
+      "col_2": "https://www.opendota.com/",
+      "col_3": "Dota 2 match and player records, team data, and professional match information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d9baf25c-f698-8328-bdfd-813e34ff33b0",
+      "col_1": "Dotabuff",
+      "col_2": "https://www.dotabuff.com/",
+      "col_3": "Dota 2 player and match statistics for studying gameplay history and trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "253af25c-f698-82cf-9351-8189941e7bb4",
+      "col_1": "EGamersWorld",
+      "col_2": "https://egamersworld.com/",
+      "col_3": "Multi-game player profiles, team affiliations, match histories, and recorded prize-money data. EGamersWorld",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19eaf25c-f698-82d1-aef4-81e545cbb869",
+      "col_1": "Esports Earnings",
+      "col_2": "https://www.esportsearnings.com/",
+      "col_3": "Prize-money rankings for players, teams, and games. Useful as one indicator of achievement, but not a complete measure of competitive skill.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e70af25c-f698-8244-839d-81df595ae789",
+      "col_1": "Esports Charts",
+      "col_2": "https://escharts.com/",
+      "col_3": "Team and organization audience metrics, tournament performance context, and historical viewership comparisons.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ff8af25c-f698-83fe-b841-81e3cea9b1f7",
+      "col_1": "Leaguepedia",
+      "col_2": "https://lol.fandom.com/wiki/League_of_Legends_Esports_Wiki",
+      "col_3": "League of Legends roster histories, regional league results, player careers, and tournament achievements.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c07af25c-f698-8269-b0f9-019a768719c7",
+      "col_1": "Liquipedia",
+      "col_2": "https://liquipedia.net/",
+      "col_3": "Team histories, past rosters, tournament placements, player transfers, and competition records across multiple games.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "518af25c-f698-83ff-8908-01ec419e53bd",
+      "col_1": "SiegeGG",
+      "col_2": "https://siege.gg/",
+      "col_3": "Rainbow Six Siege competitive rankings, team records, match histories, and esports coverage. Check the region and date of the ranking being referenced.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "494af25c-f698-8277-9661-01187d09d13d",
+      "col_1": "VLR.gg Rankings",
+      "col_2": "https://www.vlr.gg/rankings",
+      "col_3": "VALORANT rankings and team information, alongside match results, events, and player profiles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae5af25c-f698-8380-8919-81280f66ec6e",
+      "col_1": "HLTV Rankings",
+      "col_2": "https://www.hltv.org/ranking/teams",
+      "col_3": "Counter-Strike team rankings with team profiles, match results, and historical competitive information.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

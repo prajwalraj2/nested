@@ -1,0 +1,208 @@
+{
+  "slug": "courseadminva",
+  "notionId": "942af25c-f698-8342-ae24-813e8a7f95c8",
+  "dbId": "1f1af25c-f698-8355-b8a4-8158a2eb8c51",
+  "pageId": "d9520ca3-82e7-41ab-8e75-e0910fa805b6",
+  "pageTitle": "Online course and membership administration tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 20 values are URLs",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 20,
+      "total": 20,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "1d0af25c-f698-8386-ac0f-810920693666",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Tracks enrollment issues, support requests, lesson updates, and course operations where appropriate.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "89aaf25c-f698-838a-8f21-8125273f6da3",
+      "col_1": "Zapier",
+      "col_2": "https://zapier.com/",
+      "col_3": "Connects supported course, form, email, and CRM applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eddaf25c-f698-8228-9427-010ebb3c316d",
+      "col_1": "MailerLite",
+      "col_2": "https://www.mailerlite.com/",
+      "col_3": "Sends course announcements, newsletters, and learner email sequences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "420af25c-f698-8242-ba99-81b1516adaa7",
+      "col_1": "Razorpay",
+      "col_2": "https://razorpay.com/",
+      "col_3": "Payment collection for eligible businesses and supported use cases in India.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "58faf25c-f698-82fd-b451-816fef9c7806",
+      "col_1": "Graphy",
+      "col_2": "https://graphy.com/",
+      "col_3": "Helps creators sell courses, digital products, and memberships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "249af25c-f698-82d4-adb7-817b6a561c18",
+      "col_1": "Learnyst",
+      "col_2": "https://www.learnyst.com/",
+      "col_3": "Online teaching and course platform with India relevance.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b0daf25c-f698-83a8-9bd6-01bfb786f2ec",
+      "col_1": "Memberful",
+      "col_2": "https://memberful.com/",
+      "col_3": "Membership management and paid access for creator websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "66baf25c-f698-82e9-8fb1-01623d2c69c9",
+      "col_1": "MemberPress",
+      "col_2": "https://memberpress.com/",
+      "col_3": "Manages memberships and gated content on WordPress.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dd6af25c-f698-836a-bc2b-0100df50ed44",
+      "col_1": "Patreon",
+      "col_2": "https://www.patreon.com/",
+      "col_3": "Supports paid memberships and creator communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b4af25c-f698-82ea-9ecc-8123399316e9",
+      "col_1": "Skool",
+      "col_2": "https://www.skool.com/",
+      "col_3": "Combines community discussion, courses, and member engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a80af25c-f698-8265-b362-013074b35346",
+      "col_1": "Circle",
+      "col_2": "https://circle.so/",
+      "col_3": "Runs online communities, courses, events, and membership experiences.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e86af25c-f698-83d9-ac9d-01796b0a02bd",
+      "col_1": "Mighty Networks",
+      "col_2": "https://www.mightynetworks.com/",
+      "col_3": "Hosts membership communities, courses, and member engagement.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "783af25c-f698-83ca-9410-0175a9ded946",
+      "col_1": "Podia",
+      "col_2": "https://www.podia.com/",
+      "col_3": "Sells courses, downloads, coaching, and memberships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fddaf25c-f698-83f9-b035-811bf5e31edf",
+      "col_1": "TalentLMS",
+      "col_2": "https://www.talentlms.com/",
+      "col_3": "Cloud learning management system for training and course administration.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "742af25c-f698-837b-b261-81aa2ad06533",
+      "col_1": "Moodle",
+      "col_2": "https://moodle.org/",
+      "col_3": "Open-source learning management system for online education and training.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca4af25c-f698-832a-bf81-8104462afd4c",
+      "col_1": "LearnDash",
+      "col_2": "https://www.learndash.com/",
+      "col_3": "Learning management system plugin for WordPress websites.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "431af25c-f698-8241-9fa9-01c1d5ad00d4",
+      "col_1": "LearnWorlds",
+      "col_2": "https://www.learnworlds.com/",
+      "col_3": "Online course platform with interactive learning and assessment features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d51af25c-f698-82fc-9f92-81acf085a882",
+      "col_1": "Kajabi",
+      "col_2": "https://kajabi.com/",
+      "col_3": "Combines courses, memberships, websites, email marketing, and digital products.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "22baf25c-f698-83b1-8356-8197229a4299",
+      "col_1": "Thinkific",
+      "col_2": "https://www.thinkific.com/",
+      "col_3": "Creates and manages online courses and learning communities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae9af25c-f698-837c-a649-819fe116180d",
+      "col_1": "Teachable",
+      "col_2": "https://teachable.com/",
+      "col_3": "Hosts online courses, digital products, and student administration workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

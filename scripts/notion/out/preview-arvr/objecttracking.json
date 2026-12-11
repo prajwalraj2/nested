@@ -1,0 +1,110 @@
+{
+  "slug": "objecttracking",
+  "notionId": "420af25c-f698-80a4-b5e0-cb746a7e0a01",
+  "dbId": "c2caf25c-f698-833a-aa43-01548520c074",
+  "pageId": "9ea4366e-2586-418c-a74c-ff28ea9e27c2",
+  "pageTitle": "Object Recognition & Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 16 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "d47af25c-f698-8244-83db-8117a5146726",
+      "col_1": "MediaPipe",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/guide",
+      "col_3": "Framework for building on-device perception pipelines. Its vision tasks include object detection on images and video streams, making it useful for camera-driven AR interactions. It is a general perception toolkit rather than a dedicated 3D object-tracking SDK. Google for Developers",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "977af25c-f698-830e-ac9d-819403cdf331",
+      "col_1": "Vuforia Model Targets",
+      "col_2": "https://developer.vuforia.com/library/vuforia-engine/images-and-objects/model-targets/model-targets/",
+      "col_3": "Recognizes and tracks rigid physical objects using their 3D model geometry. Useful for industrial equipment, appliances, vehicles, and product-based AR. Requires a suitable 3D model and compatible target surfaces. Vuforia Engine Library",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6caf25c-f698-82c2-af18-01feca207dd6",
+      "col_1": "Ultralytics YOLO",
+      "col_2": "https://docs.ultralytics.com/",
+      "col_3": "Computer-vision models for object detection, classification, segmentation, and related tasks, with multi-object tracking available through its tracking mode. Useful for recognizing objects in camera frames and feeding detections into custom AR applications. GitHub",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb1af25c-f698-82e4-938b-0176fc8a0863",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Open-source computer-vision library for building custom object-recognition and tracking pipelines using image processing, feature matching, and video-tracking algorithms. Often used alongside trained detection models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d72af25c-f698-82a0-b0e5-013f7a1d9519",
+      "col_1": "EasyAR 3D Object Tracking",
+      "col_2": "https://help.easyar.com/EasyAR%20Sense/v4_6/Guides/EasyAR-3D-Object-Tracking.html",
+      "col_3": "Detects and tracks textured 3D objects using a prepared 3D model, with workflows for Unity and native applications on supported platforms. The cited documentation is for EasyAR Sense 4.6; check edition and licensing requirements. EasyAR Sense 4.6.1.10366-981ec3f3e documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "769af25c-f698-827c-a116-8101eb571781",
+      "col_1": "NVIDIA FoundationPose",
+      "col_2": "https://github.com/NVlabs/FoundationPose",
+      "col_3": "Research-oriented system for estimating and tracking an object's 6D pose—its 3D position and orientation—from RGB-D data. Designed for advanced computer-vision, robotics, and custom AR applications; it is not a turnkey mobile AR SDK. GitHub",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

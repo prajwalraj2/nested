@@ -1,0 +1,138 @@
+{
+  "slug": "unittesting",
+  "notionId": "1c7af25c-f698-8227-91e9-01c7e83000f0",
+  "dbId": "1d1af25c-f698-8257-a7c8-81102212cffe",
+  "pageId": "ced63b92-cf1c-450e-be8c-98d26557a90b",
+  "pageTitle": "Unit Testing Frameworks",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 10 values are URLs",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 10,
+      "total": 10,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "a2eaf25c-f698-83db-842f-01e3273ce76d",
+      "col_1": "Robolectric",
+      "col_2": "https://robolectric.org/",
+      "col_3": "Runs many Android-dependent tests on the local JVM using a simulated Android environment, reducing the need to launch an emulator for every test.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e6caf25c-f698-82f1-8bff-81b70d162b22",
+      "col_1": "JUnit 5",
+      "col_2": "https://junit.org/junit5/",
+      "col_3": "Modern Java testing platform with richer annotations, parameterized tests, and extensions. Android projects need compatible Gradle and Android test integration; it is not a drop-in replacement for the default Android JUnit 4 setup.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "28daf25c-f698-8371-8c10-01f9d62ad225",
+      "col_1": "Mockito-Kotlin",
+      "col_2": "https://github.com/mockito/mockito-kotlin",
+      "col_3": "Kotlin-friendly wrappers around Mockito that simplify mock creation, stubbing, and verification in Kotlin-based Android projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f46af25c-f698-831c-af9a-814f0c2d981c",
+      "col_1": "Google Truth",
+      "col_2": "https://truth.dev/",
+      "col_3": "Fluent assertion library that makes test expectations more readable than many traditional assertion styles. Works well alongside JUnit.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b1af25c-f698-82f4-b908-81f52897d7c3",
+      "col_1": "Mockito",
+      "col_2": "https://site.mockito.org/",
+      "col_3": "Established mocking framework for Java and Kotlin projects. Lets developers simulate dependencies and verify interactions without requiring real services or databases.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0adaf25c-f698-82cc-841e-016be1ccb378",
+      "col_1": "AndroidX Test Core",
+      "col_2": "https://developer.android.com/jetpack/androidx/releases/test",
+      "col_3": "Provides testing utilities such as application-context access and activity-related helpers. Primarily useful when local tests need Android-specific support; broader instrumentation testing belongs to category 9.2.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "186af25c-f698-82bd-980b-81bb4634c520",
+      "col_1": "JUnit 4",
+      "col_2": "https://junit.org/junit4/",
+      "col_3": "Widely used Java testing framework and a standard choice for Android local unit tests. Supports test methods, setup and teardown, assertions, and test runners.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cd1af25c-f698-8292-a2b3-0129e7302b9c",
+      "col_1": "Hamcrest",
+      "col_2": "https://hamcrest.org/JavaHamcrest/",
+      "col_3": "Matcher-based assertion library for expressing readable expectations about values, collections, and object behavior.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "669af25c-f698-8381-a97d-016c9f7435f2",
+      "col_1": "MockK",
+      "col_2": "https://mockk.io/",
+      "col_3": "Kotlin-focused mocking library supporting mocks, spies, verification, and coroutine-related testing. Useful for isolating repositories, services, and other dependencies in unit tests.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "979af25c-f698-82c9-a565-8110648e4b21",
+      "col_1": "Kotlin Test",
+      "col_2": "https://kotlinlang.org/api/core/kotlin-test/",
+      "col_3": "Kotlin testing library providing common assertions and test annotations. Useful for Kotlin code and shared multiplatform modules, with the appropriate platform-specific test framework.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

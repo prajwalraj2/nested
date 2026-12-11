@@ -1,0 +1,145 @@
+{
+  "slug": "contractstandards",
+  "notionId": "3b8af25c-f698-8356-96a4-811152d7a28f",
+  "dbId": "799af25c-f698-8260-a609-0117ca708ccf",
+  "pageId": "d3678536-0709-4d59-b372-e7ee86f0ff35",
+  "pageTitle": "Contract Standards & Implementation Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 11,
+      "total": 11,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ec9af25c-f698-83d0-943e-01af2cacc633",
+      "col_1": "Hyperledger Fabric Contract APIs",
+      "col_2": "https://hyperledger-fabric.readthedocs.io/en/latest/sdk_chaincode.html",
+      "col_3": "APIs and interfaces for implementing enterprise blockchain smart contracts, called chaincode, using supported languages such as Go, Java, and JavaScript.\n\nHyperledger Fabric Docs main documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "138af25c-f698-8395-8b60-0125781f7d2a",
+      "col_1": "Metaplex Token Metadata",
+      "col_2": "https://developers.metaplex.com/token-metadata",
+      "col_3": "Solana standard and tooling for attaching metadata to tokens and NFTs, including names, symbols, images, and creator information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c3caf25c-f698-83d8-b1cd-0194f538fc2e",
+      "col_1": "Solana Token-2022",
+      "col_2": "https://solana.com/docs/tokens",
+      "col_3": "Extended Solana token program that adds optional features such as transfer fees, transfer hooks, confidential transfers, and metadata extensions.\n\nSolana Program\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c43af25c-f698-83fa-af60-810471f67d13",
+      "col_1": "Solana Token Program (SPL Token)",
+      "col_2": "https://solana.com/docs/tokens",
+      "col_3": "Standard Solana program for creating and managing fungible tokens and token accounts, including minting, transfers, and authority management.\n\nSolana",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eb7af25c-f698-82ed-bf42-812dc9c5f5c0",
+      "col_1": "OpenZeppelin ERC Implementations",
+      "col_2": "https://docs.openzeppelin.com/contracts/",
+      "col_3": "Reusable, documented implementations of popular ERC standards, helping developers implement tokens and other standard contract interfaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "da8af25c-f698-8274-9b8c-811c55fc3b1a",
+      "col_1": "ERC-165",
+      "col_2": "https://eips.ethereum.org/EIPS/eip-165",
+      "col_3": "Standard for detecting which interfaces a smart contract supports, helping applications integrate with compatible contracts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fd9af25c-f698-83d5-84cf-81dc96150d35",
+      "col_1": "ERC-4626",
+      "col_2": "https://eips.ethereum.org/EIPS/eip-4626",
+      "col_3": "Standard interface for tokenized vaults, commonly used by DeFi applications to represent shares in an underlying asset strategy.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f32af25c-f698-8258-9d26-01396428c90d",
+      "col_1": "ERC-1155",
+      "col_2": "https://eips.ethereum.org/EIPS/eip-1155",
+      "col_3": "Multi-token standard supporting fungible, non-fungible, and semi-fungible assets through a shared contract interface.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "340af25c-f698-82d0-8a04-81c17e8f6b34",
+      "col_1": "ERC-721",
+      "col_2": "https://eips.ethereum.org/EIPS/eip-721",
+      "col_3": "Standard for non-fungible tokens (NFTs), where each token has a distinct identity and ownership record.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4d3af25c-f698-8210-af18-8121a605f8b1",
+      "col_1": "ERC-20",
+      "col_2": "https://eips.ethereum.org/EIPS/eip-20",
+      "col_3": "Standard interface for fungible tokens on Ethereum and compatible EVM networks, defining common functions for balances, transfers, and allowances.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "843af25c-f698-8237-9caf-01238de6b796",
+      "col_1": "Ethereum Improvement Proposals (EIPs)",
+      "col_2": "https://eips.ethereum.org/",
+      "col_3": "Official catalog of Ethereum standards and proposals, including ERC token standards, interfaces, and application-level specifications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

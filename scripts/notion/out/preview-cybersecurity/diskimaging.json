@@ -1,0 +1,98 @@
+{
+  "slug": "diskimaging",
+  "notionId": "4adaf25c-f698-823c-86d3-01bb2cd8007b",
+  "dbId": "29eaf25c-f698-823d-a29b-0194989f7a6a",
+  "pageId": "33df05b0-3c8b-40a7-b6b2-fe51db0587d2",
+  "pageTitle": "Disk Imaging & Acquisition",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 5,
+      "total": 5,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "392af25c-f698-837a-84c5-0167b5210a94",
+      "col_1": "Guymager",
+      "col_2": "https://guymager.sourceforge.io/",
+      "col_3": "Open-source graphical disk-imaging tool for Linux, supporting forensic image formats and hash calculation during acquisition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3beaf25c-f698-8391-86bc-81b24be6c7a3",
+      "col_1": "dc3dd",
+      "col_2": "https://github.com/dfirfpi/dc3dd",
+      "col_3": "Forensic imaging utility based on dd, with features such as hashing, progress reporting, detailed logging, and handling read errors.\n\ndc3.mil",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "595af25c-f698-8375-bffd-01c19bef4d9e",
+      "col_1": "ewfacquire (libewf)",
+      "col_2": "https://github.com/libyal/libewf",
+      "col_3": "Command-line acquisition tool for creating Expert Witness Format (EWF/E01) images, including associated metadata and acquisition options.\n\nLinux man page\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11daf25c-f698-823a-86f0-8192fb3d746c",
+      "col_1": "GNU dd",
+      "col_2": "https://www.gnu.org/software/coreutils/manual/html_node/dd-invocation.html",
+      "col_3": "Standard command-line utility for copying data from storage devices or files into image files. Flexible but requires care when specifying source and destination devices.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "135af25c-f698-8341-bdb9-0140a8951b63",
+      "col_1": "FTK Imager",
+      "col_2": "https://www.exterro.com/ftk-imager",
+      "col_3": "Free forensic imaging and preview tool for acquiring storage evidence, creating forensic images, and calculating hashes to help verify evidence integrity.\n\ndc3.mil",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

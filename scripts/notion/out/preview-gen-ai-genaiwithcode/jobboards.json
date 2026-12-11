@@ -1,0 +1,229 @@
+{
+  "slug": "jobboards",
+  "notionId": "d15af25c-f698-8381-a696-815c3b01a7f9",
+  "dbId": "89eaf25c-f698-82bd-9470-01111e6a8b05",
+  "pageId": "356a7e73-4a6e-4d40-b7ac-106e44110c8e",
+  "pageTitle": "Job Boards ( Remote | Hybrid | On-site )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 10 chars",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 23,
+      "total": 23,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "243af25c-f698-8363-9e36-01490f9ead06",
+      "col_1": "Reed",
+      "col_2": "https://www.reed.co.uk",
+      "col_3": "UK job board featuring AI developers, machine learning engineers, data scientists, and Generative AI specialists.",
+      "targetCountries": "GB, US"
+    },
+    {
+      "id": "96caf25c-f698-8294-bf43-01ed8829172d",
+      "col_1": "LinkedIn Job Board",
+      "col_2": "https://www.linkedin.com/jobs",
+      "col_3": "Worldwide jobs in AI engineering, machine learning, deep learning, Generative AI, large language models (LLMs), and AI research.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "36daf25c-f698-82f8-8c3b-81cede501137",
+      "col_1": "Wellfound (formerly AngelList)",
+      "col_2": "https://wellfound.com",
+      "col_3": "Startup jobs in AI engineering, Generative AI, machine learning, and AI-powered products, often with remote options and equity opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "143af25c-f698-8202-ac9f-819d9453be12",
+      "col_1": "JustRemote",
+      "col_2": "https://justremote.co",
+      "col_3": "Remote opportunities in AI engineering, machine learning, Generative AI development, and AI-powered applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88aaf25c-f698-835c-a0f4-01cccec4ad97",
+      "col_1": "Welcome To The Jungle",
+      "col_2": "https://www.welcometothejungle.com/en",
+      "col_3": "International opportunities in AI engineering, machine learning, Generative AI, data science, and AI product development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06eaf25c-f698-835e-83c6-81132d432b1c",
+      "col_1": "JobServe",
+      "col_2": "https://jobserve.com/in/en/Job-Search/",
+      "col_3": "IT job board featuring AI development, machine learning, data science, and Generative AI opportunities, particularly in the UK.",
+      "targetCountries": "GB"
+    },
+    {
+      "id": "678af25c-f698-82f5-995a-811a37913590",
+      "col_1": "We Work Remotely",
+      "col_2": "https://weworkremotely.com",
+      "col_3": "Remote jobs for AI engineers, machine learning specialists, Generative AI developers, and LLM application engineers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cc1af25c-f698-83d0-9c6a-8144b011aafe",
+      "col_1": "Instahyre",
+      "col_2": "https://www.instahyre.com/search-jobs",
+      "col_3": "Indian hiring platform for AI engineers, machine learning developers, data scientists, and Generative AI specialists.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8a6af25c-f698-8206-ba33-0141993c2e33",
+      "col_1": "Seek",
+      "col_2": "https://au.seek.com",
+      "col_3": "Australian job board featuring artificial intelligence, machine learning, data science, and Generative AI development roles.",
+      "targetCountries": "AU"
+    },
+    {
+      "id": "794af25c-f698-82bd-b57f-01b342b607e9",
+      "col_1": "Indeed",
+      "col_2": "http://www.indeed.com",
+      "col_3": "General job board featuring AI development, machine learning, data science, Generative AI, and AI research roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82caf25c-f698-83e3-bbd7-81fdea3a1d61",
+      "col_1": "Remotive",
+      "col_2": "https://remotive.com/remote-jobs",
+      "col_3": "Remote opportunities in AI engineering, machine learning, Generative AI, data science, and LLM application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5c4af25c-f698-8228-8eb3-811fcfdd75e7",
+      "col_1": "Glassdoor",
+      "col_2": "https://www.glassdoor.com/Job/index.htm",
+      "col_3": "AI jobs with company reviews, salary data, and interview insights across artificial intelligence, machine learning, and Generative AI roles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c4af25c-f698-8269-aa5e-81a01b0ad819",
+      "col_1": "Remote.co",
+      "col_2": "https://remote.co/remote-jobs",
+      "col_3": "Remote AI jobs in machine learning, Generative AI, AI research, and intelligent application development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c6caf25c-f698-82cc-b972-81bc058c2f37",
+      "col_1": "Dice",
+      "col_2": "https://www.dice.com/jobs",
+      "col_3": "Tech job board featuring AI engineering, machine learning, deep learning, and Generative AI development roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "577af25c-f698-830c-b3d0-81a4ead61582",
+      "col_1": "AI Jobs",
+      "col_2": "https://aijobs.ai/",
+      "col_3": "Specialized job board for discovering artificial intelligence, machine learning, deep learning, Generative AI, LLM, and AI research opportunities worldwide.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50caf25c-f698-8310-993c-81b29fb7015c",
+      "col_1": "Remote Rocketship",
+      "col_2": "http://remoterocketship.com",
+      "col_3": "Remote AI jobs in machine learning, Generative AI applications, LLM development, and artificial intelligence infrastructure.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "860af25c-f698-831c-b847-0108aaff43f4",
+      "col_1": "BuiltIn",
+      "col_2": "https://builtin.com/jobs",
+      "col_3": "US tech job board featuring artificial intelligence, machine learning, Generative AI, and AI engineering roles.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "df4af25c-f698-839c-a058-018257c1435e",
+      "col_1": "HiringCafe",
+      "col_2": "https://hiringcafe.com/",
+      "col_3": "Job discovery platform for finding AI engineering, machine learning, Generative AI, and AI research roles across remote, hybrid, and on-site positions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "419af25c-f698-8205-a899-01c862e92f0d",
+      "col_1": "Remote Ok",
+      "col_2": "https://remoteok.com/remote-devops-jobs",
+      "col_3": "Remote jobs in AI engineering, machine learning, Generative AI development, and AI-powered software applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "826af25c-f698-8293-a415-017612406a94",
+      "col_1": "Braintrust",
+      "col_2": "https://app.usebraintrust.com/jobs",
+      "col_3": "Talent network for AI developers, machine learning engineers, and Generative AI specialists seeking freelance and contract projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eeeaf25c-f698-82e3-b7cf-01dc65782af8",
+      "col_1": "Simplyhired",
+      "col_2": "https://www.simplyhired.com/",
+      "col_3": "Job search platform for discovering AI engineering, machine learning, data science, Generative AI, and AI research opportunities.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e48af25c-f698-82af-9a39-017dfbce122f",
+      "col_1": "Naukri",
+      "col_2": "https://www.naukri.com/",
+      "col_3": "Indian job board featuring AI engineering, machine learning, data science, Generative AI, and LLM development roles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e40af25c-f698-8332-a2e5-81c8797cedad",
+      "col_1": "Arc",
+      "col_2": "https://arc.dev/remote-jobs",
+      "col_3": "Remote talent platform offering freelance and contract opportunities for AI engineers, machine learning engineers, and Generative AI developers.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

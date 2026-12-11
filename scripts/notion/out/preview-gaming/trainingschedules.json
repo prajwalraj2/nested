@@ -1,0 +1,119 @@
+{
+  "slug": "trainingschedules",
+  "notionId": "8bfaf25c-f698-8238-98a3-811a86f358c5",
+  "dbId": "165af25c-f698-83e8-a85e-0129e41f1260",
+  "pageId": "a947891a-7d6f-475c-9b34-538422622848",
+  "pageTitle": "Training Schedules & Goal Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "920af25c-f698-83ac-9c38-81d205bd1094",
+      "col_1": "Toggl Track",
+      "col_2": "https://toggl.com/track/",
+      "col_3": "Log time spent on deliberate practice, replay analysis, team scrims, and other development activities. Time tracking is useful for understanding practice allocation, not measuring skill by itself.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7bdaf25c-f698-8309-9ae5-0160ad3da535",
+      "col_1": "Formation",
+      "col_2": "https://formation.esports-tools.com/",
+      "col_3": "Team calendars, practice and scrim scheduling, player availability, attendance tracking, and team-level performance summaries. Formation+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c5af25c-f698-8366-9f50-01438f1808d7",
+      "col_1": "Google Calendar",
+      "col_2": "https://calendar.google.com/",
+      "col_3": "Schedule warm-ups, ranked sessions, scrims, VOD reviews, team meetings, and recovery breaks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7d1af25c-f698-8361-9d8b-81a475a1b276",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.so/",
+      "col_3": "Build individual development plans, daily practice logs, weekly goals, review notes, and progress dashboards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ed8af25c-f698-83d5-8a33-81337d104fa8",
+      "col_1": "Google Tasks",
+      "col_2": "https://tasks.google.com/",
+      "col_3": "Maintain daily and weekly practice checklists, including drills, review tasks, and preparation for upcoming matches.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "634af25c-f698-8330-aaee-01c050dc520b",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Organize training into stages such as planned, in progress, needs review, and completed. Useful for coaches assigning work to players.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "014af25c-f698-835d-af35-81b27a16102c",
+      "col_1": "Google Sheets",
+      "col_2": "https://sheets.google.com/",
+      "col_3": "Track rank changes, scrim results, aim-training scores, recurring mistakes, attendance, and measurable improvement goals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c7daf25c-f698-823b-8c06-81fc111e2c3a",
+      "col_1": "Todoist",
+      "col_2": "https://todoist.com/",
+      "col_3": "Set recurring individual practice tasks and reminders for players who need a straightforward training routine.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

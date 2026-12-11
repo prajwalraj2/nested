@@ -1,0 +1,117 @@
+{
+  "slug": "cvlibraries",
+  "notionId": "420af25c-f698-8020-805e-da036b3ef70a",
+  "dbId": "1cfaf25c-f698-83f0-baa1-016b67ebe631",
+  "pageId": "4d98a7d4-5ad1-474c-b225-5b9c9148da24",
+  "pageTitle": "Computer Vision Libraries",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 7 values are URLs",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 7,
+      "total": 7,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0b4af25c-f698-8293-9be9-01949778bb0b",
+      "col_1": "TensorFlow Lite / LiteRT",
+      "col_2": "https://ai.google.dev/edge/litert",
+      "col_3": "Framework for deploying machine-learning models on edge devices, including mobile hardware. Useful for on-device vision inference where latency and offline operation matter.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "69daf25c-f698-82b0-b1b3-0116caa0f670",
+      "col_1": "OpenCV",
+      "col_2": "https://opencv.org/",
+      "col_3": "Widely used computer vision library for image processing, feature detection, camera calibration, optical flow, and visual tracking. A strong starting point for custom AR vision pipelines.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c46af25c-f698-83ed-8b74-0115b30fc0e4",
+      "col_1": "ONNX Runtime",
+      "col_2": "https://onnxruntime.ai/",
+      "col_3": "Runs compatible machine-learning models across supported platforms and hardware. Helps developers integrate object detection, segmentation, and other vision models into XR applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "629af25c-f698-8383-9c06-014f530c7281",
+      "col_1": "OpenVINO",
+      "col_2": "https://docs.openvino.ai/",
+      "col_3": "Toolkit for optimizing and deploying AI inference on supported hardware. Useful when XR applications need efficient, low-latency computer vision models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "95faf25c-f698-827f-8441-015963038ef7",
+      "col_1": "PyTorch",
+      "col_2": "https://pytorch.org/",
+      "col_3": "Machine-learning framework for developing, training, and adapting computer vision models before deploying them into an application pipeline.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "cddaf25c-f698-828e-8ba3-010ef08d8634",
+      "col_1": "Kornia",
+      "col_2": "https://kornia.readthedocs.io/",
+      "col_3": "Differentiable computer vision library built on PyTorch, with geometric vision, image transformations, feature detection, and camera-related operations. Particularly useful for research and custom vision workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "805af25c-f698-821c-85b4-81ae6e10208c",
+      "col_1": "Google MediaPipe",
+      "col_2": "https://ai.google.dev/edge/mediapipe/solutions/guide",
+      "col_3": "Provides ready-made perception pipelines for tasks such as hand, face, pose, and object detection. Useful for adding real-time vision features to mobile, web, and other applications.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

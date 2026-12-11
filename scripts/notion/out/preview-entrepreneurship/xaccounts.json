@@ -1,0 +1,356 @@
+{
+  "slug": "xaccounts",
+  "notionId": "41caf25c-f698-802d-9f2b-ef654e1c7095",
+  "dbId": "a6caf25c-f698-820f-a1cf-0145d122f93a",
+  "pageId": "f0eb1594-ca66-495c-9581-0aef5d3792e7",
+  "pageTitle": "X Accounts & Communities",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 18 chars",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Type",
+      "notionName": "Type",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 34,
+      "total": 34,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "427af25c-f698-80f7-9984-fac95b0f6155",
+      "col_1": "First Round Capital",
+      "col_2": "https://x.com/firstround",
+      "col_3": "Account",
+      "col_4": "Publishes practical advice, founder interviews, company-building resources, and insights for early-stage startup teams.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "920af25c-f698-83b8-a971-0138fe42a951",
+      "col_1": "Sequoia Capital",
+      "col_2": "https://x.com/sequoia",
+      "col_3": "Account",
+      "col_4": "Shares investment perspectives, startup insights, founder resources, and developments from the venture capital ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ae5af25c-f698-83f3-92ff-01fbc2f4ecc3",
+      "col_1": "Techstars",
+      "col_2": "https://x.com/Techstars",
+      "col_3": "Account",
+      "col_4": "Shares accelerator programmes, startup resources, founder stories, mentorship opportunities, and updates from its global network.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a4daf25c-f698-82ab-8929-819984513508",
+      "col_1": "Startup Grind",
+      "col_2": "https://x.com/StartupGrind",
+      "col_3": "Account",
+      "col_4": "Publishes founder stories, startup events, entrepreneurial insights, and networking opportunities through its global startup community.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "932af25c-f698-8399-97aa-0196e00e5cb5",
+      "col_1": "Paul Graham",
+      "col_2": "https://x.com/paulg",
+      "col_3": "Account",
+      "col_4": "Shares essays and insights on startups, entrepreneurship, technology, investing, and building successful companies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "08eaf25c-f698-8354-a449-8112eb0db752",
+      "col_1": "Y Combinator",
+      "col_2": "https://x.com/ycombinator",
+      "col_3": "Account",
+      "col_4": "Shares startup advice, founder resources, accelerator updates, funding insights, and developments from the global startup ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "619af25c-f698-83fb-8e54-01d65cffcff0",
+      "col_1": "National Federation of Independent Business",
+      "col_2": "https://x.com/NFIB",
+      "col_3": "Account",
+      "col_4": "Represents small and independent businesses, sharing policy updates, advocacy efforts, and business-related insights in the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "8dfaf25c-f698-83d6-8bbf-011b7f1f7941",
+      "col_1": "U.S. Chamber",
+      "col_2": "https://x.com/USChamber",
+      "col_3": "Account",
+      "col_4": "Covers business policy, advocacy, economic developments, and resources relevant to businesses across the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "b6faf25c-f698-83be-b9cf-01fdfc70b803",
+      "col_1": "SCORE Mentor",
+      "col_2": "https://x.com/SCOREMentors",
+      "col_3": "Account",
+      "col_4": "Provides small-business mentoring resources, workshops, and practical guidance for entrepreneurs and business owners in the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "2a7af25c-f698-822a-a879-01925fd2986d",
+      "col_1": "U.S. Small Business Administration",
+      "col_2": "https://x.com/SBAgov",
+      "col_3": "Account",
+      "col_4": "Shares small-business guidance, government resources, funding information, training, and support programmes in the United States.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "988af25c-f698-8257-b253-817d508eb8cb",
+      "col_1": "ETtech",
+      "col_2": "https://x.com/ETtech",
+      "col_3": "Account",
+      "col_4": "Technology and startup news covering Indian companies, funding rounds, digital businesses, and the broader tech industry.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "205af25c-f698-823a-8a8b-0140e475506f",
+      "col_1": "Forbes India",
+      "col_2": "https://x.com/ForbesIndia",
+      "col_3": "Account",
+      "col_4": "Business and industry news, leadership insights, entrepreneur profiles, company developments, and market coverage from India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "1c4af25c-f698-82d7-bcf1-815634c74ab9",
+      "col_1": "NASSCOM Startups",
+      "col_2": "https://x.com/NASSCOMStartUps",
+      "col_3": "Account",
+      "col_4": "Updates on India's technology startup ecosystem, innovation programmes, industry initiatives, and opportunities for startups.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "0c9af25c-f698-82f0-b72c-0180da876192",
+      "col_1": "YourStory",
+      "col_2": "https://x.com/YourStoryCo",
+      "col_3": "Account",
+      "col_4": "Covers Indian startups, entrepreneurs, founder stories, funding news, and developments across the business ecosystem.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "f0daf25c-f698-8221-a630-01d1d0f2741e",
+      "col_1": "Startup India",
+      "col_2": "https://x.com/startupindia",
+      "col_3": "Account",
+      "col_4": "Official Startup India account sharing government initiatives, startup ecosystem updates, programmes, events, and opportunities for Indian entrepreneurs.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7aaaf25c-f698-82ec-8957-0157c51f0841",
+      "col_1": "build in community",
+      "col_2": "https://x.com/i/communities/1521855238277414913",
+      "col_3": "Community",
+      "col_4": "Title not provided, so the topic is unknown",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "199af25c-f698-8271-a857-0188fefc9411",
+      "col_1": "Startup Club",
+      "col_2": "https://x.com/i/communities/1900346497369333789",
+      "col_3": "Community",
+      "col_4": "Club-style community for startup people to connect and share",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b1af25c-f698-827e-8f48-815b74f6236e",
+      "col_1": "Startup founders & friends",
+      "col_2": "https://x.com/i/communities/1498737511241158657",
+      "col_3": "Community",
+      "col_4": "Connect with startup founders and their peers to discuss entrepreneurship, share experiences, and build professional relationships.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1d7af25c-f698-83a2-b39b-8165cca1c83a",
+      "col_1": "The Startup Circle",
+      "col_2": "https://x.com/i/communities/1828035183871725846",
+      "col_3": "Community",
+      "col_4": "Peer circle for startup founders to network and exchange ideas",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dedaf25c-f698-83a3-aaf4-81036ebabad4",
+      "col_1": "Startup Insights",
+      "col_2": "https://x.com/i/communities/1557330294436696066",
+      "col_3": "Community",
+      "col_4": "Share perspectives on startup strategies, business models, funding, product development, and entrepreneurial trends.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca7af25c-f698-8255-ad1f-8149b443ca8e",
+      "col_1": "Innovation & Startup News",
+      "col_2": "https://x.com/i/communities/1692917116188455238",
+      "col_3": "Community",
+      "col_4": "News and updates on innovation and the startup world",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "bfcaf25c-f698-83aa-8e29-01c1b7f79ee5",
+      "col_1": "SOY STARTUP",
+      "col_2": "https://x.com/i/communities/1733838276945973469",
+      "col_3": "Community",
+      "col_4": "Startup-focused community (exact focus unclear from the name)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "11eaf25c-f698-8296-9408-81147de6bfe0",
+      "col_1": "Startup & Small Business!",
+      "col_2": "https://x.com/i/communities/1863596106179072180",
+      "col_3": "Community",
+      "col_4": "Exchange ideas and experiences related to small business ownership, entrepreneurship, startup development, and business growth.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "504af25c-f698-83b2-91a0-017a22eee0f6",
+      "col_1": "Startup Specialists Network",
+      "col_2": "https://x.com/i/communities/1509862638792052736",
+      "col_3": "Community",
+      "col_4": "Network of specialists and service providers working with startups",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39caf25c-f698-8253-959f-011bdc61233c",
+      "col_1": "Business Networking Club",
+      "col_2": "https://x.com/i/communities/2000137229327532160",
+      "col_3": "Community",
+      "col_4": "General business networking and connections",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f2caf25c-f698-8398-987c-0136fec98021",
+      "col_1": "Business Owners & Entrepreneur",
+      "col_2": "https://x.com/i/communities/1598630196323688448",
+      "col_3": "Community",
+      "col_4": "Community for business owners and entrepreneurs to connect",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "06eaf25c-f698-8252-8c0b-816cd92aeb29",
+      "col_1": "The Millionaire Secrets",
+      "col_2": "https://x.com/i/communities/1736307086017908862",
+      "col_3": "Community",
+      "col_4": "Wealth-building and money-mindset content (likely)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "340af25c-f698-82f2-9286-01fa7e574e44",
+      "col_1": "Entrepreneur Ecosystem",
+      "col_2": "https://x.com/i/communities/1549582978627637248",
+      "col_3": "Community",
+      "col_4": "Entrepreneurs, founders, and supporters in one network",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "82aaf25c-f698-8362-9b0c-819f3d87624b",
+      "col_1": "Web3 Startup Analytics",
+      "col_2": "https://x.com/i/communities/1910972484549067167",
+      "col_3": "Community",
+      "col_4": "Discuss Web3 startups, blockchain business models, analytics, and emerging opportunities in the decentralized technology ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b07af25c-f698-8336-88f0-013cc4279c46",
+      "col_1": "Tech Founders",
+      "col_2": "https://x.com/i/communities/1824090181827457380",
+      "col_3": "Community",
+      "col_4": "Community for founders of technology companies",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afdaf25c-f698-82fe-9a89-01d01cec5137",
+      "col_1": "Startup Tech Network",
+      "col_2": "https://x.com/i/communities/1855089795023745531",
+      "col_3": "Community",
+      "col_4": "Networking for tech startups and their founders",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0aeaf25c-f698-83f2-8231-01351e1427d3",
+      "col_1": "Startup Fast",
+      "col_2": "https://x.com/i/communities/1879089444571299878",
+      "col_3": "Community",
+      "col_4": "Likely focused on launching and growing startups quickly",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98baf25c-f698-8270-91a6-0106b46d174f",
+      "col_1": "Bootstrapped Startup Founders",
+      "col_2": "https://x.com/i/communities/1725580569633829064",
+      "col_3": "Community",
+      "col_4": "Founders building self-funded startups without outside investment",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d6af25c-f698-82a8-9dd3-814d916f4515",
+      "col_1": "Startup Community",
+      "col_2": "https://x.com/i/communities/1471580197908586507",
+      "col_3": "Community",
+      "col_4": "General community for startup founders and enthusiasts",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

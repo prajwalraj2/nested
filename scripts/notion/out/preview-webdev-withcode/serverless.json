@@ -1,0 +1,152 @@
+{
+  "slug": "serverless",
+  "notionId": "421af25c-f698-8035-aea9-cc4175ab40f8",
+  "dbId": "00eaf25c-f698-8247-ac1d-8192ef0a4aae",
+  "pageId": "ea717360-4fce-4432-9725-f3621a15294a",
+  "pageTitle": "Serverless & Edge Computing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 15 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "2daaf25c-f698-837f-972b-013e2cdba5ad",
+      "col_1": "Knative",
+      "col_2": "https://knative.dev/",
+      "col_3": "Open-source platform for building serverless workloads on Kubernetes, including request-driven services and event-based processing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56daf25c-f698-8395-8534-814552ba320f",
+      "col_1": "IBM Code Engine",
+      "col_2": "https://www.ibm.com/products/code-engine",
+      "col_3": "Runs containerized applications, jobs, and functions on a managed serverless platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5a6af25c-f698-823b-afb8-0113dc399a0a",
+      "col_1": "Tencent EdgeOne Pages",
+      "col_2": "https://edgeone.ai/",
+      "col_3": "Edge-oriented deployment platform for web projects, with hosting and server-side capabilities depending on supported runtimes and regions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f49af25c-f698-8226-8956-011c4932ddea",
+      "col_1": "Akamai EdgeWorkers",
+      "col_2": "https://www.akamai.com/products/edgeworkers",
+      "col_3": "Executes lightweight JavaScript at Akamai's edge to customize requests and responses before they reach origin infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "25eaf25c-f698-8314-8421-014b31da5383",
+      "col_1": "Fastly Compute",
+      "col_2": "https://www.fastly.com/products/compute",
+      "col_3": "Runs application logic at the edge, close to end users, for request handling, personalization, and low-latency services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "94baf25c-f698-83f8-b5ed-01c992642166",
+      "col_1": "Deno Deploy",
+      "col_2": "https://deno.com/deploy",
+      "col_3": "Deploys JavaScript, TypeScript, and server-side applications on Deno's managed runtime and deployment platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2bdaf25c-f698-82c5-a3ad-81693e9026fc",
+      "col_1": "Azure Functions",
+      "col_2": "https://azure.microsoft.com/products/functions",
+      "col_3": "Runs event-driven code using triggers and bindings for HTTP, queues, timers, and other services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2abaf25c-f698-822b-8ee0-8150f87d6151",
+      "col_1": "Google Cloud Functions",
+      "col_2": "https://cloud.google.com/functions",
+      "col_3": "Provides event-driven functions for HTTP requests, scheduled tasks, and integrations with Google Cloud services; now presented within Google's Cloud Run functions offering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c22af25c-f698-83e6-80a2-01c90b62d613",
+      "col_1": "Netlify Functions",
+      "col_2": "https://docs.netlify.com/build/functions/overview/",
+      "col_3": "Adds server-side functionality and API endpoints to applications deployed on Netlify.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b6baf25c-f698-8345-b416-01e1334a9ab3",
+      "col_1": "Vercel Functions",
+      "col_2": "https://vercel.com/docs/functions",
+      "col_3": "Runs backend functions alongside deployed frontend and Next.js applications, with framework integration and managed scaling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b0af25c-f698-8265-909e-01fa556a67d0",
+      "col_1": "Cloudflare Workers",
+      "col_2": "https://workers.cloudflare.com/",
+      "col_3": "Runs JavaScript, TypeScript, and WebAssembly code across Cloudflare's global network for APIs, middleware, and edge applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "569af25c-f698-834a-b185-81aeb7e9a2b6",
+      "col_1": "AWS Lambda",
+      "col_2": "https://aws.amazon.com/lambda/",
+      "col_3": "Runs functions in response to HTTP requests, events, schedules, and changes in other AWS services.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

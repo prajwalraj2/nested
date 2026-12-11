@@ -1,0 +1,152 @@
+{
+  "slug": "noisereduction",
+  "notionId": "7e7af25c-f698-8348-9154-01cbe071c960",
+  "dbId": "db6af25c-f698-83f5-8bbf-011883cb7eb7",
+  "pageId": "c36949c5-7a61-4460-a51f-5ed944983baf",
+  "pageTitle": "Noise Reduction Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 19 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "516af25c-f698-8384-8bb1-01d207c01c87",
+      "col_1": "NVIDIA Broadcast",
+      "col_2": "https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-app/",
+      "col_3": "AI-assisted microphone noise and room-echo reduction on supported NVIDIA hardware.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "777af25c-f698-8316-9aa4-81d8aa0d3a39",
+      "col_1": "Krisp",
+      "col_2": "https://krisp.ai/",
+      "col_3": "Real-time noise cancellation useful when capturing interviews, remote recordings, or voiceovers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a4af25c-f698-82a6-9150-81fbf9d845a2",
+      "col_1": "Auphonic",
+      "col_2": "https://auphonic.com/",
+      "col_3": "Automated audio post-production with noise and level processing for speech-oriented recordings.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "35daf25c-f698-8316-a7ee-015c3803491d",
+      "col_1": "Supertone Clear",
+      "col_2": "https://www.supertone.ai/clear",
+      "col_3": "AI-powered dialogue cleanup for reducing noise and reverberation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "353af25c-f698-82e4-9b7d-817e1ea55dcb",
+      "col_1": "Waves Clarity Vx Pro",
+      "col_2": "https://www.waves.com/plugins/clarity-vx-pro",
+      "col_3": "More advanced dialogue-isolation controls for demanding production workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9a3af25c-f698-83eb-b8d2-810da4785cae",
+      "col_1": "Waves Clarity Vx",
+      "col_2": "https://www.waves.com/plugins/clarity-vx",
+      "col_3": "AI-assisted plugin designed to separate speech from background noise.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5ffaf25c-f698-82c2-9f35-010c24c6b064",
+      "col_1": "Acon Digital Restoration Suite",
+      "col_2": "https://acondigital.com/products/restoration-suite/",
+      "col_3": "Plugin suite for reducing noise, clicks, hum, and other recording defects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b9af25c-f698-8269-a04d-0108391ae2e6",
+      "col_1": "DaVinci Resolve Fairlight",
+      "col_2": "https://www.blackmagicdesign.com/products/davinciresolve/fairlight",
+      "col_3": "Audio post-production environment with noise-reduction options depending on version and edition.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e68af25c-f698-82f1-ad7b-01d77281fa1e",
+      "col_1": "Adobe Audition Noise Reduction",
+      "col_2": "https://www.adobe.com/products/audition.html",
+      "col_3": "Noise-reduction and restoration features for cleaning recorded audio.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "358af25c-f698-83a8-9631-81b937103344",
+      "col_1": "Goyo Voice Separator",
+      "col_2": "https://goyo.app/",
+      "col_3": "AI-based voice separation and cleanup tool; check current availability and compatibility before adopting it.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8a5af25c-f698-839c-8d66-011915b707b2",
+      "col_1": "iZotope RX",
+      "col_2": "https://www.izotope.com/en/products/rx.html",
+      "col_3": "Dedicated audio-restoration suite with spectral denoising and voice-noise reduction tools.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "382af25c-f698-825a-a063-019e31e7b4a2",
+      "col_1": "Adobe Podcast Enhance Speech",
+      "col_2": "https://podcast.adobe.com/enhance",
+      "col_3": "Web-based speech enhancement for improving the clarity of recorded dialogue.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

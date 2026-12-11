@@ -1,0 +1,228 @@
+{
+  "slug": "podcasts",
+  "notionId": "f01af25c-f698-83f4-9466-01019afb1418",
+  "dbId": "df9af25c-f698-82d7-80dd-010d0a931c27",
+  "pageId": "357a3473-49d6-4ada-9de5-3e5b24bda1ce",
+  "pageTitle": "Podcasts",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 32 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "URL",
+      "notionName": "URL",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Podcast Name",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "a6eaf25c-f698-82ca-8d5c-019eaacf1151",
+      "col_1": "The Pomp Podcast",
+      "col_2": "https://podcasts.apple.com/us/podcast/the-pomp-podcast/id1434060078",
+      "col_3": "English",
+      "col_4": "Host Anthony \"Pomp\" talks to the most interesting people in business, finance, and Bitcoin. From billionaires to cultural icons, Pomp helps you get smarter every day.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "79daf25c-f698-83ef-b1c0-01264a8eff77",
+      "col_1": "Epicenter",
+      "col_2": "https://epicenter.tv/",
+      "col_3": "English",
+      "col_4": "A podcast covering all aspects of blockchain, cryptocurrencies, and decentralized technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "73faf25c-f698-8311-83ca-8116f0475e78",
+      "col_1": "Unchained",
+      "col_2": "https://unchainedcrypto.com/podcasts/",
+      "col_3": "English",
+      "col_4": "Hosted by Laura Shin, this podcast features top industry professionals discussing the latest trends in blockchain.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a3baf25c-f698-8324-bc75-01abd47524c9",
+      "col_1": "Stephan Livera Podcast",
+      "col_2": "https://stephanlivera.com/",
+      "col_3": "English",
+      "col_4": "Bitcoin-focused technical and economic discussions covering protocol development, Lightning, privacy, mining, security, and Bitcoin infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "580af25c-f698-8307-9333-018be23ebc2f",
+      "col_1": "Saket Modi Explains Behind the Scenes of Blockchain, Web3, Crypto World",
+      "col_2": "https://www.youtube.com/watch?v=b_EUd9Mhk1g",
+      "col_3": "English",
+      "col_4": "In this podcast, Saket Modi Explains Behind the Scenes of Blockchain, Web3, Crypto World",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "179af25c-f698-8203-b0c6-81cb7f00addd",
+      "col_1": "What Bitcoin Did",
+      "col_2": "https://www.whatbitcoindid.com/",
+      "col_3": "English",
+      "col_4": "Long-form Bitcoin discussions covering protocol development, scaling, security, cryptography, self-custody, and the technical evolution of Bitcoin.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a93af25c-f698-82d2-b4c7-01dee9403970",
+      "col_1": "How to be a Blockchain Developer in India",
+      "col_2": "https://www.youtube.com/watch?v=U6WO8oEhFwA",
+      "col_3": "Hindi",
+      "col_4": "The video contains all the information one needs to know, to understand about the scope of Blockchain Development in India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "a67af25c-f698-82d4-b755-812d3372ba4e",
+      "col_1": "DevNTell",
+      "col_2": "https://www.devntell.com/",
+      "col_3": "English",
+      "col_4": "Builder-focused Web3 and AI podcast featuring developers and founders demonstrating products and discussing smart contracts, infrastructure, ZK, DeFi, payments, and open source. (DevNTell)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dbdaf25c-f698-836d-8fd9-01b0609be344",
+      "col_1": "How to Become a Blockchain Developer in 2022",
+      "col_2": "https://www.youtube.com/watch?v=6SGbc8eJzEY",
+      "col_3": "English",
+      "col_4": "The video contains all the information one needs to know, to understand about the scope of Blockchain Development in India. Shivam is currently a blockchain developer at Polygon (previously Matic)",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d39af25c-f698-822f-aa31-81861d85aaa0",
+      "col_1": "Hashing It Out",
+      "col_2": "https://cointelegraph.com/podcasts/hashing-it-out",
+      "col_3": "English",
+      "col_4": "Web3-focused conversations with developers, founders, researchers, and industry participants covering blockchain technology and ecosystem development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "477af25c-f698-8360-b674-010a00845cf0",
+      "col_1": "Blockchain Developer in 2024 | Full Roadmap | Career in Blockchain Technology",
+      "col_2": "https://youtu.be/1Mfdlqm9cTk?si=dhdYtLP54whOaxnp",
+      "col_3": "Hindi",
+      "col_4": "In this video Shivangi Tiwari have discussed about complete  roadmap of how to be a Blockchain Developer in 2024. The discussion revolves around how you can start your career in the field of blockchain technology , what resources you should follow, how to prepare for interviews, how to apply for internships and job and much more.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "cfbaf25c-f698-828d-beb1-815a6c0516e5",
+      "col_1": "Bell Curve",
+      "col_2": "https://blockworks.co/podcast/bellcurve",
+      "col_3": "English",
+      "col_4": "Technical and research-oriented conversations around crypto infrastructure, protocol design, DeFi, token economics, and emerging blockchain systems.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "885af25c-f698-830a-af98-015e780ea7d5",
+      "col_1": "BLOCKCHAIN Developer Roadmap 2024 | Web3 and Jobs?",
+      "col_2": "https://youtu.be/TompGjZ9Jo4?si=Pv42MblV7cSv4oqB",
+      "col_3": "English",
+      "col_4": "In this video Arsh Goyal interview Bandhul Bansal founder of ICP Hub India Crewsphere who has been in this field. They had conversation about various trends in Blockchain Industry and how can anyone become a Blockchain/Web3 developer in 2024.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "658af25c-f698-8257-8da4-01b06d310c21",
+      "col_1": "Bankless",
+      "col_2": "https://www.bankless.com/podcast",
+      "col_3": "English",
+      "col_4": "Ethereum and Web3 discussions covering DeFi, protocols, governance, scaling, infrastructure, and the broader decentralized ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5edaf25c-f698-82c4-b1e2-81f17514624b",
+      "col_1": "How Pratham Prasoon got a $100K Remote Job Without Going To College",
+      "col_2": "https://youtu.be/3eJEAgZZKi8?si=S_4X5pr-x4XQxSQe",
+      "col_3": "English",
+      "col_4": "In this video, Sukhad Anand talk to Pratham Prasoon who is a 19 year old and a self taught developer. He learned ML and blockchain by himself and is now working at a blockchain startup earning a good amount of money.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "c49af25c-f698-83f4-8100-01988f38c0a2",
+      "col_1": "Zero Knowledge Podcast",
+      "col_2": "https://zeroknowledge.fm/",
+      "col_3": "English",
+      "col_4": "Deep technical discussions on zero-knowledge proofs, cryptography, distributed systems, privacy, proving systems, and decentralized infrastructure. It remains actively updated in 2026. (ZK PODCAST)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4b0af25c-f698-820b-b454-012a2ac65073",
+      "col_1": "How to earn money as blockchain developer",
+      "col_2": "https://www.youtube.com/watch?v=_hcnmFhwUNA",
+      "col_3": "Hindi",
+      "col_4": "In this video, Ayush is  interviewing Ali Solanki who is a blockchain developer, YouTuber, and content creator. He talks about his complete journey of being a blockchain developer and also he shared a roadmap for blockchain developers to earn money as a freelancer.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2a2af25c-f698-8321-b2de-012d66e72f4b",
+      "col_1": "Meet Blockchain Developer! Salary, Roadmap & Career!",
+      "col_2": "https://www.youtube.com/watch?v=emEwC-OJXgM",
+      "col_3": "English",
+      "col_4": "Meet the blockchain developer roadmap.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 11
+}

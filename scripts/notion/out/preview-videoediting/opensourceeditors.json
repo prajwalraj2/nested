@@ -1,0 +1,110 @@
+{
+  "slug": "opensourceeditors",
+  "notionId": "8c6af25c-f698-8393-82fe-8192333dbbc3",
+  "dbId": "e2eaf25c-f698-8336-adfe-01eb0e3ce554",
+  "pageId": "3989e5f7-e453-4034-bfcd-b6fc8b2d1931",
+  "pageTitle": "Open-Source Video Editors ( Free Editors )",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full Link",
+      "notionName": "Full Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "0a0af25c-f698-8213-b848-0162cca196ab",
+      "col_1": "Shotcut",
+      "col_2": "https://shotcut.org/",
+      "col_3": "Open-source editor with broad format support and audio/video filters.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de8af25c-f698-837c-8b4e-0139f599f5f3",
+      "col_1": "Blender Video Sequence Editor",
+      "col_2": "https://www.blender.org/features/video-editing/",
+      "col_3": "Video editing tools integrated into Blender's wider 3D creation environment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "523af25c-f698-82b6-af69-01130964a150",
+      "col_1": "Avidemux",
+      "col_2": "https://avidemux.sourceforge.net/",
+      "col_3": "Open-source utility for simple cuts, filters, and encoding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3fdaf25c-f698-836a-8851-01c2fa538bcc",
+      "col_1": "OpenShot",
+      "col_2": "https://www.openshot.org/",
+      "col_3": "Open-source editor for basic timeline editing, titles, and transitions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "defaf25c-f698-8211-af0e-0165f12c5880",
+      "col_1": "Flowblade",
+      "col_2": "https://jliljebl.github.io/flowblade/",
+      "col_3": "Linux-focused open-source multitrack video editor.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b68af25c-f698-822b-b4c1-01a48d7d80d5",
+      "col_1": "Kdenlive",
+      "col_2": "https://kdenlive.org/",
+      "col_3": "Open-source multitrack editor with effects, transitions, and timeline tools.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,300 @@
+{
+  "slug": "courses",
+  "notionId": "ddeaf25c-f698-826b-ac19-818ff8f42f4b",
+  "dbId": "df0af25c-f698-8353-9b5b-01e65f0de16e",
+  "pageId": "21485691-d8ae-45f0-8584-b0f8a14c3074",
+  "pageTitle": "Courses",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Course Name",
+      "notionName": "Course Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 35 chars",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Pricing",
+      "notionName": "Pricing",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 3 distinct",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 27,
+      "total": 27,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "f52af25c-f698-8399-a1a8-01c80194c0a9",
+      "col_1": "iOS Development for Creative Entrepreneurs Specialization",
+      "col_2": "https://www.coursera.org/specializations/ios-development",
+      "col_3": "Free to Audit",
+      "col_4": "Build a Foundation in iOS. Go from Objective-C novice to iOS app developer in just five courses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a21af25c-f698-829d-975d-81bd732bc6e2",
+      "col_1": "Build iOS Apps with SwiftUI",
+      "col_2": "https://www.codecademy.com/learn/paths/build-ios-apps-with-swiftui",
+      "col_3": "Paid Course",
+      "col_4": "Beginner skill path covering Swift, SwiftUI, Xcode, wireframing, projects, and App Store publishing. (Codecademy)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "339af25c-f698-8366-a180-01bb2688595d",
+      "col_1": "Swift Programming for Mobile App Development",
+      "col_2": "https://www.educative.io/courses/swift-programming-mobile-app",
+      "col_3": "Paid Course",
+      "col_4": "Swift is a modern and intuitive programming language that ranks among the top programming languages for mobile app development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b87af25c-f698-82da-8e9f-819e5fc2cc02",
+      "col_1": "Hacking with iOS",
+      "col_2": "https://www.hackingwithswift.com/store/hacking-with-ios",
+      "col_3": "Paid Course",
+      "col_4": "Practical beginner-to-intermediate course covering SwiftUI and UIKit through real-world projects. (Hacking with Swift)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b32af25c-f698-820b-8686-017fcd79c89a",
+      "col_1": "The Complete iOS 10 & Swift 3 Developer Course",
+      "col_2": "https://www.udemy.com/course/complete-ios-10-developer-course/",
+      "col_3": "Paid Course",
+      "col_4": "Learn iOS App Development by building 21 iOS apps using Swift 3 & Xcode 8. Includes free web hosting, assets & ebook.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0f0af25c-f698-8346-b1f6-81266ae837af",
+      "col_1": "Develop in Swift Tutorials",
+      "col_2": "https://developer.apple.com/tutorials/develop-in-swift/",
+      "col_3": "Free Course",
+      "col_4": "Apple's official learning resources for building apps with Swift and SwiftUI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "dc1af25c-f698-8283-ad0f-010e49e7c9dd",
+      "col_1": "iOS & Swift - The Complete iOS App Development Bootcamp",
+      "col_2": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "From Beginner to iOS App Developer with Just One Course! Fully Updated with a Comprehensive Module Dedicated to SwiftUI!",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "31caf25c-f698-8295-bf2d-0107b8e623af",
+      "col_1": "Developing Apps for iOS",
+      "col_2": "https://cs193p.stanford.edu/",
+      "col_3": "Free Course",
+      "col_4": "Course on iOS Development via Stanford University",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "854af25c-f698-8229-aedb-81312c0782f2",
+      "col_1": "iOS Dev Courses - Swift, SwiftUI, UIKit",
+      "col_2": "https://seanallen.teachable.com/",
+      "col_3": "Free to Audit",
+      "col_4": "Course catalog on Sean Allen's school featuring both free and paid courses covering Swift, SwiftUI, UIKit, and iOS development fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "e4aaf25c-f698-834a-a7f8-015ac9198d21",
+      "col_1": "Swift 5 iOS Application Developer Specialization",
+      "col_2": "https://www.coursera.org/specializations/swift-5-ios-app-developer",
+      "col_3": "Free to Audit",
+      "col_4": "This program is intended for anyone who wants to learn how to develop Apps using Swift and iOS. Through four courses, you will learn topics beginning with the absolute basics and ending with selling your apps on the app store.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c1faf25c-f698-8369-b1d8-81992126eb8e",
+      "col_1": "100 Days of SwiftUI",
+      "col_2": "https://www.hackingwithswift.com/100/swiftui",
+      "col_3": "Free Course",
+      "col_4": "This is a free collection of videos, tutorials, tests, and more, on Hacking with Swift, and all designed to help you learn SwiftUI effectively.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "71faf25c-f698-830b-b3db-81f2b14a2707",
+      "col_1": "Learn to code with Apple",
+      "col_2": "https://developer.apple.com/learn/",
+      "col_3": "Free to Audit",
+      "col_4": "Apple’s app development curriculum makes it easy for anyone to code in Swift just like the pros — whether it’s for a semester in school, for an industry-recognized credential, or to advance your skills.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "83eaf25c-f698-828e-b9e3-81df719126fe",
+      "col_1": "SwiftUI + SwiftData Masterclass - iOS App Development Swift",
+      "col_2": "https://www.udemy.com/course/swiftui-masterclass-course-ios-development-with-swift/?ranMID=39197&ranEAID=jU79Zysihs4&ranSiteID=jU79Zysihs4-5YeUrS1jh591OYQ5N3S7AQ&LSNPUBID=jU79Zysihs4&utm_source=aff-campaign&utm_medium=udemyads",
+      "col_3": "Paid Course",
+      "col_4": "The Complete iOS App Development Course with SwiftUI From Beginner to Advanced App Developer with Xcode and SwiftData",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a9faf25c-f698-83a3-bc9d-01ed4d45cc5e",
+      "col_1": "Swift by Sundell",
+      "col_2": "https://www.swiftbysundell.com/",
+      "col_3": "Free Course",
+      "col_4": "Educational Swift and iOS development material covering practical techniques, architecture, and code quality.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c2aaf25c-f698-826c-ba6d-8108573cc742",
+      "col_1": "Intro to iOS App Development with Swift",
+      "col_2": "https://www.udacity.com/course/intro-to-ios-app-development-with-swift--ud585",
+      "col_3": "Free to Audit",
+      "col_4": "Take the first step in becoming an iOS Developer by learning about Swift and writing your first app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2f7af25c-f698-8211-8ccb-81dead28141d",
+      "col_1": "iOS App Development: The Big Picture",
+      "col_2": "https://www.pluralsight.com/courses/ios-app-development-big-picture",
+      "col_3": "Paid Course",
+      "col_4": "In this course, you’ll learn to write better iOS apps using Swift. | Apple’s Xcode IDE | essential iOS concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f97af25c-f698-8338-8863-0180b064c706",
+      "col_1": "iOS & Swift — The Complete iOS App Development Bootcamp",
+      "col_2": "https://www.udemy.com/course/ios-13-app-development-bootcamp/",
+      "col_3": "Paid Course",
+      "col_4": "Large project-based bootcamp covering iOS development, Swift, app design, APIs, ARKit, CoreML, and deployment.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39daf25c-f698-83a2-9b12-8151be93be29",
+      "col_1": "Learn to code with Swift Playgrounds",
+      "col_2": "https://developer.apple.com/swift-playgrounds/",
+      "col_3": "Free Course",
+      "col_4": "Swift Playgrounds is a revolutionary app for iPad and Mac that helps you learn to code and build apps using Swift, the same powerful language used to create world-class apps for the App Store.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4eaaf25c-f698-8234-89bd-81ed3e923671",
+      "col_1": "Kodeco",
+      "col_2": "https://www.kodeco.com/ios",
+      "col_3": "Paid Course",
+      "col_4": "Learn iOS and Swift, Android and Kotlin & Dart and Flutter development with the largest and highest-quality catalog of video courses and books on the Internet.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b84af25c-f698-8293-a64e-81abf47dad68",
+      "col_1": "The Complete iOS 26 Developer Course",
+      "col_2": "https://www.udemy.com/course/the-complete-ios-developer-course-with-swift/",
+      "col_3": "Paid Course",
+      "col_4": "Comprehensive beginner course covering Swift, SwiftUI, app projects, App Store deployment, and modern development workflows. (Udemy)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "441af25c-f698-825b-8d4c-01b4369a810a",
+      "col_1": "Develop apps for iOS",
+      "col_2": "https://developer.apple.com/tutorials/app-dev-training/",
+      "col_3": "Free Course",
+      "col_4": "Learn the basics of Xcode, SwiftUI, and UIKit to create compelling iOS apps.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9d6af25c-f698-83c9-be1f-0142ace00af0",
+      "col_1": "Introduction to iOS App Development with Swift",
+      "col_2": "https://www.coursera.org/learn/ios-app-development-swift-5",
+      "col_3": "Free to Audit",
+      "col_4": "Introductory course covering Swift, Xcode, UI, user interaction, and unit testing. (Coursera)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "418af25c-f698-83b6-80e2-0135bcac1cb1",
+      "col_1": "CurtinX: Build your very first iOS app",
+      "col_2": "https://www.edx.org/learn/ios-app/curtin-university-build-your-very-first-ios-app",
+      "col_3": "Free to Audit",
+      "col_4": "Learn how to get started with app development and create your very first iOS app.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "707af25c-f698-8247-9daa-8104b656111c",
+      "col_1": "Get Started with iOS App Development",
+      "col_2": "https://www.coursera.org/learn/get-started-with-ios-app-development",
+      "col_3": "Free to Audit",
+      "col_4": "Beginner course covering modern Swift, SwiftUI, Xcode, app development, testing, and Apple frameworks. (Coursera)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b50af25c-f698-8327-a2ae-81c55a263d38",
+      "col_1": "Developing iOS Apps with Swift Specialization",
+      "col_2": "https://www.coursera.org/specializations/developing-ios-apps-with-swift",
+      "col_3": "Free to Audit",
+      "col_4": "Hands-on specialization covering Swift, UIKit, SwiftUI, APIs, data, performance, and production app development. (Coursera)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "57faf25c-f698-82c8-bd9c-01a2970a80ce",
+      "col_1": "iOS App Development with Swift Specialization",
+      "col_2": "https://www.coursera.org/specializations/app-development",
+      "col_3": "Free to Audit",
+      "col_4": "Four-course specialization covering Swift, Xcode, iOS interfaces, device features, and a capstone project. (Coursera)",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de6af25c-f698-82bf-b367-81f48f2e9026",
+      "col_1": "Swift Courses",
+      "col_2": "https://www.codecademy.com/catalog/language/swift",
+      "col_3": "Free to Audit",
+      "col_4": "Collection of Swift courses ranging from beginner to advanced levels. (Codecademy)",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 17
+}

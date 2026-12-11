@@ -1,0 +1,231 @@
+{
+  "slug": "hosteddb",
+  "notionId": "3b5af25c-f698-82e0-b0c9-018bee8a8ca2",
+  "dbId": "48baf25c-f698-8389-b056-8172cc7beb0a",
+  "pageId": "6ca568f9-5f1f-4aa0-8c1f-cfb2398bd00b",
+  "pageTitle": "Hosted Databases & Backend-as-a-Service",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "title",
+      "type": "text",
+      "why": "title property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 24,
+      "total": 24,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e85af25c-f698-82d7-9f1b-81358caad2b4",
+      "col_1": "Azure Database for PostgreSQL",
+      "col_2": "https://azure.microsoft.com/products/postgresql",
+      "col_3": "Managed PostgreSQL service on Azure with operational management, security integrations, and scaling options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "88caf25c-f698-82e2-925d-814814ea08e2",
+      "col_1": "Firebase",
+      "col_2": "https://firebase.google.com/",
+      "col_3": "Backend platform offering Firestore, Realtime Database, authentication, hosting, storage, and application development services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d6af25c-f698-8343-824e-81be8441ca0a",
+      "col_1": "Azure SQL Database",
+      "col_2": "https://azure.microsoft.com/products/azure-sql/database",
+      "col_3": "Fully managed SQL database service for applications built on Microsoft's Azure ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8f0af25c-f698-8253-984d-018f7ffba366",
+      "col_1": "Upstash",
+      "col_2": "https://upstash.com/",
+      "col_3": "Serverless data platform offering Redis-compatible storage, Kafka, and other services designed for usage-based workloads and serverless applications.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "159af25c-f698-8207-8c51-812b848f6f9e",
+      "col_1": "Google Cloud Spanner",
+      "col_2": "https://cloud.google.com/spanner",
+      "col_3": "Managed relational database offering SQL transactions and horizontal scaling for applications requiring distributed data infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2a1af25c-f698-82ac-99d8-81f58f3ed43f",
+      "col_1": "Cloudflare D1",
+      "col_2": "https://developers.cloudflare.com/d1/",
+      "col_3": "Managed, SQLite-compatible database integrated with Cloudflare Workers for applications running on Cloudflare's edge platform.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "104af25c-f698-8224-8e7a-812ffbd028fd",
+      "col_1": "Google Cloud SQL",
+      "col_2": "https://cloud.google.com/sql",
+      "col_3": "Managed relational database service for PostgreSQL, MySQL, and SQL Server, integrated with Google Cloud infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d73af25c-f698-8267-9a67-0101722bf4e9",
+      "col_1": "Turso",
+      "col_2": "https://turso.tech/",
+      "col_3": "Hosted SQLite-compatible database platform built around libSQL, suited to applications that need lightweight databases and distributed deployment options.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "afbaf25c-f698-8329-be9b-011477fcc5e1",
+      "col_1": "Amazon Aurora",
+      "col_2": "https://aws.amazon.com/rds/aurora/",
+      "col_3": "AWS-managed relational database compatible with PostgreSQL and MySQL, designed for high availability and scalable application workloads.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7cdaf25c-f698-8247-b3a3-01b8d34789b1",
+      "col_1": "CockroachDB Cloud",
+      "col_2": "https://www.cockroachlabs.com/product/",
+      "col_3": "Managed cloud offering for CockroachDB, providing distributed SQL infrastructure without requiring teams to operate the database cluster themselves.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "276af25c-f698-8335-85bc-81127c98a9a9",
+      "col_1": "Amazon RDS",
+      "col_2": "https://aws.amazon.com/rds/",
+      "col_3": "Managed relational database service supporting multiple database engines, with automated backups, maintenance, monitoring, and deployment options on AWS.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0acaf25c-f698-821c-bad5-81a0255d6961",
+      "col_1": "Heroku Postgres",
+      "col_2": "https://www.heroku.com/postgres",
+      "col_3": "Managed PostgreSQL service integrated with Heroku applications, including database provisioning and operational tooling.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "889af25c-f698-8200-a5b1-81946c04b4e2",
+      "col_1": "MongoDB Atlas",
+      "col_2": "https://www.mongodb.com/atlas",
+      "col_3": "Managed MongoDB service with deployment automation, scaling, backups, monitoring, and tools for building applications around document data.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1faaf25c-f698-82c1-a935-01ee4de6eaea",
+      "col_1": "Render",
+      "col_2": "https://render.com/",
+      "col_3": "Cloud platform providing managed PostgreSQL and application hosting, with deployment workflows suited to web services and full-stack projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "509af25c-f698-83c0-852b-0129d29e3027",
+      "col_1": "Xata",
+      "col_2": "https://xata.io/",
+      "col_3": "Developer-oriented data platform combining PostgreSQL-based storage with search and application data tooling. Check its current product offering before adoption.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5d1af25c-f698-820a-97e4-01e1a54758c6",
+      "col_1": "PlanetScale",
+      "col_2": "https://planetscale.com/",
+      "col_3": "Managed database platform offering MySQL-compatible Vitess databases and managed PostgreSQL, with database branching and production-oriented deployment workflows.\n\nPlanetScale",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "396af25c-f698-82fd-85ae-013c907203a7",
+      "col_1": "Railway",
+      "col_2": "https://railway.com/",
+      "col_3": "Application deployment platform that makes it easy to provision database instances and connect them to web applications and backend services.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b79af25c-f698-8201-a579-81882485fb2e",
+      "col_1": "Nhost",
+      "col_2": "https://nhost.io/",
+      "col_3": "Backend platform built around PostgreSQL, GraphQL, authentication, storage, and serverless functions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0dfaf25c-f698-8272-996e-817682a33cc9",
+      "col_1": "Neon",
+      "col_2": "https://neon.com/",
+      "col_3": "Serverless PostgreSQL platform with separated storage and compute, autoscaling, scale-to-zero capabilities, and database branching for development workflows.\n\nGitHub\n+1",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "544af25c-f698-82cd-93a0-01fbe2d4ab98",
+      "col_1": "DigitalOcean Managed Databases",
+      "col_2": "https://www.digitalocean.com/products/managed-databases",
+      "col_3": "Managed database hosting for popular engines, with automated maintenance and backups for applications deployed on DigitalOcean.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "022af25c-f698-831f-af79-817b62db45b1",
+      "col_1": "Convex",
+      "col_2": "https://convex.dev/",
+      "col_3": "Backend platform combining a reactive database, server functions, real-time data synchronization, and a TypeScript-first development experience.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18caf25c-f698-82b8-a1cd-8172344588f0",
+      "col_1": "Supabase",
+      "col_2": "https://supabase.com/",
+      "col_3": "Open-source-oriented backend platform built around managed PostgreSQL, with authentication, file storage, real-time subscriptions, generated APIs, and server-side functions.\n\nSupabase",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7c6af25c-f698-831f-a059-81fea5951998",
+      "col_1": "Aiven",
+      "col_2": "https://aiven.io/",
+      "col_3": "Managed data platform offering hosted PostgreSQL, MySQL, Redis-compatible services, Kafka, and other data infrastructure.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "698af25c-f698-82a8-905c-0199ef820960",
+      "col_1": "Appwrite",
+      "col_2": "https://appwrite.io/",
+      "col_3": "Backend-as-a-Service platform with database APIs, authentication, file storage, functions, and real-time capabilities; can also be self-hosted.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

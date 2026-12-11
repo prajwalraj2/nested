@@ -1,0 +1,194 @@
+{
+  "slug": "aiimagegen",
+  "notionId": "420af25c-f698-804a-b473-cd638ff59e0d",
+  "dbId": "b53af25c-f698-82d7-a10e-81002e4133d0",
+  "pageId": "77294042-0fa4-44a5-bae7-b7e344cadd44",
+  "pageTitle": "AI Image Generation & Editing",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 18 values are URLs",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 18,
+      "total": 18,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "580af25c-f698-8246-b0fc-01b4d8ae83fd",
+      "col_1": "OpenArt",
+      "col_2": "https://openart.ai/",
+      "col_3": "AI image creation platform offering model choices and workflows for generating, editing, and exploring different visual styles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "548af25c-f698-830f-a4ef-81ff6f60c5d1",
+      "col_1": "Luma AI",
+      "col_2": "https://lumalabs.ai/",
+      "col_3": "AI creative platform with image-generation and visual editing capabilities alongside other generative media tools; available features vary by product.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "39aaf25c-f698-8369-9d09-816f8f03dc48",
+      "col_1": "DreamStudio",
+      "col_2": "https://dreamstudio.ai/",
+      "col_3": "Web-based interface associated with Stability AI image-generation technology. Check current access and supported models before selecting it for a production workflow.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f25af25c-f698-82f1-b1ed-019e33140820",
+      "col_1": "NightCafe",
+      "col_2": "https://nightcafe.studio/",
+      "col_3": "AI art creation platform with multiple creative styles and community-oriented features for experimenting with illustrations and artistic imagery.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3c9af25c-f698-8245-9e50-81d4b9788b09",
+      "col_1": "Microsoft Designer",
+      "col_2": "https://designer.microsoft.com/",
+      "col_3": "AI-assisted design tool for generating and adapting images and visual compositions for social content and creator projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "5beaf25c-f698-8397-86d0-01b4d921b38c",
+      "col_1": "Canva AI",
+      "col_2": "https://www.canva.com/ai-image-generator/",
+      "col_3": "Integrates AI-generated imagery into Canva's design environment, making it convenient to generate visuals and incorporate them directly into graphics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "47aaf25c-f698-83fb-b25a-011ea477e1b8",
+      "col_1": "Freepik AI",
+      "col_2": "https://www.freepik.com/ai",
+      "col_3": "Combines AI image generation and editing with a larger stock-asset and design workflow for creator graphics and marketing visuals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "64baf25c-f698-833b-829e-01c0709ab9bc",
+      "col_1": "Krea AI",
+      "col_2": "https://www.krea.ai/",
+      "col_3": "Creative AI workspace for generating and refining images, experimenting with visual styles, and developing concepts through iterative workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7e7af25c-f698-82cb-bbb1-815e227bda2b",
+      "col_1": "ComfyUI",
+      "col_2": "https://www.comfy.org/",
+      "col_3": "Node-based interface for building customizable AI image-generation and editing pipelines, including workflows using compatible diffusion models.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1f4af25c-f698-83f0-9753-01e6cb81e94d",
+      "col_1": "Stable Diffusion",
+      "col_2": "https://stability.ai/",
+      "col_3": "Image-generation technology with customizable workflows and a broad ecosystem of community tools, useful for creators seeking more control over styles and generation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a17af25c-f698-8234-bce2-013e5eb6ed6e",
+      "col_1": "FLUX by Black Forest Labs",
+      "col_2": "https://blackforestlabs.ai/",
+      "col_3": "Image-generation models and services for photorealistic imagery, creative generation, and developer-oriented workflows. Access depends on the chosen interface or model offering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f19af25c-f698-8211-8c51-01b7e3467056",
+      "col_1": "Recraft",
+      "col_2": "https://www.recraft.ai/",
+      "col_3": "Generates illustrations and design assets, including vector-oriented graphics, icons, and brand visuals for creator projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "087af25c-f698-83a8-995d-011f62146ac6",
+      "col_1": "Leonardo AI",
+      "col_2": "https://leonardo.ai/",
+      "col_3": "AI creative platform for generating images, developing character concepts, producing visual assets, and exploring different art styles.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4adaf25c-f698-83ca-ad74-81a74160baf8",
+      "col_1": "Ideogram",
+      "col_2": "https://ideogram.ai/",
+      "col_3": "Image-generation platform particularly useful for graphics that include text, poster-like compositions, and typography-led visual concepts.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "034af25c-f698-8359-9f6a-01efbb6b1406",
+      "col_1": "Google Gemini",
+      "col_2": "https://gemini.google.com/",
+      "col_3": "Supports prompt-based image generation and editing for visual concepts, illustrations, and iterative image changes. Available features depend on the current model and plan.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c55af25c-f698-83e5-895e-01e953f127ae",
+      "col_1": "Midjourney",
+      "col_2": "https://www.midjourney.com/",
+      "col_3": "Creates highly stylized, cinematic, and artistic images for storytelling, visual concepts, dramatic scenes, and creative thumbnails.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "664af25c-f698-83bf-9fa3-01811c66a509",
+      "col_1": "Adobe Firefly",
+      "col_2": "https://firefly.adobe.com/",
+      "col_3": "AI image generation and editing platform with creative controls and integration with Adobe's design ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8b2af25c-f698-823c-82b0-815a89545a1c",
+      "col_1": "ChatGPT Images",
+      "col_2": "https://chatgpt.com/",
+      "col_3": "Generates and edits images from natural-language prompts, useful for thumbnail concepts, illustrations, scene variations, and iterative visual revisions.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

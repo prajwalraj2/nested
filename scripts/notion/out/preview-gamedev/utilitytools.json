@@ -1,0 +1,110 @@
+{
+  "slug": "utilitytools",
+  "notionId": "421af25c-f698-8047-9647-c728d4c6e841",
+  "dbId": "728af25c-f698-822d-82a1-014a809fefa0",
+  "pageId": "cb8c75dc-b136-4abe-9151-9250265caa8e",
+  "pageTitle": "Game Development Utility Tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 6 values are URLs",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Best use",
+      "notionName": "Best use",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "6d0af25c-f698-8391-a8d1-01134abb26b1",
+      "col_1": "AssetRipper",
+      "col_2": "https://github.com/AssetRipper/AssetRipper",
+      "col_3": "Inspecting Unity game files and asset dependencies",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "272af25c-f698-829a-810b-81662acbf217",
+      "col_1": "Spine CLI",
+      "col_2": "https://en.esotericsoftware.com/spine-command-line-interface",
+      "col_3": "Automating 2D skeletal-animation exports",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "26baf25c-f698-8313-a5b8-818300864927",
+      "col_1": "Asset Forge",
+      "col_2": "https://github.com/esengine/asset-forge",
+      "col_3": "Automating common asset-processing tasks",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8ecaf25c-f698-82f0-9705-81007c1aa98c",
+      "col_1": "libGDX Developer Tools",
+      "col_2": "https://libgdx.com/dev/tools/",
+      "col_3": "Finding utilities for libGDX workflows",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c34af25c-f698-82e0-80dd-81b7344cbf54",
+      "col_1": "Sprite Tools",
+      "col_2": "https://github.com/trebeljahr/sprite-tools",
+      "col_3": "Preparing and validating 2D sprites",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "512af25c-f698-825c-95b0-81ab2a5a96f0",
+      "col_1": "RenderDoc",
+      "col_2": "https://renderdoc.org/",
+      "col_3": "Inspecting rendering and GPU frame behavior",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

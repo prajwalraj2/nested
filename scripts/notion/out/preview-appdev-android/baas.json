@@ -1,0 +1,124 @@
+{
+  "slug": "baas",
+  "notionId": "d43af25c-f698-8395-9e67-81f6f9cbb173",
+  "dbId": "b11af25c-f698-82ed-ad5b-81b17d162201",
+  "pageId": "b84224eb-3fcc-42f9-9195-5c7bf44b33e2",
+  "pageTitle": "Backend-as-a-Service (BaaS)",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 9 chars",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 8 values are URLs",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 8,
+      "total": 8,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e46af25c-f698-83b2-b922-012fd1ed29a4",
+      "col_1": "Appwrite",
+      "col_2": "https://appwrite.io/",
+      "col_3": "Backend platform offering databases, authentication, storage, functions, and real-time APIs. Supports a managed cloud option and self-hosting for teams that want more infrastructure control.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a78af25c-f698-832f-92e9-818c1463a506",
+      "col_1": "Supabase",
+      "col_2": "https://supabase.com/",
+      "col_3": "Open-source-oriented backend platform built around PostgreSQL, with managed database services, authentication, file storage, real-time capabilities, and Edge Functions. Well suited to apps that benefit from relational data and SQL.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "de1af25c-f698-8310-bf8a-81eb892310cf",
+      "col_1": "Convex",
+      "col_2": "https://www.convex.dev/",
+      "col_3": "Reactive backend platform with a database, server functions, and real-time client updates. Particularly attractive for TypeScript-heavy applications; assess its Android integration and language requirements before choosing it for a native Kotlin project.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "97eaf25c-f698-8301-9696-81342cf17788",
+      "col_1": "PocketBase",
+      "col_2": "https://pocketbase.io/",
+      "col_3": "Lightweight, open-source backend distributed as a single executable, with a database, authentication, file storage, and real-time subscriptions. A practical option for prototypes and smaller deployments, though production scaling and infrastructure remain your responsibility.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "63aaf25c-f698-832e-a257-81b8b8a01086",
+      "col_1": "AWS Amplify",
+      "col_2": "https://docs.amplify.aws/android/",
+      "col_3": "Connects Android apps to AWS backend services, including authentication, data, and storage. Particularly relevant when building within the AWS ecosystem.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "087af25c-f698-8347-938a-81a4e5d451fc",
+      "col_1": "Back4App",
+      "col_2": "https://www.back4app.com/",
+      "col_3": "Managed backend platform built around Parse, providing database APIs, authentication, cloud code, and push-notification capabilities. Useful for developers who want a Parse-compatible backend without operating all the infrastructure themselves.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "288af25c-f698-83e0-b76e-016134616fc7",
+      "col_1": "Backendless",
+      "col_2": "https://backendless.com/",
+      "col_3": "Visual and code-based backend platform with database services, user management, business logic, APIs, and real-time functionality. Useful for rapid application development with less server-side implementation.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7feaf25c-f698-822e-a7c0-01ed2a2c5444",
+      "col_1": "Firebase",
+      "col_2": "https://firebase.google.com/",
+      "col_3": "Google’s app development platform with Android SDKs for services such as Cloud Firestore, Realtime Database, Cloud Functions, and remote configuration. A strong choice for mobile apps that need managed backend services and real-time features.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

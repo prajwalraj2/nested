@@ -1,0 +1,201 @@
+{
+  "slug": "domesticcargo",
+  "notionId": "960af25c-f698-83fc-af70-014213fd95e3",
+  "dbId": "069af25c-f698-835e-ba22-819fe19bcbc8",
+  "pageId": "87d3c73d-f5e4-465c-822d-9a9cef78752a",
+  "pageTitle": "Domestic Transportation & Cargo Services",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 12 chars",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 19 values are URLs",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 19,
+      "total": 19,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "0eaaf25c-f698-83a3-9823-81e6a21b587f",
+      "col_1": "Prime Inc.",
+      "col_2": "https://www.primeinc.com/",
+      "col_3": "Refrigerated, flatbed, tanker and dry-van transportation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a8caf25c-f698-83df-b7cb-01a55384a315",
+      "col_1": "Werner Enterprises",
+      "col_2": "https://www.werner.com/",
+      "col_3": "Full truckload, dedicated, expedited and temperature-controlled transportation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "ef3af25c-f698-82ca-8697-01de05a0eacf",
+      "col_1": "Heartland Express",
+      "col_2": "https://www.heartlandexpress.com/",
+      "col_3": "Long-haul and regional truckload transportation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "222af25c-f698-8227-a3d0-019264ff2f95",
+      "col_1": "Porter",
+      "col_2": "https://porter.in/services",
+      "col_3": "On-demand goods transportation for intra-city and selected intercity movements, with mini-trucks and larger vehicles.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "6e1af25c-f698-8370-bfeb-013d52fe7980",
+      "col_1": "R+L Carriers",
+      "col_2": "https://www.rlcarriers.com/",
+      "col_3": "Domestic truckload, LTL, expedited and specialised freight services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "d60af25c-f698-8230-9a20-81534ae0e9bb",
+      "col_1": "TruckGuru",
+      "col_2": "https://truckguru.co.in/",
+      "col_3": "Domestic goods transportation and truck-booking service for business cargo.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "441af25c-f698-83ab-b3b4-8153455a9971",
+      "col_1": "Schneider National",
+      "col_2": "https://schneider.com/",
+      "col_3": "Truckload, dedicated, intermodal and bulk transportation services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "f2aaf25c-f698-826e-870e-814310f77895",
+      "col_1": "Desh Parivahan",
+      "col_2": "https://www.deshparivahan.in/",
+      "col_3": "Transport marketplace where businesses can post cargo requirements and connect with truck owners and transporters.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "779af25c-f698-8364-8e16-01768fdaa568",
+      "col_1": "Averitt Express",
+      "col_2": "https://www.averittexpress.com/",
+      "col_3": "Regional and national transportation, including truckload and LTL freight.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "492af25c-f698-83a3-82f1-81fd6a8a4e58",
+      "col_1": "TruckSuvidha",
+      "col_2": "https://www.trucksuvidha.com/",
+      "col_3": "Truck and load marketplace for finding transporters and arranging vehicle bookings across India.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "2ccaf25c-f698-82f7-889e-816270319e27",
+      "col_1": "Knight-Swift Transportation",
+      "col_2": "https://www.knight-swift.com/",
+      "col_3": "Truckload, dedicated, refrigerated and logistics transportation.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "3aaaf25c-f698-8391-bcb4-01a57b5e1f1c",
+      "col_1": "Freight Tiger",
+      "col_2": "https://www.freighttiger.com/marketplace/",
+      "col_3": "Freight marketplace connecting shippers with logistics service providers and fleet capacity, with bidding and settlement workflows.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "573af25c-f698-8233-a7f0-01ee280faafe",
+      "col_1": "FedEx Freight",
+      "col_2": "https://www.fedex.com/en-us/shipping/freight.html",
+      "col_3": "Domestic freight transportation, including LTL and time-sensitive freight services.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "0feaf25c-f698-82bc-964c-81e2d1101e00",
+      "col_1": "WheelsEye",
+      "col_2": "https://wheelseye.com/",
+      "col_3": "Truck booking platform offering full-truckload transport, GPS tracking, price estimates and shipment documentation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "527af25c-f698-829e-aa1d-818c40f55766",
+      "col_1": "C.R. England",
+      "col_2": "https://www.crengland.com/",
+      "col_3": "Truckload transportation, refrigerated freight and temperature-controlled logistics.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "a58af25c-f698-82b7-be13-0125231d5fc0",
+      "col_1": "BlackBuck",
+      "col_2": "https://www.blackbuck.com/",
+      "col_3": "Digital trucking platform for connecting businesses with transport capacity and trucking services.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9c8af25c-f698-8349-a80f-81e948210a0a",
+      "col_1": "J.B. Hunt",
+      "col_2": "https://www.jbhunt.com/",
+      "col_3": "Full truckload, dedicated transportation, intermodal and final-mile delivery.",
+      "targetCountries": "US"
+    },
+    {
+      "id": "1c4af25c-f698-8382-848b-816d3c3cb59f",
+      "col_1": "Vahak",
+      "col_2": "https://www.vahak.in/",
+      "col_3": "Road transport marketplace connecting shippers, transporters and truck owners; supports load posting, truck discovery and bidding.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "462af25c-f698-821a-b32e-812200511c1e",
+      "col_1": "Landstar",
+      "col_2": "https://www.landstar.com/",
+      "col_3": "Asset-light freight transportation network offering truckload and specialised cargo services.",
+      "targetCountries": "US"
+    }
+  ],
+  "existingRows": null
+}

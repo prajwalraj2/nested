@@ -1,0 +1,152 @@
+{
+  "slug": "productionmanagement",
+  "notionId": "ca2af25c-f698-82dd-ae9e-815cbd6b094a",
+  "dbId": "680af25c-f698-82da-a102-01484b69164b",
+  "pageId": "3a5674f3-44d0-463f-ba93-1294d485cb33",
+  "pageTitle": "Production Management & Task Tracking",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 7 chars",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 12 values are URLs",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 12,
+      "total": 12,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "ebbaf25c-f698-8264-bab7-01008336d516",
+      "col_1": "Basecamp",
+      "col_2": "https://basecamp.com/",
+      "col_3": "Organize production discussions, to-do lists, files, schedules, and team updates in shared project spaces.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d76af25c-f698-839c-ae74-81af17d15940",
+      "col_1": "ClickUp",
+      "col_2": "https://clickup.com/",
+      "col_3": "Combine production task management, timelines, documents, checklists, and team communication.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "778af25c-f698-83fe-8f79-81b7e848abc3",
+      "col_1": "Airtable",
+      "col_2": "https://airtable.com/",
+      "col_3": "Create connected databases for scenes, equipment, crew, locations, budgets, and production tasks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a74af25c-f698-837d-b660-013404a618a2",
+      "col_1": "monday.com",
+      "col_2": "https://monday.com/",
+      "col_3": "Build customizable production workflows for tasks, schedules, approvals, and team coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "9b5af25c-f698-839b-aa1f-015fb1ba2bdc",
+      "col_1": "Asana",
+      "col_2": "https://asana.com/",
+      "col_3": "Coordinate production timelines, assign responsibilities, and track tasks across departments.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b55af25c-f698-8312-bdb3-81690b464dad",
+      "col_1": "Trello",
+      "col_2": "https://trello.com/",
+      "col_3": "Manage production tasks with visual boards, lists, deadlines, and assignment cards.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "607af25c-f698-8347-b582-010408b8d12b",
+      "col_1": "Notion",
+      "col_2": "https://www.notion.com/",
+      "col_3": "Build custom production dashboards, task databases, checklists, meeting notes, and project trackers.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0b8af25c-f698-83a3-9f5e-01bace464dcc",
+      "col_1": "ftrack",
+      "col_2": "https://www.ftrack.com/",
+      "col_3": "Track tasks, creative work, approvals, and project progress across production teams.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0efaf25c-f698-82b4-9d55-816a2959f6dd",
+      "col_1": "Assemble",
+      "col_2": "https://www.assemble.tv/",
+      "col_3": "Organize creative production projects, teams, schedules, and workflow coordination.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "d4caf25c-f698-8298-b255-81c59e4e8c2f",
+      "col_1": "Celtx",
+      "col_2": "https://www.celtx.com/",
+      "col_3": "Connect scripts, production documents, cast and crew information, schedules, and budgets.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "a82af25c-f698-83d5-bf8e-01753417848e",
+      "col_1": "Yamdu",
+      "col_2": "https://yamdu.com/",
+      "col_3": "Manage production information, crew, schedules, documents, and tasks in a centralized workspace.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4ebaf25c-f698-8398-b0fc-01ed07f58bc6",
+      "col_1": "StudioBinder",
+      "col_2": "https://www.studiobinder.com/",
+      "col_3": "Coordinate production tasks, schedules, documents, contacts, and department workflows.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

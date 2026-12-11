@@ -1,0 +1,110 @@
+{
+  "slug": "freelance",
+  "notionId": "65aaf25c-f698-83c9-b3b8-01d95e012616",
+  "dbId": "132af25c-f698-8211-b048-0113fa760909",
+  "pageId": "a9258209-75ec-4f8f-bcbe-b191bdbdf4bf",
+  "pageTitle": "Freelance Platforms",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Platform Name",
+      "notionName": "Platform Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 8 chars",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 6,
+      "total": 6,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "24faf25c-f698-82f6-b5e8-8185fee62bc9",
+      "col_1": "Guru",
+      "col_2": "guru.com",
+      "col_3": "Guru is a freelance marketplace that connects companies with freelance workers for commissioned work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "0d4af25c-f698-83d0-b0c2-81ecdaaa18d5",
+      "col_1": "Freelancer",
+      "col_2": "freelancer.in",
+      "col_3": "Freelancer is an online marketplace that connects clients and freelancers to find work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50eaf25c-f698-82bc-b4b5-01d1260d2396",
+      "col_1": "Upwork",
+      "col_2": "https://www.upwork.com/",
+      "col_3": "Upwork is a marketplace that connects freelancers with clients for a variety of online work, including writing, graphic design, web development, and marketing.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "ca5af25c-f698-829c-8446-817b3b8c8239",
+      "col_1": "Zenfolio",
+      "col_2": "https://zenfolio.com/intl/",
+      "col_3": "Zenfolio is a website builder for photographers and other visual artists that offers a variety of features to showcase and sell their work.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "01eaf25c-f698-8259-9a27-81c24719021b",
+      "col_1": "Fiverr",
+      "col_2": "fiverr.com",
+      "col_3": "Fiverr is an online marketplace that connects freelancers with people and businesses looking to hire.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "567af25c-f698-833e-b154-813ee994b900",
+      "col_1": "PeoplePerHour",
+      "col_2": "peopleperhour.com",
+      "col_3": "PeoplePerHour is a freelance marketplace that connects businesses with freelancers from around the world.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": 6
+}

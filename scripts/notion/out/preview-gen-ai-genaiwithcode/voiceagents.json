@@ -1,0 +1,131 @@
+{
+  "slug": "voiceagents",
+  "notionId": "f16af25c-f698-820b-9ae4-010d33958b28",
+  "dbId": "81caf25c-f698-8391-88fd-812ffecb0e82",
+  "pageId": "0a61e64a-c8e4-419c-8865-78c62c944e8b",
+  "pageTitle": "Real-Time Voice Agent Resources",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Full link",
+      "notionName": "Full link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 9,
+      "total": 9,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nothing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "21faf25c-f698-821b-bd75-81fb41494fd3",
+      "col_1": "Vocode",
+      "col_2": "https://github.com/vocodedev/vocode-python",
+      "col_3": "Open-source toolkit for building voice-based applications with speech recognition, language models, synthesis, and telephony integrations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "68aaf25c-f698-82bb-bd4e-0158f48bc529",
+      "col_1": "Google Gemini Live API",
+      "col_2": "https://ai.google.dev/gemini-api/docs/live",
+      "col_3": "Build real-time, multimodal conversational experiences with audio streaming and supported tool interactions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "957af25c-f698-82a6-a0b9-817a952a6b15",
+      "col_1": "LiveKit Agents",
+      "col_2": "https://docs.livekit.io/agents/",
+      "col_3": "Open-source Python and Node.js framework for real-time voice agents, including audio transport, turn management, tool integration, and telephony. LiveKit Documentation",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fb9af25c-f698-82ab-aeac-811cdfb100ff",
+      "col_1": "Twilio Voice",
+      "col_2": "https://www.twilio.com/docs/voice",
+      "col_3": "Connect voice agents to telephone calls and build inbound or outbound calling workflows.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "544af25c-f698-83fd-a850-0134c47923f4",
+      "col_1": "Daily",
+      "col_2": "https://www.daily.co/",
+      "col_3": "Real-time communication infrastructure for applications that need audio/video rooms and integration with conversational AI.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fa9af25c-f698-82d7-9eb2-018972cf8ce7",
+      "col_1": "Pipecat",
+      "col_2": "https://docs.pipecat.ai/",
+      "col_3": "Open-source Python framework for real-time voice and multimodal conversational pipelines, connecting speech, LLM, transport, and tool components.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "6b8af25c-f698-8304-94a4-81a14c7cc03d",
+      "col_1": "OpenAI Realtime API",
+      "col_2": "https://developers.openai.com/api/docs/guides/realtime-conversations",
+      "col_3": "Build low-latency speech-to-speech applications with session management, audio input/output, and function calling. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c5faf25c-f698-8271-88a6-01339c05f38b",
+      "col_1": "OpenAI WebRTC Guide",
+      "col_2": "https://developers.openai.com/api/docs/guides/voice-webrtc",
+      "col_3": "Connect browser and mobile clients to real-time voice sessions, with audio media tracks and a separate data channel for control events. OpenAI API",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-820c-a785-0193aa140ad9",
+      "col_1": "OpenAI GPT-Live",
+      "col_2": "https://developers.openai.com/api/docs/guides/live",
+      "col_3": "Build conversational voice agents that listen and speak in real time, handle interruptions, and delegate tasks to backend agents. OpenAI API",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "webresearch",
+  "notionId": "565af25c-f698-83a7-9fd6-014bf27dd811",
+  "dbId": "2b3af25c-f698-8399-ae45-01efac22eb85",
+  "pageId": "6007b8c7-382e-4a80-b5a1-147d1289e3fb",
+  "pageTitle": "Web research tools",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Name",
+      "notionName": "Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 11 chars",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "rich_text",
+      "type": "link",
+      "why": "rich_text, but all 15 values are URLs",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Description",
+      "notionName": "Description",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 15,
+      "total": 15,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": null,
+  "rows": [
+    {
+      "id": "e0baf25c-f698-83b8-96cb-816e6a7d4558",
+      "col_1": "Google Scholar",
+      "col_2": "https://scholar.google.com/",
+      "col_3": "Search for scholarly articles, academic papers, theses, and citations.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "126af25c-f698-822d-ae95-016ddc0f91ac",
+      "col_1": "TinEye",
+      "col_2": "https://tineye.com/",
+      "col_3": "Reverse image search to find appearances and versions of an image online.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fefaf25c-f698-83d6-80ef-01abdd6c5f3c",
+      "col_1": "Google Lens",
+      "col_2": "https://lens.google/",
+      "col_3": "Visual search for identifying products, objects, places, and text from images.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "368af25c-f698-8202-8739-010ad9fddc1b",
+      "col_1": "WolframAlpha",
+      "col_2": "https://www.wolframalpha.com/",
+      "col_3": "Computational knowledge engine for calculations, comparisons, and factual queries.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c8daf25c-f698-826f-9451-81b2cd428b4d",
+      "col_1": "Wikipedia",
+      "col_2": "https://www.wikipedia.org/",
+      "col_3": "Starting point for background research; verify important claims against its cited primary sources.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "eebaf25c-f698-8316-b9c8-011242063d9f",
+      "col_1": "Wayback Machine",
+      "col_2": "https://web.archive.org/",
+      "col_3": "View archived snapshots of websites to investigate historical content and changes.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2d2af25c-f698-8295-8832-01138f481098",
+      "col_1": "Internet Archive",
+      "col_2": "https://archive.org/",
+      "col_3": "Access archived websites, books, media, and historical digital materials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "fcbaf25c-f698-8293-b360-011576ecf9fa",
+      "col_1": "Google News",
+      "col_2": "https://news.google.com/",
+      "col_3": "Discover news coverage across publishers and topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "240af25c-f698-8274-94e6-81aaed27be33",
+      "col_1": "Google Trends",
+      "col_2": "https://trends.google.com/",
+      "col_3": "Explore search interest over time and compare topics or regional interest.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "df8af25c-f698-83d8-8271-81dd4470c537",
+      "col_1": "Google Alerts",
+      "col_2": "https://www.google.com/alerts",
+      "col_3": "Email alerts for newly indexed mentions of chosen keywords, brands, or topics.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "869af25c-f698-8285-a30f-013e89474f34",
+      "col_1": "Perplexity",
+      "col_2": "https://www.perplexity.ai/",
+      "col_3": "AI-assisted research with linked sources and conversational follow-up questions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "777af25c-f698-8234-8f1d-81903c56ea78",
+      "col_1": "DuckDuckGo",
+      "col_2": "https://duckduckgo.com/",
+      "col_3": "Search engine with a privacy-focused approach to web searching.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "444af25c-f698-83fe-9e06-01743c3c0dc0",
+      "col_1": "Brave Search",
+      "col_2": "https://search.brave.com/",
+      "col_3": "Independent search engine with web results and AI-assisted search features.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2c2af25c-f698-830b-827d-8125897bae50",
+      "col_1": "Bing",
+      "col_2": "https://www.bing.com/",
+      "col_3": "Search engine for websites, images, news, videos, and business information.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "98daf25c-f698-83be-9aa0-01615ec81936",
+      "col_1": "Google Search",
+      "col_2": "https://www.google.com/",
+      "col_3": "General web search for businesses, products, people, services, and reference information.",
+      "targetCountries": "ALL"
+    }
+  ],
+  "existingRows": null
+}

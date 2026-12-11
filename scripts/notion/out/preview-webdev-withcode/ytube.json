@@ -1,0 +1,396 @@
+{
+  "slug": "ytube",
+  "notionId": "72caf25c-f698-8293-93d0-012e72486cf0",
+  "dbId": "fb0af25c-f698-83d7-a834-811e195c0b5a",
+  "pageId": "da6b4ae0-74b8-49c5-a789-1280420c9aa9",
+  "pageTitle": "YouTube Channels",
+  "notionTitle": "New database",
+  "columns": [
+    {
+      "id": "col_1",
+      "name": "Channel Name",
+      "notionName": "Channel Name",
+      "notionType": "rich_text",
+      "type": "text",
+      "why": "rich_text, mean 13 chars",
+      "filled": 39,
+      "total": 39,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_2",
+      "name": "Link",
+      "notionName": "Link",
+      "notionType": "url",
+      "type": "link",
+      "why": "url property",
+      "filled": 39,
+      "total": 39,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_3",
+      "name": "Language",
+      "notionName": "Language",
+      "notionType": "multi_select",
+      "type": "badge",
+      "why": "multi_select, 2 distinct",
+      "filled": 39,
+      "total": 39,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    },
+    {
+      "id": "col_4",
+      "name": "Talks About",
+      "notionName": "Talks About",
+      "notionType": "rich_text",
+      "type": "description",
+      "why": "named as a description",
+      "filled": 39,
+      "total": 39,
+      "align": "left",
+      "required": false,
+      "sortable": true,
+      "filterable": true,
+      "searchable": true,
+      "validation": []
+    }
+  ],
+  "dropped": [
+    {
+      "name": "Nonthing",
+      "why": "every value empty"
+    }
+  ],
+  "geoColumn": "Target Countries",
+  "rows": [
+    {
+      "id": "00aaf25c-f698-8256-aa4a-01da27c7abe6",
+      "col_1": "FreeCodeCamp",
+      "col_2": "https://www.youtube.com/@freecodecamp",
+      "col_3": "English",
+      "col_4": "Video on various topics of web design & development | Learn to code for Free",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "2ddaf25c-f698-8245-939f-8181408bb00c",
+      "col_1": "ProgrammingKnowledge",
+      "col_2": "https://www.youtube.com/@ProgrammingKnowledge",
+      "col_3": "English",
+      "col_4": "Broad programming and web development tutorials covering HTML, CSS, JavaScript, React, Node.js, PHP, databases, and frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "86daf25c-f698-82ee-9cd6-81df10777655",
+      "col_1": "Fireship",
+      "col_2": "https://www.youtube.com/@Fireship",
+      "col_3": "English",
+      "col_4": "Fast, concise explanations of modern web technologies, JavaScript frameworks, developer tools, and emerging technologies.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "50caf25c-f698-820c-a659-814aa07a63d3",
+      "col_1": "Programming with Mosh",
+      "col_2": "https://www.youtube.com/@programmingwithmosh",
+      "col_3": "English",
+      "col_4": "Programming and web development tutorials covering JavaScript, React, Node.js, TypeScript, HTML, CSS, and software development fundamentals.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "209af25c-f698-8379-93c2-01fbcfdc362d",
+      "col_1": "DevelopedByEd",
+      "col_2": "https://www.youtube.com/@developedbyed",
+      "col_3": "English",
+      "col_4": "Web Design | ReactJS | Web Development series | Freelancing in Web Development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3b6af25c-f698-8307-8a97-8194858234bb",
+      "col_1": "Net Ninja",
+      "col_2": "https://www.youtube.com/@NetNinja",
+      "col_3": "English",
+      "col_4": "Modern Javascript Tutorial | NextJS crash course | Flutter | Node.js | GraphlQL | Solid JS | TypeScript | MERN Stack |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "234af25c-f698-833c-870b-819905ccb859",
+      "col_1": "DesignCourse",
+      "col_2": "https://www.youtube.com/@DesignCourse",
+      "col_3": "English",
+      "col_4": "Frontend development combined with UI/UX, CSS, JavaScript, React, animation, and modern interface development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "15faf25c-f698-8325-a6c5-01684030aa72",
+      "col_1": "LearnCode.academy",
+      "col_2": "https://www.youtube.com/@learncodeacademy",
+      "col_3": "English",
+      "col_4": "Web development tutorials covering HTML, CSS, JavaScript, frontend frameworks, and practical website development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "460af25c-f698-8241-a872-818006543f32",
+      "col_1": "Dave Gray",
+      "col_2": "https://www.youtube.com/@DaveGrayTeachesCode",
+      "col_3": "English",
+      "col_4": "Web development education covering HTML, CSS, JavaScript, React, TypeScript, Node.js, and full-stack development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8acaf25c-f698-8336-972f-8189f748cb68",
+      "col_1": "LearnCode.academy",
+      "col_2": "https://www.youtube.com/@learncodeacademy",
+      "col_3": "English",
+      "col_4": "100% FREE Web Development tutorials, web site design tutorials and more | React Redux | NextJs |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a9af25c-f698-82b2-91f6-0146f817c4f3",
+      "col_1": "Coding in Public",
+      "col_2": "https://www.youtube.com/@CodinginPublic",
+      "col_3": "English",
+      "col_4": "Build-along web development content covering real-world projects, JavaScript, React, Next.js, and freelance development.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "b62af25c-f698-82e2-8354-81e96b348d55",
+      "col_1": "Kevin Powell",
+      "col_2": "https://www.youtube.com/@KevinPowell",
+      "col_3": "English",
+      "col_4": "Frontend  Web Development | CSS | HTML | Hands on Projects",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3caaf25c-f698-8374-898b-8195b9692763",
+      "col_1": "CodeWithHarry",
+      "col_2": "https://www.youtube.com/@CodeWithHarry",
+      "col_3": "Hindi",
+      "col_4": "Web Development | Programming Language | MERN Stack | Projects",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7c4af25c-f698-837d-ae86-8174fdf4a853",
+      "col_1": "Theo - t3.gg",
+      "col_2": "https://www.youtube.com/@t3dotgg",
+      "col_3": "English",
+      "col_4": "Modern web development covering TypeScript, React, Next.js, tRPC, the T3 Stack, and developer ecosystem discussions.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "446af25c-f698-8371-83ba-81ceaf2b2ddb",
+      "col_1": "The Net Ninja",
+      "col_2": "https://www.youtube.com/@NetNinja",
+      "col_3": "English",
+      "col_4": "Structured tutorial series covering JavaScript, TypeScript, React, Vue, Node.js, databases, and modern web frameworks.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "822af25c-f698-8201-8088-819a56ba52a1",
+      "col_1": "JavaScript Mastery",
+      "col_2": "https://www.youtube.com/@javascriptmastery",
+      "col_3": "English",
+      "col_4": "Master modern web development with a project-based approach",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "96aaf25c-f698-8270-b2ff-814e4a2003f7",
+      "col_1": "Thapa Technical",
+      "col_2": "https://www.youtube.com/@ThapaTechnical",
+      "col_3": "Hindi",
+      "col_4": "Web development tutorials covering HTML, CSS, JavaScript, React, Node.js, MongoDB, and full-stack projects.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "9f8af25c-f698-8302-8677-817f1d25ddb9",
+      "col_1": "Thapa Technical",
+      "col_2": "https://www.youtube.com/@ThapaTechnical",
+      "col_3": "Hindi",
+      "col_4": "MERN Stack | Web Designing & Development | Website Project in MERN Stack",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8c4af25c-f698-82ca-88e1-011519cf9c47",
+      "col_1": "Syntax",
+      "col_2": "https://www.youtube.com/@syntaxfm",
+      "col_3": "English",
+      "col_4": "Syntax has published over 600 podcast episodes on full-stack web development, covering everything from HTML, CSS, JavaScript, server side languages, databases, deployment environments, and more.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "728af25c-f698-8236-b576-01ed4f95b2bf",
+      "col_1": "SuperSimpleDev",
+      "col_2": "https://www.youtube.com/@SuperSimpleDev",
+      "col_3": "English",
+      "col_4": "Beginner-friendly HTML, CSS, JavaScript, and frontend development tutorials with practical projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "953af25c-f698-8305-aebf-81bfda974e40",
+      "col_1": "Wes Bos",
+      "col_2": "https://www.youtube.com/@WesBos",
+      "col_3": "English",
+      "col_4": "JavaScript, CSS, React, Node.js, full-stack development, and practical developer education from the creator of several popular web courses.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "f7faf25c-f698-8398-86e0-81ca6c7250e1",
+      "col_1": "Web Dev Simplified",
+      "col_2": "https://www.youtube.com/@WebDevSimplified",
+      "col_3": "English",
+      "col_4": "Web Dev Simplified is all about teaching web development skills and techniques in an efficient and practical manner. | ReactJS | NextJS",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "c54af25c-f698-8390-8a2a-016bfecfa77e",
+      "col_1": "Codevolution",
+      "col_2": "https://www.youtube.com/@Codevolution",
+      "col_3": "English",
+      "col_4": "Tutorials on the latest tech in web development! | Full Courses on MERN / MEAN Stack",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "8c1af25c-f698-836a-91fb-0190901e989e",
+      "col_1": "Traversy Media",
+      "col_2": "https://www.youtube.com/@TraversyMedia",
+      "col_3": "English",
+      "col_4": "Traversy Media features the best online web development and programming tutorials for all of the latest web technologies from the building blocks of HTML, CSS & JavaScript to frontend frameworks like React and Vue to backend technologies like Node.js, Python and PHP",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "307af25c-f698-83a5-b22c-8118dc4b8770",
+      "col_1": "Jack Herrington",
+      "col_2": "https://www.youtube.com/@jherr",
+      "col_3": "English",
+      "col_4": "Advanced React, TypeScript, Next.js, frontend architecture, developer tooling, and modern web engineering.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "3d7af25c-f698-83c2-bc94-81646376ba5a",
+      "col_1": "Coder's Gyan",
+      "col_2": "https://www.youtube.com/@CodersGyan",
+      "col_3": "Hindi",
+      "col_4": "Projects in Web Development | React.js | Next.js",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "942af25c-f698-8381-a786-81e9d609f958",
+      "col_1": "Hitesh Choudhary",
+      "col_2": "https://www.youtube.com/@HiteshCodeLab",
+      "col_3": "Hindi",
+      "col_4": "Programming and web development content covering JavaScript, React, Node.js, backend development, and modern developer tools.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "d25af25c-f698-8224-a38d-81acf2aefee0",
+      "col_1": "Coder Coder",
+      "col_2": "https://www.youtube.com/@TheCoderCoder",
+      "col_3": "English",
+      "col_4": "NPM | Node.js | Practical tips for the beginner web developer",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "7b0af25c-f698-821d-a1fb-01e40e0f79d3",
+      "col_1": "Hitesh Choudhary",
+      "col_2": "https://www.youtube.com/@HiteshChoudharydotcom",
+      "col_3": "English",
+      "col_4": "Web Designing & Development | Deployment | Machine Learning | App Development",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "4a3af25c-f698-8379-9007-01524ee3f27a",
+      "col_1": "Code with Ania Kubów",
+      "col_2": "https://www.youtube.com/@AniaKubow",
+      "col_3": "English",
+      "col_4": "JavaScript, games, React, web projects, coding challenges, and interactive development tutorials.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "1e3af25c-f698-8353-9713-01de0323e454",
+      "col_1": "Code Step By Step",
+      "col_2": "https://www.youtube.com/@codestepbystep",
+      "col_3": "Hindi",
+      "col_4": "This channel is about learning code step by step and we provide videos for PHP, react.js, react native, JavaScript, sencha, angular, and Next js tutorial",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "7a6af25c-f698-836b-b9de-01c48fd759fd",
+      "col_1": "Clever Programmer",
+      "col_2": "https://www.youtube.com/@CleverProgrammer",
+      "col_3": "English",
+      "col_4": "Mainly for Complete Big Projects | Javascript | End to En Project",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "19faf25c-f698-83c1-a402-01acba0f277e",
+      "col_1": "Chai aur Code",
+      "col_2": "https://www.youtube.com/@chaiaurcode",
+      "col_3": "Hindi",
+      "col_4": "Hindi-focused programming and web development education covering JavaScript, React, Node.js, backend development, and full-stack projects.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "8d4af25c-f698-83e1-8bc5-01c5c57bd207",
+      "col_1": "ByteGrad",
+      "col_2": "https://www.youtube.com/@ByteGrad",
+      "col_3": "English",
+      "col_4": "Practical frontend and full-stack development focused on React, Next.js, TypeScript, Tailwind CSS, and production-oriented projects.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "742af25c-f698-824c-bb6e-814477987a9d",
+      "col_1": "Ben Awad",
+      "col_2": "https://www.youtube.com/@bawad",
+      "col_3": "English",
+      "col_4": "Videos about React, React Native, GraphQL, Typescript, Node.js, PostgreSQL, Python, and all things coding.",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "56aaf25c-f698-8372-8769-01ede27c3e3a",
+      "col_1": "Apna College",
+      "col_2": "https://www.youtube.com/@ApnaCollegeOfficial",
+      "col_3": "Hindi",
+      "col_4": "Indian programming education channel covering web development, JavaScript, React, backend technologies, programming, and career preparation.",
+      "targetCountries": "IN"
+    },
+    {
+      "id": "e6caf25c-f698-839d-b555-01e56f940349",
+      "col_1": "Akshay Saini",
+      "col_2": "https://www.youtube.com/@akshaymarch7",
+      "col_3": "English",
+      "col_4": "JavaScript Fundamentals | React.js | Interview Preparation |",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "18faf25c-f698-8371-bfa0-81f350026009",
+      "col_1": "Academind",
+      "col_2": "https://www.youtube.com/@academind",
+      "col_3": "English",
+      "col_4": "Angular | ReactJS | GraphQL | NextJS | JavaScript | VueJS | Flutter",
+      "targetCountries": "ALL"
+    },
+    {
+      "id": "710af25c-f698-82c4-a411-818b4360bad4",
+      "col_1": "6 Pack Programmer",
+      "col_2": "https://www.youtube.com/@6PackProgrammer",
+      "col_3": "Hindi",
+      "col_4": "End to End Project in MERN Stack | REST API | Web Development RoadMap | JavaScript | ReactJS",
+      "targetCountries": "IN"
+    }
+  ],
+  "existingRows": 21
+}
