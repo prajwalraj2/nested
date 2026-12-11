@@ -24,6 +24,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2291
   },
   {
+    "id": "ads-1",
+    "url": "/icons/ads-1.svg",
+    "label": "Ads 1",
+    "bytes": 3061
+  },
+  {
     "id": "ads",
     "url": "/icons/ads.svg",
     "label": "Ads",
@@ -34,6 +40,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/affiliatemarketing-domain.svg",
     "label": "Affiliatemarketing Domain",
     "bytes": 5655
+  },
+  {
+    "id": "ai-search",
+    "url": "/icons/ai-search.svg",
+    "label": "Ai Search",
+    "bytes": 1626
   },
   {
     "id": "ai-stock-img",
@@ -54,10 +66,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 717
   },
   {
+    "id": "all-good",
+    "url": "/icons/all-good.svg",
+    "label": "All Good",
+    "bytes": 610
+  },
+  {
     "id": "all-work-management",
     "url": "/icons/all-work-management.svg",
     "label": "All Work Management",
     "bytes": 1155
+  },
+  {
+    "id": "alll-social-media",
+    "url": "/icons/alll-social-media.svg",
+    "label": "Alll Social Media",
+    "bytes": 4818
   },
   {
     "id": "android-appdev-domain",
@@ -114,6 +138,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2194
   },
   {
+    "id": "browser",
+    "url": "/icons/browser.svg",
+    "label": "Browser",
+    "bytes": 1744
+  },
+  {
+    "id": "calculator",
+    "url": "/icons/calculator.svg",
+    "label": "Calculator",
+    "bytes": 3400
+  },
+  {
+    "id": "calendar-2",
+    "url": "/icons/calendar-2.svg",
+    "label": "Calendar 2",
+    "bytes": 2547
+  },
+  {
     "id": "calendar",
     "url": "/icons/calendar.svg",
     "label": "Calendar",
@@ -132,6 +174,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 593
   },
   {
+    "id": "clickbank",
+    "url": "/icons/clickbank.svg",
+    "label": "Clickbank",
+    "bytes": 2494
+  },
+  {
     "id": "client",
     "url": "/icons/client.svg",
     "label": "Client",
@@ -142,6 +190,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/colors.svg",
     "label": "Colors",
     "bytes": 3165
+  },
+  {
+    "id": "common-1",
+    "url": "/icons/common-1.svg",
+    "label": "Common 1",
+    "bytes": 617
+  },
+  {
+    "id": "community",
+    "url": "/icons/community.svg",
+    "label": "Community",
+    "bytes": 3742
+  },
+  {
+    "id": "compare",
+    "url": "/icons/compare.svg",
+    "label": "Compare",
+    "bytes": 4320
   },
   {
     "id": "competitor",
@@ -174,10 +240,34 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4652
   },
   {
+    "id": "crm",
+    "url": "/icons/crm.svg",
+    "label": "Crm",
+    "bytes": 2395
+  },
+  {
     "id": "cybersecurity-domain",
     "url": "/icons/cybersecurity-domain.svg",
     "label": "Cybersecurity Domain",
     "bytes": 892
+  },
+  {
+    "id": "data-analysis-1",
+    "url": "/icons/data-analysis-1.svg",
+    "label": "Data Analysis 1",
+    "bytes": 3866
+  },
+  {
+    "id": "data-analysis",
+    "url": "/icons/data-analysis.svg",
+    "label": "Data Analysis",
+    "bytes": 4268
+  },
+  {
+    "id": "database-setting",
+    "url": "/icons/database-setting.svg",
+    "label": "Database Setting",
+    "bytes": 2712
   },
   {
     "id": "datascience-domain",
@@ -192,6 +282,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1804
   },
   {
+    "id": "desktop-tools",
+    "url": "/icons/desktop-tools.svg",
+    "label": "Desktop Tools",
+    "bytes": 5149
+  },
+  {
     "id": "devops-domain",
     "url": "/icons/devops-domain.svg",
     "label": "Devops Domain",
@@ -204,10 +300,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1501
   },
   {
+    "id": "directory",
+    "url": "/icons/directory.svg",
+    "label": "Directory",
+    "bytes": 699
+  },
+  {
     "id": "discord",
     "url": "/icons/discord.svg",
     "label": "Discord",
     "bytes": 2044
+  },
+  {
+    "id": "distribute",
+    "url": "/icons/distribute.svg",
+    "label": "Distribute",
+    "bytes": 5059
   },
   {
     "id": "docs",
@@ -222,6 +330,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2973
   },
   {
+    "id": "domain",
+    "url": "/icons/domain.svg",
+    "label": "Domain",
+    "bytes": 2591
+  },
+  {
     "id": "dropshipping-domain",
     "url": "/icons/dropshipping-domain.svg",
     "label": "Dropshipping Domain",
@@ -232,6 +346,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/ecommerce-domain.svg",
     "label": "Ecommerce Domain",
     "bytes": 672
+  },
+  {
+    "id": "email-builder",
+    "url": "/icons/email-builder.svg",
+    "label": "Email Builder",
+    "bytes": 2805
+  },
+  {
+    "id": "email-design",
+    "url": "/icons/email-design.svg",
+    "label": "Email Design",
+    "bytes": 3259
+  },
+  {
+    "id": "email-finder",
+    "url": "/icons/email-finder.svg",
+    "label": "Email Finder",
+    "bytes": 2805
   },
   {
     "id": "emailmarketing-domain",
@@ -256,6 +388,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/events.svg",
     "label": "Events",
     "bytes": 4408
+  },
+  {
+    "id": "execution",
+    "url": "/icons/execution.svg",
+    "label": "Execution",
+    "bytes": 799
   },
   {
     "id": "experts",
@@ -288,16 +426,34 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1154
   },
   {
+    "id": "folder",
+    "url": "/icons/folder.svg",
+    "label": "Folder",
+    "bytes": 983
+  },
+  {
     "id": "font",
     "url": "/icons/font.svg",
     "label": "Font",
     "bytes": 2485
   },
   {
+    "id": "form",
+    "url": "/icons/form.svg",
+    "label": "Form",
+    "bytes": 3292
+  },
+  {
     "id": "freelance",
     "url": "/icons/freelance.svg",
     "label": "Freelance",
     "bytes": 3028
+  },
+  {
+    "id": "funnel",
+    "url": "/icons/funnel.svg",
+    "label": "Funnel",
+    "bytes": 2745
   },
   {
     "id": "gamedev-domain",
@@ -318,6 +474,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 6128
   },
   {
+    "id": "google-ad",
+    "url": "/icons/google-ad.svg",
+    "label": "Google Ad",
+    "bytes": 763
+  },
+  {
     "id": "gradient",
     "url": "/icons/gradient.svg",
     "label": "Gradient",
@@ -336,10 +498,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2128
   },
   {
+    "id": "hashtag",
+    "url": "/icons/hashtag.svg",
+    "label": "Hashtag",
+    "bytes": 4767
+  },
+  {
     "id": "headline-analyze",
     "url": "/icons/headline-analyze.svg",
     "label": "Headline Analyze",
     "bytes": 1010
+  },
+  {
+    "id": "health",
+    "url": "/icons/health.svg",
+    "label": "Health",
+    "bytes": 1592
   },
   {
     "id": "illustration",
@@ -370,6 +544,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/internship.svg",
     "label": "Internship",
     "bytes": 2326
+  },
+  {
+    "id": "interview",
+    "url": "/icons/interview.svg",
+    "label": "Interview",
+    "bytes": 4642
   },
   {
     "id": "ios-appdev-domain",
@@ -420,6 +600,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2902
   },
   {
+    "id": "link",
+    "url": "/icons/link.svg",
+    "label": "Link",
+    "bytes": 1735
+  },
+  {
     "id": "linkedin",
     "url": "/icons/linkedin.svg",
     "label": "LinkedIn",
@@ -456,6 +642,30 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4614
   },
   {
+    "id": "mail-stamp",
+    "url": "/icons/mail-stamp.svg",
+    "label": "Mail Stamp",
+    "bytes": 4541
+  },
+  {
+    "id": "mailchimp",
+    "url": "/icons/mailchimp.svg",
+    "label": "Mailchimp",
+    "bytes": 1117
+  },
+  {
+    "id": "management",
+    "url": "/icons/management.svg",
+    "label": "Management",
+    "bytes": 3818
+  },
+  {
+    "id": "map",
+    "url": "/icons/map.svg",
+    "label": "Map",
+    "bytes": 2149
+  },
+  {
     "id": "mcp",
     "url": "/icons/mcp.svg",
     "label": "Mcp",
@@ -466,6 +676,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/medium.svg",
     "label": "Medium",
     "bytes": 501
+  },
+  {
+    "id": "meta",
+    "url": "/icons/meta.svg",
+    "label": "Meta",
+    "bytes": 856
   },
   {
     "id": "midjourney",
@@ -498,6 +714,24 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4723
   },
   {
+    "id": "monitoring",
+    "url": "/icons/monitoring.svg",
+    "label": "Monitoring",
+    "bytes": 1325
+  },
+  {
+    "id": "n8n",
+    "url": "/icons/n8n.svg",
+    "label": "N8n",
+    "bytes": 4220
+  },
+  {
+    "id": "netlify",
+    "url": "/icons/netlify.svg",
+    "label": "Netlify",
+    "bytes": 4225
+  },
+  {
     "id": "newsletters",
     "url": "/icons/newsletters.svg",
     "label": "Newsletters",
@@ -508,6 +742,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/niches.svg",
     "label": "Niches",
     "bytes": 1700
+  },
+  {
+    "id": "nocode-builder",
+    "url": "/icons/nocode-builder.svg",
+    "label": "Nocode Builder",
+    "bytes": 2573
   },
   {
     "id": "online-forums",
@@ -522,16 +762,34 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 3286
   },
   {
+    "id": "package",
+    "url": "/icons/package.svg",
+    "label": "Package",
+    "bytes": 964
+  },
+  {
     "id": "paint",
     "url": "/icons/paint.svg",
     "label": "Paint",
     "bytes": 1854
   },
   {
+    "id": "partner",
+    "url": "/icons/partner.svg",
+    "label": "Partner",
+    "bytes": 1715
+  },
+  {
     "id": "pattern",
     "url": "/icons/pattern.svg",
     "label": "Pattern",
     "bytes": 2324
+  },
+  {
+    "id": "person",
+    "url": "/icons/person.svg",
+    "label": "Person",
+    "bytes": 1096
   },
   {
     "id": "photo",
@@ -552,6 +810,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1531
   },
   {
+    "id": "plan",
+    "url": "/icons/plan.svg",
+    "label": "Plan",
+    "bytes": 1299
+  },
+  {
     "id": "podcasting-domain",
     "url": "/icons/podcasting-domain.svg",
     "label": "Podcasting Domain",
@@ -570,10 +834,34 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 1976
   },
   {
+    "id": "qr-code",
+    "url": "/icons/qr-code.svg",
+    "label": "Qr Code",
+    "bytes": 1765
+  },
+  {
+    "id": "recruitment",
+    "url": "/icons/recruitment.svg",
+    "label": "Recruitment",
+    "bytes": 1552
+  },
+  {
     "id": "reddit",
     "url": "/icons/reddit.svg",
     "label": "Reddit",
     "bytes": 1952
+  },
+  {
+    "id": "reels",
+    "url": "/icons/reels.svg",
+    "label": "Reels",
+    "bytes": 4409
+  },
+  {
+    "id": "repurpose",
+    "url": "/icons/repurpose.svg",
+    "label": "Repurpose",
+    "bytes": 1006
   },
   {
     "id": "resume",
@@ -600,10 +888,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2429
   },
   {
+    "id": "screeshot",
+    "url": "/icons/screeshot.svg",
+    "label": "Screeshot",
+    "bytes": 2755
+  },
+  {
     "id": "seo",
     "url": "/icons/seo.svg",
     "label": "Seo",
     "bytes": 4631
+  },
+  {
+    "id": "server",
+    "url": "/icons/server.svg",
+    "label": "Server",
+    "bytes": 3318
   },
   {
     "id": "service",
@@ -642,10 +942,28 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2705
   },
   {
+    "id": "substack",
+    "url": "/icons/substack.svg",
+    "label": "Substack",
+    "bytes": 238
+  },
+  {
+    "id": "target",
+    "url": "/icons/target.svg",
+    "label": "Target",
+    "bytes": 1796
+  },
+  {
     "id": "testing",
     "url": "/icons/testing.svg",
     "label": "Testing",
     "bytes": 2367
+  },
+  {
+    "id": "tictok",
+    "url": "/icons/tictok.svg",
+    "label": "Tictok",
+    "bytes": 2987
   },
   {
     "id": "tools",
@@ -672,10 +990,22 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 4017
   },
   {
+    "id": "user-group",
+    "url": "/icons/user-group.svg",
+    "label": "User Group",
+    "bytes": 3190
+  },
+  {
     "id": "vector",
     "url": "/icons/vector.svg",
     "label": "Vector",
     "bytes": 4853
+  },
+  {
+    "id": "verfication",
+    "url": "/icons/verfication.svg",
+    "label": "Verfication",
+    "bytes": 1679
   },
   {
     "id": "vfxartist-domain",
@@ -714,6 +1044,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 772
   },
   {
+    "id": "website-tech",
+    "url": "/icons/website-tech.svg",
+    "label": "Website Tech",
+    "bytes": 4799
+  },
+  {
+    "id": "website",
+    "url": "/icons/website.svg",
+    "label": "Website",
+    "bytes": 3893
+  },
+  {
     "id": "wedev-domain",
     "url": "/icons/wedev-domain.svg",
     "label": "Wedev Domain",
@@ -736,6 +1078,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/wordpress.svg",
     "label": "Wordpress",
     "bytes": 638
+  },
+  {
+    "id": "writing-edit-1",
+    "url": "/icons/writing-edit-1.svg",
+    "label": "Writing Edit 1",
+    "bytes": 1124
   },
   {
     "id": "writing-edit",
