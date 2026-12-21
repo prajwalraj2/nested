@@ -744,6 +744,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2782
   },
   {
+    "id": "chain",
+    "url": "/icons/chain.svg",
+    "label": "Chain",
+    "bytes": 593
+  },
+  {
     "id": "change",
     "url": "/icons/change.svg",
     "label": "Change",
@@ -910,6 +916,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/code-2.svg",
     "label": "Code 2",
     "bytes": 3192
+  },
+  {
+    "id": "code-editor-1",
+    "url": "/icons/code-editor-1.svg",
+    "label": "Code Editor 1",
+    "bytes": 1474
+  },
+  {
+    "id": "code-editor-2",
+    "url": "/icons/code-editor-2.svg",
+    "label": "Code Editor 2",
+    "bytes": 5659
   },
   {
     "id": "coderabbit",
@@ -1732,6 +1750,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/form.svg",
     "label": "Form",
     "bytes": 3292
+  },
+  {
+    "id": "foundry",
+    "url": "/icons/foundry.svg",
+    "label": "Foundry",
+    "bytes": 5561
   },
   {
     "id": "frame",
@@ -3642,6 +3666,18 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2860
   },
   {
+    "id": "solana",
+    "url": "/icons/solana.svg",
+    "label": "Solana",
+    "bytes": 1448
+  },
+  {
+    "id": "solidity",
+    "url": "/icons/solidity.svg",
+    "label": "Solidity",
+    "bytes": 657
+  },
+  {
     "id": "sound-1",
     "url": "/icons/sound-1.svg",
     "label": "Sound 1",
@@ -4318,6 +4354,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/videos.svg",
     "label": "Videos",
     "bytes": 1470
+  },
+  {
+    "id": "viem",
+    "url": "/icons/viem.svg",
+    "label": "Viem",
+    "bytes": 6138
   },
   {
     "id": "virtualassistant-domain",
