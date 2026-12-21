@@ -294,6 +294,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "bytes": 2566
   },
   {
+    "id": "appstore",
+    "url": "/icons/appstore.svg",
+    "label": "Appstore",
+    "bytes": 2017
+  },
+  {
     "id": "appwrite",
     "url": "/icons/appwrite.svg",
     "label": "Appwrite",
@@ -2842,6 +2848,12 @@ export const ICON_MANIFEST: IconManifestEntry[] = [
     "url": "/icons/nocode-builder.svg",
     "label": "Nocode Builder",
     "bytes": 2573
+  },
+  {
+    "id": "notification",
+    "url": "/icons/notification.svg",
+    "label": "Notification",
+    "bytes": 1868
   },
   {
     "id": "notion",
